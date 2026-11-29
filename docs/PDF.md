@@ -37,8 +37,9 @@ releases del repositorio, como el de las aplicaciones. La página del release li
 
 | Volumen | Para qué sirve |
 | --- | --- |
-| Libro completo | Las 51 partes y 612 clases (`SE-001`–`SE-612`), las 47 guías de rol, los casos de estudio y el glosario, con enlaces internos entre todo. |
+| Libro completo | Las 51 partes y 612 clases (`SE-001`–`SE-612`), las 47 guías de rol, los anexos profesionales, los casos de estudio y el glosario, con enlaces internos entre todo. |
 | Etapas A–H | Una etapa del programa por volumen, para leer o imprimir por tramos (de 48 a 120 clases). |
+| Anexos profesionales | Licencias y activos digitales, versiones y compatibilidad, y costo, planificación y precio del software. |
 | Casos de estudio | Los casos de éxito y de fallo, con sus esquemas y su vínculo con las clases. |
 | Glosario | El vocabulario técnico del programa, con enlaces a las clases que usan cada término. |
 | Guías de rol | Las rutas profesionales y las clases asociadas a cada rol. |
@@ -48,6 +49,11 @@ marcadores (volumen › etapa › parte › clase), encabezado por parte y clase
 página, figuras SVG vectoriales y bloques de código con ajuste de línea. Un enlace a una
 clase, caso o término **del mismo volumen** salta dentro del PDF; uno a material que ese
 volumen no contiene abre la página equivalente del portal.
+
+La tabla de descargas anterior conserva la evidencia del release publicado el 2026-11-24. El volumen
+`anexos-profesionales` y la edición del libro completo que lo incorpora se publicarán en el siguiente release
+PDF; el generador actual ya los produce, pero este documento no inventa un enlace ni un checksum antes de que
+exista el artefacto verificable.
 
 ## Comprobar una descarga
 

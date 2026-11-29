@@ -70,6 +70,7 @@ def tree_digest(root: Path) -> tuple[str, int]:
 def inventory(root: Path) -> dict:
     """Cuenta lo que hay dentro del portal empaquetado."""
     classes = sorted(p.name for p in (root / "classes").glob("SE-*.html") if CLASS_RE.match(p.name))
+    annexes = sorted(p.stem for p in (root / "anexos").glob("*.html") if p.name != "index.html")
     cases = {kind: sorted(p.stem for p in (root / "casos" / kind).glob("*.html") if p.name != "index.html")
              for kind in ("exito", "fallo")}
     glossary = [p for p in (root / "glosario").rglob("*.html") if p.name != "index.html"]
@@ -77,6 +78,7 @@ def inventory(root: Path) -> dict:
         "classes": len(classes),
         "first_class": classes[0] if classes else None,
         "last_class": classes[-1] if classes else None,
+        "annex_total": len(annexes),
         "cases": {kind: len(slugs) for kind, slugs in cases.items()},
         "case_total": sum(len(slugs) for slugs in cases.values()),
         "glossary_terms": len(glossary),
@@ -169,7 +171,7 @@ def run_window(url: str, server: socketserver.TCPServer) -> None:
     frame = ttk.Frame(window, padding=18)
     frame.pack(fill="both", expand=True)
     ttk.Label(frame, text=APP_NAME, font=("Segoe UI", 14, "bold"), wraplength=520).pack(anchor="w")
-    ttk.Label(frame, text=f"Versión {read_version()} · 612 clases, 32 casos y glosario, sin conexión",
+    ttk.Label(frame, text=f"Versión {read_version()} · 612 clases, 3 anexos, 32 casos y glosario, sin conexión",
               wraplength=520).pack(anchor="w", pady=(4, 12))
     ttk.Label(frame, wraplength=520, text=(
         "El portal se sirve solo en tu equipo (127.0.0.1) y se abre en tu navegador. "

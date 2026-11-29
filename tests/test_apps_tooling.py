@@ -22,7 +22,7 @@ DESKTOP = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(DESKTOP)
 
 
-def make_site(base: Path, classes: int = 3, cases: int = 2, terms: int = 2, body: int = 6000) -> Path:
+def make_site(base: Path, classes: int = 3, annexes: int = 3, cases: int = 2, terms: int = 2, body: int = 6000) -> Path:
     """Portal mínimo con la misma forma que site/."""
     site = base / "site"
     (site / "classes").mkdir(parents=True)
@@ -31,6 +31,9 @@ def make_site(base: Path, classes: int = 3, cases: int = 2, terms: int = 2, body
     (site / "assets" / "catalog.json").write_text(json.dumps({"classes": []}), encoding="utf-8")
     for i in range(1, classes + 1):
         (site / "classes" / f"SE-{i:03d}.html").write_text("x" * body, encoding="utf-8")
+    (site / "anexos").mkdir()
+    for i in range(annexes):
+        (site / "anexos" / f"a{i}.html").write_text("x", encoding="utf-8")
     for kind in ("exito", "fallo"):
         (site / "casos" / kind).mkdir(parents=True)
     for i in range(cases):
@@ -41,8 +44,9 @@ def make_site(base: Path, classes: int = 3, cases: int = 2, terms: int = 2, body
     return site
 
 
-def expectation(classes: int = 3, cases: int = 2, terms: int = 2) -> dict:
-    return {"classes": [f"SE-{i:03d}" for i in range(1, classes + 1)], "cases": cases, "glossary": terms}
+def expectation(classes: int = 3, annexes: int = 3, cases: int = 2, terms: int = 2) -> dict:
+    return {"classes": [f"SE-{i:03d}" for i in range(1, classes + 1)], "annexes": annexes,
+            "cases": cases, "glossary": terms}
 
 
 def hashes_of(site: Path) -> dict[str, str]:
@@ -55,6 +59,7 @@ class DesktopAppTests(unittest.TestCase):
         self.assertEqual(612, counts["classes"])
         self.assertEqual("SE-001.html", counts["first_class"])
         self.assertEqual("SE-612.html", counts["last_class"])
+        self.assertEqual(3, counts["annex_total"])
         self.assertEqual(32, counts["case_total"])
         self.assertEqual(va.expected_counts()["glossary"], counts["glossary_terms"])
 
@@ -86,6 +91,8 @@ class VerifierTests(unittest.TestCase):
             self.assertEqual([], va.check_tree(site, expect, hashes, exact=True))
             (site / "classes" / "SE-002.html").unlink()
             self.assertTrue(any("faltan 1 clases" in p for p in va.check_tree(site, expect, hashes, exact=True)))
+            (site / "anexos" / "a0.html").unlink()
+            self.assertTrue(any("2 anexos" in p for p in va.check_tree(site, expect, hashes, exact=True)))
 
     def test_hollow_classes_are_detected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

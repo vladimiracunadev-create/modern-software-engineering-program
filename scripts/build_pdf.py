@@ -3,8 +3,8 @@
 
 Cadena (sin servicios externos):
 
-1. lee las páginas publicadas (``site/classes``, ``site/parts``, ``site/casos``,
-   ``site/glosario``) y las guías Markdown de ``roles/``;
+1. lee las páginas publicadas (``site/classes``, ``site/parts``, ``site/anexos``,
+   ``site/casos``, ``site/glosario``) y las guías Markdown de ``roles/``;
 2. arma un HTML de impresión por volumen (portada, índice, partes, clases, casos,
    glosario) con enlaces internos, figuras SVG vectoriales y reglas ``@page`` con
    encabezado por parte y número de página;
@@ -60,7 +60,7 @@ FILE_PREFIX = "ingenieria-software-moderna"
 # ---------------------------------------------------------------- modelo --------
 @dataclass
 class Unit:
-    kind: str            # part | class | case | cases-index | role | glossary | divider
+    kind: str            # part | class | annex | case | cases-index | role | glossary | divider
     key: str             # id de ancla
     title: str
     html: str = ""
@@ -185,6 +185,8 @@ def canonical_key(path: str) -> str | None:
     for pattern, fmt in (
         (r"^classes/(SE-\d{3})\.html$", "c-{0}"),
         (r"^parts/(\d\d)\.html$", "p-{0}"),
+        (r"^anexos/index\.html$", "annexes-index"),
+        (r"^anexos/([a-z0-9-]+)\.(?:html|md)$", "annex-{0}"),
         (r"^casos/(exito|fallo)/index\.html$", "cases-{0}"),
         (r"^casos/(exito|fallo)/README\.md$", "cases-{0}"),
         (r"^casos/(exito|fallo)/([a-z0-9-]+)\.(?:html|md)$", "case-{0}-{1}"),
@@ -224,6 +226,10 @@ def portal_url(key: str) -> str | None:
         return f"{PAGES}classes/{key[2:]}.html"
     if key.startswith("p-"):
         return f"{PAGES}parts/{key[2:]}.html"
+    if key == "annexes-index":
+        return f"{PAGES}anexos/index.html"
+    if key.startswith("annex-"):
+        return f"{PAGES}anexos/{key[6:]}.html"
     if key.startswith("gl-"):
         path = glossary_paths().get(key[3:])
         return f"{PAGES}glosario/{path}" if path else None
@@ -408,6 +414,23 @@ def load_case_units() -> list[Unit]:
     return units
 
 
+def load_annex_units() -> list[Unit]:
+    units: list[Unit] = []
+    directory = SITE / "anexos"
+    for page_path in [directory / "index.html", *sorted(p for p in directory.glob("*.html") if p.name != "index.html")]:
+        if not page_path.exists():
+            continue
+        page = page_path.read_text(encoding="utf-8")
+        title = page_title(page)
+        lead = strip_tags(extract(page, r'<header class="lesson-hero">.*?</h1>\s*<p>(.*?)</p>'))
+        key = "annexes-index" if page_path.name == "index.html" else f"annex-{page_path.stem}"
+        unit = Unit("annex", key, title, eyebrow="Anexos profesionales", meta=lead,
+                    base=f"anexos/{page_path.name}")
+        unit.html = mark_short_blocks(demote_headings(strip_nav_paragraphs(article_of(page)), 1))
+        units.append(unit)
+    return units
+
+
 def separate_blocks(text: str) -> str:
     """CommonMark deja que un título o una lista interrumpan un párrafo; python-markdown no.
 
@@ -503,6 +526,7 @@ def build_volumes(curriculum: dict, only_parts: set[str] | None) -> dict[str, Vo
         part_units[part["id"]] = units
     volumes: dict[str, Volume] = {}
     case_units = load_case_units()
+    annex_units = load_annex_units()
     role_units = load_role_units()
     gloss_units = load_glossary_units()
     for stage in curriculum["stages"]:
@@ -518,17 +542,21 @@ def build_volumes(curriculum: dict, only_parts: set[str] | None) -> dict[str, Vo
             vol.units += part_units[part["id"]]
         volumes[vol.slug] = vol
     book = Volume("libro-completo", "Libro completo",
-                  "Clases, guías de rol, casos de estudio y glosario",
-                  "Las ocho etapas del programa con todas sus partes y clases, las guías de rol, los casos de estudio de éxito y de fallo y el glosario.",
+                  "Clases, guías de rol, anexos profesionales, casos de estudio y glosario",
+                  "Las ocho etapas del programa con todas sus partes y clases, las guías de rol, los anexos profesionales, los casos de estudio de éxito y de fallo y el glosario.",
                   stages=[s["id"] for s in curriculum["stages"]])
     for part in parts:
         book.units += part_units[part["id"]]
-    book.units += role_units + case_units + gloss_units
+    book.units += role_units + annex_units + case_units + gloss_units
     volumes[book.slug] = book
     if case_units:
         volumes["casos-de-estudio"] = Volume("casos-de-estudio", "Casos de estudio", "Éxito y fallo frente a la teoría",
                                              "Los casos de plataformas que escalaron y de sistemas que fallaron, con ficha histórica, arquitectura, línea de tiempo y vínculo con las clases.",
                                              units=list(case_units))
+    if annex_units:
+        volumes["anexos-profesionales"] = Volume("anexos-profesionales", "Anexos profesionales", "Licencias, versiones y economía del software",
+                                                  "Material transversal de consulta con mecanismos, práctica, diagramas y fuentes verificadas.",
+                                                  units=list(annex_units))
     if gloss_units:
         volumes["glosario"] = Volume("glosario", "Glosario", "Vocabulario técnico del programa",
                                      "Definiciones del vocabulario del programa, con enlaces a las clases que lo usan.", units=list(gloss_units))
@@ -576,6 +604,8 @@ def page_rules(vol: Volume, prov: dict) -> str:
             head = head if len(head) <= 62 else head[:59].rstrip() + "…"
             rules.append('@page %s { @top-left { content: "%s"; %s } @top-right { content: "%s"; %s } }'
                          % (name, css_str(head), HDR_LEFT, unit.sid, HDR_RIGHT))
+        elif unit.kind == "annex":
+            rules.append('@page %s { @top-right { content: "Anexos profesionales"; %s } }' % (name, HDR_RIGHT))
         elif unit.kind in {"case", "cases-index"}:
             rules.append('@page %s { @top-right { content: "Casos de estudio"; %s } }' % (name, HDR_RIGHT))
         elif unit.kind == "role":
@@ -604,7 +634,7 @@ def build_toc(vol: Volume, pages: dict[str, int] | None) -> str:
         if unit.kind in {"part", "class"}:
             group = f"Etapa {unit.stage} · {stage_titles.get(unit.stage, '')}" if len(vol.stages) > 1 else None
         else:
-            group = {"case": "Casos de estudio", "cases-index": "Casos de estudio", "role": "Guías de rol", "glossary": "Glosario", "gl-letter": "Glosario"}[unit.kind]
+            group = {"annex": "Anexos profesionales", "case": "Casos de estudio", "cases-index": "Casos de estudio", "role": "Guías de rol", "glossary": "Glosario", "gl-letter": "Glosario"}[unit.kind]
             if len(vol.units) == len([u for u in vol.units if u.kind == unit.kind]) and group == vol.title:
                 group = None
         if group and group != current:
@@ -634,6 +664,7 @@ def counts_of(vol: Volume) -> dict[str, int]:
         "parts": sum(u.kind == "part" for u in vol.units),
         "classes": sum(u.kind == "class" for u in vol.units),
         "cases": sum(u.kind == "case" for u in vol.units),
+        "annexes": sum(u.kind == "annex" and u.key != "annexes-index" for u in vol.units),
         "roles": sum(u.kind == "role" and u.key != "roles-index" for u in vol.units),
         "glossary_pages": sum(u.kind == "glossary" for u in vol.units),
         "glossary_entries": sum(u.kind == "gl-entry" for u in vol.units),
@@ -655,6 +686,8 @@ def compose_html(vol: Volume, prov: dict, css: str, pages: dict[str, int] | None
         facts += [(counts["parts"], "partes"), (counts["classes"], "clases")]
     if counts["roles"]:
         facts.append((counts["roles"], "guías de rol"))
+    if counts["annexes"]:
+        facts.append((counts["annexes"], "anexos profesionales"))
     if counts["cases"]:
         facts.append((counts["cases"], "casos de estudio"))
     if counts["glossary_entries"]:
@@ -813,7 +846,7 @@ def finalize(doc, out: Path, vol: Volume, prov: dict, pages: dict[str, int]) -> 
         elif unit.kind == "gl-entry":
             continue  # las entradas no entran en los marcadores: serían 2.700 y el índice son las letras
         else:
-            group = {"case": "Casos de estudio", "cases-index": "Casos de estudio", "role": "Guías de rol", "glossary": "Glosario", "gl-letter": "Glosario"}[unit.kind]
+            group = {"annex": "Anexos profesionales", "case": "Casos de estudio", "cases-index": "Casos de estudio", "role": "Guías de rol", "glossary": "Glosario", "gl-letter": "Glosario"}[unit.kind]
             flat = group == vol.title  # el volumen ya es el grupo: sin nivel intermedio repetido
             if seen_group != group and not flat:
                 seen_group = group

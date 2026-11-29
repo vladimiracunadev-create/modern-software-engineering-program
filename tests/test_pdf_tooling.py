@@ -73,12 +73,13 @@ class VolumeStructureTests(unittest.TestCase):
         cls.curriculum = bp.load_curriculum()
         cls.volumes = bp.build_volumes(cls.curriculum, None)
 
-    def test_book_carries_every_part_class_role_and_case(self) -> None:
+    def test_book_carries_every_part_class_role_annex_and_case(self) -> None:
         book = self.volumes["libro-completo"]
         counts = bp.counts_of(book)
         self.assertEqual(self.curriculum["part_count"], counts["parts"])
         self.assertEqual(self.curriculum["class_count"], counts["classes"])
         self.assertEqual(len(list((ROOT / "roles").glob("*.md"))) - 1, counts["roles"])
+        self.assertEqual(3, counts["annexes"])
         expected_cases = sum(len(bp.case_listing(kind)) for kind in ("exito", "fallo"))
         self.assertEqual(expected_cases, counts["cases"])
 
@@ -95,6 +96,7 @@ class VolumeStructureTests(unittest.TestCase):
             expected = vp.expected_volume(slug, self.curriculum)
             counts = bp.counts_of(vol)
             self.assertEqual(len(expected["classes"]), counts["classes"], slug)
+            self.assertEqual(len(expected["annexes"]), counts["annexes"], slug)
             self.assertEqual(len(expected["cases"]), counts["cases"], slug)
             self.assertEqual(expected["roles"], counts["roles"], slug)
 

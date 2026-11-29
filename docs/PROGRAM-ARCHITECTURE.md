@@ -147,6 +147,19 @@ control de agentes y suite familiar privada. Cada etapa introduce versiones nuev
 fallos y decisiones sobre los mismos dominios para mostrar evolución, no ejercicios
 aislados.
 
+## Superficie de anexos profesionales
+
+`anexos/` es una superficie de consulta transversal situada entre el currículo y los casos de estudio. Sus
+tres unidades no son clases, partes ni roles: explican decisiones profesionales recurrentes sobre licencias,
+versiones y economía del software sin modificar los conteos curriculares. Cada anexo desarrolla un escenario
+conductor, mecanismos y límites, práctica guiada, ejercicios graduados, criterios de aceptación, fuentes
+verificables y al menos cuatro figuras SVG con interpretación y límites de lectura.
+
+El registro único es `scripts/annexes_data.py`; `scripts/build_annexes.py` genera `anexos/README.md` y
+`site/anexos/`, `scripts/figures_annexes.py` genera las figuras y `scripts/validate_annexes.py` aplica el
+contrato estructural. El portal, los paquetes offline y `scripts/build_pdf.py` consumen esa misma salida para
+evitar superficies divergentes.
+
 ## Superficie de casos de estudio
 
 Además de partes, clases y roles, el programa mantiene una superficie propia de **casos de estudio**

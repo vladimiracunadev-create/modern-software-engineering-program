@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -17,12 +19,29 @@ SUSPICIOUS = (
 )
 
 
+def repository_paths() -> list[Path]:
+    result = subprocess.run(
+        ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
+        cwd=ROOT,
+        capture_output=True,
+        check=False,
+    )
+    if result.returncode == 0:
+        return [ROOT / name.decode("utf-8") for name in result.stdout.split(b"\0") if name]
+
+    paths: list[Path] = []
+    for directory, subdirectories, filenames in os.walk(ROOT):
+        subdirectories[:] = [name for name in subdirectories if name not in SKIP_PARTS]
+        base = Path(directory)
+        for filename in filenames:
+            paths.append(base / filename)
+    return paths
+
+
 def validate() -> list[str]:
     failures: list[str] = []
-    for path in ROOT.rglob("*"):
+    for path in repository_paths():
         if not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
-            continue
-        if any(part in SKIP_PARTS for part in path.parts):
             continue
         data = path.read_bytes()
         name = path.relative_to(ROOT).as_posix()

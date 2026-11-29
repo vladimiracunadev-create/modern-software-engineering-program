@@ -68,6 +68,11 @@ jobs:
           python scripts/build_cases.py --check
           python scripts/validate_cases.py
 
+      - name: Verify professional annexes surface
+        run: |
+          python scripts/build_annexes.py --check
+          python scripts/validate_annexes.py
+
       - name: Verify glossary surface
         run: |
           python scripts/build_glossary.py --check

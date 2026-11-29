@@ -219,6 +219,17 @@ compliance engineering, rutas Staff/Principal/Manager y retiro seguro. Cada cand
 debe documentar por qué no cabe con profundidad en una clase existente antes de recibir
 un ID posterior a `SE-612`.
 
+## Anexos profesionales
+
+Superficie transversal propia, fuera de las clases, partes y roles, que se consulta **antes** de los casos de
+estudio. Reúne licencias de software y activos digitales, versiones y compatibilidad, y costo real,
+planificación y precio del software. Su registro canónico es
+[`scripts/annexes_data.py`](scripts/annexes_data.py); el contenido fuente vive en [`anexos/`](anexos/),
+[`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
+[`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,
+criterios de aceptación, límites, al menos cuatro figuras SVG interpretadas y fuentes verificables por anexo.
+No crea partes ni clases y no altera los conteos curriculares de 51 partes y 612 clases.
+
 ## Casos de estudio
 
 Superficie propia, fuera de las clases, las partes y los roles: plataformas exitosas y fallos (el registro único
@@ -237,7 +248,7 @@ contadores ni requiere un ADR de ampliación de clases.
 
 ## PDF
 
-Vista offline del programa publicado: libro completo, un volumen por etapa (A–H), casos de estudio, glosario y guías de rol,
+Vista offline del programa publicado: libro completo, un volumen por etapa (A–H), anexos profesionales, casos de estudio, glosario y guías de rol,
 generados con [`scripts/build_pdf.py`](scripts/build_pdf.py), comprobados con [`scripts/verify_pdf.py`](scripts/verify_pdf.py) y
 publicados como activos de un release con sus sumas SHA-256 (no se guardan en git). La tabla vigente, la reproducción y los
 límites están en [`docs/PDF.md`](docs/PDF.md). No cambia los contadores ni el alcance del currículo.

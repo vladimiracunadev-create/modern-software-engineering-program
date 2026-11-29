@@ -1,5 +1,5 @@
 """Generate every static SVG figure into content/part-XX/figures/ (and, for the
-case studies, ``scripts/figures_case_<slug>.py`` into casos/figures/).
+case studies and annexes, their corresponding figure directories).
 
 Figure definitions live in ``scripts/figures_partXX_<letter>.py`` modules that
 export a ``FIGURES`` mapping of file name to builder. Run
@@ -39,11 +39,23 @@ def collect() -> dict[Path, object]:
             if target in figures:
                 raise SystemExit(f"duplicate figure {name}")
             figures[target] = builder
+    annex_module = importlib.import_module("figures_annexes")
+    for name, builder in annex_module.FIGURES.items():
+        if not name.startswith("anexo-") or not name.endswith(".svg"):
+            raise SystemExit(f"annex figure {name} must start with 'anexo-' and end with .svg")
+        target = ROOT / "anexos" / "figures" / name
+        if target in figures:
+            raise SystemExit(f"duplicate figure {name}")
+        figures[target] = builder
     return figures
 
 
 # Lesson figures only; case figures are checked by tests/test_cases.py.
-FIGURES = {path.name: builder for path, builder in collect().items() if path.parent.parent.name != "casos"}
+FIGURES = {
+    path.name: builder
+    for path, builder in collect().items()
+    if path.parent.parent.name not in {"casos", "anexos"}
+}
 
 
 def main() -> int:

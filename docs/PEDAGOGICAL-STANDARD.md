@@ -150,6 +150,16 @@ de la sintaxis admitida en `docs/ADDING-A-PART.md`.
 - Marca fuentes retiradas o superadas y su reemplazo.
 - No reproduzcas material protegido ni uses una bibliografía como decoración.
 
+## Adaptación para anexos profesionales
+
+Un anexo no sustituye una clase ni crea una parte. Es una unidad transversal de consulta, situada antes de los
+casos de estudio, y conserva el mismo estándar de profundidad: escenario conductor, mecanismos y relaciones
+causales, decisiones con límites, práctica guiada, ejercicios graduados, errores frecuentes, criterio de
+aceptación verificable y fuentes vinculadas a las afirmaciones que sustentan. Debe incluir al menos cuatro
+figuras SVG propias; cada figura se introduce, se interpreta y declara qué no permite concluir. Cuando el tema
+sea jurídico, financiero o tributario, separa el modelo pedagógico de la decisión profesional situada y declara
+jurisdicción, moneda, fecha y supuestos cuando corresponda.
+
 ## Revisión para publicación
 
 La aprobación se realiza clase por clase y luego parte por parte:

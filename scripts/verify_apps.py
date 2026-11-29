@@ -7,7 +7,7 @@ lo extrae (o lo instala o lo ejecuta) y lo compara con el portal ``site/`` del r
 
 * cada fichero de ``site/`` está dentro, con el mismo SHA-256 (nada falta, nada cambió);
 * las 612 clases ``SE-001``–``SE-612`` (una por ``content/part-NN/SE-NNN.md``), cada una con
-  contenido real (no una página vacía), los 32 casos y los 2.743 conceptos del glosario;
+  contenido real (no una página vacía), los 3 anexos, los 32 casos y los 2.743 conceptos del glosario;
 * los ejecutables de Windows, abiertos con ``--self-check``, informan lo mismo y la misma huella;
 * el APK trae ``AndroidManifest.xml``, ``classes.dex`` y el portal en ``assets/public/``;
 * ``SHA256SUMS-<plataforma>.txt`` coincide con los ficheros y no deja ninguno fuera.
@@ -52,6 +52,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 MIN_CLASS_BYTES = 5_000  # una clase publicada pesa decenas de kB; una vacía, unos cientos
 EXPECTED_CASES = 32
+EXPECTED_ANNEXES = 3
 
 PASS, FAIL, SKIP = "OK", "FALLA", "OMITIDO"
 SUM_MARKERS = {"windows": "-windows-", "android": "-android", "linux": "-linux-", "macos": "-macos-"}
@@ -80,6 +81,7 @@ def expected_counts() -> dict:
     match = re.search(r"\*\*(\d[\d.]*) conceptos\*\*", inventory)
     return {
         "classes": classes,
+        "annexes": EXPECTED_ANNEXES,
         "cases": EXPECTED_CASES,
         "glossary": int(match.group(1).replace(".", "")) if match else 0,
     }
@@ -110,6 +112,10 @@ def check_tree(site: Path, expect: dict, repo_hashes: dict[str, str], exact: boo
     thin = [i for i in ids if (site / "classes" / i).is_file() and (site / "classes" / i).stat().st_size < MIN_CLASS_BYTES]
     if thin:
         problems.append(f"{len(thin)} clases vacías o casi vacías (p. ej. {thin[:3]})")
+    annexes = [p for p in (site / "anexos").glob("*.html") if p.name != "index.html"] \
+        if (site / "anexos").is_dir() else []
+    if len(annexes) != expect["annexes"]:
+        problems.append(f"{len(annexes)} anexos, se esperaban {expect['annexes']}")
     cases = [p for kind in ("exito", "fallo") for p in (site / "casos" / kind).glob("*.html") if p.name != "index.html"] \
         if (site / "casos").is_dir() else []
     if len(cases) != expect["cases"]:
@@ -149,7 +155,8 @@ def self_check(exe: Path, expect_digest: str, workdir: Path) -> list[str]:
     if not report.get("ok"):
         problems.append(f"{exe.name}: --self-check informa ok=false")
     inv = report.get("inventory", {})
-    if inv.get("classes") != 612 or inv.get("case_total") != EXPECTED_CASES:
+    if (inv.get("classes") != 612 or inv.get("annex_total") != EXPECTED_ANNEXES
+            or inv.get("case_total") != EXPECTED_CASES):
         problems.append(f"{exe.name}: inventario interno {inv}")
     if report.get("tree_sha256") != expect_digest:
         problems.append(f"{exe.name}: la huella del portal empaquetado no coincide con site/")
@@ -187,7 +194,7 @@ def verify_zip(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del zip", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         exes = sorted(base.rglob("*.exe"))
         if sys.platform == "win32" and exes:
             problems = self_check(exes[0], ctx["digest"], base)
@@ -268,7 +275,7 @@ def verify_apk(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del APK", FAIL, "assets/public/classes/SE-001.html no existe (APK vacío)")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes_android"], exact=False)
-        report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
 
 
 def host_arch() -> str:
@@ -315,7 +322,7 @@ def verify_tar(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del tar.gz", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         if sys.platform == "linux":
             run_if_native(find_binary(base), "ejecutable abierto con --self-check", path, ctx, report, base)
         else:
@@ -338,7 +345,7 @@ def verify_deb(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "contenido del .deb (dpkg-deb -x)", FAIL, "no hay site/classes/SE-001.html")
             return
         problems += check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         run_if_native(find_binary(base), "ejecutable abierto con --self-check", path, ctx, report, Path(tmp))
 
 
@@ -356,7 +363,7 @@ def verify_mac_zip(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del .app", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
-        report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         report.add(path.name, "ejecutable abierto con --self-check", SKIP,
                    "se abre en el .dmg del mismo runner (zipfile pierde los enlaces del .app)")
 
@@ -376,7 +383,7 @@ def verify_dmg(path: Path, ctx: dict, report: Report) -> None:
                 report.add(path.name, "contenido del .dmg (hdiutil attach)", FAIL, "no hay site/classes/SE-001.html")
                 return
             problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
-            report.add(path.name, "612 clases, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+            report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
             copy = Path(tmp) / "copia"
             shutil.copytree(mount, copy, symlinks=True, ignore=shutil.ignore_patterns("Applications"))
             run_if_native(find_binary(copy), "ejecutable abierto con --self-check", path, ctx, report, Path(tmp))

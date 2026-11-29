@@ -51,8 +51,10 @@ def expected_volume(slug: str, curriculum: dict) -> dict:
     out = {
         "parts": [p["id"] for p in chosen],
         "classes": [lesson["id"] for p in chosen for lesson in p["lessons"]],
-        "cases": [], "roles": 0, "glossary": [],
+        "annexes": [], "cases": [], "roles": 0, "glossary": [],
     }
+    if slug in {"libro-completo", "anexos-profesionales"}:
+        out["annexes"] = sorted(p.stem for p in (ROOT / "anexos").glob("*.md") if p.name != "README.md")
     with_cases = slug in {"libro-completo", "casos-de-estudio"}
     if with_cases:
         for kind in ("exito", "fallo"):
@@ -141,7 +143,7 @@ def verify_volume(entry: dict, directory: Path, curriculum: dict, release: bool,
     for level, title, page in toc:
         if level == 1 or not (1 <= page <= len(doc)):
             continue
-        if title.startswith(("Etapa ", "Casos de estudio", "Guías de rol", "Glosario")) and " · " not in title[:4]:
+        if title.startswith(("Etapa ", "Anexos profesionales", "Casos de estudio", "Guías de rol", "Glosario")) and " · " not in title[:4]:
             continue
         probe = re.sub(r"\s+", " ", title.split(" · ", 1)[-1])[:28]
         text = re.sub(r"\s+", " ", page_text[page - 1])
@@ -151,13 +153,19 @@ def verify_volume(entry: dict, directory: Path, curriculum: dict, release: bool,
                 break
     case_count = len(expect["cases"])
     keys = set(entry_unit_keys(entry))
+    annex_keys = {k for k in keys if k.startswith("annex-") and k != "annexes-index"}
+    expected_annexes = {f"annex-{slug_annex}" for slug_annex in expect["annexes"]}
+    if annex_keys != expected_annexes:
+        missing = sorted(expected_annexes - annex_keys)
+        extra = sorted(annex_keys - expected_annexes)
+        problems.append(f"{slug}: anexos presentes {len(annex_keys)} vs {len(expected_annexes)}; faltan {missing[:3]}, sobran {extra[:3]}")
     for kind, slug_case in expect["cases"]:
         if f"case-{kind}-{slug_case}" not in keys:
             problems.append(f"{slug}: falta el caso {kind}/{slug_case}")
     role_keys = [k for k in keys if k.startswith("role-") and k != "roles-index"]
     if len(role_keys) != expect["roles"]:
         problems.append(f"{slug}: {len(role_keys)} guías de rol, esperadas {expect['roles']}")
-    report.update(cases=len([k for k in keys if k.startswith("case-")]), roles=len(role_keys))
+    report.update(annexes=len(annex_keys), cases=len([k for k in keys if k.startswith("case-")]), roles=len(role_keys))
     if len([k for k in keys if k.startswith("case-")]) != case_count:
         problems.append(f"{slug}: casos presentes {len([k for k in keys if k.startswith('case-')])} vs {case_count}")
     if expect["glossary"]:
@@ -296,7 +304,7 @@ def main() -> int:
         all_problems += problems
         status = "OK " if not problems else "FALLA"
         print(f"[{status}] {report['file']}: {report.get('pages')} págs, {report.get('classes')} clases, {report.get('parts')} partes, "
-              f"{report.get('cases')} casos, {report.get('roles')} roles, {report.get('figures')} figuras, "
+              f"{report.get('annexes')} anexos, {report.get('cases')} casos, {report.get('roles')} roles, {report.get('figures')} figuras, "
               f"{report.get('internal_links')} enlaces internos ({report.get('broken_links')} rotos)")
         for problem in problems:
             print("   -", problem)

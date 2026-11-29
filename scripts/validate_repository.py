@@ -11,6 +11,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import program_state as ps  # noqa: E402
+from validate_encoding import repository_paths  # noqa: E402
 
 REQUIRED = [
     "README.md",
@@ -218,7 +219,7 @@ def validate_id_migration() -> None:
 
 def validate_relative_links() -> None:
     failures: list[str] = []
-    for markdown in ROOT.rglob("*.md"):
+    for markdown in (path for path in repository_paths() if path.suffix.lower() == ".md"):
         text = markdown.read_text(encoding="utf-8")
         for target in LINK_PATTERN.findall(text):
             clean = unquote(target.split("#", 1)[0].strip("<>"))
@@ -365,7 +366,7 @@ def validate_phase2_outputs() -> None:
     pages = sorted(
         page
         for page in (ROOT / "site").rglob("*.html")
-        if page.relative_to(ROOT / "site").parts[0] not in ("casos", "glosario", "legacy")
+        if page.relative_to(ROOT / "site").parts[0] not in ("anexos", "casos", "glosario", "legacy")
         and page.relative_to(ROOT / "site").as_posix() != "404.html"
     )
     activities = sorted((ROOT / "classes").glob("part-*/se-*/activity.yaml"))
@@ -546,7 +547,7 @@ def validate_package_policy() -> None:
     forbidden = ("package-lock.json", "yarn.lock", "bun.lock", "bun.lockb")
     # apps/android/package-lock.json es la excepción: fija el árbol npm del APK (npm ci); ver docs/APPS.md
     allowed = {ROOT / "apps" / "android" / "package-lock.json"}
-    found = [path.name for path in ROOT.rglob("*")
+    found = [path.name for path in repository_paths()
              if path.is_file() and path.name in forbidden and path not in allowed
              and "node_modules" not in path.parts]
     if found:
@@ -564,8 +565,8 @@ def validate_encoding() -> None:
         "\u00c2\u00b7",
     )
     failures = []
-    for path in ROOT.rglob("*"):
-        if not path.is_file() or any(part.startswith(".git") for part in path.parts):
+    for path in repository_paths():
+        if not path.is_file():
             continue
         if path.suffix.lower() not in {".md", ".py", ".json", ".yaml", ".yml", ".html", ".css", ".js", ".txt"}:
             continue

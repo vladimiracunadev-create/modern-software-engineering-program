@@ -33,9 +33,9 @@ def readme_section() -> str:
     )
     return f"""## 🧰 Anexos profesionales: decisiones que atraviesan todo el ciclo
 
-Antes de contrastar la teoría con los casos reales, estos anexos reúnen tres decisiones que reaparecen en
-casi cualquier producto: **qué derechos y obligaciones acompañan a cada activo**, **qué significa una versión**
-y **cuánto cuesta realmente crear, operar y vender software**. Son una superficie propia: no son clases ni
+Antes de contrastar la teoría con los casos reales, estos anexos reúnen decisiones que reaparecen en
+casi cualquier producto: **qué derechos y obligaciones acompañan a cada activo**, **qué significa una versión**,
+**cuánto cuesta realmente crear, operar y vender software** y **qué arquitectura sostiene sus atributos de calidad**. Son una superficie propia: no son clases ni
 partes y no alteran sus conteos. Cada anexo incluye mecanismos, diagramas SVG interpretados, práctica,
 ejercicios, criterios de aceptación, límites y fuentes primarias u oficiales verificadas.
 
@@ -160,9 +160,9 @@ def site_pages(read) -> dict[Path, str]:
     body, headings = markdown_to_html(portal_markdown(read(source), source))
     toc = "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in headings)
     result[ROOT / "site/anexos/index.html"] = page(
-        "Anexos profesionales", "Licencias, versiones, costos, planificación y precio del software.",
+        "Anexos profesionales", "Licencias, versiones, costos, precio y arquitecturas de software.",
         "Superficie transversal · antes de los casos de estudio",
-        "Tres mapas de decisión para llevar teoría técnica a contratos, releases y economía real.",
+        "Mapas de decisión para llevar teoría técnica a contratos, releases, economía y diseño reales.",
         nav_for(None), body, toc, source,
     )
     for index, annex in enumerate(ANNEXES):

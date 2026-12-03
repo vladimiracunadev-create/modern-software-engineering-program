@@ -7,7 +7,7 @@ lo extrae (o lo instala o lo ejecuta) y lo compara con el portal ``site/`` del r
 
 * cada fichero de ``site/`` está dentro, con el mismo SHA-256 (nada falta, nada cambió);
 * las 612 clases ``SE-001``–``SE-612`` (una por ``content/part-NN/SE-NNN.md``), cada una con
-  contenido real (no una página vacía), los 3 anexos, los 32 casos y los 2.743 conceptos del glosario;
+  contenido real (no una página vacía), todos los anexos, los 32 casos y los 2.743 conceptos del glosario;
 * los ejecutables de Windows, abiertos con ``--self-check``, informan lo mismo y la misma huella;
 * el APK trae ``AndroidManifest.xml``, ``classes.dex`` y el portal en ``assets/public/``;
 * ``SHA256SUMS-<plataforma>.txt`` coincide con los ficheros y no deja ninguno fuera.
@@ -49,10 +49,12 @@ def safe_extract_zip(archive: "zipfile.ZipFile", destination: Path) -> None:
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from annexes_data import ANNEXES  # noqa: E402
 SITE = ROOT / "site"
 MIN_CLASS_BYTES = 5_000  # una clase publicada pesa decenas de kB; una vacía, unos cientos
 EXPECTED_CASES = 32
-EXPECTED_ANNEXES = 3
+EXPECTED_ANNEXES = len(ANNEXES)
 
 PASS, FAIL, SKIP = "OK", "FALLA", "OMITIDO"
 SUM_MARKERS = {"windows": "-windows-", "android": "-android", "linux": "-linux-", "macos": "-macos-"}
@@ -194,7 +196,7 @@ def verify_zip(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del zip", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         exes = sorted(base.rglob("*.exe"))
         if sys.platform == "win32" and exes:
             problems = self_check(exes[0], ctx["digest"], base)
@@ -275,7 +277,7 @@ def verify_apk(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del APK", FAIL, "assets/public/classes/SE-001.html no existe (APK vacío)")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes_android"], exact=False)
-        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
 
 
 def host_arch() -> str:
@@ -322,7 +324,7 @@ def verify_tar(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del tar.gz", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         if sys.platform == "linux":
             run_if_native(find_binary(base), "ejecutable abierto con --self-check", path, ctx, report, base)
         else:
@@ -345,7 +347,7 @@ def verify_deb(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "contenido del .deb (dpkg-deb -x)", FAIL, "no hay site/classes/SE-001.html")
             return
         problems += check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
-        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         run_if_native(find_binary(base), "ejecutable abierto con --self-check", path, ctx, report, Path(tmp))
 
 
@@ -363,7 +365,7 @@ def verify_mac_zip(path: Path, ctx: dict, report: Report) -> None:
             report.add(path.name, "portal dentro del .app", FAIL, "no hay site/classes/SE-001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
-        report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+        report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
         report.add(path.name, "ejecutable abierto con --self-check", SKIP,
                    "se abre en el .dmg del mismo runner (zipfile pierde los enlaces del .app)")
 
@@ -383,7 +385,7 @@ def verify_dmg(path: Path, ctx: dict, report: Report) -> None:
                 report.add(path.name, "contenido del .dmg (hdiutil attach)", FAIL, "no hay site/classes/SE-001.html")
                 return
             problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
-            report.add(path.name, "612 clases, 3 anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
+            report.add(path.name, f"612 clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
             copy = Path(tmp) / "copia"
             shutil.copytree(mount, copy, symlinks=True, ignore=shutil.ignore_patterns("Applications"))
             run_if_native(find_binary(copy), "ejecutable abierto con --self-check", path, ctx, report, Path(tmp))

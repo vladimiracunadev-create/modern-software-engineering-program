@@ -59,7 +59,7 @@ class DesktopAppTests(unittest.TestCase):
         self.assertEqual(612, counts["classes"])
         self.assertEqual("SE-001.html", counts["first_class"])
         self.assertEqual("SE-612.html", counts["last_class"])
-        self.assertEqual(3, counts["annex_total"])
+        self.assertEqual(va.EXPECTED_ANNEXES, counts["annex_total"])
         self.assertEqual(32, counts["case_total"])
         self.assertEqual(va.expected_counts()["glossary"], counts["glossary_terms"])
 

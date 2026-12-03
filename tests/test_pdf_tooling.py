@@ -79,7 +79,7 @@ class VolumeStructureTests(unittest.TestCase):
         self.assertEqual(self.curriculum["part_count"], counts["parts"])
         self.assertEqual(self.curriculum["class_count"], counts["classes"])
         self.assertEqual(len(list((ROOT / "roles").glob("*.md"))) - 1, counts["roles"])
-        self.assertEqual(3, counts["annexes"])
+        self.assertEqual(len(list((ROOT / "anexos").glob("*.md"))) - 1, counts["annexes"])
         expected_cases = sum(len(bp.case_listing(kind)) for kind in ("exito", "fallo"))
         self.assertEqual(expected_cases, counts["cases"])
 

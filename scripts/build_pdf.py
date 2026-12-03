@@ -554,7 +554,7 @@ def build_volumes(curriculum: dict, only_parts: set[str] | None) -> dict[str, Vo
                                              "Los casos de plataformas que escalaron y de sistemas que fallaron, con ficha histórica, arquitectura, línea de tiempo y vínculo con las clases.",
                                              units=list(case_units))
     if annex_units:
-        volumes["anexos-profesionales"] = Volume("anexos-profesionales", "Anexos profesionales", "Licencias, versiones y economía del software",
+        volumes["anexos-profesionales"] = Volume("anexos-profesionales", "Anexos profesionales", "Licencias, versiones, economía y arquitecturas del software",
                                                   "Material transversal de consulta con mecanismos, práctica, diagramas y fuentes verificadas.",
                                                   units=list(annex_units))
     if gloss_units:

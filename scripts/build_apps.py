@@ -243,7 +243,7 @@ def build_linux() -> list[Path]:
         "Depends: libc6, zlib1g\nRecommends: python3-tk\n"
         "Homepage: https://github.com/vladimiracunadev-create/modern-software-engineering-program\n"
         "Description: Programa de Ingeniería de Software Moderna, sin conexión\n"
-        " Sirve el portal (612 clases, 3 anexos, 32 casos y glosario) en 127.0.0.1 y abre el navegador.\n", encoding="utf-8")
+        " Sirve el portal (612 clases, anexos profesionales, 32 casos y glosario) en 127.0.0.1 y abre el navegador.\n", encoding="utf-8")
     deb_path = DIST / f"{PREFIX}-{v}-linux-{deb_arch}.deb"
     run(["dpkg-deb", "--root-owner-group", "--build", str(stage), str(deb_path)])
     produced = [tar_path, deb_path]

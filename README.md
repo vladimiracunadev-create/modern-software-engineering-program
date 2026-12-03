@@ -283,15 +283,16 @@ el About, los topics, los gates y la URL canónica están documentados en el
 
 ## 🧰 Anexos profesionales: decisiones que atraviesan todo el ciclo
 
-Antes de contrastar la teoría con los casos reales, estos anexos reúnen tres decisiones que reaparecen en
-casi cualquier producto: **qué derechos y obligaciones acompañan a cada activo**, **qué significa una versión**
-y **cuánto cuesta realmente crear, operar y vender software**. Son una superficie propia: no son clases ni
+Antes de contrastar la teoría con los casos reales, estos anexos reúnen decisiones que reaparecen en
+casi cualquier producto: **qué derechos y obligaciones acompañan a cada activo**, **qué significa una versión**,
+**cuánto cuesta realmente crear, operar y vender software** y **qué arquitectura sostiene sus atributos de calidad**. Son una superficie propia: no son clases ni
 partes y no alteran sus conteos. Cada anexo incluye mecanismos, diagramas SVG interpretados, práctica,
 ejercicios, criterios de aceptación, límites y fuentes primarias u oficiales verificadas.
 
 - [Licencias de software y activos digitales](anexos/licencias-de-software.md) — Distinguir permisos, obligaciones, compatibilidad y evidencia antes de usar, modificar o distribuir un activo.
 - [Versiones, compatibilidad y ciclo de release](anexos/versiones-y-compatibilidad.md) — Convertir un número de versión en un contrato verificable entre código, artefactos, datos, protocolos y operación.
 - [Costo real, planificación y precio del software](anexos/costo-planificacion-y-precio.md) — Estimar el costo total, tratar la incertidumbre y construir un precio sostenible sin vender una fecha ficticia.
+- [Arquitecturas de software: estilos, patrones y decisiones](anexos/arquitecturas-de-software.md) — Reconocer, comparar y combinar estilos, patrones y topologías a partir de escenarios de calidad y de los fallos que introducen.
 
 <!-- /state:annexes -->
 
@@ -1448,7 +1449,7 @@ curriculum.yaml    manifiesto generado de las partes desarrolladas y del alcance
 catalog.json       conteos canónicos del programa
 classes/           clases, índices de parte, actividades y rúbricas
 roles/             índice y 47 guías profesionales
-anexos/            licencias, versiones y economía del software
+anexos/            licencias, versiones, economía y arquitecturas
 casos/             casos de estudio de plataformas exitosas y de fallo
 glosario/          glosario: una entrada por concepto, índices e inventario
 curriculum/        línea base anterior preservada para migración controlada

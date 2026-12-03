@@ -1,4 +1,4 @@
-"""Doce figuras deterministas para los anexos profesionales."""
+"""Figuras deterministas para los anexos profesionales."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, line_chart, stacked_bars
@@ -183,6 +183,85 @@ def cost_sensitivity() -> Fig:
         note_kind="gold", foot="Cálculo determinista sobre datos hipotéticos; no es una tarifa de mercado.")
 
 
+def architecture_levels() -> Fig:
+    fig = Fig(1100, 640, "Cinco niveles de decisión arquitectónica", "Cada nivel condiciona al siguiente: sistema, organización interna, comunicación, datos y entrega.")
+    title(fig, "Cada nivel responde una pregunta distinta", "Las respuestas se combinan; no compiten entre niveles")
+    levels = [("1 · ¿Cuántas piezas se despliegan?", "monolito modular · microservicios · serverless · celdas", "navy"),
+              ("2 · ¿Qué depende de qué dentro?", "capas · hexagonal · slices · microkernel", "teal"),
+              ("3 · ¿Cómo se comunican?", "REST · RPC · eventos · colas · webhooks", "gold"),
+              ("4 · ¿Quién es dueño de la verdad?", "base por servicio · outbox · CQRS · local-first", "coral"),
+              ("5 · ¿Cómo se entrega y comprueba?", "CI/CD · IaC · ADR · fitness functions", "plain")]
+    for i, (question, options, kind) in enumerate(levels):
+        y = 100 + i * 105
+        inset = (4 - i) * 55
+        fig.box(40 + inset, y, 1020 - 2 * inset, 75, f"{question}\n{options}", kind, 15, bold=True)
+        if i < 4:
+            fig.arrow([(550, y + 75), (550, y + 105)])
+    return fig
+
+
+def architecture_decision() -> Fig:
+    fig = Fig(1100, 520, "Ciclo de decisión arquitectónica con retorno desde la operación", "Del driver de negocio al escenario medible, alternativas, experimento, registro y telemetría que puede reabrir la decisión.")
+    title(fig, "Una arquitectura es una hipótesis que se puede refutar", "Sin medida no hay experimento; sin telemetría no hay revisión")
+    steps = [("Driver\nde negocio", "teal"), ("Escenario\nmedible", "teal"), ("Alternativas\ny costos", "gold"),
+             ("Experimento\nque refuta", "coral"), ("ADR y\noperación", "navy")]
+    for i, (text, kind) in enumerate(steps):
+        x = 45 + i * 210
+        fig.box(x, 180, 170, 110, text, kind, 16, bold=True)
+        if i < 4:
+            fig.arrow([(x + 170, 235), (x + 210, 235)])
+    fig.arrow([(970, 290), (970, 410), (340, 410), (340, 290)], "la telemetría desmiente un supuesto", dashed=True, color="#c0432f", label_at=(655, 438))
+    return fig
+
+
+def architecture_composition() -> Fig:
+    fig = Fig(1100, 600, "Composición de patrones en Taller Sur", "El teléfono local-first envía órdenes con clave idempotente al monolito modular, que publica por outbox hacia un facturador externo protegido.")
+    title(fig, "Cada patrón vive donde existe el fallo que resuelve", "Los estilos y patrones se combinan en un mismo producto")
+    fig.box(40, 170, 220, 140, "Teléfono\nlocal-first\nSQLite y cola local", "teal", 16, bold=True)
+    fig.box(370, 130, 300, 220, "Monolito modular\nórdenes · inventario\ncobranza\nestados y aprobación\nhumana", "navy", 16, bold=True)
+    fig.box(840, 170, 220, 140, "Facturador\nexterno\ninestable", "coral", 16, bold=True)
+    fig.arrow([(260, 240), (370, 240)], "reintento", label_at=(315, 225))
+    fig.arrow([(670, 240), (840, 240)], "circuito", label_at=(755, 225))
+    fig.box(40, 400, 220, 80, "Falla: sin señal\ny envíos repetidos", "plain", 14)
+    fig.box(370, 400, 300, 80, "Outbox en la misma\ntransacción del negocio", "gold", 14, bold=True)
+    fig.box(840, 400, 220, 80, "Cola de fallidos\ncon dueño y alerta", "gold", 14, bold=True)
+    fig.arrow([(150, 400), (150, 310)], dashed=True)
+    fig.arrow([(520, 350), (520, 400)])
+    fig.arrow([(670, 440), (840, 440)], "agota intentos", label_at=(755, 425))
+    fig.text(550, 550, "Clave idempotente: nace en el teléfono y se verifica en el servidor", 16, "middle", 700, "#102a43")
+    return fig
+
+
+def architecture_families() -> Fig:
+    fig = Fig(1100, 590, "Seis familias de arquitecturas según la pregunta de diseño", "Despliegue, organización interna, comunicación, datos, resiliencia y cómputo especializado rodean al sistema que se diseña.")
+    title(fig, "Empieza por la pregunta abierta, no por el nombre de moda", "El catálogo se agrupa en seis familias")
+    items = [("A · Despliegue", "monolito · servicios\nceldas · serverless", "navy"), ("B · Organización", "capas · hexagonal\nMVC · plugins", "teal"),
+             ("C · Comunicación", "REST · eventos\nactores · gateway", "gold"), ("D · Datos", "CQRS · saga\nsharding · mesh", "coral"),
+             ("E · Resiliencia", "circuito · mamparo\nstrangler · GitOps", "teal"), ("F · Especializado", "IA · tiempo real\nIoT · HPC", "gold")]
+    for i, (name, examples, kind) in enumerate(items):
+        row, col = divmod(i, 3)
+        x, y = 45 + col * 345, 110 if row == 0 else 420
+        fig.box(x, y, 300, 110, f"{name}\n{examples}", kind, 16, bold=True)
+        fig.arrow([(x + 150, 220 if row == 0 else 420), (550, 290 if row == 0 else 350)])
+    fig.box(420, 290, 260, 60, "Tu sistema", "plain", 18, bold=True)
+    return fig
+
+
+def architecture_tradeoffs() -> Fig:
+    fig = Fig(1100, 620, "Independencia de cambio frente a complejidad operativa", "Posiciones cualitativas: más independencia suele costar más operación y ningún estilo ocupa la esquina de alta independencia con baja complejidad.")
+    title(fig, "La independencia se compra con operación", "Posiciones cualitativas, no mediciones")
+    fig.arrow([(110, 540), (1040, 540)])
+    fig.arrow([(110, 540), (110, 100)])
+    fig.text(575, 585, "Complejidad de operar →", 16, "middle", 700, "#102a43")
+    fig.text(120, 108, "↑ Independencia de cambio", 16, "start", 700, "#102a43")
+    for x, y, name, kind in [(150, 450, "Monolito", "navy"), (300, 350, "Monolito modular", "teal"), (520, 280, "Basada en servicios", "gold"),
+                             (800, 150, "Microservicios", "coral"), (700, 380, "Serverless de funciones", "gold")]:
+        fig.box(x, y, 210, 60, name, kind, 15, bold=True)
+    fig.text(150, 190, "Zona deseada y vacía:", 15, "start", 700, "#5c1f14")
+    fig.text(150, 214, "independencia sin costo", 15, "start", 400, "#5c1f14")
+    return fig
+
+
 FIGURES = {
     "anexo-licencias-activos.svg": licensing_assets,
     "anexo-licencias-disparadores.svg": licensing_triggers,
@@ -196,4 +275,9 @@ FIGURES = {
     "anexo-costos-rango.svg": cost_range,
     "anexo-costos-tarifa.svg": cost_rate,
     "anexo-costos-sensibilidad.svg": cost_sensitivity,
+    "anexo-arq-niveles.svg": architecture_levels,
+    "anexo-arq-decision.svg": architecture_decision,
+    "anexo-arq-composicion.svg": architecture_composition,
+    "anexo-arq-familias.svg": architecture_families,
+    "anexo-arq-tradeoffs.svg": architecture_tradeoffs,
 }

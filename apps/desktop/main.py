@@ -171,7 +171,7 @@ def run_window(url: str, server: socketserver.TCPServer) -> None:
     frame = ttk.Frame(window, padding=18)
     frame.pack(fill="both", expand=True)
     ttk.Label(frame, text=APP_NAME, font=("Segoe UI", 14, "bold"), wraplength=520).pack(anchor="w")
-    ttk.Label(frame, text=f"Versión {read_version()} · 612 clases, 3 anexos, 32 casos y glosario, sin conexión",
+    ttk.Label(frame, text=f"Versión {read_version()} · 612 clases, anexos profesionales, 32 casos y glosario, sin conexión",
               wraplength=520).pack(anchor="w", pady=(4, 12))
     ttk.Label(frame, wraplength=520, text=(
         "El portal se sirve solo en tu equipo (127.0.0.1) y se abre en tu navegador. "

@@ -20,6 +20,12 @@ ANNEXES = [
         "short": "Costo y precio",
         "hook": "Estimar el costo total, tratar la incertidumbre y construir un precio sostenible sin vender una fecha ficticia.",
     },
+    {
+        "slug": "arquitecturas-de-software",
+        "title": "Arquitecturas de software: estilos, patrones y decisiones",
+        "short": "Arquitecturas",
+        "hook": "Reconocer, comparar y combinar estilos, patrones y topologías a partir de escenarios de calidad y de los fallos que introducen.",
+    },
 ]
 
 BY_SLUG = {annex["slug"]: annex for annex in ANNEXES}

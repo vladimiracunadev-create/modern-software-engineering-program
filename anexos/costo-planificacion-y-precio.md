@@ -1,6 +1,6 @@
 # Anexo · Costo real, planificación y precio del software
 
-[← Versiones](versiones-y-compatibilidad.md) · [↑ Anexos](README.md) · [Casos de estudio →](../casos/exito/README.md)
+[← Versiones](versiones-y-compatibilidad.md) · [↑ Anexos](README.md) · [Arquitecturas →](arquitecturas-de-software.md)
 
 > **Propósito.** Construir estimaciones y precios que sobrevivan al contacto con discovery, cambio, operación y riesgo.
 > Las cifras son ejemplos en unidades monetarias ficticias; impuestos, moneda, contratos y obligaciones laborales
@@ -199,4 +199,4 @@ Ninguna fórmula reemplaza discovery, datos históricos ni negociación. ROI y �
 monetarios; seguridad, accesibilidad y derechos no se eliminan porque el caso financiero sea débil. Para contratos,
 impuestos, nómina, reconocimiento de ingresos o inversión consulta especialistas de la jurisdicción.
 
-[← Versiones](versiones-y-compatibilidad.md) · [↑ Anexos](README.md) · [Casos de estudio →](../casos/exito/README.md)
+[← Versiones](versiones-y-compatibilidad.md) · [↑ Anexos](README.md) · [Arquitecturas →](arquitecturas-de-software.md)

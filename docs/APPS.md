@@ -1,6 +1,6 @@
 # Aplicaciones para Windows y Android
 
-El portal del programa (612 clases, 3 anexos profesionales, 32 casos de estudio, glosario de 2.743 conceptos, guías
+El portal del programa (612 clases, anexos profesionales, 32 casos de estudio, glosario de 2.743 conceptos, guías
 de rol y figuras) se empaqueta también como aplicaciones que **funcionan sin conexión**. Son
 una **vista empaquetada** del portal: el repositorio y GitHub Pages siguen siendo la fuente
 viva, y ninguna app se edita a mano. Los binarios no entran en git; se publican como activos

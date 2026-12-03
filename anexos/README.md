@@ -16,6 +16,7 @@ cubre soporte, riesgo y operación. Los anexos conectan esas capas antes de estu
 1. **[Licencias de software y activos digitales](licencias-de-software.md).** Distinguir permisos, obligaciones, compatibilidad y evidencia antes de usar, modificar o distribuir un activo.
 2. **[Versiones, compatibilidad y ciclo de release](versiones-y-compatibilidad.md).** Convertir un número de versión en un contrato verificable entre código, artefactos, datos, protocolos y operación.
 3. **[Costo real, planificación y precio del software](costo-planificacion-y-precio.md).** Estimar el costo total, tratar la incertidumbre y construir un precio sostenible sin vender una fecha ficticia.
+4. **[Arquitecturas de software: estilos, patrones y decisiones](arquitecturas-de-software.md).** Reconocer, comparar y combinar estilos, patrones y topologías a partir de escenarios de calidad y de los fallos que introducen.
 
 ## Cómo estudiarlos
 

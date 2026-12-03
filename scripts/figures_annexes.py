@@ -134,53 +134,66 @@ def versions_lifecycle() -> Fig:
 
 def cost_tco() -> Fig:
     return stacked_bars(
-        "Ejemplo: el costo no termina al entregar la primera versión",
-        "Barras apiladas de un escenario educativo: construir cuesta 180 unidades en el año inicial, pero tres años de descubrimiento, seguridad, operación, soporte, evolución y retiro elevan el costo total a 507; construcción representa 35,5 por ciento.",
-        ["Propuesta inicial", "TCO a 3 años"],
-        [("Construcción", [180, 180], "teal"), ("Discovery y gestión", [0, 54], "gold"),
-         ("Calidad y seguridad", [0, 48], "navy"), ("Operación y soporte", [0, 126], "coral"),
-         ("Evolución y retiro", [0, 99], "grey")],
-        unit="Unidades monetarias ficticias", horizontal=True, label_w=170,
-        note="Escenario didáctico, no benchmark de mercado. La conclusión es estructural: si la propuesta excluye operación, soporte, cambio y retiro, no está calculando el mismo producto.",
-        note_kind="gold", foot="Datos hipotéticos; sustituir por evidencia propia y fecha de precios.")
+        "Costo total de propiedad del caso Red Vet",
+        "Construcción de 151 mil, tres años de operación entre 86 y 93 mil cada uno y retiro de 17 mil, en unidades ficticias.",
+        ["Construcción", "Año 1", "Año 2", "Año 3", "Retiro"],
+        [("Construir", [151, 0, 0, 0, 0], "navy"), ("Operar y evolucionar", [0, 86, 89, 93, 0], "teal"),
+         ("Retirar", [0, 0, 0, 0, 17], "coral")],
+        unit="miles de ¤",
+    )
 
 
 def cost_range() -> Fig:
-    fig = Fig(1100, 620, "La estimación se estrecha cuando aumenta la evidencia", "Embudo que parte de un rango amplio durante discovery y se reduce tras prototipo, arquitectura, descomposición, entrega y datos reales, sin colapsar nunca a una fecha sin incertidumbre.")
-    title(fig, "Planificar es actualizar un rango, no defender el primer número", "Cada reducción necesita evidencia nueva y conserva riesgo residual")
-    stages = [(80, 120, 940, "Idea: 80–320", "grey"), (155, 210, 790, "Discovery: 120–260", "gold"),
-              (230, 300, 640, "Prototipo + riesgos: 145–225", "teal"), (305, 390, 490, "Baseline técnica: 160–205", "teal"),
-              (380, 480, 340, "Forecast actualizado: 172–198", "navy")]
-    for x, y, w, label, kind in stages:
-        fig.box(x, y, w, 62, label, kind, 15, bold=True)
-    fig.text(550, 585, "El rango se estrecha por aprendizaje; no por presión comercial.", 16, "middle", 700, "#5c1f14")
-    return fig
+    return line_chart(
+        "Distribución acumulada del esfuerzo simulado",
+        "El percentil 50 es 267 persona-días, el 80 es 304 y el 95 es 347; la suma de valores más probables es 215.",
+        [("Simulación con riesgos y factor común", [(267, 50, "P50 267", "r"), (304, 80, "P80 304", "r"), (347, 95, "P95 347", "t")], "navy")],
+        x_label="persona-días", y_label="% de simulaciones que no lo superan",
+        x_ticks=[(215, "215"), (250, "250"), (300, "300"), (350, "350")], y_ticks=[0, 25, 50, 75, 100],
+        vlines=[(215, "suma de más probables")],
+    )
 
 
 def cost_rate() -> Fig:
-    return stacked_bars(
-        "Ejemplo: de compensación personal a tarifa sostenible por hora facturable",
-        "Cascada apilada del costo anual de una persona independiente: 36 mil de compensación objetivo, 9 mil de cargas y beneficios, 7 mil de herramientas y administración, 8 mil de reserva de riesgo y 10 mil de margen forman 70 mil; dividido por 1 000 horas facturables da una tarifa base de 70 por hora.",
-        ["Costo y precio anual"],
-        [("Compensación objetivo", [36], "teal"), ("Cargas y beneficios", [9], "gold"),
-         ("Herramientas y administración", [7], "grey"), ("Riesgo y retrabajo", [8], "coral"),
-         ("Margen para reinversión", [10], "navy")],
-        unit="Miles de unidades monetarias ficticias", horizontal=True, label_w=190,
-        note="70 000 / 1 000 horas facturables = 70 por hora antes de impuestos indirectos. Si se dividen 36 000 por 2 080 horas nominales, se ignoran venta, vacaciones, formación, administración, riesgo y margen.",
-        note_kind="coral", foot="Escenario didáctico; impuestos y obligaciones dependen de la jurisdicción.")
+    return grouped_bars(
+        "El costo diario depende de los días entre los que se reparte",
+        "69.500 unidades anuales son 267 por día sobre 260, 323 sobre 215 y 463 sobre 150 facturables; con margen de 20 por ciento la tarifa es 580.",
+        ["Entre 260 laborables", "Entre 215 disponibles", "Entre 150 facturables", "Tarifa con margen"],
+        [("¤ por día", [267, 323, 463, 580], "teal")], unit="¤ por día",
+    )
 
 
 def cost_sensitivity() -> Fig:
+    return grouped_bars(
+        "Margen al cambiar un supuesto con precio fijo",
+        "Margen base 27,3 por ciento; con utilización de 60 baja a 16,2, con esfuerzo P95 a 17,6, con salario mayor a 22,1 y con externos mayores a 24,8.",
+        ["Base", "Utilización 60 %", "Esfuerzo P95", "Salario +10 %", "Externos +50 %"],
+        [("Margen", [27.3, 16.2, 17.6, 22.1, 24.8], "navy")], unit="%", horizontal=True, decimals=1,
+    )
+
+
+def cost_cash() -> Fig:
     return line_chart(
-        "Sensibilidad del precio fijo a horas y contingencia",
-        "Tres líneas muestran el precio de un encargo a 70 unidades por hora para 600, 800 y 1 000 horas, con contingencia de 0, 15, 30 y 45 por ciento: la línea de 800 horas va de 56 mil a 81,2 mil y la de 1 000 de 70 mil a 101,5 mil.",
-        [("600 h", [(0, 42), (15, 48.3), (30, 54.6), (45, 60.9)], "teal"),
-         ("800 h", [(0, 56), (15, 64.4), (30, 72.8), (45, 81.2)], "gold"),
-         ("1 000 h", [(0, 70), (15, 80.5), (30, 91), (45, 101.5)], "coral")],
-        x_label="Contingencia explícita (%)", y_label="Precio (miles de unidades ficticias)",
-        x_ticks=[(0, "0"), (15, "15"), (30, "30"), (45, "45")], y_zero=False,
-        note="La contingencia no debe ocultar alcance indefinido: cubre riesgos identificados. Si el rango de horas domina el precio, conviene discovery pagado, hitos o precio objetivo con revisión, no fingir precisión.",
-        note_kind="gold", foot="Cálculo determinista sobre datos hipotéticos; no es una tarifa de mercado.")
+        "Saldo de caja acumulado del proyecto",
+        "Con anticipo y dos hitos el saldo llega a menos 38 mil en el mes 4 y termina en 57 mil.",
+        [("Caja acumulada", [(1, 37.1), (2, 12.0), (3, -13.2), (4, -38.4), (5, 19.5), (6, -5.6), (7, 56.6)], "navy")],
+        x_label="mes", y_label="miles de ¤", x_ticks=[(i, str(i)) for i in range(1, 8)],
+        y_ticks=[-40, -20, 0, 20, 40, 60], hlines=[(0, "sin caja")], y_zero=False,
+    )
+
+
+def cost_changes() -> Fig:
+    fig = Fig(1100, 520, "Flujo de control de cambios", "Registrar, analizar impacto, decidir y actualizar la línea base solo si se aprueba; rechazar y posponer son salidas válidas.")
+    title(fig, "Un cambio no entra solo", "Análisis y decisión antes de tocar la línea base")
+    steps = [("Solicitud\nregistrada", "teal"), ("Impacto:\nalcance, plazo,\ncosto, riesgo", "gold"), ("Decisión con\nautoridad", "coral"), ("Nueva línea base\ny contrato", "navy")]
+    for i, (text, kind) in enumerate(steps):
+        x = 45 + i * 270
+        fig.box(x, 170, 220, 120, text, kind, 16, bold=True)
+        if i < 3:
+            fig.arrow([(x + 220, 230), (x + 270, 230)], "aprobado" if i == 2 else "", label_at=(x + 245, 150))
+    fig.box(585, 390, 220, 70, "Rechazado\no pospuesto", "plain", 16, bold=True)
+    fig.arrow([(695, 290), (695, 390)], dashed=True)
+    return fig
 
 
 def architecture_levels() -> Fig:
@@ -351,4 +364,6 @@ FIGURES = {
     "anexo-versiones-precedencia.svg": versions_precedence,
     "anexo-versiones-exposicion.svg": versions_exposure,
     "anexo-versiones-caso.svg": versions_case,
+    "anexo-costos-caja.svg": cost_cash,
+    "anexo-costos-cambios.svg": cost_changes,
 }

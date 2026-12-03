@@ -262,6 +262,25 @@ def architecture_tradeoffs() -> Fig:
     return fig
 
 
+def licensing_compatibility() -> Fig:
+    fig = Fig(1100, 600, "Dirección de la compatibilidad entre licencias", "El código permisivo puede fluir hacia licencias más recíprocas; Apache 2.0 llega a GPL 3.0 pero no a GPL 2.0 only, y no hay flechas de regreso.")
+    title(fig, "La compatibilidad tiene dirección", "Flecha: puede incorporarse a una obra distribuida bajo la licencia de destino")
+    fig.box(40, 260, 210, 90, "MIT · BSD · ISC", "teal", 17, bold=True)
+    fig.box(340, 110, 210, 90, "Apache-2.0", "teal", 17, bold=True)
+    fig.box(340, 430, 210, 90, "MPL-2.0\n(sin anexo B)", "gold", 16, bold=True)
+    fig.box(840, 110, 220, 90, "GPL-3.0", "coral", 18, bold=True)
+    fig.box(840, 430, 220, 90, "GPL-2.0-only", "coral", 18, bold=True)
+    fig.arrow([(250, 280), (340, 180)])
+    fig.arrow([(250, 330), (340, 450)])
+    fig.arrow([(550, 155), (840, 155)], "sí", label_at=(695, 140))
+    fig.arrow([(550, 455), (840, 180)])
+    fig.arrow([(550, 490), (840, 490)], "sí", label_at=(695, 515))
+    fig.arrow([(550, 190), (840, 440)], "imposible", dashed=True, color="#c0432f", label_at=(775, 345))
+    fig.arrow([(145, 260), (145, 90), (950, 90), (950, 110)])
+    fig.arrow([(145, 350), (145, 560), (950, 560), (950, 520)])
+    return fig
+
+
 FIGURES = {
     "anexo-licencias-activos.svg": licensing_assets,
     "anexo-licencias-disparadores.svg": licensing_triggers,
@@ -280,4 +299,5 @@ FIGURES = {
     "anexo-arq-composicion.svg": architecture_composition,
     "anexo-arq-familias.svg": architecture_families,
     "anexo-arq-tradeoffs.svg": architecture_tradeoffs,
+    "anexo-licencias-compatibilidad.svg": licensing_compatibility,
 }

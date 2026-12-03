@@ -39,7 +39,7 @@ releases del repositorio, como el de las aplicaciones. La página del release li
 | --- | --- |
 | Libro completo | Las 51 partes y 612 clases (`SE-001`–`SE-612`), las 47 guías de rol, los anexos profesionales, los casos de estudio y el glosario, con enlaces internos entre todo. |
 | Etapas A–H | Una etapa del programa por volumen, para leer o imprimir por tramos (de 48 a 120 clases). |
-| Anexos profesionales | Licencias y activos digitales, versiones y compatibilidad, y costo, planificación y precio del software. |
+| Anexos profesionales | Licencias, versiones, costo y precio, arquitecturas, niveles de servicio y datos personales. |
 | Casos de estudio | Los casos de éxito y de fallo, con sus esquemas y su vínculo con las clases. |
 | Glosario | El vocabulario técnico del programa, con enlaces a las clases que usan cada término. |
 | Guías de rol | Las rutas profesionales y las clases asociadas a cada rol. |

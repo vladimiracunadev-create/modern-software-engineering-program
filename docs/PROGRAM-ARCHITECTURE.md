@@ -150,8 +150,9 @@ aislados.
 ## Superficie de anexos profesionales
 
 `anexos/` es una superficie de consulta transversal situada entre el currículo y los casos de estudio. Sus
-tres unidades no son clases, partes ni roles: explican decisiones profesionales recurrentes sobre licencias,
-versiones y economía del software sin modificar los conteos curriculares. Cada anexo desarrolla un escenario
+unidades no son clases, partes ni roles: explican decisiones profesionales recurrentes sobre licencias,
+versiones, economía, arquitecturas, niveles de servicio y privacidad sin modificar los conteos curriculares.
+`scripts/validate_annexes.py` exige además las fichas por licencia, por estado de madurez y por arquitectura. Cada anexo desarrolla un escenario
 conductor, mecanismos y límites, práctica guiada, ejercicios graduados, criterios de aceptación, fuentes
 verificables y al menos cuatro figuras SVG con interpretación y límites de lectura.
 

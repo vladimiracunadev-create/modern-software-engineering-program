@@ -26,6 +26,18 @@ ANNEXES = [
         "short": "Arquitecturas",
         "hook": "Reconocer, comparar y combinar estilos, patrones y topologías a partir de escenarios de calidad y de los fallos que introducen.",
     },
+    {
+        "slug": "servicio-incidentes-y-continuidad",
+        "title": "Niveles de servicio, incidentes y continuidad",
+        "short": "Servicio",
+        "hook": "Prometer solo lo que se puede medir, responder a incidentes con roles claros y demostrar que el producto se recupera.",
+    },
+    {
+        "slug": "datos-personales-y-privacidad",
+        "title": "Datos personales y privacidad en el ciclo de vida",
+        "short": "Privacidad",
+        "hook": "Recoger lo necesario, proteger cada copia, atender los derechos de las personas y demostrar el borrado.",
+    },
 ]
 
 BY_SLUG = {annex["slug"]: annex for annex in ANNEXES}

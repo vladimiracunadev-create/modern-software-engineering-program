@@ -1,6 +1,6 @@
 # Arquitecturas de software: estilos, patrones y decisiones
 
-[↑ Anexos](README.md) · [← Costo, planificación y precio](costo-planificacion-y-precio.md) · [Casos de estudio →](../casos/exito/README.md)
+[↑ Anexos](README.md) · [← Costo, planificación y precio](costo-planificacion-y-precio.md) · [Servicio e incidentes →](servicio-incidentes-y-continuidad.md)
 
 ## Propósito y límites
 
@@ -1464,4 +1464,4 @@ Verificadas el 2026-12-03.
 - [Roy Fielding, capítulo REST](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm):
   restricciones de REST.
 
-[↑ Anexos](README.md) · [← Costo, planificación y precio](costo-planificacion-y-precio.md) · [Casos de estudio →](../casos/exito/README.md)
+[↑ Anexos](README.md) · [← Costo, planificación y precio](costo-planificacion-y-precio.md) · [Servicio e incidentes →](servicio-incidentes-y-continuidad.md)

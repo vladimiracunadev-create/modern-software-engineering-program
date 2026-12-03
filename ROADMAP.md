@@ -222,8 +222,9 @@ un ID posterior a `SE-612`.
 ## Anexos profesionales
 
 Superficie transversal propia, fuera de las clases, partes y roles, que se consulta **antes** de los casos de
-estudio. Reúne licencias de software y activos digitales, versiones y compatibilidad, y costo real,
-planificación y precio del software. Su registro canónico es
+estudio. Reúne licencias de software y activos digitales; versiones y compatibilidad; costo real,
+planificación y precio; arquitecturas de software; niveles de servicio, incidentes y continuidad; y datos
+personales y privacidad. Su registro canónico es
 [`scripts/annexes_data.py`](scripts/annexes_data.py); el contenido fuente vive en [`anexos/`](anexos/),
 [`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
 [`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,

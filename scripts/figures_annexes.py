@@ -342,6 +342,112 @@ def versions_case() -> Fig:
     return fig
 
 
+def service_chain() -> Fig:
+    fig = Fig(1100, 520, "Del recorrido del usuario a la decisión de publicar", "El indicador mide un recorrido, el objetivo fija el valor, el presupuesto de error decide, y el acuerdo contractual es más holgado.")
+    title(fig, "Medir sirve para decidir", "El acuerdo con el cliente promete menos que el objetivo interno")
+    steps = [("Recorrido\ndel usuario", "teal"), ("SLI\nbuenos / totales", "teal"), ("SLO\nobjetivo y ventana", "gold"),
+             ("Presupuesto\nde error", "coral"), ("Publicar o\nestabilizar", "navy")]
+    for i, (text, kind) in enumerate(steps):
+        x = 45 + i * 210
+        fig.box(x, 180, 170, 110, text, kind, 16, bold=True)
+        if i < 4:
+            fig.arrow([(x + 170, 235), (x + 210, 235)])
+    fig.box(465, 390, 260, 80, "SLA: compromiso\ny consecuencias", "plain", 16, bold=True, dashed=True)
+    fig.arrow([(550, 290), (550, 390)], "más holgado", dashed=True, label_at=(480, 345))
+    return fig
+
+
+def service_budget() -> Fig:
+    return grouped_bars(
+        "Minutos de indisponibilidad permitidos en 30 días",
+        "Con 99 por ciento hay 432 minutos, con 99,5 hay 216, con 99,9 hay 43,2 y con 99,99 solo 4,3.",
+        ["SLO 99 %", "SLO 99,5 %", "SLO 99,9 %", "SLO 99,99 %"],
+        [("Minutos permitidos", [432, 216, 43.2, 4.3], "navy")], unit="minutos", decimals=1,
+    )
+
+
+def service_incident() -> Fig:
+    fig = Fig(1100, 480, "Línea de tiempo de un incidente", "El daño empieza antes de la detección; siguen declaración, mitigación, recuperación y revisión.")
+    title(fig, "El daño empieza antes de que alguien lo sepa", "Mitigar precede a entender la causa")
+    steps = [("Empieza\nel daño", "coral"), ("Detección", "gold"), ("Declaración\ny roles", "gold"), ("Mitigación", "teal"), ("Recuperación\nverificada", "teal"), ("Revisión", "navy")]
+    for i, (text, kind) in enumerate(steps):
+        x = 40 + i * 175
+        fig.box(x, 190, 150, 100, text, kind, 15, bold=True)
+        if i < 5:
+            fig.arrow([(x + 150, 240), (x + 175, 240)])
+    fig.line(115, 340, 640, 340, "#c0432f", width=5)
+    fig.text(378, 375, "usuarios afectados", 16, "middle", 700, "#5c1f14")
+    return fig
+
+
+def service_recovery() -> Fig:
+    fig = Fig(1100, 460, "RPO y RTO alrededor de un desastre", "Entre el último dato recuperable y el desastre se mide la pérdida; entre el desastre y el servicio restaurado, el tiempo fuera.")
+    title(fig, "Qué se pierde y cuánto se tarda", "Son decisiones distintas")
+    fig.arrow([(60, 250), (1050, 250)])
+    for x, text, kind in [(80, "Último dato\nrecuperable", "teal"), (460, "Desastre", "coral"), (840, "Servicio\nrestaurado", "navy")]:
+        fig.box(x, 130, 180, 90, text, kind, 16, bold=True)
+        fig.line(x + 90, 220, x + 90, 250, "#32505f")
+    fig.arrow([(550, 310), (170, 310)], "RPO: datos perdidos", color="#c0432f", label_at=(360, 340))
+    fig.arrow([(550, 310), (930, 310)], "RTO: tiempo fuera", label_at=(740, 340))
+    return fig
+
+
+def privacy_flow() -> Fig:
+    fig = Fig(1100, 590, "Copias que genera un solo dato personal", "Un formulario llega a la aplicación y desde ella a la base, registros, respaldos, analítica y un proveedor externo.")
+    title(fig, "Un formulario, muchas copias", "Cada destino se protege, se conserva con plazo y se borra")
+    fig.box(40, 270, 190, 80, "Persona", "plain", 18, bold=True)
+    fig.box(360, 270, 210, 80, "Aplicación", "navy", 18, bold=True)
+    fig.arrow([(230, 310), (360, 310)], "formulario", label_at=(295, 295))
+    for i, (name, kind) in enumerate([("Base de datos", "teal"), ("Registros (logs)", "coral"), ("Analítica", "gold"), ("Proveedor externo", "coral")]):
+        y = 90 + i * 125
+        fig.box(760, y, 250, 70, name, kind, 16, bold=True)
+        fig.arrow([(570, 310), (760, y + 35)])
+    fig.box(360, 470, 210, 70, "Respaldos", "gold", 16, bold=True)
+    fig.arrow([(760, 120), (660, 120), (660, 505), (570, 505)], dashed=True)
+    return fig
+
+
+def privacy_identification() -> Fig:
+    fig = Fig(1100, 500, "Seudonimización frente a agregación", "El dato seudonimizado puede volver a la persona usando una clave separada; el agregado pierde el vínculo directo.")
+    title(fig, "Seudonimizar no es anonimizar", "La diferencia es el camino de vuelta")
+    fig.box(60, 130, 230, 80, "Datos con identidad", "coral", 16, bold=True)
+    fig.box(450, 130, 230, 80, "Datos seudonimizados", "gold", 16, bold=True)
+    fig.box(450, 320, 230, 80, "Clave o tabla\nseparada", "plain", 16, bold=True, dashed=True)
+    fig.box(830, 130, 230, 80, "Agregado por grupos\nsuficientes", "teal", 16, bold=True)
+    fig.arrow([(290, 170), (450, 170)])
+    fig.arrow([(680, 170), (830, 170)])
+    fig.arrow([(450, 360), (175, 360), (175, 210)], "permite volver", dashed=True, color="#c0432f", label_at=(300, 390))
+    fig.arrow([(565, 320), (565, 210)], dashed=True)
+    fig.text(945, 260, "sin camino directo", 15, "middle", 700, "#102a43")
+    return fig
+
+
+def privacy_retention() -> Fig:
+    fig = Fig(1100, 420, "Vida de un registro hasta que expiran sus copias", "Recogida, uso activo, archivo restringido, borrado en la base y expiración posterior de los respaldos.")
+    title(fig, "Borrar tiene más de un momento", "El plazo de los respaldos también se declara")
+    steps = [("Recogida", "teal"), ("Uso activo", "teal"), ("Archivo\nrestringido", "gold"), ("Borrado\nen sistemas", "coral"), ("Expiran los\nrespaldos", "navy")]
+    for i, (text, kind) in enumerate(steps):
+        x = 45 + i * 210
+        fig.box(x, 180, 170, 100, text, kind, 16, bold=True)
+        if i < 4:
+            fig.arrow([(x + 170, 230), (x + 210, 230)])
+    fig.text(870, 340, "si se restaura, se reaplican los borrados", 15, "middle", 700, "#5c1f14")
+    return fig
+
+
+def privacy_minimization() -> Fig:
+    fig = Fig(1100, 500, "Datos que un recordatorio necesita y datos sobrantes", "Teléfono, hora y sede bastan; diagnóstico, identificador nacional e historial solo suman exposición.")
+    title(fig, "Cada campo de más es riesgo sin utilidad", "Caso Clínica Puente")
+    fig.text(280, 130, "Necesario", 20, "middle", 700, "#0b4f55")
+    fig.text(820, 130, "Sobrante en el primer diseño", 20, "middle", 700, "#5c1f14")
+    for i, value in enumerate(["Teléfono", "Fecha y hora", "Sede"]):
+        fig.box(130, 165 + i * 90, 300, 65, value, "teal", 17, bold=True)
+    for i, value in enumerate(["Diagnóstico", "Identificador nacional", "Historial completo"]):
+        fig.box(670, 165 + i * 90, 300, 65, value, "coral", 17, bold=True, dashed=True)
+    fig.line(550, 150, 550, 440, "#8a9aa3", dashed=True)
+    return fig
+
+
 FIGURES = {
     "anexo-licencias-activos.svg": licensing_assets,
     "anexo-licencias-disparadores.svg": licensing_triggers,
@@ -366,4 +472,12 @@ FIGURES = {
     "anexo-versiones-caso.svg": versions_case,
     "anexo-costos-caja.svg": cost_cash,
     "anexo-costos-cambios.svg": cost_changes,
+    "anexo-servicio-cadena.svg": service_chain,
+    "anexo-servicio-presupuesto.svg": service_budget,
+    "anexo-servicio-incidente.svg": service_incident,
+    "anexo-servicio-rpo-rto.svg": service_recovery,
+    "anexo-privacidad-flujo.svg": privacy_flow,
+    "anexo-privacidad-identificacion.svg": privacy_identification,
+    "anexo-privacidad-retencion.svg": privacy_retention,
+    "anexo-privacidad-minimizacion.svg": privacy_minimization,
 }

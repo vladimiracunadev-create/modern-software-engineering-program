@@ -21,6 +21,13 @@ REQUIRED = (
     "## Límites",
 )
 
+# Cobertura desarrollada que no puede perderse: fichas por licencia, estado y arquitectura.
+DEPTH = {
+    "licencias-de-software": (("\n### ", 45), ("- **Error frecuente.**", 38), ("- **Evidencia", 35)),
+    "versiones-y-compatibilidad": (("\n### Estado: ", 20), ("- **Criterio de entrada.**", 20), ("- **Criterio de salida.**", 20)),
+    "arquitecturas-de-software": (("\n#### ", 100), ("**Evidencia.**", 100)),
+}
+
 
 def main() -> int:
     failures: list[str] = []
@@ -58,9 +65,14 @@ def main() -> int:
             failures.append(f"{path.name}: fewer than six linked sources")
         if any(token in text for token in ("TODO", "Pendiente de desarrollar", "Lorem ipsum")):
             failures.append(f"{path.name}: placeholder found")
+        for label, least in DEPTH.get(annex["slug"], ()):
+            if text.count(label) < least:
+                failures.append(f"{path.name}: expected at least {least} of {label!r}")
         portal = ROOT / "site/anexos" / f"{annex['slug']}.html"
         if not portal.is_file() or annex["title"] not in portal.read_text(encoding="utf-8"):
             failures.append(f"missing or stale portal page for {annex['slug']}")
+        elif re.search(r"\]\((?:[\w-]+\.html|#)", portal.read_text(encoding="utf-8")):
+            failures.append(f"{portal.name}: enlace Markdown sin convertir")
     if failures:
         print("\n".join(failures), file=sys.stderr)
         return 1

@@ -17,6 +17,8 @@ cubre soporte, riesgo y operación. Los anexos conectan esas capas antes de estu
 2. **[Versiones, compatibilidad y ciclo de release](versiones-y-compatibilidad.md).** Convertir un número de versión en un contrato verificable entre código, artefactos, datos, protocolos y operación.
 3. **[Costo real, planificación y precio del software](costo-planificacion-y-precio.md).** Estimar el costo total, tratar la incertidumbre y construir un precio sostenible sin vender una fecha ficticia.
 4. **[Arquitecturas de software: estilos, patrones y decisiones](arquitecturas-de-software.md).** Reconocer, comparar y combinar estilos, patrones y topologías a partir de escenarios de calidad y de los fallos que introducen.
+5. **[Niveles de servicio, incidentes y continuidad](servicio-incidentes-y-continuidad.md).** Prometer solo lo que se puede medir, responder a incidentes con roles claros y demostrar que el producto se recupera.
+6. **[Datos personales y privacidad en el ciclo de vida](datos-personales-y-privacidad.md).** Recoger lo necesario, proteger cada copia, atender los derechos de las personas y demostrar el borrado.
 
 ## Cómo estudiarlos
 

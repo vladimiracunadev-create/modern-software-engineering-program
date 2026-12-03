@@ -35,7 +35,8 @@ def readme_section() -> str:
 
 Antes de contrastar la teoría con los casos reales, estos anexos reúnen decisiones que reaparecen en
 casi cualquier producto: **qué derechos y obligaciones acompañan a cada activo**, **qué significa una versión**,
-**cuánto cuesta realmente crear, operar y vender software** y **qué arquitectura sostiene sus atributos de calidad**. Son una superficie propia: no son clases ni
+**cuánto cuesta realmente crear, operar y vender software** **qué arquitectura sostiene sus atributos de calidad**,
+**qué nivel de servicio se puede prometer** y **cómo se tratan los datos de las personas**. Son una superficie propia: no son clases ni
 partes y no alteran sus conteos. Cada anexo incluye mecanismos, diagramas SVG interpretados, práctica,
 ejercicios, criterios de aceptación, límites y fuentes primarias u oficiales verificadas.
 
@@ -126,6 +127,14 @@ def portal_markdown(markdown: str, source: str) -> str:
     return LINK.sub(replace, cross_references.resolve(markdown, source_dir))
 
 
+LOCAL_LINK = re.compile(r"\[([^\]\[<]+)\]\(((?:[\w-]+\.html|#)[^)\s<\"]*)\)")
+
+
+def link_local(body: str) -> str:
+    """El conversor común no enlaza páginas hermanas ni anclas; se completan aquí."""
+    return LOCAL_LINK.sub(r'<a href=""></a>', body)
+
+
 def page(title: str, description: str, eyebrow: str, hero: str, nav: str, body: str, toc: str, source: str) -> str:
     return (
         '<!doctype html><html lang="es"><head><meta charset="utf-8">'
@@ -160,10 +169,10 @@ def site_pages(read) -> dict[Path, str]:
     body, headings = markdown_to_html(portal_markdown(read(source), source))
     toc = "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in headings)
     result[ROOT / "site/anexos/index.html"] = page(
-        "Anexos profesionales", "Licencias, versiones, costos, precio y arquitecturas de software.",
+        "Anexos profesionales", "Licencias, versiones, costos, arquitecturas, servicio y privacidad.",
         "Superficie transversal · antes de los casos de estudio",
         "Mapas de decisión para llevar teoría técnica a contratos, releases, economía y diseño reales.",
-        nav_for(None), body, toc, source,
+        nav_for(None), link_local(body), toc, source,
     )
     for index, annex in enumerate(ANNEXES):
         source = annex_path(annex)
@@ -171,7 +180,7 @@ def site_pages(read) -> dict[Path, str]:
         toc = "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in headings)
         result[ROOT / f"site/anexos/{annex['slug']}.html"] = page(
             annex["title"], annex["hook"], "Anexo profesional · consulta y práctica",
-            annex["hook"], nav_for(index), body, toc, source,
+            annex["hook"], nav_for(index), link_local(body), toc, source,
         )
     return result
 

@@ -281,6 +281,54 @@ def licensing_compatibility() -> Fig:
     return fig
 
 
+def versions_precedence() -> Fig:
+    fig = Fig(1100, 600, "Precedencia de prereleases en SemVer", "De alpha a la versión final en orden creciente; la metadata de construcción no altera la precedencia.")
+    title(fig, "Orden de precedencia en SemVer", "El texto tras + no participa en la comparación")
+    steps = ["1.0.0-alpha", "1.0.0-alpha.1", "1.0.0-beta.1", "1.0.0-rc.1", "1.0.0"]
+    for i, value in enumerate(steps):
+        x, y = 40 + i * 170, 470 - i * 80
+        fig.box(x, y, 160, 60, value, "navy" if i == 4 else "teal", 15, bold=True)
+        if i < 4:
+            fig.arrow([(x + 80, y), (x + 80, y - 50), (x + 170, y - 50)])
+    fig.box(915, 150, 165, 60, "1.0.0+build.45", "plain", 15, bold=True, dashed=True)
+    fig.text(897, 188, "=", 22, "middle", 700, "#102a43")
+    fig.text(890, 240, "misma precedencia", 14, "start", 700, "#5c1f14")
+    return fig
+
+
+def versions_exposure() -> Fig:
+    fig = Fig(1100, 560, "Release, despliegue y exposición como líneas separadas", "El mismo artefacto se libera, luego se instala apagado y después se expone de forma gradual y puede volver a cero.")
+    title(fig, "Liberar, desplegar y exponer son decisiones distintas", "El tiempo avanza hacia la derecha")
+    for y, name in [(140, "Release"), (270, "Despliegue"), (400, "Exposición")]:
+        fig.text(40, y + 35, name, 17, "start", 700, "#102a43")
+        fig.line(190, y + 30, 1060, y + 30, "#8a9aa3", dashed=True)
+    fig.box(220, 140, 220, 60, "Artefacto aprobado", "navy", 15, bold=True)
+    fig.box(400, 270, 260, 60, "Instalado, bandera apagada", "gold", 15, bold=True)
+    for x, label in [(600, "5 %"), (710, "25 %"), (820, "100 %")]:
+        fig.box(x, 400, 95, 60, label, "teal", 16, bold=True)
+    fig.box(950, 400, 110, 60, "0 % si falla", "coral", 14, bold=True)
+    fig.arrow([(330, 200), (460, 270)])
+    fig.arrow([(620, 330), (645, 400)])
+    fig.arrow([(915, 430), (950, 430)], dashed=True, color="#c0432f")
+    fig.text(550, 520, "Apagar la exposición no exige revertir el binario", 16, "middle", 700, "#5c1f14")
+    return fig
+
+
+def versions_case() -> Fig:
+    fig = Fig(1100, 520, "Decisiones a lo largo del caso de prueba de entrega", "El canary falla, se apaga la bandera, se publica una versión correctiva hacia delante y el esquema antiguo se retira al final.")
+    title(fig, "Revertir no siempre es desandar", "Caso didáctico de RutaViva")
+    steps = [("Canary 3.2.0\nfalla en memoria", "coral"), ("Bandera\napagada", "gold"), ("3.2.1\nhacia delante", "teal"),
+             ("GA gradual\ny LTS", "navy"), ("Contraer\nesquema", "plain")]
+    for i, (text, kind) in enumerate(steps):
+        x = 45 + i * 210
+        fig.box(x, 180, 170, 110, text, kind, 16, bold=True)
+        if i < 4:
+            fig.arrow([(x + 170, 235), (x + 210, 235)])
+    fig.box(255, 380, 590, 70, "La API no se revierte: solo añadió campos opcionales", "plain", 16, bold=True)
+    fig.arrow([(340, 290), (340, 380)], dashed=True)
+    return fig
+
+
 FIGURES = {
     "anexo-licencias-activos.svg": licensing_assets,
     "anexo-licencias-disparadores.svg": licensing_triggers,
@@ -300,4 +348,7 @@ FIGURES = {
     "anexo-arq-familias.svg": architecture_families,
     "anexo-arq-tradeoffs.svg": architecture_tradeoffs,
     "anexo-licencias-compatibilidad.svg": licensing_compatibility,
+    "anexo-versiones-precedencia.svg": versions_precedence,
+    "anexo-versiones-exposicion.svg": versions_exposure,
+    "anexo-versiones-caso.svg": versions_case,
 }

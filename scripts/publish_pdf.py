@@ -27,7 +27,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_pdf as bp  # noqa: E402
 
 START, END = "<!-- pdf-volumes:start -->", "<!-- pdf-volumes:end -->"
-ORDER = ["libro-completo"] + [f"etapa-{c}" for c in "abcdefgh"] + ["casos-de-estudio", "glosario", "guias-de-rol"]
+ORDER = ["libro-completo"] + [f"etapa-{c}" for c in "abcdefgh"] + ["anexos-profesionales", "casos-de-estudio", "glosario", "guias-de-rol"]
 
 
 def slug_of(entry: dict) -> str:
@@ -44,6 +44,10 @@ def sort_key(entry: dict) -> int:
 
 def human(size: int) -> str:
     return f"{size / 1e6:.1f} MB" if size < 1e9 else f"{size / 1e9:.2f} GB"
+
+
+def thousands(number: int) -> str:
+    return f"{number:,}".replace(",", ".")
 
 
 def release_tag(manifest: dict) -> str:
@@ -74,12 +78,14 @@ def table(manifest: dict) -> str:
             parts.append(f"{c['parts']} partes · {c['classes']} clases")
         if c["roles"]:
             parts.append(f"{c['roles']} guías de rol")
+        if c.get("annexes"):
+            parts.append(f"{c['annexes']} anexos")
         if c["cases"]:
             parts.append(f"{c['cases']} casos")
         if c["glossary_pages"]:
             parts.append("glosario")
-        rows.append(f"| **{entry['title']}** | {' · '.join(parts)} | {entry['pages']:,} | {human(entry['bytes'])} | "
-                    f"`{entry['sha256'][:16]}…` | [PDF]({download_url(tag, entry['file'])}) |".replace(",", "."))
+        rows.append(f"| **{entry['title']}** | {' · '.join(parts)} | {thousands(entry['pages'])} | {human(entry['bytes'])} | "
+                    f"`{entry['sha256'][:16]}…` | [PDF]({download_url(tag, entry['file'])}) |")
     return "\n".join(rows)
 
 
@@ -106,16 +112,16 @@ def update_readme(manifest: dict) -> None:
 
     def link(slug: str, label: str) -> str:
         e = by_slug[slug]
-        return f"[{label}]({download_url(tag, e['file'])}) ({e['pages']:,} págs · {human(e['bytes'])})".replace(",", ".")
+        return f"[{label}]({download_url(tag, e['file'])}) ({thousands(e['pages'])} págs · {human(e['bytes'])})"
 
     stages = [s for s in by_slug if s.startswith("etapa-")]
     lines = [
         f"Edición del {manifest['date'][:10]} (commit `{manifest['commit'][:8]}`, release "
         f"[`{tag}`](https://github.com/{bp.REPO}/releases/tag/{tag})); sumas SHA-256 en [`pdf/SHA256SUMS`](pdf/SHA256SUMS):",
         "",
-        f"- 📘 {link('libro-completo', '**Libro completo**')}: clases, guías de rol, casos de estudio y glosario.",
+        f"- 📘 {link('libro-completo', '**Libro completo**')}: clases, guías de rol, anexos, casos de estudio y glosario.",
         "- 📗 Por etapa: " + " · ".join(link(s, s.split("-")[1].upper()) for s in stages) + ".",
-        f"- 🏛️ {link('casos-de-estudio', 'Casos de estudio')} · 📖 {link('glosario', 'Glosario')} · 🧭 {link('guias-de-rol', 'Guías de rol')}.",
+        f"- 🏛️ {link('anexos-profesionales', 'Anexos profesionales')} · {link('casos-de-estudio', 'Casos de estudio')} · 📖 {link('glosario', 'Glosario')} · 🧭 {link('guias-de-rol', 'Guías de rol')}.",
     ]
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")

@@ -1,116 +1,109 @@
 {
-  "version": "0.1.0",
-  "tag": "v0.1.0",
-  "date": "2026-11-24",
-  "commit": "87b9c8c5",
-  "extended_commit": "6a8edba1",
-  "extended_on": "2026-11-24",
-  "note": "Publicado el 2026-11-24 con los activos de Windows, el APK universal y sus sumas; ampliado el mismo dia con Linux (x86_64 y aarch64) y macOS (arm64 y x86_64). Despues se anadieron los APK por ABI (identicos entre si) y SHA256SUMS-android-abi.txt.",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "date": "2026-12-04",
+  "commit": "f6aa7b5b",
+  "note": "Construido y verificado en CI (apps.yml). Incluye los seis anexos profesionales. Los cuatro APK son identicos entre si.",
   "assets": [
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-android-arm64-v8a.apk",
-      "bytes": 33770080,
-      "sha256": "3f277a8f750a1114ca978f86294960169a1307e73854120b34add222bbf8a451"
+      "name": "Ingenieria-Software-Moderna-0.2.0-android-arm64-v8a.apk",
+      "bytes": 33943361,
+      "sha256": "4ea79bcade15c3a4bc7f7ad19b2f47488ef197af28628a3cccbff3de73550363"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-android-armeabi-v7a.apk",
-      "bytes": 33770080,
-      "sha256": "3f277a8f750a1114ca978f86294960169a1307e73854120b34add222bbf8a451"
+      "name": "Ingenieria-Software-Moderna-0.2.0-android-armeabi-v7a.apk",
+      "bytes": 33943361,
+      "sha256": "4ea79bcade15c3a4bc7f7ad19b2f47488ef197af28628a3cccbff3de73550363"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-android-x86_64.apk",
-      "bytes": 33770080,
-      "sha256": "3f277a8f750a1114ca978f86294960169a1307e73854120b34add222bbf8a451"
+      "name": "Ingenieria-Software-Moderna-0.2.0-android-x86_64.apk",
+      "bytes": 33943361,
+      "sha256": "4ea79bcade15c3a4bc7f7ad19b2f47488ef197af28628a3cccbff3de73550363"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-android.apk",
-      "bytes": 33770080,
-      "sha256": "e7b83077cbe1bc2f21ec9bca3659c865d562b14a0ecc6815f90f2fbcb38298be"
+      "name": "Ingenieria-Software-Moderna-0.2.0-android.apk",
+      "bytes": 33943361,
+      "sha256": "4ea79bcade15c3a4bc7f7ad19b2f47488ef197af28628a3cccbff3de73550363"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-linux-aarch64.tar.gz",
-      "bytes": 40483505,
-      "sha256": "364d4baff501b74bf8e44ce0ba3cfcda4feb149c52f7f10b8ec98e022b12d4da"
+      "name": "Ingenieria-Software-Moderna-0.2.0-linux-aarch64.tar.gz",
+      "bytes": 40613416,
+      "sha256": "fdb46af6c0b7203da6329a97f9a4b27090a44792ff3827d46069f38ecf289a96"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-linux-amd64.deb",
-      "bytes": 27598974,
-      "sha256": "c1ccbf5ec1021d217dbb5de23261c6ca411d9619c0b3eecd11541ec5798fbf22"
+      "name": "Ingenieria-Software-Moderna-0.2.0-linux-amd64.deb",
+      "bytes": 27682994,
+      "sha256": "6731d82975cd95709dd502031195d123ec65a60f1404811c8a8ace4bbdac2a4e"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-linux-arm64.deb",
-      "bytes": 26730860,
-      "sha256": "fa46ad9941f744b4889a90ff64011556bcacec9e35108f7cfdf8dfb5fe2247bf"
+      "name": "Ingenieria-Software-Moderna-0.2.0-linux-arm64.deb",
+      "bytes": 26833866,
+      "sha256": "06503d6a09e55833c47b4bf0e52d39b7acdda02ddf7713ebba9e3f387ac6d299"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-linux-x86_64.tar.gz",
-      "bytes": 41327670,
-      "sha256": "a22d5b32c2ae818eb9a73fbf08dfd294d6e930eaf9fea787cb752553d47df5c0"
+      "name": "Ingenieria-Software-Moderna-0.2.0-linux-x86_64.tar.gz",
+      "bytes": 41460470,
+      "sha256": "7eaecfc4e5f58b856ab5d8ff860e2ee62588d03150077446da7807a2a50ca9b2"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-macos-arm64.dmg",
-      "bytes": 98447106,
-      "sha256": "d2ba8389731c74dfce1d9f2c95d6eb6103896dac8654f13d17859c3281d55952"
+      "name": "Ingenieria-Software-Moderna-0.2.0-macos-arm64.dmg",
+      "bytes": 74679194,
+      "sha256": "f7a4723a9c727d021bb3ec7d3cfc4cc5e7a6800ec66edf08bf45368a15f51c3f"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-macos-arm64.zip",
-      "bytes": 37704622,
-      "sha256": "32a10fbeb5ba46afb41cc4a755f16c9e78eb07669f9fcf5e3ec2e454776bc4f9"
+      "name": "Ingenieria-Software-Moderna-0.2.0-macos-arm64.zip",
+      "bytes": 37860738,
+      "sha256": "894a8319941c8f869741a3ff40ac3397cdd9cd72ff35ea0489e40c27261b0f7b"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-macos-x86_64.dmg",
-      "bytes": 76986168,
-      "sha256": "af951e29c6ac2b29f86fb582dc7a96e37d3f2ac2913a0ecb4a5b46202aee9321"
+      "name": "Ingenieria-Software-Moderna-0.2.0-macos-x86_64.dmg",
+      "bytes": 76439941,
+      "sha256": "96ef64e93d77ffb1dac85c7c7722458f208986521f8604a455aadc797bdf9558"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-macos-x86_64.zip",
-      "bytes": 38436556,
-      "sha256": "f5925db00134a6bacee5f6058fb253da32db16d0bfd9d0256e85cfb6bee6c35f"
+      "name": "Ingenieria-Software-Moderna-0.2.0-macos-x86_64.zip",
+      "bytes": 38594357,
+      "sha256": "edb96992a50e1825a38460204900f366b179a0f194ed14d1e5ed6547b263c5be"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-portable-windows-x64.zip",
-      "bytes": 38309895,
-      "sha256": "dd36fd2f7abbc42f3f8249793d9a63faa6341ff7f1fbf829e232f1625dd932c4"
+      "name": "Ingenieria-Software-Moderna-0.2.0-portable-windows-x64.zip",
+      "bytes": 38463679,
+      "sha256": "701f4e42de5be14038a561af9159c454d03c3698a7e32e9cbb60ed5282d7b50b"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-setup-windows-x64.exe",
-      "bytes": 19042419,
-      "sha256": "434bc8ba7a5a88e378c8b967ac121987724aaaf9e74975266eb7c475e0630c9c"
+      "name": "Ingenieria-Software-Moderna-0.2.0-setup-windows-x64.exe",
+      "bytes": 19128085,
+      "sha256": "2db71e64f266e7b8d89f1e7078efdaddf21d3f3db03212794741e6379d73f081"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-windows-x64.exe",
-      "bytes": 36603484,
-      "sha256": "e8fc68ffde00873b0b2feccc046e98ab693cd4dab06749e122f8c97b8708fd14"
+      "name": "Ingenieria-Software-Moderna-0.2.0-windows-x64.exe",
+      "bytes": 36748396,
+      "sha256": "015caf164c4e01c7dfc451522a95a10e74b6a7ee885c76885749b7adb1027cff"
     },
     {
-      "name": "Ingenieria-Software-Moderna-0.1.0-windows-x64.msi",
-      "bytes": 23310067,
-      "sha256": "6f4af3766c8b5557d559390f6d6fc51aa63450d37673ac1498f31a5273a037a4"
-    },
-    {
-      "name": "SHA256SUMS-android-abi.txt",
-      "bytes": 365,
-      "sha256": "d56d700598c3b7481582895e797cc4cb26e4590dde62d334ab25431306f2265d"
+      "name": "Ingenieria-Software-Moderna-0.2.0-windows-x64.msi",
+      "bytes": 23408486,
+      "sha256": "6bfdc4d5d2d02d13a6def4f36aa9b2eb3d1f03a8d34bef23651ee0dd6ffa16ee"
     },
     {
       "name": "SHA256SUMS-android.txt",
-      "bytes": 112,
-      "sha256": "f5d70444d76bafb314ca876f14ba26249f84075ad7e9448f3f39771037be62b7"
+      "bytes": 477,
+      "sha256": "37e903b17dff7bb0b3309dd1e50f2c31da61eb408eab6b265b7e59be17fd495d"
     },
     {
       "name": "SHA256SUMS-linux.txt",
       "bytes": 473,
-      "sha256": "70962ce5a7df492caa86e8434dfd7810fe7e25fdaecf66373afc2cd19f13d49b"
+      "sha256": "bba24fdb0290b1e6703cbd2c32630b24998e4cacadf4da258d64e6875903f57d"
     },
     {
       "name": "SHA256SUMS-macos.txt",
       "bytes": 466,
-      "sha256": "375e647d7b1d3979b0045bddd2cbda4ebc0ac88bec376124a26b881c7fce518f"
+      "sha256": "b6ed2aae81be2686defd7cebd6c75578b2950960edaaaeabc05574a52c8b54f4"
     },
     {
       "name": "SHA256SUMS-windows.txt",
       "bytes": 479,
-      "sha256": "5a21d0a976dda14d636454bff905286d1e17a6f51cd08acb1c6fd4bd0388a7de"
+      "sha256": "e0c97d5f67e5a83468a11056cd5fa4440b90160449f8b09881243b4e9b70b5c0"
     }
   ]
 }

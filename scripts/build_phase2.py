@@ -610,7 +610,7 @@ def pdf_state() -> str:
     manifest = json.loads(path.read_text(encoding="utf-8"))
     book = next(v for v in manifest["volumes"] if v["file"].endswith("libro-completo.pdf"))
     pages = f"{book['pages']:,}".replace(",", ".")
-    return (f"{len(manifest['volumes'])} volúmenes (libro completo de {pages} páginas, ocho etapas, casos, glosario y guías de rol) "
+    return (f"{len(manifest['volumes'])} volúmenes (libro completo de {pages} páginas, ocho etapas, anexos, casos, glosario y guías de rol) "
             f"publicados como activos del release `{manifest['tag']}`, con sumas en `pdf/SHA256SUMS`; ver `docs/PDF.md`")
 
 
@@ -622,7 +622,7 @@ def apps_state() -> str:
     manifest = json.loads(path.read_text(encoding="utf-8"))
     kinds = [a["name"] for a in manifest["assets"] if not a["name"].startswith("SHA256SUMS")]
     return (f"{len(kinds)} activos (Windows: instalador, MSI, portable y ejecutable; Android: APK; Linux: tar.gz y deb x86_64 y aarch64; macOS: dmg y zip arm64 y x86_64) en el release "
-            f"`{manifest['tag']}`, verificados abriéndolos y contando 612 clases, 32 casos y el glosario; "
+            f"`{manifest['tag']}`, verificados abriéndolos y contando 612 clases, 6 anexos, 32 casos y el glosario; "
             "sin firma de código ni clave de publicación; ver `docs/APPS.md`")
 
 

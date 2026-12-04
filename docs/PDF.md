@@ -10,22 +10,23 @@ GitHub Release con su suma SHA-256.
 ## Volúmenes
 
 <!-- pdf-volumes:start -->
-Edición generada el **2026-11-24** desde el commit `e6575e51` (release [`pdf-2026-11-24-e6575e51`](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/tag/pdf-2026-11-24-e6575e51)).
+Edición generada el **2026-12-03** desde el commit `94666630` (release [`pdf-2026-12-03-94666630`](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/tag/pdf-2026-12-03-94666630)).
 
 | Volumen | Contenido | Páginas | Tamaño | SHA-256 | Descarga |
 | --- | --- | ---: | ---: | --- | --- |
-| **Libro completo** | 51 partes · 612 clases · 47 guías de rol · 32 casos · glosario | 13.029 | 185.0 MB | `53468b686ae570ab…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_libro-completo.pdf) |
-| **Etapa A · Fundamentos de la profesión** | 5 partes · 60 clases | 631 | 17.5 MB | `50af9e748755d347…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-a-fundamentos.pdf) |
-| **Etapa B · Programación y construcción** | 5 partes · 60 clases | 669 | 19.5 MB | `d239fa92d7645c53…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-b-programacion.pdf) |
-| **Etapa C · Producto. requisitos y especificación** | 8 partes · 96 clases | 1.180 | 34.3 MB | `6fcbaaaca5ca3712…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-c-producto.pdf) |
-| **Etapa D · Superficies y formas de software** | 7 partes · 84 clases | 1.077 | 31.8 MB | `4030ad88bb80320b…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-d-superficies.pdf) |
-| **Etapa E · Diseño. arquitectura. datos e integración** | 10 partes · 120 clases | 1.582 | 51.4 MB | `d1d8a7c17f43a79a…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-e-arquitectura.pdf) |
-| **Etapa F · Calidad. seguridad y entrega** | 6 partes · 72 clases | 964 | 27.0 MB | `b40b81c8bb6ddb59…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-f-calidad-entrega.pdf) |
-| **Etapa G · Operación. evolución y liderazgo** | 4 partes · 48 clases | 660 | 17.2 MB | `e8049164be95d63f…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-g-operacion-liderazgo.pdf) |
-| **Etapa H · Ingeniería de software nativa con IA** | 6 partes · 72 clases | 941 | 24.8 MB | `f17a37fed699b395…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_etapa-h-ia.pdf) |
-| **Casos de estudio** | 32 casos | 960 | 27.7 MB | `bbc8a298e1bf75b4…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_casos-de-estudio.pdf) |
-| **Glosario** | glosario | 3.938 | 63.6 MB | `da820bb205872bea…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_glosario.pdf) |
-| **Guías de rol** | 47 guías de rol | 453 | 17.8 MB | `d86b42d81bed2909…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-11-24-e6575e51/ingenieria-software-moderna_guias-de-rol.pdf) |
+| **Libro completo** | 51 partes · 612 clases · 47 guías de rol · 6 anexos · 32 casos · glosario | 13.139 | 186.2 MB | `1f8ba037d60161b1…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_libro-completo.pdf) |
+| **Etapa A · Fundamentos de la profesión** | 5 partes · 60 clases | 631 | 17.5 MB | `a9060a7922d720d9…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-a-fundamentos.pdf) |
+| **Etapa B · Programación y construcción** | 5 partes · 60 clases | 669 | 19.5 MB | `9ef12844a3283d8a…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-b-programacion.pdf) |
+| **Etapa C · Producto, requisitos y especificación** | 8 partes · 96 clases | 1.180 | 34.3 MB | `09996d9d2922d87f…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-c-producto.pdf) |
+| **Etapa D · Superficies y formas de software** | 7 partes · 84 clases | 1.077 | 31.8 MB | `c24f598c5fdb9ee6…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-d-superficies.pdf) |
+| **Etapa E · Diseño, arquitectura, datos e integración** | 10 partes · 120 clases | 1.582 | 51.4 MB | `85b364e56c8f5ab8…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-e-arquitectura.pdf) |
+| **Etapa F · Calidad, seguridad y entrega** | 6 partes · 72 clases | 964 | 27.0 MB | `6e1d235961439f90…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-f-calidad-entrega.pdf) |
+| **Etapa G · Operación, evolución y liderazgo** | 4 partes · 48 clases | 660 | 17.2 MB | `6dce8d35f1ae8433…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-g-operacion-liderazgo.pdf) |
+| **Etapa H · Ingeniería de software nativa con IA** | 6 partes · 72 clases | 941 | 24.8 MB | `71057de720d32c1a…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_etapa-h-ia.pdf) |
+| **Anexos profesionales** | 6 anexos | 114 | 3.0 MB | `279a092ec0a7fcc3…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_anexos-profesionales.pdf) |
+| **Casos de estudio** | 32 casos | 960 | 27.7 MB | `076024ca80880fcd…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_casos-de-estudio.pdf) |
+| **Glosario** | glosario | 3.938 | 63.6 MB | `f771a951f40abcd4…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_glosario.pdf) |
+| **Guías de rol** | 47 guías de rol | 453 | 17.8 MB | `5f2f15af5bc176df…` | [PDF](https://github.com/vladimiracunadev-create/modern-software-engineering-program/releases/download/pdf-2026-12-03-94666630/ingenieria-software-moderna_guias-de-rol.pdf) |
 
 Sumas SHA-256 completas: [`pdf/SHA256SUMS`](../pdf/SHA256SUMS) y [`pdf/manifest.json`](../pdf/manifest.json).
 <!-- pdf-volumes:end -->
@@ -49,11 +50,6 @@ marcadores (volumen › etapa › parte › clase), encabezado por parte y clase
 página, figuras SVG vectoriales y bloques de código con ajuste de línea. Un enlace a una
 clase, caso o término **del mismo volumen** salta dentro del PDF; uno a material que ese
 volumen no contiene abre la página equivalente del portal.
-
-La tabla de descargas anterior conserva la evidencia del release publicado el 2026-11-24. El volumen
-`anexos-profesionales` y la edición del libro completo que lo incorpora se publicarán en el siguiente release
-PDF; el generador actual ya los produce, pero este documento no inventa un enlace ni un checksum antes de que
-exista el artefacto verificable.
 
 ## Comprobar una descarga
 

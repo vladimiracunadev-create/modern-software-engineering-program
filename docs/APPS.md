@@ -22,8 +22,8 @@ descrito en [`PDF.md`](PDF.md)).
 | todas | `SHA256SUMS-windows.txt`, `SHA256SUMS-android.txt`, `SHA256SUMS-linux.txt` y `SHA256SUMS-macos.txt` | Sumas SHA-256 por plataforma |
 
 > [!NOTE]
-> Los activos de Linux y macOS y los APK por ABI se añadieron a `v0.1.0` después de su
-> publicación inicial del 2026-11-24 (cuatro activos de Windows, el APK universal y sus sumas).
+> La edición vigente es `v0.2.0` (2026-12-04, commit `f6aa7b5b`), la primera que incluye los seis
+> anexos profesionales. Nombres, tamaños y sumas: [`apps/manifest.json`](../apps/manifest.json).
 
 ### Qué APK de Android elegir
 
@@ -35,10 +35,9 @@ descrito en [`PDF.md`](PDF.md)).
 | No sé cuál es el mío | `...-android.apk` (universal) |
 
 `scripts/build_apps.py android-configure` activa los ABI splits de Gradle (`arm64-v8a`,
-`armeabi-v7a`, `x86_64`). La app es una WebView sin código nativo, así que **los tres APK por
-ABI salen byte a byte idénticos entre sí** (misma suma SHA-256, `SHA256SUMS-android-abi.txt`) y
-funcionan igual que el universal en cualquier arquitectura: la distinción es de nombre y
-elección, no de contenido. Si algún día se añade código nativo, cada APK llevará solo su ABI.
+`armeabi-v7a`, `x86_64`). La app es una WebView sin código nativo, así que en `v0.2.0` **los cuatro APK
+(universal y por ABI) son byte a byte idénticos**: la distinción es de nombre, no de contenido. Si algún
+día se añade código nativo, cada APK llevará solo su ABI.
 
 ## Requisitos mínimos
 
@@ -70,9 +69,9 @@ Los nombres y tamaños exactos de cada edición están en la página de su relea
 
 ```powershell
 # Instalador: doble clic, o en silencio
-.\Ingenieria-Software-Moderna-0.1.0-setup-windows-x64.exe /VERYSILENT
+.\Ingenieria-Software-Moderna-0.2.0-setup-windows-x64.exe /VERYSILENT
 # MSI
-msiexec /i .\Ingenieria-Software-Moderna-0.1.0-windows-x64.msi /qn
+msiexec /i .\Ingenieria-Software-Moderna-0.2.0-windows-x64.msi /qn
 ```
 
 En Android, copia el APK al dispositivo y permite la instalación de orígenes desconocidos
@@ -81,7 +80,7 @@ para la aplicación con la que lo abras.
 ## Comprobar una descarga
 
 ```powershell
-Get-FileHash .\Ingenieria-Software-Moderna-0.1.0-windows-x64.exe -Algorithm SHA256
+Get-FileHash .\Ingenieria-Software-Moderna-0.2.0-windows-x64.exe -Algorithm SHA256
 ```
 
 ```bash
@@ -98,7 +97,7 @@ fallo clásico es un artefacto que compila y se instala vacío. Por eso
 
 - todos los ficheros de `site/` están dentro con el mismo SHA-256 (nada falta ni cambió; en el
   APK se excluye `.nojekyll`, que Android no empaqueta);
-- las 612 clases `SE-001`–`SE-612` (derivadas de `content/part-NN/SE-NNN.md`), cada una con
+- los 6 anexos y las 612 clases `SE-001`–`SE-612` (derivadas de `content/part-NN/SE-NNN.md`), cada una con
   contenido real, los 32 casos y los 2.743 conceptos del glosario;
 - los `.exe`, abiertos con `--self-check`, cuentan lo mismo y devuelven la misma huella;
 - el instalador se instala en silencio y se desinstala; el MSI se extrae con `msiexec /a`;
@@ -147,12 +146,12 @@ todas formas». En ambos casos verifica antes la suma SHA-256.
   Google Play, no se actualiza solo y exige permitir orígenes desconocidos.
 - **Reproducible no es idéntico bit a bit.** Mismo código, mismas versiones fijadas y mismos
   comandos, pero PyInstaller, Inno Setup, WiX y Gradle no garantizan binarios idénticos.
-- **Linux y macOS solo se han verificado en los runners de CI** (ubuntu-24.04 y ubuntu-24.04-arm; macOS arm64 e Intel), sin pruebas en equipos físicos; el `.deb` de arm64 y los `.zip` de macOS se abren y cuentan, pero su ejecutable no se arranca con `--self-check`.
+- **Linux y macOS solo se han verificado en los runners de CI** (ubuntu-24.04 y ubuntu-24.04-arm; macOS arm64 e Intel), sin pruebas en equipos físicos; los `.zip` de macOS se abren y cuentan, pero su ejecutable no se arranca con `--self-check`.
 - **Solo x64 en Windows** y solo probadas las versiones de Windows y Android de los runners de CI.
 - **No se ha probado a mano en dispositivos físicos.** La verificación es automática: abre y
   cuenta el contenido; no certifica la experiencia de uso, la accesibilidad ni el rendimiento
   del WebView en cada dispositivo.
-- **Pesan decenas de MB** porque llevan todo el portal; no hay actualización automática: se
-  instala la edición nueva encima.
+- **Pesan decenas de MB** porque llevan todo el portal; no hay actualización automática: en Android probablemente haya que
+  desinstalar antes la anterior, porque cada build firma con una clave de depuración distinta (no probado en un dispositivo).
 - **El contenido sigue pendiente de revisión editorial humana independiente**, igual que el
   portal y los PDF; las apps no cambian esa condición.

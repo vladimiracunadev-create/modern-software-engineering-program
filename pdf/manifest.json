@@ -1,34 +1,35 @@
 {
  "program": "Programa de Ingeniería de Software Moderna",
- "commit": "e6575e51e5624ac10a40ae1fa2ea1bcda1ebf6d4",
- "date": "2026-11-24T10:52:26-03:00",
+ "commit": "9466663021fe801cce2ff612546e2334cc095261",
+ "date": "2026-12-03T11:22:39-03:00",
  "browser": "",
- "tag": "pdf-2026-11-24-e6575e51",
+ "tag": "pdf-2026-12-03-94666630",
  "volumes": [
   {
    "file": "ingenieria-software-moderna_libro-completo.pdf",
    "title": "Libro completo",
-   "pages": 13029,
-   "bytes": 185000876,
-   "sha256": "53468b686ae570abe2b295ffc08d8d43d2bb6e32c181fa2b3f4cca2d3b513f52",
+   "pages": 13139,
+   "bytes": 186187846,
+   "sha256": "1f8ba037d60161b12ab33f73d5186915d0d43eafd2b4f69560e726e9b120780e",
    "counts": {
     "parts": 51,
     "classes": 612,
     "cases": 32,
+    "annexes": 6,
     "roles": 47,
     "glossary_pages": 1,
     "glossary_entries": 2743
    },
-   "figures": 3299,
+   "figures": 3330,
    "links": {
     "repo": 150,
     "bare_linked": 1,
     "bare_portal": 0,
-    "internal": 84414,
+    "internal": 84418,
     "portal": 0,
-    "external": 20785,
-    "unwrapped": 25,
-    "images": 3378,
+    "external": 20892,
+    "unwrapped": 66,
+    "images": 3409,
     "remote_images": 0
    }
   },
@@ -36,12 +37,13 @@
    "file": "ingenieria-software-moderna_etapa-a-fundamentos.pdf",
    "title": "Etapa A · Fundamentos de la profesión",
    "pages": 631,
-   "bytes": 17476452,
-   "sha256": "50af9e748755d34710348a7a3dfb9db5d6809952a41f1af024a5ee7fd8e4d9a0",
+   "bytes": 17476302,
+   "sha256": "a9060a7922d720d9f5a753dafcbf185ecac62c22b0d14252ba09a3d85ccaef3b",
    "counts": {
     "parts": 5,
     "classes": 60,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -63,12 +65,13 @@
    "file": "ingenieria-software-moderna_etapa-b-programacion.pdf",
    "title": "Etapa B · Programación y construcción",
    "pages": 669,
-   "bytes": 19470077,
-   "sha256": "d239fa92d7645c5312e828b0dfc7505babfc763931af482b8e0c6e70416a8404",
+   "bytes": 19470022,
+   "sha256": "9ef12844a3283d8ae709c0cdf19d0289d182c31a5a7656e83bcfcbec4e541c82",
    "counts": {
     "parts": 5,
     "classes": 60,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -90,12 +93,13 @@
    "file": "ingenieria-software-moderna_etapa-c-producto.pdf",
    "title": "Etapa C · Producto, requisitos y especificación",
    "pages": 1180,
-   "bytes": 34345482,
-   "sha256": "6fcbaaaca5ca371266c7f65f6f67529407ca7053a86a827015d8651da2ee4ad4",
+   "bytes": 34345471,
+   "sha256": "09996d9d2922d87fec995ab75189406ef7e7693917dce13c9fcc24724ef4e5fe",
    "counts": {
     "parts": 8,
     "classes": 96,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -117,12 +121,13 @@
    "file": "ingenieria-software-moderna_etapa-d-superficies.pdf",
    "title": "Etapa D · Superficies y formas de software",
    "pages": 1077,
-   "bytes": 31773438,
-   "sha256": "4030ad88bb80320b3c361b159060cfb6ad8581b7a14bdc6c728c8a252e6f4dd8",
+   "bytes": 31773462,
+   "sha256": "c24f598c5fdb9ee661f93f2c05059e994d5e81d24857c3cee185187926753f91",
    "counts": {
     "parts": 7,
     "classes": 84,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -144,12 +149,13 @@
    "file": "ingenieria-software-moderna_etapa-e-arquitectura.pdf",
    "title": "Etapa E · Diseño, arquitectura, datos e integración",
    "pages": 1582,
-   "bytes": 51427145,
-   "sha256": "d1d8a7c17f43a79a2e9a25c377fe55dcf08cb2beda3ee64c84c94c1c6866e713",
+   "bytes": 51427029,
+   "sha256": "85b364e56c8f5ab843e1ac96238f2ac04e7af1392deb01acdfefbdc658934f6e",
    "counts": {
     "parts": 10,
     "classes": 120,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -171,12 +177,13 @@
    "file": "ingenieria-software-moderna_etapa-f-calidad-entrega.pdf",
    "title": "Etapa F · Calidad, seguridad y entrega",
    "pages": 964,
-   "bytes": 27044912,
-   "sha256": "b40b81c8bb6ddb5913f5189bde3f34a1c0796b75a84cad0212f7a4da95204558",
+   "bytes": 27044956,
+   "sha256": "6e1d235961439f90bc3b1d215c04c17c9d65a275c83e0941fb806580d44382fd",
    "counts": {
     "parts": 6,
     "classes": 72,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -198,12 +205,13 @@
    "file": "ingenieria-software-moderna_etapa-g-operacion-liderazgo.pdf",
    "title": "Etapa G · Operación, evolución y liderazgo",
    "pages": 660,
-   "bytes": 17220893,
-   "sha256": "e8049164be95d63f0b30084cfcdc50b1adca7ec81fa309063933f6d733a46cd2",
+   "bytes": 17220861,
+   "sha256": "6dce8d35f1ae843311664b619e90a30acff553d94583b2fd6381e2a1c14f0db4",
    "counts": {
     "parts": 4,
     "classes": 48,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -225,12 +233,13 @@
    "file": "ingenieria-software-moderna_etapa-h-ia.pdf",
    "title": "Etapa H · Ingeniería de software nativa con IA",
    "pages": 941,
-   "bytes": 24799007,
-   "sha256": "f17a37fed699b395da714520e3527b5f5fbccf7dd7aab4e0ae88bda3ea72a47d",
+   "bytes": 24798822,
+   "sha256": "71057de720d32c1a3ab0a0f898d694bf76779ff4e0e256ecc89c475fceaca8f4",
    "counts": {
     "parts": 6,
     "classes": 72,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -249,15 +258,44 @@
    }
   },
   {
+   "file": "ingenieria-software-moderna_anexos-profesionales.pdf",
+   "title": "Anexos profesionales",
+   "pages": 114,
+   "bytes": 3046696,
+   "sha256": "279a092ec0a7fcc3c2a44961e90f90df2ce1a83eaf8cc97d0c7f5efe7bfde352",
+   "counts": {
+    "parts": 0,
+    "classes": 0,
+    "cases": 0,
+    "annexes": 6,
+    "roles": 0,
+    "glossary_pages": 0,
+    "glossary_entries": 0
+   },
+   "figures": 31,
+   "links": {
+    "repo": 0,
+    "bare_linked": 0,
+    "bare_portal": 0,
+    "internal": 0,
+    "portal": 4,
+    "external": 107,
+    "unwrapped": 41,
+    "images": 31,
+    "remote_images": 0
+   }
+  },
+  {
    "file": "ingenieria-software-moderna_casos-de-estudio.pdf",
    "title": "Casos de estudio",
    "pages": 960,
-   "bytes": 27671059,
-   "sha256": "bbc8a298e1bf75b4a3f9130f78af8f1f02676661ffcb3ecabb8dfbeac0c43537",
+   "bytes": 27670089,
+   "sha256": "076024ca80880fcd33029446b89c152ebadf55efdfa622ffd9240c6c6fb3c8b6",
    "counts": {
     "parts": 0,
     "classes": 0,
     "cases": 32,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 0,
     "glossary_entries": 0
@@ -279,12 +317,13 @@
    "file": "ingenieria-software-moderna_glosario.pdf",
    "title": "Glosario",
    "pages": 3938,
-   "bytes": 63609350,
-   "sha256": "da820bb205872beae78cebed53ee92e9657e2e806eb602ab129d728e110a96ba",
+   "bytes": 63604948,
+   "sha256": "f771a951f40abcd48589348fd3e774a347c390cd382173979897068801a6ad69",
    "counts": {
     "parts": 0,
     "classes": 0,
     "cases": 0,
+    "annexes": 0,
     "roles": 0,
     "glossary_pages": 1,
     "glossary_entries": 2743
@@ -306,12 +345,13 @@
    "file": "ingenieria-software-moderna_guias-de-rol.pdf",
    "title": "Guías de rol",
    "pages": 453,
-   "bytes": 17819284,
-   "sha256": "d86b42d81bed2909af068a991f543737384a4a5adcc52bba1c7a889d7be1950e",
+   "bytes": 17819894,
+   "sha256": "5f2f15af5bc176df9d1d2cef85239d89113b0ed9aaa66074e65f384e850ca89c",
    "counts": {
     "parts": 0,
     "classes": 0,
     "cases": 0,
+    "annexes": 0,
     "roles": 47,
     "glossary_pages": 0,
     "glossary_entries": 0

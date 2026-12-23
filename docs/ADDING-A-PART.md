@@ -11,18 +11,24 @@ está en [`ID-MIGRATION.md`](ID-MIGRATION.md).
 
 ## Qué define el programa y qué lo cumple
 
-- **Títulos y rangos fijos.** `scripts/build_program_blueprint.py` ya define las 52 partes y
-  sus 624 títulos en secuencia pedagógica; las Partes 00–22 conservan el número de siempre.
-  La regla de ID es `12 × parte + posición` (la posición va de 1 a 12). Las partes 34
-  (`SE-409`–`SE-420`, etapa E) y 42 (`SE-505`–`SE-516`, etapa G) nacieron reservadas y ya
-  están desarrolladas. El primer encabezado de cada clase debe ser exactamente
-  `# SE-NNN — <título del blueprint>`; si un título necesita cambiar, se cambia en el
-  blueprint (un solo lugar) con un ADR y se regenera.
-- **Estado derivado.** Una parte está desarrollada si existen `content/part-NN/README.md`
-  y los doce `content/part-NN/SE-NNN.md`. Con menos, sigue planificada (y el validador
-  avisa si el contenido está a medias). Mientras una parte esté planificada (hoy no hay ninguna), su hueco no
-  rompe nada: la navegación anterior/siguiente salta a la clase desarrollada vecina y el
-  portal sirve la página `404.html`, que explica el cambio de numeración, en las URL vacantes.
+- **Un manifiesto canónico.** `curriculum/manifest.json` define etapas, bloques y clases
+  ([ADR-009](adr/ADR-009-curricular-modularization-local-numbering.md)). Cada clase tiene un
+  `uid` permanente (`cls-` y 12 hexadecimales), un código local `SE-Pnn-Cnnn` (bloque y número
+  dentro del bloque) y una posición editable. Un bloque puede tener cualquier número de clases:
+  no existe ya la regla `12 × parte + posición` ni un total global del que dependa nada.
+  Para añadir una clase a un bloque se le da el siguiente número local libre (nunca se reutiliza ni
+  se renumera uno existente); para insertarla en medio solo se cambia su `position`. Un bloque
+  nuevo recibe el siguiente identificador de bloque y su lugar en el orden de presentación
+  (`order`); reordenar bloques no cambia ningún código. Los identificadores antiguos viven como
+  alias versionados (`v2` y `v3`) y se resuelven con `scripts/curriculum_manifest.py`.
+- **Títulos.** El primer encabezado de cada clase debe ser exactamente
+  `# SE-Pnn-Cnnn — <título del manifiesto>`; si un título necesita cambiar, se cambia en el
+  manifiesto (un solo lugar) con un ADR si el cambio es de fondo, y se regenera.
+- **Estado derivado.** Un bloque está desarrollado si existen `content/part-NN/README.md`
+  y un `content/part-NN/SE-Pnn-Cnnn.md` por cada clase del manifiesto. Con menos, sigue
+  planificado (y el validador avisa si el contenido está a medias). Mientras un bloque esté planificado, no
+  rompe nada: la navegación anterior/siguiente se resuelve dentro de cada bloque y entre bloques
+  contiguos en el orden de presentación.
 
 Cada clase debe llevar las dieciséis secciones del contrato (`REQUIRED_CLASS_SECTIONS` en
 `scripts/build_phase2.py`: Prerrequisitos, Problema auténtico, … Fuentes, Límites y siguiente
@@ -34,7 +40,7 @@ paso); `validate_class_contracts.py` lo exige. El modelo de profundidad y forma 
 | Ruta | Contenido |
 | --- | --- |
 | `content/part-NN/README.md` | guía de la parte (con «Evidencia medida y límites») |
-| `content/part-NN/SE-NNN.md` ×12 | clases íntegras; figuras con la ruta relativa `figures/<archivo>.svg` |
+| `content/part-NN/SE-Pnn-Cnnn.md` (una por clase del manifiesto) | clases íntegras; figuras con la ruta relativa `figures/<archivo>.svg` |
 | `content/part-NN/part.json` | `{"sources": ["ID", …], "extra_sources": [{…}]}`: fuentes iniciales de la parte; `extra_sources` usa el formato de `sources/baseline.json` (`id`, `title`, `authority`, `url`, `status`, `used_for`) y sirve para fuentes que no están en la línea base |
 | `scripts/figures_partNN_a.py`, `_b.py` | diccionario `FIGURES` (nombre de archivo → constructor); tres figuras por clase |
 | `scripts/experiments_partNN_*.py` | experimentos reproducibles (semilla fija o mediciones reales) |
@@ -46,8 +52,8 @@ Además, en archivos compartidos y **solo en sus propias líneas**:
 
 - `docs/PART-EXECUTION-TRACKER.md`: una fila de la parte (hash del commit con CI verde).
 - `CHANGELOG.md`: una entrada al inicio.
-- `docs/MASTER-CURRICULUM-IMPLEMENTATION-PLAN.md`: cambiar `[ ]` por `[x]` en las 12
-  casillas de la parte (el validador exige `[x]` si y solo si existe el contenido).
+- `docs/MASTER-CURRICULUM-IMPLEMENTATION-PLAN.md`: cambiar `[ ]` por `[x]` en las
+  casillas de la parte (el plan conserva la numeración v3 como registro fechado) (el validador exige `[x]` si y solo si existe el contenido).
 
 No se editan `README.md`, `ROADMAP.md`, `STATUS.md`, `classes/`, `site/`, `catalog.json`,
 `curriculum.yaml` ni los scripts de generación o validación: se regeneran.
@@ -90,7 +96,7 @@ mismo y `Note over`). Reglas de escritura que mejoran el resultado:
 quede ningún bloque ni `mermaid-source` en `classes/`, `roles/` o `site/`, que cada SVG
 publicado exista y esté referenciado, que ningún texto desborde su nodo ni el `viewBox`
 y que el resultado sea idéntico en dos ejecuciones. Para ver un diagrama antes de
-publicar: `python scripts/mermaid_render.py content/part-NN/SE-NNN.md --out <carpeta>`.
+publicar: `python scripts/mermaid_render.py content/part-NN/SE-Pnn-Cnnn.md --out <carpeta>`.
 
 ## Comandos, en este orden
 
@@ -143,41 +149,41 @@ Estos títulos y rangos están fijados en el blueprint y no cambian sin un ADR. 
 nacieron **planificadas** y ya están desarrolladas; el mismo mecanismo sirve para cualquier
 parte reservada futura: no existe en `classes/`, `site/` (salvo la página-aviso de la URL
 vacante) ni en las guías de rol hasta que exista su contenido completo
-(`content/part-NN/README.md` más los doce `SE-NNN.md`).
+(`content/part-NN/README.md` más un `SE-Pnn-Cnnn.md` por clase del manifiesto).
 
-### Parte 34 — SaaS y plataformas de producto (`SE-409`–`SE-420`)
-
-| Clase | Tipo | Título exacto |
-| --- | --- | --- |
-| `SE-409` | clase | Qué hace distinto a un producto SaaS |
-| `SE-410` | clase | Aislamiento multi-inquilino y vecino ruidoso |
-| `SE-411` | clase | Alta, aprovisionamiento y configuración por cliente |
-| `SE-412` | clase | Suscripciones, ciclos de facturación y dunning |
-| `SE-413` | clase | Medición de uso y facturación por consumo |
-| `SE-414` | clase | Planes, derechos de uso y banderas de funcionalidad |
-| `SE-415` | clase | Precios, empaquetado y límites por plan |
-| `SE-416` | clase | Marketplaces y plataformas de dos lados |
-| `SE-417` | clase | Pagos, idempotencia y conciliación |
-| `SE-418` | clase | Comercio electrónico: carrito, inventario, pagos y devoluciones |
-| `SE-419` | taller | SLA por nivel, soporte y operación del producto |
-| `SE-420` | proyecto | Taller y proyecto integrador: producto SaaS mínimo con evidencia |
-
-### Parte 42 — Ingeniería del caos (`SE-505`–`SE-516`)
+### Parte 34 — SaaS y plataformas de producto (`SE-P34-C001`–`SE-P34-C012`)
 
 | Clase | Tipo | Título exacto |
 | --- | --- | --- |
-| `SE-505` | clase | Principios de la ingeniería del caos: estado estable e hipótesis |
-| `SE-506` | clase | Diseñar experimentos de fallo: alcance y radio de impacto |
-| `SE-507` | clase | Inyección de fallos de red, latencia y dependencias |
-| `SE-508` | clase | Fallos de recursos e infraestructura: CPU, memoria, disco y nodos |
-| `SE-509` | clase | Caos en Kubernetes y en plataformas cloud |
-| `SE-510` | clase | Fallos de datos y de estado: réplicas, particiones y corrupción |
-| `SE-511` | clase | Game days y ejercicios de respuesta a incidentes |
-| `SE-512` | clase | Caos continuo: automatización en CI/CD y en producción |
-| `SE-513` | clase | Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar |
-| `SE-514` | clase | Aprender de los experimentos: hallazgos, métricas y mejora |
-| `SE-515` | taller | Taller: ejecutar un experimento de caos acotado con criterio de aborto |
-| `SE-516` | proyecto | Proyecto: programa de caos de un servicio con evidencia y remediación |
+| `SE-P34-C001` | clase | Qué hace distinto a un producto SaaS |
+| `SE-P34-C002` | clase | Aislamiento multi-inquilino y vecino ruidoso |
+| `SE-P34-C003` | clase | Alta, aprovisionamiento y configuración por cliente |
+| `SE-P34-C004` | clase | Suscripciones, ciclos de facturación y dunning |
+| `SE-P34-C005` | clase | Medición de uso y facturación por consumo |
+| `SE-P34-C006` | clase | Planes, derechos de uso y banderas de funcionalidad |
+| `SE-P34-C007` | clase | Precios, empaquetado y límites por plan |
+| `SE-P34-C008` | clase | Marketplaces y plataformas de dos lados |
+| `SE-P34-C009` | clase | Pagos, idempotencia y conciliación |
+| `SE-P34-C010` | clase | Comercio electrónico: carrito, inventario, pagos y devoluciones |
+| `SE-P34-C011` | taller | SLA por nivel, soporte y operación del producto |
+| `SE-P34-C012` | proyecto | Taller y proyecto integrador: producto SaaS mínimo con evidencia |
+
+### Parte 42 — Ingeniería del caos (`SE-P42-C001`–`SE-P42-C012`)
+
+| Clase | Tipo | Título exacto |
+| --- | --- | --- |
+| `SE-P42-C001` | clase | Principios de la ingeniería del caos: estado estable e hipótesis |
+| `SE-P42-C002` | clase | Diseñar experimentos de fallo: alcance y radio de impacto |
+| `SE-P42-C003` | clase | Inyección de fallos de red, latencia y dependencias |
+| `SE-P42-C004` | clase | Fallos de recursos e infraestructura: CPU, memoria, disco y nodos |
+| `SE-P42-C005` | clase | Caos en Kubernetes y en plataformas cloud |
+| `SE-P42-C006` | clase | Fallos de datos y de estado: réplicas, particiones y corrupción |
+| `SE-P42-C007` | clase | Game days y ejercicios de respuesta a incidentes |
+| `SE-P42-C008` | clase | Caos continuo: automatización en CI/CD y en producción |
+| `SE-P42-C009` | clase | Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar |
+| `SE-P42-C010` | clase | Aprender de los experimentos: hallazgos, métricas y mejora |
+| `SE-P42-C011` | taller | Taller: ejecutar un experimento de caos acotado con criterio de aborto |
+| `SE-P42-C012` | proyecto | Proyecto: programa de caos de un servicio con evidencia y remediación |
 
 
 ### Qué debe hacer cada sesión de contenido
@@ -201,8 +207,8 @@ vacante) ni en las guías de rol hasta que exista su contenido completo
   `build_role_guides.py` enlaza su primera, sexta y última clase sin más edición. El programa
   tiene 47 roles, con los dos nuevos incluidos.
 - **Ampliaciones de clases existentes** (CRDT y consenso, software verde, InnerSource):
-  se hacen dentro del ID existente (`SE-260`, `SE-391`, `SE-022` y
-  `SE-200`), sin renumerar ni añadir IDs.
+  se hacen dentro del ID existente (`SE-P21-C008`, `SE-P32-C007`, `SE-P01-C010` y
+  `SE-P16-C008`), sin renumerar ni añadir IDs.
 
 ## Referencias cruzadas
 

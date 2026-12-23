@@ -6,7 +6,7 @@ una lista de herramientas.
 
 La presencia en esta matriz expresa **propiedad curricular**, no contenido terminado.
 Consulta la [auditoría de cobertura y profundidad](PROGRAM-COVERAGE-AUDIT-2026-10-06.md)
-para distinguir contenido desarrollado, borradores y estructura pendiente. Estado actual: las 52 partes están desarrolladas (`SE-001`–`SE-624`), a falta de revisión
+para distinguir contenido desarrollado, borradores y estructura pendiente. Estado actual: las 52 partes están desarrolladas (`SE-P00-C001`–`SE-P51-C012`), a falta de revisión
 editorial humana independiente; las Partes 34 y 42 se reservaron por ADR-007 y ya tienen contenido. Los números de parte de las tablas siguientes usan la
 secuencia pedagógica vigente; el mapa con la numeración anterior está en
 [`ID-MIGRATION.md`](ID-MIGRATION.md).
@@ -42,7 +42,7 @@ secuencia pedagógica vigente; el mapa con la numeración anterior está en
 
 | Brecha | Ubicación que debe intentarse primero | Condición para crear otra clase |
 | --- | --- | --- |
-| métodos formales y assurance | 13, 22, 24 | laboratorio y competencia no caben en `SE-159`–`SE-161` o `SE-274` |
+| métodos formales y assurance | 13, 22, 24 | laboratorio y competencia no caben en `SE-P13-C003`–`SE-P13-C005` o `SE-P22-C010` |
 | API en tiempo real y deprecación | 13, 20, 31 | el ciclo contractual queda fragmentado o sobrecarga esas clases |
 | estimación probabilística | 11, 15, 44 | necesita evidencia distinta de planificación y economía existentes |
 | InnerSource, OSPO y sociotécnica | 16, 27, 44 | gobernanza y diseño organizacional requieren artefactos independientes |
@@ -66,21 +66,21 @@ mantienen la profundidad de lenguajes, motores y frameworks.
 
 | Capacidad | Clases |
 | --- | --- |
-| Autocompletado, chat, edición y generación | SE-553–SE-556 |
-| Pruebas, documentación, migración y refactorización | SE-557–SE-559 |
-| Context engineering | SE-560 |
-| Evals, seguridad y propiedad intelectual | SE-561–SE-562 |
-| Comparación manual/asistido/automatizado | SE-563 |
-| Cambio trazable con revisión humana | SE-564 |
-| SPEC durable y flujo specification-to-code | SE-565–SE-567 |
-| Greenfield, brownfield, bugs e ideas | SE-568 |
-| Agentes, herramientas, permisos y skills | SE-569–SE-570 |
-| MCP y confianza | SE-571 |
-| Delegación y multiagente | SE-572 |
-| Human-in-the-loop y reversibilidad | SE-573 |
-| Seguridad agentic y prompt injection | SE-574 |
-| Detención, recuperación y evaluación | SE-575 |
-| Producto final construido desde SPEC | SE-576 |
+| Autocompletado, chat, edición y generación | SE-P46-C001–SE-P46-C004 |
+| Pruebas, documentación, migración y refactorización | SE-P46-C005–SE-P46-C007 |
+| Context engineering | SE-P46-C008 |
+| Evals, seguridad y propiedad intelectual | SE-P46-C009–SE-P46-C010 |
+| Comparación manual/asistido/automatizado | SE-P46-C011 |
+| Cambio trazable con revisión humana | SE-P46-C012 |
+| SPEC durable y flujo specification-to-code | SE-P47-C001–SE-P47-C003 |
+| Greenfield, brownfield, bugs e ideas | SE-P47-C004 |
+| Agentes, herramientas, permisos y skills | SE-P47-C005–SE-P47-C006 |
+| MCP y confianza | SE-P47-C007 |
+| Delegación y multiagente | SE-P47-C008 |
+| Human-in-the-loop y reversibilidad | SE-P47-C009 |
+| Seguridad agentic y prompt injection | SE-P47-C010 |
+| Detención, recuperación y evaluación | SE-P47-C011 |
+| Producto final construido desde SPEC | SE-P47-C012 |
 
 ## Regla de actualización
 

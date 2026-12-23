@@ -1,7 +1,7 @@
 # ADR-009 — Modularización curricular, numeración local y evolución independiente de bloques
 
-- Estado: **propuesta** del 2026-12-23; el orden de bloques de abajo está aprobado. No se acepta hasta que las fases 4 a 13 pasen en la rama
-  `reestructuracion-curricular` y una persona la apruebe; mientras tanto `main` conserva `SE-NNN`.
+- Estado: **implementada** en la rama `reestructuracion-curricular` (2026-12-23); se acepta al fusionarla a `main` tras CI en verde y
+  aprobación de una persona. Hasta entonces `main` conserva `SE-NNN`.
 - Sustituye parcialmente, **cuando se acepte**, a [ADR-007](ADR-007-pedagogical-renumbering-and-new-parts.md) en lo que
   fija la identidad de una clase por su número global (`new = 12 * parte + posición`) y la forma «12 clases por parte».
   Conserva de ADR-007 el orden pedagógico vigente, las Partes 34 y 42 reservadas y el mapa histórico `docs/ID-MIGRATION.*`.

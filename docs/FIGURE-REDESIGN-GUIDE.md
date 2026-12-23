@@ -22,7 +22,7 @@ Modelo de referencia, con los números medidos sin cambios (Parte 22):
 | `se-266-eficiencia-de-un-bus.svg` | tabla de ciclos y eficiencias | líneas I²C frente a SPI con eje logarítmico | `line_chart(log_x=True)` |
 
 Lee `scripts/figures_part22_a.py` (`se265_latencia`, `se265_acumulador`, `se266_bus`) y
-las secciones de `content/part-22/SE-265.md` y `SE-266.md` que las usan antes de empezar.
+las secciones de `content/part-22/SE-P22-C001.md` y `SE-P22-C002.md` que las usan antes de empezar.
 
 ## Procedimiento por figura
 

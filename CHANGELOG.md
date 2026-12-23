@@ -5,6 +5,17 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
+## 2026-12-23 — Reestructuración curricular por bloques (ADR-009)
+
+- cada clase pasa de un número global (`SE-001`–`SE-624`) a un identificador local `SE-Pnn-Cnnn` (bloque y número dentro del bloque) y a un `uid` permanente (`cls-…`); la fuente canónica es `curriculum/manifest.json`;
+- ninguna cifra global gobierna ya el programa: los bloques pueden tener cualquier número de clases, se pueden añadir clases, insertarlas, reordenar bloques o crear bloques y etapas sin renumerar nada (hay pruebas de escalabilidad);
+- los identificadores anteriores (`v2` previos a ADR-007 y `v3` de ADR-007) son alias versionados que resuelve `scripts/curriculum_manifest.py`; 312 de ellos designan hoy otra clase y se desambiguan por época; el portal conserva una página de redirección por cada URL `classes/SE-nnn.html` ya publicada;
+- el contenido de las 624 clases y de sus figuras no cambió (verificado por comparación 1:1 antes y después de migrar); solo se reescribieron 27.808 identificadores y se marcaron como anticipos 12 citas a clases de bloques posteriores;
+- el orden de presentación de siete bloques cambió para eliminar 63 de 68 dependencias hacia atrás (las demás quedan explícitas); no afecta a los códigos;
+- el mapa completo (`docs/migracion-curricular/MAPA-MIGRACION-CURRICULAR.json` y `.csv`), el inventario previo y la auditoría están en `docs/migracion-curricular/`;
+- los PDF y las aplicaciones ya publicados conservan la numeración y los conteos anteriores hasta que se regeneren.
+
+
 ## 2026-12-22 — Parte 51: arquitectura empresarial y de soluciones (`SE-613`–`SE-624`)
 
 - nueva parte de 12 clases al final de la secuencia (ADR-008, sin renumerar): especialidades de arquitectura, capacidades, TOGAF, marcos y estándares, C4 y UML, BPMN y DMN, ArchiMate, brechas y transición, decisión con matriz ponderada y ADR, gobierno, taller y proyecto;

@@ -6,12 +6,12 @@ de contribución viven en `AGENTS.md`, `CONTRIBUTING.md` y
 `docs/PEDAGOGICAL-STANDARD.md`; aquí se describe el producto educativo.
 
 El programa vigente es de 624 posiciones de clase en 52 partes (ADR-007), todas
-desarrolladas (`SE-001`–`SE-624`; la Parte 51 se añadió por ADR-008). El número no es una cuota:
+desarrolladas (`SE-P00-C001`–`SE-P51-C012`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
 cualquier ampliación debe resolver una brecha real y respetar la
 prioridad **calidad > profundidad > coherencia > cantidad**.
 
 El mandato completo, las brechas transversales y la acción específica pendiente para
-cada uno de los IDs `SE-001`–`SE-612` (más la Parte 51, `SE-613`–`SE-624`) se conservan en el
+cada una de las clases de los bloques 00–50 (más la Parte 51, `SE-P51-C001`–`SE-P51-C012`) se conservan en el
 [`plan maestro de auditoría y mejora curricular`](docs/MASTER-CURRICULUM-IMPLEMENTATION-PLAN.md).
 Ese plan es el backlog operativo recuperable; este roadmap continúa siendo la fuente
 de verdad sobre el producto educativo y su secuencia.
@@ -19,7 +19,7 @@ de verdad sobre el producto educativo y su secuencia.
 ## Estado verificable de partida
 
 - La arquitectura curricular define 8 etapas, 52 partes y 624 posiciones de clase, de
-  `SE-001` a `SE-624`, en secuencia pedagógica (la inteligencia artificial al final). Qué
+  `SE-P00-C001` a `SE-P51-C012`, en secuencia pedagógica (la inteligencia artificial al final). Qué
   partes están desarrolladas lo decide el contenido real (`content/part-NN/`), no este
   documento: el estado vigente y sus contadores se generan en [`STATUS.md`](STATUS.md) y
   `catalog.json` (ver
@@ -29,8 +29,8 @@ de verdad sobre el producto educativo y su secuencia.
   navegación, con laboratorios ejecutables en las Partes 01–05 y experimentos reproducibles
   en las Partes 23, 26, 28, 30, 34, 37–39, 41–42 y 43–50; falta una revisión editorial humana
   independiente. No quedan borradores ni estructuras sin desarrollar entre esas 624
-  posiciones; las Partes 34 y 42 (`SE-409`–`SE-420` y `SE-505`–`SE-516`) se incorporaron
-  después de reservarlas por ADR-007; la Parte 51 (`SE-613`–`SE-624`) se añadió al final por
+  posiciones; las Partes 34 y 42 (`SE-P34-C001`–`SE-P34-C012` y `SE-P42-C001`–`SE-P42-C012`) se incorporaron
+  después de reservarlas por ADR-007; la Parte 51 (`SE-P51-C001`–`SE-P51-C012`) se añadió al final por
   ADR-008 sin renumerar nada.
 - El alcance se amplió tres veces.
   [`ADR-004`](docs/adr/ADR-004-expand-to-540-class-scope.md) llevó el alcance de 480 a 540
@@ -191,7 +191,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 4. **Cerrar brechas verificadas:** contrastar con SWEBOK, ISO/IEC/IEEE 12207, 15288,
    29148, ISO/IEC 25010/SQuaRE, ACM/IEEE CS2023, OWASP, NIST, CNCF, OpenSSF, SLSA,
    DORA, Google SRE, WCAG/W3C y documentación oficial vigente.
-5. **Expandir solo con justificación:** añadir clases después de `SE-624` únicamente si
+5. **Expandir solo con justificación:** añadir clases al final de un bloque (con el siguiente número local libre) únicamente si
    una auditoría demuestra que una competencia no cabe con profundidad y sin duplicar
    repositorios especializados. Toda adición actualiza navegación, rutas, evaluación,
    bibliografía y métricas en el mismo cambio.
@@ -215,13 +215,13 @@ actividad reproducible, fuentes próximas, portal regenerado y gates verdes.
 | 9 | Partes 23, 26, 28, 30, 37, 45 y 46–50 | runtimes, patrones, estilos, ingeniería de datos, sistemas críticos, metodologías, IA asistida, agentes, patrones agénticos y ML en producción | desarrolladas (ampliaciones de ADR-004 y ADR-006), a falta de revisión editorial humana independiente |
 | 10 | Partes 34 y 42 | SaaS y plataformas de producto; ingeniería del caos | desarrolladas (partes nuevas de ADR-007), a falta de revisión editorial humana independiente |
 | 11 | Integración transversal | glosario relacional, bibliografía temática, rutas, cuatro proyectos integradores y casos HECHOS/INTERPRETACIÓN/LECCIONES | actualizar junto con cada parte; no dejar una reconciliación final masiva |
-| 12 | Auditoría de expansión | brechas residuales con competencia, artefacto y secuencia propias | no habilitada todavía: primero intentar integración en `SE-001`–`SE-612` |
+| 12 | Auditoría de expansión | brechas residuales con competencia, artefacto y secuencia propias | no habilitada todavía: primero intentar integración en las clases existentes |
 
 Las brechas candidatas siguen siendo métodos formales aplicados, GreenOps medible,
 InnerSource/OSPO, DevEx/SPACE, API en tiempo real, estimación probabilística,
 compliance engineering, rutas Staff/Principal/Manager y retiro seguro. Cada candidata
 debe documentar por qué no cabe con profundidad en una clase existente antes de recibir
-un ID posterior a `SE-624`.
+un código nuevo; ningún código existente se reutiliza ni se renumera.
 
 ## Anexos profesionales
 

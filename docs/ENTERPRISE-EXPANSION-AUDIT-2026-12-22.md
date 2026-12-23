@@ -1,5 +1,7 @@
 # Auditoría de cobertura — ampliación de arquitectura empresarial, datos estadísticos e infraestructura (2026-12-22)
 
+> **Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
+
 Documento operativo de [ADR-008](adr/ADR-008-enterprise-solutions-and-statistical-architecture-expansion.md).
 Conserva el mandato recibido el 2026-12-22 en forma de matriz, porque el chat no es una fuente
 canónica (`AGENTS.md`). Línea base verificada sobre `origin/main` (`f11a5057`): 51 partes, 612

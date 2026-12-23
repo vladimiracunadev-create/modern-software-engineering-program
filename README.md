@@ -115,7 +115,7 @@ contrasta con fuentes que representan distintas dimensiones de la disciplina:
 Las fuentes se conservan como datos auditables, no como bibliografía decorativa:
 
 - [línea base de fuentes](sources/baseline.json): estándares, especificaciones y documentación oficial;
-- [registro por clase](sources/class-sources.json): fuentes asignadas a `SE-001`–`SE-288`;
+- [registro por clase](sources/class-sources.json): fuentes asignadas a las clases `SE-P00-C001`–`SE-P23-C012`;
 - [fuentes de fase 3](sources/phase3.json) y [fase 4](sources/phase4.json): cobertura por parte;
 - [trazabilidad pedagógica](sources/pedagogical/): afirmación, evidencia, error conceptual y límite;
 - [política de fuentes](docs/SOURCES.md): autoridad, vigencia y tratamiento de material obsoleto.

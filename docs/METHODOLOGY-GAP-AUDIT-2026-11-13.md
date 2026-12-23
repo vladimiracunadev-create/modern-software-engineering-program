@@ -1,5 +1,7 @@
 # Auditoría de brechas: metodologías de desarrollo en la era de la IA
 
+> **Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
+
 > [!NOTE]
 > **Documento histórico.** Los identificadores `SE-nnn` y los números de parte de este texto usan la
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para

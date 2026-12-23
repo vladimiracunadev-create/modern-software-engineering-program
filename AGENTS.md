@@ -9,7 +9,7 @@ trabajo después de una compactación de contexto, relee también
 [`docs/PROGRAM-ARCHITECTURE.md`](docs/PROGRAM-ARCHITECTURE.md) y la auditoría de
 cobertura vigente. Relee además el
 [`plan maestro de implementación`](docs/MASTER-CURRICULUM-IMPLEMENTATION-PLAN.md),
-que conserva el mandato completo y el análisis de mejora de `SE-001` a `SE-624`.
+que conserva el mandato completo y el análisis de mejora de las 624 clases (`SE-P00-C001` a `SE-P51-C012`; el plan conserva la numeración global `SE-NNN` como registro fechado).
 El roadmap define el programa; este archivo define cómo trabajan los agentes. El
 chat no sustituye esas fuentes canónicas.
 
@@ -22,7 +22,7 @@ Reglas no negociables:
 - publica en el portal el contenido íntegro de la clase, no una ficha que remite a GitHub;
 - vincula fuentes reales a las afirmaciones que sustentan;
 - conserva alcance, conteos, README, Pages y About coherentes con la evidencia real;
-- usa la secuencia pedagógica vigente (52 partes, `SE-001`–`SE-624`; ADR-007 y ADR-008): las Partes 34 y 42 están
+- usa la secuencia pedagógica vigente (52 bloques, identificadores locales `SE-Pnn-Cnnn`; ADR-007, ADR-008 y ADR-009; `curriculum/manifest.json` es la fuente canónica): las Partes 34 y 42 están
   reservadas y las citas anteriores al 2026-11-23 se traducen con `docs/ID-MIGRATION.md`;
 - publica una parte por commit, después de validación estructural y cualitativa.
 

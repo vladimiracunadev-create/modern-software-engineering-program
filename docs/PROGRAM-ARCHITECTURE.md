@@ -18,7 +18,7 @@ conteos actuales. La fuente editable está en `scripts/build_program_blueprint.p
 | --- | ---: | --- |
 | Etapas | 8 | especificadas |
 | Partes | 51 desarrolladas | calculadas desde `content/part-NN/` (ver `STATUS.md`) |
-| Clases | 624 desarrolladas | al 2026-12-22, `SE-001`–`SE-624`, a falta de revisión editorial humana independiente |
+| Clases | 624 desarrolladas | al 2026-12-23, `SE-P00-C001`–`SE-P51-C012` (52 bloques con numeración local, ADR-009), a falta de revisión editorial humana independiente |
 | Clases por parte | 12 | 10 núcleo + taller + proyecto |
 | Horas estimadas | 2.754 de las partes desarrolladas | 54 por parte; sujetas a validación al construir contenido |
 
@@ -188,4 +188,4 @@ validación automática, accesibilidad y una declaración verificable de lo ejec
 
 Al completar esa base —o cuando construirla revele una brecha indivisible— se repite
 la [auditoría de cobertura](PROGRAM-COVERAGE-AUDIT-2026-10-06.md). Solo entonces se
-decide si el siguiente incremento necesita IDs posteriores a `SE-624`.
+decide si el siguiente incremento necesita clases nuevas en un bloque o un bloque nuevo.

@@ -38,7 +38,7 @@ releases del repositorio, como el de las aplicaciones. La página del release li
 
 | Volumen | Para qué sirve |
 | --- | --- |
-| Libro completo | Las 51 partes y 612 clases (`SE-001`–`SE-612`), las 47 guías de rol, los anexos profesionales, los casos de estudio y el glosario, con enlaces internos entre todo. |
+| Libro completo | Las 51 partes y 612 clases (`SE-Pnn-Cnnn`), las 47 guías de rol, los anexos profesionales, los casos de estudio y el glosario, con enlaces internos entre todo. |
 | Etapas A–H | Una etapa del programa por volumen, para leer o imprimir por tramos (de 48 a 120 clases). |
 | Anexos profesionales | Licencias, versiones, costo y precio, arquitecturas, niveles de servicio y datos personales. |
 | Casos de estudio | Los casos de éxito y de fallo, con sus esquemas y su vínculo con las clases. |
@@ -111,7 +111,7 @@ No basta con que el build termine: el verificador abre cada PDF y lo compara con
 fuentes.
 
 - páginas, metadatos, idioma y SHA-256 frente al manifiesto;
-- partes, clases (`SE-001`–`SE-612`), casos, guías de rol y términos de glosario presentes
+- partes, clases (`SE-Pnn-Cnnn`), casos, guías de rol y términos de glosario presentes
   y en el orden del currículo;
 - figuras: una marca invisible `fig:<archivo>.svg` por figura de origen, comparada con la
   cuenta de las páginas fuente;

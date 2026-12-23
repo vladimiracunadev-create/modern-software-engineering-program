@@ -954,7 +954,7 @@ def site_page(
     following: dict | None,
 ) -> str:
     content, headings = markdown_to_html(markdown, "classes", lesson["path"])
-    phase = ps.part_phase(int(part["id"])) or 4
+    phase = ps.class_phase(lesson["id"]) or 4
     toc = "".join(f'<li><a href="#{anchor}">{html.escape(label)}</a></li>' for anchor, label in headings)
     repository_url = f"https://github.com/vladimiracunadev-create/modern-software-engineering-program/tree/main/{lesson['path']}"
     previous_link = f'<a href="{nav.lesson_href(previous)}">← {previous["id"]}</a>' if previous else '<span>Inicio</span>'
@@ -1077,6 +1077,8 @@ def expected_files(program: dict) -> dict[Path, str]:
         if ps.part_phase(int(part["id"])) != 3:
             continue
         for lesson in part["lessons"]:
+            if ps.class_phase(lesson["id"]) != 3:
+                continue
             _, _, previous, following = entries[lesson["id"]]
             directory = ROOT / lesson["path"]
             if lesson["id"] in PUBLISHED_EDITORIAL_IDS:

@@ -34,7 +34,7 @@ def main() -> int:
 
     for part in program["parts"]:
         for lesson in part["lessons"]:
-            if ps.part_phase(int(part["id"])) != 4:
+            if ps.class_phase(lesson["id"]) != 4:
                 continue
             count += 1
             directory = ROOT / lesson["path"]

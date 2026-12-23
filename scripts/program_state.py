@@ -53,13 +53,32 @@ def class_part(code: str) -> int:
     return int(cm.class_by_code(code)["block_id"])
 
 
+AMPLIACION = "ampliacion-2026-12"  # cohorte de las clases añadidas después de la fase 4 (DIAGNOSTICO-DE-BLOQUES)
+
+
+def is_contract_class(code: str) -> bool:
+    """False para las clases añadidas por la ampliación: llevan texto editorial íntegro, sin actividad ni rúbrica de fase 3 o 4."""
+    return cm.class_by_code(code).get("cohort") != AMPLIACION
+
+
 def class_phase(code: str) -> int | None:
-    return part_phase(class_part(code))
+    """Fase de contratos de una clase: la de su bloque, salvo que sea de la ampliación."""
+    return part_phase(class_part(code)) if is_contract_class(code) else None
 
 
 def class_ids(part_number: int) -> list[str]:
     """Códigos de las clases de un bloque, en su orden pedagógico."""
     return [c["id"] for c in cm.block_classes(f"{part_number:02d}")]
+
+
+def is_legacy_class(code: str) -> bool:
+    """Clase del programa original (SE-001–SE-624): las que tienen una fila en el mapa de migración."""
+    return is_contract_class(code)
+
+
+def contract_class_ids(part_number: int) -> list[str]:
+    """Clases de un bloque que están dentro de los contratos de fase 3 y 4 (excluye la ampliación)."""
+    return [code for code in class_ids(part_number) if is_contract_class(code)]
 
 
 def part_first_class(part_number: int) -> str:

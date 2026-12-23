@@ -120,7 +120,7 @@ def validate_program_blueprint() -> None:
     partial = ps.partial_parts()
     if partial:
         raise AssertionError(
-            f"Parts with incomplete content (README plus 12 classes are all required): {ps.part_ranges(partial)}"
+            f"Parts with incomplete content (README plus every class of the block are required): {ps.part_ranges(partial)}"
         )
     developed = ps.developed_parts()
     if payload["part_count"] != len(developed) or len(payload["parts"]) != len(developed):
@@ -170,8 +170,8 @@ def validate_program_blueprint() -> None:
         "estimated_hours": hours,
         "phase_3_target": {
             "first_class": ps.part_first_class(ps.PHASE3_PARTS[0]),
-            "last_class": ps.part_last_class(ps.PHASE3_PARTS[-1]),
-            "classes": sum(len(ps.class_ids(n)) for n in ps.PHASE3_PARTS),
+            "last_class": ps.contract_class_ids(ps.PHASE3_PARTS[-1])[-1],
+            "classes": sum(len(ps.contract_class_ids(n)) for n in ps.PHASE3_PARTS),
         },
         "phase_4_target": {
             "parts": [f"{number:02d}" for number in ps.PHASE4_PARTS],
@@ -493,7 +493,8 @@ def validate_master_curriculum_plan() -> None:
     found_ids = [class_id for _, class_id in rows]
     resolved = [cm.resolve(class_id, era="v3") for class_id in found_ids]
     if any(len(item) != 1 for item in resolved) or [item[0]["id"] for item in resolved] != [
-        c["id"] for b in cm.blocks(presentation_order=False) for c in cm.block_classes(b["id"])
+        # las clases de la ampliación no existían cuando se fechó el backlog: no tienen identificador v3
+        c["id"] for b in cm.blocks(presentation_order=False) for c in cm.block_classes(b["id"]) if ps.is_legacy_class(c["id"])
     ]:
         raise AssertionError("Master curriculum plan must cover every manifest class exactly once and in block order")
     for (marker, class_id), item in zip(rows, resolved):

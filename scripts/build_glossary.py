@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import cross_references  # noqa: E402
+import curriculum_manifest  # noqa: E402
 import glossary_compose as gc  # noqa: E402
 import glossary_data as data  # noqa: E402
 import glossary_views as gv  # noqa: E402
@@ -328,6 +329,7 @@ def inventory_markdown(items: list[gc.Entry]) -> str:
 def readme_markdown(items: list[gc.Entry]) -> str:
     c = counts(items)
     n = len(items)
+    class_total = len(curriculum_manifest.classes())
     order = letters(items)
     by_letter = Counter(data.letter_of(e.concept.slug) for e in items)
     letter_links = " · ".join(f"[{l.upper()}](indice/{l}.md) ({by_letter[l]})" for l in order)
@@ -363,7 +365,7 @@ def readme_markdown(items: list[gc.Entry]) -> str:
 
 El glosario reúne **{n} conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
 importa y cómo funciona, da un ejemplo, advierte de errores y límites, lo relaciona con otros conceptos, dice dónde se enseña y
-con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 624 clases, y de las
+con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las {class_total} clases, y de las
 guías de rol; el [inventario](INVENTARIO.md) explica cómo se extrajeron y cómo se normalizaron.
 
 ## Para qué sirve

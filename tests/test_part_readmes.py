@@ -1,6 +1,6 @@
 """Esquema único del README de parte y navegación de clase en las clases desarrolladas.
 
-Cada parte desarrollada explica sus 12 clases en «Guía razonada clase por clase»
+Cada parte desarrollada explica todas sus clases en «Guía razonada clase por clase»
 (sin enlaces sueltos) y, después, reúne todos los enlaces en la tabla de
 «Resumen operativo del recorrido».
 """
@@ -28,11 +28,11 @@ def part_readmes() -> list[Path]:
 
 
 class PartReadmeScheme(unittest.TestCase):
-    def test_there_is_a_readme_per_developed_part_with_12_classes(self) -> None:
+    def test_there_is_a_readme_per_developed_part_with_all_its_classes(self) -> None:
         readmes = part_readmes()
         self.assertEqual(len(readmes), len(ps.developed_parts()))
         for readme in readmes:
-            self.assertEqual(len(list(readme.parent.glob("SE-*.md"))), 12, readme)
+            self.assertEqual(len(list(readme.parent.glob("SE-*.md"))), len(ps.class_ids(int(readme.parent.name[5:]))), readme)
 
     def test_summary_table_follows_the_guide_and_links_every_class_of_the_block(self) -> None:
         for readme in part_readmes():
@@ -44,7 +44,8 @@ class PartReadmeScheme(unittest.TestCase):
             self.assertLess(guide_at, summary_at, f"{part}: el resumen debe ir después de la guía")
             end = next((i for i in range(summary_at + 1, len(lines)) if lines[i].startswith("## ")), len(lines))
             rows = [line for line in lines[summary_at:end] if line.startswith("| [SE-")]
-            expected = sorted(p.stem for p in readme.parent.glob("SE-*.md"))
+            expected = ps.class_ids(int(readme.parent.name[5:]))
+            self.assertEqual(sorted(expected), sorted(p.stem for p in readme.parent.glob("SE-*.md")), f"{part}: el manifiesto y los archivos de clase difieren")
             self.assertEqual(len(rows), len(expected), f"{part}: la tabla debe tener una fila por clase del bloque")
             seen = []
             for row in rows:

@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "curriculum.yaml"
 CATALOG = ROOT / "catalog.json"
 
-PHASE_3_TARGET_END = sum(len(state.class_ids(n)) for n in state.PHASE3_PARTS)  # clases de los bloques con contratos de fase 3
-PHASE_4_CLASS_COUNT = sum(len(state.class_ids(n)) for n in state.PHASE4_PARTS)
+PHASE_3_TARGET_END = sum(len(state.contract_class_ids(n)) for n in state.PHASE3_PARTS)  # clases de los bloques con contratos de fase 3
+PHASE_4_CLASS_COUNT = sum(len(state.contract_class_ids(n)) for n in state.PHASE4_PARTS)
 
 STAGES = [(stage["id"], stage["title"]) for stage in cm.stages()]  # etapas del manifiesto
 
@@ -64,7 +64,7 @@ def build_payload() -> dict:
         "baseline_date": "2026-09-30",
         "phase_3_target": {
             "first_class": state.part_first_class(state.PHASE3_PARTS[0]),
-            "last_class": state.part_last_class(state.PHASE3_PARTS[-1]),
+            "last_class": state.contract_class_ids(state.PHASE3_PARTS[-1])[-1],
             "classes": PHASE_3_TARGET_END,
         },
         "phase_4_target": {

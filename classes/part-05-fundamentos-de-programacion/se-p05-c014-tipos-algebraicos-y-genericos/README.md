@@ -126,9 +126,9 @@ Las variantes se definen con `@dataclass(frozen=True)`: sus campos no se pueden 
 
 ### 5. Genéricos: qué prometen y qué no
 
-Un **tipo genérico** se escribe con un parámetro de tipo: `list[int]`, o una clase propia `Caja[T]` con `T = TypeVar("T")` y `Generic[T]`. Para un verificador estático, `ultimo(xs: list[T]) -> T` dice que lo devuelto es del tipo de los elementos. En ejecución esa información **se borra**: `list[int]` y `list[str]` son la misma clase, `Caja[int]("texto")` crea la caja sin error, y `isinstance(x, list[int])` lanza `TypeError` porque el intérprete no puede comprobarlo.
+Un **tipo genérico** se escribe con un parámetro de tipo: `list[int]`, o una clase propia `Caja[T]` con `T = TypeVar("T")` y `Generic[T]`. Para un verificador estático, `ultimo(xs: list[T]) -> T` dice que lo devuelto es del tipo de los elementos. En ejecución esa información **se borra**: `list[int]` y `list[str]` son la misma clase, `Caja[int]` creada con el argumento `"texto"` crea la caja sin error, y `isinstance(x, list[int])` lanza `TypeError` porque el intérprete no puede comprobarlo.
 
-El experimento añadió 1 000 valores mezclados, enteros o cadenas elegidos con la semilla 505, a una lista anotada `list[int]`: **489** eran cadenas y Python no lanzó ningún error; `isinstance(xs, list[int])` lanzó `TypeError`, y `Caja[int]("no es entero")` guardó un `str`.
+El experimento añadió 1 000 valores mezclados, enteros o cadenas elegidos con la semilla 505, a una lista anotada `list[int]`: **489** eran cadenas y Python no lanzó ningún error; `isinstance(xs, list[int])` lanzó `TypeError`, y `Caja[int]` creada con `"no es entero"` guardó un `str`.
 
 ![Barras con 1 000 valores añadidos a una lista anotada list[int]: 489 son cadenas y Python no lanza ningún error; la anotación solo la usa un verificador estático.](../../../content/part-05/figures/se-p05-c014-valores-aceptados-por-una-anotacion-generica.svg)
 

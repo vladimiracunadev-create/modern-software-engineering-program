@@ -757,7 +757,8 @@ def render_grouped_map(
     classes: dict[str, dict[str, str]],
     parts: dict[str, dict[str, object]],
 ) -> str:
-    """README raíz: una tabla por familia gruesa y el detalle colapsado debajo."""
+    """README raíz: una tabla por familia gruesa. El detalle por rol vive en su guía y en el índice de roles:
+    GitHub corta la vista de un README a 500 KiB y el detalle completo lo llevó a 600 KB, con lo que el pie desaparecía."""
     listed = [filename for _, roles in ROLE_GROUPS for filename, _ in roles]
     if sorted(listed) != sorted(PROFILES):
         raise AssertionError("ROLE_GROUPS no coincide con los perfiles de rol")
@@ -777,17 +778,7 @@ def render_grouped_map(
             blocks.append(
                 f"| [{title}](roles/{filename}) — {focus} | {part_cells} | {project[0]} |"
             )
-        blocks.extend(
-            (
-                "",
-                "<details>",
-                f"<summary>Detalle por rol: clases asociadas y proyecto — {group}</summary>",
-                "",
-            )
-        )
-        for filename, _ in roles:
-            blocks.extend(render_role_detail(filename, classes, parts, from_roles=False))
-        blocks.extend(("</details>", ""))
+        blocks.append("")
     return "\n".join(blocks).rstrip()
 
 
@@ -843,12 +834,13 @@ def planned_notes() -> tuple[str, str]:
 def render_main_map(classes: dict[str, dict[str, str]], parts: dict[str, dict[str, object]]) -> str:
     return f'''### 🧱 Partes núcleo y clases asociadas por rol
 
-Cada fila enlaza la guía del rol y sus partes núcleo (por número de parte). El detalle
-de cada familia —clases asociadas, clases de apoyo y proyecto profesional— se despliega
-debajo de su tabla. Las partes núcleo son la base de la capacidad; las clases asociadas
-activan decisiones concretas del rol; el proyecto permite integrarlas. No es una lista
-de materias optativas: cada guía explica prerrequisitos, límites, trade-offs y evidencia.
-El estado de revisión del contenido se declara una sola vez, en el encabezado.
+Cada fila enlaza la guía del rol, sus partes núcleo (por número de parte) y su proyecto
+profesional. Las clases asociadas, las clases de apoyo y la evidencia de cada rol están en su
+guía y en el [índice profesional](roles/README.md), que las lista por familia. Las partes núcleo
+son la base de la capacidad; las clases asociadas activan decisiones concretas del rol; el
+proyecto permite integrarlas. No es una lista de materias optativas: cada guía explica
+prerrequisitos, límites, trade-offs y evidencia. El estado de revisión del contenido se declara
+una sola vez, en el encabezado.
 
 {render_grouped_map(classes, parts)}
 

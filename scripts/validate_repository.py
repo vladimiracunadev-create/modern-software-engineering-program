@@ -318,6 +318,10 @@ def validate_role_guides() -> None:
         "Partes núcleo y clases asociadas por rol",
         "<!-- role-map:start -->",
     )
+    # GitHub corta la vista de un README a 500 KiB (512000 bytes): lo que quede después, incluido el pie, no se muestra.
+    readme_bytes = len(root_readme.encode("utf-8"))
+    if readme_bytes > 480_000:
+        raise AssertionError(f"README.md pesa {readme_bytes} bytes; GitHub corta la vista a 512000. Mueve el detalle a otro documento.")
     missing_readme = [token for token in readme_contract if token not in root_readme]
     if missing_readme:
         raise AssertionError(f"Main README presentation contract missing: {missing_readme}")

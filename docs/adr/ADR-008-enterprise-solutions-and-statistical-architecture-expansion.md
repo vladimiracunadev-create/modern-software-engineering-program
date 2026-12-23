@@ -1,6 +1,6 @@
 # ADR-008 — Ampliar el programa con arquitectura empresarial, producción estadística y 14 perfiles de arquitectura
 
-> **Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](../migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
+**Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](../migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
 
 - Estado: aceptada el 2026-12-22 (decisión de alcance; ningún contenido nuevo se publica con este ADR).
 - Contexto: el programa vigente tiene 51 partes y 612 clases (`SE-001`–`SE-612`), 47 guías de rol,

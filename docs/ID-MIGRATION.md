@@ -1,6 +1,6 @@
 # Mapa de migración de identificadores (ADR-007)
 
-> **Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
+**Registro histórico.** Este documento usa la numeración global `SE-NNN` vigente cuando se escribió (ADR-007 o anterior). Desde ADR-009 cada clase se identifica como `SE-Pnn-Cnnn`; la equivalencia está en [`MAPA-MIGRACION-CURRICULAR.csv`](migracion-curricular/MAPA-MIGRACION-CURRICULAR.csv). El texto no se reescribe para conservar el registro.
 
 Este mapa se generó con `scripts/migrate_renumber.py emit-map` y vive también en
 [`ID-MIGRATION.json`](ID-MIGRATION.json), que es la fuente que leen las páginas

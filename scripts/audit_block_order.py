@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Revisión del orden de los bloques frente a sus dependencias declaradas (fase 1 de ADR-009). Solo lectura.
+"""Orden de presentación de los bloques frente a sus dependencias declaradas (fase 1 de ADR-009). Solo lectura.
 
 Construye el grafo bloque -> bloque con los prerrequisitos que cada clase declara, descarta los adelantos revisados
 a mano (``REVIEWED``) y busca, por movimientos de un bloque a la vez, el orden de presentación que minimiza las
-dependencias hacia bloques posteriores. Es una **propuesta** para aprobar, no una decisión: cambia el orden de lectura
-entre etapas, y eso lo decide una persona.
+dependencias hacia bloques posteriores. Decisión aprobada el 2026-12-23: se reordenan siete bloques. El orden se calcula con las dependencias de
+peso 2 o más (una cita aislada no mueve un bloque; se resuelve como prerrequisito externo) y el bloque 37 se
+ubica tras el 41. La pertenencia a etapa **no** cambia: el orden de presentación es independiente de la etapa.
 """
 from __future__ import annotations
 
@@ -19,6 +20,8 @@ import audit_curriculum as ac  # noqa: E402
 
 OUT = ac.OUT
 # Clases cuya cita a un bloque o clase posterior es un adelanto, no un prerrequisito (revisado leyendo la clase).
+MIN_WEIGHT = 2  # una cita aislada no justifica mover un bloque
+PINNED_AFTER = {"37": "41"}  # decisión: sistemas críticos se presenta tras observabilidad
 REVIEWED = {
     "SE-012": "«la Parte 01 podrá aportar…»: anuncia lo que sigue, no lo exige",
     "SE-024": "«se convertirá en insumo de la Parte 02»: anuncia lo que sigue, no lo exige",
@@ -88,7 +91,11 @@ def main() -> int:
     records = ac.load_inventory()
     w = graph(records)
     parts = sorted({r["part"] for r in records})
-    best = best_order(parts, w)
+    strong = Counter({k: v for k, v in w.items() if v >= MIN_WEIGHT})
+    best = best_order(parts, strong)
+    for block, anchor in PINNED_AFTER.items():
+        best.remove(block)
+        best.insert(best.index(anchor) + 1, block)
     pos = {p: i for i, p in enumerate(best)}
     title = {r["part"]: r["part_title"] for r in records}
     stage = {r["part"]: r["stage"] for r in records}
@@ -96,9 +103,9 @@ def main() -> int:
     left = sorted(((a, b, n) for (a, b), n in w.items() if pos[b] > pos[a]))
     moved = movers(best, parts)
     lines = ["# Revisión del orden de bloques", "",
-             "Generado por `scripts/audit_block_order.py`. **Propuesta pendiente de aprobación**; no se aplica ningún cambio.", "",
+             "Generado por `scripts/audit_block_order.py`. **Orden aprobado** (2026-12-23); aún no está aplicado en la navegación, que sigue el número de bloque hasta la fase 6.", "",
              f"- Dependencias declaradas entre bloques distintos: {sum(w.values())} en {len(w)} pares.",
-             f"- Dependencias hacia un bloque posterior con el orden actual: **{violations(parts, w)}**; con el orden propuesto: **{violations(best, w)}**.",
+             f"- Dependencias hacia un bloque posterior con el orden actual: **{violations(parts, w)}**; con el orden aprobado: **{violations(best, w)}**.",
              f"- Adelantos revisados y descartados ({len(REVIEWED)}): " + "; ".join(f"{k} ({v})" for k, v in REVIEWED.items()) + ".", "",
              "## Bloques con dependencias hacia bloques posteriores (orden actual)", "", "| Bloque | Etapa | Depende de (bloque: n.º de citas) |", "|---|---|---|"]
     fwd: dict[str, list[str]] = {}
@@ -107,7 +114,7 @@ def main() -> int:
             fwd.setdefault(a, []).append(f"{b}: {n}")
     for a, items in fwd.items():
         lines.append(f"| {a} · {title[a]} | {stage[a]} | " + ", ".join(items) + " |")
-    lines += ["", "## Orden de presentación propuesto", "",
+    lines += ["", "## Orden de presentación aprobado", "",
               "Cada bloque conserva su identidad (UID, ruta y contenido); solo cambia el lugar en que se presenta.", "",
               "| Posición | Bloque | Etapa | Antes |", "|---:|---|---|---:|"]
     lines.insert(len(lines) - 2, "En negrita, los bloques que cambian de lugar; el resto conserva su orden relativo.")
@@ -115,22 +122,20 @@ def main() -> int:
     for i, p in enumerate(best, 1):
         mark = "**" if p in moved else ""
         lines.append(f"| {i} | {mark}{p} · {title[p]}{mark} | {stage[p]} | {base_pos[p] + 1} |")
-    lines += ["", "## Dependencias que persisten con el orden propuesto", ""]
-    lines += [f"- Bloque {a} cita al bloque {b} ({n} vez/veces): requiere decidir si la clase pasa a prerrequisito externo o se mueve." for a, b, n in left] or ["- ninguna"]
-    lines += ["", "## Alternativas", "",
-              "1. **Reordenar bloques** (esta propuesta): las dependencias quedan hacia atrás. Mueve bloques entre etapas (p. ej. Runtimes, de la etapa D, pasaría tras la seguridad de la etapa F), así que exige reasignar la etapa de esos bloques.",
-              "2. **Conservar el orden y declarar prerrequisitos externos**: cada clase afectada dice que depende de un bloque posterior y lo marca como lectura previa. No mueve nada, pero el estudiante lineal se topa con la dependencia.",
-              "3. **Mixta**: reordenar solo los bloques con más dependencias y resolver el resto con prerrequisitos externos.", "",
+    lines += ["", "## Dependencias que persisten con el orden aprobado", ""]
+    lines += [f"- Bloque {a} cita al bloque {b} ({n} vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita." for a, b, n in left] or ["- ninguna"]
+    lines += ["", "## Etapas", "",
+              "La etapa de cada bloque no cambia. Un bloque movido se presenta en otro punto del recorrido pero sigue listado en su etapa (por ejemplo Runtimes sigue en la etapa D y se lee tras la cadena de suministro). Las páginas de etapa listan sus bloques; el «siguiente bloque» sigue el orden de presentación.", "",
               "## Límites", "",
               "- Solo cuenta lo que las clases declaran en «Prerrequisitos» y «Antes de empezar»; una dependencia implícita no entra.",
               "- Minimiza dependencias por búsqueda local, no por criterio pedagógico: un orden con menos violaciones puede ser peor para quien aprende (carga, motivación, etapa).",
               "- Ningún cambio se aplica sin una decisión explícita y sin trazabilidad en el mapa de migración.", ""]
     report = "\n".join(lines)
-    data = json.dumps({"schema_version": 1, "status": "propuesta", "current": parts, "proposed": best,
-                       "violations_current": violations(parts, w), "violations_proposed": violations(best, w),
+    data = json.dumps({"schema_version": 1, "status": "aprobado", "current": parts, "approved": best, "min_weight": MIN_WEIGHT, "pinned_after": PINNED_AFTER, "moved": moved,
+                       "violations_current": violations(parts, w), "violations_approved": violations(best, w),
                        "reviewed_forward_mentions": REVIEWED, "remaining": [{"from": a, "to": b, "count": n} for a, b, n in left]},
                       ensure_ascii=False, indent=1) + "\n"
-    outs = {OUT / "REVISION-ORDEN-BLOQUES.md": report, OUT / "REVISION-ORDEN-BLOQUES.json": data}
+    outs = {OUT / "ORDEN-BLOQUES.md": report, OUT / "ORDEN-BLOQUES.json": data}
     stale = []
     for p, t in outs.items():
         if args.check:

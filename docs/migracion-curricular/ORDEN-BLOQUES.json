@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "status": "propuesta",
+ "status": "aprobado",
  "current": [
   "00",
   "01",
@@ -55,7 +55,7 @@
   "50",
   "51"
  ],
- "proposed": [
+ "approved": [
   "00",
   "01",
   "02",
@@ -87,20 +87,20 @@
   "32",
   "33",
   "35",
+  "26",
   "36",
+  "28",
   "38",
   "39",
   "23",
   "40",
   "41",
   "37",
+  "34",
   "30",
   "42",
   "43",
   "44",
-  "26",
-  "28",
-  "34",
   "46",
   "47",
   "45",
@@ -109,8 +109,21 @@
   "50",
   "51"
  ],
+ "min_weight": 2,
+ "pinned_after": {
+  "37": "41"
+ },
+ "moved": [
+  "26",
+  "28",
+  "23",
+  "37",
+  "34",
+  "30",
+  "45"
+ ],
  "violations_current": 68,
- "violations_proposed": 2,
+ "violations_approved": 5,
  "reviewed_forward_mentions": {
   "SE-012": "«la Parte 01 podrá aportar…»: anuncia lo que sigue, no lo exige",
   "SE-024": "«se convertirá en insumo de la Parte 02»: anuncia lo que sigue, no lo exige",
@@ -118,6 +131,21 @@
   "SE-505": "«SE-507 los somete a fallas»: adelanto dentro del mismo bloque"
  },
  "remaining": [
+  {
+   "from": "26",
+   "to": "36",
+   "count": 1
+  },
+  {
+   "from": "26",
+   "to": "41",
+   "count": 1
+  },
+  {
+   "from": "26",
+   "to": "43",
+   "count": 1
+  },
   {
    "from": "26",
    "to": "45",

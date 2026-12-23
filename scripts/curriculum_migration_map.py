@@ -11,8 +11,8 @@ Reglas que el mapa fija (ver ``docs/adr/ADR-009-...``):
 * el identificador local sale de la posición dentro del bloque, no de aritmética sobre un total global;
 * los identificadores de épocas anteriores (v2, antes de ADR-007) y vigentes (v3) se conservan como alias con su versión,
   porque un mismo texto ``SE-013`` designó clases distintas en cada época;
-* el orden pedagógico **no** se cambia aquí: la posición nueva es la actual y los candidatos a mover quedan marcados
-  para revisión humana (``pedagogical_review``).
+* la posición de cada clase dentro de su bloque no cambia; el orden de presentación de los bloques sale de ``ORDEN-BLOQUES.json``
+  (aprobado) y los candidatos que quedan abiertos figuran en ``pedagogical_review``.
 """
 from __future__ import annotations
 
@@ -29,8 +29,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit_curriculum as ac  # noqa: E402
 
+from audit_block_order import REVIEWED as REVIEWED_ADVANCES  # noqa: E402
+
 ROOT = ac.ROOT
 OUT = ac.OUT
+ORDER_JSON = OUT / "ORDEN-BLOQUES.json"
 MAP_JSON = OUT / "MAPA-MIGRACION-CURRICULAR.json"
 MAP_CSV = OUT / "MAPA-MIGRACION-CURRICULAR.csv"
 NAMESPACE = "modern-software-engineering-program/class/v1"
@@ -55,11 +58,20 @@ def build() -> tuple[list[dict], dict]:
     existing = {}
     if MAP_JSON.exists():
         existing = {r["legacy_id_v3"]: r["uid"] for r in json.loads(MAP_JSON.read_text(encoding="utf-8"))["classes"]}
+    approved = json.loads(ORDER_JSON.read_text(encoding="utf-8"))["approved"]
+    order = {b: i + 1 for i, b in enumerate(approved)}
+    by_class = {r["legacy_id_v3"]: r for r in inventory}
     review = defaultdict(list)
     for d in audit["forward_class_dependencies"]:
-        review[d["class"]].append(f"prerrequisito {d['depends_on']} está en un bloque o posición posterior")
+        a, b = by_class[d["class"]]["part"], by_class[d["depends_on"]]["part"]
+        if (a != b and order[b] < order[a]) or d["class"] in REVIEWED_ADVANCES:
+            continue  # resuelta por el orden de presentación aprobado
+        review[d["class"]].append(f"prerrequisito {d['depends_on']}: pasar a prerrequisito externo o lectura previa explícita")
     for d in audit["forward_part_dependencies"]:
-        review[d["class"]].append(f"cita la Parte {d['part_ref']:02d}, posterior a la suya")
+        a, b = by_class[d["class"]]["part"], f"{d['part_ref']:02d}"
+        if order[b] < order[a] or d["class"] in REVIEWED_ADVANCES:
+            continue
+        review[d["class"]].append(f"cita la Parte {b}, que se presenta después: pasar a prerrequisito externo")
     rows = []
     for r in inventory:
         part, pos = r["part"], r["position_in_part"]
@@ -75,11 +87,11 @@ def build() -> tuple[list[dict], dict]:
             ],
             "legacy_id_v3": r["legacy_id_v3"], "legacy_id_v2": r["legacy_id_v2"],
             "stage_id": r["stage"], "block_id_old": r["part"], "block_id_new": part,
-            "position_old": pos, "position_new": pos,
+            "position_old": pos, "position_new": pos, "block_order_new": order[part],
             "title": r["title"], "kind": r["kind"], "hours": r["hours"],
             "path_old": r["legacy_path"], "path_new": f"{part_dir}/se-p{part}-c{pos:03d}-{slug}",
             "url_old": f"classes/{r['legacy_id_v3']}.html", "url_new": f"classes/{new_id}.html",
-            "reason": "numeración local por bloque (ADR-009); el orden pedagógico no cambia en esta fase",
+            "reason": "numeración local por bloque y orden de presentación de bloques aprobado (ADR-009)",
             "pedagogical_review": review.get(r["legacy_id_v3"], []),
             "status": "simulado",
         })
@@ -110,11 +122,11 @@ def check(rows: list[dict]) -> dict:
 def to_csv(rows: list[dict]) -> str:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["uid", "new_id", "legacy_id_v3", "legacy_id_v2", "stage_id", "block_id_old", "block_id_new", "position_old", "position_new",
+    w.writerow(["uid", "new_id", "legacy_id_v3", "legacy_id_v2", "stage_id", "block_id_old", "block_id_new", "position_old", "position_new", "block_order_new",
                 "title", "kind", "hours", "path_old", "path_new", "url_old", "url_new", "reason", "pedagogical_review", "status"])
     for r in rows:
         w.writerow([r["uid"], r["new_id"], r["legacy_id_v3"], r["legacy_id_v2"] or "", r["stage_id"], r["block_id_old"], r["block_id_new"],
-                    r["position_old"], r["position_new"], r["title"], r["kind"], r["hours"], r["path_old"], r["path_new"], r["url_old"], r["url_new"],
+                    r["position_old"], r["position_new"], r["block_order_new"], r["title"], r["kind"], r["hours"], r["path_old"], r["path_new"], r["url_old"], r["url_new"],
                     r["reason"], " | ".join(r["pedagogical_review"]), r["status"]])
     return buf.getvalue()
 

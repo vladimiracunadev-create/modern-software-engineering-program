@@ -1,6 +1,7 @@
 """Pruebas del mapa de migración curricular en simulación (ADR-009, fase 3)."""
 from __future__ import annotations
 
+import json
 import re
 import sys
 import unittest
@@ -43,6 +44,13 @@ class MigrationMapTests(unittest.TestCase):
         # los bloques 01 en adelante conservan identificador, UID y ruta
         again = {r["uid"]: (r["block_id_new"], r["new_id"], r["path_new"]) for r in self.rows if r["block_id_new"] != "00"}
         self.assertEqual(other, again)
+
+    def test_approved_block_order_is_a_permutation_with_seven_movers(self) -> None:
+        order = json.loads((ROOT / "docs" / "migracion-curricular" / "ORDEN-BLOQUES.json").read_text(encoding="utf-8"))
+        self.assertEqual(sorted(order["current"]), sorted(order["approved"]))
+        self.assertEqual({"23", "26", "28", "30", "34", "37", "45"}, set(order["moved"]))
+        self.assertLess(order["violations_approved"], order["violations_current"])
+        self.assertEqual({r["block_id_new"]: r["block_order_new"] for r in self.rows}["23"], order["approved"].index("23") + 1)
 
     def test_reused_old_ids_are_reported_so_aliases_carry_their_numbering_version(self) -> None:
         self.assertGreater(len(self.result["reused_v2_ids"]), 0)

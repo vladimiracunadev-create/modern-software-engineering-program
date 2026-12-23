@@ -1,6 +1,6 @@
 # ADR-009 — Modularización curricular, numeración local y evolución independiente de bloques
 
-- Estado: **propuesta** del 2026-12-23. No se acepta hasta que las fases 4 a 13 pasen en la rama
+- Estado: **propuesta** del 2026-12-23; el orden de bloques de abajo está aprobado. No se acepta hasta que las fases 4 a 13 pasen en la rama
   `reestructuracion-curricular` y una persona la apruebe; mientras tanto `main` conserva `SE-NNN`.
 - Sustituye parcialmente, **cuando se acepte**, a [ADR-007](ADR-007-pedagogical-renumbering-and-new-parts.md) en lo que
   fija la identidad de una clase por su número global (`new = 12 * parte + posición`) y la forma «12 clases por parte».
@@ -80,10 +80,15 @@ identificadores `SE-NNN`; el PDF y las apps se regeneran con el nuevo modelo sol
 
 ## Reordenamiento pedagógico
 
-La auditoría de fase 1 marca candidatos, no decisiones: 58 prerrequisitos de clase apuntan a una clase posterior y 15 citas de
-parte apuntan a una parte posterior, concentrados en las Partes 23 (22), 30 (13), 34 (10) y 28 (8). Cada candidato se resuelve
-leyendo la clase: mover la clase, mover el prerrequisito, o declararlo prerrequisito externo. Ninguna clase se mueve sin
-justificación escrita en el mapa. Esta fase **no** reordena.
+La auditoría de fase 1 marcó 58 prerrequisitos de clase hacia clases posteriores y 15 citas hacia partes posteriores. Leídos uno
+por uno: 4 son adelantos (SE-012, SE-024, SE-416 y SE-505) y los demás apuntan a siete bloques. **Decisión (2026-12-23):** se
+reordena la presentación de los bloques 23, 26, 28, 30, 34, 37 y 45; las dependencias hacia atrás bajan de 68 a 5. Detalle,
+orden y límites en [`ORDEN-BLOQUES.md`](../migracion-curricular/ORDEN-BLOQUES.md).
+
+- El orden de presentación es un dato del manifiesto, independiente de la etapa: cada bloque conserva su etapa, su UID y su ruta.
+- Una cita aislada (peso 1) no mueve un bloque: las cinco que persisten (bloque 26 hacia 36, 41, 43 y 45; bloque 28 hacia 45)
+  y SE-313, SE-320, SE-322 y SE-343 se corrigen en la clase como prerrequisito externo o lectura previa explícita.
+- El orden se **aplica** a la navegación en la fase 6; hasta entonces `main` y la rama siguen el número de bloque.
 
 ## Consecuencias
 

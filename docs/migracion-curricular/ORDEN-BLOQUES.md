@@ -1,9 +1,9 @@
 # Revisión del orden de bloques
 
-Generado por `scripts/audit_block_order.py`. **Propuesta pendiente de aprobación**; no se aplica ningún cambio.
+Generado por `scripts/audit_block_order.py`. **Orden aprobado** (2026-12-23); aún no está aplicado en la navegación, que sigue el número de bloque hasta la fase 6.
 
 - Dependencias declaradas entre bloques distintos: 304 en 136 pares.
-- Dependencias hacia un bloque posterior con el orden actual: **68**; con el orden propuesto: **2**.
+- Dependencias hacia un bloque posterior con el orden actual: **68**; con el orden aprobado: **5**.
 - Adelantos revisados y descartados (4): SE-012 («la Parte 01 podrá aportar…»: anuncia lo que sigue, no lo exige); SE-024 («se convertirá en insumo de la Parte 02»: anuncia lo que sigue, no lo exige); SE-416 («se desarrolla en SE-417»: adelanto dentro del mismo bloque); SE-505 («SE-507 los somete a fallas»: adelanto dentro del mismo bloque).
 
 ## Bloques con dependencias hacia bloques posteriores (orden actual)
@@ -18,7 +18,7 @@ Generado por `scripts/audit_block_order.py`. **Propuesta pendiente de aprobació
 | 37 · Sistemas críticos, tiempo real y normas de seguridad | F | 41: 1 |
 | 45 · Metodologías de desarrollo: de TDD a ODD | H | 46: 1, 47: 3 |
 
-## Orden de presentación propuesto
+## Orden de presentación aprobado
 
 Cada bloque conserva su identidad (UID, ruta y contenido); solo cambia el lugar en que se presenta.
 
@@ -57,20 +57,20 @@ En negrita, los bloques que cambian de lugar; el resto conserva su orden relativ
 | 29 | 32 · Concurrencia y sistemas distribuidos | E | 33 |
 | 30 | 33 · Cloud, plataforma e infraestructura | E | 34 |
 | 31 | 35 · Estrategia y técnicas de prueba | F | 36 |
-| 32 | 36 · Calidad, rendimiento y resiliencia | F | 37 |
-| 33 | 38 · Seguridad, privacidad y cumplimiento | F | 39 |
-| 34 | 39 · Build, release y cadena de suministro | F | 40 |
-| 35 | **23 · Runtimes y plataformas modernas** | D | 24 |
-| 36 | 40 · CI/CD, IaC y platform engineering | F | 41 |
-| 37 | 41 · Observabilidad, SRE e incidentes | G | 42 |
-| 38 | **37 · Sistemas críticos, tiempo real y normas de seguridad** | F | 38 |
-| 39 | **30 · Ingeniería de datos y plataformas de datos** | E | 31 |
-| 40 | 42 · Ingeniería del caos | G | 43 |
-| 41 | 43 · Mantenimiento y modernización legacy | G | 44 |
-| 42 | 44 · Gestión, liderazgo y práctica profesional | G | 45 |
-| 43 | **26 · Patrones de diseño, empresariales y de resiliencia** | E | 27 |
-| 44 | **28 · Estilos arquitectónicos** | E | 29 |
-| 45 | **34 · SaaS y plataformas de producto** | E | 35 |
+| 32 | **26 · Patrones de diseño, empresariales y de resiliencia** | E | 27 |
+| 33 | 36 · Calidad, rendimiento y resiliencia | F | 37 |
+| 34 | **28 · Estilos arquitectónicos** | E | 29 |
+| 35 | 38 · Seguridad, privacidad y cumplimiento | F | 39 |
+| 36 | 39 · Build, release y cadena de suministro | F | 40 |
+| 37 | **23 · Runtimes y plataformas modernas** | D | 24 |
+| 38 | 40 · CI/CD, IaC y platform engineering | F | 41 |
+| 39 | 41 · Observabilidad, SRE e incidentes | G | 42 |
+| 40 | **37 · Sistemas críticos, tiempo real y normas de seguridad** | F | 38 |
+| 41 | **34 · SaaS y plataformas de producto** | E | 35 |
+| 42 | **30 · Ingeniería de datos y plataformas de datos** | E | 31 |
+| 43 | 42 · Ingeniería del caos | G | 43 |
+| 44 | 43 · Mantenimiento y modernización legacy | G | 44 |
+| 45 | 44 · Gestión, liderazgo y práctica profesional | G | 45 |
 | 46 | 46 · Desarrollo de software asistido por IA | H | 47 |
 | 47 | 47 · SPEC, agentes y ciclo de vida agentic | H | 48 |
 | 48 | **45 · Metodologías de desarrollo: de TDD a ODD** | H | 46 |
@@ -79,16 +79,17 @@ En negrita, los bloques que cambian de lugar; el resto conserva su orden relativ
 | 51 | 50 · Machine learning en producción y MLOps | H | 51 |
 | 52 | 51 · Arquitectura empresarial y de soluciones | E | 52 |
 
-## Dependencias que persisten con el orden propuesto
+## Dependencias que persisten con el orden aprobado
 
-- Bloque 26 cita al bloque 45 (1 vez/veces): requiere decidir si la clase pasa a prerrequisito externo o se mueve.
-- Bloque 28 cita al bloque 45 (1 vez/veces): requiere decidir si la clase pasa a prerrequisito externo o se mueve.
+- Bloque 26 cita al bloque 36 (1 vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita.
+- Bloque 26 cita al bloque 41 (1 vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita.
+- Bloque 26 cita al bloque 43 (1 vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita.
+- Bloque 26 cita al bloque 45 (1 vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita.
+- Bloque 28 cita al bloque 45 (1 vez/veces): se resuelve en la clase como prerrequisito externo o lectura previa explícita.
 
-## Alternativas
+## Etapas
 
-1. **Reordenar bloques** (esta propuesta): las dependencias quedan hacia atrás. Mueve bloques entre etapas (p. ej. Runtimes, de la etapa D, pasaría tras la seguridad de la etapa F), así que exige reasignar la etapa de esos bloques.
-2. **Conservar el orden y declarar prerrequisitos externos**: cada clase afectada dice que depende de un bloque posterior y lo marca como lectura previa. No mueve nada, pero el estudiante lineal se topa con la dependencia.
-3. **Mixta**: reordenar solo los bloques con más dependencias y resolver el resto con prerrequisitos externos.
+La etapa de cada bloque no cambia. Un bloque movido se presenta en otro punto del recorrido pero sigue listado en su etapa (por ejemplo Runtimes sigue en la etapa D y se lee tras la cadena de suministro). Las páginas de etapa listan sus bloques; el «siguiente bloque» sigue el orden de presentación.
 
 ## Límites
 

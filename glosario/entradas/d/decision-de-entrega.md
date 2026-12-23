@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **decisión de entrega** es el juicio explícito, con criterios de salida comprobables y defectos conocidos, sobre si se puede construir sobre una especificación ([SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md)). [SE-550](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-550-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md) usa el mismo término de otro modo, en el contexto de IA agéntica: la acción de empujar, abrir un pull request o fusionar, que se separa de la implementación y se decide aparte.
+La **decisión de entrega** es el juicio explícito, con criterios de salida comprobables y defectos conocidos, sobre si se puede construir sobre una especificación ([SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md)). [SE-P45-C010](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c010-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md) usa el mismo término de otro modo, en el contexto de IA agéntica: la acción de empujar, abrir un pull request o fusionar, que se separa de la implementación y se decide aparte.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Entregar una especificación es una decisión con riesgo, no un hito de calendar
 
 ## Cómo funciona
 
-[SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) pide criterios de salida **comprobables**:
+[SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) pide criterios de salida **comprobables**:
 
 - el validador de estructura no produce errores;
 - las mutaciones que el validador no detecta están documentadas;
@@ -24,11 +24,11 @@ Entregar una especificación es una decisión con riesgo, no un hito de calendar
 
 La frase de la clase es que lo que se entrega **incluye lo que se sabe que falta**. Una especificación entregada no es «completa»; es suficiente para construir con el riesgo declarado. El expediente que acompaña a la entrega es el registro de revisión: encabezado, resultados de las comprobaciones, defectos abiertos y la decisión con responsable y fecha. La estimación de defectos restantes se apoya en la detección de defectos con técnicas distintas, y en lo que se sabe de la cobertura del validador (medida con mutaciones).
 
-En el sentido de [SE-550](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-550-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md), la decisión de entrega en desarrollo con agentes es la misma idea de separar el juicio del hacer: el agente puede implementar, pero empujar, abrir un PR o fusionar son acciones que se deciden aparte, con una persona responsable y criterios de salida.
+En el sentido de [SE-P45-C010](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c010-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md), la decisión de entrega en desarrollo con agentes es la misma idea de separar el juicio del hacer: el agente puede implementar, pero empujar, abrir un PR o fusionar son acciones que se deciden aparte, con una persona responsable y criterios de salida.
 
 ## Ejemplo
 
-El encabezado de una especificación entregada dice: «Versión 1.0. Validador: 0 errores. Mutaciones no detectadas: 3 (documentadas). Revisiones: 2 (una de contenido, una de consistencia). Defectos abiertos: 4 (con responsable). Estimación de defectos restantes: entre 2 y 7. Decisión: construir. Responsable: producto. Fecha: …». Quien construye sabe qué riesgo hereda. (Estructura ilustrativa derivada de los criterios de [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md).)
+El encabezado de una especificación entregada dice: «Versión 1.0. Validador: 0 errores. Mutaciones no detectadas: 3 (documentadas). Revisiones: 2 (una de contenido, una de consistencia). Defectos abiertos: 4 (con responsable). Estimación de defectos restantes: entre 2 y 7. Decisión: construir. Responsable: producto. Fecha: …». Quien construye sabe qué riesgo hereda. (Estructura ilustrativa derivada de los criterios de [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,11 +39,11 @@ El encabezado de una especificación entregada dice: «Versión 1.0. Validador: 
 
 ## Límites y cuándo no aplica
 
-Los criterios de salida y las estimaciones de defectos de [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) son supuestos del autor. Para especificaciones pequeñas o exploratorias, el expediente completo es excesivo. Una decisión explícita no elimina el riesgo; lo hace visible y asignado.
+Los criterios de salida y las estimaciones de defectos de [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) son supuestos del autor. Para especificaciones pequeñas o exploratorias, el expediente completo es excesivo. Una decisión explícita no elimina el riesgo; lo hace visible y asignado.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Criterio de salida](../c/criterio-de-salida.md), [Pull request](../p/pull-request.md), [Especificación](../e/especificacion.md), [Sobre](../s/sobre.md), [Camino crítico](../c/camino-critico.md), [Contenido de una especificación](../c/contenido-de-una-especificacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,12 +51,12 @@ Los criterios de salida y las estimaciones de defectos de [SE-156](../../../clas
 
 **Se define o se desarrolla en:**
 
-- [SE-156 — Proyecto: especificación de requisitos revisable](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
-- [SE-550 — ODD: desarrollo orgánico y su contraste con SDD](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-550-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
+- [SE-P12-C012 — Proyecto: especificación de requisitos revisable](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P45-C010 — ODD: desarrollo orgánico y su contraste con SDD](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c010-odd-desarrollo-organico-y-su-contraste-con-sdd/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-039](../../../classes/part-03-redes-internet-y-protocolos/se-039-ipv4-ipv6-subredes-rutas-y-nat/README.md).
+[SE-P03-C003](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c003-ipv4-ipv6-subredes-rutas-y-nat/README.md).
 
 ## Sinónimos y traducción
 

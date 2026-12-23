@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **análisis estático** es el examen del código fuente sin ejecutarlo, mediante reglas sobre su estructura, normalmente sobre su árbol sintáctico, para encontrar patrones de defecto. [SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md) lo define así y [SE-464](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md) lo reutiliza dentro del ciclo de desarrollo seguro. Se contrapone al análisis dinámico, que observa el programa mientras corre.
+El **análisis estático** es el examen del código fuente sin ejecutarlo, mediante reglas sobre su estructura, normalmente sobre su árbol sintáctico, para encontrar patrones de defecto. [SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) lo define así y [SE-P38-C008](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/README.md) lo reutiliza dentro del ciclo de desarrollo seguro. Se contrapone al análisis dinámico, que observa el programa mientras corre.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Decide qué defectos se descartan barato y cuáles no. Un analizador revisa cada
 
 ## Cómo funciona
 
-El código se convierte en un **árbol sintáctico**; una regla es una función que recorre los nodos y señala los que cumplen una condición. En Python, el módulo `ast` expone ese árbol, y [SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md) escribe con él reglas que buscan argumentos por defecto mutables, `except` sin tipo y variables locales sin uso.
+El código se convierte en un **árbol sintáctico**; una regla es una función que recorre los nodos y señala los que cumplen una condición. En Python, el módulo `ast` expone ese árbol, y [SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) escribe con él reglas que buscan argumentos por defecto mutables, `except` sin tipo y variables locales sin uso.
 
 La causa de sus límites está en que las reglas se escriben sobre la **forma**, y la forma no es la intención. De ahí dos clases de error:
 
@@ -25,7 +25,7 @@ Por eso la utilidad de una regla se mide con su **precisión** (qué fracción d
 
 ## Ejemplo
 
-[SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md) genera 300 funciones desde plantillas con semilla fija y siembra defectos con probabilidad conocida: argumento mutable (a veces como caché intencional), `except` sin tipo (a veces seguido de `raise`), variable sin uso (a veces usada con `eval` o con prefijo de guion bajo) y un recorrido que omite el primer elemento. Todas las funciones compilan. Tres reglas con `ast` buscan los tres primeros defectos y la cuarta no tiene regla. El resultado ilustra la tesis: las reglas encuentran lo que tiene forma, producen alguna falsa alarma en los casos intencionales, y el defecto lógico pasa intacto.
+[SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) genera 300 funciones desde plantillas con semilla fija y siembra defectos con probabilidad conocida: argumento mutable (a veces como caché intencional), `except` sin tipo (a veces seguido de `raise`), variable sin uso (a veces usada con `eval` o con prefijo de guion bajo) y un recorrido que omite el primer elemento. Todas las funciones compilan. Tres reglas con `ast` buscan los tres primeros defectos y la cuarta no tiene regla. El resultado ilustra la tesis: las reglas encuentran lo que tiene forma, producen alguna falsa alarma en los casos intencionales, y el defecto lógico pasa intacto.
 
 ```python
 import ast
@@ -40,18 +40,18 @@ def parametros_mutables(codigo):
 
 ## Errores y confusiones comunes
 
-- **El pipeline está verde y el defecto llegó a producción.** La regla no ve esa clase de defecto. Corrección ([SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md)): listar lo que no ve cada comprobación y cubrirlo con revisión o pruebas.
+- **El pipeline está verde y el defecto llegó a producción.** La regla no ve esa clase de defecto. Corrección ([SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md)): listar lo que no ve cada comprobación y cubrirlo con revisión o pruebas.
 - **Las alertas se ignoran.** Precisión baja: se mide, se afina con datos y se apartan las reglas ruidosas.
 - **Confundirlo con una prueba.** No ejecuta nada, así que no demuestra comportamiento.
 - **Tratar cero alertas como ausencia de defectos.** Solo hay ausencia de *esos patrones*.
 
 ## Límites y cuándo no aplica
 
-[SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md) trabaja con datos sintéticos, sin ninguna herramienta comercial ni revisión humana medidas, y las reglas se afinaron con los mismos casos que las evalúan, de modo que sus cifras ilustran el mecanismo, no el rendimiento de un analizador real. No sirve para defectos de lógica, de requisitos o de integración; para eso están las pruebas, la revisión y la observación en ejecución. En seguridad ([SE-464](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md)) complementa, no reemplaza, las pruebas negativas y el modelado de abuso.
+[SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) trabaja con datos sintéticos, sin ninguna herramienta comercial ni revisión humana medidas, y las reglas se afinaron con los mismos casos que las evalúan, de modo que sus cifras ilustran el mecanismo, no el rendimiento de un analizador real. No sirve para defectos de lógica, de requisitos o de integración; para eso están las pruebas, la revisión y la observación en ejecución. En seguridad ([SE-P38-C008](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/README.md)) complementa, no reemplaza, las pruebas negativas y el modelado de abuso.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-433](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-433-modelos-de-calidad-y-atributos-medibles/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P36-C001](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c001-modelos-de-calidad-y-atributos-medibles/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Árbol](./arbol.md), [Estructura](../e/estructura.md), [Regla](../r/regla.md), [Sobre](../s/sobre.md), [Caso de abuso](../c/caso-de-abuso.md), [Cobertura del cambio](../c/cobertura-del-cambio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -59,12 +59,12 @@ def parametros_mutables(codigo):
 
 **Se define o se desarrolla en:**
 
-- [SE-434 — Revisión, análisis estático y quality gates](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
-- [SE-464 — Secure SDLC, abuso y pruebas negativas](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P36-C002 — Revisión, análisis estático y quality gates](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P38-C008 — Secure SDLC, abuso y pruebas negativas](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 **También se usa en** (23 clases más lo mencionan; las que más):
 
-[SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md), [SE-099](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md), [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-188](../../../classes/part-15-procesos-planificacion-y-estimacion/se-188-definition-of-ready-done-y-aceptacion/README.md), [SE-327](../../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md), [SE-435](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-435-carga-estres-picos-y-endurance/README.md), [SE-518](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-518-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md).
+[SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md), [SE-P08-C003](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md), [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-P15-C008](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c008-definition-of-ready-done-y-aceptacion/README.md), [SE-P27-C003](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/README.md), [SE-P36-C003](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c003-carga-estres-picos-y-endurance/README.md), [SE-P43-C002](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c002-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md).
 
 **Aparece en los casos de estudio:** [Knight Capital](../../../casos/fallo/knight-capital.md), [HealthCare.gov](../../../casos/fallo/healthcare-gov.md), [Caída global de Meta](../../../casos/fallo/meta-2021.md), [CrowdStrike](../../../casos/fallo/crowdstrike.md), [Therac-25](../../../casos/fallo/therac-25.md).
 

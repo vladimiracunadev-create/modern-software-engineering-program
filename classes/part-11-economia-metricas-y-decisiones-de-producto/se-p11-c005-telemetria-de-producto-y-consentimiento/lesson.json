@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P11-C005",
+  "title": "Telemetría de producto y consentimiento",
+  "stage": "C",
+  "part": "11",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c005-telemetria-de-producto-y-consentimiento"
+}

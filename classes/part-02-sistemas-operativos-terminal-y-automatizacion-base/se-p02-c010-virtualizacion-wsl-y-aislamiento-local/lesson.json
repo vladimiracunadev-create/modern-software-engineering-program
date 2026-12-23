@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P02-C010",
+  "title": "Virtualización, WSL y aislamiento local",
+  "stage": "A",
+  "part": "02",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "POSIX-2024",
+    "WINDOWS-DOCS",
+    "POWERSHELL-DOCS",
+    "BASH-MANUAL",
+    "SYSTEMD-MAN",
+    "WSL-DOCS"
+  ],
+  "path": "classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local"
+}

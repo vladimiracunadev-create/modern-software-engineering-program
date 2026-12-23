@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **SBOM** (*software bill of materials*, lista de materiales de software) es una lista estructurada de los componentes de un artefacto, con identificador, versión y huella. Es la definición de [SE-472](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md), que trabaja con un esquema simplificado inspirado en CycloneDX.
+Un **SBOM** (*software bill of materials*, lista de materiales de software) es una lista estructurada de los componentes de un artefacto, con identificador, versión y huella. Es la definición de [SE-P39-C004](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md), que trabaja con un esquema simplificado inspirado en CycloneDX.
 
 ## Por qué importa
 
@@ -14,11 +14,11 @@ Responde «¿qué hay dentro de este artefacto?» sin abrirlo y permite saber si
 
 ## Cómo funciona
 
-Cada componente se identifica con un identificador y una versión ([SE-472](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md) recomienda usar *purl*) y con una huella. El SBOM debe cumplir los elementos mínimos (autor, fecha, identificadores) para ser utilizable. Lo que lo hace confiable es su vínculo con el artefacto real: se identifica el sujeto por la huella del artefacto, y se genera desde el bloqueo de dependencias y se contrasta escaneando el artefacto final, no desde el manifiesto.
+Cada componente se identifica con un identificador y una versión ([SE-P39-C004](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md) recomienda usar *purl*) y con una huella. El SBOM debe cumplir los elementos mínimos (autor, fecha, identificadores) para ser utilizable. Lo que lo hace confiable es su vínculo con el artefacto real: se identifica el sujeto por la huella del artefacto, y se genera desde el bloqueo de dependencias y se contrasta escaneando el artefacto final, no desde el manifiesto.
 
 ## Ejemplo
 
-[SE-472](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md) trabaja con 100 proyectos sintéticos cuyos componentes se reparten, por supuesto del autor, en 62 % declarados, 24 % transitivos, 7 % copiados, 4 % enlazados y 3 % descargados en ejecución. Las categorías copiada, enlazada y descargada no aparecen en un manifiesto, por lo que un SBOM generado solo desde el manifiesto queda incompleto.
+[SE-P39-C004](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md) trabaja con 100 proyectos sintéticos cuyos componentes se reparten, por supuesto del autor, en 62 % declarados, 24 % transitivos, 7 % copiados, 4 % enlazados y 3 % descargados en ejecución. Las categorías copiada, enlazada y descargada no aparecen en un manifiesto, por lo que un SBOM generado solo desde el manifiesto queda incompleto.
 
 ## Errores y confusiones comunes
 
@@ -29,11 +29,11 @@ Cada componente se identifica con un identificador y una versión ([SE-472](../.
 
 ## Límites y cuándo no aplica
 
-[SE-472](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md) declara que su SBOM sigue un esquema simplificado inspirado en CycloneDX y que las procedencias son documentos propios con campos cercanos a SLSA e in-toto, no los formatos completos; los 100 proyectos y su composición son supuestos del autor, y no se usó ninguna herramienta generadora de SBOM ni base de vulnerabilidades. Un SBOM describe composición, no seguridad: no dice si un componente es vulnerable ni si fue construido con garantías.
+[SE-P39-C004](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md) declara que su SBOM sigue un esquema simplificado inspirado en CycloneDX y que las procedencias son documentos propios con campos cercanos a SLSA e in-toto, no los formatos completos; los 100 proyectos y su composición son supuestos del autor, y no se usó ninguna herramienta generadora de SBOM ni base de vulnerabilidades. Un SBOM describe composición, no seguridad: no dice si un componente es vulnerable ni si fue construido con garantías.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-471](../../../classes/part-39-build-release-y-cadena-de-suministro/se-471-dependencias-directas-transitivas-y-vendorizacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P39-C003](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Artefacto](../a/artefacto.md), [Componente](../c/componente.md), [Huella](../h/huella.md), [Versión](../v/version.md), [Atestación](../a/atestacion.md), [Package URL](../p/package-url.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -41,11 +41,11 @@ Cada componente se identifica con un identificador y una versión ([SE-472](../.
 
 **Se define o se desarrolla en:**
 
-- [SE-472 — SBOM, procedencia y atestaciones](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
+- [SE-P39-C004 — SBOM, procedencia y atestaciones](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
 
 **También se usa en** (19 clases más lo mencionan; las que más):
 
-[SE-479](../../../classes/part-39-build-release-y-cadena-de-suministro/se-479-taller-verificar-la-procedencia-de-un-release/README.md), [SE-480](../../../classes/part-39-build-release-y-cadena-de-suministro/se-480-proyecto-release-firmado-y-recuperable/README.md), [SE-471](../../../classes/part-39-build-release-y-cadena-de-suministro/se-471-dependencias-directas-transitivas-y-vendorizacion/README.md), [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md), [SE-117](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-117-licencias-procedencia-y-reutilizacion/README.md), [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md).
+[SE-P39-C011](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md), [SE-P39-C012](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c012-proyecto-release-firmado-y-recuperable/README.md), [SE-P39-C003](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md), [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md), [SE-P09-C009](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c009-licencias-procedencia-y-reutilizacion/README.md), [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md).
 
 ## Sinónimos y traducción
 

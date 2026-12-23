@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "SE-P04-C002",
+  "title": "Lógica proposicional, predicados e inferencia",
+  "stage": "A",
+  "part": "04",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "MIT-MATH-CS",
+    "MIT-ALG-6006",
+    "MIT-TOC-18404"
+  ],
+  "path": "classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c002-logica-proposicional-predicados-e-inferencia"
+}

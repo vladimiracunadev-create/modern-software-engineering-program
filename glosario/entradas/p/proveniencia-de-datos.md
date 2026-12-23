@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **proveniencia de datos** (*data provenance*, también llamada linaje o *lineage*) es el registro de **de dónde viene un dato y qué se le hizo hasta llegar a donde se muestra**. En [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md), la regla es: **toda tabla o gráfico debe indicar origen, transformación, versión y filtros**. Es el equivalente, para datos, de una cita bibliográfica: permite a otra persona (o a uno mismo meses después) saber qué se está viendo y reproducirlo. No debe confundirse con la «procedencia» de un artefacto de software (de qué fuente y con qué proceso se construyó), aunque comparten la idea.
+La **proveniencia de datos** (*data provenance*, también llamada linaje o *lineage*) es el registro de **de dónde viene un dato y qué se le hizo hasta llegar a donde se muestra**. En [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md), la regla es: **toda tabla o gráfico debe indicar origen, transformación, versión y filtros**. Es el equivalente, para datos, de una cita bibliográfica: permite a otra persona (o a uno mismo meses después) saber qué se está viendo y reproducirlo. No debe confundirse con la «procedencia» de un artefacto de software (de qué fuente y con qué proceso se construyó), aunque comparten la idea.
 
 ## Por qué importa
 
-Un gráfico sin origen es una afirmación sin evidencia: nadie sabe si usa los datos de este mes o de hace un año, si se excluyeron registros, si los valores se redondearon o se calcularon con otra fórmula. En trabajo exploratorio, donde se prueban muchas versiones rápidamente, la proveniencia se pierde con facilidad. La decisión que cambia es cuándo se anota: al producir la tabla, no después. [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md) agrega una regla fuerte: **copiar datos manualmente destruye la trazabilidad**; un número pegado a mano en un cuaderno ya no tiene origen verificable.
+Un gráfico sin origen es una afirmación sin evidencia: nadie sabe si usa los datos de este mes o de hace un año, si se excluyeron registros, si los valores se redondearon o se calcularon con otra fórmula. En trabajo exploratorio, donde se prueban muchas versiones rápidamente, la proveniencia se pierde con facilidad. La decisión que cambia es cuándo se anota: al producir la tabla, no después. [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md) agrega una regla fuerte: **copiar datos manualmente destruye la trazabilidad**; un número pegado a mano en un cuaderno ya no tiene origen verificable.
 
 ## Cómo funciona
 
@@ -36,7 +36,7 @@ print(f"Origen: {ruta} (sha256 {sha[:12]}...), filtro: percentil <= 99, "
 tabla = cargar(ruta).query("percentil <= 99")
 ```
 
-La salida de la celda acompaña a la tabla. Si alguien cambia el archivo, el resumen cambia. [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md) documenta dos síntomas relacionados del cuaderno: da otro resultado en otra máquina por estado oculto del orden de ejecución (se reinicia y se ejecuta todo antes de compartir) y el *diff* es enorme con cambios mínimos porque se guardan salidas y metadatos (se limpian las salidas antes de confirmar).
+La salida de la celda acompaña a la tabla. Si alguien cambia el archivo, el resumen cambia. [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md) documenta dos síntomas relacionados del cuaderno: da otro resultado en otra máquina por estado oculto del orden de ejecución (se reinicia y se ejecuta todo antes de compartir) y el *diff* es enorme con cambios mínimos porque se guardan salidas y metadatos (se limpian las salidas antes de confirmar).
 
 ## Errores y confusiones comunes
 
@@ -47,7 +47,7 @@ La salida de la celda acompaña a la tabla. Si alguien cambia el archivo, el res
 
 ## Límites y cuándo no aplica
 
-Un proceso limpio aún puede usar otra versión del *runtime* ([SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md)): la proveniencia de datos no cubre la del entorno de ejecución. Registrar todo cuesta; para una exploración desechable que nadie más verá, basta una nota breve. Y la proveniencia describe el camino de un dato, no garantiza que sea correcto: datos mal capturados en el origen siguen mal aunque su linaje sea impecable.
+Un proceso limpio aún puede usar otra versión del *runtime* ([SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md)): la proveniencia de datos no cubre la del entorno de ejecución. Registrar todo cuesta; para una exploración desechable que nadie más verá, basta una nota breve. Y la proveniencia describe el camino de un dato, no garantiza que sea correcto: datos mal capturados en el origen siguen mal aunque su linaje sea impecable.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ Un proceso limpio aún puede usar otra versión del *runtime* ([SE-101](../../..
 
 **Se define o se desarrolla en:**
 
-- [SE-101 — REPL, notebooks y desarrollo exploratorio](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C005 — REPL, notebooks y desarrollo exploratorio](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **paridad de entornos** es el grado en que los entornos (desarrollo, preproducción, producción) coinciden en forma, versiones y configuración que afecta al comportamiento ([SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). La idea viene de la metodología de las doce factores. No es identidad: el tamaño, los datos y los secretos son distintos y deben serlo.
+La **paridad de entornos** es el grado en que los entornos (desarrollo, preproducción, producción) coinciden en forma, versiones y configuración que afecta al comportamiento ([SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). La idea viene de la metodología de las doce factores. No es identidad: el tamaño, los datos y los secretos son distintos y deben serlo.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un entorno de preproducción que ya no se parece a producción da una falsa segu
 
 ## Cómo funciona
 
-La metodología de las doce factores identifica tres brechas que la paridad intenta cerrar, y [SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) las recoge:
+La metodología de las doce factores identifica tres brechas que la paridad intenta cerrar, y [SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) las recoge:
 
 - **De tiempo**: el código tarda semanas en llegar a producción.
 - **De personal**: quien escribe el código no lo despliega.
@@ -26,7 +26,7 @@ Los síntomas que da la clase muestran por qué importa y cómo se pierde. «Pre
 
 ## Ejemplo
 
-Preproducción usa una versión menor de la base y una configuración de caché distinta de producción. Una consulta que pasa las pruebas allí falla en producción porque la versión de producción optimiza distinto. La comparación semanal de configuración habría mostrado la divergencia. Ejemplo ilustrativo del patrón de [SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md).
+Preproducción usa una versión menor de la base y una configuración de caché distinta de producción. Una consulta que pasa las pruebas allí falla en producción porque la versión de producción optimiza distinto. La comparación semanal de configuración habría mostrado la divergencia. Ejemplo ilustrativo del patrón de [SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ Preproducción usa una versión menor de la base y una configuración de caché 
 
 ## Límites y cuándo no aplica
 
-[SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) precisa que sus experimentos son sintéticos: los 24 recursos, el 5 % de acciones comodín, la frecuencia de edición manual, los 12 permisos y los 6 pares son supuestos del autor, y no se evaluó ninguna organización real. La paridad completa puede ser demasiado cara (replicar la capacidad de producción); se elige qué diferencias se aceptan y se documentan. Y no sustituye observar producción: algunas fallas solo ocurren con carga y datos reales.
+[SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) precisa que sus experimentos son sintéticos: los 24 recursos, el 5 % de acciones comodín, la frecuencia de edición manual, los 12 permisos y los 6 pares son supuestos del autor, y no se evaluó ninguna organización real. La paridad completa puede ser demasiado cara (replicar la capacidad de producción); se elige qué diferencias se aceptan y se documentan. Y no sustituye observar producción: algunas fallas solo ocurren con carga y datos reales.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-402](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-402-infraestructura-como-codigo-y-estado/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P33-C006](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Entorno](../e/entorno.md), [Versión](../v/version.md), [Acceso de emergencia](../a/acceso-de-emergencia.md), [Promoción](./promocion.md), [Radio de explosión](../r/radio-de-explosion.md), [Separación de funciones](../s/separacion-de-funciones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Preproducción usa una versión menor de la base y una configuración de caché 
 
 **Se define o se desarrolla en:**
 
-- [SE-403 — Entornos, cuentas y separación de responsabilidades](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P33-C007 — Entornos, cuentas y separación de responsabilidades](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
 ## Sinónimos y traducción
 

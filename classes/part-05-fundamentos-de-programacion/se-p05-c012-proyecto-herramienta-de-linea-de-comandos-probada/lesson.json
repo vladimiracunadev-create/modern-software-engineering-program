@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "SE-P05-C012",
+  "title": "Proyecto: herramienta de línea de comandos probada",
+  "stage": "B",
+  "part": "05",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK"
+  ],
+  "path": "classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada"
+}

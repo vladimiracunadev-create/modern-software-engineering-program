@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **inventario de diferencias** es una tabla de los comportamientos del producto que pueden variar entre plataformas, cada uno ejecutado y registrado en cada plataforma. Es el sentido de [SE-263](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md) (taller: adaptar un producto a dos plataformas). Lo distintivo es el verbo: no se enumera lo que se recuerda, se *ejecuta* y se registra el resultado.
+Un **inventario de diferencias** es una tabla de los comportamientos del producto que pueden variar entre plataformas, cada uno ejecutado y registrado en cada plataforma. Es el sentido de [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md) (taller: adaptar un producto a dos plataformas). Lo distintivo es el verbo: no se enumera lo que se recuerda, se *ejecuta* y se registra el resultado.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Las diferencias se miden, no se recuerdan. Lo que se recuerda («Linux distingue
 
 ## Cómo funciona
 
-Según [SE-263](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md):
+Según [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md):
 
 1. **Enumerar** cada comportamiento que pueda variar (rutas, mayúsculas en nombres, finales de línea, hora, notificaciones, selección de archivos).
 2. **Ejecutarlo** en cada plataforma, con el mismo programa de prueba.
@@ -25,7 +25,7 @@ Con el inventario se clasifica cada función como *igual*, *a adaptar* o *ausent
 
 ## Ejemplo
 
-El equipo del cliente de entregas hace el taller en cuatro pasos ([SE-263](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md)): ejecuta el inventario en los dos sistemas y guarda la tabla con la salida de cada uno; clasifica cada función y estima el costo con un intervalo; define puertos y escribe un contrato ejecutable por puerto; y escribe qué se comparte (reglas del borrador, sincronización), qué se adapta (rutas, notificaciones) y qué se excluye en una plataforma, con el aviso a la persona.
+El equipo del cliente de entregas hace el taller en cuatro pasos ([SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md)): ejecuta el inventario en los dos sistemas y guarda la tabla con la salida de cada uno; clasifica cada función y estima el costo con un intervalo; define puertos y escribe un contrato ejecutable por puerto; y escribe qué se comparte (reglas del borrador, sincronización), qué se adapta (rutas, notificaciones) y qué se excluye en una plataforma, con el aviso a la persona.
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ Solo cubre las diferencias que alguien pensó en probar; no demuestra ausencia d
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md), [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md), [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Plataforma](../p/plataforma.md), [Producto](../p/producto.md), [Adaptador](../a/adaptador.md), [Contrato de puerto](../c/contrato-de-puerto.md), [Doble de prueba](../d/doble-de-prueba.md), [Puerto](../p/puerto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ Solo cubre las diferencias que alguien pensó en probar; no demuestra ausencia d
 
 **Se define o se desarrolla en:**
 
-- [SE-263 — Taller: adaptar un producto a dos plataformas](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P21-C011 — Taller: adaptar un producto a dos plataformas](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-264](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-264-proyecto-cliente-multiplataforma-con-sincronizacion/README.md).
+[SE-P21-C012](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion/README.md).
 
 ## Sinónimos y traducción
 

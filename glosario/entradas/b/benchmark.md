@@ -6,26 +6,26 @@
 
 ## Definición
 
-Un **benchmark** es una medición repetible del tiempo o del consumo de un fragmento de código, con una entrada y un protocolo declarados ([SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md)). [SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md) lo presenta como un experimento comparativo bajo protocolo y [SE-055](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-055-complejidad-temporal-y-espacial/README.md) como la medición controlada de una implementación. La palabra no designa «un número»: designa el número junto con la descripción que lo hace interpretable.
+Un **benchmark** es una medición repetible del tiempo o del consumo de un fragmento de código, con una entrada y un protocolo declarados ([SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md)). [SE-P01-C010](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) lo presenta como un experimento comparativo bajo protocolo y [SE-P04-C007](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c007-complejidad-temporal-y-espacial/README.md) como la medición controlada de una implementación. La palabra no designa «un número»: designa el número junto con la descripción que lo hace interpretable.
 
 ## Por qué importa
 
-Las decisiones de rendimiento (elegir una estructura de datos, aceptar o rechazar una optimización, fijar un timeout) se apoyan en cifras. Si la cifra mide otra cosa, la decisión es errónea y además parece fundada. [SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md) toma los tiempos medidos para decidir timeouts y reintentos, así que un benchmark defectuoso se propaga a esas decisiones.
+Las decisiones de rendimiento (elegir una estructura de datos, aceptar o rechazar una optimización, fijar un timeout) se apoyan en cifras. Si la cifra mide otra cosa, la decisión es errónea y además parece fundada. [SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md) toma los tiempos medidos para decidir timeouts y reintentos, así que un benchmark defectuoso se propaga a esas decisiones.
 
 ## Cómo funciona
 
-Un benchmark puede medir lo que no se quería ([SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md)). Las causas típicas:
+Un benchmark puede medir lo que no se quería ([SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md)). Las causas típicas:
 
 - **Caché o resultado constante:** si la función usa `functools.lru_cache` y se llama con el mismo argumento, se mide una búsqueda en un diccionario y no el trabajo.
 - **Entrada demasiado pequeña:** domina el costo fijo de la llamada.
 - **Entrada demasiado regular:** el procesador predice los saltos y la caché la favorece más que a datos reales.
 - **Estado global modificado:** la segunda ejecución ya no parte del mismo estado.
 
-La regla es describir qué entrada, qué estado inicial y qué se descarta. [SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md) añade que hay que distinguir qué se mide: latencia (cuánto tarda una unidad), *throughput* (cuántas se completan por tiempo) y utilización (cuánto ocupa un recurso); mejorar una puede empeorar otra. La carga incluye tamaño, distribución, concurrencia, estado y criterio de corrección. [SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md) propone una prueba A/A (comparar una versión consigo misma) para ver cuánta falsa diferencia produce el protocolo.
+La regla es describir qué entrada, qué estado inicial y qué se descarta. [SE-P01-C010](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) añade que hay que distinguir qué se mide: latencia (cuánto tarda una unidad), *throughput* (cuántas se completan por tiempo) y utilización (cuánto ocupa un recurso); mejorar una puede empeorar otra. La carga incluye tamaño, distribución, concurrencia, estado y criterio de corrección. [SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md) propone una prueba A/A (comparar una versión consigo misma) para ver cuánta falsa diferencia produce el protocolo.
 
 ## Ejemplo
 
-En el caso conductor de [SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md) (ordenación de entregas de la API), el artefacto es un protocolo de benchmark con su prueba A/A; al cambiar el número de repeticiones, cambia la tasa de falsas diferencias. Ilustración mínima de un defecto:
+En el caso conductor de [SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md) (ordenación de entregas de la API), el artefacto es un protocolo de benchmark con su prueba A/A; al cambiar el número de repeticiones, cambia la tasa de falsas diferencias. Ilustración mínima de un defecto:
 
 ```python
 @lru_cache
@@ -35,17 +35,17 @@ timeit.timeit(lambda: f(10_000), number=1000)   # mide el diccionario
 
 ## Errores y confusiones comunes
 
-- **Un tiempo imposible.** Causa: caché o resultado constante medido en lugar del trabajo; corrección: variar la entrada y reiniciar la caché ([SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md)).
-- **Comparar versiones que dan resultados distintos.** No es un benchmark ([SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md)): primero hay que verificar la corrección.
+- **Un tiempo imposible.** Causa: caché o resultado constante medido en lugar del trabajo; corrección: variar la entrada y reiniciar la caché ([SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md)).
+- **Comparar versiones que dan resultados distintos.** No es un benchmark ([SE-P01-C010](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md)): primero hay que verificar la corrección.
 - **Confundirlo con un perfil.** El perfil dice dónde se gasta el tiempo; el benchmark compara cuánto.
 
 ## Límites y cuándo no aplica
 
-Un benchmark vale para la entrada, el entorno y el protocolo declarados; no se extrapola sin más a producción. Un número sin descripción de entrada, estado inicial y descartes no tiene significado ([SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md)). Y medir bien no decide por sí solo: el costo de una optimización en complejidad también cuenta.
+Un benchmark vale para la entrada, el entorno y el protocolo declarados; no se extrapola sin más a producción. Un número sin descripción de entrada, estado inicial y descartes no tiene significado ([SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md)). Y medir bien no decide por sí solo: el costo de una optimización en complejidad también cuenta.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-018](../../../classes/part-01-computadores-y-representacion-de-informacion/se-018-memoria-caches-almacenamiento-y-jerarquias/README.md), [SE-021](../../../classes/part-01-computadores-y-representacion-de-informacion/se-021-runtimes-maquinas-virtuales-y-recoleccion-de-basura/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P00-C006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-P01-C006](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c006-memoria-caches-almacenamiento-y-jerarquias/README.md), [SE-P01-C009](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c009-runtimes-maquinas-virtuales-y-recoleccion-de-basura/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Fragmento](../f/fragmento.md), [Medición](../m/medicion.md), [Amortizado](../a/amortizado.md), [Complejidad](../c/complejidad.md), [Cota](../c/cota.md), [Cuello de botella](../c/cuello-de-botella.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,13 +53,13 @@ Un benchmark vale para la entrada, el entorno y el protocolo declarados; no se e
 
 **Se define o se desarrolla en:**
 
-- [SE-022 — Rendimiento, consumo energético y límites físicos](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md) — [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md), Computadores y representación de información.
-- [SE-055 — Complejidad temporal y espacial](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-055-complejidad-temporal-y-espacial/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
-- [SE-437 — Perfiles, benchmarks y errores de medición](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P01-C010 — Rendimiento, consumo energético y límites físicos](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) — [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md), Computadores y representación de información.
+- [SE-P04-C007 — Complejidad temporal y espacial](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c007-complejidad-temporal-y-espacial/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
+- [SE-P36-C005 — Perfiles, benchmarks y errores de medición](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
 
 **También se usa en** (17 clases más lo mencionan; las que más):
 
-[SE-095](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md), [SE-094](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md), [SE-096](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md), [SE-436](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-436-latencia-throughput-saturacion-y-capacidad/README.md), [SE-006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md), [SE-438](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-438-timeouts-retries-backoff-y-jitter/README.md), [SE-020](../../../classes/part-01-computadores-y-representacion-de-informacion/se-020-compilacion-interpretacion-bytecode-y-jit/README.md).
+[SE-P07-C011](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md), [SE-P07-C010](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md), [SE-P07-C012](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md), [SE-P36-C004](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c004-latencia-throughput-saturacion-y-capacidad/README.md), [SE-P00-C006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md), [SE-P36-C006](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c006-timeouts-retries-backoff-y-jitter/README.md), [SE-P01-C008](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c008-compilacion-interpretacion-bytecode-y-jit/README.md).
 
 **Aparece en los casos de estudio:** [Discord](../../../casos/exito/discord.md).
 

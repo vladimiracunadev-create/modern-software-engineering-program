@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **cambio rompedor** (*breaking change*) es un cambio que puede romper a quien usa una interfaz, y que en Conventional Commits se marca con `!` tras el tipo o con el pie `BREAKING CHANGE:` ([SE-199](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-199-convenciones-ownership-y-codeowners/README.md)). El término combina dos cosas: la propiedad técnica (el cambio es incompatible para algún consumidor) y la marca que lo comunica.
+Un **cambio rompedor** (*breaking change*) es un cambio que puede romper a quien usa una interfaz, y que en Conventional Commits se marca con `!` tras el tipo o con el pie `BREAKING CHANGE:` ([SE-P16-C007](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md)). El término combina dos cosas: la propiedad técnica (el cambio es incompatible para algún consumidor) y la marca que lo comunica.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Si una herramienta no lo ve, un consumidor se entera al romperse. La marca alime
 
 ## Cómo funciona
 
-Conventional Commits ofrece **dos marcas equivalentes**: un `!` después del tipo (`feat!: ...`) o un pie `BREAKING CHANGE:` con la descripción. [SE-199](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-199-convenciones-ownership-y-codeowners/README.md) advierte de un fallo de herramienta: si la que genera versiones o registros solo lee una de las dos marcas, ignora la otra, y un cambio marcado con `!` no aparece en el registro si la herramienta lee solo el pie. La corrección es usar una herramienta que lea ambas o fijar una por convención.
+Conventional Commits ofrece **dos marcas equivalentes**: un `!` después del tipo (`feat!: ...`) o un pie `BREAKING CHANGE:` con la descripción. [SE-P16-C007](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md) advierte de un fallo de herramienta: si la que genera versiones o registros solo lee una de las dos marcas, ignora la otra, y un cambio marcado con `!` no aparece en el registro si la herramienta lee solo el pie. La corrección es usar una herramienta que lea ambas o fijar una por convención.
 
 Hay un segundo fallo, más profundo: **la marca la pone una persona**. Si no sabe que un cambio rompe a un consumidor, no la pone, y ninguna herramienta la añade por sí sola. Un validador de mensajes comprueba la forma (que haya tipo, que la marca esté bien escrita) pero no sabe si el tipo o la marca son correctos. La clase lo mide con una simulación: el 100 % de detección con ambas marcas supone que las personas las pusieron.
 
@@ -22,7 +22,7 @@ Por eso la marca se complementa con comprobaciones objetivas del contrato: un co
 
 ## Ejemplo
 
-Un commit `feat(api)!: renombrar el campo nota a calificacion` marca la ruptura con `!`. Una herramienta que genera el registro de cambios y lee solo `BREAKING CHANGE:` no lo listará; el equipo lo descubre cuando un cliente se rompe. Con una herramienta que lea ambas marcas, el cambio aparece en la sección de rupturas y la versión sube a la siguiente mayor. (Ilustración construida sobre el mecanismo de [SE-199](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-199-convenciones-ownership-y-codeowners/README.md).)
+Un commit `feat(api)!: renombrar el campo nota a calificacion` marca la ruptura con `!`. Una herramienta que genera el registro de cambios y lee solo `BREAKING CHANGE:` no lo listará; el equipo lo descubre cuando un cliente se rompe. Con una herramienta que lea ambas marcas, el cambio aparece en la sección de rupturas y la versión sube a la siguiente mayor. (Ilustración construida sobre el mecanismo de [SE-P16-C007](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Un commit `feat(api)!: renombrar el campo nota a calificacion` marca la ruptura 
 
 ## Límites y cuándo no aplica
 
-Las categorías y proporciones de [SE-199](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-199-convenciones-ownership-y-codeowners/README.md) son del autor, no un muestreo de mensajes reales. La convención aplica a quien consume la interfaz con versionado: para código sin consumidores externos, la distinción pesa menos. La marca no sustituye el aviso previo y la ventana de retirada que merece una ruptura real.
+Las categorías y proporciones de [SE-P16-C007](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md) son del autor, no un muestreo de mensajes reales. La convención aplica a quien consume la interfaz con versionado: para código sin consumidores externos, la distinción pesa menos. La marca no sustituye el aviso previo y la ventana de retirada que merece una ruptura real.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-198](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-198-issues-discusiones-y-trazabilidad-del-cambio/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C006](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c006-issues-discusiones-y-trazabilidad-del-cambio/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Interfaz](../i/interfaz.md), [Convención de mensajes](./convencion-de-mensajes.md), [Propietario de código](../p/propietario-de-codigo.md), [Regla muerta](../r/regla-muerta.md), [Revisiones a ignorar](../r/revisiones-a-ignorar.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Las categorías y proporciones de [SE-199](../../../classes/part-16-git-colabora
 
 **Se define o se desarrolla en:**
 
-- [SE-199 — Convenciones, ownership y CODEOWNERS](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-199-convenciones-ownership-y-codeowners/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P16-C007 — Convenciones, ownership y CODEOWNERS](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 
 ## Sinónimos y traducción
 

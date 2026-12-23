@@ -6,17 +6,17 @@
 
 ## Definición
 
-Un **punto de control** (*checkpoint*) es el estado mínimo guardado en almacenamiento duradero que permite reanudar una tarea sin repetirla entera. [SE-224](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/README.md) (automatización idempotente y reanudable) lo define como el registro del progreso que permite reanudar sin empezar de cero; [SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md) (detener, recuperar y evaluar un agente) lo aplica a agentes. No es una copia completa del sistema: es lo mínimo para continuar.
+Un **punto de control** (*checkpoint*) es el estado mínimo guardado en almacenamiento duradero que permite reanudar una tarea sin repetirla entera. [SE-P18-C008](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/README.md) (automatización idempotente y reanudable) lo define como el registro del progreso que permite reanudar sin empezar de cero; [SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) (detener, recuperar y evaluar un agente) lo aplica a agentes. No es una copia completa del sistema: es lo mínimo para continuar.
 
 ## Por qué importa
 
-Reiniciar desde el principio es caro y, además, repite los efectos ([SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md)). Con un punto de control se recalcula como mucho el paso en curso. Pero [SE-224](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/README.md) avisa que no es gratis: evita rehacer, y crea ventanas de duplicado o de pérdida entre el efecto y el registro del progreso.
+Reiniciar desde el principio es caro y, además, repite los efectos ([SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md)). Con un punto de control se recalcula como mucho el paso en curso. Pero [SE-P18-C008](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/README.md) avisa que no es gratis: evita rehacer, y crea ventanas de duplicado o de pérdida entre el efecto y el registro del progreso.
 
 ## Cómo funciona
 
-[SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md) describe el contenido: en qué paso va el agente, qué ha hecho y qué le falta. Se guarda en un almacenamiento que sobrevive a la caída (una base de datos, un archivo) y se escribe en **puntos conocidos**. Anthropic informa, según la clase, de que en su sistema de investigación no pueden reiniciar desde el principio por el costo, y han construido uno que reanuda desde donde estaba el agente, combinando el modelo con reintentos y puntos de control deterministas.
+[SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) describe el contenido: en qué paso va el agente, qué ha hecho y qué le falta. Se guarda en un almacenamiento que sobrevive a la caída (una base de datos, un archivo) y se escribe en **puntos conocidos**. Anthropic informa, según la clase, de que en su sistema de investigación no pueden reiniciar desde el principio por el costo, y han construido uno que reanuda desde donde estaba el agente, combinando el modelo con reintentos y puntos de control deterministas.
 
-La tensión que [SE-224](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/README.md) hace explícita está entre dos escrituras: el efecto (enviar, cobrar) y el registro del progreso.
+La tensión que [SE-P18-C008](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/README.md) hace explícita está entre dos escrituras: el efecto (enviar, cobrar) y el registro del progreso.
 
 - **Si se registra antes del efecto,** una caída entre ambos pierde el efecto.
 - **Si se registra después,** una caída entre ambos lo repite.
@@ -25,22 +25,22 @@ Por eso el punto de control se combina con **idempotencia**: el paso que se repi
 
 ## Ejemplo
 
-El equipo de *Avisos* en [SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md) instala tres reglas para su agente de envíos: máximo de 80 pasos por tarea (calibrado con la cola de la distribución de las tareas buenas), cinco repeticiones del mismo estado y diez pasos sin avance del número de avisos preparados. Al detenerse por una regla, deja un punto de control para que la reanudación continúe sin repetir los avisos ya enviados.
+El equipo de *Avisos* en [SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) instala tres reglas para su agente de envíos: máximo de 80 pasos por tarea (calibrado con la cola de la distribución de las tareas buenas), cinco repeticiones del mismo estado y diez pasos sin avance del número de avisos preparados. Al detenerse por una regla, deja un punto de control para que la reanudación continúe sin repetir los avisos ya enviados.
 
 ## Errores y confusiones comunes
 
-- **Reiniciar desde cero tras una caída** y repetir efectos ([SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md)).
+- **Reiniciar desde cero tras una caída** y repetir efectos ([SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md)).
 - **Guardarlo en memoria o en un archivo temporal** que no sobrevive.
 - **Ignorar la ventana entre efecto y registro.**
 - **Confundirlo con una copia de seguridad:** es progreso de una tarea, no un respaldo del sistema.
 
 ## Límites y cuándo no aplica
 
-Para tareas muy cortas, el costo de guardar supera al de repetir. Para tareas cuyo estado no se puede resumir de forma segura (conversaciones con contexto largo), el punto de control es incompleto. La escenografía de [SE-575](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md) es hipotética: sin datos reales.
+Para tareas muy cortas, el costo de guardar supera al de repetir. Para tareas cuyo estado no se puede resumir de forma segura (conversaciones con contexto largo), el punto de control es incompleto. La escenografía de [SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) es hipotética: sin datos reales.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-223](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-223-schedulers-workers-y-trabajos-por-lotes/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P18-C007](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c007-schedulers-workers-y-trabajos-por-lotes/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Estado](../e/estado.md), [Progreso](./progreso.md), [Registro](../r/registro.md), [Tarea](../t/tarea.md), [Acierto en tres de tres](../a/acierto-en-tres-de-tres.md), [Clave de idempotencia](../c/clave-de-idempotencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,12 +48,12 @@ Para tareas muy cortas, el costo de guardar supera al de repetir. Para tareas cu
 
 **Se define o se desarrolla en:**
 
-- [SE-224 — Automatización idempotente y reanudable](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
-- [SE-575 — Taller: detener, recuperar y evaluar un agente](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-P18-C008 — Automatización idempotente y reanudable](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
+- [SE-P47-C011 — Taller: detener, recuperar y evaluar un agente](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
 
-[SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md), [SE-391](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-391-consenso-eleccion-y-coordinacion/README.md), [SE-414](../../../classes/part-34-saas-y-plataformas-de-producto/se-414-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md), [SE-486](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-486-infraestructura-como-codigo-en-pipeline/README.md), [SE-573](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-573-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md), [SE-576](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-576-proyecto-final-producto-operable-construido-desde-spec/README.md).
+[SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md), [SE-P32-C007](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c007-consenso-eleccion-y-coordinacion/README.md), [SE-P34-C006](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c006-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md), [SE-P40-C006](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c006-infraestructura-como-codigo-en-pipeline/README.md), [SE-P47-C009](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md), [SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **segmento inicial** es el grupo concreto al que se dirige primero la propuesta, elegido por necesidad insatisfecha, alcance y facilidad para aprender de él ([SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md)). También se le llama a veces nicho de entrada o cabeza de playa.
+El **segmento inicial** es el grupo concreto al que se dirige primero la propuesta, elegido por necesidad insatisfecha, alcance y facilidad para aprender de él ([SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md)). También se le llama a veces nicho de entrada o cabeza de playa.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Empezar por un segmento pequeño y bien servido permite aprender; empezar por to
 
 ## Cómo funciona
 
-[SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) aclara que elegir un segmento inicial **no significa renunciar a los demás**, sino **ordenar el aprendizaje**. Los criterios de elección son cuatro:
+[SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) aclara que elegir un segmento inicial **no significa renunciar a los demás**, sino **ordenar el aprendizaje**. Los criterios de elección son cuatro:
 
 - **cuán insatisfecha está su necesidad** (cuanto más, más valor tendrá la mejora);
 - **cuántas personas son**, con un rango honesto (no una cifra única);
@@ -27,7 +27,7 @@ La elección se apoya en el mapa de segmentos de la plataforma, que conserva por
 
 ## Ejemplo
 
-Tres segmentos candidatos: docentes que corrigen en el móvil entre clases, docentes de cursos de 200 estudiantes y secretaría que exporta actas. Se elige el primero porque su necesidad está muy insatisfecha (revisan entrega por entrega), el equipo accede a ellos por un canal real (dos departamentos con los que ya trabaja) y se parecen lo bastante para que una vista compacta los sirva. Evidencia para cambiar: si en tres semanas menos de la mitad usa la vista, se prueba el segundo. (Ilustración construida con los criterios de [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md).)
+Tres segmentos candidatos: docentes que corrigen en el móvil entre clases, docentes de cursos de 200 estudiantes y secretaría que exporta actas. Se elige el primero porque su necesidad está muy insatisfecha (revisan entrega por entrega), el equipo accede a ellos por un canal real (dos departamentos con los que ya trabaja) y se parecen lo bastante para que una vista compacta los sirva. Evidencia para cambiar: si en tres semanas menos de la mitad usa la vista, se prueba el segundo. (Ilustración construida con los criterios de [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ Con un solo trabajo y un contexto homogéneo, no hay segmentos que ordenar. En m
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Alcance](../a/alcance.md), [Necesidades](../n/necesidades.md), [Alternativas existentes](../a/alternativas-existentes.md), [Estabilidad de segmentos](../e/estabilidad-de-segmentos.md), [Segmentación por necesidad](./segmentacion-por-necesidad.md), [Tamaño del mercado](../t/tamano-del-mercado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,11 +50,11 @@ Con un solo trabajo y un contexto homogéneo, no hay segmentos que ordenar. En m
 
 **Se define o se desarrolla en:**
 
-- [SE-126 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C006 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md).
+[SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md).
 
 ## Sinónimos y traducción
 

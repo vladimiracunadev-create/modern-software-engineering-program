@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **política como código** es una regla de configuración escrita de forma que una herramienta pueda comprobarla de manera automática ([SE-406](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/README.md)). [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md) la define con más precisión: una regla escrita en un lenguaje ejecutable que se evalúa sobre datos de entrada (la configuración de infraestructura, un archivo de flujo de trabajo, una lista de dependencias) y produce una decisión auditable.
+La **política como código** es una regla de configuración escrita de forma que una herramienta pueda comprobarla de manera automática ([SE-P33-C010](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md)). [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) la define con más precisión: una regla escrita en un lenguaje ejecutable que se evalúa sobre datos de entrada (la configuración de infraestructura, un archivo de flujo de trabajo, una lista de dependencias) y produce una decisión auditable.
 
 ## Por qué importa
 
@@ -14,18 +14,18 @@ Las normas escritas en un documento dependen de que alguien las recuerde y las r
 
 ## Cómo funciona
 
-[SE-406](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/README.md) describe un verificador de políticas que lee un descriptor de servicio (qué imagen, con qué usuario, qué límites) y comprueba reglas escritas como código: el servicio debe tener dueño, límites, una imagen con versión fija y un usuario sin privilegios. Dos propiedades hacen valiosa la puerta:
+[SE-P33-C010](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md) describe un verificador de políticas que lee un descriptor de servicio (qué imagen, con qué usuario, qué límites) y comprueba reglas escritas como código: el servicio debe tener dueño, límites, una imagen con versión fija y un usuario sin privilegios. Dos propiedades hacen valiosa la puerta:
 
 - **Independencia del origen**: un servicio de la plantilla (camino dorado) y uno hecho a mano pasan por la misma puerta. La plataforma no depende de que todos usen el camino fácil.
 - **Decisión auditable**: la regla es texto versionado y la decisión se puede reproducir con los mismos datos de entrada.
 
-Herramientas como Open Policy Agent ofrecen un lenguaje para escribir esas reglas. [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md) las inserta en la canalización de CI/CD como compuerta: una violación bloquea el cambio antes de llegar a producción.
+Herramientas como Open Policy Agent ofrecen un lenguaje para escribir esas reglas. [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) las inserta en la canalización de CI/CD como compuerta: una violación bloquea el cambio antes de llegar a producción.
 
 El límite está en la propia clase: estas políticas comprueban **forma, no sentido**. Un límite de CPU de mil núcleos cumple la regla «tiene límite» y es absurdo. Por eso se acompañan de rangos razonables y de revisión.
 
 ## Ejemplo
 
-Una regla exige que todo descriptor declare un usuario distinto de root. El verificador revisa los descriptores en cada cambio. Un servicio nuevo sin usuario declarado falla la compuerta antes de desplegarse y el equipo recibe el motivo. El resultado es igual para el servicio generado por plantilla y para el escrito a mano. Mecanismo descrito en [SE-406](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/README.md).
+Una regla exige que todo descriptor declare un usuario distinto de root. El verificador revisa los descriptores en cada cambio. Un servicio nuevo sin usuario declarado falla la compuerta antes de desplegarse y el equipo recibe el motivo. El resultado es igual para el servicio generado por plantilla y para el escrito a mano. Mecanismo descrito en [SE-P33-C010](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md).
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ Solo comprueba lo que se le pidió y lo que puede evaluar sobre sus datos de ent
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-405](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P33-C009](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Herramientas](../h/herramientas.md), [Regla](../r/regla.md), [Sobre](../s/sobre.md), [Camino dorado](../c/camino-dorado.md), [Carga cognitiva](../c/carga-cognitiva.md), [Compuerta](../c/compuerta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,8 +48,8 @@ Solo comprueba lo que se le pidió y lo que puede evaluar sobre sus datos de ent
 
 **Se define o se desarrolla en:**
 
-- [SE-406 — Plataformas internas y golden paths](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
-- [SE-483 — Tests, seguridad y políticas como gates](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
+- [SE-P33-C010 — Plataformas internas y golden paths](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P40-C003 — Tests, seguridad y políticas como gates](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
 ## Sinónimos y traducción
 

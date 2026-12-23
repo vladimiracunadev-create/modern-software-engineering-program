@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **captura de cambios** (CDC, por *change data capture*) es el mecanismo que produce un flujo ordenado de altas, cambios y bajas de filas de una base de datos: «se insertó la fila X», «se actualizó la fila Y de este valor a este», «se borró la fila Z» ([SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md)).
+La **captura de cambios** (CDC, por *change data capture*) es el mecanismo que produce un flujo ordenado de altas, cambios y bajas de filas de una base de datos: «se insertó la fila X», «se actualizó la fila Y de este valor a este», «se borró la fila Z» ([SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md)).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Sincronizar una base con un almacén analítico u otro sistema puede hacerse cop
 
 ## Cómo funciona
 
-[SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) presenta dos formas de producir el flujo:
+[SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) presenta dos formas de producir el flujo:
 
 - **Disparadores**: cada escritura inserta una fila en una tabla de cambios dentro de la misma transacción. Son simples y se ven en el esquema, pero añaden una escritura a cada operación.
 - **Lectura del registro de escritura anticipada** del motor, como la decodificación lógica de PostgreSQL o conectores como Debezium. No toca las operaciones de la aplicación, pero exige permisos y operar el conector.
@@ -23,7 +23,7 @@ La causa de que la captura exista es una limitación de la alternativa: la detec
 
 ## Ejemplo
 
-Una plataforma replica su tabla de entregas a un almacén analítico. Con detección por marca, una entrega eliminada sigue apareciendo en el almacén. Con captura de cambios, el flujo trae un evento de baja y el destino la retira. Como el consumidor puede recibir un evento repetido, aplica los eventos de forma idempotente. Es el patrón que enseña [SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) con datos sintéticos.
+Una plataforma replica su tabla de entregas a un almacén analítico. Con detección por marca, una entrega eliminada sigue apareciendo en el almacén. Con captura de cambios, el flujo trae un evento de baja y el destino la retira. Como el consumidor puede recibir un evento repetido, aplica los eventos de forma idempotente. Es el patrón que enseña [SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) con datos sintéticos.
 
 ## Errores y confusiones comunes
 
@@ -34,11 +34,11 @@ Una plataforma replica su tabla de entregas a un almacén analítico. Con detecc
 
 ## Límites y cuándo no aplica
 
-[SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) declara que sus experimentos son sintéticos, sin motor con registro lógico, conector, almacén ni red; los ritmos y porcentajes son construcciones del autor, por lo que no son una medición de un sistema real. En la práctica, la captura no resuelve por sí sola el orden entre tablas ni la evolución del esquema, y la lectura del registro exige operar el conector. Para volúmenes pequeños con cambios poco frecuentes, una recarga completa puede bastar.
+[SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) declara que sus experimentos son sintéticos, sin motor con registro lógico, conector, almacén ni red; los ritmos y porcentajes son construcciones del autor, por lo que no son una medición de un sistema real. En la práctica, la captura no resuelve por sí sola el orden entre tablas ni la evolución del esquema, y la lectura del registro exige operar el conector. Para volúmenes pequeños con cambios poco frecuentes, una recarga completa puede bastar.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-377](../../../classes/part-31-integracion-eventos-y-mensajeria/se-377-outbox-inbox-sagas-y-compensacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C005](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c005-outbox-inbox-sagas-y-compensacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Baja](../b/baja.md), [Base](../b/base.md), [Flujo](../f/flujo.md), [Mecanismo](../m/mecanismo.md), [Consistencia eventual](./consistencia-eventual.md), [ELT](../e/elt.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,11 +46,11 @@ Una plataforma replica su tabla de entregas a un almacén analítico. Con detecc
 
 **Se define o se desarrolla en:**
 
-- [SE-378 — CDC, ETL, ELT y sincronización](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P31-C006 — CDC, ETL, ELT y sincronización](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-361](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-361-del-dato-operacional-al-analitico/README.md), [SE-362](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-362-ingesta-batch-y-streaming/README.md).
+[SE-P30-C001](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c001-del-dato-operacional-al-analitico/README.md), [SE-P30-C002](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c002-ingesta-batch-y-streaming/README.md).
 
 **Aparece en los casos de estudio:** [Shopify](../../../casos/exito/shopify.md).
 

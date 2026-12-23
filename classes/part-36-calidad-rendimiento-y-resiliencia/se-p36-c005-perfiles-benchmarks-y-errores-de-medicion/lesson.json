@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P36-C005",
+  "title": "Perfiles, benchmarks y errores de medición",
+  "stage": "F",
+  "part": "36",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion"
+}

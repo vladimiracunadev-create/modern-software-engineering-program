@@ -33,7 +33,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_pdf as bp  # noqa: E402
 
 MAX_BYTES = 450 * 1024 * 1024  # por archivo; GitHub admite 2 GiB por activo, pero un libro de ese tamaño no es razonable
-SE = re.compile(r"\bSE-\d{3}\b")
+SE = re.compile(r"\bSE-P\d{2,3}-C\d{3,}\b")
 MONO = re.compile(r"mono|consolas|cascadia|courier|menlo|^Type3", re.I)  # el código se imprime con Type3 o monoespaciada
 SKIP_COLORS = {0xD85845, 0x5A6773, 0xFFB195}  # encabezado, id del índice y rótulos de apertura
 
@@ -123,7 +123,7 @@ def verify_volume(entry: dict, directory: Path, curriculum: dict, release: bool,
     # --- marcadores
     toc = doc.get_toc()
     titles = [t[1] for t in toc]
-    classes_in_outline = [t[1].split(" · ")[0] for t in toc if re.match(r"^SE-\d{3} · ", t[1])]
+    classes_in_outline = [t[1].split(" · ")[0] for t in toc if re.match(r"^SE-P\d{2,3}-C\d{3,} · ", t[1])]
     parts_in_outline = [t[1].split(" · ")[0].removeprefix("Parte ") for t in toc if re.match(r"^Parte \d\d · ", t[1])]
     report.update(outline=len(toc), classes=len(classes_in_outline), parts=len(parts_in_outline))
     if classes_in_outline != expect["classes"]:
@@ -216,7 +216,7 @@ def verify_volume(entry: dict, directory: Path, curriculum: dict, release: bool,
         for block in page.get_text("dict")["blocks"]:
             for line in block.get("lines", []):
                 for span in line["spans"]:
-                    if not SE.search(span["text"]) or re.search(r"[/\w-]SE-\d{3}", span["text"]) or MONO.search(span["font"]) or span["color"] in SKIP_COLORS:
+                    if not SE.search(span["text"]) or re.search(r"[/\w-]SE-P\d{2,3}-C\d{3,}", span["text"]) or MONO.search(span["font"]) or span["color"] in SKIP_COLORS:
                         continue
                     if span["bbox"][1] < 62 or span["bbox"][3] > page.rect.height - 50:
                         continue  # encabezado y pie

@@ -10,7 +10,10 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import curriculum_manifest as cm  # noqa: E402
 import program_state as ps  # noqa: E402
+
+HISTORICAL_CLASSES_PER_PART = 12  # el mapa ID-MIGRATION.json es un registro de ADR-007, cuando cada parte tenía 12 clases
 from validate_encoding import repository_paths  # noqa: E402
 
 REQUIRED = [
@@ -144,14 +147,14 @@ def validate_program_blueprint() -> None:
     titles = [lesson["title"].strip().casefold() for lesson in lessons]
     if len(titles) != len(set(titles)):
         raise AssertionError("Class titles must be unique")
-    if any(len(part["lessons"]) != 12 for part in payload["parts"]):
-        raise AssertionError("Each part must contain exactly 12 classes")
+    if any(not part["lessons"] for part in payload["parts"]):
+        raise AssertionError("Each part must contain at least one class")
     if any(part["owner"] not in ALLOWED_OWNERS for part in payload["parts"]):
         raise AssertionError("Every part must use a declared repository owner")
     for part in payload["parts"]:
         kinds = [lesson["kind"] for lesson in part["lessons"]]
-        if kinds != ["class"] * 10 + ["studio", "project"]:
-            raise AssertionError(f"Part {part['id']} must have ten classes, one studio and one project")
+        if not set(kinds) <= {"class", "studio", "project"} or kinds[-1] not in {"studio", "project"}:
+            raise AssertionError(f"Part {part['id']} must use known class kinds and close with a studio or a project")
         if any("status" in lesson for lesson in part["lessons"]):
             raise AssertionError(f"Part {part['id']} leaks class workflow state into the curriculum")
     hours = sum(lesson["estimated_hours"] for lesson in lessons)
@@ -166,9 +169,9 @@ def validate_program_blueprint() -> None:
         "unpublished_parts": [f"{n:02d}" for n in ps.planned_parts()],
         "estimated_hours": hours,
         "phase_3_target": {
-            "first_class": "SE-001",
-            "last_class": "SE-180",
-            "classes": 180,
+            "first_class": ps.part_first_class(ps.PHASE3_PARTS[0]),
+            "last_class": ps.part_last_class(ps.PHASE3_PARTS[-1]),
+            "classes": sum(len(ps.class_ids(n)) for n in ps.PHASE3_PARTS),
         },
         "phase_4_target": {
             "parts": [f"{number:02d}" for number in ps.PHASE4_PARTS],
@@ -196,7 +199,7 @@ def validate_id_migration() -> None:
     # La migración es histórica (ADR-007: 51 partes, 612 clases). Las partes añadidas después
     # (ADR-008, desde la 51) se agregan al final y no figuran en el mapa.
     migration_parts = payload["new_scope"]["parts"]
-    migration_classes = migration_parts * ps.CLASSES_PER_PART
+    migration_classes = migration_parts * HISTORICAL_CLASSES_PER_PART
     if payload["new_scope"] != {"parts": migration_parts, "classes": migration_classes} or migration_parts > ps.PLANNED_PART_COUNT:
         raise AssertionError("ID-MIGRATION.json: new_scope is inconsistent with program_state.py")
     old_ids = [item["old"] for item in classes]
@@ -205,16 +208,18 @@ def validate_id_migration() -> None:
         raise AssertionError("ID-MIGRATION.json: old IDs must be SE-001 through the historical last class, once each")
     if len(set(new_ids)) != len(new_ids):
         raise AssertionError("ID-MIGRATION.json: duplicated new IDs")
-    reserved = {class_id for number in payload["reserved_parts"] for class_id in ps.class_ids(int(number))}
+    # ID-MIGRATION.json es un registro fechado con la numeración v3 (SE-NNN): se compara con los alias v3 del manifiesto.
+    reserved = {f"SE-{n:03d}" for number in payload["reserved_parts"]
+                for n in range(int(number) * HISTORICAL_CLASSES_PER_PART + 1, (int(number) + 1) * HISTORICAL_CLASSES_PER_PART + 1)}
     if set(new_ids) & reserved:
         raise AssertionError("ID-MIGRATION.json: a reserved class ID is the target of a migrated class")
     if len(set(new_ids) | reserved) != migration_classes:
         raise AssertionError("ID-MIGRATION.json: migrated plus reserved IDs must cover the migration scope exactly")
     for item in classes:
         old_number, new_number = int(item["old"][3:]), int(item["new"][3:])
-        old_part, offset = divmod(old_number - 1, ps.CLASSES_PER_PART)
+        old_part, offset = divmod(old_number - 1, HISTORICAL_CLASSES_PER_PART)
         part_row = next(row for row in parts if row["old"] == f"{old_part:02d}")
-        if new_number != int(part_row["new"]) * ps.CLASSES_PER_PART + offset + 1:
+        if new_number != int(part_row["new"]) * HISTORICAL_CLASSES_PER_PART + offset + 1:
             raise AssertionError(f"ID-MIGRATION.json: {item['old']} does not follow the ID rule")
     for number in payload["reserved_parts"]:
         if ps.is_developed(int(number)) != (ROOT / "content" / f"part-{number}" / "README.md").is_file():
@@ -372,6 +377,7 @@ def validate_phase2_outputs() -> None:
         for page in (ROOT / "site").rglob("*.html")
         if page.relative_to(ROOT / "site").parts[0] not in ("anexos", "casos", "glosario", "legacy")
         and page.relative_to(ROOT / "site").as_posix() != "404.html"
+        and not re.fullmatch(r"classes/SE-\d{3}\.html", page.relative_to(ROOT / "site").as_posix())  # redirecciones v3 (ADR-009)
     )
     activities = sorted((ROOT / "classes").glob("part-*/se-*/activity.yaml"))
     rubrics = sorted((ROOT / "classes").glob("part-*/se-*/rubric.json"))
@@ -404,7 +410,7 @@ def validate_developed_part_guide() -> None:
         if summary_start <= guide_start:
             raise AssertionError(f"Part {part['id']} places its operational summary before the reasoned guide")
         guide = text[guide_start:summary_start]
-        matches = list(re.finditer(r"^#### (SE-\d{3}) — .+$", guide, re.MULTILINE))
+        matches = list(re.finditer(r"^#### (SE-P\d{2,3}-C\d{3,}) — .+$", guide, re.MULTILINE))
         expected_ids = [lesson["id"] for lesson in part["lessons"]]
         found_ids = [match.group(1) for match in matches]
         if found_ids != expected_ids:
@@ -441,7 +447,7 @@ def validate_program_roadmap() -> None:
         if token not in roadmap:
             raise AssertionError(f"Program roadmap contract missing: {token}")
 
-    part_rows = re.findall(r"^\| \d{2} · .+\(`SE-\d{3}`–`SE-\d{3}`\)", roadmap, re.MULTILINE)
+    part_rows = re.findall(r"^\| \d{2} · .+\(`SE-P\d{2,3}-C\d{3,}`–`SE-P\d{2,3}-C\d{3,}`\)", roadmap, re.MULTILINE)
     if len(part_rows) != ps.PLANNED_PART_COUNT:
         raise AssertionError(f"Program roadmap must define all {ps.PLANNED_PART_COUNT} parts, found {len(part_rows)}")
 
@@ -483,20 +489,19 @@ def validate_master_curriculum_plan() -> None:
     end = text.index("## Orden de ejecución y registro")
     class_plan = text[start:end]
     rows = re.findall(r"^- \[([ x])\] `(SE-\d{3})` — .+$", class_plan, re.MULTILINE)
-    expected_ids = [f"SE-{number:03d}" for number in range(1, ps.PLANNED_CLASS_COUNT + 1)]
+    # El plan maestro es un backlog fechado con la numeración v3 (SE-NNN): se resuelve cada id por el manifiesto.
     found_ids = [class_id for _, class_id in rows]
-    if found_ids != expected_ids:
-        raise AssertionError(
-            f"Master curriculum plan must cover SE-001 through SE-{ps.PLANNED_CLASS_COUNT:03d} exactly once and in order"
-        )
-    if any(marker != "x" for marker, _ in rows[:72]):
-        raise AssertionError("The first 72 developed classes must stay recorded as reviewed")
-    for marker, class_id in rows[72:]:
-        number = int(class_id[3:])
-        developed = (ROOT / "content" / f"part-{(number - 1) // 12:02d}" / f"{class_id}.md").exists()
+    resolved = [cm.resolve(class_id, era="v3") for class_id in found_ids]
+    if any(len(item) != 1 for item in resolved) or [item[0]["id"] for item in resolved] != [
+        c["id"] for b in cm.blocks(presentation_order=False) for c in cm.block_classes(b["id"])
+    ]:
+        raise AssertionError("Master curriculum plan must cover every manifest class exactly once and in block order")
+    for (marker, class_id), item in zip(rows, resolved):
+        code = item[0]["id"]
+        developed = cm.source_path(item[0]).exists()
         if developed != (marker == "x"):
             raise AssertionError(
-                f"{class_id} must be checked in the master plan if and only if its content exists in content/"
+                f"{class_id} ({code}) must be checked in the master plan if and only if its content exists in content/"
             )
 
 

@@ -8,27 +8,27 @@
 
 Conjunto de artefactos alcanzables desde uno modificado siguiendo los enlaces.
 
-Definición de trabajo de [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md).
+Definición de trabajo de [SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md).
 
 ## Por qué importa
 
-En [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md), el tema «Trazabilidad» importa porque seguir cada afirmación hasta su origen permite revisar sin contexto y medir el alcance de un cambio.
+En [SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md), el tema «Trazabilidad» importa porque seguir cada afirmación hasta su origen permite revisar sin contexto y medir el alcance de un cambio.
 
 ## Cómo funciona
 
-Según [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md):
+Según [SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md):
 
 Los que permitan responder las preguntas de revisión y de impacto que importan, y no más: cada enlace es un coste de mantenimiento. El experimento de alcance muestra que la densidad de enlaces multiplica el alcance de un cambio, de modo que enlazar de más no es gratis.
 
 ## Ejemplo
 
-Ejemplo de [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md) (sección «Preguntas frecuentes»):
 
 Los que permitan responder las preguntas de revisión y de impacto que importan, y no más: cada enlace es un coste de mantenimiento. El experimento de alcance muestra que la densidad de enlaces multiplica el alcance de un cambio, de modo que enlazar de más no es gratis.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md)) son:
 
 - **Un revisor no sabe qué ejemplo respalda una cláusula** — causa: faltan enlaces entre contrato y ejemplo. Corrección: exigir cobertura en ambos sentidos y comprobarla en integración continua.
 - **Al renombrar un artefacto se rompen enlaces** — causa: los identificadores dependen del título. Corrección: identificadores estables y comprobación de enlaces colgantes.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- El experimento de alcance muestra que la densidad de enlaces multiplica el alcance de un cambio, de modo que enlazar de más no es gratis. ([SE-168](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md))
+- El experimento de alcance muestra que la densidad de enlaces multiplica el alcance de un cambio, de modo que enlazar de más no es gratis. ([SE-P13-C012](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-167](../../../classes/part-13-especificaciones-contratos-y-modelos/se-167-taller-convertir-intencion-en-contrato-comprobable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C011](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c011-taller-convertir-intencion-en-contrato-comprobable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Artefacto](./artefacto.md), [Conjunto](../c/conjunto.md), [Análisis de impacto](./analisis-de-impacto.md), [Huella reproducible](../h/huella-reproducible.md), [Manifiesto](../m/manifiesto.md), [Paquete trazable](../p/paquete-trazable.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C012 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md), [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md), [SE-329](../../../classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/README.md), [SE-328](../../../classes/part-27-arquitectura-de-software-y-dominio/se-328-capas-hexagonal-clean-y-ports-and-adapters/README.md).
+[SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md), [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md), [SE-P27-C005](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/README.md), [SE-P27-C004](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/README.md).
 
 ## Sinónimos y traducción
 

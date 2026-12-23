@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **entorno virtual** (en Python, el creado por `venv`) es un **prefijo**: un directorio con scripts y un archivo de configuración (`pyvenv.cfg`) que usa una **instalación base** de Python y mantiene su propio conjunto de paquetes ([SE-103](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md)). No es una máquina virtual ni un contenedor: es, según la clase, un archivo de configuración y una forma de calcular rutas. Aísla los **paquetes**; no aísla el núcleo del sistema, las variables de entorno, las herramientas del sistema ni la red.
+Un **entorno virtual** (en Python, el creado por `venv`) es un **prefijo**: un directorio con scripts y un archivo de configuración (`pyvenv.cfg`) que usa una **instalación base** de Python y mantiene su propio conjunto de paquetes ([SE-P08-C007](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md)). No es una máquina virtual ni un contenedor: es, según la clase, un archivo de configuración y una forma de calcular rutas. Aísla los **paquetes**; no aísla el núcleo del sistema, las variables de entorno, las herramientas del sistema ni la red.
 
 ## Por qué importa
 
@@ -17,7 +17,7 @@ Dos proyectos pueden necesitar versiones incompatibles de la misma dependencia. 
 Al crear el entorno, `venv` genera un directorio con tres piezas:
 
 - **`pyvenv.cfg`:** indica qué instalación base se usa.
-- **Un intérprete de entorno:** en Linux es un enlace simbólico al intérprete base; en Windows se copia un lanzador ([SE-103](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md)).
+- **Un intérprete de entorno:** en Linux es un enlace simbólico al intérprete base; en Windows se copia un lanzador ([SE-P08-C007](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md)).
 - **Un directorio de paquetes propio** (`site-packages`), donde se instala lo que se pida.
 
 Al arrancar, el intérprete lee `pyvenv.cfg`, detecta que está en un entorno y ajusta sus rutas de búsqueda para que los paquetes instalados allí tengan prioridad y la biblioteca estándar venga de la base. «Activar» el entorno solo cambia la variable de rutas de la terminal para encontrar los scripts del entorno.
@@ -26,7 +26,7 @@ Como el entorno contiene **rutas absolutas** a la base y a sí mismo, no es port
 
 ## Ejemplo
 
-[SE-103](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md) midió el costo de crearlo. En Windows, `python -m venv` tomó 11 344 ms y dejó 860 archivos y 11 550 KiB; con `--without-pip` tomó 180 ms, 7 archivos y 557 KiB; con `uv venv`, 278 ms, 16 archivos y 555 KiB. En Linux (WSL2), `--without-pip` tomó 118 ms con 8 archivos, y con pip 6 376 ms. Casi todo el costo es instalar pip: 860 archivos frente a 7. Estos números son de la medición de la clase, en esas máquinas. Un uso típico:
+[SE-P08-C007](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md) midió el costo de crearlo. En Windows, `python -m venv` tomó 11 344 ms y dejó 860 archivos y 11 550 KiB; con `--without-pip` tomó 180 ms, 7 archivos y 557 KiB; con `uv venv`, 278 ms, 16 archivos y 555 KiB. En Linux (WSL2), `--without-pip` tomó 118 ms con 8 archivos, y con pip 6 376 ms. Casi todo el costo es instalar pip: 860 archivos frente a 7. Estos números son de la medición de la clase, en esas máquinas. Un uso típico:
 
 ```bash
 python -m venv .venv
@@ -45,7 +45,7 @@ Para comprobar que el proyecto no depende de nada del sistema, se repite desde u
 
 ## Límites y cuándo no aplica
 
-Un entorno virtual no es un contenedor ([SE-103](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md)): no fija el sistema operativo, las bibliotecas nativas ni la versión del intérprete base, y no impide que un paquete lea el sistema de archivos o la red. Cuando el problema es la variabilidad del sistema, se necesita un contenedor de desarrollo. Para un script de un solo archivo sin dependencias externas, el entorno no aporta nada, aunque sigue siendo buena práctica en cuanto aparece la primera dependencia.
+Un entorno virtual no es un contenedor ([SE-P08-C007](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md)): no fija el sistema operativo, las bibliotecas nativas ni la versión del intérprete base, y no impide que un paquete lea el sistema de archivos o la red. Cuando el problema es la variabilidad del sistema, se necesita un contenedor de desarrollo. Para un script de un solo archivo sin dependencias externas, el entorno no aporta nada, aunque sigue siendo buena práctica en cuanto aparece la primera dependencia.
 
 ## Relación con otros conceptos
 
@@ -57,11 +57,11 @@ Un entorno virtual no es un contenedor ([SE-103](../../../classes/part-08-entorn
 
 **Se define o se desarrolla en:**
 
-- [SE-103 — Entornos virtuales y aislamiento de dependencias](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C007 — Entornos virtuales y aislamiento de dependencias](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (19 clases más lo mencionan; las que más):
 
-[SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md), [SE-023](../../../classes/part-01-computadores-y-representacion-de-informacion/se-023-taller-observar-un-programa-desde-el-codigo-hasta-la-maquina/README.md), [SE-032](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-032-instalacion-de-software-y-gestores-de-paquetes-del-sistema/README.md), [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-118](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md), [SE-207](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-207-readme-instalacion-y-primer-exito/README.md), [SE-068](../../../classes/part-05-fundamentos-de-programacion/se-068-modulos-interfaces-y-separacion-de-responsabilidades/README.md), [SE-072](../../../classes/part-05-fundamentos-de-programacion/se-072-proyecto-herramienta-de-linea-de-comandos-probada/README.md).
+[SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md), [SE-P01-C011](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c011-taller-observar-un-programa-desde-el-codigo-hasta-la-maquina/README.md), [SE-P02-C008](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c008-instalacion-de-software-y-gestores-de-paquetes-del-sistema/README.md), [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-P09-C010](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md), [SE-P17-C003](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c003-readme-instalacion-y-primer-exito/README.md), [SE-P05-C008](../../../classes/part-05-fundamentos-de-programacion/se-p05-c008-modulos-interfaces-y-separacion-de-responsabilidades/README.md), [SE-P05-C012](../../../classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada/README.md).
 
 ## Sinónimos y traducción
 

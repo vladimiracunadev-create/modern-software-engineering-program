@@ -36,7 +36,7 @@ Al finalizar podrás defender un paquete operativo con sus señales, su objetivo
 - [Parte 33 — Cloud, plataforma e infraestructura](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-33-cloud-plataforma-e-infraestructura/): regiones, cuentas y dependencias de plataforma.
 - [Parte 36 — Calidad, rendimiento y resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-36-calidad-rendimiento-y-resiliencia/): percentiles, colas, reintentos, disponibilidad y presión controlada.
 - [Parte 40 — CI/CD, IaC y platform engineering](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/): camino a producción y reversión.
-- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar y datos sintéticos, salvo las copias de SQLite de `SE-502` y las sondas de plataforma de `SE-504`, que son lecturas reales del equipo.
+- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar y datos sintéticos, salvo las copias de SQLite de `SE-P41-C010` y las sondas de plataforma de `SE-P41-C012`, que son lecturas reales del equipo.
 
 ## Bloques y progresión
 
@@ -48,9 +48,9 @@ Al finalizar podrás defender un paquete operativo con sus señales, su objetivo
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y casi todos los experimentos (atribución, segmentos, registros, series, contadores, histogramas, contexto, ruta crítica, muestreo, objetivos, alertas, guardia, incidentes, postmortems, recuperación, diagnóstico y cadena de respuesta) corren en **tiempo virtual**: no hay reloj, red ni servidor reales, y las salidas de esos experimentos fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones, todas intencionales: las **sondas de plataforma** de `SE-504` (separador de línea, bytes escritos, lectura con la codificación local, separador de rutas y distinción de mayúsculas) difieren entre Windows y Ubuntu por diseño, porque eso es lo que miden; la **memoria por serie** de `SE-495` (429 bytes) es una medición de `tracemalloc` sobre CPython que coincidió en los dos intérpretes y puede variar con otra versión; y las **copias de SQLite** de `SE-502`, una medición real en un directorio temporal con un daño inyectado por el autor, cuya detección fue idéntica en ambos sistemas y cuyos tiempos de reloj (decenas de milisegundos) no se reproducen al milisegundo.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y casi todos los experimentos (atribución, segmentos, registros, series, contadores, histogramas, contexto, ruta crítica, muestreo, objetivos, alertas, guardia, incidentes, postmortems, recuperación, diagnóstico y cadena de respuesta) corren en **tiempo virtual**: no hay reloj, red ni servidor reales, y las salidas de esos experimentos fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones, todas intencionales: las **sondas de plataforma** de `SE-P41-C012` (separador de línea, bytes escritos, lectura con la codificación local, separador de rutas y distinción de mayúsculas) difieren entre Windows y Ubuntu por diseño, porque eso es lo que miden; la **memoria por serie** de `SE-P41-C003` (429 bytes) es una medición de `tracemalloc` sobre CPython que coincidió en los dos intérpretes y puede variar con otra versión; y las **copias de SQLite** de `SE-P41-C010`, una medición real en un directorio temporal con un daño inyectado por el autor, cuya detección fue idéntica en ambos sistemas y cuyos tiempos de reloj (decenas de milisegundos) no se reproducen al milisegundo.
 
-Los experimentos son: la localización de un servicio lento en una cadena de cuatro con cuatro conjuntos de señales, la falla total de un cliente según tres señales y 60 preguntas posteriores a un incidente sobre ocho dimensiones (`SE-493`); cuatro versiones de una línea de registro con regex y con campos por nombre, la propagación del identificador en cuatro saltos con las líneas huérfanas, y el volumen, el muestreo y la redacción sobre 200 000 líneas y quince variantes de datos personales (`SE-494`); el número de series y la memoria de una métrica, un contador con tres reinicios con picos de un indicador y tres diseños de cubetas sobre 100 000 latencias (`SE-495`); el contexto de una petición de seis saltos con la validación de once cabeceras, 600 árboles de spans con tres reglas de optimización y 100 000 trazas con dos políticas de muestreo y tres recolectores (`SE-496`); un presupuesto de 99,9 % medido por peticiones y por minutos en tres incidentes, el servidor frente al cliente con 200 000 solicitudes y la composición de dependencias con 20 000 meses (`SE-497`); seis reglas de alerta sobre 180 días con 26 incidentes, 200 incidentes en cascada con 3 000 destellos y cuatro ventanas sobre 120 días (`SE-498`); la carga de una guardia con 300 años por tamaño de equipo, 20 000 páginas con tres niveles de escalamiento y un verificador de runbooks frente a 240 mutaciones (`SE-499`); 2 000 incidentes descompuestos en cinco tramos con 4 000 trimestres, cinco cadencias de actualización y 400 incidentes clasificados por tres personas con tres criterios (`SE-500`); tres años de incidentes según el cumplimiento de acciones, 400 analistas sobre un grafo de 12 factores y un verificador de postmortems frente a 180 mutaciones (`SE-501`); 20 000 fallos con cuatro estrategias de copia y réplica, 40 copias dañadas de una base de 20 000 filas con seis comprobaciones y la restauración de 12 componentes con un ciclo (`SE-502`); diez fallas y doce señales con todas las combinaciones de señales ausentes, tres estrategias de observación sobre 4 000 diagnósticos y una tasa de error con pérdida selectiva de líneas (`SE-503`); y un validador de paquetes frente a 360 mutaciones, 20 000 incidentes en una cadena de cinco etapas y la huella de los resultados en dos sistemas (`SE-504`).
+Los experimentos son: la localización de un servicio lento en una cadena de cuatro con cuatro conjuntos de señales, la falla total de un cliente según tres señales y 60 preguntas posteriores a un incidente sobre ocho dimensiones (`SE-P41-C001`); cuatro versiones de una línea de registro con regex y con campos por nombre, la propagación del identificador en cuatro saltos con las líneas huérfanas, y el volumen, el muestreo y la redacción sobre 200 000 líneas y quince variantes de datos personales (`SE-P41-C002`); el número de series y la memoria de una métrica, un contador con tres reinicios con picos de un indicador y tres diseños de cubetas sobre 100 000 latencias (`SE-P41-C003`); el contexto de una petición de seis saltos con la validación de once cabeceras, 600 árboles de spans con tres reglas de optimización y 100 000 trazas con dos políticas de muestreo y tres recolectores (`SE-P41-C004`); un presupuesto de 99,9 % medido por peticiones y por minutos en tres incidentes, el servidor frente al cliente con 200 000 solicitudes y la composición de dependencias con 20 000 meses (`SE-P41-C005`); seis reglas de alerta sobre 180 días con 26 incidentes, 200 incidentes en cascada con 3 000 destellos y cuatro ventanas sobre 120 días (`SE-P41-C006`); la carga de una guardia con 300 años por tamaño de equipo, 20 000 páginas con tres niveles de escalamiento y un verificador de runbooks frente a 240 mutaciones (`SE-P41-C007`); 2 000 incidentes descompuestos en cinco tramos con 4 000 trimestres, cinco cadencias de actualización y 400 incidentes clasificados por tres personas con tres criterios (`SE-P41-C008`); tres años de incidentes según el cumplimiento de acciones, 400 analistas sobre un grafo de 12 factores y un verificador de postmortems frente a 180 mutaciones (`SE-P41-C009`); 20 000 fallos con cuatro estrategias de copia y réplica, 40 copias dañadas de una base de 20 000 filas con seis comprobaciones y la restauración de 12 componentes con un ciclo (`SE-P41-C010`); diez fallas y doce señales con todas las combinaciones de señales ausentes, tres estrategias de observación sobre 4 000 diagnósticos y una tasa de error con pérdida selectiva de líneas (`SE-P41-C011`); y un validador de paquetes frente a 360 mutaciones, 20 000 incidentes en una cadena de cinco etapas y la huella de los resultados en dos sistemas (`SE-P41-C012`).
 
 Los parámetros (los cuatro servicios y sus duraciones, el reparto de 40 clientes con tráfico 1/k, las ocho dimensiones y sus cardinalidades, las cuatro versiones del mensaje, las probabilidades de propagación, el 2 % de errores de los registros, los 429 bytes por serie, las probabilidades de pérdida de contexto por frontera, el 1 % de errores y el 2 % de lentas de las trazas, el perfil de tráfico de 5 a 100 peticiones por segundo, el 1,2 de incidentes por mes con duración lognormal, el 0,1 % de errores basales, los 26 incidentes de las alertas, las 8,1 alertas por incidente, las 1,5 páginas diarias de la guardia, el 85 % de respuesta por nivel y el 30 % de causa común, las medianas por tramo de los incidentes, el ruido de percepción de la severidad, los costes de 3 y 4 minutos de las preguntas y las actualizaciones, las 12 causas con tasas 1/k, el grafo de 12 factores, el 1 % de picos del retraso de la réplica, los 12 componentes de la restauración, las diez fallas y su tabla binaria de firmas, las pérdidas selectivas de líneas y las cinco etapas de la respuesta con sus probabilidades) son **supuestos del autor**, no mediciones. Cada clase los lista y dice qué cambiaría si fueran otros.
 
@@ -62,81 +62,81 @@ La API de entregas mantiene un contrato, un conjunto de señales y un paquete op
 
 ### Bloque 1 — Observar
 
-#### SE-493 — Señales, eventos y observabilidad útil
+#### SE-P41-C001 — Señales, eventos y observabilidad útil
 
 Una señal sirve si responde una pregunta que se hará durante el incidente. La clase compara cuatro conjuntos de señales para localizar al servicio lento de una cadena, mide cuánto del tráfico global ve una falla total de un cliente pequeño y cuenta cuántas de 60 preguntas posteriores responden las métricas y los eventos anchos.
 
-El estudiante entrega una tabla pregunta → señal → señal que falta. `SE-494` pregunta cómo escribir el evento que responde esas preguntas.
+El estudiante entrega una tabla pregunta → señal → señal que falta. `SE-P41-C002` pregunta cómo escribir el evento que responde esas preguntas.
 
-#### SE-494 — Logs estructurados y correlación
+#### SE-P41-C002 — Logs estructurados y correlación
 
 Un registro es una interfaz con quien investiga. La clase mide qué sobrevive de una extracción por regex y por campos a cuatro versiones de una línea, calcula la fracción de peticiones completas según la propagación del identificador y compara políticas de muestreo y de redacción.
 
-El estudiante entrega un esquema de registros con su política de muestreo y de redacción. `SE-495` resume los eventos como métricas.
+El estudiante entrega un esquema de registros con su política de muestreo y de redacción. `SE-P41-C003` resume los eventos como métricas.
 
-#### SE-495 — Métricas, dimensiones y cardinalidad
+#### SE-P41-C003 — Métricas, dimensiones y cardinalidad
 
 Cada combinación de etiquetas es una serie. La clase calcula el crecimiento del número de series y su memoria, reconstruye un contador con reinicios y estima qué picos ve cada intervalo de lectura, y compara tres diseños de cubetas de histograma por su error de percentil.
 
-El estudiante entrega un catálogo de métricas con presupuesto de series. `SE-496` sigue una petición entre servicios.
+El estudiante entrega un catálogo de métricas con presupuesto de series. `SE-P41-C004` sigue una petición entre servicios.
 
-#### SE-496 — Trazas distribuidas y contexto
+#### SE-P41-C004 — Trazas distribuidas y contexto
 
 El contexto se pierde donde cambia el medio o la unidad de ejecución. La clase calcula la fragmentación de las trazas, mide cuánto ahorra optimizar según la ruta crítica y compara el muestreo de cabeza con el de cola y su enrutado.
 
-El estudiante entrega un inventario de fronteras con una prueba por frontera asíncrona. `SE-497` usa las señales para fijar un objetivo.
+El estudiante entrega un inventario de fronteras con una prueba por frontera asíncrona. `SE-P41-C005` usa las señales para fijar un objetivo.
 
 ### Bloque 2 — Prometer y avisar
 
-#### SE-497 — SLI, SLO, SLA y presupuestos de error
+#### SE-P41-C005 — SLI, SLO, SLA y presupuestos de error
 
 Un objetivo sin ventana ni punto de medición admite lecturas opuestas. La clase mide el mismo presupuesto por peticiones y por minutos, compara el servidor con el cliente y los reintentos y calcula la composición de dependencias y los meses que incumplen.
 
-El estudiante entrega un SLI, un SLO, un SLA y una política de presupuesto. `SE-498` los convierte en alertas.
+El estudiante entrega un SLI, un SLO, un SLA y una política de presupuesto. `SE-P41-C006` los convierte en alertas.
 
-#### SE-498 — Alertas accionables y fatiga
+#### SE-P41-C006 — Alertas accionables y fatiga
 
 Una página que no pide acción cuesta credibilidad. La clase compara seis reglas de alerta por páginas, detecciones y falsos positivos, mide el efecto de la duración mínima y la agrupación y elige una ventana por el equilibrio entre ruido y retraso.
 
-El estudiante entrega un conjunto de alertas clasificadas en página, ticket y registro. `SE-499` define qué hace quien la recibe.
+El estudiante entrega un conjunto de alertas clasificadas en página, ticket y registro. `SE-P41-C007` define qué hace quien la recibe.
 
 ### Bloque 3 — Responder y aprender
 
-#### SE-499 — Runbooks, on-call y escalamiento
+#### SE-P41-C007 — Runbooks, on-call y escalamiento
 
 Una persona cansada necesita pasos, no explicaciones. La clase calcula la carga de una guardia según el tamaño del equipo, la cobertura de un escalamiento con causa común y lo que un verificador de forma ve y no ve en un runbook.
 
-El estudiante entrega un runbook ejecutado por otra persona y una rotación dimensionada. `SE-500` coordina varias personas.
+El estudiante entrega un runbook ejecutado por otra persona y una rotación dimensionada. `SE-P41-C008` coordina varias personas.
 
-#### SE-500 — Gestión de incidentes y comunicación
+#### SE-P41-C008 — Gestión de incidentes y comunicación
 
 Mitigar viene antes que entender y comunicar es parte de resolver. La clase mide el acuerdo sobre la severidad con kappa, descompone el tiempo en tramos, muestra cuánto varía la media por azar y busca la cadencia de actualizaciones que minimiza las interrupciones.
 
-El estudiante entrega un protocolo con roles, severidades medibles y cadencia. `SE-501` convierte el incidente en aprendizaje.
+El estudiante entrega un protocolo con roles, severidades medibles y cadencia. `SE-P41-C009` convierte el incidente en aprendizaje.
 
-#### SE-501 — Postmortems sin culpa y aprendizaje
+#### SE-P41-C009 — Postmortems sin culpa y aprendizaje
 
 Un postmortem se mide por los cambios que produce. La clase calcula el efecto del cumplimiento de las acciones sobre la recurrencia, muestra que 400 analistas declaran seis causas raíz sobre el mismo grafo y mide qué detecta un verificador de forma.
 
-El estudiante entrega un postmortem con factores y acciones verificables. `SE-502` prepara lo que no ha ocurrido.
+El estudiante entrega un postmortem con factores y acciones verificables. `SE-P41-C010` prepara lo que no ha ocurrido.
 
 ### Bloque 4 — Recuperar
 
-#### SE-502 — Continuidad, disaster recovery y ejercicios
+#### SE-P41-C010 — Continuidad, disaster recovery y ejercicios
 
 Un plan de recuperación que no se ha ejecutado es una hipótesis. La clase calcula los datos perdidos por cada estrategia, compara seis comprobaciones sobre 40 copias dañadas de una base real y calcula la ruta crítica y el ciclo de una restauración de 12 componentes.
 
-El estudiante entrega un plan con RPO, RTO, restauración verificada y calendario de ejercicios. `SE-503` diagnostica cuando la telemetría falta.
+El estudiante entrega un plan con RPO, RTO, restauración verificada y calendario de ejercicios. `SE-P41-C011` diagnostica cuando la telemetría falta.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-503 — Taller: diagnosticar con telemetría incompleta
+#### SE-P41-C011 — Taller: diagnosticar con telemetría incompleta
 
 Una señal sin datos no es una señal normal. El taller cuenta las fallas indistinguibles al faltar señales, compara tres estrategias de observación y mide cuánto se subestima la tasa de error cuando el agente pierde más líneas de error.
 
-El estudiante entrega una bitácora de diagnóstico y la lista de telemetría a vigilar. `SE-504` lo integra en un paquete.
+El estudiante entrega una bitácora de diagnóstico y la lista de telemetría a vigilar. `SE-P41-C012` lo integra en un paquete.
 
-#### SE-504 — Proyecto: operación observable y recuperable
+#### SE-P41-C012 — Proyecto: operación observable y recuperable
 
 Un paquete coherente no es un servicio operable. El proyecto mide qué detecta un validador sobre 360 mutaciones, calcula la recuperación completa como producto de cinco etapas y compara la huella de los resultados en dos sistemas.
 
@@ -146,18 +146,18 @@ El estudiante entrega un paquete operativo con validador, huella, ejercicio regi
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-493](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/) | Señales, eventos y observabilidad útil | Entrega una tabla pregunta → señal → señal que falta |
-| [SE-494](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-494-logs-estructurados-y-correlacion/) | Logs estructurados y correlación | Entrega un esquema de registros con su política de muestreo y de redacción |
-| [SE-495](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-495-metricas-dimensiones-y-cardinalidad/) | Métricas, dimensiones y cardinalidad | Entrega un catálogo de métricas con presupuesto de series |
-| [SE-496](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-496-trazas-distribuidas-y-contexto/) | Trazas distribuidas y contexto | Entrega un inventario de fronteras con una prueba por frontera asíncrona |
-| [SE-497](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-497-sli-slo-sla-y-presupuestos-de-error/) | SLI, SLO, SLA y presupuestos de error | Entrega un SLI, un SLO, un SLA y una política de presupuesto |
-| [SE-498](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-498-alertas-accionables-y-fatiga/) | Alertas accionables y fatiga | Entrega un conjunto de alertas clasificadas en página, ticket y registro |
-| [SE-499](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-499-runbooks-on-call-y-escalamiento/) | Runbooks, on-call y escalamiento | Entrega un runbook ejecutado por otra persona y una rotación dimensionada |
-| [SE-500](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-500-gestion-de-incidentes-y-comunicacion/) | Gestión de incidentes y comunicación | Entrega un protocolo con roles, severidades medibles y cadencia |
-| [SE-501](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-501-postmortems-sin-culpa-y-aprendizaje/) | Postmortems sin culpa y aprendizaje | Entrega un postmortem con factores y acciones verificables |
-| [SE-502](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-502-continuidad-disaster-recovery-y-ejercicios/) | Continuidad, disaster recovery y ejercicios | Entrega un plan con RPO, RTO, restauración verificada y calendario de ejercicios |
-| [SE-503](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-503-taller-diagnosticar-con-telemetria-incompleta/) | Taller: diagnosticar con telemetría incompleta | Entrega una bitácora de diagnóstico y la lista de telemetría a vigilar |
-| [SE-504](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-504-proyecto-operacion-observable-y-recuperable/) | Proyecto: operación observable y recuperable | Entrega un paquete operativo con validador, huella, ejercicio registrado e informe de límites |
+| [SE-P41-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c001-senales-eventos-y-observabilidad-util/) | Señales, eventos y observabilidad útil | Entrega una tabla pregunta → señal → señal que falta |
+| [SE-P41-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c002-logs-estructurados-y-correlacion/) | Logs estructurados y correlación | Entrega un esquema de registros con su política de muestreo y de redacción |
+| [SE-P41-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c003-metricas-dimensiones-y-cardinalidad/) | Métricas, dimensiones y cardinalidad | Entrega un catálogo de métricas con presupuesto de series |
+| [SE-P41-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/) | Trazas distribuidas y contexto | Entrega un inventario de fronteras con una prueba por frontera asíncrona |
+| [SE-P41-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/) | SLI, SLO, SLA y presupuestos de error | Entrega un SLI, un SLO, un SLA y una política de presupuesto |
+| [SE-P41-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c006-alertas-accionables-y-fatiga/) | Alertas accionables y fatiga | Entrega un conjunto de alertas clasificadas en página, ticket y registro |
+| [SE-P41-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c007-runbooks-on-call-y-escalamiento/) | Runbooks, on-call y escalamiento | Entrega un runbook ejecutado por otra persona y una rotación dimensionada |
+| [SE-P41-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c008-gestion-de-incidentes-y-comunicacion/) | Gestión de incidentes y comunicación | Entrega un protocolo con roles, severidades medibles y cadencia |
+| [SE-P41-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c009-postmortems-sin-culpa-y-aprendizaje/) | Postmortems sin culpa y aprendizaje | Entrega un postmortem con factores y acciones verificables |
+| [SE-P41-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c010-continuidad-disaster-recovery-y-ejercicios/) | Continuidad, disaster recovery y ejercicios | Entrega un plan con RPO, RTO, restauración verificada y calendario de ejercicios |
+| [SE-P41-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/) | Taller: diagnosticar con telemetría incompleta | Entrega una bitácora de diagnóstico y la lista de telemetría a vigilar |
+| [SE-P41-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/) | Proyecto: operación observable y recuperable | Entrega un paquete operativo con validador, huella, ejercicio registrado e informe de límites |
 
 ## Fuentes
 
@@ -180,7 +180,7 @@ Las fuentes se vinculan también dentro de cada clase. Definen vocabulario y mec
 ## Criterios de aceptación de la parte
 
 - cada clase conecta mecanismo, medida y límite en una conclusión revisable;
-- cada medida puede reproducirse desde un checkout limpio con las mismas semillas, salvo las lecturas de reloj de las copias de `SE-502`, que declaran por qué no;
+- cada medida puede reproducirse desde un checkout limpio con las mismas semillas, salvo las lecturas de reloj de las copias de `SE-P41-C010`, que declaran por qué no;
 - ninguna afirmación sobre un servicio, un equipo o un sistema real se apoya en una simulación;
 - los límites declarados permiten a otra persona decidir qué comprobar antes de confiar.
 

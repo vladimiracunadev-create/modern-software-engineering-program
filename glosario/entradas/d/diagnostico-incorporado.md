@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **diagnóstico incorporado** es, en [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), un comando del propio proyecto que **imprime versiones, ejecutable, plataforma y comprobaciones, sin secretos**, de modo que cualquiera pueda ver con qué entorno está trabajando y compartirlo al reportar un problema. Junto con él, la reproducción del defecto y su regresión viven **junto al proyecto**, no en la memoria de quien lo investigó. Es un término propio del programa, parecido a un `doctor` o `--version` ampliado.
+El **diagnóstico incorporado** es, en [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), un comando del propio proyecto que **imprime versiones, ejecutable, plataforma y comprobaciones, sin secretos**, de modo que cualquiera pueda ver con qué entorno está trabajando y compartirlo al reportar un problema. Junto con él, la reproducción del defecto y su regresión viven **junto al proyecto**, no en la memoria de quien lo investigó. Es un término propio del programa, parecido a un `doctor` o `--version` ampliado.
 
 ## Por qué importa
 
@@ -21,11 +21,11 @@ Un buen comando de diagnóstico tiene cuatro rasgos:
 - **Ausencia de secretos:** no imprime tokens ni rutas personales; las variables sensibles se omiten o se enmascaran.
 - **Salidas separadas:** lo consumible por otros programas va a la **salida estándar** y el diagnóstico a la **salida de error**, y se usan **códigos de salida** para que un guion sepa si el entorno está sano.
 
-La causa de que sirva es que convierte un problema de conversación («¿qué tienes instalado?») en un artefacto que se adjunta. [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md) lo conecta con la reproducción: junto al comando viven el caso que reproduce el defecto y la prueba de regresión que lo cubre.
+La causa de que sirva es que convierte un problema de conversación («¿qué tienes instalado?») en un artefacto que se adjunta. [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md) lo conecta con la reproducción: junto al comando viven el caso que reproduce el defecto y la prueba de regresión que lo cubre.
 
 ## Ejemplo
 
-Para el entorno de diagnóstico de [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), un comando `proyecto doctor` podría producir (ilustración; el nombre y el formato son inventados):
+Para el entorno de diagnóstico de [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), un comando `proyecto doctor` podría producir (ilustración; el nombre y el formato son inventados):
 
 ```text
 python        3.12.4   /usr/local/bin/python3
@@ -46,7 +46,7 @@ con código de salida distinto de cero si algún chequeo falla. Una persona que 
 
 ## Límites y cuándo no aplica
 
-El entorno reduce variabilidad conocida, no congela hardware, red ni servicios externos ([SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md)): el diagnóstico solo puede informar de lo que el proyecto sabe mirar. Un comando que intenta comprobarlo todo se vuelve lento y frágil. Para un script personal que nadie más ejecuta, un `--version` basta. Y no reemplaza la observabilidad en producción, que mira sistemas en vivo, no un entorno de desarrollo.
+El entorno reduce variabilidad conocida, no congela hardware, red ni servicios externos ([SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md)): el diagnóstico solo puede informar de lo que el proyecto sabe mirar. Un comando que intenta comprobarlo todo se vuelve lento y frágil. Para un script personal que nadie más ejecuta, un `--version` basta. Y no reemplaza la observabilidad en producción, que mira sistemas en vivo, no un entorno de desarrollo.
 
 ## Relación con otros conceptos
 
@@ -58,7 +58,7 @@ El entorno reduce variabilidad conocida, no congela hardware, red ni servicios e
 
 **Se define o se desarrolla en:**
 
-- [SE-108 — Proyecto: entorno de desarrollo autocontenido](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C012 — Proyecto: entorno de desarrollo autocontenido](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

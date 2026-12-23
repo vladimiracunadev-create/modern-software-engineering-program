@@ -8,25 +8,25 @@
 
 Lectura del estado guardado para reconstruir la aplicación tras un arranque en frío o una actualización.
 
-Definición de trabajo de [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md).
+Definición de trabajo de [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md).
 
 ## Por qué importa
 
-En [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md), el tema «Restauración y versiones» importa porque el estado guardado por la versión anterior es una entrada que la versión nueva debe leer.
+En [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md), el tema «Restauración y versiones» importa porque el estado guardado por la versión anterior es una entrada que la versión nueva debe leer.
 
 ## Cómo funciona
 
-Según [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md):
+Según [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md):
 
 Restaurar es leer un estado escrito por otra versión del código, y las versiones se suceden. Añadir un campo se resuelve con un valor por defecto; cambiar la forma de uno existente exige una migración que lo transforme. Rechazar por versión distinta, la política estricta, equivale a perder el estado en cada actualización. Una prueba que restaura un estado guardado por cada versión anterior es la única evidencia de que la restauración funciona.
 
-Según [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md):
+Según [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md):
 
 El equipo del cliente define la política de guardado en una tabla con tres columnas: qué estado (borrador, adjuntos pendientes, posición), cuándo se guarda (al editar tras una pausa de un segundo, al pasar a segundo plano) y cómo se restaura (con la versión de formato en el archivo). La restauración se prueba con un estado de cada versión anterior almacenado en el repositorio, y el arranque en frío se fuerza en las pruebas de integración. El guardado en el gancho solo escribe el borrador; los adjuntos se suben antes.
 
 ## Ejemplo
 
-Ejemplo de [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md) (sección «Ejemplo profesional»):
 
 El equipo del cliente define la política de guardado en una tabla con tres columnas: qué estado (borrador, adjuntos pendientes, posición), cuándo se guarda (al editar tras una pausa de un segundo, al pasar a segundo plano) y cómo se restaura (con la versión de formato en el archivo). La restauración se prueba con un estado de cada versión anterior almacenado en el repositorio, y el arranque en frío se fuerza en las pruebas de integración. El guardado en el gancho solo escribe el borrador; los adjuntos se suben antes.
 
@@ -34,13 +34,13 @@ El equipo del cliente define la política de guardado en una tabla con tres colu
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Las pruebas pasan y la restauración falla en uso real** — causa: nunca se probó el arranque en frío ni un estado antiguo. Corrección: forzar el arranque en frío y conservar un estado de cada versión. ([SE-254](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md))
+- **Las pruebas pasan y la restauración falla en uso real** — causa: nunca se probó el arranque en frío ni un estado antiguo. Corrección: forzar el arranque en frío y conservar un estado de cada versión. ([SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Resultado: la política estricta falla en **2000 de 2000** restauraciones con las versiones 2, 3 y 4; los valores por defecto funcionan con las versiones 2 y 3 (**0 fallos**) pero fallan en **2000 de 2000** con la 4, porque cambia la forma de un campo existente; las migraciones no fallan nunca. ([SE-254](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md))
+- Resultado: la política estricta falla en **2000 de 2000** restauraciones con las versiones 2, 3 y 4; los valores por defecto funcionan con las versiones 2 y 3 (**0 fallos**) pero fallan en **2000 de 2000** con la 4, porque cambia la forma de un campo existente; las migraciones no fallan nunca. ([SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md))
 
 ## Relación con otros conceptos
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-254 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P21-C002 — Ciclo de vida, suspensión y reanudación](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
 
 **También se usa en** (36 clases más lo mencionan; las que más):
 
-[SE-360](../../../classes/part-29-datos-persistencia-y-recuperacion/se-360-proyecto-capa-de-datos-recuperable/README.md), [SE-357](../../../classes/part-29-datos-persistencia-y-recuperacion/se-357-backups-restauracion-y-pruebas-de-recuperacion/README.md), [SE-502](../../../classes/part-41-observabilidad-sre-e-incidentes/se-502-continuidad-disaster-recovery-y-ejercicios/README.md), [SE-582](../../../classes/part-48-harness-y-agentic-engineering/se-582-sandboxes-reversibilidad-y-control-de-dano/README.md), [SE-504](../../../classes/part-41-observabilidad-sre-e-incidentes/se-504-proyecto-operacion-observable-y-recuperable/README.md), [SE-525](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-525-retiro-archivado-y-disposicion-de-sistemas/README.md), [SE-576](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-576-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-440](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-440-disponibilidad-durabilidad-y-recuperacion/README.md).
+[SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md), [SE-P29-C009](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c009-backups-restauracion-y-pruebas-de-recuperacion/README.md), [SE-P41-C010](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c010-continuidad-disaster-recovery-y-ejercicios/README.md), [SE-P48-C006](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c006-sandboxes-reversibilidad-y-control-de-dano/README.md), [SE-P41-C012](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md), [SE-P43-C009](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c009-retiro-archivado-y-disposicion-de-sistemas/README.md), [SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-P36-C008](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c008-disponibilidad-durabilidad-y-recuperacion/README.md).
 
 **Aparece en los casos de estudio:** [TSB Bank](../../../casos/fallo/tsb.md), [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md).
 

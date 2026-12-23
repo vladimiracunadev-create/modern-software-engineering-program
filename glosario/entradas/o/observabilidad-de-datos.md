@@ -8,19 +8,19 @@
 
 Registro de señales de calidad a lo largo del tiempo para detectar y explicar desvíos.
 
-Definición de trabajo de [SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md).
+Definición de trabajo de [SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md), existe con este propósito: la clase existe para que sepas cuándo un dato es incorrecto antes de que lo descubra quien toma una decisión con él.
+La clase donde se define, [SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md), existe con este propósito: la clase existe para que sepas cuándo un dato es incorrecto antes de que lo descubra quien toma una decisión con él.
 
 ## Cómo funciona
 
-[SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
+[SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md):
 
 *Escenario ilustrativo: las cifras y los resultados que aparecen en este ejemplo son supuestos de la narración, no mediciones.*
 
@@ -30,11 +30,11 @@ Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md)) son: La serie, los incidentes, las variantes defectuosas y los umbrales son construcciones del autor; los tres detectores se evaluaron con cuatro incidentes y un patrón semanal único. No se evaluó ninguna herramienta de calidad de datos ni se midió la tasa de defectos de ninguna organización. El siguiente paso, `SE-366`, formaliza las expectativas como contrato con el productor y estudia la evolución de esquemas.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md)) son: La serie, los incidentes, las variantes defectuosas y los umbrales son construcciones del autor; los tres detectores se evaluaron con cuatro incidentes y un patrón semanal único. No se evaluó ninguna herramienta de calidad de datos ni se midió la tasa de defectos de ninguna organización. El siguiente paso, `SE-P30-C006`, formaliza las expectativas como contrato con el productor y estudia la evolución de esquemas.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-364](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-364-transformacion-y-orquestacion-idempotente-con-backfills/README.md), [SE-497](../../../classes/part-41-observabilidad-sre-e-incidentes/se-497-sli-slo-sla-y-presupuestos-de-error/README.md), [SE-498](../../../classes/part-41-observabilidad-sre-e-incidentes/se-498-alertas-accionables-y-fatiga/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P30-C004](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c004-transformacion-y-orquestacion-idempotente-con-backfills/README.md), [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md), [SE-P41-C006](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c006-alertas-accionables-y-fatiga/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Registro](../r/registro.md), [Comprobación de calidad](../c/comprobacion-de-calidad.md), [Deriva de distribución](../d/deriva-de-distribucion.md), [Frescura](../f/frescura.md), [Integridad referencial](../i/integridad-referencial.md), [MAD](../m/mad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -42,7 +42,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-365 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
+- [SE-P30-C005 — Calidad y observabilidad de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
 
 ## Sinónimos y traducción
 

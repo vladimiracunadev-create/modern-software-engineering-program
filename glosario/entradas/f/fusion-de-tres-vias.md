@@ -6,17 +6,17 @@
 
 ## Definición
 
-La **fusión de tres vías** (*three-way merge*) es la combinación de dos puntas de rama respecto de su ancestro común, que crea un commit con dos padres. Es el sentido de [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) (ramas, integración, rebase y conflictos). Se llama «de tres vías» porque intervienen tres versiones: la base y las dos puntas.
+La **fusión de tres vías** (*three-way merge*) es la combinación de dos puntas de rama respecto de su ancestro común, que crea un commit con dos padres. Es el sentido de [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) (ramas, integración, rebase y conflictos). Se llama «de tres vías» porque intervienen tres versiones: la base y las dos puntas.
 
 ## Por qué importa
 
-Cambia qué queda registrado en la historia. Según [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md), combina dos cambios respecto de una base común y conserva la forma de la bifurcación: se ve que hubo dos líneas de trabajo, quién hizo qué y cuándo. Frente a alternativas como el squash o el rebase, es la integración que no reescribe nada.
+Cambia qué queda registrado en la historia. Según [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md), combina dos cambios respecto de una base común y conserva la forma de la bifurcación: se ve que hubo dos líneas de trabajo, quién hizo qué y cuándo. Frente a alternativas como el squash o el rebase, es la integración que no reescribe nada.
 
 ## Cómo funciona
 
 Git compara cada punta con el ancestro común. Lo que cambió solo en un lado se toma tal cual; lo que cambió en ambos lados en lugares distintos se combina automáticamente. Si ambos cambiaron el mismo lugar, Git no decide: deja marcas de conflicto para que una persona resuelva. El resultado es un commit de fusión con dos padres, que fija en la historia el momento de la integración.
 
-La elección de estrategia es una decisión de equipo. En la plataforma de entregas de [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md), las ramas de funcionalidad viven pocos días y se integran con *squash* porque cada una es un cambio de intención única. Las ramas de varias personas se integran con fusión para conservar quién hizo qué. Las correcciones urgentes se rebasan sobre `main` antes de la revisión. La regla está escrita en `CONTRIBUTING.md`, con una excepción: una rama con commits atómicos y comprobables que alguien podría querer bisecar se integra sin squash. Dos defectos típicos se asocian: commits duplicados tras un rebase de una rama que otra persona ya tenía, y un conflicto que reaparece cuando la rama vive mucho tiempo.
+La elección de estrategia es una decisión de equipo. En la plataforma de entregas de [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md), las ramas de funcionalidad viven pocos días y se integran con *squash* porque cada una es un cambio de intención única. Las ramas de varias personas se integran con fusión para conservar quién hizo qué. Las correcciones urgentes se rebasan sobre `main` antes de la revisión. La regla está escrita en `CONTRIBUTING.md`, con una excepción: una rama con commits atómicos y comprobables que alguien podría querer bisecar se integra sin squash. Dos defectos típicos se asocian: commits duplicados tras un rebase de una rama que otra persona ya tenía, y un conflicto que reaparece cuando la rama vive mucho tiempo.
 
 ## Ejemplo
 
@@ -31,11 +31,11 @@ Dos personas parten de la misma base. Una cambia la función de cálculo; otra, 
 
 ## Límites y cuándo no aplica
 
-Genera un historial más ancho y difícil de leer cuando hay muchas ramas largas. Detecta conflictos textuales, no semánticos: una prueba tras la fusión sigue siendo necesaria. Los experimentos de [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) usan repositorios temporales con datos sintéticos.
+Genera un historial más ancho y difícil de leer cuando hay muchas ramas largas. Detecta conflictos textuales, no semánticos: una prueba tras la fusión sigue siendo necesaria. Los experimentos de [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) usan repositorios temporales con datos sintéticos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-194](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-194-commits-atomicos-historial-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C002](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c002-commits-atomicos-historial-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Combinación](../c/combinacion.md), [Conflicto](../c/conflicto.md), [Conflicto de texto](../c/conflicto-de-texto.md), [Rebase](../r/rebase.md), [Rerere](../r/rerere.md), [Squash](../s/squash.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ Genera un historial más ancho y difícil de leer cuando hay muchas ramas largas
 
 **Se define o se desarrolla en:**
 
-- [SE-195 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P16-C003 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 
 ## Sinónimos y traducción
 

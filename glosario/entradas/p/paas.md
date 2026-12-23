@@ -6,7 +6,7 @@
 
 ## Definición
 
-**PaaS** (plataforma como servicio) es el servicio que entrega un entorno de ejecución gestionado donde el cliente despliega su propio código sin operar el sistema operativo ni los servidores ([SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md)). La plataforma ofrece lenguajes, bibliotecas y servicios soportados por el proveedor.
+**PaaS** (plataforma como servicio) es el servicio que entrega un entorno de ejecución gestionado donde el cliente despliega su propio código sin operar el sistema operativo ni los servidores ([SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md)). La plataforma ofrece lenguajes, bibliotecas y servicios soportados por el proveedor.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Entre alquilar máquinas (IaaS) y usar una aplicación ya hecha (SaaS) está el 
 
 ## Cómo funciona
 
-En PaaS, el consumidor despliega su código y el proveedor se ocupa del entorno de ejecución, con sus versiones y parches. [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) señala el trueque con precisión:
+En PaaS, el consumidor despliega su código y el proveedor se ocupa del entorno de ejecución, con sus versiones y parches. [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) señala el trueque con precisión:
 
 - **Lo que se gana**: desaparece una familia de vulnerabilidades del lado del cliente, la de mantener al día el sistema operativo y el tiempo de ejecución.
 - **Lo que se pierde**: el control de la versión. El proveedor retira un tiempo de ejecución en una fecha que no eliges.
@@ -25,7 +25,7 @@ En el reparto de responsabilidades, PaaS está entre IaaS (el cliente parchea el
 
 ## Ejemplo
 
-Un equipo despliega una aplicación en un servicio PaaS con un tiempo de ejecución de cierta versión. Elimina la tarea de parchear servidores. Un año después el proveedor anuncia el retiro de esa versión; el equipo, suscrito a los avisos, planifica la actualización con meses de margen. Otro equipo, sin suscripción, descubre al retirarse la versión que su servicio ya no recibe parches. Ejemplo ilustrativo de lo que describe [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md).
+Un equipo despliega una aplicación en un servicio PaaS con un tiempo de ejecución de cierta versión. Elimina la tarea de parchear servidores. Un año después el proveedor anuncia el retiro de esa versión; el equipo, suscrito a los avisos, planifica la actualización con meses de margen. Otro equipo, sin suscripción, descubre al retirarse la versión que su servicio ya no recibe parches. Ejemplo ilustrativo de lo que describe [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md).
 
 ## Errores y confusiones comunes
 
@@ -36,11 +36,11 @@ Un equipo despliega una aplicación en un servicio PaaS con un tiempo de ejecuci
 
 ## Límites y cuándo no aplica
 
-PaaS limita lo que se puede instalar y configurar: si la aplicación necesita un sistema operativo, un componente de red o una versión que la plataforma no ofrece, IaaS es la opción. [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) también advierte que su modelo de exposición usa supuestos del autor y que el efecto real depende de cuánto tarda cada proveedor y de cuántos ajustes mantiene el cliente.
+PaaS limita lo que se puede instalar y configurar: si la aplicación necesita un sistema operativo, un componente de red o una versión que la plataforma no ofrece, IaaS es la opción. [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) también advierte que su modelo de exposición usa supuestos del autor y que el efecto real depende de cuánto tarda cada proveedor y de cuántos ajustes mantiene el cliente.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Sistema operativo](../s/sistema-operativo.md), [Entorno](../e/entorno.md), [Servicio](../s/servicio.md), [IaaS](../i/iaas.md), [Responsabilidad compartida](../r/responsabilidad-compartida.md), [SaaS](../s/saas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ PaaS limita lo que se puede instalar y configurar: si la aplicación necesita un
 
 **Se define o se desarrolla en:**
 
-- [SE-397 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P33-C001 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
 ## Sinónimos y traducción
 

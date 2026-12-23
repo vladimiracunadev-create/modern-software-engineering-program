@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **rechazo implícito** (*implicit rejection*) consiste en devolver un secreto distinto, en lugar de un error, ante un texto cifrado inválido. Es el sentido de [SE-285](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md) (criptografía poscuántica y migración), donde se presenta como propiedad de ML-KEM. No es «rechazar sin avisar» en sentido general: es una decisión de diseño criptográfico para que el fallo no sea observable.
+El **rechazo implícito** (*implicit rejection*) consiste en devolver un secreto distinto, en lugar de un error, ante un texto cifrado inválido. Es el sentido de [SE-P23-C009](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md) (criptografía poscuántica y migración), donde se presenta como propiedad de ML-KEM. No es «rechazar sin avisar» en sentido general: es una decisión de diseño criptográfico para que el fallo no sea observable.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ Evita señales por errores de descifrado. Y cambia cómo se integra la bibliotec
 
 ## Cómo funciona
 
-[SE-285](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md): en ML-KEM, descapsular un texto cifrado alterado no devuelve un error: devuelve otro secreto aparentemente válido. En el laboratorio, un bit cambiado en el primer byte del texto cifrado produjo un secreto distinto del original sin ninguna excepción.
+[SE-P23-C009](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md): en ML-KEM, descapsular un texto cifrado alterado no devuelve un error: devuelve otro secreto aparentemente válido. En el laboratorio, un bit cambiado en el primer byte del texto cifrado produjo un secreto distinto del original sin ninguna excepción.
 
 La razón es de seguridad: si el descifrado fallara con un error observable, un atacante podría usar esos fallos como **oráculo** para aprender información sobre la clave privada. El rechazo implícito vuelve inobservable la diferencia entre un texto válido y uno inválido.
 
-La consecuencia para el software: la detección no ocurre en la llamada. Ocurre más adelante, cuando los dos extremos derivan claves distintas y la autenticación del canal falla. Por eso [SE-285](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md) recomienda usar siempre los protocolos que autentican el canal y no inventar los propios.
+La consecuencia para el software: la detección no ocurre en la llamada. Ocurre más adelante, cuando los dos extremos derivan claves distintas y la autenticación del canal falla. Por eso [SE-P23-C009](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md) recomienda usar siempre los protocolos que autentican el canal y no inventar los propios.
 
 ## Ejemplo
 
-Con los datos del laboratorio de [SE-285](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md): se cifra, se cambia un bit del texto cifrado y se descapsula. La llamada no lanza excepción y devuelve un secreto de la misma longitud que el original. Quien compare ambos ve que son distintos; quien no compare, nunca se entera, hasta que el mensaje cifrado con esa clave no se descifra o la autenticación falla.
+Con los datos del laboratorio de [SE-P23-C009](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md): se cifra, se cambia un bit del texto cifrado y se descapsula. La llamada no lanza excepción y devuelve un secreto de la misma longitud que el original. Quien compare ambos ve que son distintos; quien no compare, nunca se entera, hasta que el mensaje cifrado con esa clave no se descifra o la autenticación falla.
 
 ## Errores y confusiones comunes
 
@@ -45,7 +45,7 @@ Protege contra una clase de ataques de oráculo sobre el descifrado, no contra m
 
 **Se define o se desarrolla en:**
 
-- [SE-285 — Criptografía poscuántica y migración](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+- [SE-P23-C009 — Criptografía poscuántica y migración](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
 
 ## Sinónimos y traducción
 

@@ -6,26 +6,26 @@
 
 ## Definición
 
-Un **estado seguro** (*safe state*) es aquel en que un sistema con un fallo causa el menor daño posible, y que se define de antemano. Es el sentido de [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) (safety, seguridad y vida útil prolongada). El adjetivo no significa «seguro» en el sentido de ciberseguridad: se refiere a seguridad funcional (*safety*), es decir, a no causar daño a personas o al entorno cuando algo falla.
+Un **estado seguro** (*safe state*) es aquel en que un sistema con un fallo causa el menor daño posible, y que se define de antemano. Es el sentido de [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) (safety, seguridad y vida útil prolongada). El adjetivo no significa «seguro» en el sentido de ciberseguridad: se refiere a seguridad funcional (*safety*), es decir, a no causar daño a personas o al entorno cuando algo falla.
 
 ## Por qué importa
 
-Un fallo detectado debe llevar a un lugar conocido, no a un comportamiento improvisado. [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) advierte la razón: quien programa bajo presión elige el estado que facilita probar, no el que minimiza el daño. Definirlo de antemano, por peligro, lo convierte en una decisión de diseño revisable.
+Un fallo detectado debe llevar a un lugar conocido, no a un comportamiento improvisado. [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) advierte la razón: quien programa bajo presión elige el estado que facilita probar, no el que minimiza el daño. Definirlo de antemano, por peligro, lo convierte en una decisión de diseño revisable.
 
 ## Cómo funciona
 
-El mecanismo, según [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md):
+El mecanismo, según [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md):
 
 1. **Identificar el peligro** (qué daño puede ocurrir).
 2. **Definir el estado de menor daño** para ese peligro: el extractor encendido si no se sabe el nivel de CO₂, la puerta desbloqueada o bloqueada según el riesgo, el actuador parado. El estado seguro **no siempre es «apagado»**: depende del peligro.
 3. **Documentarlo.**
-4. **Probarlo:** forzar el fallo ([SE-275](../../../classes/part-22-embedded-iot-y-tiempo-real/se-275-taller-modelar-fallos-fisicos-y-digitales/README.md), inyección de fallos) y comprobar que se alcanza.
+4. **Probarlo:** forzar el fallo ([SE-P22-C011](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/README.md), inyección de fallos) y comprobar que se alcanza.
 
 Se combina con detección de fallos (sensores diversos con comparación, temporizador de vigilancia) y con un análisis de peligros por escrito.
 
 ## Ejemplo
 
-El análisis de peligros del nodo de [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) tiene cuatro filas. Primera: el extractor no arranca con CO₂ alto; defensa: dos sensores de principios distintos con comparación, estado seguro «extractor encendido» si discrepan, y prueba por inyección de fallos. Segunda: el firmware se cuelga; defensa: temporizador de vigilancia con plazo de 5 s, alimentado solo tras una comprobación de salud. Tercera: un contador de tiempo da la vuelta; defensa: restas sin signo y una prueba que simula el arranque a 49 días. Cuarta: un atacante apaga el extractor.
+El análisis de peligros del nodo de [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) tiene cuatro filas. Primera: el extractor no arranca con CO₂ alto; defensa: dos sensores de principios distintos con comparación, estado seguro «extractor encendido» si discrepan, y prueba por inyección de fallos. Segunda: el firmware se cuelga; defensa: temporizador de vigilancia con plazo de 5 s, alimentado solo tras una comprobación de salud. Tercera: un contador de tiempo da la vuelta; defensa: restas sin signo y una prueba que simula el arranque a 49 días. Cuarta: un atacante apaga el extractor.
 
 ## Errores y confusiones comunes
 
@@ -36,11 +36,11 @@ El análisis de peligros del nodo de [SE-274](../../../classes/part-22-embedded-
 
 ## Límites y cuándo no aplica
 
-No existe un estado seguro único válido siempre: algunos sistemas (un avión en vuelo) no pueden «parar». El análisis se limita a los peligros identificados. Los números de [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) son un caso didáctico del nodo ambiental, no una certificación de seguridad funcional.
+No existe un estado seguro único válido siempre: algunos sistemas (un avión en vuelo) no pueden «parar». El análisis se limita a los peligros identificados. Los números de [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) son un caso didáctico del nodo ambiental, no una certificación de seguridad funcional.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-273](../../../classes/part-22-embedded-iot-y-tiempo-real/se-273-edge-gateways-y-procesamiento-local/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C009](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c009-edge-gateways-y-procesamiento-local/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Daño](../d/dano.md), [Estado](./estado.md), [Causa común](../c/causa-comun.md), [Safety](../s/safety.md), [Seguridad](../s/seguridad.md), [Temporizador de vigilancia](../t/temporizador-de-vigilancia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ No existe un estado seguro único válido siempre: algunos sistemas (un avión e
 
 **Se define o se desarrolla en:**
 
-- [SE-274 — Safety, seguridad y vida útil prolongada](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C010 — Safety, seguridad y vida útil prolongada](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-446](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-446-iec-61508-y-niveles-de-integridad-de-seguridad/README.md), [SE-448](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-448-aviacion-do-178c-do-254-y-arp4754/README.md), [SE-275](../../../classes/part-22-embedded-iot-y-tiempo-real/se-275-taller-modelar-fallos-fisicos-y-digitales/README.md), [SE-447](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-447-automocion-iso-26262-y-niveles-asil/README.md), [SE-452](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-452-codificacion-segura-misra-y-cert/README.md).
+[SE-P37-C002](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c002-iec-61508-y-niveles-de-integridad-de-seguridad/README.md), [SE-P37-C004](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c004-aviacion-do-178c-do-254-y-arp4754/README.md), [SE-P22-C011](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/README.md), [SE-P37-C003](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c003-automocion-iso-26262-y-niveles-asil/README.md), [SE-P37-C008](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c008-codificacion-segura-misra-y-cert/README.md).
 
 **Aparece en los casos de estudio:** [Therac-25](../../../casos/fallo/therac-25.md).
 

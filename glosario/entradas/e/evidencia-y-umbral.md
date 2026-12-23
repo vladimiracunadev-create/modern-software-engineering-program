@@ -8,38 +8,38 @@
 
 Regla que convierte observaciones en una decisión: qué se mide, con qué muestra, con qué umbral y con qué control del error por contrastar varias cosas.
 
-Definición de trabajo de [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md).
+Definición de trabajo de [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md).
 
 ## Por qué importa
 
-En [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md), el tema «Evidencia y umbral» importa porque cuánta evidencia basta depende del umbral, del tamaño de la muestra y de cuántas hipótesis se contrastan a la vez.
+En [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md), el tema «Evidencia y umbral» importa porque cuánta evidencia basta depende del umbral, del tamaño de la muestra y de cuántas hipótesis se contrastan a la vez.
 
 ## Cómo funciona
 
-Según [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md), en la sección «Evidencia y umbral»:
+Según [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md), en la sección «Evidencia y umbral»:
 
 Observar un 20 % cuando el umbral es 15 % no equivale a haber superado el umbral: con 20 personas la probabilidad posterior de que la tasa real lo supere es 0,80; con 200, 0,98. Además, cada hipótesis adicional que se mira aumenta la probabilidad de que alguna parezca confirmarse por azar: con veinte hipótesis falsas hay un 64 % de probabilidad de al menos un «hallazgo». Por eso la regla de decisión incluye el tamaño de muestra, la probabilidad exigida y, si hay varias hipótesis, una corrección o una sola hipótesis principal declarada de antemano.
 
 ## Ejemplo
 
-Caso medido en la sección «Evidencia y umbral» de [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md):
+Caso medido en la sección «Evidencia y umbral» de [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md):
 
 Observar un 20 % cuando el umbral es 15 % no equivale a haber superado el umbral: con 20 personas la probabilidad posterior de que la tasa real lo supere es 0,80; con 200, 0,98. Además, cada hipótesis adicional que se mira aumenta la probabilidad de que alguna parezca confirmarse por azar: con veinte hipótesis falsas hay un 64 % de probabilidad de al menos un «hallazgo». Por eso la regla de decisión incluye el tamaño de muestra, la probabilidad exigida y, si hay varias hipótesis, una corrección o una sola hipótesis principal declarada de antemano.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md)) son:
 
 - **El piloto «confirma» la idea y la ampliación no** — causa: la conclusión se sacó de una muestra pequeña sin fijar umbral ni confianza. Corrección: declarar de antemano tamaño, umbral y probabilidad exigida y calcular la posterior.
 - **El equipo mide el alcance durante semanas y no avanza** — causa: se contrastó el supuesto más cómodo, no el más sensible. Corrección: calcular la oscilación de cada supuesto y contrastar primero el de mayor sensibilidad e incertidumbre.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md)) son: Las definiciones son operativas para la plataforma de entregas. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Se ejecutaron tres cálculos y simulaciones con datos sintéticos en Windows y Ubuntu (WSL2) con salidas idénticas. Los rangos del embudo y el a priori son supuestos y no se contrastó ninguna hipótesis con personas reales. La siguiente clase transforma la hipótesis más sensible en una propuesta de valor con resultados medibles.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md)) son: Las definiciones son operativas para la plataforma de entregas. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Se ejecutaron tres cálculos y simulaciones con datos sintéticos en Windows y Ubuntu (WSL2) con salidas idénticas. Los rangos del embudo y el a priori son supuestos y no se contrastó ninguna hipótesis con personas reales. La siguiente clase transforma la hipótesis más sensible en una propuesta de valor con resultados medibles.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-123](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-123-investigacion-entrevistas-y-evidencia-cualitativa/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C003](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Control](../c/control.md), [Observación](../o/observacion.md), [Regla](../r/regla.md), [Hipótesis falsable](../h/hipotesis-falsable.md), [Preguntas críticas](../p/preguntas-criticas.md), [Sensibilidad](../s/sensibilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

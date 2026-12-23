@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P06-C011",
+  "title": "Taller: una regla de negocio en cinco paradigmas",
+  "stage": "B",
+  "part": "06",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK",
+    "SWI-PROLOG",
+    "REACTIVEX",
+    "ERLANG-PROCESSES"
+  ],
+  "path": "classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas"
+}

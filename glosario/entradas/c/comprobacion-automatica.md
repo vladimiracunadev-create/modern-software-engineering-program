@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **comprobación automática** es una verificación ejecutada por una máquina antes o durante la revisión humana ([SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md)). Incluye compilación, pruebas, análisis estático, formato, licencias y búsqueda de secretos. Se distingue de la revisión humana, que juzga el sentido del cambio.
+Una **comprobación automática** es una verificación ejecutada por una máquina antes o durante la revisión humana ([SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md)). Incluye compilación, pruebas, análisis estático, formato, licencias y búsqueda de secretos. Se distingue de la revisión humana, que juzga el sentido del cambio.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Libera a la persona de lo que una máquina comprueba y deja para ella el sentido
 
 ## Cómo funciona
 
-El flujo de integración continua ejecuta las comprobaciones sobre cada cambio y devuelve un resultado objetivo. [SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md) las ubica antes de la asignación de revisora: formato, pruebas, análisis estático y búsqueda de secretos. Si alguna falla, el autor corrige sin consumir tiempo ajeno.
+El flujo de integración continua ejecuta las comprobaciones sobre cada cambio y devuelve un resultado objetivo. [SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md) las ubica antes de la asignación de revisora: formato, pruebas, análisis estático y búsqueda de secretos. Si alguna falla, el autor corrige sin consumir tiempo ajeno.
 
 Su virtud es la repetibilidad: la máquina aplica la misma regla a todos los cambios, sin cansarse ni preferencias. Su límite es el que la clase destaca: **detecta forma y no intención**. Una comprobación puede asegurar que el código compila, que el formato es el acordado o que no hay secretos, pero no sabe si la regla de negocio está bien, si faltan casos o si la prueba verifica algo. Por eso no sustituye la lectura de los archivos de mayor riesgo.
 
@@ -24,7 +24,7 @@ En la plataforma de entregas, el CODEOWNERS añade como revisor obligatorio al e
 
 ## Ejemplo
 
-Un PR cambia la fórmula de penalización. Las comprobaciones automáticas pasan: compila, las pruebas existentes pasan, el análisis estático no encuentra alertas y no hay secretos. Pero la regla de negocio nueva redondea mal en el empate y ninguna prueba cubre ese caso: lo detecta la revisora al leer el cambio, no la máquina. (Ilustración del límite que enseña [SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md).)
+Un PR cambia la fórmula de penalización. Las comprobaciones automáticas pasan: compila, las pruebas existentes pasan, el análisis estático no encuentra alertas y no hay secretos. Pero la regla de negocio nueva redondea mal en el empate y ninguna prueba cubre ese caso: lo detecta la revisora al leer el cambio, no la máquina. (Ilustración del límite que enseña [SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ No detectan lo que no se escribió como regla ni la intención del cambio. En pr
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Revisión](../r/revision.md), [Verificación](../v/verificacion.md), [Pila de PR](../p/pila-de-pr.md), [Pull request](../p/pull-request.md), [Range-diff](../r/range-diff.md), [Triaje por riesgo](../t/triaje-por-riesgo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ No detectan lo que no se escribió como regla ni la intención del cambio. En pr
 
 **Se define o se desarrolla en:**
 
-- [SE-196 — Pull requests y revisión basada en riesgo](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P16-C004 — Pull requests y revisión basada en riesgo](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 
 **También se usa en** (37 clases más lo mencionan; las que más):
 
-[SE-212](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-212-docs-as-code-revision-y-publicacion/README.md), [SE-452](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-452-codificacion-segura-misra-y-cert/README.md), [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md), [SE-258](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-258-interaccion-tactil-teclado-mouse-y-accesibilidad/README.md), [SE-264](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-264-proyecto-cliente-multiplataforma-con-sincronizacion/README.md), [SE-442](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-442-calidad-de-experiencia-y-presupuestos/README.md), [SE-456](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md).
+[SE-P17-C008](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c008-docs-as-code-revision-y-publicacion/README.md), [SE-P37-C008](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c008-codificacion-segura-misra-y-cert/README.md), [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md), [SE-P21-C006](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c006-interaccion-tactil-teclado-mouse-y-accesibilidad/README.md), [SE-P21-C012](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion/README.md), [SE-P36-C010](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c010-calidad-de-experiencia-y-presupuestos/README.md), [SE-P37-C012](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md).
 
 ## Sinónimos y traducción
 

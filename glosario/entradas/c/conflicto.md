@@ -6,21 +6,21 @@
 
 ## Definición
 
-**Conflicto** designa, en el programa, una situación de incompatibilidad que se resuelve decidiendo, no ignorando. El sentido base es de [SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md): objetivos o restricciones incompatibles. Se concreta en otros contextos:
+**Conflicto** designa, en el programa, una situación de incompatibilidad que se resuelve decidiendo, no ignorando. El sentido base es de [SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md): objetivos o restricciones incompatibles. Se concreta en otros contextos:
 
-- **En control de versiones** ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md)): dos cambios afectan líneas contiguas respecto de una base común.
-- **En réplicas** ([SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md)): dos réplicas modificaron el mismo dato sin ver el cambio de la otra, y existen varios estados finales razonables.
+- **En control de versiones** ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md)): dos cambios afectan líneas contiguas respecto de una base común.
+- **En réplicas** ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md)): dos réplicas modificaron el mismo dato sin ver el cambio de la otra, y existen varios estados finales razonables.
 
 ## Por qué importa
 
-Un conflicto es información: dice que dos decisiones no caben juntas. Ocultarlo en favor de un resultado limpio produce un modelo falso ([SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md)). Y resolverlo mal, o creer que no existe porque no hay marcas, entrega un programa roto. La pregunta que cambia: ¿qué estado es el correcto?
+Un conflicto es información: dice que dos decisiones no caben juntas. Ocultarlo en favor de un resultado limpio produce un modelo falso ([SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md)). Y resolverlo mal, o creer que no existe porque no hay marcas, entrega un programa roto. La pregunta que cambia: ¿qué estado es el correcto?
 
 ## Cómo funciona
 
-- **Texto** ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md)): Git marca ambas versiones; el estilo `diff3` añade la base. Resolver es decidir el estado correcto: uno de los lados, una combinación o algo nuevo.
-- **Fusión sin marcas** ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md), [SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md)): dos cambios pueden fusionarse sin conflicto textual y romper el programa, porque la compatibilidad semántica no es textual.
-- **Réplicas** ([SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md)): al sincronizar datos editados sin conexión, el sistema necesita una política (la última escritura gana, fusión por campos, resolución por el usuario) y debe elegirla de forma explícita.
-- **Restricciones** ([SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md)): se resuelve comprobando si existe alguna implementación válida; si no existe, hay una contradicción real que hay que devolver a quien decide.
+- **Texto** ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md)): Git marca ambas versiones; el estilo `diff3` añade la base. Resolver es decidir el estado correcto: uno de los lados, una combinación o algo nuevo.
+- **Fusión sin marcas** ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md), [SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md)): dos cambios pueden fusionarse sin conflicto textual y romper el programa, porque la compatibilidad semántica no es textual.
+- **Réplicas** ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md)): al sincronizar datos editados sin conexión, el sistema necesita una política (la última escritura gana, fusión por campos, resolución por el usuario) y debe elegirla de forma explícita.
+- **Restricciones** ([SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md)): se resuelve comprobando si existe alguna implementación válida; si no existe, hay una contradicción real que hay que devolver a quien decide.
 
 ## Ejemplo
 
@@ -38,13 +38,13 @@ tope = 10
 
 ## Errores y confusiones comunes
 
-- **El conflicto reaparece.** Causa: rama de larga vida con el mismo rebase repetido; corrección: acortarla o activar `rerere` y revisar las resoluciones ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md)).
-- **Se oculta una observación contradictoria.** Causa: se prefiere un resultado limpio; corrección: hacer fallar el modelo con el conflicto ([SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md)).
-- **Tratar un conflicto de recursos como contradicción.** Causa: confusión de conceptos; corrección: comprobar si existe alguna implementación válida ([SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md)).
+- **El conflicto reaparece.** Causa: rama de larga vida con el mismo rebase repetido; corrección: acortarla o activar `rerere` y revisar las resoluciones ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md)).
+- **Se oculta una observación contradictoria.** Causa: se prefiere un resultado limpio; corrección: hacer fallar el modelo con el conflicto ([SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md)).
+- **Tratar un conflicto de recursos como contradicción.** Causa: confusión de conceptos; corrección: comprobar si existe alguna implementación válida ([SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md)).
 
 ## Límites y cuándo no aplica
 
-La ausencia de conflicto no prueba corrección ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md)). Los conflictos textuales no existen en datos binarios o generados de la misma forma, y en réplicas no hay una única solución «correcta» sin una regla de negocio. La palabra no significa lo mismo en las tres clases: fija siempre de cuál hablas.
+La ausencia de conflicto no prueba corrección ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md)). Los conflictos textuales no existen en datos binarios o generados de la misma forma, y en réplicas no hay una única solución «correcta» sin una regla de negocio. La palabra no significa lo mismo en las tres clases: fija siempre de cuál hablas.
 
 ## Relación con otros conceptos
 
@@ -56,13 +56,13 @@ La ausencia de conflicto no prueba corrección ([SE-195](../../../classes/part-1
 
 **Se define o se desarrolla en:**
 
-- [SE-059 — Taller: descomponer un problema ambiguo](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
-- [SE-195 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
-- [SE-260 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P04-C011 — Taller: descomponer un problema ambiguo](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
+- [SE-P16-C003 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
 
 **También se usa en** (74 clases más lo mencionan; las que más):
 
-[SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md), [SE-584](../../../classes/part-48-harness-y-agentic-engineering/se-584-multiagente-y-coordinacion-dentro-del-harness/README.md), [SE-203](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-203-taller-rescatar-una-integracion-conflictiva/README.md), [SE-213](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-213-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-572](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-572-delegacion-subagentes-y-sistemas-multiagente/README.md), [SE-077](../../../classes/part-06-paradigmas-de-programacion/se-077-programacion-declarativa-y-basada-en-reglas/README.md), [SE-237](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md).
+[SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md), [SE-P48-C008](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c008-multiagente-y-coordinacion-dentro-del-harness/README.md), [SE-P16-C011](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c011-taller-rescatar-una-integracion-conflictiva/README.md), [SE-P17-C009](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c009-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-P47-C008](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c008-delegacion-subagentes-y-sistemas-multiagente/README.md), [SE-P06-C005](../../../classes/part-06-paradigmas-de-programacion/se-p06-c005-programacion-declarativa-y-basada-en-reglas/README.md), [SE-P19-C009](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md).
 
 **Aparece en los casos de estudio:** [Post Office Horizon](../../../casos/fallo/post-office-horizon.md).
 

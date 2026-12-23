@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **incompletitud** de un conjunto de requisitos es la ausencia de un comportamiento para una situación que el sistema podrá encontrar ([SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md)). Un conjunto es incompleto si omite una situación que debería contemplar. Es uno de los tipos de defecto de especificación, junto con la ambigüedad y la contradicción.
+La **incompletitud** de un conjunto de requisitos es la ausencia de un comportamiento para una situación que el sistema podrá encontrar ([SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md)). Un conjunto es incompleto si omite una situación que debería contemplar. Es uno de los tipos de defecto de especificación, junto con la ambigüedad y la contradicción.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Lo no dicho se decide en el código por quien programa. Cuando la especificació
 
 ## Cómo funciona
 
-[SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) propone una técnica concreta para hacer visible la incompletitud: las **tablas estado–evento**. Si hay 6 estados y 7 eventos, hay 42 combinaciones, y cada una debe tener un comportamiento (una transición, «se ignora» o «es imposible») o una pregunta abierta. Una celda vacía es un hueco. El ejemplo de la clase: no saber qué pasa si una estudiante retira una entrega en revisión es un hueco que alguien llenará en el código sin preguntar.
+[SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) propone una técnica concreta para hacer visible la incompletitud: las **tablas estado–evento**. Si hay 6 estados y 7 eventos, hay 42 combinaciones, y cada una debe tener un comportamiento (una transición, «se ignora» o «es imposible») o una pregunta abierta. Una celda vacía es un hueco. El ejemplo de la clase: no saber qué pasa si una estudiante retira una entrega en revisión es un hueco que alguien llenará en el código sin preguntar.
 
 La técnica funciona porque convierte «pensar en todo» en un recorrido finito y mecánico: en lugar de preguntar «¿qué se me olvida?», se enumeran las combinaciones y se pregunta por cada una. Lo mismo vale para condiciones: n condiciones binarias dan 2ⁿ combinaciones (tabla de decisión). Cada celda debe resolverse como acción, decisión pendiente con responsable o imposibilidad justificada.
 
@@ -22,7 +22,7 @@ La incompletitud es difícil de ver sin esa enumeración porque es ausencia: la 
 
 ## Ejemplo
 
-Estados de una entrega: borrador, enviada, en revisión, calificada, devuelta, retirada (6). Eventos: enviar, editar, retirar, calificar, devolver, reabrir, vencer plazo (7). La celda (en revisión, retirar) está vacía. Se plantea la pregunta: ¿se permite retirar una entrega en revisión? Respuesta del responsable: «sí, con aviso al docente» o «no». Cualquier respuesta es mejor que dejar que el código decida. (Caso de [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) con una enumeración ilustrativa.)
+Estados de una entrega: borrador, enviada, en revisión, calificada, devuelta, retirada (6). Eventos: enviar, editar, retirar, calificar, devolver, reabrir, vencer plazo (7). La celda (en revisión, retirar) está vacía. Se plantea la pregunta: ¿se permite retirar una entrega en revisión? Respuesta del responsable: «sí, con aviso al docente» o «no». Cualquier respuesta es mejor que dejar que el código decida. (Caso de [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) con una enumeración ilustrativa.)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ La enumeración solo cubre las dimensiones que se eligieron (estados y eventos);
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Ambigüedad](../a/ambiguedad.md), [Contradicción](../c/contradiccion.md), [Resolución](../r/resolucion.md), [Técnicas de detección](../t/tecnicas-de-deteccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ La enumeración solo cubre las dimensiones que se eligieron (estados y eventos);
 
 **Se define o se desarrolla en:**
 
-- [SE-154 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C010 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md), [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md), [SE-077](../../../classes/part-06-paradigmas-de-programacion/se-077-programacion-declarativa-y-basada-en-reglas/README.md).
+[SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md), [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md), [SE-P06-C005](../../../classes/part-06-paradigmas-de-programacion/se-p06-c005-programacion-declarativa-y-basada-en-reglas/README.md).
 
 ## Sinónimos y traducción
 

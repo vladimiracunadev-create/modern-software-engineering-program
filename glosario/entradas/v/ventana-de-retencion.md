@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **ventana de retención** es el tiempo durante el cual el servidor recuerda una clave de idempotencia y su respuesta. Es el sentido de [SE-246](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md) (idempotencia, reintentos y deduplicación). [SE-319](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-319-enterprise-integration-patterns-como-lenguaje-comun/README.md) usa la misma idea para los identificadores de mensaje de un receptor idempotente, con una ventana finita (por ejemplo, 7 días). No es un periodo de conservación legal de datos, aunque comparta el nombre con él.
+La **ventana de retención** es el tiempo durante el cual el servidor recuerda una clave de idempotencia y su respuesta. Es el sentido de [SE-P20-C006](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md) (idempotencia, reintentos y deduplicación). [SE-P26-C007](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c007-enterprise-integration-patterns-como-lenguaje-comun/README.md) usa la misma idea para los identificadores de mensaje de un receptor idempotente, con una ventana finita (por ejemplo, 7 días). No es un periodo de conservación legal de datos, aunque comparta el nombre con él.
 
 ## Por qué importa
 
@@ -14,19 +14,19 @@ Una clave que caduca antes del reintento más tardío deja pasar el duplicado. E
 
 ## Cómo funciona
 
-[SE-246](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md): el servidor guarda, por cada clave, la huella de la carga y la respuesta, y las retiene un tiempo. El tiempo de vida debe cubrir **el reintento más tardío que un cliente legítimo pueda hacer**. Una aplicación móvil sin conexión puede reintentar horas o días después. Si la clave caduca antes, el reintento crea un duplicado indistinguible de una solicitud nueva.
+[SE-P20-C006](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md): el servidor guarda, por cada clave, la huella de la carga y la respuesta, y las retiene un tiempo. El tiempo de vida debe cubrir **el reintento más tardío que un cliente legítimo pueda hacer**. Una aplicación móvil sin conexión puede reintentar horas o días después. Si la clave caduca antes, el reintento crea un duplicado indistinguible de una solicitud nueva.
 
 Alargar la ventana cuesta almacenamiento, y se compensa con claves compactas y limpieza periódica. Por eso la decisión es un cálculo de dos extremos: el reintento legítimo más tardío (cota inferior) y el costo de guardar (cota superior).
 
-En un receptor idempotente ([SE-319](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-319-enterprise-integration-patterns-como-lenguaje-comun/README.md)), la misma lógica fija cuánto tiempo se conservan los identificadores vistos y exige que el canal no reenvíe un mensaje más tarde que esa ventana.
+En un receptor idempotente ([SE-P26-C007](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c007-enterprise-integration-patterns-como-lenguaje-comun/README.md)), la misma lógica fija cuánto tiempo se conservan los identificadores vistos y exige que el canal no reenvíe un mensaje más tarde que esa ventana.
 
 ## Ejemplo
 
-La plataforma de [SE-246](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md) exige `Idempotency-Key` en `POST /entregas` y en `POST /entregas/{id}/apelaciones`; guarda la clave, la huella de la carga y la respuesta en la misma transacción que el efecto; devuelve 422 si la clave llega con otra carga; y la retiene 7 días, que es el reintento más tardío del cliente móvil. El cliente reintenta solo 429, 503 y tiempos agotados, con retroceso exponencial, jitter total, un máximo de 5 intentos y respeto de `Retry-After`.
+La plataforma de [SE-P20-C006](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md) exige `Idempotency-Key` en `POST /entregas` y en `POST /entregas/{id}/apelaciones`; guarda la clave, la huella de la carga y la respuesta en la misma transacción que el efecto; devuelve 422 si la clave llega con otra carga; y la retiene 7 días, que es el reintento más tardío del cliente móvil. El cliente reintenta solo 429, 503 y tiempos agotados, con retroceso exponencial, jitter total, un máximo de 5 intentos y respeto de `Retry-After`.
 
 ## Errores y confusiones comunes
 
-- **Entregas duplicadas tras un error de red:** POST sin clave de idempotencia; corrección, clave por intención y restricción única ([SE-246](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md)).
+- **Entregas duplicadas tras un error de red:** POST sin clave de idempotencia; corrección, clave por intención y restricción única ([SE-P20-C006](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md)).
 - **Ventana menor que el reintento más tardío.**
 - **Guardar la clave sin la huella de la carga:** una clave reutilizada con otra carga pasa inadvertida.
 - **Confundirla con el TTL de una caché:** aquí un olvido produce un duplicado, no un dato viejo.
@@ -37,7 +37,7 @@ La ventana no protege contra un reintento posterior a ella; hace falta que el cl
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-241](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-241-responsabilidades-y-fronteras-del-backend/README.md), [SE-245](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-245-autenticacion-autorizacion-y-contexto/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C001](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md), [SE-P20-C005](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c005-autenticacion-autorizacion-y-contexto/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Clave de idempotencia](../c/clave-de-idempotencia.md), [Dispersión](../d/dispersion.md), [Huella de la carga](../h/huella-de-la-carga.md), [Idempotencia](../i/idempotencia.md), [Idempotente](../i/idempotente.md), [Intención](../i/intencion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ La ventana no protege contra un reintento posterior a ella; hace falta que el cl
 
 **Se define o se desarrolla en:**
 
-- [SE-246 — Idempotencia, reintentos y deduplicación](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C006 — Idempotencia, reintentos y deduplicación](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-163](../../../classes/part-13-especificaciones-contratos-y-modelos/se-163-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md), [SE-596](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-596-ejecucion-durable-reintentos-e-idempotencia/README.md).
+[SE-P13-C007](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c007-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md), [SE-P49-C008](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c008-ejecucion-durable-reintentos-e-idempotencia/README.md).
 
 **Aparece en los casos de estudio:** [Stripe](../../../casos/exito/stripe.md).
 

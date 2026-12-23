@@ -6,21 +6,21 @@
 
 ## Definición
 
-**GitFlow** es un modelo de ramas con una rama de desarrollo y ramas de versión y de corrección, pensado para software con versiones que conviven ([SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md)). Se opone a flujos más simples con una rama principal y ramas cortas, como el desarrollo basado en el tronco.
+**GitFlow** es un modelo de ramas con una rama de desarrollo y ramas de versión y de corrección, pensado para software con versiones que conviven ([SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md)). Se opone a flujos más simples con una rama principal y ramas cortas, como el desarrollo basado en el tronco.
 
 ## Por qué importa
 
-Cambia el costo de integrar y de publicar. Elegirlo cuando no corresponde añade ramas, distancia entre ellas y trabajo de sincronización sin dar protección. [SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md) lo plantea como decisión de contexto: sirve a software distribuido que mantiene varias versiones vivas; para un servicio que se despliega continuamente, la rama de versión añade trabajo sin proteger nada.
+Cambia el costo de integrar y de publicar. Elegirlo cuando no corresponde añade ramas, distancia entre ellas y trabajo de sincronización sin dar protección. [SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md) lo plantea como decisión de contexto: sirve a software distribuido que mantiene varias versiones vivas; para un servicio que se despliega continuamente, la rama de versión añade trabajo sin proteger nada.
 
 ## Cómo funciona
 
 El modelo mantiene líneas con papeles distintos: una rama de desarrollo donde se integra el trabajo; ramas de versión donde se estabiliza lo que va a publicarse; y ramas de corrección para arreglar versiones ya publicadas. Surgió para software con versiones distribuidas que conviven, donde publicar es costoso y se mantienen varias versiones a la vez.
 
-Su **beneficio** es separar lo que se estabiliza de lo que se desarrolla: la rama de versión recibe solo correcciones mientras la de desarrollo sigue avanzando. Su **costo** es la distancia entre ramas y los *backports* (llevar una corrección de una rama a otras), que son una fuente constante de conflictos y de olvidos. El mecanismo de fondo es el mismo que [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) trata en fusiones: cuanto más viven las ramas, más divergen y más caro es reunirlas; [SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md) señala el síntoma de cada integración que exige un día de resolver conflictos, con causa en ramas que viven semanas y corrección en acortarlas e integrar a diario.
+Su **beneficio** es separar lo que se estabiliza de lo que se desarrolla: la rama de versión recibe solo correcciones mientras la de desarrollo sigue avanzando. Su **costo** es la distancia entre ramas y los *backports* (llevar una corrección de una rama a otras), que son una fuente constante de conflictos y de olvidos. El mecanismo de fondo es el mismo que [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) trata en fusiones: cuanto más viven las ramas, más divergen y más caro es reunirlas; [SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md) señala el síntoma de cada integración que exige un día de resolver conflictos, con causa en ramas que viven semanas y corrección en acortarlas e integrar a diario.
 
 ## Ejemplo
 
-[SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md) compara dos casos. Un componente distribuido como biblioteca con tres versiones vivas: una rama de versión por línea soportada, con vida acotada, es apropiada. Un servicio que se despliega a diario con GitFlow completo: es peligroso, porque la rama de desarrollo añade distancia sin protección; ahí basta con una rama principal y ramas cortas, y las banderas de funcionalidad separan despliegue de activación.
+[SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md) compara dos casos. Un componente distribuido como biblioteca con tres versiones vivas: una rama de versión por línea soportada, con vida acotada, es apropiada. Un servicio que se despliega a diario con GitFlow completo: es peligroso, porque la rama de desarrollo añade distancia sin protección; ahí basta con una rama principal y ramas cortas, y las banderas de funcionalidad separan despliegue de activación.
 
 ## Errores y confusiones comunes
 
@@ -36,7 +36,7 @@ No aplica bien a servicios con una sola versión en producción ni a equipos que
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Modelo](../m/modelo.md), [Versión](../v/version.md), [Backport](../b/backport.md), [Cola de fusión](../c/cola-de-fusion.md), [Conflicto semántico](../c/conflicto-semantico.md), [Trunk-based development](../t/trunk-based-development.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -44,11 +44,11 @@ No aplica bien a servicios con una sola versión en producción ni a equipos que
 
 **Se define o se desarrolla en:**
 
-- [SE-197 — Trunk-based, GitFlow y estrategias híbridas](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P16-C005 — Trunk-based, GitFlow y estrategias híbridas](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md), [SE-198](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-198-issues-discusiones-y-trazabilidad-del-cambio/README.md).
+[SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md), [SE-P16-C006](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c006-issues-discusiones-y-trazabilidad-del-cambio/README.md).
 
 ## Sinónimos y traducción
 

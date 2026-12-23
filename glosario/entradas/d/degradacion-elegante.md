@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **degradación elegante** (*graceful degradation*) es una respuesta reducida pero útil que se ofrece cuando la respuesta completa no es posible. [SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) (circuit breakers, bulkheads y degradación) es su clase principal. [SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md) la ve como reducción controlada de funciones para mantener lo esencial bajo sobrecarga, y [SE-321](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-321-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md) como una respuesta parcial o antigua en lugar de un fallo total.
+La **degradación elegante** (*graceful degradation*) es una respuesta reducida pero útil que se ofrece cuando la respuesta completa no es posible. [SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) (circuit breakers, bulkheads y degradación) es su clase principal. [SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) la ve como reducción controlada de funciones para mantener lo esencial bajo sobrecarga, y [SE-P26-C009](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c009-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md) como una respuesta parcial o antigua en lugar de un fallo total.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una respuesta pobre pero útil vale más que un error. Convierte un fallo en ser
 
 ## Cómo funciona
 
-[SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) define una **respuesta degradada** como una respuesta más barata y menos completa que sigue siendo útil. Ejemplos de la clase: una miniatura genérica en lugar de la vista previa, la lista de entregas de la última caché con una marca de «actualizada hace 5 min», un resumen sin las estadísticas de la semana.
+[SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) define una **respuesta degradada** como una respuesta más barata y menos completa que sigue siendo útil. Ejemplos de la clase: una miniatura genérica en lugar de la vista previa, la lista de entregas de la última caché con una marca de «actualizada hace 5 min», un resumen sin las estadísticas de la semana.
 
 Tres condiciones:
 
@@ -26,7 +26,7 @@ Y un riesgo: servir datos viejos puede ser inaceptable para una calificación y 
 
 ## Ejemplo
 
-En [SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md), cuando la dependencia que genera vistas previas se satura, el servicio responde con la miniatura genérica y sigue atendiendo entregas. Ilustración propia: si el servicio de recomendaciones cae, la página de inicio muestra los más recientes en vez de los personalizados, con el aviso correspondiente.
+En [SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md), cuando la dependencia que genera vistas previas se satura, el servicio responde con la miniatura genérica y sigue atendiendo entregas. Ilustración propia: si el servicio de recomendaciones cae, la página de inicio muestra los más recientes en vez de los personalizados, con el aviso correspondiente.
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ No sirve cuando la respuesta parcial es peligrosa o incorrecta (un saldo atrasad
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-242](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-242-rest-y-semantica-de-recursos/README.md), [SE-248](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Función](../f/funcion.md), [Reducción](../r/reduccion.md), [Sobrecarga](../s/sobrecarga.md), [429](../0-9/429.md), [Ambassador](../a/ambassador.md), [Bulkhead](../b/bulkhead.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,13 +49,13 @@ No sirve cuando la respuesta parcial es peligrosa o incorrecta (un saldo atrasad
 
 **Se define o se desarrolla en:**
 
-- [SE-249 — Caching, rate limiting y protección](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
-- [SE-321 — Resiliencia: bulkhead, sidecar, ambassador y degradación](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-321-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md) — [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md), Patrones de diseño, empresariales y de resiliencia.
-- [SE-439 — Circuit breakers, bulkheads y degradación](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P20-C009 — Caching, rate limiting y protección](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P26-C009 — Resiliencia: bulkhead, sidecar, ambassador y degradación](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c009-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md) — [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md), Patrones de diseño, empresariales y de resiliencia.
+- [SE-P36-C007 — Circuit breakers, bulkheads y degradación](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-599](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-599-taller-elegir-y-degradar-un-patron-agentico/README.md), [SE-497](../../../classes/part-41-observabilidad-sre-e-incidentes/se-497-sli-slo-sla-y-presupuestos-de-error/README.md).
+[SE-P49-C011](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c011-taller-elegir-y-degradar-un-patron-agentico/README.md), [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md).
 
 **Aparece en los casos de estudio:** [Ariane 5, vuelo 501](../../../casos/fallo/ariane-5-vuelo-501.md).
 

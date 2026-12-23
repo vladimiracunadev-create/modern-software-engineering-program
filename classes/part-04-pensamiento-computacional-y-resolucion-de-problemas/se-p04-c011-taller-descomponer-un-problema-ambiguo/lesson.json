@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "SE-P04-C011",
+  "title": "Taller: descomponer un problema ambiguo",
+  "stage": "A",
+  "part": "04",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "MIT-MATH-CS",
+    "MIT-ALG-6006",
+    "MIT-TOC-18404"
+  ],
+  "path": "classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo"
+}

@@ -1,4 +1,6 @@
-"""Migración atómica a la secuencia pedagógica (ADR-007).
+"""NOTA HISTÓRICA (ADR-009): migración de ADR-007 con numeración global; no se ejecuta. El mapa que produjo sigue en docs/ID-MIGRATION.*.
+
+Migración atómica a la secuencia pedagógica (ADR-007).
 
 Pasa el programa de 49 partes / 588 clases (numeración histórica por orden de
 aparición) a 51 partes / 612 clases en orden pedagógico, con las Partes 34 y 42

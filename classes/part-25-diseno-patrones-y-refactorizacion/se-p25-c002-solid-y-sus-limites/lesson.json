@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P25-C002",
+  "title": "SOLID y sus límites",
+  "stage": "E",
+  "part": "25",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites"
+}

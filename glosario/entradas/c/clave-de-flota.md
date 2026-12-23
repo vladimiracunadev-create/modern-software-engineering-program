@@ -8,31 +8,31 @@
 
 Secreto compartido por todos los dispositivos de una flota; su extracción compromete a todos.
 
-Definición de trabajo de [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md).
+Definición de trabajo de [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md).
 
 ## Por qué importa
 
-En [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md), el tema «Esquemas de claves» importa porque clave de flota, claves por dispositivo y derivación tienen alcances distintos.
+En [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md), el tema «Esquemas de claves» importa porque clave de flota, claves por dispositivo y derivación tienen alcances distintos.
 
 ## Cómo funciona
 
-Según [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md):
+Según [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md):
 
 Con una **clave de flota**, quien extrae la clave de un dispositivo puede firmar como cualquiera de los 10 000. Con **claves por dispositivo** almacenadas en el servidor, la extracción compromete un dispositivo, a costa de custodiar una base de claves. Con **derivación**, cada clave se calcula como HMAC o HKDF de un secreto maestro y del identificador del dispositivo; el servidor no necesita almacenar las claves, y la extracción de una compromete un dispositivo, siempre que el secreto maestro nunca esté en un dispositivo. Si el maestro se filtra, el alcance es toda la flota.
 
-Según [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md):
+Según [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md):
 
 Debe poder revocarse y reemplazarse; por eso la identidad única por dispositivo es una condición: una clave de flota no se puede revocar sin tocar a todos.
 
 ## Ejemplo
 
-Ejemplo de [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md) (sección «Preguntas frecuentes»):
 
 Debe poder revocarse y reemplazarse; por eso la identidad única por dispositivo es una condición: una clave de flota no se puede revocar sin tocar a todos.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md)) son:
 
 - **Un dispositivo comprometido permite suplantar a toda la flota** — causa: clave compartida. Corrección: claves únicas por dispositivo o derivadas de un secreto maestro externo.
 - **Mensajes legítimos rechazados** — causa: ventana de tiempo estrecha frente al desfase. Corrección: ensanchar la ventana, sincronizar el reloj o usar un contador persistente.
@@ -41,11 +41,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Debe poder revocarse y reemplazarse; por eso la identidad única por dispositivo es una condición: una clave de flota no se puede revocar sin tocar a todos. ([SE-272](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md))
+- Debe poder revocarse y reemplazarse; por eso la identidad única por dispositivo es una condición: una clave de flota no se puede revocar sin tocar a todos. ([SE-P22-C008](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Dispositivo](../d/dispositivo.md), [Extracción](../e/extraccion.md), [Secreto](../s/secreto.md), [Derivación de claves](../d/derivacion-de-claves.md), [Entropía](../e/entropia.md), [Reproducción](../r/reproduccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,7 +53,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-272 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C008 — Identidad de dispositivo y gestión de claves](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 ## Sinónimos y traducción
 

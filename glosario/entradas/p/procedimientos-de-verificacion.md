@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **procedimiento de verificación** es la descripción de qué se ejecuta, con qué datos, en qué entorno, cuántas veces y cómo se decide ([SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md)). Convierte un criterio («responde rápido») en una medición con método y variación conocidos.
+Un **procedimiento de verificación** es la descripción de qué se ejecuta, con qué datos, en qué entorno, cuántas veces y cómo se decide ([SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md)). Convierte un criterio («responde rápido») en una medición con método y variación conocidos.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un criterio sin procedimiento no se puede comprobar de forma repetible: dos pers
 
 ## Cómo funciona
 
-[SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) enumera los elementos: **qué se ejecuta** (la operación medida), **con qué datos** (un conjunto representativo), **en qué entorno** (hardware, carga de fondo), **cuántas veces** y **cómo se decide** (el umbral y la regla). Una medición de percentil tiene **variación entre corridas**: el mismo procedimiento da valores distintos cada vez. Por eso la decisión debe indicar cuánta **tolerancia** acepta y cuántas **repeticiones** hacen falta.
+[SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) enumera los elementos: **qué se ejecuta** (la operación medida), **con qué datos** (un conjunto representativo), **en qué entorno** (hardware, carga de fondo), **cuántas veces** y **cómo se decide** (el umbral y la regla). Una medición de percentil tiene **variación entre corridas**: el mismo procedimiento da valores distintos cada vez. Por eso la decisión debe indicar cuánta **tolerancia** acepta y cuántas **repeticiones** hacen falta.
 
 La clase aclara que un procedimiento **no es necesariamente una prueba automatizada**. Puede ser una inspección con criterios, una prueba con personas con una tarea y un umbral, o una revisión de un artefacto por una lista. Lo que lo define es que alguien más pueda ejecutarlo y llegar a la misma decisión.
 
@@ -22,7 +22,7 @@ El procedimiento se conecta con los patrones de reparación: tras cuantificar y 
 
 ## Ejemplo
 
-Criterio: «el 95 % de las peticiones de listado responde en 1.500 ms o menos con 200 usuarios concurrentes». Procedimiento: ejecutar el listado con 200 clientes simulados durante 5 minutos sobre el conjunto de datos de referencia en el entorno de pruebas, repetir 5 veces, calcular el percentil 95 de cada corrida; se acepta si el máximo de las 5 corridas es ≤ 1.500 ms y se investiga si la variación entre corridas supera el 10 %. (Procedimiento ilustrativo según los elementos de [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md).)
+Criterio: «el 95 % de las peticiones de listado responde en 1.500 ms o menos con 200 usuarios concurrentes». Procedimiento: ejecutar el listado con 200 clientes simulados durante 5 minutos sobre el conjunto de datos de referencia en el entorno de pruebas, repetir 5 veces, calcular el percentil 95 de cada corrida; se acepta si el máximo de las 5 corridas es ≤ 1.500 ms y se investiga si la variación entre corridas supera el 10 %. (Procedimiento ilustrativo según los elementos de [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Un procedimiento detallado no garantiza que el criterio sea el correcto. Para re
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Entorno](../e/entorno.md), [Patrones de reparación](./patrones-de-reparacion.md), [Reformulación](../r/reformulacion.md), [Requisitos universales y negativos](../r/requisitos-universales-y-negativos.md), [Verificabilidad](../v/verificabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Un procedimiento detallado no garantiza que el criterio sea el correcto. Para re
 
 **Se define o se desarrolla en:**
 
-- [SE-155 — Taller: reparar requisitos no verificables](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C011 — Taller: reparar requisitos no verificables](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md).
+[SE-P00-C010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md).
 
 ## Sinónimos y traducción
 

@@ -7,6 +7,8 @@ programa sin duplicar el contenido curricular.
 
 from __future__ import annotations
 
+import curriculum_manifest as cm
+
 
 SOURCES = {
     "SWEBOK": ("SWEBOK Guide v4.0a", "IEEE Computer Society", "https://www.computer.org/education/bodies-of-knowledge/software-engineering"),
@@ -142,6 +144,14 @@ PART_CONTEXT = {
 }
 
 
+def legacy_code(number: str | int) -> str:
+    """Las rutas se escribieron con números de la numeración v3 (ADR-007); aquí se traducen al código vigente por el manifiesto."""
+    found = cm.resolve(f"SE-{int(number):03d}", era="v3")
+    if len(found) != 1:
+        raise ValueError(f"SE-{int(number):03d} no designa una clase del programa vigente")
+    return found[0]["id"]
+
+
 def profile(
     family: str,
     level: str,
@@ -159,7 +169,7 @@ def profile(
     part_map: dict[str, list[str]] = {}
     for item in core.split(";"):
         part, ids = item.split(":", 1)
-        part_map[part] = [f"SE-{int(value):03d}" for value in ids.split(",")]
+        part_map[part] = [legacy_code(value) for value in ids.split(",")]
     return {
         "family": family,
         "level": level,
@@ -634,7 +644,7 @@ def _part_status() -> dict[str, str]:
 
 PART_STATUS = _part_status()
 
-# Clases desarrolladas de apoyo (partes desarrolladas, hoy SE-001..SE-612 salvo las Partes 34 y 42) que sostienen cada ruta además de su núcleo.
+# Clases desarrolladas de apoyo (partes desarrolladas, hoy todas las del manifiesto) que sostienen cada ruta además de su núcleo.
 # Cada id se verifica contra curriculum.yaml al generar; los que ya están en el núcleo se omiten.
 DEVELOPED = {
     "software-engineer.md": [66, 100, 105, 208, 209, 332],
@@ -689,8 +699,8 @@ DEVELOPED = {
 # Partes reservadas (ADR-007): título y rango fijos. Una parte deja de estar planificada cuando existe su
 # contenido en content/part-NN/; el estado real lo decide scripts/program_state.py, no este diccionario.
 PLANNED_PARTS = {
-    "34": ("SaaS y plataformas de producto", "SE-409", "SE-420"),
-    "42": ("Ingeniería del caos", "SE-505", "SE-516"),
+    "34": ("SaaS y plataformas de producto", "SE-P34-C001", "SE-P34-C012"),
+    "42": ("Ingeniería del caos", "SE-P42-C001", "SE-P42-C012"),
 }
 
 # Qué cambia para cada rol cuando existan las partes planificadas. Una fila deja de mostrarse como

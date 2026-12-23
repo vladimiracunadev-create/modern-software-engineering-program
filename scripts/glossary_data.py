@@ -233,7 +233,7 @@ def _read_class(path: Path, meta: dict, stage: str, part: str) -> Class:
         found = re.match(r"^- \[([^\]]+)\]\(([^)]+)\)\s*(?:[—-]\s*(.*))?$", line.strip())
         if found:
             cls.sources.append((found.group(1), found.group(2), (found.group(3) or "").strip()))
-    cls.prerequisites = re.findall(r"SE-\d{3}", cls.sections.get("Prerrequisitos", ""))
+    cls.prerequisites = re.findall(r"SE-P\d{2,3}-C\d{3,}", cls.sections.get("Prerrequisitos", ""))
     return cls
 
 
@@ -402,9 +402,10 @@ def inventory() -> dict[str, Concept]:
         role_text = path.read_text(encoding="utf-8")
         title = re.sub(r"^#\s*\S+\s+", "", role_text.splitlines()[0]).strip()
         role_classes = []
-        for number in re.findall(r"classes/part-\d\d-[^/]+/se-(\d{3})-", role_text):
-            if f"SE-{number}" in classes() and f"SE-{number}" not in role_classes:
-                role_classes.append(f"SE-{number}")
+        for number in re.findall(r"classes/part-\d\d-[^/]+/se-(p\d{2,3}-c\d{3,})-", role_text):
+            code = f"SE-{number.upper()}"
+            if code in classes() and code not in role_classes:
+                role_classes.append(code)
         canonical = key_of(title)
         concept = concepts.setdefault(canonical, Concept(key=canonical, name=title))
         concept.kinds.add("role")

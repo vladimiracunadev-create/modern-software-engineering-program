@@ -31,15 +31,15 @@ Además podrás comparar firmas de API con `ast` y combinar un control automáti
 
 ## Bloques y progresión
 
-1. **Construir y guardar:** `SE-469` y `SE-470` hacen reproducible el artefacto y lo identifican y promueven por huella.
-2. **Saber qué contiene y de dónde viene:** `SE-471` y `SE-472` inventarían la clausura y la describen con SBOM y procedencia.
-3. **Proteger y versionar:** `SE-473` y `SE-474` firman y verifican, y definen qué promete una versión.
-4. **Entregar con control:** `SE-475` a `SE-477` exponen gradualmente con banderas y canarios y actualizan clientes de forma atómica.
-5. **Defender y demostrar:** `SE-478` a `SE-480` analizan el CI, verifican un release en un taller y entregan un expediente recuperable.
+1. **Construir y guardar:** `SE-P39-C001` y `SE-P39-C002` hacen reproducible el artefacto y lo identifican y promueven por huella.
+2. **Saber qué contiene y de dónde viene:** `SE-P39-C003` y `SE-P39-C004` inventarían la clausura y la describen con SBOM y procedencia.
+3. **Proteger y versionar:** `SE-P39-C005` y `SE-P39-C006` firman y verifican, y definen qué promete una versión.
+4. **Entregar con control:** `SE-P39-C007` a `SE-P39-C009` exponen gradualmente con banderas y canarios y actualizan clientes de forma atómica.
+5. **Defender y demostrar:** `SE-P39-C010` a `SE-P39-C012` analizan el CI, verifican un release en un taller y entregan un expediente recuperable.
 
 ## Evidencia medida y límites
 
-Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las simulaciones corren en **tiempo virtual**: sus cifras fueron idénticas en ambos sistemas. Hay excepciones intencionales: la **lectura de los metadatos de las distribuciones instaladas** de `SE-471` (349 en Windows y 63 en Ubuntu) depende del equipo; las **mediciones de reloj** de `SE-473` y `SE-480` son una lectura por celda y cambian en cada ejecución; y el **campo `create_system` de zip** de `SE-469` produce un hash distinto en cada sistema hasta que se fija, que es el hallazgo. Las firmas son reales (Ed25519 con `openssl` 3.5.7 en Windows y 3.0.13 en Ubuntu); las matrices de ataques y los rechazos son idénticos. El escaneo de `SE-478` lee los tres flujos reales del repositorio.
+Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las simulaciones corren en **tiempo virtual**: sus cifras fueron idénticas en ambos sistemas. Hay excepciones intencionales: la **lectura de los metadatos de las distribuciones instaladas** de `SE-P39-C003` (349 en Windows y 63 en Ubuntu) depende del equipo; las **mediciones de reloj** de `SE-P39-C005` y `SE-P39-C012` son una lectura por celda y cambian en cada ejecución; y el **campo `create_system` de zip** de `SE-P39-C001` produce un hash distinto en cada sistema hasta que se fija, que es el hallazgo. Las firmas son reales (Ed25519 con `openssl` 3.5.7 en Windows y 3.0.13 en Ubuntu); las matrices de ataques y los rechazos son idénticos. El escaneo de `SE-P39-C010` lee los tres flujos reales del repositorio.
 
 El código está en `scripts/experiments_part39/` (un archivo `eNNN.py` por clase, más `common.py` y `release.py`). Los parámetros (la deriva del 1, 5 y 15 %, el repush de etiquetas, la cola de profundidad de retroceso, la composición de los 100 proyectos de SBOM, la probabilidad diaria de publicación de 0,03, las tasas de error del etiquetado manual, las 3 banderas nuevas al mes, las 400 solicitudes por segundo del canario, las frecuencias de apertura de los clientes y los 18 casos del taller) son **supuestos del autor**, no mediciones.
 
@@ -51,59 +51,59 @@ El caso conductor es el canal de release de la API de entregas. Cada clase expli
 
 ### Bloque 1 — Construir y guardar
 
-#### SE-469 — Build reproducible y hermético
+#### SE-P39-C001 — Build reproducible y hermético
 
-Dos builds del mismo commit con hashes distintos no permiten distinguir manipulación de ruido. La clase aísla ocho fuentes de variación en veinte entornos, descubre que el mismo árbol normalizado da hashes distintos en Windows y Ubuntu por un campo del formato y localiza la entrada que difiere. El estudiante entrega un script normalizado y una lista de entradas. `SE-470` decide dónde vive ese artefacto.
+Dos builds del mismo commit con hashes distintos no permiten distinguir manipulación de ruido. La clase aísla ocho fuentes de variación en veinte entornos, descubre que el mismo árbol normalizado da hashes distintos en Windows y Ubuntu por un campo del formato y localiza la entrada que difiere. El estudiante entrega un script normalizado y una lista de entradas. `SE-P39-C002` decide dónde vive ese artefacto.
 
-#### SE-470 — Artefactos, repositorios y promoción
+#### SE-P39-C002 — Artefactos, repositorios y promoción
 
-Lo probado y lo desplegado deben ser lo mismo. Se compara reconstruir con promover por huella, el efecto de etiquetas que se vuelven a publicar y la retención necesaria para retroceder. Se entrega una política de promoción y de retención. `SE-471` abre el contenido del artefacto.
+Lo probado y lo desplegado deben ser lo mismo. Se compara reconstruir con promover por huella, el efecto de etiquetas que se vuelven a publicar y la retención necesaria para retroceder. Se entrega una política de promoción y de retención. `SE-P39-C003` abre el contenido del artefacto.
 
 ### Bloque 2 — Saber qué contiene y de dónde viene
 
-#### SE-471 — Dependencias directas, transitivas y vendorización
+#### SE-P39-C003 — Dependencias directas, transitivas y vendorización
 
-El manifiesto no es el inventario. Se mide la clausura de lo instalado en dos equipos, la deriva de resolver sin bloqueo durante 60 días y el tiempo de parche de una copia vendorizada. Se entrega un inventario fijado con dueños. `SE-472` lo documenta.
+El manifiesto no es el inventario. Se mide la clausura de lo instalado en dos equipos, la deriva de resolver sin bloqueo durante 60 días y el tiempo de parche de una copia vendorizada. Se entrega un inventario fijado con dueños. `SE-P39-C004` lo documenta.
 
-#### SE-472 — SBOM, procedencia y atestaciones
+#### SE-P39-C004 — SBOM, procedencia y atestaciones
 
-Un documento bien formado puede ser falso. Un validador ve 120 de 240 mutaciones, cuatro métodos de inventario ven de 63 a 98 % de los componentes y una verificación de campos deja pasar tres de ocho ataques. Se entrega un SBOM y una procedencia ligados por huella. `SE-473` los protege.
+Un documento bien formado puede ser falso. Un validador ve 120 de 240 mutaciones, cuatro métodos de inventario ven de 63 a 98 % de los componentes y una verificación de campos deja pasar tres de ocho ataques. Se entrega un SBOM y una procedencia ligados por huella. `SE-P39-C005` los protege.
 
 ### Bloque 3 — Proteger y versionar
 
-#### SE-473 — Firmas, checksums y verificación
+#### SE-P39-C005 — Firmas, checksums y verificación
 
-Seis estrategias frente a nueve ataques con firmas Ed25519 reales: ninguna cubre un CI comprometido que firma con la clave real. Se entrega una política de verificación con raíz fijada, secuencia y rotación. `SE-474` define qué firma el número de versión.
+Seis estrategias frente a nueve ataques con firmas Ed25519 reales: ninguna cubre un CI comprometido que firma con la clave real. Se entrega una política de verificación con raíz fijada, secuencia y rotación. `SE-P39-C006` define qué firma el número de versión.
 
-#### SE-474 — Versionado, compatibilidad y changelog
+#### SE-P39-C006 — Versionado, compatibilidad y changelog
 
 Un comparador de firmas acierta 10 de 14 cambios y no ve tres que rompen sin tocar la firma; combinado con revisión baja los cambios subestimados del 22,1 al 0,8 % en el modelo. Se entrega una política de versionado y un registro de cambios.
 
 ### Bloque 4 — Entregar con control
 
-#### SE-475 — Feature flags y entrega progresiva
+#### SE-P39-C007 — Feature flags y entrega progresiva
 
 Segmentación por huella con sal, consistencia al ampliar, cubrimiento de pares y deuda de banderas. Se entrega una política de banderas con dueño y caducidad.
 
-#### SE-476 — Canary, blue-green y rollback
+#### SE-P39-C008 — Canary, blue-green y rollback
 
 Tiempo de detección según el tamaño del canario, falsas alarmas por umbral, defecto mínimo detectable y reversibilidad de los datos. Se entrega una política de despliegue progresivo y migraciones expandir-contraer.
 
-#### SE-477 — Instaladores, paquetes y actualizaciones
+#### SE-P39-C009 — Instaladores, paquetes y actualizaciones
 
 Inyección de fallos en cada paso de cuatro estrategias de actualización con archivos reales y sesgo de versiones de 20 000 clientes. Se entrega un procedimiento atómico y una tabla de rutas.
 
 ### Bloque 5 — Defender y demostrar
 
-#### SE-478 — Riesgos de CI y dependencias comprometidas
+#### SE-P39-C010 — Riesgos de CI y dependencias comprometidas
 
 Escaneo real de los tres flujos del repositorio, un escáner que ve 110 de 155 mutaciones y el alcance de un paso comprometido. Se entrega un modelo de amenazas del CI.
 
-#### SE-479 — Taller: verificar la procedencia de un release
+#### SE-P39-C011 — Taller: verificar la procedencia de un release
 
 Un verificador de doce comprobaciones rechaza 12 de 12 manipulaciones y 0 de 6 casos coherentes; la reconstrucción independiente convierte el primero en una discrepancia. Se entrega un informe con tres estados.
 
-#### SE-480 — Proyecto: release firmado y recuperable
+#### SE-P39-C012 — Proyecto: release firmado y recuperable
 
 Verificación cruzada entre Windows y Ubuntu con la misma huella 802052279bf24eb8 y cuatro simulacros de recuperación. Se entrega un expediente con `LIMITES.md`. La [Parte 40](../part-40-ci-cd-iac-y-platform-engineering/README.md) lleva la cadena a CI/CD, infraestructura como código y plataforma.
 
@@ -111,18 +111,18 @@ Verificación cruzada entre Windows y Ubuntu con la misma huella 802052279bf24eb
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-469](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-469-build-reproducible-y-hermetico/) | Build reproducible y hermético | Entrega un script normalizado y una lista de entradas |
-| [SE-470](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-470-artefactos-repositorios-y-promocion/) | Artefactos, repositorios y promoción | Entrega una política de promoción y de retención |
-| [SE-471](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-471-dependencias-directas-transitivas-y-vendorizacion/) | Dependencias directas, transitivas y vendorización | Entrega un inventario fijado con dueños |
-| [SE-472](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/) | SBOM, procedencia y atestaciones | Entrega un SBOM y una procedencia ligados por huella |
-| [SE-473](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/) | Firmas, checksums y verificación | Entrega una política de verificación con raíz fijada, secuencia y rotación |
-| [SE-474](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-474-versionado-compatibilidad-y-changelog/) | Versionado, compatibilidad y changelog | Entrega una política de versionado y un registro de cambios |
-| [SE-475](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-475-feature-flags-y-entrega-progresiva/) | Feature flags y entrega progresiva | Entrega una política de banderas con dueño y caducidad |
-| [SE-476](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-476-canary-blue-green-y-rollback/) | Canary, blue-green y rollback | Entrega una política de despliegue progresivo y migraciones expandir-contraer |
-| [SE-477](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-477-instaladores-paquetes-y-actualizaciones/) | Instaladores, paquetes y actualizaciones | Entrega un procedimiento atómico y una tabla de rutas |
-| [SE-478](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/) | Riesgos de CI y dependencias comprometidas | Entrega un modelo de amenazas del CI |
-| [SE-479](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-479-taller-verificar-la-procedencia-de-un-release/) | Taller: verificar la procedencia de un release | Entrega un informe con tres estados |
-| [SE-480](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-480-proyecto-release-firmado-y-recuperable/) | Proyecto: release firmado y recuperable | Entrega un expediente con `LIMITES.md` |
+| [SE-P39-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c001-build-reproducible-y-hermetico/) | Build reproducible y hermético | Entrega un script normalizado y una lista de entradas |
+| [SE-P39-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c002-artefactos-repositorios-y-promocion/) | Artefactos, repositorios y promoción | Entrega una política de promoción y de retención |
+| [SE-P39-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/) | Dependencias directas, transitivas y vendorización | Entrega un inventario fijado con dueños |
+| [SE-P39-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/) | SBOM, procedencia y atestaciones | Entrega un SBOM y una procedencia ligados por huella |
+| [SE-P39-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/) | Firmas, checksums y verificación | Entrega una política de verificación con raíz fijada, secuencia y rotación |
+| [SE-P39-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c006-versionado-compatibilidad-y-changelog/) | Versionado, compatibilidad y changelog | Entrega una política de versionado y un registro de cambios |
+| [SE-P39-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c007-feature-flags-y-entrega-progresiva/) | Feature flags y entrega progresiva | Entrega una política de banderas con dueño y caducidad |
+| [SE-P39-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c008-canary-blue-green-y-rollback/) | Canary, blue-green y rollback | Entrega una política de despliegue progresivo y migraciones expandir-contraer |
+| [SE-P39-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/) | Instaladores, paquetes y actualizaciones | Entrega un procedimiento atómico y una tabla de rutas |
+| [SE-P39-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/) | Riesgos de CI y dependencias comprometidas | Entrega un modelo de amenazas del CI |
+| [SE-P39-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/) | Taller: verificar la procedencia de un release | Entrega un informe con tres estados |
+| [SE-P39-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/se-p39-c012-proyecto-release-firmado-y-recuperable/) | Proyecto: release firmado y recuperable | Entrega un expediente con `LIMITES.md` |
 
 ## Fuentes
 

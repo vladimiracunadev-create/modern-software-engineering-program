@@ -8,25 +8,25 @@
 
 Cabecera que declara dimensiones adicionales de selección de respuesta.
 
-Definición de trabajo de [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md).
+Definición de trabajo de [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md), existe con este propósito: la clase existe para razonar sobre HTTP por semántica de método, representación, validación, caché y negociación.
+La clase donde se define, [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md), existe con este propósito: la clase existe para razonar sobre HTTP por semántica de método, representación, validación, caché y negociación.
 
 ## Cómo funciona
 
-Según [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md):
+Según [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md):
 
 Cabeceras como `Accept` describen formatos aceptables. Si la respuesta cambia por una cabecera, `Vary` incorpora esa dimensión a la clave de caché. Variar por demasiados campos destruye reutilización; omitir uno puede entregar idioma o codificación incorrectos.
 
-Según [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md):
+Según [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md):
 
 La petición observable de extremo a extremo expone `GET /health` sin datos sensibles y `POST /diagnoses` con una clave idempotente. Las respuestas de catálogo usan ETag; las del usuario son privadas. Una traza registra método, target, estado, `Age`, `Cache-Control`, `Vary` y tiempo, evitando cuerpos con secretos.
 
 ## Ejemplo
 
-Ejemplo de [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md) (sección «Ejemplo profesional»):
 
 La petición observable de extremo a extremo expone `GET /health` sin datos sensibles y `POST /diagnoses` con una clave idempotente. Las respuestas de catálogo usan ETag; las del usuario son privadas. Una traza registra método, target, estado, `Age`, `Cache-Control`, `Vary` y tiempo, evitando cuerpos con secretos.
 
@@ -34,17 +34,17 @@ La petición observable de extremo a extremo expone `GET /health` sin datos sens
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Mezclar respuestas comprimidas y no comprimidas en una caché** — causa: falta `Vary: Accept-Encoding`. Corrección: declarar `Vary` en las respuestas que varían. ([SE-042](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md))
+- **Mezclar respuestas comprimidas y no comprimidas en una caché** — causa: falta `Vary: Accept-Encoding`. Corrección: declarar `Vary` en las respuestas que varían. ([SE-P03-C006](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Cuando la respuesta *varía* según una cabecera de la petición (como `Accept-Encoding`), el servidor debe declararlo con `Vary` para que los intermediarios no mezclen representaciones. ([SE-042](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md))
+- Cuando la respuesta *varía* según una cabecera de la petición (como `Accept-Encoding`), el servidor debe declararlo con `Vary` para que los intermediarios no mezclen representaciones. ([SE-P03-C006](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-041](../../../classes/part-03-redes-internet-y-protocolos/se-041-dns-nombres-resolucion-y-fallos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P03-C005](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c005-dns-nombres-resolucion-y-fallos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Dimensión](../d/dimension.md), [Alcance](../a/alcance.md), [Diagnóstico](../d/diagnostico.md), [ETag](../e/etag.md), [Garantía](../g/garantia.md), [Método seguro](../m/metodo-seguro.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-042 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-042-http-semantica-cache-y-negociacion/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
+- [SE-P03-C006 — HTTP, semántica, caché y negociación](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-044](../../../classes/part-03-redes-internet-y-protocolos/se-044-proxies-balanceadores-gateways-y-cdn/README.md).
+[SE-P03-C008](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c008-proxies-balanceadores-gateways-y-cdn/README.md).
 
 ## Sinónimos y traducción
 

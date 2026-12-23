@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P16-C007",
+  "title": "Convenciones, ownership y CODEOWNERS",
+  "stage": "C",
+  "part": "16",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "GITHUB-ACTIONS-SHA"
+  ],
+  "path": "classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners"
+}

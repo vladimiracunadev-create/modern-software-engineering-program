@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P01-C012",
+  "title": "Proyecto: informe reproducible de comportamiento y recursos",
+  "stage": "A",
+  "part": "01",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "RISCV-ISA",
+    "UNICODE-18",
+    "PYTHON-3",
+    "JVM-SE27",
+    "LLVM-DOCS",
+    "GSF-SCI"
+  ],
+  "path": "classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos"
+}

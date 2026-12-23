@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P12-C002",
+  "title": "Requisitos funcionales y reglas de negocio",
+  "stage": "C",
+  "part": "12",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ACM-IEEE-SE2014"
+  ],
+  "path": "classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio"
+}

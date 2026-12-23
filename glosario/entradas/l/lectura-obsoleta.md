@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **lectura obsoleta** (*stale read*) es una lectura que devuelve datos anteriores a una escritura ya confirmada. [SE-510](../../../classes/part-42-ingenieria-del-caos/se-510-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) la trata en réplicas y particiones: una réplica sana puede devolver datos viejos. [SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md) la usa para cachés: la lectura de una caché cuyo dato ya cambió en el origen, es decir, un acierto cuya versión ya cambió.
+Una **lectura obsoleta** (*stale read*) es una lectura que devuelve datos anteriores a una escritura ya confirmada. [SE-P42-C006](../../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) la trata en réplicas y particiones: una réplica sana puede devolver datos viejos. [SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) la usa para cachés: la lectura de una caché cuyo dato ya cambió en el origen, es decir, un acierto cuya versión ya cambió.
 
 ## Por qué importa
 
@@ -14,11 +14,11 @@ No es un error del sistema, sino una consecuencia de copiar datos: cada réplica
 
 ## Cómo funciona
 
-Una escritura se confirma en un nodo y se propaga a otros con un retraso. Una lectura que llega a una réplica antes de que reciba el dato lo ve viejo. [SE-510](../../../classes/part-42-ingenieria-del-caos/se-510-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) mide la fracción de lecturas obsoletas contra el retraso de replicación, modelando el tiempo entre escritura y lectura como exponencial con media de 50 ms: con 5 ms, el 10 % de las lecturas llegan antes de que la réplica tenga el dato; con 20 ms, el 35 %; con 100 ms, el 85 %; con 500 ms, casi todas.
+Una escritura se confirma en un nodo y se propaga a otros con un retraso. Una lectura que llega a una réplica antes de que reciba el dato lo ve viejo. [SE-P42-C006](../../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) mide la fracción de lecturas obsoletas contra el retraso de replicación, modelando el tiempo entre escritura y lectura como exponencial con media de 50 ms: con 5 ms, el 10 % de las lecturas llegan antes de que la réplica tenga el dato; con 20 ms, el 35 %; con 100 ms, el 85 %; con 500 ms, casi todas.
 
 La clase advierte un límite del modelo: si la interfaz espera la respuesta de la escritura antes de recargar, ese tiempo es mayor y la fracción baja. El experimento correcto mide cuántas lecturas son viejas *en el flujo de la persona*: «leer tu propia escritura».
 
-En cachés ([SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md)), el experimento genera 200 000 lecturas de 5 000 entregas con popularidad Zipf; cada entrega cambia cada 300 a 900 s; una caché LRU de 50, 500 o 2 500 entradas con TTL de 10, 60 o 600 s cuenta aciertos y lecturas obsoletas. Un TTL más largo sube los aciertos y también las lecturas obsoletas.
+En cachés ([SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md)), el experimento genera 200 000 lecturas de 5 000 entregas con popularidad Zipf; cada entrega cambia cada 300 a 900 s; una caché LRU de 50, 500 o 2 500 entradas con TTL de 10, 60 o 600 s cuenta aciertos y lecturas obsoletas. Un TTL más largo sube los aciertos y también las lecturas obsoletas.
 
 ## Ejemplo
 
@@ -37,7 +37,7 @@ Las cifras vienen de modelos con parámetros del autor, no de un sistema medido.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-242](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-242-rest-y-semantica-de-recursos/README.md), [SE-248](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Origen](../o/origen.md), [429](../0-9/429.md), [Almacén de características](../a/almacen-de-caracteristicas.md), [Clave de caché](../c/clave-de-cache.md), [Cubeta de fichas](../c/cubeta-de-fichas.md), [Degradación elegante](../d/degradacion-elegante.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ Las cifras vienen de modelos con parámetros del autor, no de un sistema medido.
 
 **Se define o se desarrolla en:**
 
-- [SE-249 — Caching, rate limiting y protección](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
-- [SE-510 — Fallos de datos y de estado: réplicas, particiones y corrupción](../../../classes/part-42-ingenieria-del-caos/se-510-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
+- [SE-P20-C009 — Caching, rate limiting y protección](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P42-C006 — Fallos de datos y de estado: réplicas, particiones y corrupción](../../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
 
-[SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md), [SE-356](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md), [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-390](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-390-consistencia-disponibilidad-y-particiones/README.md), [SE-351](../../../classes/part-29-datos-persistencia-y-recuperacion/se-351-transacciones-aislamiento-y-concurrencia/README.md), [SE-393](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-393-replicacion-sharding-y-balanceo/README.md).
+[SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md), [SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md), [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-P32-C006](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c006-consistencia-disponibilidad-y-particiones/README.md), [SE-P29-C003](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c003-transacciones-aislamiento-y-concurrencia/README.md), [SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md).
 
 ## Sinónimos y traducción
 

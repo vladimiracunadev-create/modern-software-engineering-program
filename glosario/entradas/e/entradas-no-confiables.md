@@ -6,7 +6,7 @@
 
 ## Definición
 
-En una canalización de integración continua, una **entrada no confiable** es un dato del contexto del evento que puede convertirse en código si el flujo lo interpreta mal ([SE-478](../../../classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/README.md)): el título de una solicitud, el nombre de una rama, el cuerpo de un comentario.
+En una canalización de integración continua, una **entrada no confiable** es un dato del contexto del evento que puede convertirse en código si el flujo lo interpreta mal ([SE-P39-C010](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md)): el título de una solicitud, el nombre de una rama, el cuerpo de un comentario.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Quien controla esos datos puede ser una persona externa. Si el flujo los interpo
 
 ## Cómo funciona
 
-[SE-478](../../../classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/README.md) trata el análisis de seguridad de una canalización como un procedimiento: listar los **activos** (secretos, permisos) y las **entradas no confiables**, fijar las dependencias del CI, minimizar el alcance, evaluar el escáner con mutaciones y preparar la respuesta. Dos errores típicos: interpolar el contexto directamente en un paso `run`, y referenciar acciones por etiqueta movible.
+[SE-P39-C010](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md) trata el análisis de seguridad de una canalización como un procedimiento: listar los **activos** (secretos, permisos) y las **entradas no confiables**, fijar las dependencias del CI, minimizar el alcance, evaluar el escáner con mutaciones y preparar la respuesta. Dos errores típicos: interpolar el contexto directamente en un paso `run`, y referenciar acciones por etiqueta movible.
 
 ## Ejemplo
 
@@ -27,11 +27,11 @@ Un flujo hace `echo "${{ github.event.pull_request.title }}"` dentro de un `run`
 
 ## Límites y cuándo no aplica
 
-La sintaxis es de una plataforma concreta; en GitLab o Jenkins cambian permisos y secretos, pero se conserva el procedimiento. [SE-478](../../../classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/README.md) pide poder decir cuál es en la nueva plataforma el equivalente a `pull_request_target` y qué runner conserva estado.
+La sintaxis es de una plataforma concreta; en GitLab o Jenkins cambian permisos y secretos, pero se conserva el procedimiento. [SE-P39-C010](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md) pide poder decir cuál es en la nueva plataforma el equivalente a `pull_request_target` y qué runner conserva estado.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-477](../../../classes/part-39-build-release-y-cadena-de-suministro/se-477-instaladores-paquetes-y-actualizaciones/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P39-C009](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Acción de terceros](../a/accion-de-terceros.md), [CI](../c/ci.md), [Evento privilegiado](./evento-privilegiado.md), [Fijar por SHA](../f/fijar-por-sha.md), [Hallazgo](../h/hallazgo.md), [Inyección de scripts](../i/inyeccion-de-scripts.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -39,12 +39,12 @@ La sintaxis es de una plataforma concreta; en GitLab o Jenkins cambian permisos 
 
 **Se define o se desarrolla en:**
 
-- [SE-478 — Riesgos de CI y dependencias comprometidas](../../../classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
-- [SE-491 — Taller: endurecer un pipeline vulnerable](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
+- [SE-P39-C010 — Riesgos de CI y dependencias comprometidas](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
+- [SE-P40-C011 — Taller: endurecer un pipeline vulnerable](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
 **También se usa en** (17 clases más lo mencionan; las que más):
 
-[SE-011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md), [SE-571](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-571-mcp-recursos-prompts-tools-y-confianza/README.md), [SE-061](../../../classes/part-05-fundamentos-de-programacion/se-061-valores-expresiones-tipos-y-variables/README.md), [SE-062](../../../classes/part-05-fundamentos-de-programacion/se-062-control-de-flujo-y-decisiones/README.md), [SE-063](../../../classes/part-05-fundamentos-de-programacion/se-063-iteracion-recursion-y-recorridos/README.md), [SE-064](../../../classes/part-05-fundamentos-de-programacion/se-064-funciones-parametros-retorno-y-alcance/README.md), [SE-065](../../../classes/part-05-fundamentos-de-programacion/se-065-errores-excepciones-y-resultados-explicitos/README.md), [SE-066](../../../classes/part-05-fundamentos-de-programacion/se-066-colecciones-y-transformacion-de-datos/README.md).
+[SE-P00-C011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md), [SE-P47-C007](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c007-mcp-recursos-prompts-tools-y-confianza/README.md), [SE-P05-C001](../../../classes/part-05-fundamentos-de-programacion/se-p05-c001-valores-expresiones-tipos-y-variables/README.md), [SE-P05-C002](../../../classes/part-05-fundamentos-de-programacion/se-p05-c002-control-de-flujo-y-decisiones/README.md), [SE-P05-C003](../../../classes/part-05-fundamentos-de-programacion/se-p05-c003-iteracion-recursion-y-recorridos/README.md), [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md), [SE-P05-C005](../../../classes/part-05-fundamentos-de-programacion/se-p05-c005-errores-excepciones-y-resultados-explicitos/README.md), [SE-P05-C006](../../../classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-En pruebas con *fuzzing*, el **corpus** es el conjunto de entradas que un fuzzer conserva y muta ([SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md)). (En recuperación de información, «corpus» designa el conjunto de documentos indexados; aquí es el de las pruebas.)
+En pruebas con *fuzzing*, el **corpus** es el conjunto de entradas que un fuzzer conserva y muta ([SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md)). (En recuperación de información, «corpus» designa el conjunto de documentos indexados; aquí es el de las pruebas.)
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ El corpus es la memoria del fuzzer: cada entrada que descubre nuevo comportamien
 
 ## Cómo funciona
 
-Un fuzzer genera variantes de las entradas del corpus y conserva las que alcanzan código nuevo o provocan fallos. Su trabajo termina en una entrada que falla; lo útil después es **reducirla**, entender la causa y fijarla como prueba. [SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) insiste en que una entrada hallada y no convertida en prueba reaparece la próxima vez que alguien cambie el código: la entrada mínima se guarda como caso de regresión, el defecto se corrige y el fuzzer sigue con la entrada original en su corpus.
+Un fuzzer genera variantes de las entradas del corpus y conserva las que alcanzan código nuevo o provocan fallos. Su trabajo termina en una entrada que falla; lo útil después es **reducirla**, entender la causa y fijarla como prueba. [SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) insiste en que una entrada hallada y no convertida en prueba reaparece la próxima vez que alguien cambie el código: la entrada mínima se guarda como caso de regresión, el defecto se corrige y el fuzzer sigue con la entrada original en su corpus.
 
 ## Ejemplo
 
@@ -30,7 +30,7 @@ Un corpus pobre limita lo que se explora; el *fuzzing* encuentra fallos, no demu
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md), [SE-425](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-425-pruebas-basadas-en-propiedades-y-modelos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md), [SE-P35-C005](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c005-pruebas-basadas-en-propiedades-y-modelos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](./conjunto.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md), [Variante defectuosa](../v/variante-defectuosa.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -38,11 +38,11 @@ Un corpus pobre limita lo que se explora; el *fuzzing* encuentra fallos, no demu
 
 **Se define o se desarrolla en:**
 
-- [SE-426 — Mutación, fuzzing y generación de casos](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
+- [SE-P35-C006 — Mutación, fuzzing y generación de casos](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 
 **También se usa en** (17 clases más lo mencionan; las que más):
 
-[SE-594](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-594-embeddings-recuperacion-y-agentic-rag/README.md), [SE-233](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-233-formularios-validacion-y-experiencia-de-error/README.md), [SE-562](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-562-privacidad-propiedad-intelectual-y-codigo-inseguro/README.md), [SE-324](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-324-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md), [SE-212](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-212-docs-as-code-revision-y-publicacion/README.md), [SE-213](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-213-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-084](../../../classes/part-06-paradigmas-de-programacion/se-084-proyecto-comparacion-semantica-con-pruebas-comunes/README.md), [SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md).
+[SE-P49-C006](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c006-embeddings-recuperacion-y-agentic-rag/README.md), [SE-P19-C005](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md), [SE-P46-C010](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c010-privacidad-propiedad-intelectual-y-codigo-inseguro/README.md), [SE-P26-C012](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c012-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md), [SE-P17-C008](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c008-docs-as-code-revision-y-publicacion/README.md), [SE-P17-C009](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c009-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-P06-C012](../../../classes/part-06-paradigmas-de-programacion/se-p06-c012-proyecto-comparacion-semantica-con-pruebas-comunes/README.md), [SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md).
 
 ## Sinónimos y traducción
 

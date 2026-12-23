@@ -6,7 +6,7 @@
 
 ## Definición
 
-**MoSCoW** es una técnica de priorización que clasifica los requisitos en cuatro categorías: lo que **debe** estar (*Must*), lo que **debería** (*Should*), lo que **podría** (*Could*) y lo que **no estará esta vez** (*Won't*). Las «o» del nombre son de relleno. Es el sentido de [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md).
+**MoSCoW** es una técnica de priorización que clasifica los requisitos en cuatro categorías: lo que **debe** estar (*Must*), lo que **debería** (*Should*), lo que **podría** (*Could*) y lo que **no estará esta vez** (*Won't*). Las «o» del nombre son de relleno. Es el sentido de [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md).
 
 ## Por qué importa
 
@@ -16,9 +16,9 @@ Obliga a decir «no» de forma explícita. En una conversación de alcance, la t
 
 Cada requisito recibe una categoría. Must son los imprescindibles: sin ellos el producto no cumple su propósito; Should son importantes pero con alternativa; Could son deseables; Won't quedan fuera de esta entrega, y se anotan para que no reaparezcan como sorpresa.
 
-[SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) señala su debilidad principal: **no impone un presupuesto**. Si cada interesado puede marcar Must, la categoría crece hasta cubrir casi todo y deja de ordenar. Este es el síntoma «casi todo es Must». La causa es que la técnica clasifica pero no limita. Las guías de la técnica recomiendan limitar Must a una fracción del esfuerzo disponible; la clase subraya que ese límite es una decisión del equipo, no una propiedad del método. La corrección es fijar un tope como fracción del esfuerzo y desempatar con una regla escrita.
+[SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) señala su debilidad principal: **no impone un presupuesto**. Si cada interesado puede marcar Must, la categoría crece hasta cubrir casi todo y deja de ordenar. Este es el síntoma «casi todo es Must». La causa es que la técnica clasifica pero no limita. Las guías de la técnica recomiendan limitar Must a una fracción del esfuerzo disponible; la clase subraya que ese límite es una decisión del equipo, no una propiedad del método. La corrección es fijar un tope como fracción del esfuerzo y desempatar con una regla escrita.
 
-Otra falla que [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) menciona en el mismo contexto de priorización: un plan aprobado que no se puede construir porque se ordenó por valor sin comprobar dependencias. La corrección es verificar el cierre del conjunto (que todo lo que un Must necesita también esté dentro) antes de aprobar. Y todo el orden se registra en una tabla con la razón y quién decidió.
+Otra falla que [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) menciona en el mismo contexto de priorización: un plan aprobado que no se puede construir porque se ordenó por valor sin comprobar dependencias. La corrección es verificar el cierre del conjunto (que todo lo que un Must necesita también esté dentro) antes de aprobar. Y todo el orden se registra en una tabla con la razón y quién decidió.
 
 ## Ejemplo
 
@@ -37,7 +37,7 @@ MoSCoW da una clasificación, no un orden fino dentro de cada categoría: para o
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Decisión colectiva](../d/decision-colectiva.md), [Dependencia](../d/dependencia.md), [Negociación por intereses](../n/negociacion-por-intereses.md), [Valor, costo y riesgo](../v/valor-costo-y-riesgo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ MoSCoW da una clasificación, no un orden fino dentro de cada categoría: para o
 
 **Se define o se desarrolla en:**
 
-- [SE-150 — Priorización, dependencias y negociación](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C006 — Priorización, dependencias y negociación](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 ## Sinónimos y traducción
 

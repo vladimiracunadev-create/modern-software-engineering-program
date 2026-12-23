@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **contrato de comparación** es el conjunto de propiedades que una relación de orden debe cumplir para que ordenar tenga sentido. [SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) lo enuncia así: ordenar requiere una relación **consistente**, normalmente **total**, o una **clave total derivada** a partir de los datos. Importan la antisimetría, la transitividad y el tratamiento de los iguales. Quien pasa un comparador o una clave a un algoritmo de ordenamiento está firmando este contrato, aunque el lenguaje no lo compruebe.
+El **contrato de comparación** es el conjunto de propiedades que una relación de orden debe cumplir para que ordenar tenga sentido. [SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) lo enuncia así: ordenar requiere una relación **consistente**, normalmente **total**, o una **clave total derivada** a partir de los datos. Importan la antisimetría, la transitividad y el tratamiento de los iguales. Quien pasa un comparador o una clave a un algoritmo de ordenamiento está firmando este contrato, aunque el lenguaje no lo compruebe.
 
 ## Por qué importa
 
@@ -21,11 +21,11 @@ Las propiedades exigidas, para elementos `a`, `b`, `c`:
 - **Transitiva:** si `a ≤ b` y `b ≤ c`, entonces `a ≤ c`.
 - **Iguales definidos:** qué pasa con elementos equivalentes (¿se conserva su orden original? Un ordenamiento **estable** lo garantiza).
 
-Los problemas reales vienen de datos que violan estas propiedades. Los valores no numéricos de punto flotante (`NaN`) no son menores, mayores ni iguales a nada, así que rompen la totalidad. Fechas sin zona horaria pueden representar instantes distintos con la misma etiqueta; valores ausentes (`None`) no se comparan con números. Por eso [SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) indica que deben **normalizarse antes del comparador**: se construye una **clave total derivada** (por ejemplo, la fecha en UTC y la ausencia convertida a un valor definido) y se ordena por ella.
+Los problemas reales vienen de datos que violan estas propiedades. Los valores no numéricos de punto flotante (`NaN`) no son menores, mayores ni iguales a nada, así que rompen la totalidad. Fechas sin zona horaria pueden representar instantes distintos con la misma etiqueta; valores ausentes (`None`) no se comparan con números. Por eso [SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) indica que deben **normalizarse antes del comparador**: se construye una **clave total derivada** (por ejemplo, la fecha en UTC y la ausencia convertida a un valor definido) y se ordena por ella.
 
 ## Ejemplo
 
-En [SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md), un resultado «ordenado» que no lo está tiene como causa la presencia de `NaN` o un comparador no transitivo, y la corrección es normalizar el criterio y verificar con una prueba de orden total. Ilustración:
+En [SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md), un resultado «ordenado» que no lo está tiene como causa la presencia de `NaN` o un comparador no transitivo, y la corrección es normalizar el criterio y verificar con una prueba de orden total. Ilustración:
 
 ```python
 datos = [3.0, float("nan"), 1.0, 2.0]
@@ -47,7 +47,7 @@ Una prueba de orden total comprueba, sobre un conjunto de muestras, que para tod
 
 ## Límites y cuándo no aplica
 
-Elegir los *k* mejores no resuelve decisiones secuenciales con subproblemas o restricciones; ahí la relación de orden no basta y se pasa a estrategias voraces o programación dinámica ([SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md)). Para órdenes parciales (dependencias entre tareas) se usa ordenamiento topológico, no un comparador. Y si el orden depende de contexto cambiante (preferencias del usuario), no existe un contrato único estable.
+Elegir los *k* mejores no resuelve decisiones secuenciales con subproblemas o restricciones; ahí la relación de orden no basta y se pasa a estrategias voraces o programación dinámica ([SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md)). Para órdenes parciales (dependencias entre tareas) se usa ordenamiento topológico, no un comparador. Y si el orden depende de contexto cambiante (preferencias del usuario), no existe un contrato único estable.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ Elegir los *k* mejores no resuelve decisiones secuenciales con subproblemas o re
 
 **Se define o se desarrolla en:**
 
-- [SE-090 — Búsqueda, ordenamiento y selección](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C006 — Búsqueda, ordenamiento y selección](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

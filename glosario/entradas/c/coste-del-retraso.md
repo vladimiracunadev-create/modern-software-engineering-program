@@ -6,21 +6,21 @@
 
 ## Definición
 
-El **coste del retraso** (*cost of delay*) es la pérdida económica o de beneficio por unidad de tiempo en que un trabajo no está disponible; sirve para ordenar trabajos de distinta duración ([SE-128](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md)). Se expresa en valor por semana, por ejemplo, no como un total.
+El **coste del retraso** (*cost of delay*) es la pérdida económica o de beneficio por unidad de tiempo en que un trabajo no está disponible; sirve para ordenar trabajos de distinta duración ([SE-P10-C008](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md)). Se expresa en valor por semana, por ejemplo, no como un total.
 
 ## Por qué importa
 
-Cambia cómo se ordena una cola de trabajo. Ordenar solo por «lo más valioso primero» parece razonable y no minimiza la pérdida total. [SE-128](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) lo muestra: un trabajo muy valioso pero largo retrasa a todos los demás. Cuando el trabajo se secuencia, importan dos cosas a la vez: cuánto cuesta cada semana de espera y cuánto dura cada trabajo.
+Cambia cómo se ordena una cola de trabajo. Ordenar solo por «lo más valioso primero» parece razonable y no minimiza la pérdida total. [SE-P10-C008](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) lo muestra: un trabajo muy valioso pero largo retrasa a todos los demás. Cuando el trabajo se secuencia, importan dos cosas a la vez: cuánto cuesta cada semana de espera y cuánto dura cada trabajo.
 
 ## Cómo funciona
 
 Si cuatro trabajos se hacen uno tras otro, cada semana que espera uno acumula su coste de retraso. El coste total depende del orden: un trabajo corto con coste de retraso alto conviene antes que uno largo con valor algo mayor, porque libera su valor pronto y retrasa poco a los demás. La regla que lo formaliza es **«trabajo más corto ponderado primero»** (WSJF, *weighted shortest job first*): ordenar por coste de retraso dividido entre duración. En el caso simple de trabajos independientes y sin dependencias, esta regla **minimiza el coste total**, resultado clásico de la teoría de planificación.
 
-[SE-128](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) insiste en dos cautelas. Primera, los costes de retraso reales son **difíciles de estimar** (hay que estimar el valor perdido por semana, que cambia con el tiempo y con la competencia), por lo que se trabajan como rangos y se evalúa si el orden resiste a perturbaciones. El registro de priorización de la plataforma guarda por ítem la regla aplicada, los valores de entrada con su fuente y fecha, quién los estimó, la puntuación base, la probabilidad de quedar entre los tres primeros bajo perturbación y el estado (construir, probar, esperar, descartar). Segunda, el orden se recalcula cuando se resuelve un experimento y ningún ítem sube sin que cambie una entrada o su fuente.
+[SE-P10-C008](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) insiste en dos cautelas. Primera, los costes de retraso reales son **difíciles de estimar** (hay que estimar el valor perdido por semana, que cambia con el tiempo y con la competencia), por lo que se trabajan como rangos y se evalúa si el orden resiste a perturbaciones. El registro de priorización de la plataforma guarda por ítem la regla aplicada, los valores de entrada con su fuente y fecha, quién los estimó, la puntuación base, la probabilidad de quedar entre los tres primeros bajo perturbación y el estado (construir, probar, esperar, descartar). Segunda, el orden se recalcula cuando se resuelve un experimento y ningún ítem sube sin que cambie una entrada o su fuente.
 
 ## Ejemplo
 
-Tres trabajos con (coste de retraso por semana, duración): A (10, 4 semanas), B (6, 1 semana), C (3, 1 semana). WSJF: A=2,5; B=6; C=3 → orden B, C, A. Coste total de espera: B espera 0, C espera 1 semana (3), A espera 2 semanas (20): 23. El orden «mayor valor primero» (A, B, C) da: B espera 4 (24) y C espera 5 (15): 39. (Aritmética ilustrativa del principio de [SE-128](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md).)
+Tres trabajos con (coste de retraso por semana, duración): A (10, 4 semanas), B (6, 1 semana), C (3, 1 semana). WSJF: A=2,5; B=6; C=3 → orden B, C, A. Coste total de espera: B espera 0, C espera 1 semana (3), A espera 2 semanas (20): 23. El orden «mayor valor primero» (A, B, C) da: B espera 4 (24) y C espera 5 (15): 39. (Aritmética ilustrativa del principio de [SE-P10-C008](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -35,7 +35,7 @@ WSJF solo es óptimo con trabajos independientes y costes de retraso constantes 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Trabajo](../t/trabajo.md), [Decisión revisable](../d/decision-revisable.md), [Riesgo y confianza](../r/riesgo-y-confianza.md), [Valor del aprendizaje](../v/valor-del-aprendizaje.md), [Valor y esfuerzo](../v/valor-y-esfuerzo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ WSJF solo es óptimo con trabajos independientes y costes de retraso constantes 
 
 **Se define o se desarrolla en:**
 
-- [SE-128 — Priorización por valor, riesgo y aprendizaje](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C008 — Priorización por valor, riesgo y aprendizaje](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

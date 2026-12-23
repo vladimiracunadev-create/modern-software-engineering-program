@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P16-C012",
+  "title": "Proyecto: contribución revisable de extremo a extremo",
+  "stage": "C",
+  "part": "16",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "GITHUB-ACTIONS-SHA"
+  ],
+  "path": "classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c012-proyecto-contribucion-revisable-de-extremo-a-extremo"
+}

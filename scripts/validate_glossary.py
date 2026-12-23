@@ -24,7 +24,7 @@ from cases_data import CASES  # noqa: E402
 
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 IMAGE = re.compile(r"!\[([^\n]*?)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
-CLASS_LINK = re.compile(r"\]\((?:\.\./)+classes/part-\d\d-[^/]+/se-(\d{3})-[^/]+/README\.md\)")
+CLASS_LINK = re.compile(r"\]\((?:\.\./)+classes/part-\d\d-[^/]+/se-(p\d{2,3}-c\d{3,})-[^/]+/README\.md\)")
 HEADING = re.compile(r"^## (.+)$", re.M)
 WORDS_TRONCAL = (350, 1100)
 WORDS_APOYO = (110, 800)
@@ -93,7 +93,7 @@ def main() -> int:
             body = re.search(rf"^## {re.escape(name)}\n\n(.*?)(?=^## |^---\n)", text, re.M | re.S)
             if not body or words(body.group(1)) < MIN_SECTION_WORDS:
                 failures.append(f"{rel}: section '{name}' is empty")
-        class_ids = {f"SE-{n}" for n in CLASS_LINK.findall(text)}
+        class_ids = {f"SE-{n.upper()}" for n in CLASS_LINK.findall(text)}
         known = cross_references.load_index().lessons
         if not class_ids:
             failures.append(f"{rel}: links no class")

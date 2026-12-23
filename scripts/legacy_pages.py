@@ -6,6 +6,8 @@ Se generan a partir de `docs/ID-MIGRATION.json` y solo dependen del estado real 
 - `site/legacy/classes/SE-nnn.html` y `site/legacy/parts/NN.html`: una página por cada
   identificador antiguo, con un aviso y un enlace a su destino actual. No redirigen solas
   (sin actualización automática) para que quien llega con un identificador antiguo vea el cambio.
+- `site/classes/SE-nnn.html` (ADR-009): una página por cada identificador v3 (el vigente entre 2026-11-23 y la migración a
+  `SE-Pnn-Cnnn`) que redirige a la clase con su código actual, para que las direcciones ya publicadas sigan funcionando.
 - `site/404.html`: GitHub Pages la sirve para cualquier dirección inexistente; explica el cambio de
   numeración y enlaza el mapa. Cubre las URL antiguas que quedaron vacantes (`classes/SE-409.html`,
   `parts/34.html`, etc.), que no pueden redirigir a otra clase sin ocupar un número reservado.
@@ -18,8 +20,10 @@ import json
 from pathlib import Path
 
 try:
+    import curriculum_manifest as cm
     import program_state as ps
 except ModuleNotFoundError:  # importado como scripts.legacy_pages
+    from scripts import curriculum_manifest as cm
     from scripts import program_state as ps
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,20 +60,51 @@ def _notice(text: str) -> str:
     return f'<div class="notice">{text}</div>'
 
 
+def _target(v3_id: str) -> dict:
+    found = cm.resolve(v3_id, era="v3")
+    if len(found) != 1:
+        raise ValueError(f"{v3_id} no designa una clase del programa vigente")
+    return found[0]
+
+
 def _legacy_class_page(entry: dict, developed: set[int]) -> str:
-    old, new = entry["old"], entry["new"]
+    old, v3 = entry["old"], entry["new"]
+    target = _target(v3)
+    code = target["id"]
     note = (
-        f"La numeración cambió el {DATE} (ADR-007). "
-        + ("El identificador y la dirección de esta clase no cambiaron." if not entry["changed"]
-           else f"Esta clase se llama ahora {new}; el identificador {old} ya no designa a esta clase.")
+        f"La numeración cambió el {DATE} (ADR-007) y de nuevo el 23 de diciembre de 2026 (ADR-009). "
+        f"En la numeración anterior a ADR-007, {old} era «{entry['title']}»; hoy esa clase es {code}."
     )
+    other = cm.resolve(old, era="v3")
+    extra = ""
+    if other and other[0]["uid"] != target["uid"]:
+        extra = _notice(html.escape(
+            f"Atención: entre el {DATE} y la migración a códigos locales, {old} designó otra clase: «{other[0]['title']}», hoy {other[0]['id']}."
+        )) + f'<p><a href="../../classes/{other[0]["id"]}.html">Abrir {other[0]["id"]} · {html.escape(other[0]["title"])}</a></p>'
     nav = '<p><a href="../index.html">Mapa de identificadores antiguos</a> · <a href="../../index.html">Inicio</a></p>'
-    link = f'<p><a href="../../classes/{new}.html">Abrir {new} · {html.escape(entry["title"])}</a></p>'
+    link = f'<p><a href="../../classes/{code}.html">Abrir {code} · {html.escape(entry["title"])}</a></p>'
     body = (
-        _hero(f"Identificador anterior {old}", f"{old} → {new}", entry["title"])
-        + _notice(html.escape(note)) + link + nav
+        _hero(f"Identificador anterior {old}", f"{old} → {code}", entry["title"])
+        + _notice(html.escape(note)) + link + extra + nav
     )
-    return _page(f"{old} → {new}", f"{old} ahora es {new}: {entry['title']}", "../../assets/styles.css", body)
+    return _page(f"{old} → {code}", f"{old} ahora es {code}: {entry['title']}", "../../assets/styles.css", body)
+
+
+def _redirect_page(v3_id: str) -> str:
+    """Página en la dirección publicada ``classes/SE-nnn.html``: redirige a la clase con su código actual."""
+    target = _target(v3_id)
+    code, title = target["id"], target["title"]
+    note = (
+        f"Desde el 23 de diciembre de 2026 (ADR-009) cada clase se identifica dentro de su bloque: {v3_id} es ahora {code}. "
+        "El identificador permanente de la clase no cambia aunque se reordene su bloque."
+    )
+    body = (
+        _hero(f"Identificador anterior {v3_id}", f"{v3_id} → {code}", title)
+        + _notice(html.escape(note)) + f'<p><a href="{code}.html">Abrir {code} · {html.escape(title)}</a></p>'
+        + '<p><a href="../legacy/index.html">Mapa de identificadores antiguos</a> · <a href="../index.html">Inicio</a></p>'
+    )
+    page = _page(f"{v3_id} → {code}", f"{v3_id} ahora es {code}: {title}", "../assets/styles.css", body)
+    return page.replace('<meta name="viewport"', f'<meta http-equiv="refresh" content="0; url={code}.html"><link rel="canonical" href="{code}.html"><meta name="viewport"', 1)
 
 
 def _legacy_part_page(entry: dict) -> str:
@@ -110,6 +145,7 @@ def _index_page(migration: dict, developed_parts: set[int]) -> str:
         rows_classes.append(
             f'<tr><td><a href="classes/{entry["old"]}.html">{entry["old"]}</a></td>'
             f'<td><a href="../classes/{entry["new"]}.html">{entry["new"]}</a></td>'
+            f'<td><a href="../classes/{_target(entry["new"])["id"]}.html">{_target(entry["new"])["id"]}</a></td>'
             f"<td>{html.escape(entry['title'])}</td></tr>"
         )
     reserved = ", ".join(migration["reserved_parts"])
@@ -126,7 +162,7 @@ def _index_page(migration: dict, developed_parts: set[int]) -> str:
         + '<h2 id="partes">Partes</h2><div class="table-wrap"><table><thead><tr><th>Parte antigua</th><th>Parte nueva</th>'
         "<th>Título</th><th>Clases nuevas</th><th>Clases antiguas</th></tr></thead><tbody>"
         + "".join(rows_parts) + "</tbody></table></div>"
-        + '<h2 id="clases">Clases</h2><div class="table-wrap"><table><thead><tr><th>ID antiguo</th><th>ID nuevo</th><th>Título</th></tr></thead><tbody>'
+        + '<h2 id="clases">Clases</h2><div class="table-wrap"><table><thead><tr><th>ID anterior a ADR-007 (v2)</th><th>ID de 2026-11-23 a 2026-12-23 (v3)</th><th>Código actual</th><th>Título</th></tr></thead><tbody>'
         + "".join(rows_classes) + "</tbody></table></div>"
         + '<p><a href="../index.html">Inicio</a></p>'
     )
@@ -157,5 +193,9 @@ def expected_files(program: dict | None = None) -> dict[Path, str]:
     for entry in migration["parts"]:
         if entry["old"] is not None:
             result[ROOT / "site/legacy/parts" / f"{entry['old']}.html"] = _legacy_part_page(entry)
+    for c in cm.classes():
+        for alias in c["legacy_ids"]:
+            if alias["numbering"] == "v3":
+                result[ROOT / "site/classes" / f"{alias['id']}.html"] = _redirect_page(alias["id"])
     result[ROOT / "site/404.html"] = _not_found_page()
     return result

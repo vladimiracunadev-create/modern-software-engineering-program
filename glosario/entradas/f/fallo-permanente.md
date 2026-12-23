@@ -8,25 +8,25 @@
 
 Fallo que se repetirá igual mientras no cambien la entrada o el entorno.
 
-Definición de trabajo de [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md).
+Definición de trabajo de [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md), existe con este propósito: la clase existe para que lo que una herramienta dice al terminar —un número y un mensaje— permita a una persona corregir y a un programa decidir si reintenta, alerta o se detiene, sin confundir éxito con silencio ni fallo permanente con fallo temporal.
+La clase donde se define, [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md), existe con este propósito: la clase existe para que lo que una herramienta dice al terminar —un número y un mensaje— permita a una persona corregir y a un programa decidir si reintenta, alerta o se detiene, sin confundir éxito con silencio ni fallo permanente con fallo temporal.
 
 ## Cómo funciona
 
-Según [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md):
+Según [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md):
 
 Una simulación con 10 000 trabajos y cinco tipos de fallo (40 % temporales, 15 % de uso, 20 % de datos, 10 % de conflicto y 15 % internos); un trabajo temporal se recupera con probabilidad 0,7 en cada intento y los demás nunca. Tres políticas con un máximo de 4 intentos: **nunca reintentar** recuperó 2 785 trabajos con 10 000 intentos; **reintentar solo el código 75** recuperó **3 950** con **11 675** intentos y ningún reintento inútil; **reintentar todo** recuperó los mismos 3 950 con **29 744** intentos, de los que **24 092** fueron reintentos inútiles sobre fallos permanentes.
 
-Según [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md):
+Según [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md):
 
 Porque quien lee el código no puede decidir: reintentar un fallo permanente es inútil y no reintentar uno temporal pierde trabajo. Distinguir cuesta una tabla de cinco filas.
 
 ## Ejemplo
 
-Ejemplo de [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md) (sección «Preguntas frecuentes»):
 
 Porque quien lee el código no puede decidir: reintentar un fallo permanente es inútil y no reintentar uno temporal pierde trabajo. Distinguir cuesta una tabla de cinco filas.
 
@@ -34,17 +34,17 @@ Porque quien lee el código no puede decidir: reintentar un fallo permanente es 
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **El reintento repite un fallo permanente** — causa: todos los errores devuelven el mismo código. Corrección: distinguir un código temporal del resto. ([SE-220](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md))
+- **El reintento repite un fallo permanente** — causa: todos los errores devuelven el mismo código. Corrección: distinguir un código temporal del resto. ([SE-P18-C004](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Porque quien lee el código no puede decidir: reintentar un fallo permanente es inútil y no reintentar uno temporal pierde trabajo. ([SE-220](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md))
+- Porque quien lee el código no puede decidir: reintentar un fallo permanente es inútil y no reintentar uno temporal pierde trabajo. ([SE-P18-C004](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-219](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-219-configuracion-flags-archivos-y-precedencia/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P18-C003](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c003-configuracion-flags-archivos-y-precedencia/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Entorno](../e/entorno.md), [Código de salida](../c/codigo-de-salida.md), [Estado de una tubería](../e/estado-de-una-tuberia.md), [Fallo temporal](./fallo-temporal.md), [Mensaje accionable](../m/mensaje-accionable.md), [Reintentos](../r/reintentos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-220 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
+- [SE-P18-C004 — Códigos de salida, errores y diagnóstico](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-222](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-222-daemons-servicios-y-ciclo-de-vida/README.md).
+[SE-P18-C006](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c006-daemons-servicios-y-ciclo-de-vida/README.md).
 
 ## Sinónimos y traducción
 

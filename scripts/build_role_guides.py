@@ -12,6 +12,7 @@ from urllib.parse import quote
 import cross_references
 import mermaid_render as mr
 import program_state as ps
+from role_profiles import legacy_code  # noqa: E402
 from role_profiles import (
     DEVELOPED,
     PART_CONTEXT,
@@ -282,8 +283,11 @@ def part_link(part_id: str, parts: dict[str, dict[str, object]], prefix: str) ->
     return f"[Parte {part_id} · {part['title']}]({prefix}{part['path']}/README.md)"
 
 
-def se_id(number: int) -> str:
-    return f"SE-{number:03d}"
+def se_id(number: int | str) -> str:
+    """Código vigente de una clase dada como número v3 (las rutas de rol aún se escriben así) o ya como código."""
+    if isinstance(number, str):
+        return number
+    return legacy_code(number)
 
 
 def planned_range(part_id: str) -> str:
@@ -301,14 +305,14 @@ def pending_for_role(filename: str) -> dict[str, str]:
     }
 
 
-def new_part_support_numbers(filename: str) -> list[int]:
+def new_part_support_numbers(filename: str) -> list[str]:
     """Primera, sexta y última clase de cada parte nueva ya desarrollada que el rol esperaba."""
 
-    numbers: list[int] = []
+    numbers: list[str] = []
     for part_id in sorted(PLANNED_BY_ROLE[filename]):
         if PART_STATUS[part_id] == "desarrollada":
-            first = ps.part_first_class(int(part_id))
-            numbers.extend([first, first + 5, first + ps.CLASSES_PER_PART - 1])
+            ids = ps.class_ids(int(part_id))
+            numbers.extend([ids[0], ids[min(5, len(ids) - 1)], ids[-1]])
     return numbers
 
 

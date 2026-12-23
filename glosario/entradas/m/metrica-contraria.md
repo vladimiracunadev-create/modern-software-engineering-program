@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **métrica contraria** es la contraparte de una meta que mide el daño posible de perseguirla ([SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md)). Si la meta premia el volumen, la contraria mide la calidad; si premia la velocidad, mide los errores. En el vocabulario del programa se emparejan «meta–contraria» y, cuando son umbrales que no deben cruzarse durante un experimento, se llaman guardas.
+Una **métrica contraria** es la contraparte de una meta que mide el daño posible de perseguirla ([SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md)). Si la meta premia el volumen, la contraria mide la calidad; si premia la velocidad, mide los errores. En el vocabulario del programa se emparejan «meta–contraria» y, cuando son umbrales que no deben cruzarse durante un experimento, se llaman guardas.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Toda meta se puede cumplir sin cumplir su propósito. Una métrica contraria hac
 
 ## Cómo funciona
 
-[SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md) da el procedimiento de elección: se pregunta **cómo se cumpliría la meta sin cumplir su propósito**, y la respuesta indica qué medir. Si la meta es aumentar las entregas procesadas por hora, se cumple a costa de procesar mal: la contraria será la tasa de reclamos o de errores. Si la meta es reducir el tiempo de respuesta del soporte, se cumple cerrando tickets sin resolver: la contraria será la reapertura.
+[SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md) da el procedimiento de elección: se pregunta **cómo se cumpliría la meta sin cumplir su propósito**, y la respuesta indica qué medir. Si la meta es aumentar las entregas procesadas por hora, se cumple a costa de procesar mal: la contraria será la tasa de reclamos o de errores. Si la meta es reducir el tiempo de respuesta del soporte, se cumple cerrando tickets sin resolver: la contraria será la reapertura.
 
 Las contrarias se **vigilan a la vez que la meta**, con la misma frecuencia y visibilidad. De otro modo, se vuelven una nota al pie que nadie mira. En un experimento, se definen **guardas** con umbral, ventana, responsable y acción antes de arrancar: cruzar una guarda detiene el despliegue hasta que el responsable decide. Esto evita el síntoma de que la métrica norte suba y el producto empeore por falta de guardas.
 
@@ -24,7 +24,7 @@ El archivo de métricas de la plataforma define la métrica norte (numerador, de
 
 ## Ejemplo
 
-Meta: «aumentar el número de entregas aceptadas por docente y semana». Contraria: «porcentaje de entregas reabiertas tras la aceptación» y «tiempo medio de revisión por entrega». Si la meta sube un 20 % y las reaperturas se duplican, el equipo detiene el despliegue y revisa: probablemente se aceptó sin revisar bien. (Ilustración del método de [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md).)
+Meta: «aumentar el número de entregas aceptadas por docente y semana». Contraria: «porcentaje de entregas reabiertas tras la aceptación» y «tiempo medio de revisión por entrega». Si la meta sube un 20 % y las reaperturas se duplican, el equipo detiene el despliegue y revisa: probablemente se aceptó sin revisar bien. (Ilustración del método de [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ Una contraria no previene todos los daños: solo el que se pensó. No sustituye 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-138](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-138-experimentos-sesgos-y-causalidad-basica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C006](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c006-experimentos-sesgos-y-causalidad-basica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Afirmación](../a/afirmacion.md), [Daño](../d/dano.md), [Corrección por comparaciones múltiples](../c/correccion-por-comparaciones-multiples.md), [Descomposición](../d/descomposicion.md), [Guarda](../g/guarda.md), [Métrica norte](./metrica-norte.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ Una contraria no previene todos los daños: solo el que se pensó. No sustituye 
 
 **Se define o se desarrolla en:**
 
-- [SE-139 — North Star, guardrails y métricas contrarias](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C007 — North Star, guardrails y métricas contrarias](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md), [SE-138](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-138-experimentos-sesgos-y-causalidad-basica/README.md), [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md), [SE-137](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-137-telemetria-de-producto-y-consentimiento/README.md).
+[SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md), [SE-P11-C006](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c006-experimentos-sesgos-y-causalidad-basica/README.md), [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md), [SE-P11-C005](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c005-telemetria-de-producto-y-consentimiento/README.md).
 
 **Aparece en los casos de estudio:** [Quibi](../../../casos/fallo/quibi.md).
 

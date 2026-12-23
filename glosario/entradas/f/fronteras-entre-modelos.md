@@ -6,7 +6,7 @@
 
 ## Definición
 
-Las **fronteras entre modelos** son los puntos de un programa donde se combinan paradigmas distintos (objetos, funciones, eventos, reglas) y, por tanto, hay que **traducir** de una representación a otra. [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) lo expresa así: combinar modelos exige **adaptadores**: evento a valor, objeto a registro, resultado a excepción o mensaje. Cada adaptador es una frontera, y el término designa tanto el lugar como el acuerdo sobre qué atraviesa. No es un concepto de una norma; es una forma de pensar la mezcla de paradigmas.
+Las **fronteras entre modelos** son los puntos de un programa donde se combinan paradigmas distintos (objetos, funciones, eventos, reglas) y, por tanto, hay que **traducir** de una representación a otra. [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) lo expresa así: combinar modelos exige **adaptadores**: evento a valor, objeto a registro, resultado a excepción o mensaje. Cada adaptador es una frontera, y el término designa tanto el lugar como el acuerdo sobre qué atraviesa. No es un concepto de una norma; es una forma de pensar la mezcla de paradigmas.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Los programas reales mezclan estilos: un núcleo funcional rodeado de objetos, u
 
 ## Cómo funciona
 
-Cada traducción puede perder tres cosas ([SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md)):
+Cada traducción puede perder tres cosas ([SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md)):
 
 - **Orden:** un evento llega en una secuencia; al convertirlo en valor para una función pura, se pierde cuál vino antes si no se lo registra.
 - **Identidad:** un objeto tiene identidad y estado en el tiempo; al convertirlo en un registro plano (para guardarlo o enviarlo) queda una instantánea sin identidad propia.
@@ -48,7 +48,7 @@ Cada docstring es una declaración de contrato. Una prueba comprueba, por ejempl
 
 ## Límites y cuándo no aplica
 
-Una matriz organiza juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). En un programa de un solo paradigma y pocas capas casi no hay fronteras que gobernar. Y cuando se pueden evitar las traducciones usando un solo modelo en toda una zona, es preferible a diseñar adaptadores muy elaborados: cada frontera es un costo permanente de pruebas y de mantenimiento.
+Una matriz organiza juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). En un programa de un solo paradigma y pocas capas casi no hay fronteras que gobernar. Y cuando se pueden evitar las traducciones usando un solo modelo en toda una zona, es preferible a diseñar adaptadores muy elaborados: cada frontera es un costo permanente de pruebas y de mantenimiento.
 
 ## Relación con otros conceptos
 
@@ -60,7 +60,7 @@ Una matriz organiza juicio, no sustituye un prototipo ni datos de mantenimiento 
 
 **Se define o se desarrolla en:**
 
-- [SE-082 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C010 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **resultado deseado** es el enunciado de lo que la persona quiere lograr, con dirección de mejora, métrica, objeto y contexto, independiente de cómo se logre ([SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md)). Es la forma en que la propuesta de valor se vuelve medible: describe el progreso buscado sin nombrar la solución.
+Un **resultado deseado** es el enunciado de lo que la persona quiere lograr, con dirección de mejora, métrica, objeto y contexto, independiente de cómo se logre ([SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md)). Es la forma en que la propuesta de valor se vuelve medible: describe el progreso buscado sin nombrar la solución.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un resultado deseado medible permite saber si hubo progreso sin depender de la s
 
 ## Cómo funciona
 
-[SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) da la estructura de cuatro partes: una **dirección** (minimizar, aumentar), una **métrica** (tiempo, probabilidad, número de), un **objeto** y un **contexto**. Ejemplo de la clase: «minimizar la probabilidad de perder el trabajo cuando se corta la conexión a pocas horas del plazo». Dirección: minimizar; métrica: probabilidad; objeto: perder el trabajo; contexto: corte de conexión cerca del plazo. Es medible sin decir si la solución es guardado automático, historial o recibo.
+[SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) da la estructura de cuatro partes: una **dirección** (minimizar, aumentar), una **métrica** (tiempo, probabilidad, número de), un **objeto** y un **contexto**. Ejemplo de la clase: «minimizar la probabilidad de perder el trabajo cuando se corta la conexión a pocas horas del plazo». Dirección: minimizar; métrica: probabilidad; objeto: perder el trabajo; contexto: corte de conexión cerca del plazo. Es medible sin decir si la solución es guardado automático, historial o recibo.
 
 La lista típica de un trabajo reúne **decenas de resultados** posibles; no todos importan igual. Se valoran con una encuesta que pregunta cuán importante es cada uno y cuán satisfecho está quien responde con lo que usa hoy, y se priorizan los **importantes y mal atendidos**. La clase señala que con muestras pequeñas el ranking puede cambiar entre encuestas por ruido; por eso se reporta la **estabilidad del ranking**.
 
@@ -22,7 +22,7 @@ La regla de la plataforma: ninguna función entra al plan si no mueve al menos u
 
 ## Ejemplo
 
-Resultado: «Minimizar el tiempo que tarda un docente en saber quiénes no han entregado, al revisar un lote desde el móvil». Indicador: minutos desde que abre el lote hasta tener la lista, medido en una prueba con docentes. Plazo para notarse: el primer ciclo de revisión tras el cambio. Una función (panel, lista exportable) se evalúa por cuánto reduce ese tiempo. (Ejemplo ilustrativo en el formato de [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md).)
+Resultado: «Minimizar el tiempo que tarda un docente en saber quiénes no han entregado, al revisar un lote desde el móvil». Indicador: minutos desde que abre el lote hasta tener la lista, medido en una prueba con docentes. Plazo para notarse: el primer ciclo de revisión tras el cambio. Una función (panel, lista exportable) se evalúa por cuánto reduce ese tiempo. (Ejemplo ilustrativo en el formato de [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ La encuesta de la clase usa datos sintéticos; muestra el método, no un ranking
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Contextos](../c/contextos.md), [Métrica](../m/metrica.md), [Objeto](../o/objeto.md), [Indicadores y demora](../i/indicadores-y-demora.md), [Oportunidad y ranking](../o/oportunidad-y-ranking.md), [Propuesta de valor](../p/propuesta-de-valor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ La encuesta de la clase usa datos sintéticos; muestra el método, no un ranking
 
 **Se define o se desarrolla en:**
 
-- [SE-125 — Propuesta de valor y resultados deseados](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C005 — Propuesta de valor y resultados deseados](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-076](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md), [SE-469](../../../classes/part-39-build-release-y-cadena-de-suministro/se-469-build-reproducible-y-hermetico/README.md), [SE-560](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/README.md).
+[SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-P06-C004](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md), [SE-P39-C001](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c001-build-reproducible-y-hermetico/README.md), [SE-P46-C008](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c008-context-engineering-y-reduccion-de-ambiguedad/README.md).
 
 **Aparece en los casos de estudio:** [Quibi](../../../casos/fallo/quibi.md).
 

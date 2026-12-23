@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **tamaño del mercado** es la estimación de cuántas personas o cuánto dinero hay detrás de un segmento, con el método y los rangos usados a la vista ([SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md)). No es una cifra dada: es una estimación con supuestos, y por eso debe publicarse siempre con su rango.
+El **tamaño del mercado** es la estimación de cuántas personas o cuánto dinero hay detrás de un segmento, con el método y los rangos usados a la vista ([SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md)). No es una cifra dada: es una estimación con supuestos, y por eso debe publicarse siempre con su rango.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Estimar con «el 1 % de un mercado grande» esconde una incertidumbre que cambia
 
 ## Cómo funciona
 
-[SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) describe **dos maneras de estimar**. **Arriba-abajo** parte de un total (personas en el sector) y aplica una cuota; es rápida y se apoya en un porcentaje que nadie ha observado («si capturamos el 1 %»). **Abajo-arriba** parte de lo que se puede alcanzar con un canal concreto, aplica una conversión y un precio, y se parece a un plan de ventas; multiplica tres incertidumbres (alcance, conversión, precio) y por eso su rango es ancho.
+[SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) describe **dos maneras de estimar**. **Arriba-abajo** parte de un total (personas en el sector) y aplica una cuota; es rápida y se apoya en un porcentaje que nadie ha observado («si capturamos el 1 %»). **Abajo-arriba** parte de lo que se puede alcanzar con un canal concreto, aplica una conversión y un precio, y se parece a un plan de ventas; multiplica tres incertidumbres (alcance, conversión, precio) y por eso su rango es ancho.
 
 **Ninguna da «el» tamaño**: ambas dan rangos que dependen de sus supuestos. Contrastarlas es útil: si el arriba-abajo da 10.000 personas y el abajo-arriba, 300, la diferencia señala que alguno de los supuestos es muy optimista y dónde investigar.
 
@@ -22,7 +22,7 @@ La regla de la plataforma de entregas es que el tamaño de cada segmento se cons
 
 ## Ejemplo
 
-Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha observado). Abajo-arriba: 2 departamentos con los que ya se trabaja × entre 15 y 40 docentes × conversión entre 20 % y 60 % = entre 6 y 48 docentes. El rango del segundo es honesto y alcanzable; el primero ilustra el peligro de la cuota imaginaria. (Cálculo propio para ilustrar los dos métodos de [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md).)
+Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha observado). Abajo-arriba: 2 departamentos con los que ya se trabaja × entre 15 y 40 docentes × conversión entre 20 % y 60 % = entre 6 y 48 docentes. El rango del segundo es honesto y alcanzable; el primero ilustra el peligro de la cuota imaginaria. (Cálculo propio para ilustrar los dos métodos de [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha
 
 ## Límites y cuándo no aplica
 
-Para mercados nuevos no hay datos de base; las estimaciones son especulativas. El tamaño no dice si el segmento pagaría ni si se puede alcanzar. Las cifras de [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) son supuestos del autor que muestran el método.
+Para mercados nuevos no hay datos de base; las estimaciones son especulativas. El tamaño no dice si el segmento pagaría ni si se puede alcanzar. Las cifras de [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) son supuestos del autor que muestran el método.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Método](../m/metodo.md), [Rango](../r/rango.md), [Segmento](../s/segmento.md), [Vista](../v/vista.md), [Alternativas existentes](../a/alternativas-existentes.md), [Estabilidad de segmentos](../e/estabilidad-de-segmentos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Para mercados nuevos no hay datos de base; las estimaciones son especulativas. E
 
 **Se define o se desarrolla en:**
 
-- [SE-126 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C006 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

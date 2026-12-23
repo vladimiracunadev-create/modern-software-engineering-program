@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **retención por cohorte** es la fracción de las personas que empezaron en un periodo (la cohorte) y repiten la tarea útil k periodos después ([SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md)). Una **cohorte** es el grupo que empezó en un mismo periodo; la retención de la semana k es la fracción de ese grupo que realiza la tarea útil en esa semana.
+La **retención por cohorte** es la fracción de las personas que empezaron en un periodo (la cohorte) y repiten la tarea útil k periodos después ([SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md)). Una **cohorte** es el grupo que empezó en un mismo periodo; la retención de la semana k es la fracción de ese grupo que realiza la tarea útil en esa semana.
 
 ## Por qué importa
 
@@ -14,9 +14,9 @@ Responde si quienes llegaron vuelven, sin mezclar edades. Las cifras agregadas (
 
 ## Cómo funciona
 
-Se definen la **tarea útil** (el evento que cuenta como retorno: una entrega aceptada, no solo abrir la aplicación; [SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md) la desarrolla) y el periodo (semana, mes). Para cada cohorte se calcula, por cada k, el porcentaje de sus integrantes que realizó la tarea en la semana k. Se dibuja una tabla o curva por cohorte.
+Se definen la **tarea útil** (el evento que cuenta como retorno: una entrega aceptada, no solo abrir la aplicación; [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) la desarrolla) y el periodo (semana, mes). Para cada cohorte se calcula, por cada k, el porcentaje de sus integrantes que realizó la tarea en la semana k. Se dibuja una tabla o curva por cohorte.
 
-[SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md) insiste en **comparar cohortes de la misma edad**: la retención de la semana 1 de la cohorte de ayer no es comparable con la de la semana 12 de hace seis meses. Dos errores frecuentes con causa conocida. El primero: la retención «mejora» sola en las cohortes nuevas porque se contó a quienes no han cumplido la ventana; la corrección es medir solo **cohortes completas** y rotular las parciales. El segundo: dos paneles dan DAU/MAU de 28 % y 8 % porque usan distinto evento de «activo»; la corrección es publicar el evento y la ventana en cada cifra.
+[SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) insiste en **comparar cohortes de la misma edad**: la retención de la semana 1 de la cohorte de ayer no es comparable con la de la semana 12 de hace seis meses. Dos errores frecuentes con causa conocida. El primero: la retención «mejora» sola en las cohortes nuevas porque se contó a quienes no han cumplido la ventana; la corrección es medir solo **cohortes completas** y rotular las parciales. El segundo: dos paneles dan DAU/MAU de 28 % y 8 % porque usan distinto evento de «activo»; la corrección es publicar el evento y la ventana en cada cifra.
 
 La retención por cohorte se conecta con la actividad (que la mide en bruto) y con el resultado (la tarea útil es una aproximación al valor): una retención alta sobre actividad vacía es una señal engañosa.
 
@@ -33,11 +33,11 @@ La cohorte de estudiantes que se registraron en la semana 1 tiene 200 personas. 
 
 ## Límites y cuándo no aplica
 
-Con cohortes pequeñas, el porcentaje tiene mucha incertidumbre (intervalos anchos). En productos de uso naturalmente esporádico (una vez al año), las ventanas semanales no tienen sentido. La retención no dice por qué se fue la gente, solo que se fue; para eso hacen falta entrevistas. Los datos de [SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md) son sintéticos y muestran el método.
+Con cohortes pequeñas, el porcentaje tiene mucha incertidumbre (intervalos anchos). En productos de uso naturalmente esporádico (una vez al año), las ventanas semanales no tienen sentido. La retención no dice por qué se fue la gente, solo que se fue; para eso hacen falta entrevistas. Los datos de [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) son sintéticos y muestran el método.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Tarea útil](../t/tarea-util.md), [Tarea](../t/tarea.md), [Adopción](../a/adopcion.md), [Censura](../c/censura.md), [Heterogeneidad](../h/heterogeneidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Con cohortes pequeñas, el porcentaje tiene mucha incertidumbre (intervalos anch
 
 **Se define o se desarrolla en:**
 
-- [SE-136 — Métricas de adopción, retención y tarea útil](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C004 — Métricas de adopción, retención y tarea útil](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 ## Sinónimos y traducción
 

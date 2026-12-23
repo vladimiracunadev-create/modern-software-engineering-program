@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **responsabilidad compartida** es el reparto de qué seguridad y operación corresponde al proveedor de nube y al cliente, y que cambia con el tipo de servicio ([SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md)). No es un reparto 50-50: es una frontera que se mueve según uses IaaS, PaaS o SaaS.
+La **responsabilidad compartida** es el reparto de qué seguridad y operación corresponde al proveedor de nube y al cliente, y que cambia con el tipo de servicio ([SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md)). No es un reparto 50-50: es una frontera que se mueve según uses IaaS, PaaS o SaaS.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Migrar a la nube no traslada toda la responsabilidad al proveedor. Los incidente
 
 ## Cómo funciona
 
-[SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) recoge lo que coinciden los documentos de los proveedores: el proveedor responde de la seguridad **de** la nube (instalaciones, hardware, virtualización) y el cliente de la seguridad **en** la nube (datos, identidades, configuración). Entre ambos hay **capas compartidas**, como las copias de seguridad o el registro de eventos, donde el proveedor ofrece el mecanismo y el cliente decide si lo activa, qué conserva y quién lo mira.
+[SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) recoge lo que coinciden los documentos de los proveedores: el proveedor responde de la seguridad **de** la nube (instalaciones, hardware, virtualización) y el cliente de la seguridad **en** la nube (datos, identidades, configuración). Entre ambos hay **capas compartidas**, como las copias de seguridad o el registro de eventos, donde el proveedor ofrece el mecanismo y el cliente decide si lo activa, qué conserva y quién lo mira.
 
 La frontera se desplaza según el servicio. En IaaS, el cliente mantiene el sistema operativo, el almacenamiento y las aplicaciones; en PaaS, el proveedor asume el sistema operativo y el tiempo de ejecución, y el cliente conserva el código y la configuración; en SaaS, el proveedor opera también la aplicación, y al cliente le quedan sus datos, sus usuarios y la configuración. La clase modela cuánta exposición queda según el tipo: pasar de IaaS a SaaS recorta la exposición a un tercio y deja en pie casi el 61 % del resto (valores del modelo de la clase).
 
@@ -22,7 +22,7 @@ La utilidad práctica es la **matriz**: una tabla de tareas por servicio con una
 
 ## Ejemplo
 
-Una organización pasa un depósito de archivos a un servicio gestionado. El proveedor protege la infraestructura, pero la decisión de dejarlo público o privado es del cliente. En la matriz, la celda «configuración del servicio de almacenamiento» tiene un dueño y una revisión periódica; sin eso, un depósito queda abierto tras migrar. Caso de [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md).
+Una organización pasa un depósito de archivos a un servicio gestionado. El proveedor protege la infraestructura, pero la decisión de dejarlo público o privado es del cliente. En la matriz, la celda «configuración del servicio de almacenamiento» tiene un dueño y una revisión periódica; sin eso, un depósito queda abierto tras migrar. Caso de [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md).
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Una organización pasa un depósito de archivos a un servicio gestionado. El pro
 
 ## Límites y cuándo no aplica
 
-El modelo concreto varía por proveedor y por servicio: los documentos oficiales de cada uno mandan sobre cualquier resumen. [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) aclara que su modelo numérico usa supuestos del autor. En un sistema local, sin proveedor, no hay reparto: todo es del operador. Y la matriz es un punto de partida: debe revisarse al cambiar de servicio o de proveedor.
+El modelo concreto varía por proveedor y por servicio: los documentos oficiales de cada uno mandan sobre cualquier resumen. [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) aclara que su modelo numérico usa supuestos del autor. En un sistema local, sin proveedor, no hay reparto: todo es del operador. Y la matriz es un punto de partida: debe revisarse al cambiar de servicio o de proveedor.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Operación](../o/operacion.md), [Seguridad](../s/seguridad.md), [Servicio](../s/servicio.md), [Tipo](../t/tipo.md), [IaaS](../i/iaas.md), [PaaS](../p/paas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ El modelo concreto varía por proveedor y por servicio: los documentos oficiales
 
 **Se define o se desarrolla en:**
 
-- [SE-397 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P33-C001 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
 **También se usa en** (7 clases más lo mencionan; las que más):
 
-[SE-398](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-398-maquinas-virtuales-contenedores-y-aislamiento/README.md), [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md), [SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md), [SE-409](../../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/README.md).
+[SE-P33-C002](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c002-maquinas-virtuales-contenedores-y-aislamiento/README.md), [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-P00-C003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md), [SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md), [SE-P34-C001](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/README.md).
 
 **Aparece en los casos de estudio:** [CrowdStrike](../../../casos/fallo/crowdstrike.md).
 

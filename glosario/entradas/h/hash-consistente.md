@@ -8,21 +8,21 @@
 
 Función de reparto en un círculo en la que cambiar el número de nodos mueve solo una fracción de las claves.
 
-Definición de trabajo de [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md).
+Definición de trabajo de [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md), existe con este propósito: la clase existe para que decidas cuándo copiar datos entre máquinas (replicar) y cuándo repartirlos (particionar), qué garantías de lectura pierdes en cada caso y cómo elegir una clave de reparto que no concentre la carga en una sola máquina.
+La clase donde se define, [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md), existe con este propósito: la clase existe para que decidas cuándo copiar datos entre máquinas (replicar) y cuándo repartirlos (particionar), qué garantías de lectura pierdes en cada caso y cómo elegir una clave de reparto que no concentre la carga en una sola máquina.
 
 ## Cómo funciona
 
-Según [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md):
+Según [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md):
 
 Para particionar hay que decidir una **clave** (qué campo decide dónde va una fila) y una **función** (cómo se traduce la clave en un nodo). El reparto por **módulo** (`hash(clave) mod N`) es sencillo y tiene un defecto grave: al cambiar N, casi todas las claves cambian de nodo, y mover los datos es costoso. Un **anillo de hash consistente** coloca nodos y claves en un círculo; al añadir un nodo, solo se mueven las claves que caen en su tramo. Con pocos puntos por nodo el reparto es desigual; con puntos virtuales (muchos por nodo) se equilibra. La clave decide además qué consultas tocan un solo nodo y cuáles hay que lanzar a todos.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md):
 
 El equipo de la plataforma decide con medidas. Para «mis entregas» elige una réplica de lectura con la garantía de leer lo propio: el cliente guarda el número de versión de su última escritura y la réplica solo responde si ya lo aplicó; si no, la petición va al líder, y se vigila que esa fracción se mantenga por debajo del 10 %.
 
@@ -30,17 +30,17 @@ El equipo de la plataforma decide con medidas. Para «mis entregas» elige una r
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Al añadir un nodo se mueve casi todo** — causa: reparto por módulo. Corrección: anillo de hash consistente con puntos virtuales. ([SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md))
+- **Al añadir un nodo se mueve casi todo** — causa: reparto por módulo. Corrección: anillo de hash consistente con puntos virtuales. ([SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Un **anillo de hash consistente** coloca nodos y claves en un círculo; al añadir un nodo, solo se mueven las claves que caen en su tramo. ([SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md))
+- Un **anillo de hash consistente** coloca nodos y claves en un círculo; al añadir un nodo, solo se mueven las claves que caen en su tramo. ([SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Función](../f/funcion.md), [Clave caliente](../c/clave-caliente.md), [Cuórum](../c/cuorum.md), [Lectura de la propia escritura](../l/lectura-de-la-propia-escritura.md), [Replicación asíncrona](../r/replicacion-asincrona.md), [Retardo de replicación](../r/retardo-de-replicacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-393](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-393-replicacion-sharding-y-balanceo/README.md), [SE-044](../../../classes/part-03-redes-internet-y-protocolos/se-044-proxies-balanceadores-gateways-y-cdn/README.md).
+[SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md), [SE-P03-C008](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c008-proxies-balanceadores-gateways-y-cdn/README.md).
 
 **Aparece en los casos de estudio:** [Amazon](../../../casos/exito/amazon.md), [Slack](../../../casos/exito/slack.md), [Discord](../../../casos/exito/discord.md).
 

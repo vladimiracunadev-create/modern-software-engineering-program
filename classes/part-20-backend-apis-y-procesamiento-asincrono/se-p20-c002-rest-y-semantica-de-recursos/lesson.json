@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P20-C002",
+  "title": "REST y semántica de recursos",
+  "stage": "D",
+  "part": "20",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IETF-RFC-9110",
+    "OPENAPI-LATEST"
+  ],
+  "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos"
+}

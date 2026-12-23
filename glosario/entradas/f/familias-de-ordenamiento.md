@@ -6,7 +6,7 @@
 
 ## Definición
 
-Las **familias de ordenamiento** son los grandes enfoques para ordenar una colección por comparaciones, que [SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) agrupa por sus garantías y compromisos: **merge sort** (ordenamiento por mezcla) garantiza `O(n log n)` y usa memoria adicional; **quicksort** depende de la elección del **pivote** y puede degradar a `O(n²)`; **heapsort** acota el tiempo a `O(n log n)` y opera con otros compromisos (en el sitio, sin memoria adicional significativa, pero con peor localidad y sin estabilidad). El programa las usa para que quien programa no infiera la implementación a partir del nombre `sort`.
+Las **familias de ordenamiento** son los grandes enfoques para ordenar una colección por comparaciones, que [SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) agrupa por sus garantías y compromisos: **merge sort** (ordenamiento por mezcla) garantiza `O(n log n)` y usa memoria adicional; **quicksort** depende de la elección del **pivote** y puede degradar a `O(n²)`; **heapsort** acota el tiempo a `O(n log n)` y opera con otros compromisos (en el sitio, sin memoria adicional significativa, pero con peor localidad y sin estabilidad). El programa las usa para que quien programa no infiera la implementación a partir del nombre `sort`.
 
 ## Por qué importa
 
@@ -24,7 +24,7 @@ Los entornos de ejecución usan **híbridos**: por ejemplo, el ordenamiento de P
 
 ## Ejemplo
 
-[SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) documenta el síntoma clásico: un ordenamiento propio es lento con datos casi ordenados porque usa un quicksort ingenuo con pivote fijo. La corrección es usar `sorted` o un pivote aleatorio, y probar con entrada ya ordenada.
+[SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) documenta el síntoma clásico: un ordenamiento propio es lento con datos casi ordenados porque usa un quicksort ingenuo con pivote fijo. La corrección es usar `sorted` o un pivote aleatorio, y probar con entrada ya ordenada.
 
 ```python
 def quicksort_ingenuo(a):               # pivote fijo: el primero
@@ -46,7 +46,7 @@ Ante la misma entrada, `sorted(a)` detecta el tramo ordenado y termina en tiempo
 
 ## Límites y cuándo no aplica
 
-Las cotas de `O(n log n)` valen para ordenamiento **por comparación**; para claves enteras acotadas o cadenas existen algoritmos que no comparan (conteo, radix) con otras cotas. Elegir los *k* mejores no requiere ordenar todo y no resuelve decisiones secuenciales con subproblemas o restricciones ([SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md)). Para colecciones pequeñas, la diferencia práctica entre familias es irrelevante frente a la claridad.
+Las cotas de `O(n log n)` valen para ordenamiento **por comparación**; para claves enteras acotadas o cadenas existen algoritmos que no comparan (conteo, radix) con otras cotas. Elegir los *k* mejores no requiere ordenar todo y no resuelve decisiones secuenciales con subproblemas o restricciones ([SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md)). Para colecciones pequeñas, la diferencia práctica entre familias es irrelevante frente a la claridad.
 
 ## Relación con otros conceptos
 
@@ -58,7 +58,7 @@ Las cotas de `O(n log n)` valen para ordenamiento **por comparación**; para cla
 
 **Se define o se desarrolla en:**
 
-- [SE-090 — Búsqueda, ordenamiento y selección](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C006 — Búsqueda, ordenamiento y selección](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

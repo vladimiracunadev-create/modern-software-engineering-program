@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **backtracking** (vuelta atrás) es una estrategia de búsqueda exhaustiva en la que se **elige** una opción, se **avanza** con ella, se **detecta** si el estado parcial ya no puede completarse y, en ese caso, se **revierte** la última elección para probar otra. En [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md) se enseña junto con divide y vencerás como dos formas de organizar un problema grande: una explora un espacio de decisiones en profundidad; la otra lo parte en subproblemas independientes. No es un algoritmo concreto sino un esquema que se instancia para cada problema.
+El **backtracking** (vuelta atrás) es una estrategia de búsqueda exhaustiva en la que se **elige** una opción, se **avanza** con ella, se **detecta** si el estado parcial ya no puede completarse y, en ese caso, se **revierte** la última elección para probar otra. En [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md) se enseña junto con divide y vencerás como dos formas de organizar un problema grande: una explora un espacio de decisiones en profundidad; la otra lo parte en subproblemas independientes. No es un algoritmo concreto sino un esquema que se instancia para cada problema.
 
 ## Por qué importa
 
@@ -20,11 +20,11 @@ Se recorre un **árbol de decisiones** implícito: cada nivel es una variable po
 2. Si está completo y es válido, se registra la solución.
 3. Si no, para cada candidato se aplica, se llama recursivamente y se **deshace**.
 
-El corazón del mecanismo es la **restauración simétrica**: lo que la elección cambió debe quedar exactamente como estaba al volver, incluso si la llamada recursiva falla con una excepción ([SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md)). Hay dos maneras de lograrlo. Copiar el estado en cada paso simplifica el razonamiento (cada rama trabaja sobre su copia) pero cuesta tiempo y memoria. Mutar y deshacer es más barato pero exige un invariante claro y pruebas de que no queda contaminación entre ramas. La eficiencia depende de dos palancas: qué tan temprano se detecta la imposibilidad y el **orden** en que se eligen las variables; probar primero la más restringida suele reducir mucho los nodos visitados.
+El corazón del mecanismo es la **restauración simétrica**: lo que la elección cambió debe quedar exactamente como estaba al volver, incluso si la llamada recursiva falla con una excepción ([SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md)). Hay dos maneras de lograrlo. Copiar el estado en cada paso simplifica el razonamiento (cada rama trabaja sobre su copia) pero cuesta tiempo y memoria. Mutar y deshacer es más barato pero exige un invariante claro y pruebas de que no queda contaminación entre ramas. La eficiencia depende de dos palancas: qué tan temprano se detecta la imposibilidad y el **orden** en que se eligen las variables; probar primero la más restringida suele reducir mucho los nodos visitados.
 
 ## Ejemplo
 
-En la biblioteca de estructuras y algoritmos de [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md), un caso lleva identidad, prioridad, dependencias, instante de llegada y estado. Elegir un orden de resolución que respete las dependencias es un problema de este tipo. Un esqueleto (ilustración) muestra la simetría exigida:
+En la biblioteca de estructuras y algoritmos de [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md), un caso lleva identidad, prioridad, dependencias, instante de llegada y estado. Elegir un orden de resolución que respete las dependencias es un problema de este tipo. Un esqueleto (ilustración) muestra la simetría exigida:
 
 ```python
 def resolver(estado, pendientes, solucion, salida):
@@ -39,7 +39,7 @@ def resolver(estado, pendientes, solucion, salida):
                 solucion.pop(); pendientes.add(c); estado.deshacer(c)
 ```
 
-El `finally` garantiza la restauración aunque haya error. Para validar la poda, [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md) pide contrastar el conteo de soluciones con enumeración completa en un `n` pequeño.
+El `finally` garantiza la restauración aunque haya error. Para validar la poda, [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md) pide contrastar el conteo de soluciones con enumeración completa en un `n` pequeño.
 
 ## Errores y confusiones comunes
 
@@ -50,7 +50,7 @@ El `finally` garantiza la restauración aunque haya error. Para validar la poda,
 
 ## Límites y cuándo no aplica
 
-La exploración exacta puede seguir siendo intratable: en el peor caso el árbol es exponencial y ninguna poda lo evita ([SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md)). Si el problema tiene subproblemas superpuestos, la programación dinámica evita recomputar lo que el backtracking repite. Si basta una solución aproximada, una estrategia voraz o una heurística puede ser mejor. El backtracking conviene cuando se necesita una solución exacta o todas las soluciones y el espacio, tras la poda, es abarcable.
+La exploración exacta puede seguir siendo intratable: en el peor caso el árbol es exponencial y ninguna poda lo evita ([SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md)). Si el problema tiene subproblemas superpuestos, la programación dinámica evita recomputar lo que el backtracking repite. Si basta una solución aproximada, una estrategia voraz o una heurística puede ser mejor. El backtracking conviene cuando se necesita una solución exacta o todas las soluciones y el espacio, tras la poda, es abarcable.
 
 ## Relación con otros conceptos
 
@@ -62,11 +62,11 @@ La exploración exacta puede seguir siendo intratable: en el peor caso el árbol
 
 **Se define o se desarrolla en:**
 
-- [SE-092 — Backtracking, divide y vencerás](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C008 — Backtracking, divide y vencerás](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-078](../../../classes/part-06-paradigmas-de-programacion/se-078-programacion-logica-y-resolucion/README.md), [SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md), [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md).
+[SE-P06-C006](../../../classes/part-06-paradigmas-de-programacion/se-p06-c006-programacion-logica-y-resolucion/README.md), [SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md), [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md).
 
 ## Sinónimos y traducción
 

@@ -8,34 +8,34 @@
 
 Trazar duración, bytes y concurrencia por operación separa espera de cómputo.
 
-Definición de trabajo de [SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md).
+Definición de trabajo de [SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md).
 
 ## Por qué importa
 
-En [SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md), el tema «I/O y red» importa porque trazar duración, bytes y concurrencia por operación separa espera de cómputo.
+En [SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md), el tema «I/O y red» importa porque trazar duración, bytes y concurrencia por operación separa espera de cómputo.
 
 ## Cómo funciona
 
-Según [SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md), en la sección «I/O y red»:
+Según [SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md), en la sección «I/O y red»:
 
 Trazar duración, bytes y concurrencia por operación separa espera de cómputo. Un profiler general puede agrupar todo como llamada del sistema. Correlación y timestamps monotónicos permiten relacionar solicitud, bloqueo y respuesta.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md):
 
 En el entorno reproducible de diagnóstico, una investigación conserva síntoma, entorno, reproducción, hipótesis, observaciones, causa, corrección y regresión. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si produce una salida: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md)) son:
 
 - **Se optimiza una función que no era el problema** — causa: perfil determinista inflado por llamadas. Corrección: confirmar con el tiempo total sin perfilador.
 - **El perfil de memoria hace la prueba 62 veces más lenta** — causa: `tracemalloc` activo en la medición de tiempo. Corrección: perfilar memoria y tiempo en ejecuciones separadas.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Un perfil dinámico observa entradas ejecutadas. La siguiente clase combina compilador, linter, formatter y análisis estático para detectar clases distintas de defectos.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Un perfil dinámico observa entradas ejecutadas. La siguiente clase combina compilador, linter, formatter y análisis estático para detectar clases distintas de defectos.
 
 ## Relación con otros conceptos
 
@@ -47,11 +47,11 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-099 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C003 — Profilers de CPU, memoria, I/O y red](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-098](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md), [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md).
+[SE-P08-C002](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md), [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md).
 
 ## Sinónimos y traducción
 

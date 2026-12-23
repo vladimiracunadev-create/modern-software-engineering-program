@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P04-C002",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "premises, quantifiers and implication are made explicit and checked against all small assignments"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "a plausible conclusion is withdrawn when one assignment makes the premises true and conclusion false"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

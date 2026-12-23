@@ -8,25 +8,25 @@
 
 Respuesta en que quien recibe un mensaje repite con sus palabras lo que entendió.
 
-Definición de trabajo de [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md).
+Definición de trabajo de [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md), existe con este propósito: la clase existe para que conduzcas una conversación técnica de modo que termine en una decisión que se recuerde, y para que trates un desacuerdo como un problema de información, de intereses o de valores según corresponda.
+La clase donde se define, [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md), existe con este propósito: la clase existe para que conduzcas una conversación técnica de modo que termine en una decisión que se recuerde, y para que trates un desacuerdo como un problema de información, de intereses o de valores según corresponda.
 
 ## Cómo funciona
 
-Según [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md):
+Según [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md):
 
 Una decisión comunicada tiene cinco campos: **qué** se decidió, **por qué**, **quién** es responsable, **para cuándo** y **hasta dónde** llega (alcance). Cada relevo del mensaje pierde algunos, y no los pierde por igual: el motivo y el alcance se pierden antes que la decisión, porque son los menos «accionables». Un mensaje sin motivo se vuelve una orden que nadie sabe adaptar cuando cambia el contexto, y uno sin alcance se aplica más o menos de lo que se quería. Las contramedidas son un formato fijo (plantilla), un canal escrito que persista y un **acuse** en que la receptora repite con sus palabras lo que entendió. El acuse no es burocracia: es la prueba de que el campo llegó, y es barato frente al costo de descubrirlo tres semanas después.
 
-Según [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md):
+Según [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md):
 
 Escenario hipotético, construido para la clase y sin datos reales. La facilitadora convoca una sesión de 45 minutos sobre la adaptación del formato. Antes de la reunión pide a cada una de las seis personas que escriba su estimación de esfuerzo y su mayor preocupación en un documento compartido. En la sesión las muestra a la vez: las estimaciones van de dos a ocho días y la mediana es cuatro. Pregunta qué observación cambiaría la opinión de quien estima más alto y descubre que conoce una validación del ministerio que otros ignoran: es un desacuerdo de hechos. Separa un segundo desacuerdo, quién carga con el costo, que clasifica de intereses y negocia: calificaciones entrega los datos y exportación transforma, y a cambio exportación recibe un contrato de formato versionado.
 
 ## Ejemplo
 
-Ejemplo de [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md) (sección «Ejemplo profesional»):
 
 Escenario hipotético, construido para la clase y sin datos reales. La facilitadora convoca una sesión de 45 minutos sobre la adaptación del formato. Antes de la reunión pide a cada una de las seis personas que escriba su estimación de esfuerzo y su mayor preocupación en un documento compartido. En la sesión las muestra a la vez: las estimaciones van de dos a ocho días y la mediana es cuatro. Pregunta qué observación cambiaría la opinión de quien estima más alto y descubre que conoce una validación del ministerio que otros ignoran: es un desacuerdo de hechos.
 
@@ -34,17 +34,17 @@ Escenario hipotético, construido para la clase y sin datos reales. La facilitad
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Dos equipos recuerdan una decisión distinta** — causa: comunicación oral sin acuse. Corrección: mensaje con cinco campos y acuse. ([SE-531](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md))
+- **Dos equipos recuerdan una decisión distinta** — causa: comunicación oral sin acuse. Corrección: mensaje con cinco campos y acuse. ([SE-P44-C003](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- El acuse no es burocracia: es la prueba de que el campo llegó, y es barato frente al costo de descubrirlo tres semanas después. ([SE-531](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md))
+- El acuse no es burocracia: es la prueba de que el campo llegó, y es barato frente al costo de descubrirlo tres semanas después. ([SE-P44-C003](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-530](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-530-diseno-de-equipos-y-ownership/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C002](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Anclaje](./anclaje.md), [Desacuerdo de hechos, de intereses y de valores](../d/desacuerdo-de-hechos-de-intereses-y-de-valores.md), [Facilitación](../f/facilitacion.md), [Mensaje de decisión](../m/mensaje-de-decision.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-531 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C003 — Comunicación, facilitación y conflicto](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 **También se usa en** (17 clases más lo mencionan; las que más):
 
-[SE-376](../../../classes/part-31-integracion-eventos-y-mensajeria/se-376-entrega-orden-duplicacion-y-semanticas/README.md), [SE-465](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-465-vulnerabilidades-divulgacion-y-respuesta/README.md), [SE-390](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-390-consistencia-disponibilidad-y-particiones/README.md), [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-392](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-392-idempotencia-y-procesamiento-distribuido/README.md), [SE-393](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-393-replicacion-sharding-y-balanceo/README.md), [SE-241](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-241-responsabilidades-y-fronteras-del-backend/README.md), [SE-383](../../../classes/part-31-integracion-eventos-y-mensajeria/se-383-taller-provocar-y-contener-mensajes-duplicados/README.md).
+[SE-P31-C004](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md), [SE-P38-C009](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c009-vulnerabilidades-divulgacion-y-respuesta/README.md), [SE-P32-C006](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c006-consistencia-disponibilidad-y-particiones/README.md), [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-P32-C008](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/README.md), [SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md), [SE-P20-C001](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md), [SE-P31-C011](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c011-taller-provocar-y-contener-mensajes-duplicados/README.md).
 
 ## Sinónimos y traducción
 

@@ -8,27 +8,27 @@
 
 Entrevista con las mismas preguntas para todas las personas, criterios de puntuación previos y puntuación por pregunta.
 
-Definición de trabajo de [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md).
+Definición de trabajo de [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md), existe con este propósito: la clase existe para que presentes tu trabajo de modo que otra persona pueda comprobarlo, y para que entiendas cómo se evalúa a una persona ingeniera cuando alguien decide contratarla, ascenderla o confiarle una decisión.
+La clase donde se define, [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md), existe con este propósito: la clase existe para que presentes tu trabajo de modo que otra persona pueda comprobarlo, y para que entiendas cómo se evalúa a una persona ingeniera cuando alguien decide contratarla, ascenderla o confiarle una decisión.
 
 ## Cómo funciona
 
-Según [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md):
+Según [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md):
 
 Los metaanálisis de selección de personal (Schmidt y Hunter, revisado por Sackett et al.) encuentran que la **entrevista estructurada** —las mismas preguntas para todas las personas, criterios de puntuación previos, puntuación por pregunta y no impresión global— predice el desempeño mejor que la conversación libre. La razón mecánica tiene dos partes. La conversación libre mezcla la habilidad con rasgos que influyen en la impresión (soltura, similitud con quien entrevista, primera impresión), lo que se llama **efecto halo**, y el ruido aleatorio de cada conversación. Y las impresiones de varias entrevistadoras se promedian, pero el halo que comparten no se promedia. Una entrevista técnica útil pide trabajo observable (una revisión de código, una decisión de diseño con datos) y usa una rúbrica.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md):
 
 Escenario hipotético, construido para la clase y sin datos reales.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md)) son:
 
 - **Nadie puede reproducir mis resultados** — causa: sin comando, versión ni datos. Corrección: incluir comando, entorno y datos sintéticos.
 - **El comité duda de mi alcance** — causa: se describe participación y no autoría. Corrección: atribuir con precisión qué decidiste y hiciste.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Los metaanálisis de selección de personal (Schmidt y Hunter, revisado por Sackett et al.) encuentran que la **entrevista estructurada** —las mismas preguntas para todas las personas, criterios de puntuación previos, puntuación por pregunta y no impresión global— predice el desempeño mejor que la conversación libre. ([SE-538](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md))
+- Los metaanálisis de selección de personal (Schmidt y Hunter, revisado por Sackett et al.) encuentran que la **entrevista estructurada** —las mismas preguntas para todas las personas, criterios de puntuación previos, puntuación por pregunta y no impresión global— predice el desempeño mejor que la conversación libre. ([SE-P44-C010](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-537](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Defensa por profundidad](../d/defensa-por-profundidad.md), [Efecto halo](./efecto-halo.md), [Entrada de portafolio comprobable](./entrada-de-portafolio-comprobable.md), [Nivel profesional](../n/nivel-profesional.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 ## Sinónimos y traducción
 

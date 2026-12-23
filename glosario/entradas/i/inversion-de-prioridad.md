@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **inversión de prioridad** es la situación en que una tarea de alta prioridad espera por una de menor prioridad que, a su vez, es desplazada por otra de prioridad intermedia. Es el sentido de [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) (sistemas de tiempo real y deadlines) y [SE-451](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md) (RTOS y planificación). No es que la alta espere un poco: es que su espera depende de una tarea que no es la más urgente ni la que la bloquea.
+La **inversión de prioridad** es la situación en que una tarea de alta prioridad espera por una de menor prioridad que, a su vez, es desplazada por otra de prioridad intermedia. Es el sentido de [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) (sistemas de tiempo real y deadlines) y [SE-P37-C007](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md) (RTOS y planificación). No es que la alta espere un poco: es que su espera depende de una tarea que no es la más urgente ni la que la bloquea.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Retrasa a la tarea más urgente sin que haya carga alta: el sistema puede parece
 
 ## Cómo funciona
 
-[SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) describe la secuencia:
+[SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) describe la secuencia:
 
 1. La tarea de baja prioridad L toma un recurso (un mutex).
 2. La de alta prioridad H se libera, necesita el recurso y queda bloqueada.
@@ -25,7 +25,7 @@ Remedio: **herencia de prioridad.** Mientras L bloquea a H, L ejecuta con la pri
 
 ## Ejemplo
 
-[SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) plantea tres tareas: H (alta; 2 ms de trabajo y necesita un mutex al empezar), M (media; 8 ms, no usa el mutex) y L (baja; toma el mutex en t = 0 y lo retiene 6 ms de cómputo, más 2 ms después). H se libera en t = 1 ms; M, en un instante variable entre 2 y 10 ms. Sin herencia, si M llega mientras L tiene el mutex, H espera además los 8 ms de M. Con herencia, L corre con la prioridad de H y M no la interrumpe, de modo que la espera de H queda acotada a lo que le quede a L en su sección crítica.
+[SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) plantea tres tareas: H (alta; 2 ms de trabajo y necesita un mutex al empezar), M (media; 8 ms, no usa el mutex) y L (baja; toma el mutex en t = 0 y lo retiene 6 ms de cómputo, más 2 ms después). H se libera en t = 1 ms; M, en un instante variable entre 2 y 10 ms. Sin herencia, si M llega mientras L tiene el mutex, H espera además los 8 ms de M. Con herencia, L corre con la prioridad de H y M no la interrumpe, de modo que la espera de H queda acotada a lo que le quede a L en su sección crítica.
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ La herencia de prioridad acota la inversión, no la elimina: H sigue esperando l
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Espera](../e/espera.md), [Prioridad](../p/prioridad.md), [Tarea](../t/tarea.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Peor caso de ejecución](../p/peor-caso-de-ejecucion.md), [Plazo](../p/plazo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,8 +48,8 @@ La herencia de prioridad acota la inversión, no la elimina: H sigue esperando l
 
 **Se define o se desarrolla en:**
 
-- [SE-268 — Sistemas de tiempo real y deadlines](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
-- [SE-451 — RTOS y planificación de tiempo real](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
+- [SE-P22-C004 — Sistemas de tiempo real y deadlines](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P37-C007 — RTOS y planificación de tiempo real](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
 
 ## Sinónimos y traducción
 

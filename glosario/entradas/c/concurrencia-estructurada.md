@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **concurrencia estructurada** es la disciplina por la que toda tarea hija vive dentro de un bloque que la espera, propaga sus errores y la cancela al salir ([SE-387](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-387-actores-canales-y-structured-concurrency/README.md)). La vida de las tareas queda anidada en la estructura del código, igual que las variables locales quedan anidadas en las funciones.
+La **concurrencia estructurada** es la disciplina por la que toda tarea hija vive dentro de un bloque que la espera, propaga sus errores y la cancela al salir ([SE-P32-C003](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/README.md)). La vida de las tareas queda anidada en la estructura del código, igual que las variables locales quedan anidadas en las funciones.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Lanzar tareas «sueltas» deja trabajo huérfano: tareas que siguen escribiendo,
 
 ## Cómo funciona
 
-[SE-387](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-387-actores-canales-y-structured-concurrency/README.md) fija tres reglas del bloque:
+[SE-P32-C003](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/README.md) fija tres reglas del bloque:
 
 1. **No termina hasta que todas las hijas terminan**: el bloque espera.
 2. **Un error de una hija cancela a las hermanas**: no quedan tareas corriendo sobre un resultado que ya es inválido.
@@ -26,7 +26,7 @@ La cancelación en estos modelos es cooperativa: la tarea hija debe ceder en pun
 
 ## Ejemplo
 
-Un servicio consulta tres fuentes en paralelo para armar una respuesta. Con un `TaskGroup`, si una consulta falla las otras dos se cancelan y el error sube al llamador; al salir del bloque no queda ninguna consulta en vuelo. Con tareas sueltas, las otras dos siguen ejecutándose y pueden escribir en una caché después de que el llamador devolvió un error. Es el contraste que describe [SE-387](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-387-actores-canales-y-structured-concurrency/README.md).
+Un servicio consulta tres fuentes en paralelo para armar una respuesta. Con un `TaskGroup`, si una consulta falla las otras dos se cancelan y el error sube al llamador; al salir del bloque no queda ninguna consulta en vuelo. Con tareas sueltas, las otras dos siguen ejecutándose y pueden escribir en una caché después de que el llamador devolvió un error. Es el contraste que describe [SE-P32-C003](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/README.md).
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ Encaja cuando las tareas tienen un ciclo de vida acotado por una operación. Par
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-386](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-386-memoria-compartida-locks-y-condiciones-de-carrera/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C002](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Espera](../e/espera.md), [Tarea](../t/tarea.md), [Actor](../a/actor.md), [Cancelación cooperativa](./cancelacion-cooperativa.md), [Contrapresión](./contrapresion.md), [Escudo](../e/escudo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Encaja cuando las tareas tienen un ciclo de vida acotado por una operación. Par
 
 **Se define o se desarrolla en:**
 
-- [SE-387 — Actores, canales y structured concurrency](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-387-actores-canales-y-structured-concurrency/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
+- [SE-P32-C003 — Actores, canales y structured concurrency](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
 ## Sinónimos y traducción
 

@@ -8,7 +8,7 @@
 
 Ausencia o contradicción relevante, no prueba automática de defecto.
 
-Definición de trabajo de [SE-011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md).
+Definición de trabajo de [SE-P00-C011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md).
 
 ## Por qué importa
 
@@ -16,13 +16,13 @@ Su importancia se desarrolla en las clases enlazadas en «Dónde se enseña».
 
 ## Cómo funciona
 
-Según [SE-011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md):
+Según [SE-P00-C011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md):
 
 Esa ausencia es un hallazgo (evidencia negativa), no un defecto automático. Registra que no se encontró contrato ni pruebas, infiere el comportamiento desde el código con la etiqueta «inferido», y propón la prueba o el contrato mínimo que convertiría esa inferencia en observación. No ejecutes código desconocido para compensar.
 
 ## Ejemplo
 
-Ejemplo de [SE-011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P00-C011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md) (sección «Preguntas frecuentes»):
 
 Esa ausencia es un hallazgo (evidencia negativa), no un defecto automático. Registra que no se encontró contrato ni pruebas, infiere el comportamiento desde el código con la etiqueta «inferido», y propón la prueba o el contrato mínimo que convertiría esa inferencia en observación. No ejecutes código desconocido para compensar.
 
@@ -30,17 +30,17 @@ Esa ausencia es un hallazgo (evidencia negativa), no un defecto automático. Reg
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **ausencia de archivo se declara defecto** — causa: evidencia negativa exagerada. Corrección: registra gap y evidencia necesaria antes de concluir. ([SE-011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md))
+- **ausencia de archivo se declara defecto** — causa: evidencia negativa exagerada. Corrección: registra gap y evidencia necesaria antes de concluir. ([SE-P00-C011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Esa ausencia es un hallazgo (evidencia negativa), no un defecto automático. ([SE-011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md))
+- Esa ausencia es un hallazgo (evidencia negativa), no un defecto automático. ([SE-P00-C011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-P00-C010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Contradicción](../c/contradiccion.md), [Contrato](../c/contrato.md), [Flujo vertical](../f/flujo-vertical.md), [Fuente de verdad](../f/fuente-de-verdad.md), [Gap](../g/gap.md), [Punto de entrada](../p/punto-de-entrada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
+- [SE-P00-C011 — Taller: anatomía verificable de un producto real](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
 
 ## Sinónimos y traducción
 

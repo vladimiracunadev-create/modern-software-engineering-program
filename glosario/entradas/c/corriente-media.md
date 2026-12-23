@@ -8,25 +8,25 @@
 
 Carga consumida en un ciclo dividida por su duración; determina la vida de una pila.
 
-Definición de trabajo de [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md).
+Definición de trabajo de [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md).
 
 ## Por qué importa
 
-En [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md), el tema «Presupuesto de energía» importa porque la corriente media, no la activa, fija la vida; el reposo domina si se despierta poco.
+En [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md), el tema «Presupuesto de energía» importa porque la corriente media, no la activa, fija la vida; el reposo domina si se despierta poco.
 
 ## Cómo funciona
 
-Según [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md):
+Según [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md):
 
 La vida de una pila es su capacidad dividida por la corriente media. La corriente media es la carga de cada ciclo (activo, radio, reposo) dividida por el periodo. Con 15 mA durante 120 ms y 80 mA durante 40 ms de radio, un ciclo cuesta 5,0 mA·s de actividad; el reposo añade microamperios durante casi todo el periodo. Cuando el periodo es corto, manda lo activo; cuando es largo, manda el reposo, y entonces 2 µA frente a 100 µA es una diferencia de casi nueve veces en vida. Hay que añadir la autodescarga de la pila y, en la práctica, la temperatura y el envejecimiento, que aquí no se modelan.
 
-Según [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md):
+Según [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md):
 
 Traslada el análisis a otro dispositivo (por ejemplo, un rastreador de activos con GPS): cambia las corrientes y el periodo, y conserva el procedimiento de calcular la corriente media, repartir las escrituras y declarar los supuestos. La transferencia está lograda cuando puedes explicar qué parte del presupuesto dependía del dispositivo y cuál no, no cuando las tablas se parecen.
 
 ## Ejemplo
 
-Ejemplo de [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) (sección «Ejemplo mínimo»):
+Ejemplo de [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) (sección «Ejemplo mínimo»):
 
 Con 88,3 µA de media la pila dura unos 1133 días sin contar la autodescarga (1098 con ella). Registra versión, comando y salida; duplica la corriente media y predice cuánto baja la vida.
 
@@ -34,15 +34,15 @@ Con 88,3 µA de media la pila dura unos 1133 días sin contar la autodescarga (1
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **La pila dura una fracción de lo calculado** — causa: se usó la corriente activa o se ignoró la radio. Corrección: calcular la corriente media con todas las fases y medir con un medidor. ([SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md))
+- **La pila dura una fracción de lo calculado** — causa: se usó la corriente activa o se ignoró la radio. Corrección: calcular la corriente media con todas las fases y medir con un medidor. ([SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md))
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md)) son: Las definiciones son operativas para el nodo de la sala. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Se ejecutaron tres cálculos y simulaciones con datos sintéticos en Windows y Ubuntu (WSL2) con resultados idénticos. No se midió consumo, no se usó una pila ni una flash reales: las corrientes, la autodescarga, la resistencia de los sectores y el tamaño de los registros son supuestos del autor. La siguiente clase añade los plazos que el firmware debe cumplir.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md)) son: Las definiciones son operativas para el nodo de la sala. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Se ejecutaron tres cálculos y simulaciones con datos sintéticos en Windows y Ubuntu (WSL2) con resultados idénticos. No se midió consumo, no se usó una pila ni una flash reales: las corrientes, la autodescarga, la resistencia de los sectores y el tamaño de los registros son supuestos del autor. La siguiente clase añade los plazos que el firmware debe cumplir.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-266](../../../classes/part-22-embedded-iot-y-tiempo-real/se-266-microcontroladores-perifericos-y-buses/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C002](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c002-microcontroladores-perifericos-y-buses/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Ciclo](./ciclo.md), [Ciclo de trabajo](./ciclo-de-trabajo.md), [Presupuesto de recursos](../p/presupuesto-de-recursos.md), [Reparto del desgaste](../r/reparto-del-desgaste.md), [Zona muerta](../z/zona-muerta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,11 +50,11 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md).
+[SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md).
 
 ## Sinónimos y traducción
 

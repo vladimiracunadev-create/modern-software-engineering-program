@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **prueba de trabajo** (*proof of work*) es el mecanismo por el cual un bloque solo es válido si su hash cumple una condición que exige muchos intentos. Es el sentido de [SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md) (blockchain, consenso y contratos inteligentes). El «trabajo» es cómputo gastado en probar valores; la «prueba» es que cualquiera puede comprobar en un solo cálculo que ese gasto ocurrió.
+La **prueba de trabajo** (*proof of work*) es el mecanismo por el cual un bloque solo es válido si su hash cumple una condición que exige muchos intentos. Es el sentido de [SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md) (blockchain, consenso y contratos inteligentes). El «trabajo» es cómputo gastado en probar valores; la «prueba» es que cualquiera puede comprobar en un solo cálculo que ese gasto ocurrió.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Convierte el costo de cómputo en una medida de esfuerzo, y de ese costo se deri
 
 ## Cómo funciona
 
-[SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md): un bloque es válido solo si su hash, interpretado como un número, es menor que un objetivo. Como el hash no se puede dirigir, la única forma de hallar uno es probar valores, el *nonce*, hasta acertar. Con `b` ceros iniciales exigidos, la probabilidad de acertar en un intento es 2⁻ᵇ. Consecuencias:
+[SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md): un bloque es válido solo si su hash, interpretado como un número, es menor que un objetivo. Como el hash no se puede dirigir, la única forma de hallar uno es probar valores, el *nonce*, hasta acertar. Con `b` ceros iniciales exigidos, la probabilidad de acertar en un intento es 2⁻ᵇ. Consecuencias:
 
 - El número de intentos sigue una **distribución geométrica** de media 2ᵇ.
 - La mediana es menor que la media (alrededor de 0,69 veces) y la dispersión es grande: unas veces se acierta pronto y otras tarda mucho más.
@@ -30,17 +30,17 @@ Cálculo propio con la fórmula de la clase: con `b = 20` ceros iniciales, la me
 ## Errores y confusiones comunes
 
 - **Creer que el trabajo «resuelve un problema útil»:** su valor es el costo verificable, no el resultado.
-- **Pensar que un bloque confirmado es irreversible:** es cuestión de probabilidad y de la potencia del atacante; se calculan las confirmaciones según ella ([SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md)).
+- **Pensar que un bloque confirmado es irreversible:** es cuestión de probabilidad y de la potencia del atacante; se calculan las confirmaciones según ella ([SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md)).
 - **Confundirla con consenso:** es un mecanismo para dar peso a bloques, no el consenso entero.
 - **Esperar tiempos regulares:** la dispersión es grande.
 
 ## Límites y cuándo no aplica
 
-El gasto energético es la contrapartida de la garantía, y existen otros mecanismos de consenso que no lo exigen. El modelo de [SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md) es de simulación; no mide una red real. No aporta nada a sistemas con participantes conocidos y confiables, donde un registro firmado basta.
+El gasto energético es la contrapartida de la garantía, y existen otros mecanismos de consenso que no lo exigen. El modelo de [SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md) es de simulación; no mide una red real. No aporta nada a sistemas con participantes conocidos y confiables, donde un registro firmado basta.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-295](../../../classes/part-24-software-especializado-y-dominios/se-295-salud-datos-sensibles-y-sistemas-regulados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P24-C007](../../../classes/part-24-software-especializado-y-dominios/se-p24-c007-salud-datos-sensibles-y-sistemas-regulados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Condición](../c/condicion.md), [Huella](../h/huella.md), [Mecanismo](../m/mecanismo.md), [Bloque huérfano](../b/bloque-huerfano.md), [Confirmación](../c/confirmacion.md), [Contrato inteligente](../c/contrato-inteligente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ El gasto energético es la contrapartida de la garantía, y existen otros mecani
 
 **Se define o se desarrolla en:**
 
-- [SE-296 — Blockchain, consenso y contratos inteligentes](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
+- [SE-P24-C008 — Blockchain, consenso y contratos inteligentes](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
 
 ## Sinónimos y traducción
 

@@ -45,7 +45,7 @@ debe usar o proteger.
 
 ### Bloque 1 — Expresar valores, decisiones y repetición
 
-#### SE-061 — Valores, expresiones, tipos y variables
+#### SE-P05-C001 — Valores, expresiones, tipos y variables
 
 El programa empieza por decidir qué representa cada valor. La clase separa valor,
 representación, expresión, nombre y tipo; muestra que una variable no es una caja
@@ -53,9 +53,9 @@ universal y que conversiones implícitas pueden ocultar pérdida o estados invá
 
 La CLI diagnóstica define tipos y validaciones para observaciones, prioridad y autorización. El
 estudiante predice expresiones, prueba fronteras y evita usar cadenas como sustituto de
-todo el dominio. Esos valores alimentan decisiones que `SE-062` hará explícitas.
+todo el dominio. Esos valores alimentan decisiones que `SE-P05-C002` hará explícitas.
 
-#### SE-062 — Control de flujo y decisiones
+#### SE-P05-C002 — Control de flujo y decisiones
 
 Una condición selecciona caminos bajo una regla; su orden puede cambiar el resultado
 cuando los casos se solapan. La clase trabaja booleanos, cortocircuito, guard clauses,
@@ -63,10 +63,10 @@ ramas exhaustivas y tablas de decisión, distinguiendo «no coincide» de entrad
 
 El estudiante implementa la política de la CLI diagnóstica y demuestra qué regla ganó en límites y
 empates. La evidencia incluye una tabla que precede al código. Cuando la misma decisión
-debe aplicarse a muchas observaciones o a una estructura anidada, `SE-063` introduce
+debe aplicarse a muchas observaciones o a una estructura anidada, `SE-P05-C003` introduce
 iteración, recursión y progreso.
 
-#### SE-063 — Iteración, recursión y recorridos
+#### SE-P05-C003 — Iteración, recursión y recorridos
 
 Repetir exige invariante, progreso y condición de salida. La clase compara bucles,
 iteradores y recursión, explica por qué modificar una colección durante el recorrido
@@ -75,10 +75,10 @@ correcta sobre un árbol.
 
 La CLI diagnóstica recorre observaciones y dependencias hasta encontrar la primera divergencia. El
 estudiante traza estado, reproduce no terminación y establece límites. La regla repetida
-necesita una unidad con entradas, salida y efectos claros; `SE-064` la encapsula en
+necesita una unidad con entradas, salida y efectos claros; `SE-P05-C004` la encapsula en
 funciones.
 
-#### SE-064 — Funciones, parámetros, retorno y alcance
+#### SE-P05-C004 — Funciones, parámetros, retorno y alcance
 
 Una función no es reutilizable por tener nombre: debe declarar contrato, dependencias y
 efectos. La clase distingue parámetros de argumentos, retorno de impresión, alcance de
@@ -87,12 +87,12 @@ una decisión pequeña conserva estado entre llamadas.
 
 El estudiante separa cálculo puro de observación e I/O y prueba la función de selección
 sin terminal. La CLI diagnóstica obtiene una interfaz que permite sustituir datos y registrar
-errores. `SE-065` diseña esos fallos como resultados comprensibles en lugar de capturar
+errores. `SE-P05-C005` diseña esos fallos como resultados comprensibles en lugar de capturar
 cualquier excepción.
 
 ### Bloque 2 — Diseñar fronteras de datos y efectos
 
-#### SE-065 — Errores, excepciones y resultados explícitos
+#### SE-P05-C005 — Errores, excepciones y resultados explícitos
 
 Un error de entrada esperable, una dependencia no disponible y un defecto interno no
 requieren la misma respuesta. La clase explica propagación, captura específica, causa,
@@ -101,10 +101,10 @@ aparente éxito.
 
 La CLI diagnóstica clasifica sus fallos, conserva contexto seguro y decide qué puede recuperar. El
 estudiante prueba ruta feliz, entrada inválida y fallo de I/O, verificando mensaje y
-código de salida. Esos resultados operan sobre conjuntos de datos que `SE-066` organiza
+código de salida. Esos resultados operan sobre conjuntos de datos que `SE-P05-C006` organiza
 según sus operaciones dominantes.
 
-#### SE-066 — Colecciones y transformación de datos
+#### SE-P05-C006 — Colecciones y transformación de datos
 
 Lista, tupla, conjunto y diccionario ofrecen contratos diferentes de orden, unicidad,
 identidad y búsqueda. La clase evita elegir por costumbre: parte de operaciones,
@@ -113,10 +113,10 @@ aliasing y orden.
 
 El estudiante modela observaciones de la CLI diagnóstica, elimina duplicados sin perder procedencia
 y construye un pipeline que conserva errores. Pruebas de orden, empate y ausencia hacen
-visible la elección. `SE-067` lleva esas colecciones a través de archivos y JSON, donde
+visible la elección. `SE-P05-C007` lleva esas colecciones a través de archivos y JSON, donde
 la representación deja de ser un objeto en memoria.
 
-#### SE-067 — Entrada, salida y serialización
+#### SE-P05-C007 — Entrada, salida y serialización
 
 Leer y escribir cruza una frontera falible: encoding, formato, esquema, tamaño,
 permisos y escritura parcial importan. La clase distingue serialización de significado,
@@ -125,10 +125,10 @@ cuando el sistema lo permite.
 
 La CLI diagnóstica acepta `stdin` o archivo y emite JSON estable separado de diagnósticos. El
 estudiante reproduce texto inválido, campo ausente y salida interrumpida, y limpia
-temporales. `SE-068` evita que estas decisiones contaminen la lógica al separar módulos,
+temporales. `SE-P05-C008` evita que estas decisiones contaminen la lógica al separar módulos,
 interfaces y adaptadores.
 
-#### SE-068 — Módulos, interfaces y separación de responsabilidades
+#### SE-P05-C008 — Módulos, interfaces y separación de responsabilidades
 
 Dividir por cantidad de líneas no crea arquitectura. La clase separa dominio, puertos y
 adaptadores; analiza importaciones, dependencias y superficie pública, y muestra cómo un
@@ -136,12 +136,12 @@ módulo «utilidades» puede convertirse en acoplamiento sin propietario.
 
 El estudiante organiza la CLI diagnóstica para que la política no conozca terminal ni sistema de
 archivos. Una prueba sustituye el adaptador y confirma dirección de dependencia. Con
-fronteras estables, `SE-069` puede diseñar ejemplos antes del cambio y convertirlos en
+fronteras estables, `SE-P05-C009` puede diseñar ejemplos antes del cambio y convertirlos en
 protección contra regresiones.
 
 ### Bloque 3 — Proteger cambio y transferir comprensión
 
-#### SE-069 — Pruebas tempranas y diseño por ejemplos
+#### SE-P05-C009 — Pruebas tempranas y diseño por ejemplos
 
 Una prueba no demuestra ausencia de defectos; concreta un comportamiento bajo datos y
 entorno. La clase construye ejemplos normales, límite, inválidos y de regresión,
@@ -149,10 +149,10 @@ distingue unidad de integración y evita verificar detalles internos que impidan
 refactorizar.
 
 La CLI diagnóstica obtiene una suite que cubre reglas, errores y CLI. El estudiante observa fallar
-la prueba por la razón esperada antes de corregir. `SE-070` usa esa red para mejorar
+la prueba por la razón esperada antes de corregir. `SE-P05-C010` usa esa red para mejorar
 nombres y estructura sin cambiar la conducta visible.
 
-#### SE-070 — Legibilidad, nombres y mantenimiento básico
+#### SE-P05-C010 — Legibilidad, nombres y mantenimiento básico
 
 Legibilidad es reducción de ambigüedad para quien debe cambiar el sistema, no una
 preferencia estética universal. La clase relaciona nombres, tamaño, cohesión,
@@ -161,10 +161,10 @@ regla oculta.
 
 El estudiante refactoriza la CLI diagnóstica en pasos pequeños, ejecuta pruebas y registra por qué
 cada cambio mejora una tarea futura. También conserva una versión donde el refactor
-rompe semántica para explicar el límite. `SE-071` comprueba si la comprensión sobrevive
+rompe semántica para explicar el límite. `SE-P05-C011` comprueba si la comprensión sobrevive
 al cambiar de lenguaje.
 
-#### SE-071 — Taller: transferir una solución entre lenguajes
+#### SE-P05-C011 — Taller: transferir una solución entre lenguajes
 
 Traducir palabra por palabra conserva sintaxis aparente y puede cambiar ownership,
 errores, enteros o colecciones. El taller fija primero el contrato observable de
@@ -174,9 +174,9 @@ costos de adaptación.
 Las mismas fixtures deben producir resultados equivalentes, pero no se exige arquitectura
 idéntica. El estudiante explica cada diferencia y evita benchmarks sin control. La
 experiencia revela qué decisiones pertenecen al problema y cuáles al lenguaje;
-`SE-072` reúne esas decisiones en una CLI entregable.
+`SE-P05-C012` reúne esas decisiones en una CLI entregable.
 
-#### SE-072 — Proyecto: herramienta de línea de comandos probada
+#### SE-P05-C012 — Proyecto: herramienta de línea de comandos probada
 
 El proyecto integra dominio, adaptadores, configuración, serialización, errores y
 pruebas en una CLI que otra persona puede instalar y comprender. Salida de datos y
@@ -192,18 +192,18 @@ semántica, no familiaridad.
 
 | Clase | Núcleo profesional | Aporte acumulativo a la CLI diagnóstica |
 |---|---|---|
-| [SE-061](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-061-valores-expresiones-tipos-y-variables/) | Valores, expresiones, tipos y variables | Fija significado de valores y tipos |
-| [SE-062](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-062-control-de-flujo-y-decisiones/) | Control de flujo y decisiones | Cubre decisiones y fronteras |
-| [SE-063](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-063-iteracion-recursion-y-recorridos/) | Iteración, recursión y recorridos | Recorre sin perder progreso |
-| [SE-064](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-064-funciones-parametros-retorno-y-alcance/) | Funciones, parámetros, retorno y alcance | Encapsula reglas y efectos |
-| [SE-065](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-065-errores-excepciones-y-resultados-explicitos/) | Errores, excepciones y resultados explícitos | Modela fallos recuperables |
-| [SE-066](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-066-colecciones-y-transformacion-de-datos/) | Colecciones y transformación de datos | Elige colecciones por operaciones |
-| [SE-067](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-067-entrada-salida-y-serializacion/) | Entrada, salida y serialización | Cruza archivos y JSON con límites |
-| [SE-068](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-068-modulos-interfaces-y-separacion-de-responsabilidades/) | Módulos, interfaces y separación de responsabilidades | Separa dominio, adaptadores y CLI |
-| [SE-069](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-069-pruebas-tempranas-y-diseno-por-ejemplos/) | Pruebas tempranas y diseño por ejemplos | Diseña por ejemplos y regresiones |
-| [SE-070](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-070-legibilidad-nombres-y-mantenimiento-basico/) | Legibilidad, nombres y mantenimiento básico | Refactoriza conservando intención |
-| [SE-071](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-071-taller-transferir-una-solucion-entre-lenguajes/) | Taller: transferir una solución entre lenguajes | Contrasta semántica Python/Rust |
-| [SE-072](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-072-proyecto-herramienta-de-linea-de-comandos-probada/) | Proyecto: herramienta de línea de comandos probada | Entrega una CLI probada y explicable |
+| [SE-P05-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c001-valores-expresiones-tipos-y-variables/) | Valores, expresiones, tipos y variables | Fija significado de valores y tipos |
+| [SE-P05-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c002-control-de-flujo-y-decisiones/) | Control de flujo y decisiones | Cubre decisiones y fronteras |
+| [SE-P05-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c003-iteracion-recursion-y-recorridos/) | Iteración, recursión y recorridos | Recorre sin perder progreso |
+| [SE-P05-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/) | Funciones, parámetros, retorno y alcance | Encapsula reglas y efectos |
+| [SE-P05-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c005-errores-excepciones-y-resultados-explicitos/) | Errores, excepciones y resultados explícitos | Modela fallos recuperables |
+| [SE-P05-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/) | Colecciones y transformación de datos | Elige colecciones por operaciones |
+| [SE-P05-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c007-entrada-salida-y-serializacion/) | Entrada, salida y serialización | Cruza archivos y JSON con límites |
+| [SE-P05-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c008-modulos-interfaces-y-separacion-de-responsabilidades/) | Módulos, interfaces y separación de responsabilidades | Separa dominio, adaptadores y CLI |
+| [SE-P05-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c009-pruebas-tempranas-y-diseno-por-ejemplos/) | Pruebas tempranas y diseño por ejemplos | Diseña por ejemplos y regresiones |
+| [SE-P05-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c010-legibilidad-nombres-y-mantenimiento-basico/) | Legibilidad, nombres y mantenimiento básico | Refactoriza conservando intención |
+| [SE-P05-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes/) | Taller: transferir una solución entre lenguajes | Contrasta semántica Python/Rust |
+| [SE-P05-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada/) | Proyecto: herramienta de línea de comandos probada | Entrega una CLI probada y explicable |
 
 ## Hilo pedagógico
 

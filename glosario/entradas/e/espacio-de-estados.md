@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **espacio de estados** es el conjunto de todas las situaciones parciales por las que puede pasar la resolución de un problema, organizado como un grafo: en [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md), **cada nodo representa una decisión parcial y cada arista una elección**. Antes de programar una búsqueda se define el **estado**, las **acciones** posibles, el **objetivo** y qué hace a un estado **inválido**. El backtracking y otras exploraciones recorren este espacio sin construirlo entero en memoria; existe como una forma de pensar el problema.
+El **espacio de estados** es el conjunto de todas las situaciones parciales por las que puede pasar la resolución de un problema, organizado como un grafo: en [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md), **cada nodo representa una decisión parcial y cada arista una elección**. Antes de programar una búsqueda se define el **estado**, las **acciones** posibles, el **objetivo** y qué hace a un estado **inválido**. El backtracking y otras exploraciones recorren este espacio sin construirlo entero en memoria; existe como una forma de pensar el problema.
 
 ## Por qué importa
 
@@ -25,7 +25,7 @@ El tamaño del espacio suele ser exponencial en el número de decisiones. Lo que
 
 ## Ejemplo
 
-En [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md), el orden de resolución de casos con dependencias se modela así (ilustración):
+En [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md), el orden de resolución de casos con dependencias se modela así (ilustración):
 
 ```text
 estado:      (casos ya resueltos, caso pendiente actual)
@@ -45,7 +45,7 @@ Si el resultado depende solo de **qué** casos están resueltos y no del orden e
 
 ## Límites y cuándo no aplica
 
-La exploración exacta puede seguir siendo intratable ([SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md)): modelar bien el espacio no reduce su tamaño si no hay estados repetidos ni poda eficaz. Cuando el espacio es continuo o no se puede enumerar, otros métodos (optimización, aproximación) son más apropiados. Modelar un problema trivial como un grafo de estados puede ser más formal de lo necesario; la técnica se justifica cuando hay decisiones encadenadas.
+La exploración exacta puede seguir siendo intratable ([SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md)): modelar bien el espacio no reduce su tamaño si no hay estados repetidos ni poda eficaz. Cuando el espacio es continuo o no se puede enumerar, otros métodos (optimización, aproximación) son más apropiados. Modelar un problema trivial como un grafo de estados puede ser más formal de lo necesario; la técnica se justifica cuando hay decisiones encadenadas.
 
 ## Relación con otros conceptos
 
@@ -57,11 +57,11 @@ La exploración exacta puede seguir siendo intratable ([SE-092](../../../classes
 
 **Se define o se desarrolla en:**
 
-- [SE-092 — Backtracking, divide y vencerás](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C008 — Backtracking, divide y vencerás](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-453](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-453-verificacion-formal-y-model-checking-tla-spark-y-alloy/README.md), [SE-386](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-386-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-057](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-057-modelado-de-estado-transiciones-y-eventos/README.md).
+[SE-P37-C009](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c009-verificacion-formal-y-model-checking-tla-spark-y-alloy/README.md), [SE-P32-C002](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-P04-C009](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c009-modelado-de-estado-transiciones-y-eventos/README.md).
 
 ## Sinónimos y traducción
 

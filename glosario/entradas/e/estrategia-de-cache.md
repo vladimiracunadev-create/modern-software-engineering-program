@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **estrategia de caché** es la regla que decide, para cada petición, si se responde desde la caché, desde la red o desde ambas. Es el sentido de [SE-237](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md) (PWA, caché, offline y sincronización), donde se aplica a un *service worker*. No hay una estrategia correcta: cada una intercambia obsolescencia por velocidad y disponibilidad.
+Una **estrategia de caché** es la regla que decide, para cada petición, si se responde desde la caché, desde la red o desde ambas. Es el sentido de [SE-P19-C009](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md) (PWA, caché, offline y sincronización), donde se aplica a un *service worker*. No hay una estrategia correcta: cada una intercambia obsolescencia por velocidad y disponibilidad.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ La estrategia decide qué ve la persona cuando la red es lenta o está caída, y
 
 ## Cómo funciona
 
-[SE-237](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md) describe cuatro estrategias:
+[SE-P19-C009](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md) describe cuatro estrategias:
 
 - **Solo red:** lo más fresco; no funciona sin conexión.
 - **Caché primero:** responde al instante y puede servir contenido viejo indefinidamente.
@@ -25,7 +25,7 @@ La elección es **por tipo de recurso**: el esqueleto de la aplicación (HTML, C
 
 ## Ejemplo
 
-La aplicación de entregas de [SE-237](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md) precarga el esqueleto con una revisión por huella y lo sirve con caché primero; la lista de entregas usa revalidar en segundo plano; las calificaciones, red primero con tiempo de espera corto. El script del service worker se sirve con `no-cache`, la versión nueva avisa a la persona («hay una versión nueva») y se conserva una generación anterior.
+La aplicación de entregas de [SE-P19-C009](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md) precarga el esqueleto con una revisión por huella y lo sirve con caché primero; la lista de entregas usa revalidar en segundo plano; las calificaciones, red primero con tiempo de espera corto. El script del service worker se sirve con `no-cache`, la versión nueva avisa a la persona («hay una versión nueva») y se conserva una generación anterior.
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ No resuelve la invalidación: saber cuándo un dato cacheado dejó de ser válid
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-236](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-236-seguridad-del-navegador-y-politicas-de-contenido/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P19-C008](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c008-seguridad-del-navegador-y-politicas-de-contenido/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Regla](../r/regla.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Huella de contenido](../h/huella-de-contenido.md), [Service worker](../s/service-worker.md), [Última escritura gana](../u/ultima-escritura-gana.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ No resuelve la invalidación: saber cuándo un dato cacheado dejó de ser válid
 
 **Se define o se desarrolla en:**
 
-- [SE-237 — PWA, caché, offline y sincronización](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
+- [SE-P19-C009 — PWA, caché, offline y sincronización](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-240](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-240-proyecto-aplicacion-web-accesible-y-offline/README.md), [SE-064](../../../classes/part-05-fundamentos-de-programacion/se-064-funciones-parametros-retorno-y-alcance/README.md).
+[SE-P19-C012](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline/README.md), [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md).
 
 ## Sinónimos y traducción
 

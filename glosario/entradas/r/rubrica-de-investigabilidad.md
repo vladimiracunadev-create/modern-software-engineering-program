@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **rúbrica de investigabilidad** es un conjunto de criterios con los que dos personas deciden si un enunciado de problema puede investigarse ([SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). Sus cuatro criterios son: actor reconocible, obstáculo observable, consecuencia y ausencia de solución embebida. Es una herramienta de revisión, no un método de investigación.
+La **rúbrica de investigabilidad** es un conjunto de criterios con los que dos personas deciden si un enunciado de problema puede investigarse ([SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). Sus cuatro criterios son: actor reconocible, obstáculo observable, consecuencia y ausencia de solución embebida. Es una herramienta de revisión, no un método de investigación.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un enunciado que no se puede investigar no se puede confirmar ni refutar, y sobr
 
 ## Cómo funciona
 
-Los cuatro criterios ([SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md)):
+Los cuatro criterios ([SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md)):
 
 - **Actor reconocible**: se puede identificar a quién le ocurre («estudiantes que escriben entregas largas», no «los usuarios»).
 - **Obstáculo observable**: hay algo que se pueda ver o registrar («pierden el texto al expirar la sesión»).
@@ -27,7 +27,7 @@ Y un límite que la clase destaca: una regla de forma pasa un enunciado que nadi
 
 ## Ejemplo
 
-Enunciado A: «Los usuarios están insatisfechos con las entregas». Falla actor (genérico), observable (ninguno) y consecuencia. Enunciado B: «Los estudiantes que entregan desde el móvil pierden el texto cuando la sesión expira y deben reescribirlo». Cumple actor, observable y consecuencia, y no contiene solución. Un enunciado C: «Falta guardado automático» falla el cuarto criterio: ya es una solución. (Ejemplos construidos con los criterios de [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md).)
+Enunciado A: «Los usuarios están insatisfechos con las entregas». Falla actor (genérico), observable (ninguno) y consecuencia. Enunciado B: «Los estudiantes que entregan desde el móvil pierden el texto cuando la sesión expira y deben reescribirlo». Cumple actor, observable y consecuencia, y no contiene solución. Un enunciado C: «Falta guardado automático» falla el cuarto criterio: ya es una solución. (Ejemplos construidos con los criterios de [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -38,11 +38,11 @@ Enunciado A: «Los usuarios están insatisfechos con las entregas». Falla actor
 
 ## Límites y cuándo no aplica
 
-La rúbrica y el script de [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) se afinaron con pocos ejemplos; sus pruebas con casos nuevos son de seis y tres elementos, de modo que su exactitud real es desconocida. No sustituye la investigación con personas. Para enunciados de dominios con vocabulario especializado, el script necesita ajuste.
+La rúbrica y el script de [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) se afinaron con pocos ejemplos; sus pruebas con casos nuevos son de seis y tres elementos, de modo que su exactitud real es desconocida. No sustituye la investigación con personas. Para enunciados de dominios con vocabulario especializado, el script necesita ajuste.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Actor](../a/actor.md), [Conjunto](../c/conjunto.md), [Consecuencia](../c/consecuencia.md), [Evidencia](../e/evidencia.md), [Agrupar por necesidad](../a/agrupar-por-necesidad.md), [Descomponer la petición](../d/descomponer-la-peticion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,7 +50,7 @@ La rúbrica y el script de [SE-131](../../../classes/part-10-descubrimiento-y-es
 
 **Se define o se desarrolla en:**
 
-- [SE-131 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C011 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

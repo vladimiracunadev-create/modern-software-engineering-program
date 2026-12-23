@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P31-C012",
+  "title": "Proyecto: flujo integrado tolerante a reintentos",
+  "stage": "E",
+  "part": "31",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "OPENAPI-LATEST"
+  ],
+  "path": "classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos"
+}

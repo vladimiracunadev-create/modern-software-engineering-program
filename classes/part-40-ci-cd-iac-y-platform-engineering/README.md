@@ -26,16 +26,16 @@ Podrás fijar una política de troncal con números, calcular el camino crítico
 
 ## Bloques y progresión
 
-1. **Integrar y verificar:** `SE-481` a `SE-483`.
-2. **Identidad y entrega:** `SE-484` y `SE-485`.
-3. **Infraestructura y plataforma:** `SE-486` a `SE-489`.
-4. **Medir, endurecer e integrar:** `SE-490` a `SE-492`.
+1. **Integrar y verificar:** `SE-P40-C001` a `SE-P40-C003`.
+2. **Identidad y entrega:** `SE-P40-C004` y `SE-P40-C005`.
+3. **Infraestructura y plataforma:** `SE-P40-C006` a `SE-P40-C009`.
+4. **Medir, endurecer e integrar:** `SE-P40-C010` a `SE-P40-C012`.
 
 ## Evidencia medida y límites
 
-Las figuras y ejemplos usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, con semilla fija y tiempo virtual; las cifras publicadas fueron idénticas en ambos sistemas (solo difieren la versión de SQLite, 3.45.3 y 3.45.1, y la última cifra decimal de una correlación). Hay dos ejecuciones reales: la inyección de `SE-491`, con Python y una carga que solo imprime, y el retroceso de `SE-492`, con `sqlite3` en memoria.
+Las figuras y ejemplos usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, con semilla fija y tiempo virtual; las cifras publicadas fueron idénticas en ambos sistemas (solo difieren la versión de SQLite, 3.45.3 y 3.45.1, y la última cifra decimal de una correlación). Hay dos ejecuciones reales: la inyección de `SE-P40-C011`, con Python y una carga que solo imprime, y el retroceso de `SE-P40-C012`, con `sqlite3` en memoria.
 
-Experimentos: ramas, lotes y cola de integración (`SE-481`); ruta crítica, matrices y cachés (`SE-482`); orden de etapas, reglas sobre 160 workflows y reintentos (`SE-483`); verificación de 12 tokens manipulados, ventana de exposición y detectores de secretos (`SE-484`); estrategias de despliegue, potencia del canario y banderas (`SE-485`); planificador de 12 recursos, intercalaciones de estado y deriva (`SE-486`); intervalo de reconciliación, disputa de controladores y poda (`SE-487`); reidentificación, enmascarado y costo de entornos (`SE-488`); adopción, catálogo y cola de aprovisionamiento (`SE-489`); definiciones, atajos y ruido de las métricas (`SE-490`); endurecimiento de un flujo, inyección y permisos (`SE-491`); retroceso, ablación de compuertas y validador de 120 paquetes (`SE-492`).
+Experimentos: ramas, lotes y cola de integración (`SE-P40-C001`); ruta crítica, matrices y cachés (`SE-P40-C002`); orden de etapas, reglas sobre 160 workflows y reintentos (`SE-P40-C003`); verificación de 12 tokens manipulados, ventana de exposición y detectores de secretos (`SE-P40-C004`); estrategias de despliegue, potencia del canario y banderas (`SE-P40-C005`); planificador de 12 recursos, intercalaciones de estado y deriva (`SE-P40-C006`); intervalo de reconciliación, disputa de controladores y poda (`SE-P40-C007`); reidentificación, enmascarado y costo de entornos (`SE-P40-C008`); adopción, catálogo y cola de aprovisionamiento (`SE-P40-C009`); definiciones, atajos y ruido de las métricas (`SE-P40-C010`); endurecimiento de un flujo, inyección y permisos (`SE-P40-C011`); retroceso, ablación de compuertas y validador de 120 paquetes (`SE-P40-C012`).
 
 Los parámetros (tráfico, tasas de defecto, costos, duraciones, proporciones, matrices de fallos) son **supuestos del autor**, no mediciones. **No se hizo:** no se midió ninguna canalización, nube, clúster, equipo ni servicio reales; no se usó ninguna herramienta de CI, de infraestructura, de GitOps, de portal ni de análisis de seguridad; los tokens se firmaron con clave compartida; los verificadores, reglas y validadores se afinaron con los mismos casos que los evalúan, de modo que sus porcentajes son una frontera y no una tasa; la parte no es asesoría jurídica y no tiene laboratorio en `labs/`. El contenido sigue pendiente de revisión humana independiente.
 
@@ -43,51 +43,51 @@ Los parámetros (tráfico, tasas de defecto, costos, duraciones, proporciones, m
 
 ### Recorrido
 
-#### SE-481 — Integración continua y feedback temprano
+#### SE-P40-C001 — Integración continua y feedback temprano
 
-La integración es una práctica, no un servidor. Mide el choque según la vida de la rama, los lotes con bisección y la troncal rota sin cola de integración. Entrega: política de troncal. Siguiente: `SE-482`.
+La integración es una práctica, no un servidor. Mide el choque según la vida de la rama, los lotes con bisección y la troncal rota sin cola de integración. Entrega: política de troncal. Siguiente: `SE-P40-C002`.
 
-#### SE-482 — Pipelines, jobs, matrices y cachés
+#### SE-P40-C002 — Pipelines, jobs, matrices y cachés
 
-La duración mínima la fija el camino crítico. Compara ejecutores, cuatro estrategias de matriz y cuatro claves de caché. Entrega: grafo, matriz y clave. Siguiente: `SE-483`.
+La duración mínima la fija el camino crítico. Compara ejecutores, cuatro estrategias de matriz y cuatro claves de caché. Entrega: grafo, matriz y clave. Siguiente: `SE-P40-C003`.
 
-#### SE-483 — Tests, seguridad y políticas como gates
+#### SE-P40-C003 — Tests, seguridad y políticas como gates
 
-Una compuerta cuesta y deja pasar. Ordena etapas, evalúa reglas sobre workflows y mide qué ocultan los reintentos. Entrega: compuertas con excepciones. Siguiente: `SE-484`.
+Una compuerta cuesta y deja pasar. Ordena etapas, evalúa reglas sobre workflows y mide qué ocultan los reintentos. Entrega: compuertas con excepciones. Siguiente: `SE-P40-C004`.
 
-#### SE-484 — Credenciales efímeras y OIDC
+#### SE-P40-C004 — Credenciales efímeras y OIDC
 
-La seguridad vive en la regla de confianza. Verifica tokens por niveles, calcula la ventana de exposición y compara detectores de secretos. Entrega: regla exacta con pruebas. Siguiente: `SE-485`.
+La seguridad vive en la regla de confianza. Verifica tokens por niveles, calcula la ventana de exposición y compara detectores de secretos. Entrega: regla exacta con pruebas. Siguiente: `SE-P40-C005`.
 
-#### SE-485 — Entrega y despliegue continuos
+#### SE-P40-C005 — Entrega y despliegue continuos
 
-Desplegar no es exponer. Compara estrategias, calcula la potencia de un canario y el costo de las banderas. Entrega: criterio de despliegue. Siguiente: `SE-486`.
+Desplegar no es exponer. Compara estrategias, calcula la potencia de un canario y el costo de las banderas. Entrega: criterio de despliegue. Siguiente: `SE-P40-C006`.
 
-#### SE-486 — Infraestructura como código en pipeline
+#### SE-P40-C006 — Infraestructura como código en pipeline
 
-Tres estados pueden divergir. Modela el orden de un plan, las aplicaciones simultáneas y la frecuencia de detección de deriva. Entrega: flujo plan-revisión-aplicación. Siguiente: `SE-487`.
+Tres estados pueden divergir. Modela el orden de un plan, las aplicaciones simultáneas y la frecuencia de detección de deriva. Entrega: flujo plan-revisión-aplicación. Siguiente: `SE-P40-C007`.
 
-#### SE-487 — GitOps y reconciliación
+#### SE-P40-C007 — GitOps y reconciliación
 
-Dos controladores sobre un campo no convergen. Mide el intervalo, la disputa de réplicas y la poda. Entrega: política de GitOps. Siguiente: `SE-488`.
+Dos controladores sobre un campo no convergen. Mide el intervalo, la disputa de réplicas y la poda. Entrega: política de GitOps. Siguiente: `SE-P40-C008`.
 
-#### SE-488 — Entornos preview y datos seguros
+#### SE-P40-C008 — Entornos preview y datos seguros
 
-Quitar el nombre no anonimiza. Mide la reidentificación, lo que sobrevive al enmascarado y el costo de la vida de los entornos. Entrega: política de datos y de vida. Siguiente: `SE-489`.
+Quitar el nombre no anonimiza. Mide la reidentificación, lo que sobrevive al enmascarado y el costo de la vida de los entornos. Entrega: política de datos y de vida. Siguiente: `SE-P40-C009`.
 
-#### SE-489 — Developer portals y capacidades de plataforma
+#### SE-P40-C009 — Developer portals y capacidades de plataforma
 
-Una plataforma se mide por lo que se adopta. Modela adopción, validez de un catálogo y esperas por ticket. Entrega: catálogo de capacidades. Siguiente: `SE-490`.
+Una plataforma se mide por lo que se adopta. Modela adopción, validez de un catálogo y esperas por ticket. Entrega: catálogo de capacidades. Siguiente: `SE-P40-C010`.
 
-#### SE-490 — Métricas DORA y mejora sin gaming
+#### SE-P40-C010 — Métricas DORA y mejora sin gaming
 
-El mismo registro da números distintos. Compara definiciones, un atajo y el ruido mensual. Entrega: panel con intervalos y contrapesos. Siguiente: `SE-491`.
+El mismo registro da números distintos. Compara definiciones, un atajo y el ruido mensual. Entrega: panel con intervalos y contrapesos. Siguiente: `SE-P40-C011`.
 
-#### SE-491 — Taller: endurecer un pipeline vulnerable
+#### SE-P40-C011 — Taller: endurecer un pipeline vulnerable
 
-Un hallazgo, un cambio, una prueba. Corrige ocho defectos, ejecuta una inyección y reduce permisos. Entrega: flujo endurecido. Siguiente: `SE-492`.
+Un hallazgo, un cambio, una prueba. Corrige ocho defectos, ejecuta una inyección y reduce permisos. Entrega: flujo endurecido. Siguiente: `SE-P40-C012`.
 
-#### SE-492 — Proyecto: camino a producción con retroceso
+#### SE-P40-C012 — Proyecto: camino a producción con retroceso
 
 El código vuelve, los datos no. Ensaya migraciones con SQLite, hace la ablación de compuertas y valida 120 paquetes. Entrega: camino con evidencia. La [Parte 41](../part-41-observabilidad-sre-e-incidentes/README.md) pasa a la observabilidad.
 
@@ -95,18 +95,18 @@ El código vuelve, los datos no. Ensaya migraciones con SQLite, hace la ablació
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-481](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-481-integracion-continua-y-feedback-temprano/) | Integración continua y feedback temprano | Entrega política de troncal |
-| [SE-482](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-482-pipelines-jobs-matrices-y-caches/) | Pipelines, jobs, matrices y cachés | Entrega grafo, matriz y clave |
-| [SE-483](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/) | Tests, seguridad y políticas como gates | Entrega compuertas con excepciones |
-| [SE-484](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-484-credenciales-efimeras-y-oidc/) | Credenciales efímeras y OIDC | Entrega regla exacta con pruebas |
-| [SE-485](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-485-entrega-y-despliegue-continuos/) | Entrega y despliegue continuos | Entrega criterio de despliegue |
-| [SE-486](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-486-infraestructura-como-codigo-en-pipeline/) | Infraestructura como código en pipeline | Entrega flujo plan-revisión-aplicación |
-| [SE-487](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-487-gitops-y-reconciliacion/) | GitOps y reconciliación | Entrega política de GitOps |
-| [SE-488](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-488-entornos-preview-y-datos-seguros/) | Entornos preview y datos seguros | Entrega política de datos y de vida |
-| [SE-489](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-489-developer-portals-y-capacidades-de-plataforma/) | Developer portals y capacidades de plataforma | Entrega catálogo de capacidades |
-| [SE-490](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-490-metricas-dora-y-mejora-sin-gaming/) | Métricas DORA y mejora sin gaming | Entrega panel con intervalos y contrapesos |
-| [SE-491](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/) | Taller: endurecer un pipeline vulnerable | Entrega flujo endurecido |
-| [SE-492](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-492-proyecto-camino-a-produccion-con-rollback/) | Proyecto: camino a producción con retroceso | Entrega camino con evidencia |
+| [SE-P40-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c001-integracion-continua-y-feedback-temprano/) | Integración continua y feedback temprano | Entrega política de troncal |
+| [SE-P40-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c002-pipelines-jobs-matrices-y-caches/) | Pipelines, jobs, matrices y cachés | Entrega grafo, matriz y clave |
+| [SE-P40-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/) | Tests, seguridad y políticas como gates | Entrega compuertas con excepciones |
+| [SE-P40-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/) | Credenciales efímeras y OIDC | Entrega regla exacta con pruebas |
+| [SE-P40-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/) | Entrega y despliegue continuos | Entrega criterio de despliegue |
+| [SE-P40-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c006-infraestructura-como-codigo-en-pipeline/) | Infraestructura como código en pipeline | Entrega flujo plan-revisión-aplicación |
+| [SE-P40-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c007-gitops-y-reconciliacion/) | GitOps y reconciliación | Entrega política de GitOps |
+| [SE-P40-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c008-entornos-preview-y-datos-seguros/) | Entornos preview y datos seguros | Entrega política de datos y de vida |
+| [SE-P40-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c009-developer-portals-y-capacidades-de-plataforma/) | Developer portals y capacidades de plataforma | Entrega catálogo de capacidades |
+| [SE-P40-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c010-metricas-dora-y-mejora-sin-gaming/) | Métricas DORA y mejora sin gaming | Entrega panel con intervalos y contrapesos |
+| [SE-P40-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/) | Taller: endurecer un pipeline vulnerable | Entrega flujo endurecido |
+| [SE-P40-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c012-proyecto-camino-a-produccion-con-rollback/) | Proyecto: camino a producción con retroceso | Entrega camino con evidencia |
 
 ## Fuentes
 

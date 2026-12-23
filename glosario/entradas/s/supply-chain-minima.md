@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **supply chain mínima** (cadena de suministro de software, en su versión mínima) es, en el proyecto de [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), el conjunto básico de prácticas para que un *release* sea inspeccionable: **las dependencias y las licencias se inventarían, las fuentes se fijan según una política y se genera metadata de procedencia y SBOM** cuando está disponible. El adjetivo «mínima» es explícito: no equivale a una cadena de suministro completa y segura, pero **hace visibles los componentes y las decisiones** que de otro modo quedan implícitas. Es un término propio del programa para delimitar lo exigible en un proyecto de este alcance.
+La **supply chain mínima** (cadena de suministro de software, en su versión mínima) es, en el proyecto de [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), el conjunto básico de prácticas para que un *release* sea inspeccionable: **las dependencias y las licencias se inventarían, las fuentes se fijan según una política y se genera metadata de procedencia y SBOM** cuando está disponible. El adjetivo «mínima» es explícito: no equivale a una cadena de suministro completa y segura, pero **hace visibles los componentes y las decisiones** que de otro modo quedan implícitas. Es un término propio del programa para delimitar lo exigible en un proyecto de este alcance.
 
 ## Por qué importa
 
@@ -44,7 +44,7 @@ Un script de integración continua falla si aparece una dependencia sin licencia
 
 ## Límites y cuándo no aplica
 
-El proyecto acredita un release candidato dentro de su matriz, no disponibilidad, seguridad ni soporte productivo ([SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)). Un SBOM dice qué hay, no si es seguro ni si se usa. Para un script personal sin dependencias externas, el inventario es trivial. Y las exigencias reales de un producto con requisitos regulatorios o de alto riesgo van mucho más allá de este mínimo.
+El proyecto acredita un release candidato dentro de su matriz, no disponibilidad, seguridad ni soporte productivo ([SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)). Un SBOM dice qué hay, no si es seguro ni si se usa. Para un script personal sin dependencias externas, el inventario es trivial. Y las exigencias reales de un producto con requisitos regulatorios o de alto riesgo van mucho más allá de este mínimo.
 
 ## Relación con otros conceptos
 
@@ -56,7 +56,7 @@ El proyecto acredita un release candidato dentro de su matriz, no disponibilidad
 
 **Se define o se desarrolla en:**
 
-- [SE-120 — Proyecto: SDK y CLI con compatibilidad verificada](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P09-C012 — Proyecto: SDK y CLI con compatibilidad verificada](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
 
 ## Sinónimos y traducción
 

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P06-C001",
+  "title": "Programación imperativa y estado mutable",
+  "stage": "B",
+  "part": "06",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK",
+    "SWI-PROLOG",
+    "REACTIVEX",
+    "ERLANG-PROCESSES"
+  ],
+  "path": "classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable"
+}

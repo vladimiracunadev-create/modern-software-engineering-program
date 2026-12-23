@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **formatter** (formateador) es una herramienta que **transforma la presentación del código fuente bajo reglas deterministas**: sangrías, espacios, saltos de línea, orden de importaciones, comillas. Dada la misma entrada y la misma configuración produce siempre la misma salida. En [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) se presenta junto al compilador, el *linter* y el análisis estático, con un papel acotado: reducir las discusiones de estilo, sin juzgar el contenido. Que sea determinista es lo que lo distingue de una guía de estilo que se aplica a mano.
+Un **formatter** (formateador) es una herramienta que **transforma la presentación del código fuente bajo reglas deterministas**: sangrías, espacios, saltos de línea, orden de importaciones, comillas. Dada la misma entrada y la misma configuración produce siempre la misma salida. En [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) se presenta junto al compilador, el *linter* y el análisis estático, con un papel acotado: reducir las discusiones de estilo, sin juzgar el contenido. Que sea determinista es lo que lo distingue de una guía de estilo que se aplica a mano.
 
 ## Por qué importa
 
@@ -19,7 +19,7 @@ El formateador analiza el código a un árbol sintáctico (o a una representaci�
 - **Escribir:** se ejecuta al guardar o antes de confirmar un cambio.
 - **Comprobar:** en integración continua se ejecuta en modo de verificación, que falla si algún archivo cambiaría.
 
-Dos precauciones se desprenden de [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md). Primero, un formateador **no mejora nombres, cohesión ni corrección**: ordena la apariencia, no el diseño. Segundo, hay que **versionarlo**: un cambio en las reglas de una versión nueva reformatea muchos archivos y produce *diffs* masivos sin cambio de comportamiento; fijar versión y configuración en el repositorio lo evita y permite que el editor y la integración continua den el mismo resultado.
+Dos precauciones se desprenden de [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md). Primero, un formateador **no mejora nombres, cohesión ni corrección**: ordena la apariencia, no el diseño. Segundo, hay que **versionarlo**: un cambio en las reglas de una versión nueva reformatea muchos archivos y produce *diffs* masivos sin cambio de comportamiento; fijar versión y configuración en el repositorio lo evita y permite que el editor y la integración continua den el mismo resultado.
 
 ## Ejemplo
 
@@ -41,7 +41,7 @@ Si dos personas escriben el mismo código con estilos diferentes, tras formatear
 
 ## Límites y cuándo no aplica
 
-La señal estática no sustituye experimentación y puede ser ruidosa durante la exploración ([SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md)): formatear a cada paso un cuaderno de pruebas puede estorbar. El formateador impone un estilo único, que a veces resulta menos legible en un caso concreto (una tabla alineada a mano); la mayoría de las herramientas permiten desactivarlo por bloque. Y en equipos con una guía de estilo ya aplicada y poco cambio, el beneficio marginal es menor.
+La señal estática no sustituye experimentación y puede ser ruidosa durante la exploración ([SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md)): formatear a cada paso un cuaderno de pruebas puede estorbar. El formateador impone un estilo único, que a veces resulta menos legible en un caso concreto (una tabla alineada a mano); la mayoría de las herramientas permiten desactivarlo por bloque. Y en equipos con una guía de estilo ya aplicada y poco cambio, el beneficio marginal es menor.
 
 ## Relación con otros conceptos
 
@@ -53,11 +53,11 @@ La señal estática no sustituye experimentación y puede ser ruidosa durante la
 
 **Se define o se desarrolla en:**
 
-- [SE-100 — Compiladores, linters, formatters y análisis estático](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C004 — Compiladores, linters, formatters y análisis estático](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-099](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-116](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-116-generacion-de-codigo-y-metaprogramacion/README.md).
+[SE-P08-C003](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-P09-C008](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c008-generacion-de-codigo-y-metaprogramacion/README.md).
 
 ## Sinónimos y traducción
 

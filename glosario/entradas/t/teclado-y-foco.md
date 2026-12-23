@@ -8,34 +8,34 @@
 
 Todas las acciones esenciales necesitan ruta por teclado con foco visible y orden lógico.
 
-Definición de trabajo de [SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md).
+Definición de trabajo de [SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md).
 
 ## Por qué importa
 
-En [SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), el tema «Teclado y foco» importa porque todas las acciones esenciales necesitan ruta por teclado con foco visible y orden lógico.
+En [SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), el tema «Teclado y foco» importa porque todas las acciones esenciales necesitan ruta por teclado con foco visible y orden lógico.
 
 ## Cómo funciona
 
-Según [SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), en la sección «Teclado y foco»:
+Según [SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), en la sección «Teclado y foco»:
 
 Todas las acciones esenciales necesitan ruta por teclado con foco visible y orden lógico. Atajos deben poder descubrirse y personalizarse. Capturar combinaciones del sistema o depender de chord complejo puede bloquear tecnología asistiva.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md):
 
 En el entorno reproducible de diagnóstico, una investigación conserva síntoma, entorno, reproducción, hipótesis, observaciones, causa, corrección y regresión. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si produce una salida: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md)) son:
 
 - **Un tema «se ve bien» y no cumple** — causa: se juzga a ojo. Corrección: calcular la razón con la fórmula de WCAG.
 - **Los errores solo se distinguen por el color** — causa: color como único canal. Corrección: añadir símbolo, subrayado o texto.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Una checklist básica no sustituye auditoría con personas y tecnologías asistivas. El taller siguiente aplica método y herramientas a un fallo desconocido.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Una checklist básica no sustituye auditoría con personas y tecnologías asistivas. El taller siguiente aplica método y herramientas a un fallo desconocido.
 
 ## Relación con otros conceptos
 
@@ -47,11 +47,11 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-106 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-174](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-174-semantica-teclado-foco-y-tecnologias-de-asistencia/README.md).
+[SE-P14-C006](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c006-semantica-teclado-foco-y-tecnologias-de-asistencia/README.md).
 
 ## Sinónimos y traducción
 

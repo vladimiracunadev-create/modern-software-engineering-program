@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **registro de esquemas** es un servicio que guarda las versiones de cada esquema y verifica su compatibilidad antes de aceptar una nueva ([SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md)). Convierte una regla de compatibilidad que vivía en un documento en una comprobación automática.
+Un **registro de esquemas** es un servicio que guarda las versiones de cada esquema y verifica su compatibilidad antes de aceptar una nueva ([SE-P31-C008](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md)). Convierte una regla de compatibilidad que vivía en un documento en una comprobación automática.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ En un sistema de mensajes, productores y consumidores evolucionan por separado. 
 
 ## Cómo funciona
 
-[SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md) describe el mecanismo en tres piezas:
+[SE-P31-C008](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md) describe el mecanismo en tres piezas:
 
 1. **Versiones**: el registro guarda cada versión de cada esquema.
 2. **Modo de compatibilidad configurado por tema**: hacia atrás (los lectores nuevos leen datos viejos), hacia adelante (los lectores viejos leen datos nuevos) o ambos.
@@ -26,7 +26,7 @@ La clase es explícita con su alcance. El registro **solo conoce la forma**, no 
 
 ## Ejemplo
 
-El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El registro, configurado en compatibilidad hacia atrás, rechaza la versión porque los lectores nuevos no podrían leer los datos viejos que tienen ese campo. El productor lo hace opcional primero, espera la migración y luego lo retira en una fase posterior. Razonamiento de [SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md).
+El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El registro, configurado en compatibilidad hacia atrás, rechaza la versión porque los lectores nuevos no podrían leer los datos viejos que tienen ese campo. El productor lo hace opcional primero, espera la migración y luego lo retira en una fase posterior. Razonamiento de [SE-P31-C008](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El r
 
 ## Límites y cuándo no aplica
 
-[SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md) precisa que no usó Avro, Protocol Buffers, JSON Schema ni un registro real: los esquemas, los lectores, el despliegue en cinco pasos del 20 % y el 6 % de valores nuevos son construcciones del autor, y los resultados no se extrapolan a ningún formato ni producto. Para un sistema con un solo productor y un solo consumidor que se despliegan juntos, el registro añade infraestructura que puede no compensar.
+[SE-P31-C008](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md) precisa que no usó Avro, Protocol Buffers, JSON Schema ni un registro real: los esquemas, los lectores, el despliegue en cinco pasos del 20 % y el 6 % de valores nuevos son construcciones del autor, y los resultados no se extrapolan a ningún formato ni producto. Para un sistema con un solo productor y un solo consumidor que se despliegan juntos, el registro añade infraestructura que puede no compensar.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Versión de esquema](../v/version-de-esquema.md), [Esquema](../e/esquema.md), [Guarda](../g/guarda.md), [Servicio](../s/servicio.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El r
 
 **Se define o se desarrolla en:**
 
-- [SE-380 — Compatibilidad de esquemas y registros](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P31-C008 — Compatibilidad de esquemas y registros](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-366](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-366-contratos-de-datos-y-evolucion-de-esquemas/README.md).
+[SE-P30-C006](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c006-contratos-de-datos-y-evolucion-de-esquemas/README.md).
 
 ## Sinónimos y traducción
 

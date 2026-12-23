@@ -6,11 +6,11 @@
 
 ## Definición
 
-Las **fuerzas del problema** son las propiedades del problema que, según [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md), deben guiar la elección de un paradigma: **estado**, **temporalidad**, **concurrencia**, **tasa de cambio**, **auditabilidad** y **habilidades del equipo**. La elección parte de ellas, no de la preferencia: un paradigma es adecuado cuando vuelve **directas** las propiedades dominantes del problema. Es un uso del programa del término «fuerzas» (*forces*) de la literatura de patrones, donde designa las presiones que un diseño debe equilibrar.
+Las **fuerzas del problema** son las propiedades del problema que, según [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md), deben guiar la elección de un paradigma: **estado**, **temporalidad**, **concurrencia**, **tasa de cambio**, **auditabilidad** y **habilidades del equipo**. La elección parte de ellas, no de la preferencia: un paradigma es adecuado cuando vuelve **directas** las propiedades dominantes del problema. Es un uso del programa del término «fuerzas» (*forces*) de la literatura de patrones, donde designa las presiones que un diseño debe equilibrar.
 
 ## Por qué importa
 
-Los paradigmas (procedural, orientado a objetos, funcional, declarativo, concurrente) no son mejores o peores en abstracto: cada uno hace fácil cierto tipo de problema y costoso otro. Elegir por popularidad, por gusto o porque el código resulta más corto genera sistemas que pelean contra su propio modelo. [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) lo dice así: **popularidad o brevedad no son fuerzas técnicas suficientes**. La decisión que cambia es el punto de partida del diseño: no «qué estilo uso», sino «qué propiedades dominan este problema y qué modelo las expresa mejor».
+Los paradigmas (procedural, orientado a objetos, funcional, declarativo, concurrente) no son mejores o peores en abstracto: cada uno hace fácil cierto tipo de problema y costoso otro. Elegir por popularidad, por gusto o porque el código resulta más corto genera sistemas que pelean contra su propio modelo. [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) lo dice así: **popularidad o brevedad no son fuerzas técnicas suficientes**. La decisión que cambia es el punto de partida del diseño: no «qué estilo uso», sino «qué propiedades dominan este problema y qué modelo las expresa mejor».
 
 ## Cómo funciona
 
@@ -45,7 +45,7 @@ estado              bajo     +           ++        -
 
 ## Límites y cuándo no aplica
 
-Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). Muchos sistemas tienen partes con fuerzas dominantes distintas, y la respuesta correcta es combinar modelos con fronteras explícitas, no uno solo. Para problemas pequeños, el lenguaje y la costumbre del equipo deciden razonablemente y el análisis es excesivo.
+Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). Muchos sistemas tienen partes con fuerzas dominantes distintas, y la respuesta correcta es combinar modelos con fronteras explícitas, no uno solo. Para problemas pequeños, el lenguaje y la costumbre del equipo deciden razonablemente y el análisis es excesivo.
 
 ## Relación con otros conceptos
 
@@ -57,7 +57,7 @@ Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimien
 
 **Se define o se desarrolla en:**
 
-- [SE-082 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C010 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **entrega continua** (*continuous delivery*) es la capacidad de que todo cambio verificado pueda desplegarse a producción en cualquier momento, por decisión humana ([SE-485](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-485-entrega-y-despliegue-continuos/README.md)).
+La **entrega continua** (*continuous delivery*) es la capacidad de que todo cambio verificado pueda desplegarse a producción en cualquier momento, por decisión humana ([SE-P40-C005](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md)).
 
 ## Por qué importa
 
-Se confunde con dos cosas cercanas, y la confusión lleva a prometer lo que el proceso no hace. [SE-485](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-485-entrega-y-despliegue-continuos/README.md) separa tres decisiones: **entregar** (dejar cada cambio listo para producción), **desplegar** y **exponer** (quién usa la versión nueva y cuándo).
+Se confunde con dos cosas cercanas, y la confusión lleva a prometer lo que el proceso no hace. [SE-P40-C005](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md) separa tres decisiones: **entregar** (dejar cada cambio listo para producción), **desplegar** y **exponer** (quién usa la versión nueva y cuándo).
 
 ## Cómo funciona
 
@@ -22,7 +22,7 @@ Un equipo despliega cada cambio verificado a producción detrás de una bandera 
 
 ## Errores y confusiones comunes
 
-- **El canario dice «sin errores» y producción falla.** Tráfico insuficiente para ver el cambio; calcular la potencia y exigir un tráfico mínimo ([SE-485](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-485-entrega-y-despliegue-continuos/README.md)).
+- **El canario dice «sin errores» y producción falla.** Tráfico insuficiente para ver el cambio; calcular la potencia y exigir un tráfico mínimo ([SE-P40-C005](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md)).
 - **Se retiran versiones buenas.** Umbral laxo o tasa base inestable; calcular la tasa de falsas alarmas y usar ventanas comparables.
 
 ## Límites y cuándo no aplica
@@ -31,7 +31,7 @@ La entrega continua exige pruebas automáticas confiables y desplegar sin dolor;
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-484](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-484-credenciales-efimeras-y-oidc/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P40-C004](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Capacidad](../c/capacidad.md), [Producción](../p/produccion.md), [Bandera de funcionalidad](../b/bandera-de-funcionalidad.md), [Canario](../c/canario.md), [Despliegue continuo](../d/despliegue-continuo.md), [Potencia](../p/potencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -39,11 +39,11 @@ La entrega continua exige pruebas automáticas confiables y desplegar sin dolor;
 
 **Se define o se desarrolla en:**
 
-- [SE-485 — Entrega y despliegue continuos](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-485-entrega-y-despliegue-continuos/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
+- [SE-P40-C005 — Entrega y despliegue continuos](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
 **También se usa en** (20 clases más lo mencionan; las que más):
 
-[SE-409](../../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/README.md), [SE-512](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md), [SE-002](../../../classes/part-00-ingenieria-de-software-como-profesion/se-002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md), [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md), [SE-137](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-137-telemetria-de-producto-y-consentimiento/README.md), [SE-138](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-138-experimentos-sesgos-y-causalidad-basica/README.md), [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md).
+[SE-P34-C001](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/README.md), [SE-P42-C008](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md), [SE-P00-C002](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md), [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md), [SE-P11-C005](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c005-telemetria-de-producto-y-consentimiento/README.md), [SE-P11-C006](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c006-experimentos-sesgos-y-causalidad-basica/README.md), [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md).
 
 ## Sinónimos y traducción
 

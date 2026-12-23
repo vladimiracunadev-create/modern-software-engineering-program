@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **oportunidad** es un problema o necesidad con alcance estimado, consecuencia cuantificable y una ventana en la que actuar tiene sentido ([SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md)). No todo problema lo es: se vuelve una cuando alcanza a suficientes personas, con suficiente consecuencia y con una posibilidad razonable de actuar. Es el primer artefacto del descubrimiento de producto en la plataforma de entregas.
+Una **oportunidad** es un problema o necesidad con alcance estimado, consecuencia cuantificable y una ventana en la que actuar tiene sentido ([SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md)). No todo problema lo es: se vuelve una cuando alcanza a suficientes personas, con suficiente consecuencia y con una posibilidad razonable de actuar. Es el primer artefacto del descubrimiento de producto en la plataforma de entregas.
 
 ## Por qué importa
 
@@ -14,13 +14,13 @@ Permite comparar problemas con números en lugar de con voces. Sin tamaño, frec
 
 ## Cómo funciona
 
-[SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md) estima la oportunidad con tres factores: **cuántas personas** la sufren, **con qué frecuencia** y **qué costo** tiene cada ocurrencia. El resultado se expresa como **rango**, porque cada factor es incierto: un número único (400 horas al mes) transmite una precisión que no existe; un rango (de unas 190 a unas 1.700) muestra cuánto del tamaño es conocimiento y cuánto suposición. Además, el rango indica qué factor es más sensible: es el que conviene investigar primero.
+[SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md) estima la oportunidad con tres factores: **cuántas personas** la sufren, **con qué frecuencia** y **qué costo** tiene cada ocurrencia. El resultado se expresa como **rango**, porque cada factor es incierto: un número único (400 horas al mes) transmite una precisión que no existe; un rango (de unas 190 a unas 1.700) muestra cuánto del tamaño es conocimiento y cuánto suposición. Además, el rango indica qué factor es más sensible: es el que conviene investigar primero.
 
 La clase construye el primer artefacto con tickets sintéticos: agrupa por causa (la más frecuente es la expiración de sesión), formula un enunciado de problema y estima el rango. Un detalle importante es contar por **causa**, no por frase: varias redacciones de una misma causa quedan dispersas si se cuenta el texto. La corrección es etiquetar la causa por ticket, con quién y cuándo, y conservar el texto original. Y otro: no aceptar la petición original como requisito; se reformula como necesidad («necesito… para…») antes de proponer opciones, o la reunión discute la solución durante una hora sin acordar el problema.
 
 ## Ejemplo
 
-Con los tickets de la plataforma, la causa más frecuente es la expiración de sesión durante la entrega. Si afecta a entre 300 y 1.000 estudiantes al mes, con una a tres ocurrencias por persona y un costo de 10 a 20 minutos cada una, el producto de los extremos da un rango de decenas a cientos de horas: ancho, pero suficiente para decir que merece investigarse frente a un problema de decenas de minutos. (Cifras de ejemplo en la línea del método de [SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md); los datos de la clase son sintéticos.)
+Con los tickets de la plataforma, la causa más frecuente es la expiración de sesión durante la entrega. Si afecta a entre 300 y 1.000 estudiantes al mes, con una a tres ocurrencias por persona y un costo de 10 a 20 minutos cada una, el producto de los extremos da un rango de decenas a cientos de horas: ancho, pero suficiente para decir que merece investigarse frente a un problema de decenas de minutos. (Cifras de ejemplo en la línea del método de [SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md); los datos de la clase son sintéticos.)
 
 ## Errores y confusiones comunes
 
@@ -35,7 +35,7 @@ El rango depende de datos de calidad variable (tickets sintéticos en la clase, 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Alcance](../a/alcance.md), [Consecuencia](../c/consecuencia.md), [Necesidades](../n/necesidades.md), [Problemas](../p/problemas.md), [Causa y evidencia](../c/causa-y-evidencia.md), [Síntomas y peticiones](../s/sintomas-y-peticiones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ El rango depende de datos de calidad variable (tickets sintéticos en la clase, 
 
 **Se define o se desarrolla en:**
 
-- [SE-121 — Problemas, síntomas, necesidades y oportunidades](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C001 — Problemas, síntomas, necesidades y oportunidades](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (38 clases más lo mencionan; las que más):
 
-[SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md), [SE-004](../../../classes/part-00-ingenieria-de-software-como-profesion/se-004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md), [SE-122](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-122-usuarios-actores-trabajos-y-contextos/README.md), [SE-133](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-133-modelos-de-negocio-y-sostenibilidad/README.md), [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-615](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md), [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md).
+[SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md), [SE-P00-C004](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md), [SE-P10-C002](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c002-usuarios-actores-trabajos-y-contextos/README.md), [SE-P11-C001](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c001-modelos-de-negocio-y-sostenibilidad/README.md), [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-P51-C003](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c003-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md), [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md).
 
 **Aparece en los casos de estudio:** [Uber](../../../casos/exito/uber.md), [CrowdStrike](../../../casos/fallo/crowdstrike.md), [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md), [Quibi](../../../casos/fallo/quibi.md), [Ariane 5, vuelo 501](../../../casos/fallo/ariane-5-vuelo-501.md).
 

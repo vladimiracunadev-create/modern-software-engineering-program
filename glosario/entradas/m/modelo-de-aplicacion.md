@@ -6,15 +6,15 @@
 
 ## Definición
 
-Un **modelo de aplicación** es el conjunto de reglas con que una plataforma crea, mantiene y termina el código en ejecución, y que reparte entre el sistema y el equipo las decisiones sobre proceso, ventanas e instancias. Es el sentido de [SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) (modelos de aplicación móvil y de escritorio). No es un patrón de diseño ni un diagrama de dominio: es lo que la plataforma impone sobre cuándo y cómo existe tu código.
+Un **modelo de aplicación** es el conjunto de reglas con que una plataforma crea, mantiene y termina el código en ejecución, y que reparte entre el sistema y el equipo las decisiones sobre proceso, ventanas e instancias. Es el sentido de [SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) (modelos de aplicación móvil y de escritorio). No es un patrón de diseño ni un diagrama de dominio: es lo que la plataforma impone sobre cuándo y cómo existe tu código.
 
 ## Por qué importa
 
-Fija qué entidades existen (proceso, ventana, instancia) y cuáles controla el sistema y cuáles el equipo. [SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) distingue una restricción de diseño de un error de implementación: lo que decide el sistema (cuándo terminar un proceso, cuántas copias abrir) no se «arregla» con código; se diseña con ello.
+Fija qué entidades existen (proceso, ventana, instancia) y cuáles controla el sistema y cuáles el equipo. [SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) distingue una restricción de diseño de un error de implementación: lo que decide el sistema (cuándo terminar un proceso, cuántas copias abrir) no se «arregla» con código; se diseña con ello.
 
 ## Cómo funciona
 
-[SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) ofrece dos ejemplos:
+[SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) ofrece dos ejemplos:
 
 - **Android.** La documentación describe que cada aplicación corre en su propio proceso con su propio usuario de sistema, que el sistema arranca el proceso cuando un componente lo necesita y que puede terminarlo cuando necesita memoria. El equipo no controla cuándo muere el proceso.
 - **Escritorio con un marco como Electron.** Hay un proceso principal que gestiona ventanas y procesos de interfaz que las dibujan. Aquí el equipo controla más: puede permitir varias ventanas o varias instancias.
@@ -23,7 +23,7 @@ De ahí el método de la clase: una **tabla de supuestos** con una fila por mode
 
 ## Ejemplo
 
-El cliente de la plataforma de entregas es el caso conductor de la [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md). En [SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) deja la tabla de supuestos que cada modelo rompe; [SE-254](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md) mide qué guardar en cada transición del ciclo de vida, [SE-255](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-255-nativo-hibrido-web-wrapper-y-cross-platform/README.md) compara formas de construir, [SE-256](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-256-almacenamiento-local-y-sincronizacion/README.md) decide dónde vive el estado y [SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) qué ocurre al editar sin conexión. Cambiar una sola decisión, permitir o prohibir la segunda instancia, obliga a revisar qué más se mueve.
+El cliente de la plataforma de entregas es el caso conductor de la [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md). En [SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) deja la tabla de supuestos que cada modelo rompe; [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md) mide qué guardar en cada transición del ciclo de vida, [SE-P21-C003](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/README.md) compara formas de construir, [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md) decide dónde vive el estado y [SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) qué ocurre al editar sin conexión. Cambiar una sola decisión, permitir o prohibir la segunda instancia, obliga a revisar qué más se mueve.
 
 ## Errores y confusiones comunes
 
@@ -38,7 +38,7 @@ Las reglas son las de cada plataforma y versión, y cambian; la tabla de supuest
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-252](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-252-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Instancia](../i/instancia.md), [Plataforma](../p/plataforma.md), [Proceso](../p/proceso.md), [Arranque en frío](../a/arranque-en-frio.md), [Reflujo](../r/reflujo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,11 +46,11 @@ Las reglas son las de cada plataforma y versión, y cambian; la tabla de supuest
 
 **Se define o se desarrolla en:**
 
-- [SE-253 — Modelos de aplicación móvil y de escritorio](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P21-C001 — Modelos de aplicación móvil y de escritorio](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-252](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-252-proyecto-servicio-contractual-operable/README.md), [SE-254](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/README.md).
+[SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md), [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md).
 
 ## Sinónimos y traducción
 

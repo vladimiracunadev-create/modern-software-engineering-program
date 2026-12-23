@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P29-C006",
+  "title": "Migraciones compatibles y evolución de esquema",
+  "stage": "E",
+  "part": "29",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema"
+}

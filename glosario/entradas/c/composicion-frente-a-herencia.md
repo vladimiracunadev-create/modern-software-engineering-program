@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Composición frente a herencia** es el criterio de diseño que [SE-075](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) formula así: la **herencia** reutiliza un contrato y un comportamiento bajo una relación de **sustitución** (un subtipo puede usarse donde se espera el tipo base), mientras que la **composición** ensambla **colaboradores**: un objeto contiene a otros y les delega trabajo. No dice «nunca heredar»: dice que heredar solo para compartir código es una mala razón, y que la herencia queda reservada para tipos realmente sustituibles.
+**Composición frente a herencia** es el criterio de diseño que [SE-P06-C003](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) formula así: la **herencia** reutiliza un contrato y un comportamiento bajo una relación de **sustitución** (un subtipo puede usarse donde se espera el tipo base), mientras que la **composición** ensambla **colaboradores**: un objeto contiene a otros y les delega trabajo. No dice «nunca heredar»: dice que heredar solo para compartir código es una mala razón, y que la herencia queda reservada para tipos realmente sustituibles.
 
 ## Por qué importa
 
@@ -22,7 +22,7 @@ La composición, en cambio, permite:
 - **Combinar capacidades** sin explosión de subclases: tres comportamientos independientes son tres colaboradores, no ocho subclases.
 - **Probar por separado**, sustituyendo cada colaborador por un doble.
 
-El motor de reglas comparado de [SE-075](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) hace esto: **compone políticas y repositorios** y reserva la herencia para tipos sustituibles. Un coste de la herencia múltiple, que [SE-075](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) ilustra, es el orden de resolución: llamar `A.m(self)` en lugar de `super().m()` ejecuta un método de la base dos veces o nunca en un diamante.
+El motor de reglas comparado de [SE-P06-C003](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) hace esto: **compone políticas y repositorios** y reserva la herencia para tipos sustituibles. Un coste de la herencia múltiple, que [SE-P06-C003](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) ilustra, es el orden de resolución: llamar `A.m(self)` en lugar de `super().m()` ejecuta un método de la base dos veces o nunca en un diamante.
 
 ## Ejemplo
 
@@ -46,12 +46,12 @@ Cambiar la política o el repositorio no toca `Servicio`. La herencia sigue sien
 
 - **Heredar para ahorrar líneas.** Crea acoplamiento a detalles internos de la base y jerarquías frágiles.
 - **Creer que composición es «no usar clases base».** Las interfaces o clases abstractas pueden seguir existiendo; lo que cambia es que la reutilización ocurre por delegación.
-- **`A.m(self)` en lugar de `super().m()`.** En herencia múltiple, el método de la base se ejecuta dos veces o nunca; hay que usar `super()` en todas las clases del diamante ([SE-075](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md)).
+- **`A.m(self)` en lugar de `super().m()`.** En herencia múltiple, el método de la base se ejecuta dos veces o nunca; hay que usar `super()` en todas las clases del diamante ([SE-P06-C003](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md)).
 - **Confiar en la privacidad por convención.** Un atributo con guion bajo no impide asignarle un valor inválido; hay que validar en el método que escribe o usar una propiedad con setter.
 
 ## Límites y cuándo no aplica
 
-Los objetos reducen estados inválidos solo si sus fronteras son reales ([SE-075](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md)). La composición no es gratuita: añade indirección y a veces obliga a escribir métodos que solo delegan. Cuando la relación es genuinamente «es un» con sustitución completa y estable, la herencia es más simple y legítima. En lenguajes con interfaces o rasgos, parte de la discusión se resuelve distinto, y en el estilo funcional, la reutilización se hace componiendo funciones y no objetos.
+Los objetos reducen estados inválidos solo si sus fronteras son reales ([SE-P06-C003](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md)). La composición no es gratuita: añade indirección y a veces obliga a escribir métodos que solo delegan. Cuando la relación es genuinamente «es un» con sustitución completa y estable, la herencia es más simple y legítima. En lenguajes con interfaces o rasgos, parte de la discusión se resuelve distinto, y en el estilo funcional, la reutilización se hace componiendo funciones y no objetos.
 
 ## Relación con otros conceptos
 
@@ -63,11 +63,11 @@ Los objetos reducen estados inválidos solo si sus fronteras son reales ([SE-075
 
 **Se define o se desarrolla en:**
 
-- [SE-075 — Orientación a objetos, mensajes y encapsulación](../../../classes/part-06-paradigmas-de-programacion/se-075-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C003 — Orientación a objetos, mensajes y encapsulación](../../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md).
+[SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md).
 
 ## Sinónimos y traducción
 

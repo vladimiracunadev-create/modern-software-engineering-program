@@ -8,34 +8,34 @@
 
 Misma entrada, versión, afinidad razonable y estado del sistema hacen resultados comparables.
 
-Definición de trabajo de [SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md).
+Definición de trabajo de [SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md).
 
 ## Por qué importa
 
-En [SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md), el tema «Comparabilidad y reporte» importa porque misma entrada, versión, afinidad razonable y estado del sistema hacen resultados comparables.
+En [SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md), el tema «Comparabilidad y reporte» importa porque misma entrada, versión, afinidad razonable y estado del sistema hacen resultados comparables.
 
 ## Cómo funciona
 
-Según [SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md), en la sección «Comparabilidad y reporte»:
+Según [SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md), en la sección «Comparabilidad y reporte»:
 
 Misma entrada, versión, afinidad razonable y estado del sistema hacen resultados comparables. Velocidad sin memoria, corrección y mantenibilidad no decide. El informe conserva datos crudos, comando y límites, no solo una gráfica atractiva.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md):
 
 En la biblioteca de estructuras y algoritmos, un caso conserva identidad, prioridad, dependencias, instante de llegada y estado de resolución. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si produce una salida: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md)) son:
 
 - **Dos ejecuciones dan conclusiones opuestas** — causa: una sola pasada sin estimar el ruido. Corrección: repetir, usar mínimo o mediana y reportar la dispersión.
 - **La operación «constante» resulta gratis** — causa: plegado de constantes o código muerto. Corrección: usar variables o datos opacos y verificar con una operación conocida.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md)) son: Las definiciones son operativas para la biblioteca de estructuras y algoritmos. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. La medición local no demuestra latencia productiva ni causalidad por sí sola. El taller siguiente usa una matriz de cargas y fuerza decisiones distintas.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md)) son: Las definiciones son operativas para la biblioteca de estructuras y algoritmos. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. La medición local no demuestra latencia productiva ni causalidad por sí sola. El taller siguiente usa una matriz de cargas y fuerza decisiones distintas.
 
 ## Relación con otros conceptos
 
@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-094 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C010 — Complejidad empírica, benchmarks y perfiles](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

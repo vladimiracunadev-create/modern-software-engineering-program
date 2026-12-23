@@ -6,14 +6,14 @@
 
 ## Definición
 
-La **reconciliación** es la comparación periódica de dos registros independientes del mismo hecho, para detectar y reparar sus diferencias ([SE-596](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-596-ejecucion-durable-reintentos-e-idempotencia/README.md)). El programa la usa con matices:
+La **reconciliación** es la comparación periódica de dos registros independientes del mismo hecho, para detectar y reparar sus diferencias ([SE-P49-C008](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c008-ejecucion-durable-reintentos-e-idempotencia/README.md)). El programa la usa con matices:
 
-- En [SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) y [SE-352](../../../classes/part-29-datos-persistencia-y-recuperacion/se-352-restricciones-invariantes-y-consistencia/README.md) (datos): comparación periódica entre dos fuentes para detectar y reparar diferencias que ninguna restricción impide.
-- En [SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md) (integración): comparación periódica entre lo recibido y el listado del proveedor para procesar lo que faltó.
-- En [SE-487](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-487-gitops-y-reconciliacion/README.md) (CI/CD): comparación periódica del estado real con el deseado y aplicación de la diferencia.
-- En [SE-524](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-524-compatibilidad-coexistencia-y-doble-escritura/README.md) (modernización): comparación de dos copias para encontrar y reparar diferencias.
+- En [SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) y [SE-P29-C004](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c004-restricciones-invariantes-y-consistencia/README.md) (datos): comparación periódica entre dos fuentes para detectar y reparar diferencias que ninguna restricción impide.
+- En [SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md) (integración): comparación periódica entre lo recibido y el listado del proveedor para procesar lo que faltó.
+- En [SE-P40-C007](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c007-gitops-y-reconciliacion/README.md) (CI/CD): comparación periódica del estado real con el deseado y aplicación de la diferencia.
+- En [SE-P43-C008](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c008-compatibilidad-coexistencia-y-doble-escritura/README.md) (modernización): comparación de dos copias para encontrar y reparar diferencias.
 
-No debe confundirse con la conciliación contable de [SE-417](../../../classes/part-34-saas-y-plataformas-de-producto/se-417-pagos-idempotencia-y-conciliacion/README.md) (otra entrada), aunque comparten la idea de contrastar fuentes.
+No debe confundirse con la conciliación contable de [SE-P34-C009](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c009-pagos-idempotencia-y-conciliacion/README.md) (otra entrada), aunque comparten la idea de contrastar fuentes.
 
 ## Por qué importa
 
@@ -21,15 +21,15 @@ Ningún mecanismo de sincronización es infalible: un evento perdido, un conecto
 
 ## Cómo funciona
 
-[SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) explica el mecanismo: una lápida olvidada, un conector parado o un cambio de esquema dejan divergencias. La reconciliación **compara periódicamente origen y destino** con conteos, sumas de control por rangos o muestras, y reporta las diferencias. Es también la herramienta de arranque y reparación: al detectar una divergencia, se vuelve a tomar una instantánea del rango afectado.
+[SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) explica el mecanismo: una lápida olvidada, un conector parado o un cambio de esquema dejan divergencias. La reconciliación **compara periódicamente origen y destino** con conteos, sumas de control por rangos o muestras, y reporta las diferencias. Es también la herramienta de arranque y reparación: al detectar una divergencia, se vuelve a tomar una instantánea del rango afectado.
 
-Su costo se acota comparando **agregados por rango** y descendiendo solo donde difieren ([SE-524](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-524-compatibilidad-coexistencia-y-doble-escritura/README.md)): si la suma del rango coincide, no hace falta mirar sus filas; si difiere, se parte el rango y se repite. Así la reconciliación que tardaba horas porque comparaba todo siempre pasa a comparar solo lo distinto.
+Su costo se acota comparando **agregados por rango** y descendiendo solo donde difieren ([SE-P43-C008](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c008-compatibilidad-coexistencia-y-doble-escritura/README.md)): si la suma del rango coincide, no hace falta mirar sus filas; si difiere, se parte el rango y se repite. Así la reconciliación que tardaba horas porque comparaba todo siempre pasa a comparar solo lo distinto.
 
-En integración ([SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md)), recibir webhooks no basta: pueden perderse. Se compara periódicamente lo recibido con el listado del proveedor, desde un punto de control, y se alerta si el avance se detiene. En despliegue ([SE-487](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-487-gitops-y-reconciliacion/README.md)), la reconciliación continua del estado real contra el deseado es el principio de los controladores declarativos.
+En integración ([SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md)), recibir webhooks no basta: pueden perderse. Se compara periódicamente lo recibido con el listado del proveedor, desde un punto de control, y se alerta si el avance se detiene. En despliegue ([SE-P40-C007](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c007-gitops-y-reconciliacion/README.md)), la reconciliación continua del estado real contra el deseado es el principio de los controladores declarativos.
 
 ## Ejemplo
 
-Un servicio recibe eventos de pago por webhook. Tras un mantenimiento, el endpoint estuvo caído y se perdieron algunos. Cada hora, un trabajo lista los pagos del proveedor desde el último punto de control, compara con lo recibido y procesa lo que faltó. Si el punto de control no avanza, genera una alerta. Mecanismo de [SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md).
+Un servicio recibe eventos de pago por webhook. Tras un mantenimiento, el endpoint estuvo caído y se perdieron algunos. Cada hora, un trabajo lista los pagos del proveedor desde el último punto de control, compara con lo recibido y procesa lo que faltó. Si el punto de control no avanza, genera una alerta. Mecanismo de [SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md).
 
 ## Errores y confusiones comunes
 
@@ -44,7 +44,7 @@ Detecta divergencias con un retraso igual a su periodo: no sustituye la consiste
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-351](../../../classes/part-29-datos-persistencia-y-recuperacion/se-351-transacciones-aislamiento-y-concurrencia/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C003](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c003-transacciones-aislamiento-y-concurrencia/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Estado](../e/estado.md), [Hecho](../h/hecho.md), [Registro](./registro.md), [Restricciones](./restricciones.md), [Captura de cambios](../c/captura-de-cambios.md), [Clave foránea](../c/clave-foranea.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,17 +52,17 @@ Detecta divergencias con un retraso igual a su periodo: no sustituye la consiste
 
 **Se define o se desarrolla en:**
 
-- [SE-352 — Restricciones, invariantes y consistencia](../../../classes/part-29-datos-persistencia-y-recuperacion/se-352-restricciones-invariantes-y-consistencia/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
-- [SE-378 — CDC, ETL, ELT y sincronización](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
-- [SE-379 — Webhooks, polling y suscripciones](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
-- [SE-399 — Orquestación y scheduling](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-399-orquestacion-y-scheduling/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
-- [SE-487 — GitOps y reconciliación](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-487-gitops-y-reconciliacion/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
-- [SE-524 — Compatibilidad, coexistencia y doble escritura](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-524-compatibilidad-coexistencia-y-doble-escritura/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
-- [SE-596 — Ejecución durable, reintentos e idempotencia](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-596-ejecucion-durable-reintentos-e-idempotencia/README.md) — [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md), Patrones agénticos y sistemas con LLM.
+- [SE-P29-C004 — Restricciones, invariantes y consistencia](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c004-restricciones-invariantes-y-consistencia/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P31-C006 — CDC, ETL, ELT y sincronización](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P31-C007 — Webhooks, polling y suscripciones](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P33-C003 — Orquestación y scheduling](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c003-orquestacion-y-scheduling/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P40-C007 — GitOps y reconciliación](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c007-gitops-y-reconciliacion/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
+- [SE-P43-C008 — Compatibilidad, coexistencia y doble escritura](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c008-compatibilidad-coexistencia-y-doble-escritura/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
+- [SE-P49-C008 — Ejecución durable, reintentos e idempotencia](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c008-ejecucion-durable-reintentos-e-idempotencia/README.md) — [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md), Patrones agénticos y sistemas con LLM.
 
 **También se usa en** (16 clases más lo mencionan; las que más):
 
-[SE-390](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-390-consistencia-disponibilidad-y-particiones/README.md), [SE-388](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-388-tiempo-relojes-y-orden-parcial/README.md), [SE-528](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md), [SE-488](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-488-entornos-preview-y-datos-seguros/README.md), [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-486](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-486-infraestructura-como-codigo-en-pipeline/README.md), [SE-003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md).
+[SE-P32-C006](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c006-consistencia-disponibilidad-y-particiones/README.md), [SE-P32-C004](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c004-tiempo-relojes-y-orden-parcial/README.md), [SE-P43-C012](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md), [SE-P40-C008](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c008-entornos-preview-y-datos-seguros/README.md), [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P40-C006](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c006-infraestructura-como-codigo-en-pipeline/README.md), [SE-P00-C003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-P00-C005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md).
 
 **Aparece en los casos de estudio:** [Amazon](../../../casos/exito/amazon.md), [TSB Bank](../../../casos/fallo/tsb.md).
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **tabla de decisión** es una enumeración de combinaciones de condiciones con la acción de cada una, que permite comprobar completitud y consistencia ([SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md)). Es una técnica de especificación para reglas que dependen de varias condiciones.
+Una **tabla de decisión** es una enumeración de combinaciones de condiciones con la acción de cada una, que permite comprobar completitud y consistencia ([SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md)). Es una técnica de especificación para reglas que dependen de varias condiciones.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Muestra huecos y contradicciones que el texto corrido oculta. Cuando una regla d
 
 ## Cómo funciona
 
-Se listan las condiciones (columnas de entrada) y las acciones; cada fila es una combinación de valores de las condiciones con la acción resultante. [SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) destaca dos propiedades que la tabla permite comprobar:
+Se listan las condiciones (columnas de entrada) y las acciones; cada fila es una combinación de valores de las condiciones con la acción resultante. [SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) destaca dos propiedades que la tabla permite comprobar:
 
 - **Completitud**: ninguna combinación queda sin acción.
 - **Consistencia**: ninguna combinación recibe acciones contradictorias.
@@ -34,7 +34,7 @@ Condiciones: **A** = entrega dentro de gracia; **B** = prórroga concedida. Acci
 | no | sí | descuento reducido |
 | no | no | descuento |
 
-Cuatro filas cubren las dos condiciones binarias. Si alguien añade una tercera condición («¿pasó el tope?»), la tabla crece a ocho filas y aparecen combinaciones que la prosa no había considerado. (Tabla ilustrativa, no la de [SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md).)
+Cuatro filas cubren las dos condiciones binarias. Si alguien añade una tercera condición («¿pasó el tope?»), la tabla crece a ocho filas y aparecen combinaciones que la prosa no había considerado. (Tabla ilustrativa, no la de [SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -49,7 +49,7 @@ El crecimiento exponencial las vuelve impracticables con muchas condiciones; ah�
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Combinación](../c/combinacion.md), [Condición](../c/condicion.md), [Enumeración](../e/enumeracion.md), [Estados e invariantes](../e/estados-e-invariantes.md), [Regla de negocio](../r/regla-de-negocio.md), [Requisito funcional](../r/requisito-funcional.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -57,11 +57,11 @@ El crecimiento exponencial las vuelve impracticables con muchas condiciones; ah�
 
 **Se define o se desarrolla en:**
 
-- [SE-146 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C002 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (18 clases más lo mencionan; las que más):
 
-[SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md), [SE-618](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md), [SE-255](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-255-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md), [SE-062](../../../classes/part-05-fundamentos-de-programacion/se-062-control-de-flujo-y-decisiones/README.md), [SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md), [SE-008](../../../classes/part-00-ingenieria-de-software-como-profesion/se-008-restricciones-riesgos-y-compromisos-entre-atributos/README.md), [SE-077](../../../classes/part-06-paradigmas-de-programacion/se-077-programacion-declarativa-y-basada-en-reglas/README.md).
+[SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md), [SE-P51-C006](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c006-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md), [SE-P21-C003](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md), [SE-P05-C002](../../../classes/part-05-fundamentos-de-programacion/se-p05-c002-control-de-flujo-y-decisiones/README.md), [SE-P38-C001](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md), [SE-P00-C008](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c008-restricciones-riesgos-y-compromisos-entre-atributos/README.md), [SE-P06-C005](../../../classes/part-06-paradigmas-de-programacion/se-p06-c005-programacion-declarativa-y-basada-en-reglas/README.md).
 
 ## Sinónimos y traducción
 

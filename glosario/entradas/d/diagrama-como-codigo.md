@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **diagrama como código** es un diagrama definido en un texto del que se genera el dibujo, y que se versiona y revisa como cualquier código. Es el sentido de [SE-209](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md), que cita Mermaid como ejemplo de lenguaje. La fuente de verdad es el texto (o un modelo del que se genera); la imagen es un artefacto derivado.
+Un **diagrama como código** es un diagrama definido en un texto del que se genera el dibujo, y que se versiona y revisa como cualquier código. Es el sentido de [SE-P17-C005](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md), que cita Mermaid como ejemplo de lenguaje. La fuente de verdad es el texto (o un modelo del que se genera); la imagen es un artefacto derivado.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cambia el destino de un diagrama: de dibujo que nadie se atreve a tocar a artefa
 
 ## Cómo funciona
 
-Un diagrama escrito en texto se revisa en un pull request y se compara con su versión anterior. Puede incluso generarse desde un modelo (por ejemplo, un archivo con servicios y dependencias). Eso crea un problema nuevo que [SE-209](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md) señala: la salida generada debe ser **estable**. Si el generador recorre un conjunto en un orden que cambia entre ejecuciones, cada regeneración produce un diff aunque el modelo no haya cambiado y la revisión se llena de ruido. La regla es que el generador ordene todo lo que emite (nodos y aristas) y que el resultado sea una función determinista del modelo; en la comprobación se fija la semilla de hash.
+Un diagrama escrito en texto se revisa en un pull request y se compara con su versión anterior. Puede incluso generarse desde un modelo (por ejemplo, un archivo con servicios y dependencias). Eso crea un problema nuevo que [SE-P17-C005](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md) señala: la salida generada debe ser **estable**. Si el generador recorre un conjunto en un orden que cambia entre ejecuciones, cada regeneración produce un diff aunque el modelo no haya cambiado y la revisión se llena de ruido. La regla es que el generador ordene todo lo que emite (nodos y aristas) y que el resultado sea una función determinista del modelo; en la comprobación se fija la semilla de hash.
 
 Un segundo beneficio es la comprobación automática: se comparan las aristas del diagrama con las importaciones reales del paquete. Cuando divergen, falla la integración. Y un tercer requisito de calidad es independiente de la herramienta: todo diagrama necesita una pregunta que responde y un nivel de detalle; si no, tiene cuarenta cajas y no se entiende.
 
@@ -31,11 +31,11 @@ El portal de la plataforma de entregas guarda `modelo.json` con servicios y depe
 
 ## Límites y cuándo no aplica
 
-Los diagramas muy visuales o de disposición fina (diseños de interfaz, esquemas con composición manual) se expresan mal en texto. Los generadores automáticos pueden producir dibujos legibles para máquinas y confusos para personas. Las pruebas de [SE-209](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md) usan modelos sintéticos (un modelo de doce servicios y un paquete de diez módulos) y no evaluaron la comprensión de ningún lector.
+Los diagramas muy visuales o de disposición fina (diseños de interfaz, esquemas con composición manual) se expresan mal en texto. Los generadores automáticos pueden producir dibujos legibles para máquinas y confusos para personas. Las pruebas de [SE-P17-C005](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md) usan modelos sintéticos (un modelo de doce servicios y un paquete de diez módulos) y no evaluaron la comprensión de ningún lector.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-208](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-208-adrs-rfcs-y-registro-de-decisiones/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P17-C004](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c004-adrs-rfcs-y-registro-de-decisiones/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Diagrama](./diagrama.md), [Alternativa textual](../a/alternativa-textual.md), [Cruce de aristas](../c/cruce-de-aristas.md), [Nivel de abstracción](../n/nivel-de-abstraccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ Los diagramas muy visuales o de disposición fina (diseños de interfaz, esquema
 
 **Se define o se desarrolla en:**
 
-- [SE-209 — Diagramas, modelos y documentación visual](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
+- [SE-P17-C005 — Diagramas, modelos y documentación visual](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
 
 ## Sinónimos y traducción
 

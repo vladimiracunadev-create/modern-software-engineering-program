@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **estabilidad de segmentos** es el grado en que un agrupamiento se reproduce al repetirlo con otra semilla o con otra submuestra de los mismos datos. Es el sentido de [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) (segmentación, mercado y alternativas existentes). Es una prueba de reproducibilidad del análisis, no una prueba de que los grupos existan en el mundo.
+La **estabilidad de segmentos** es el grado en que un agrupamiento se reproduce al repetirlo con otra semilla o con otra submuestra de los mismos datos. Es el sentido de [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) (segmentación, mercado y alternativas existentes). Es una prueba de reproducibilidad del análisis, no una prueba de que los grupos existan en el mundo.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cambia si una segmentación puede usarse para decidir. Un algoritmo de agrupamie
 
 ## Cómo funciona
 
-[SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) usa k-means como ejemplo. El algoritmo asigna cada punto al centro más cercano y recalcula los centros; el resultado depende de dónde empiecen. Si dos ejecuciones con semillas distintas devuelven la misma partición, el agrupamiento es estable. La medida se repite también con submuestras de los datos.
+[SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) usa k-means como ejemplo. El algoritmo asigna cada punto al centro más cercano y recalcula los centros; el resultado depende de dónde empiecen. Si dos ejecuciones con semillas distintas devuelven la misma partición, el agrupamiento es estable. La medida se repite también con submuestras de los datos.
 
 El matiz esencial es que la estabilidad se puede obtener sobre datos sin estructura: con ruido uniforme y cuatro grupos, el algoritmo devuelve particiones tan reproducibles como con datos que sí tienen grupos. Por eso la estabilidad se compara con la obtenida sobre ruido. Y aun así, que supere al ruido no demuestra que los grupos signifiquen algo para el negocio. Quien segmenta debe exigir además que los grupos difieran en comportamiento o necesidad y poder describir cómo se reconocería a una persona de cada segmento.
 
@@ -31,11 +31,11 @@ En la plataforma de entregas, el mapa de mercado conserva por segmento: criterio
 
 ## Límites y cuándo no aplica
 
-La estabilidad es una propiedad del análisis sobre unos datos concretos; no dice nada sobre otro periodo o mercado. Los experimentos de [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) usan datos sintéticos y no demuestran que los segmentos de un mercado real sean estables. Con muestras muy pequeñas, la estabilidad entre submuestras es poco informativa.
+La estabilidad es una propiedad del análisis sobre unos datos concretos; no dice nada sobre otro periodo o mercado. Los experimentos de [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) usan datos sintéticos y no demuestran que los segmentos de un mercado real sean estables. Con muestras muy pequeñas, la estabilidad entre submuestras es poco informativa.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Semilla](../s/semilla.md), [Alternativas existentes](../a/alternativas-existentes.md), [Segmentación por necesidad](../s/segmentacion-por-necesidad.md), [Segmento inicial](../s/segmento-inicial.md), [Tamaño del mercado](../t/tamano-del-mercado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ La estabilidad es una propiedad del análisis sobre unos datos concretos; no dic
 
 **Se define o se desarrolla en:**
 
-- [SE-126 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C006 — Segmentación, mercado y alternativas existentes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

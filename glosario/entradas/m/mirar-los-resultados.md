@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Mirar los resultados** (en la literatura, *peeking*) es la decisión de cuándo analizar los datos de un experimento. Si se hace repetidamente y se detiene la prueba al primer resultado favorable, el error real supera al nominal ([SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md)). El término alude al hábito, no a una técnica estadística.
+**Mirar los resultados** (en la literatura, *peeking*) es la decisión de cuándo analizar los datos de un experimento. Si se hace repetidamente y se detiene la prueba al primer resultado favorable, el error real supera al nominal ([SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md)). El término alude al hábito, no a una técnica estadística.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ Es una de las causas más comunes de «ganadores» que no se reproducen. Un equi
 
 Un p-valor está calibrado para un **único análisis planificado**: su garantía (probabilidad de falso positivo del 5 %, por ejemplo) vale si se calcula una vez, con tamaño fijado de antemano. Si se calcula cada día y se detiene al primer «significativo», se da al azar muchas oportunidades de cruzar el umbral, y la probabilidad de que alguna de las miradas lo cruce sea mucho mayor que 5 %. Es el mismo problema de comparaciones múltiples, repartido en el tiempo.
 
-[SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) ofrece dos salidas: **fijar de antemano el tamaño y mirar una sola vez**, o usar **métodos secuenciales** diseñados para monitorear (con umbrales que se ajustan en cada mirada). Lo que no vale es mirar libremente y aplicar la prueba clásica. La disciplina se materializa en el plan del experimento: la hipótesis, la diferencia mínima relevante, el tamaño por rama y la potencia, el calendario de análisis (una mirada o un método secuencial declarado), la población, el criterio de asignación, el intervalo esperado y las decisiones asociadas a cada resultado posible. El plan se fecha antes de empezar y no se reescribe después de mirar los datos.
+[SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) ofrece dos salidas: **fijar de antemano el tamaño y mirar una sola vez**, o usar **métodos secuenciales** diseñados para monitorear (con umbrales que se ajustan en cada mirada). Lo que no vale es mirar libremente y aplicar la prueba clásica. La disciplina se materializa en el plan del experimento: la hipótesis, la diferencia mínima relevante, el tamaño por rama y la potencia, el calendario de análisis (una mirada o un método secuencial declarado), la población, el criterio de asignación, el intervalo esperado y las decisiones asociadas a cada resultado posible. El plan se fecha antes de empezar y no se reescribe después de mirar los datos.
 
 ## Ejemplo
 
@@ -35,7 +35,7 @@ Vigilar métricas de seguridad o de daño durante el experimento es legítimo y 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Resultado](../r/resultado.md), [Experimento de demanda](../e/experimento-de-demanda.md), [Incertidumbre residual](../i/incertidumbre-residual.md), [Prototipo y pregunta](../p/prototipo-y-pregunta.md), [Tamaño y potencia](../t/tamano-y-potencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ Vigilar métricas de seguridad o de daño durante el experimento es legítimo y 
 
 **Se define o se desarrolla en:**
 
-- [SE-127 — Prototipos, experimentos y reducción de incertidumbre](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C007 — Prototipos, experimentos y reducción de incertidumbre](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (50 clases más lo mencionan; las que más):
 
-[SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), [SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md), [SE-304](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-304-patrones-creacionales-estructurales-y-conductuales/README.md), [SE-305](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-305-patrones-funcionales-reactivos-y-concurrentes/README.md), [SE-306](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-306-code-smells-y-diagnostico-contextual/README.md), [SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md), [SE-308](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-308-diseno-para-cambio-prueba-y-operacion/README.md), [SE-309](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md).
+[SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md), [SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md), [SE-P25-C004](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c004-patrones-creacionales-estructurales-y-conductuales/README.md), [SE-P25-C005](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c005-patrones-funcionales-reactivos-y-concurrentes/README.md), [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md), [SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md), [SE-P25-C008](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c008-diseno-para-cambio-prueba-y-operacion/README.md), [SE-P25-C009](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md).
 
 ## Sinónimos y traducción
 

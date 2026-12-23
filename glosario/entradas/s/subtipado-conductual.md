@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **subtipado conductual** es la relación por la cual una subclase puede sustituir a su base sin romper a los clientes: acepta al menos lo mismo y garantiza al menos lo mismo ([SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md)). Es la formalización de Liskov y Wing del principio de sustitución. Se llama conductual porque se refiere al comportamiento prometido, no a la forma de las firmas.
+El **subtipado conductual** es la relación por la cual una subclase puede sustituir a su base sin romper a los clientes: acepta al menos lo mismo y garantiza al menos lo mismo ([SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md)). Es la formalización de Liskov y Wing del principio de sustitución. Se llama conductual porque se refiere al comportamiento prometido, no a la forma de las firmas.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ La herencia sintáctica no basta. Una subclase puede compilar, heredar todos los
 
 ## Cómo funciona
 
-[SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) enuncia tres condiciones:
+[SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) enuncia tres condiciones:
 
 - **Precondición igual o más débil**: la subclase acepta al menos lo mismo que la base.
 - **Postcondición igual o más fuerte**: garantiza al menos lo mismo.
@@ -24,11 +24,11 @@ La razón es la perspectiva del cliente. Quien escribió código contra la base 
 
 La clase da el contraejemplo: una subclase `CalificacionEstricta` que exige `1 ≤ horas ≤ 48` donde la base acepta `0 ≤ horas ≤ 72`. Compila, hereda y rompe llamadas válidas (con 0 horas o con 60). El criterio vale también para versionar servicios: una nueva versión es sustituible por la anterior si acepta más (o igual) y garantiza más (o igual).
 
-Sobre el invariante, [SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) señala un fallo frecuente: el invariante falla lejos de donde se corrompió el estado porque se comprobó al final o cada muchas operaciones; la corrección es comprobarlo en la frontera de cada operación pública, al menos en pruebas.
+Sobre el invariante, [SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) señala un fallo frecuente: el invariante falla lejos de donde se corrompió el estado porque se comprobó al final o cada muchas operaciones; la corrección es comprobarlo en la frontera de cada operación pública, al menos en pruebas.
 
 ## Ejemplo
 
-Base: `calificar(horas)` acepta `0 ≤ horas ≤ 72` y garantiza que la nota queda en `[0, 100]`. Subclase correcta: acepta `0 ≤ horas ≤ 96` (más débil) y garantiza nota en `[0, 100]` con además un mensaje (más fuerte). Subclase incorrecta: acepta `1 ≤ horas ≤ 48` (más fuerte) y puede devolver nota `None` en un caso (postcondición más débil). El código de un cliente que llama con 0 horas fallará con la segunda. (Ejemplo derivado del de [SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md).)
+Base: `calificar(horas)` acepta `0 ≤ horas ≤ 72` y garantiza que la nota queda en `[0, 100]`. Subclase correcta: acepta `0 ≤ horas ≤ 96` (más débil) y garantiza nota en `[0, 100]` con además un mensaje (más fuerte). Subclase incorrecta: acepta `1 ≤ horas ≤ 48` (más fuerte) y puede devolver nota `None` en un caso (postcondición más débil). El código de un cliente que llama con 0 horas fallará con la segunda. (Ejemplo derivado del de [SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -43,7 +43,7 @@ Solo es verificable si los contratos están escritos; con contratos implícitos,
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-158](../../../classes/part-13-especificaciones-contratos-y-modelos/se-158-specification-by-example-y-bdd/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C002](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Base](../b/base.md), [Relación](../r/relacion.md), [Contrato ejecutable](../c/contrato-ejecutable.md), [Invariante](../i/invariante.md), [Invariante de clase](../i/invariante-de-clase.md), [Postcondición](../p/postcondicion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,7 +51,7 @@ Solo es verificable si los contratos están escritos; con contratos implícitos,
 
 **Se define o se desarrolla en:**
 
-- [SE-159 — Contratos, invariantes y diseño por contrato](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C003 — Contratos, invariantes y diseño por contrato](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 ## Sinónimos y traducción
 

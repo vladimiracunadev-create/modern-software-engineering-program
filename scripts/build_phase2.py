@@ -23,6 +23,7 @@ import build_cases  # noqa: E402
 import build_glossary  # noqa: E402
 from cases_data import CASES, count_of, number_word  # noqa: E402
 import cross_references  # noqa: E402
+import curriculum_nav as nav  # noqa: E402
 import legacy_pages  # noqa: E402
 from role_profiles import PROFILES as ROLE_PROFILES  # noqa: E402
 
@@ -591,7 +592,7 @@ def source_registry(program: dict, baseline: dict) -> dict:
                 "source_ids": source_ids,
                 "note": (
                     "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
-                    if lesson["number"] <= 72
+                    if int(part["id"]) <= 5
                     else "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
                 ),
             }
@@ -664,7 +665,7 @@ Este archivo es generado por `scripts/build_phase2.py`. No editar manualmente.
 | Contenido desarrollado | {ps.developed_label()} ({ps.class_ranges(ps.developed_parts())}), pendiente de revisión editorial humana independiente |
 | Borradores publicados | ninguno |
 | Estructura pendiente | ninguna |
-{pending_row}| Alcance de fase 3 | {phase3['classes']} clases (`SE-001`–`SE-180`) |
+{pending_row}| Alcance de fase 3 | {phase3['classes']} clases ({ps.class_ranges(list(ps.PHASE3_PARTS))}) |
 | Alcance de fase 4 | {phase4['classes']} clases ({ps.parts_label(list(ps.PHASE4_PARTS))}) |
 | Horas | {hours_state}; pendientes de validación por contenido |
 | Metadatos de clase | {program['class_count']} archivos generados |
@@ -779,8 +780,8 @@ def site_index(program: dict) -> str:
     scope = program["planned_scope"]
     pending = scope["unpublished_parts"]
     dev_parts = ps.developed_parts()
-    first_class = f"SE-{ps.part_first_class(dev_parts[0]):03d}"
-    last_class = f"SE-{ps.part_last_class(dev_parts[-1]):03d}"
+    first_class = ps.part_first_class(dev_parts[0])
+    last_class = ps.part_last_class(dev_parts[-1])
     notice_text = (
         f"{ps.the_parts(dev_parts).lower().replace('las partes', 'las Partes').replace('la parte', 'la Parte')} "
         f"({ps.class_ranges(dev_parts, markup=False)}) contienen clases desarrolladas; "
@@ -823,7 +824,7 @@ def part_page(part: dict) -> str:
         f'<li><a href="../classes/{lesson["id"]}.html">{lesson["id"]} — {html.escape(lesson["title"])}</a></li>'
         for lesson in part["lessons"]
     )
-    if part["lessons"][-1]["number"] <= 72:
+    if int(part["id"]) <= 5:
         state = "Doce clases desarrolladas como un recorrido pedagógico conectado."
     else:
         state = "Doce clases desarrolladas con texto íntegro, figuras y evidencia reproducible, pendientes de revisión editorial humana independiente."
@@ -914,8 +915,8 @@ def class_page(
     following: dict | None,
 ) -> str:
     source_list = "".join(f"<li><code>{html.escape(source_id)}</code></li>" for source_id in source_ids)
-    previous_link = f'<a href="{previous["id"]}.html">← {previous["id"]}</a>' if previous else '<span>Inicio</span>'
-    following_link = f'<a href="{following["id"]}.html">{following["id"]} →</a>' if following else '<span>Fin</span>'
+    previous_link = f'<a href="{nav.lesson_href(previous)}">← {previous["id"]}</a>' if previous else '<span>Inicio</span>'
+    following_link = f'<a href="{nav.lesson_href(following)}">{following["id"]} →</a>' if following else '<span>Fin</span>'
     navigation = f'<nav class="class-nav" aria-label="Navegación entre clases">{previous_link}<a href="../parts/{part["id"]}.html">Parte {part["id"]}</a><a href="../index.html">Índice</a>{following_link}</nav>'
     lesson_index = next(
         index for index, item in enumerate(part["lessons"]) if item["id"] == lesson["id"]
@@ -975,14 +976,7 @@ def build(check: bool) -> tuple[list[str], list[str]]:
     )
 
     web_catalog = {"generated_on": program["baseline_date"], "classes": []}
-    flat_lessons = [lesson for part in program["parts"] for lesson in part["lessons"]]
-    neighbors = {
-        lesson["id"]: (
-            flat_lessons[index - 1] if index else None,
-            flat_lessons[index + 1] if index + 1 < len(flat_lessons) else None,
-        )
-        for index, lesson in enumerate(flat_lessons)
-    }
+    neighbors = nav.neighbor_map(program["parts"])
     for part in program["parts"]:
         part_dir = ROOT / part["path"]
         editorial_part = ROOT / "content" / f"part-{part['id']}" / "README.md"

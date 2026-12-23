@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **postcondición** es una condición que una operación garantiza al terminar, siempre que se haya cumplido su precondición ([SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md)). Es la mitad de un contrato de diseño en el sentido de Meyer: la precondición es lo que el cliente debe cumplir; la postcondición, lo que el proveedor garantiza a cambio.
+Una **postcondición** es una condición que una operación garantiza al terminar, siempre que se haya cumplido su precondición ([SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md)). Es la mitad de un contrato de diseño en el sentido de Meyer: la precondición es lo que el cliente debe cumplir; la postcondición, lo que el proveedor garantiza a cambio.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ Fija lo que el cliente puede suponer tras la llamada sin tener que mirar cómo s
 
 ## Cómo funciona
 
-[SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) ilustra con `calificar`: tras la llamada, la nota está en el rango permitido y el estado es «calificada». Meyer presenta la postcondición como el **beneficio del cliente** a cambio de cumplir la precondición. Sirve a dos lectores: a la persona, que sabe qué puede suponerse; y al comprobador, que puede verificar en ejecución (con aserciones) o en pruebas que se cumple, sin conocer el cálculo.
+[SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) ilustra con `calificar`: tras la llamada, la nota está en el rango permitido y el estado es «calificada». Meyer presenta la postcondición como el **beneficio del cliente** a cambio de cumplir la precondición. Sirve a dos lectores: a la persona, que sabe qué puede suponerse; y al comprobador, que puede verificar en ejecución (con aserciones) o en pruebas que se cumple, sin conocer el cálculo.
 
-La regla que conecta con la sustitución es la de la herencia: una subclase puede **aceptar al menos lo mismo** (precondición igual o más débil) y **garantizar al menos lo mismo** (postcondición igual o más fuerte). Si refuerza una precondición o debilita una postcondición, los clientes de la clase base se rompen aunque el código compile: es el síntoma que [SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) señala. Es la base contractual del principio de sustitución de Liskov, y conecta con el subtipado conductual.
+La regla que conecta con la sustitución es la de la herencia: una subclase puede **aceptar al menos lo mismo** (precondición igual o más débil) y **garantizar al menos lo mismo** (postcondición igual o más fuerte). Si refuerza una precondición o debilita una postcondición, los clientes de la clase base se rompen aunque el código compile: es el síntoma que [SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) señala. Es la base contractual del principio de sustitución de Liskov, y conecta con el subtipado conductual.
 
 Su límite lo declara la clase: la postcondición solo afirma lo que está escrito. Una operación que duplica una prórroga sin pasar del tope cumple todas las postcondiciones que nadie escribió. Por eso conviene acompañar las postcondiciones con invariantes de clase y con pruebas.
 
 ## Ejemplo
 
-[SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) declara una precondición y una postcondición para la prórroga y pide predecir cuál de dos llamadas falla. Una formulación equivalente, a modo de ilustración:
+[SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) declara una precondición y una postcondición para la prórroga y pide predecir cuál de dos llamadas falla. Una formulación equivalente, a modo de ilustración:
 
 ```python
 def conceder_prorroga(entrega, horas):
@@ -47,7 +47,7 @@ Muchos lenguajes no tienen soporte nativo de contratos y las aserciones se desac
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-158](../../../classes/part-13-especificaciones-contratos-y-modelos/se-158-specification-by-example-y-bdd/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C002](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Condición](../c/condicion.md), [Operación](../o/operacion.md), [Precondición](./precondicion.md), [Contrato ejecutable](../c/contrato-ejecutable.md), [Invariante](../i/invariante.md), [Invariante de clase](../i/invariante-de-clase.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -55,11 +55,11 @@ Muchos lenguajes no tienen soporte nativo de contratos y las aserciones se desac
 
 **Se define o se desarrolla en:**
 
-- [SE-159 — Contratos, invariantes y diseño por contrato](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C003 — Contratos, invariantes y diseño por contrato](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), [SE-114](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-114-scripting-repetible-y-tareas-idempotentes/README.md), [SE-160](../../../classes/part-13-especificaciones-contratos-y-modelos/se-160-modelos-estructurales-conductuales-y-de-informacion/README.md).
+[SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md), [SE-P09-C006](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c006-scripting-repetible-y-tareas-idempotentes/README.md), [SE-P13-C004](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c004-modelos-estructurales-conductuales-y-de-informacion/README.md).
 
 ## Sinónimos y traducción
 

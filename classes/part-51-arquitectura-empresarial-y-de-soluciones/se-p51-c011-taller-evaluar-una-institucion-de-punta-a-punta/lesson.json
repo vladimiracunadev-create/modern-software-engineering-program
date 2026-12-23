@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "SE-P51-C011",
+  "title": "Taller: evaluar una institución de punta a punta",
+  "stage": "E",
+  "part": "51",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "ISO-25010-2023",
+    "IEEE-SWEBOK-4A",
+    "EA-TOGAF",
+    "EA-ARCHIMATE",
+    "EA-BPMN",
+    "EA-DMN",
+    "EA-UML",
+    "EA-ISO-42010",
+    "EA-KRUCHTEN-41",
+    "EA-ATAM",
+    "EA-ZACHMAN",
+    "EA-FEAF",
+    "EA-C4",
+    "EA-ADR",
+    "EA-NYGARD-ADR"
+  ],
+  "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c011-taller-evaluar-una-institucion-de-punta-a-punta"
+}

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **lectura partida** (*torn read*) es la lectura de un valor de varios bytes que mezcla partes de dos escrituras distintas. Es el sentido de [SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md) (interrupciones, concurrencia y estado compartido) en microcontroladores. Aparece cuando la lectura no es atómica y algo (una interrupción) cambia el valor entre sus pasos.
+Una **lectura partida** (*torn read*) es la lectura de un valor de varios bytes que mezcla partes de dos escrituras distintas. Es el sentido de [SE-P22-C005](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md) (interrupciones, concurrencia y estado compartido) en microcontroladores. Aparece cuando la lectura no es atómica y algo (una interrupción) cambia el valor entre sus pasos.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Es un defecto casi invisible: casi siempre da un resultado correcto, y de vez en
 
 ## Cómo funciona
 
-[SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md) da el caso: en un procesador de 8 bits, un valor de 16 bits se lee en dos instrucciones (byte alto y byte bajo). Si la interrupción actualiza el valor entre ambas, el programa obtiene un byte alto antiguo y uno bajo nuevo, o al revés.
+[SE-P22-C005](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md) da el caso: en un procesador de 8 bits, un valor de 16 bits se lee en dos instrucciones (byte alto y byte bajo). Si la interrupción actualiza el valor entre ambas, el programa obtiene un byte alto antiguo y uno bajo nuevo, o al revés.
 
 El resultado suele ser inocuo: si el valor solo se incrementa en uno y el byte bajo no pasa de 255 a 0, el valor leído coincide con el nuevo. Pero cuando el incremento cruza un límite de byte, el valor leído difiere en 255 o 256: un salto grande.
 
@@ -26,11 +26,11 @@ Tres defensas de la clase:
 
 ## Ejemplo
 
-Ilustración numérica: el contador vale `0x00FF` y la interrupción lo sube a `0x0100`. El programa lee el byte alto (`0x00`), llega la interrupción y escribe `0x0100`; luego lee el byte bajo (`0x00`). El valor obtenido es `0x0000`: un salto de 255 hacia atrás, que en un registro de tiempo parecería un reloj que retrocede. Es el tipo de síntoma que [SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md) describe como saltos grandes rarísimos.
+Ilustración numérica: el contador vale `0x00FF` y la interrupción lo sube a `0x0100`. El programa lee el byte alto (`0x00`), llega la interrupción y escribe `0x0100`; luego lee el byte bajo (`0x00`). El valor obtenido es `0x0000`: un salto de 255 hacia atrás, que en un registro de tiempo parecería un reloj que retrocede. Es el tipo de síntoma que [SE-P22-C005](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md) describe como saltos grandes rarísimos.
 
 ## Errores y confusiones comunes
 
-- **Un valor muestra saltos grandes rarísimos:** causa, lectura partida de un valor de varios bytes; corrección, una de las tres defensas ([SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md)).
+- **Un valor muestra saltos grandes rarísimos:** causa, lectura partida de un valor de varios bytes; corrección, una de las tres defensas ([SE-P22-C005](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md)).
 - **Pensar que se resuelve con `volatile`:** impide que el compilador reutilice el valor, pero no hace atómica la lectura.
 - **Aplicarla solo a microcontroladores de 8 bits:** puede ocurrir cada vez que el ancho del valor supera lo que el procesador lee de una vez.
 - **Confundirla con una condición de carrera completa:** es una de sus formas.
@@ -41,7 +41,7 @@ En procesadores que leen el valor completo en una instrucción atómica no ocurr
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Byte](../b/byte.md), [Valor](../v/valor.md), [Atomicidad](../a/atomicidad.md), [Búfer circular](../b/bufer-circular.md), [Rutina de interrupción](../r/rutina-de-interrupcion.md), [Sección crítica](../s/seccion-critica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ En procesadores que leen el valor completo en una instrucción atómica no ocurr
 
 **Se define o se desarrolla en:**
 
-- [SE-269 — Interrupciones, concurrencia y estado compartido](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C005 — Interrupciones, concurrencia y estado compartido](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 ## Sinónimos y traducción
 

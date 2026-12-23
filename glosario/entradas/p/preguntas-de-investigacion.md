@@ -6,15 +6,15 @@
 
 ## Definición
 
-En el programa, las **preguntas de investigación** son las preguntas de una entrevista que piden a la persona relatar episodios concretos, y no opinar, predecir ni confirmar una idea del entrevistador ([SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). No son las preguntas de investigación académicas (la pregunta que guía un estudio), sino el instrumento de campo del descubrimiento de producto.
+En el programa, las **preguntas de investigación** son las preguntas de una entrevista que piden a la persona relatar episodios concretos, y no opinar, predecir ni confirmar una idea del entrevistador ([SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). No son las preguntas de investigación académicas (la pregunta que guía un estudio), sino el instrumento de campo del descubrimiento de producto.
 
 ## Por qué importa
 
-La forma de la pregunta decide si la respuesta es un hecho o cortesía. Una persona amable dirá «sí, me parece útil» a casi cualquier idea. Si las preguntas son guiadas o hipotéticas, el equipo construye con una validación aparente. [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) lo muestra con un síntoma: los docentes dicen «sí» a todo y el panel no se usa.
+La forma de la pregunta decide si la respuesta es un hecho o cortesía. Una persona amable dirá «sí, me parece útil» a casi cualquier idea. Si las preguntas son guiadas o hipotéticas, el equipo construye con una validación aparente. [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) lo muestra con un síntoma: los docentes dicen «sí» a todo y el panel no se usa.
 
 ## Cómo funciona
 
-[SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) clasifica las preguntas por lo que producen:
+[SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) clasifica las preguntas por lo que producen:
 
 - **Sobre el pasado** («cuéntame la última vez que…»): traen hechos.
 - **Guiadas** («¿no crees que sería útil…?»): traen acuerdos.
@@ -38,11 +38,11 @@ Pregunta hipotética: «¿Usarías un panel que muestre quién entregó?». Resp
 
 ## Límites y cuándo no aplica
 
-Los episodios pasados dependen de la memoria y de que la persona tenga uno que contar; para productos sin precedente puede no haberlos. Una buena guía no garantiza una entrevista buena: influyen el tono y la escucha. Los experimentos de [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) usan peticiones y preguntas sintéticas; muestran el método, no su efecto en un equipo real.
+Los episodios pasados dependen de la memoria y de que la persona tenga uno que contar; para productos sin precedente puede no haberlos. Una buena guía no garantiza una entrevista buena: influyen el tono y la escucha. Los experimentos de [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) usan peticiones y preguntas sintéticas; muestran el método, no su efecto en un equipo real.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Agrupar por necesidad](../a/agrupar-por-necesidad.md), [Descomponer la petición](../d/descomponer-la-peticion.md), [Reformular como problema](../r/reformular-como-problema.md), [Rúbrica de investigabilidad](../r/rubrica-de-investigabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,7 +50,7 @@ Los episodios pasados dependen de la memoria y de que la persona tenga uno que c
 
 **Se define o se desarrolla en:**
 
-- [SE-131 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C011 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

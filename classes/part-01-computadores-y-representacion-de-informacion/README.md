@@ -73,25 +73,25 @@ verde. Ningún tiempo local se publica como expectativa de producción.
 
 ### Bloque 1 — Representar información
 
-`SE-013` ubica las capas del computador. `SE-014` introduce bits, bytes, bases y
-orden. `SE-015` muestra por qué carácter, punto de código y byte no son sinónimos.
-`SE-016` explica rango, precisión y redondeo.
+`SE-P01-C001` ubica las capas del computador. `SE-P01-C002` introduce bits, bytes, bases y
+orden. `SE-P01-C003` muestra por qué carácter, punto de código y byte no son sinónimos.
+`SE-P01-C004` explica rango, precisión y redondeo.
 
 **Pregunta de control:** ¿qué significado pertenece a los bits y cuál lo aporta el
 contrato que los interpreta?
 
 ### Bloque 2 — Ejecutar y mover información
 
-`SE-017` sigue instrucciones y registros. `SE-018` introduce localidad y jerarquía de
-memoria. `SE-019` conecta proceso, hilo, interrupción e I/O.
+`SE-P01-C005` sigue instrucciones y registros. `SE-P01-C006` introduce localidad y jerarquía de
+memoria. `SE-P01-C007` conecta proceso, hilo, interrupción e I/O.
 
 **Pregunta de control:** ¿qué estado cambia, quién inicia el cambio y qué señal permite
 observarlo sin confundir modelo con implementación?
 
 ### Bloque 3 — Traducir y administrar la ejecución
 
-`SE-020` recorre fuente, representaciones intermedias y código. `SE-021` estudia
-runtime, máquina virtual, pila, heap y recolección. `SE-022` integra medición,
+`SE-P01-C008` recorre fuente, representaciones intermedias y código. `SE-P01-C009` estudia
+runtime, máquina virtual, pila, heap y recolección. `SE-P01-C010` integra medición,
 rendimiento, energía y límites físicos.
 
 **Pregunta de control:** ¿qué costo fue desplazado del código fuente al compilador,
@@ -99,7 +99,7 @@ runtime, sistema operativo o hardware?
 
 ### Bloque 4 — Integrar evidencia
 
-`SE-023` sigue el analizador local de eventos desde el código hasta señales del proceso. `SE-024` exige un
+`SE-P01-C011` sigue el analizador local de eventos desde el código hasta señales del proceso. `SE-P01-C012` exige un
 informe reproducible con hipótesis rivales, entorno y límites.
 
 **Pregunta de control:** ¿puede otra persona repetir la observación y decir qué no
@@ -114,7 +114,7 @@ cualquier máquina.
 
 ### Bloque 1 — Representar información sin perder significado
 
-#### SE-013 — Arquitectura básica de un computador moderno
+#### SE-P01-C001 — Arquitectura básica de un computador moderno
 
 Construye el mapa inicial: entrada/salida, CPU, memoria, almacenamiento e interfaces.
 Distingue arquitectura visible para el software de microarquitectura interna. El analizador local de eventos se
@@ -122,10 +122,10 @@ usa para seguir una solicitud desde el fuente hasta una salida, declarando qué 
 explica cada transición. Produce `machine-map.md`.
 
 El estudiante anota qué conoce por interfaz y qué solo infiere de la implementación. El
-mapa evita que «la CPU hizo» sustituya una cadena causal. `SE-014` entra en la unidad más
+mapa evita que «la CPU hizo» sustituya una cadena causal. `SE-P01-C002` entra en la unidad más
 pequeña del recorrido y pregunta qué convierte patrones binarios en información.
 
-#### SE-014 — Bits, bytes, bases numéricas y representación
+#### SE-P01-C002 — Bits, bytes, bases numéricas y representación
 
 Explica que un bit no contiene significado por sí solo. El contrato decide si una
 secuencia representa entero, texto, color o instrucción. Se practican conversión
@@ -134,10 +134,10 @@ cuaderno de conversiones verificadas, no una lista de equivalencias memorizadas.
 
 La práctica predice bytes antes de inspeccionarlos y comprueba ida y vuelta, rango y
 orden. Un mismo patrón produce interpretaciones distintas bajo contratos distintos.
-`SE-015` aplica ese principio al texto, donde carácter visible y bytes no coinciden de
+`SE-P01-C003` aplica ese principio al texto, donde carácter visible y bytes no coinciden de
 manera uno-a-uno.
 
-#### SE-015 — Texto, Unicode, codificaciones y mojibake
+#### SE-P01-C003 — Texto, Unicode, codificaciones y mojibake
 
 Separa carácter abstracto, punto de código, unidad de código, secuencia de bytes y
 grafema visible. El analizador local de eventos recibe `Matrícula ✓`; se inspecciona UTF-8, normalización y el
@@ -145,10 +145,10 @@ mecanismo exacto del mojibake. Produce casos de ida y vuelta y una política de 
 
 El estudiante reproduce la degradación decodificando con el contrato incorrecto, en
 lugar de tratarla como caracteres mágicos. También prueba normalización y grafemas que
-ocupan varios puntos de código. `SE-016` conserva la pregunta por representación y la
+ocupan varios puntos de código. `SE-P01-C004` conserva la pregunta por representación y la
 lleva a cantidades y precisión.
 
-#### SE-016 — Enteros, coma flotante, precisión y errores numéricos
+#### SE-P01-C004 — Enteros, coma flotante, precisión y errores numéricos
 
 Compara enteros de ancho fijo con enteros arbitrarios y explica representación de coma
 flotante, redondeo y valores especiales. El analizador local de eventos calcula un promedio que parece exacto y
@@ -157,12 +157,12 @@ frontera y un registro de decisión numérica.
 
 La evidencia incluye desbordamiento conceptual, acumulación de redondeo y comparación
 inadecuada. No se declara «float impreciso» como regla absoluta: se relacionan rango,
-error y dominio. `SE-017` observa cómo esas operaciones se expresan en el contrato de
+error y dominio. `SE-P01-C005` observa cómo esas operaciones se expresan en el contrato de
 instrucciones de una máquina.
 
 ### Bloque 2 — Seguir la ejecución y el movimiento de datos
 
-#### SE-017 — CPU, instrucciones, registros y ciclos de ejecución
+#### SE-P01-C005 — CPU, instrucciones, registros y ciclos de ejecución
 
 Presenta la ISA como contrato software–máquina y la distingue de la implementación.
 Una traza didáctica sigue carga, operación, comparación y salto, mientras pipeline y
@@ -171,10 +171,10 @@ arquitectónico correcto. Produce una traza estado por estado.
 
 Cada paso declara registros y memoria antes y después, evitando confundir bytecode con
 instrucciones físicas. El modelo explica semántica visible, no tiempos exactos de una
-microarquitectura. `SE-018` amplía la traza hacia la jerarquía que alimenta y conserva
+microarquitectura. `SE-P01-C006` amplía la traza hacia la jerarquía que alimenta y conserva
 esos datos.
 
-#### SE-018 — Memoria, cachés, almacenamiento y jerarquías
+#### SE-P01-C006 — Memoria, cachés, almacenamiento y jerarquías
 
 Relaciona latencia, capacidad, costo, persistencia y localidad. El analizador local de eventos procesa datos
 contiguos y dispersos; la medición controla tamaño y repeticiones sin atribuir a una
@@ -183,10 +183,10 @@ jerarquía y un experimento de conjunto de trabajo.
 
 El estudiante predice qué patrón favorece localidad y contrasta la tendencia, registrando
 ruido y entorno. No atribuye la diferencia a un nivel de caché sin contadores adecuados.
-`SE-019` incorpora procesos, planificación y operaciones de entrada/salida que pueden
+`SE-P01-C007` incorpora procesos, planificación y operaciones de entrada/salida que pueden
 hacer esperar a la ejecución.
 
-#### SE-019 — Procesos, hilos, interrupciones y entrada/salida
+#### SE-P01-C007 — Procesos, hilos, interrupciones y entrada/salida
 
 Ubica el aislamiento del proceso, el estado compartido entre hilos, la planificación y
 la frontera de llamada al sistema. El analizador local de eventos pasa de cálculo puro a leer y escribir. Se
@@ -195,12 +195,12 @@ línea temporal causal.
 
 El analizador local de eventos registra creación, lectura, espera, escritura y terminación, diferenciando trabajo
 de CPU de tiempo bloqueado. El estudiante marca qué recursos se comparten y cuáles se
-aíslan. `SE-020` retrocede desde el proceso en marcha para explicar cómo el fuente llegó
+aíslan. `SE-P01-C008` retrocede desde el proceso en marcha para explicar cómo el fuente llegó
 a una forma ejecutable.
 
 ### Bloque 3 — Traducir, administrar y medir la ejecución
 
-#### SE-020 — Compilación, interpretación, bytecode y JIT
+#### SE-P01-C008 — Compilación, interpretación, bytecode y JIT
 
 Rompe la falsa oposición compilado–interpretado: un sistema puede traducir en varias
 etapas. Con `ast` y `dis`, el analizador local de eventos se observa como fuente, árbol y bytecode de CPython;
@@ -209,10 +209,10 @@ artefactos y decisiones por etapa.
 
 La comparación muestra que traducción anticipada y ejecución por un runtime pueden
 coexistir. El estudiante conserva versión y artefacto, y señala qué optimización no
-observó. `SE-021` estudia los servicios que mantienen tipos, llamadas, errores y memoria
+observó. `SE-P01-C009` estudia los servicios que mantienen tipos, llamadas, errores y memoria
 durante esa ejecución.
 
-#### SE-021 — Runtimes, máquinas virtuales y recolección de basura
+#### SE-P01-C009 — Runtimes, máquinas virtuales y recolección de basura
 
 Explica los servicios que sostienen ejecución: carga, tipos, excepciones, llamadas,
 asignación y memoria automática. Se comparan conteo de referencias y trazado, y se
@@ -221,10 +221,10 @@ produce un mapa de vida de objetos.
 
 El analizador local de eventos crea referencias, ciclos y recursos externos para distinguir alcanzabilidad de
 liberación y liberación de cierre oportuno. La evidencia no promete cuándo ocurrirá una
-colección. `SE-022` transforma todas estas capas en preguntas medibles sobre tiempo,
+colección. `SE-P01-C010` transforma todas estas capas en preguntas medibles sobre tiempo,
 trabajo y recursos.
 
-#### SE-022 — Rendimiento, consumo energético y límites físicos
+#### SE-P01-C010 — Rendimiento, consumo energético y límites físicos
 
 Convierte “rápido” en latencia, throughput y trabajo útil bajo condiciones declaradas.
 Se controla calentamiento, ruido y variación; la energía se trata como una frontera de
@@ -233,12 +233,12 @@ de benchmark y un análisis de cuello de botella.
 
 El estudiante formula una hipótesis, controla carga y entorno, reporta distribución y
 declara qué señal energética no tiene disponible. Optimizar sin perfil se rechaza.
-`SE-023` reunirá representación, traducción, proceso y recursos en una observación de
+`SE-P01-C011` reunirá representación, traducción, proceso y recursos en una observación de
 extremo a extremo.
 
 ### Bloque 4 — Integrar observaciones y sostener una conclusión
 
-#### SE-023 — Taller: observar un programa desde el código hasta la máquina
+#### SE-P01-C011 — Taller: observar un programa desde el código hasta la máquina
 
 Integra las diez lentes. El estudiante ejecuta únicamente el analizador local de eventos, inspecciona bytes,
 AST, bytecode, proceso, tiempo y memoria, y mantiene una columna separada para aquello
@@ -246,10 +246,10 @@ que infiere. Una revisión cruzada intenta reconstruir tres hallazgos.
 
 El taller alinea artefactos en una sola historia y obliga a citar la herramienta o
 interfaz que sustenta cada observación. Una contradicción no se oculta: genera una nueva
-hipótesis. `SE-024` convierte esa práctica guiada en una investigación pequeña elegida y
+hipótesis. `SE-P01-C012` convierte esa práctica guiada en una investigación pequeña elegida y
 defendida por el estudiante.
 
-#### SE-024 — Proyecto: informe reproducible de comportamiento y recursos
+#### SE-P01-C012 — Proyecto: informe reproducible de comportamiento y recursos
 
 El proyecto formula una pregunta propia sobre representación o recursos, compara dos
 hipótesis y entrega código mínimo, datos, entorno, resultados y límites. La aprobación
@@ -264,18 +264,18 @@ multiplataforma y el entorno operativo pasa de contexto a objeto explícito de d
 
 | Clase | Evidencia principal |
 | --- | --- |
-| [SE-013](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-013-arquitectura-basica-de-un-computador-moderno/README.md) | mapa de capas y contratos |
-| [SE-014](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-014-bits-bytes-bases-numericas-y-representacion/README.md) | cuaderno de representaciones |
-| [SE-015](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-015-texto-unicode-codificaciones-y-mojibake/README.md) | laboratorio de codificación |
-| [SE-016](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-016-enteros-coma-flotante-precision-y-errores-numericos/README.md) | decisión numérica y pruebas límite |
-| [SE-017](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-017-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md) | traza de instrucciones |
-| [SE-018](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-018-memoria-caches-almacenamiento-y-jerarquias/README.md) | mapa y experimento de memoria |
-| [SE-019](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md) | línea temporal de proceso e I/O |
-| [SE-020](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-020-compilacion-interpretacion-bytecode-y-jit/README.md) | mapa de traducción |
-| [SE-021](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-021-runtimes-maquinas-virtuales-y-recoleccion-de-basura/README.md) | mapa de runtime y objetos |
-| [SE-022](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md) | protocolo de medición |
-| [SE-023](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-023-taller-observar-un-programa-desde-el-codigo-hasta-la-maquina/README.md) | dossier de observación vertical |
-| [SE-024](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-024-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md) | informe reproducible revisado |
+| [SE-P01-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c001-arquitectura-basica-de-un-computador-moderno/README.md) | mapa de capas y contratos |
+| [SE-P01-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c002-bits-bytes-bases-numericas-y-representacion/README.md) | cuaderno de representaciones |
+| [SE-P01-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c003-texto-unicode-codificaciones-y-mojibake/README.md) | laboratorio de codificación |
+| [SE-P01-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c004-enteros-coma-flotante-precision-y-errores-numericos/README.md) | decisión numérica y pruebas límite |
+| [SE-P01-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c005-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md) | traza de instrucciones |
+| [SE-P01-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c006-memoria-caches-almacenamiento-y-jerarquias/README.md) | mapa y experimento de memoria |
+| [SE-P01-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md) | línea temporal de proceso e I/O |
+| [SE-P01-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c008-compilacion-interpretacion-bytecode-y-jit/README.md) | mapa de traducción |
+| [SE-P01-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c009-runtimes-maquinas-virtuales-y-recoleccion-de-basura/README.md) | mapa de runtime y objetos |
+| [SE-P01-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) | protocolo de medición |
+| [SE-P01-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c011-taller-observar-un-programa-desde-el-codigo-hasta-la-maquina/README.md) | dossier de observación vertical |
+| [SE-P01-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md) | informe reproducible revisado |
 
 ## Proyecto integrador y criterio de salida
 

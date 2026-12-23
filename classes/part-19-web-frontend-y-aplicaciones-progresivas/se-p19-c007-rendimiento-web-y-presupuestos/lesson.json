@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P19-C007",
+  "title": "Rendimiento web y presupuestos",
+  "stage": "D",
+  "part": "19",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "W3C-WCAG",
+    "IETF-RFC-9110"
+  ],
+  "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos"
+}

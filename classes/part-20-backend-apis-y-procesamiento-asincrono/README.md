@@ -39,9 +39,9 @@ Al finalizar podrás defender un servicio con una frontera declarada, una polít
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas deterministas fueron idénticas en ambos sistemas. Las diferencias que se informan como resultados son cinco: los tiempos de servidor local y de lectura de archivos (por ejemplo, 40 solicitudes de 50 ms tardaron 3,42 s en Windows y 2,60 s en Ubuntu con un solo hilo, y 0,16 s y 0,14 s con un hilo por solicitud), las consultas al origen sin protección en una estampida de 200 hilos (169 a 189 en Windows y 46 a 129 en Ubuntu, frente a 1 con una sola carga en vuelo), el resultado de la prueba de nombres de archivo hostiles (3 de 12 escapan del directorio en Windows y 2 de 12 en Ubuntu porque Windows trata la barra invertida como separador), el orden de impresión de una carrera de ocho hilos y los tiempos de comparación de firmas, que son ruido de un intérprete y no prueban nada sobre canales laterales.
 
-Los experimentos son: latencia de una cadena síncrona frente a una diferida, 24 escenarios de caída de un alta con y sin outbox y tres servidores HTTP locales (`SE-241`); un GET con efecto frente a un rastreador, la actualización perdida con y sin `If-Match` y la paginación por desplazamiento frente a la paginación por clave (`SE-242`); bytes y viajes de una pantalla en tres estilos, consultas N+1 y coste de consultas anidadas (`SE-243`); 14 cargas JSON límite contra dos validadores, 283 mutaciones de una respuesta y reintentos según la clasificación del error (`SE-244`); ocho ataques a un token, identificadores secuenciales y aleatorios con y sin comprobación de dueño y cobertura de una política de 48 decisiones (`SE-245`); duplicados con y sin clave de idempotencia, una tormenta de reintentos y la ventana de la clave (`SE-246`); efectos duplicados en una cola con visibilidad, espera frente a la teoría M/M/1 y un mensaje venenoso (`SE-247`); memoria por trozos, subida reanudable y nombres hostiles con bombas de descompresión (`SE-248`); aciertos y obsolescencia de una caché, una estampida y cuatro limitadores (`SE-249`); sondeos de vida, apagado con drenaje y calentamiento (`SE-250`); tres suites contra una API con diez defectos, reintroducción de cada defecto e inyección SQL (`SE-251`); y caídas inyectadas, alertas por tasa de consumo y deriva de un contrato de 12 rutas (`SE-252`).
+Los experimentos son: latencia de una cadena síncrona frente a una diferida, 24 escenarios de caída de un alta con y sin outbox y tres servidores HTTP locales (`SE-P20-C001`); un GET con efecto frente a un rastreador, la actualización perdida con y sin `If-Match` y la paginación por desplazamiento frente a la paginación por clave (`SE-P20-C002`); bytes y viajes de una pantalla en tres estilos, consultas N+1 y coste de consultas anidadas (`SE-P20-C003`); 14 cargas JSON límite contra dos validadores, 283 mutaciones de una respuesta y reintentos según la clasificación del error (`SE-P20-C004`); ocho ataques a un token, identificadores secuenciales y aleatorios con y sin comprobación de dueño y cobertura de una política de 48 decisiones (`SE-P20-C005`); duplicados con y sin clave de idempotencia, una tormenta de reintentos y la ventana de la clave (`SE-P20-C006`); efectos duplicados en una cola con visibilidad, espera frente a la teoría M/M/1 y un mensaje venenoso (`SE-P20-C007`); memoria por trozos, subida reanudable y nombres hostiles con bombas de descompresión (`SE-P20-C008`); aciertos y obsolescencia de una caché, una estampida y cuatro limitadores (`SE-P20-C009`); sondeos de vida, apagado con drenaje y calentamiento (`SE-P20-C010`); tres suites contra una API con diez defectos, reintroducción de cada defecto e inyección SQL (`SE-P20-C011`); y caídas inyectadas, alertas por tasa de consumo y deriva de un contrato de 12 rutas (`SE-P20-C012`).
 
-Los parámetros (las latencias de 8, 400 y 150 ms, los porcentajes de caída del 5, 8 y 20 %, la capacidad de 400 solicitudes por segundo, el 1 % de mensajes venenosos, la popularidad Zipf, el SLO de 99,5 %, los diez defectos de la API del taller y las 200 mutaciones de un contrato) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Los validadores, las suites y las comprobaciones se escribieron mirando los casos que miden, así que su acierto es optimista. No se usó ninguna herramienta de producción (un corredor de mensajes, un orquestador, un proxy, un proveedor de identidad, un servidor GraphQL), no se auditó ninguna API y no se midió a nadie. Algunas fuentes citadas por título no tienen enlace porque no se pudo verificar su dirección en esta ejecución (sin acceso de red autorizado): RFC 9457, RFC 6585, RFC 7519, RFC 8725, RFC 5789, el OWASP API Security Top 10, la guía de subida de archivos de OWASP, la documentación de claves de idempotencia de Stripe y de Amazon, los borradores del IETF sobre `Idempotency-Key` y `RateLimit`, la documentación de sondeos y terminación de Kubernetes, el principio de desechabilidad de Twelve-Factor, el patrón outbox, el protocolo tus, la tesis de Fielding, la documentación de gRPC y de colas de AWS, el artículo de estampida de caché y el de la fórmula de Little. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-252` define el servicio y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (las latencias de 8, 400 y 150 ms, los porcentajes de caída del 5, 8 y 20 %, la capacidad de 400 solicitudes por segundo, el 1 % de mensajes venenosos, la popularidad Zipf, el SLO de 99,5 %, los diez defectos de la API del taller y las 200 mutaciones de un contrato) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Los validadores, las suites y las comprobaciones se escribieron mirando los casos que miden, así que su acierto es optimista. No se usó ninguna herramienta de producción (un corredor de mensajes, un orquestador, un proxy, un proveedor de identidad, un servidor GraphQL), no se auditó ninguna API y no se midió a nadie. Algunas fuentes citadas por título no tienen enlace porque no se pudo verificar su dirección en esta ejecución (sin acceso de red autorizado): RFC 9457, RFC 6585, RFC 7519, RFC 8725, RFC 5789, el OWASP API Security Top 10, la guía de subida de archivos de OWASP, la documentación de claves de idempotencia de Stripe y de Amazon, los borradores del IETF sobre `Idempotency-Key` y `RateLimit`, la documentación de sondeos y terminación de Kubernetes, el principio de desechabilidad de Twelve-Factor, el patrón outbox, el protocolo tus, la tesis de Fielding, la documentación de gRPC y de colas de AWS, el artículo de estampida de caché y el de la fórmula de Little. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P20-C012` define el servicio y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -49,81 +49,81 @@ La plataforma de entregas mantiene una pregunta estable mientras cambian los mec
 
 ### Bloque 1 — Fronteras e interfaces
 
-#### SE-241 — Responsabilidades y fronteras del backend
+#### SE-P20-C001 — Responsabilidades y fronteras del backend
 
 Qué hace el servidor antes y después de responder decide la latencia que ve el cliente y los estados que quedan tras una caída. La clase mide cuántas solicitudes superan un tiempo máximo en una cadena síncrona y en una que guarda y encola, enumera los 24 puntos de caída de un alta de tres pasos y compara tres servidores locales reales.
 
-El estudiante entrega el reparto de responsabilidades del alta y su frontera de confirmación. `SE-242` pregunta cómo se nombran los recursos que esa frontera expone.
+El estudiante entrega el reparto de responsabilidades del alta y su frontera de confirmación. `SE-P20-C002` pregunta cómo se nombran los recursos que esa frontera expone.
 
-#### SE-242 — REST y semántica de recursos
+#### SE-P20-C002 — REST y semántica de recursos
 
 Un método HTTP es una promesa que los intermediarios asumen sin preguntar. La clase mide qué borra un rastreador de enlaces si el borrado es un GET, qué pierde un PUT sin precondición frente a `If-Match` y qué repite la paginación por desplazamiento frente a la paginación por clave.
 
-El estudiante entrega la tabla método × propiedad de cada operación. `SE-243` pregunta cuándo REST deja de ser la forma adecuada.
+El estudiante entrega la tabla método × propiedad de cada operación. `SE-P20-C003` pregunta cuándo REST deja de ser la forma adecuada.
 
-#### SE-243 — RPC, GraphQL y selección de interfaz
+#### SE-P20-C003 — RPC, GraphQL y selección de interfaz
 
 Cada estilo de interfaz mueve el costo de sitio. La clase mide los bytes y viajes de una pantalla en tres estilos, cuenta las consultas SQL de un resolvedor con y sin lotes y calcula cuántos nodos permite resolver un límite de profundidad y cuánto tráfico legítimo rechaza.
 
-El estudiante entrega la decisión de estilo por superficie con una condición que la revertiría. `SE-244` pregunta cómo se valida lo que llega por cualquiera de ellas.
+El estudiante entrega la decisión de estilo por superficie con una condición que la revertiría. `SE-P20-C004` pregunta cómo se valida lo que llega por cualquiera de ellas.
 
 ### Bloque 2 — Contratos e identidad
 
-#### SE-244 — Validación, errores y contratos consistentes
+#### SE-P20-C004 — Validación, errores y contratos consistentes
 
 Una validación que no cuenta los casos límite deja pasar lo que parece válido. La clase mide 14 cargas JSON contra un validador ingenuo y uno estricto, 283 mutaciones de una respuesta contra cuatro capas de comprobación y la carga adicional de reintentar todo frente a clasificar los errores.
 
-El estudiante entrega la lista de permitidos, la forma única de error y la clasificación de reintentos. `SE-245` pregunta quién hace la solicitud.
+El estudiante entrega la lista de permitidos, la forma única de error y la clasificación de reintentos. `SE-P20-C005` pregunta quién hace la solicitud.
 
-#### SE-245 — Autenticación, autorización y contexto
+#### SE-P20-C005 — Autenticación, autorización y contexto
 
 Un token válido solo dice quién lo emitió. La clase ataca un verificador con ocho tokens, mide las filas ajenas que obtiene un alumno con identificadores secuenciales y aleatorios con y sin comprobación de dueño y calcula qué decisiones de una política de 48 celdas protege cada suite.
 
-El estudiante entrega la política con denegación por defecto y el origen de cada dato de identidad. `SE-246` pregunta qué ocurre cuando una solicitud autorizada se repite.
+El estudiante entrega la política con denegación por defecto y el origen de cada dato de identidad. `SE-P20-C006` pregunta qué ocurre cuando una solicitud autorizada se repite.
 
 ### Bloque 3 — Repetición y trabajo diferido
 
-#### SE-246 — Idempotencia, reintentos y deduplicación
+#### SE-P20-C006 — Idempotencia, reintentos y deduplicación
 
 Un tiempo agotado no dice si la operación ocurrió. La clase mide los duplicados tras perder la respuesta con y sin clave de idempotencia, simula una tormenta de reintentos con tres políticas y calcula qué fracción de los reintentos llega tras caducar la clave.
 
-El estudiante entrega la clave, su huella y su retención con la política de reintento. `SE-247` aplica la idea al trabajo diferido.
+El estudiante entrega la clave, su huella y su retención con la política de reintento. `SE-P20-C007` aplica la idea al trabajo diferido.
 
-#### SE-247 — Jobs, colas y procesamiento diferido
+#### SE-P20-C007 — Jobs, colas y procesamiento diferido
 
 Ninguna cola entrega exactamente una vez. La clase mide los efectos duplicados de dos handlers cuando los trabajadores caen, compara la espera simulada con la teoría de una cola M/M/1 y observa cómo un mensaje venenoso acapara a los trabajadores según la política de reintento.
 
-El estudiante entrega el contrato del trabajo con estados, intentos, plazo y cola de muertos. `SE-248` trata el trabajo más pesado, los archivos.
+El estudiante entrega el contrato del trabajo con estados, intentos, plazo y cola de muertos. `SE-P20-C008` trata el trabajo más pesado, los archivos.
 
-#### SE-248 — Archivos, streaming y cargas extensas
+#### SE-P20-C008 — Archivos, streaming y cargas extensas
 
 Un archivo es la entrada más grande y menos fiable. La clase mide el pico de memoria al leer un archivo entero y por trozos, compara reiniciar con reanudar una subida con caídas frecuentes, detecta un archivo truncado y prueba doce nombres hostiles y una bomba de descompresión en dos sistemas.
 
-El estudiante entrega el contrato de la subida con trozo, plazo y límites. `SE-249` protege el servicio de la avalancha de solicitudes.
+El estudiante entrega el contrato de la subida con trozo, plazo y límites. `SE-P20-C009` protege el servicio de la avalancha de solicitudes.
 
 ### Bloque 4 — Protección y operación
 
-#### SE-249 — Caching, rate limiting y protección
+#### SE-P20-C009 — Caching, rate limiting y protección
 
 Cachear compra velocidad con obsolescencia y limitar compra disponibilidad con rechazos. La clase mide aciertos y lecturas obsoletas en nueve configuraciones, reproduce una estampida de 200 hilos y compara cuatro limitadores ante una ráfaga en el borde de la ventana.
 
-El estudiante entrega la política de caché y de límites por identidad. `SE-250` pregunta cómo se sabe que el servicio está listo y cómo se apaga.
+El estudiante entrega la política de caché y de límites por identidad. `SE-P20-C010` pregunta cómo se sabe que el servicio está listo y cómo se apaga.
 
-#### SE-250 — Health, readiness y shutdown ordenado
+#### SE-P20-C010 — Health, readiness y shutdown ordenado
 
 Un sondeo de vida que consulta una dependencia convierte su caída en una cascada de reinicios. La clase mide los reinicios de dos diseños de sondeos, cuenta las solicitudes perdidas al apagar un servidor local con y sin drenaje y compara tres criterios para recibir tráfico con la caché fría.
 
-El estudiante entrega los tres sondeos y el contrato de apagado. `SE-251` aplica todo el recorrido a una API defectuosa.
+El estudiante entrega los tres sondeos y el contrato de apagado. `SE-P20-C011` aplica todo el recorrido a una API defectuosa.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-251 — Taller: reparar una API insegura e inconsistente
+#### SE-P20-C011 — Taller: reparar una API insegura e inconsistente
 
 Una API puede superar su camino feliz con diez defectos. El taller mide qué ven tres suites, reintroduce cada defecto tras repararlo para saber qué suite lo detecta, descubre un defecto dormido que ninguna ve y mide doce cargas de inyección contra SQL concatenado y parametrizado.
 
-El estudiante entrega el registro de reparación con pruebas de regresión y la lista de defectos dormidos. `SE-252` integra todo en un servicio contractual.
+El estudiante entrega el registro de reparación con pruebas de regresión y la lista de defectos dormidos. `SE-P20-C012` integra todo en un servicio contractual.
 
-#### SE-252 — Proyecto: servicio contractual operable
+#### SE-P20-C012 — Proyecto: servicio contractual operable
 
 Un contrato solo vale si una comprobación detecta la deriva, y la operabilidad solo vale si las alertas saltan a tiempo. El proyecto inyecta caídas en dos diseños y comprueba cuatro invariantes, calcula alertas por tasa de consumo en tres incidentes y mide qué capas detectan 189 mutaciones de un contrato de 12 rutas.
 
@@ -133,22 +133,22 @@ El estudiante entrega el contrato, la inyección de caídas, las alertas y la li
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-241](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-241-responsabilidades-y-fronteras-del-backend/) | Responsabilidades y fronteras del backend | ¿Qué se confirma ahora y qué después? | `boundary-log.md` con fronteras, caídas y servidores |
-| [SE-242](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-242-rest-y-semantica-de-recursos/) | REST y semántica de recursos | ¿Qué garantiza cada método a quien lo repite o lo cachea? | `rest-log.md` con métodos, concurrencia y paginación |
-| [SE-243](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-243-rpc-graphql-y-seleccion-de-interfaz/) | RPC, GraphQL y selección de interfaz | ¿Cuántos viajes, bytes y consultas cuesta una pantalla? | `interface-log.md` con estilos, N+1 y coste |
-| [SE-244](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-244-validacion-errores-y-contratos-consistentes/) | Validación, errores y contratos consistentes | ¿Qué se rechaza, cómo se cuenta y qué se reintenta? | `contract-log.md` con cargas, deriva y reintentos |
-| [SE-245](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-245-autenticacion-autorizacion-y-contexto/) | Autenticación, autorización y contexto | ¿Quién pide, qué le corresponde y en qué contexto? | `access-log.md` con ataques, objetos y política |
-| [SE-246](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/) | Idempotencia, reintentos y deduplicación | ¿Cómo sabe el servidor que esta solicitud ya ocurrió? | `retry-log.md` con duplicados, tormenta y ventana |
-| [SE-247](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-247-jobs-colas-y-procesamiento-diferido/) | Jobs, colas y procesamiento diferido | ¿Qué pasa si el trabajador cae, si hay más trabajo que trabajadores o si un trabajo nunca termina? | `queue-log.md` con duplicados, espera y venenosos |
-| [SE-248](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/) | Archivos, streaming y cargas extensas | ¿Qué pasa cuando el archivo es enorme, se corta o es hostil? | `files-log.md` con memoria, reanudación y límites |
-| [SE-249](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/) | Caching, rate limiting y protección | ¿Qué se reutiliza, qué se limita y qué ocurre en el borde? | `protection-log.md` con caché, estampida y limitadores |
-| [SE-250](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-250-health-readiness-y-shutdown-ordenado/) | Health, readiness y shutdown ordenado | ¿Está vivo, está listo y cómo se retira sin cortar nada? | `ops-log.md` con sondeos, apagado y calentamiento |
-| [SE-251](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-251-taller-reparar-una-api-insegura-e-inconsistente/) | Taller: reparar una API insegura e inconsistente | ¿Qué defectos ve cada tipo de prueba y cuáles ninguna? | `workshop-log.md` con la matriz defecto × suite |
-| [SE-252](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-252-proyecto-servicio-contractual-operable/) | Proyecto: servicio contractual operable | ¿Qué promete el servicio y cómo demuestro que lo cumple aun si algo cae? | `service-log.md`, contrato y comprobador |
+| [SE-P20-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/) | Responsabilidades y fronteras del backend | ¿Qué se confirma ahora y qué después? | `boundary-log.md` con fronteras, caídas y servidores |
+| [SE-P20-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/) | REST y semántica de recursos | ¿Qué garantiza cada método a quien lo repite o lo cachea? | `rest-log.md` con métodos, concurrencia y paginación |
+| [SE-P20-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c003-rpc-graphql-y-seleccion-de-interfaz/) | RPC, GraphQL y selección de interfaz | ¿Cuántos viajes, bytes y consultas cuesta una pantalla? | `interface-log.md` con estilos, N+1 y coste |
+| [SE-P20-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c004-validacion-errores-y-contratos-consistentes/) | Validación, errores y contratos consistentes | ¿Qué se rechaza, cómo se cuenta y qué se reintenta? | `contract-log.md` con cargas, deriva y reintentos |
+| [SE-P20-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c005-autenticacion-autorizacion-y-contexto/) | Autenticación, autorización y contexto | ¿Quién pide, qué le corresponde y en qué contexto? | `access-log.md` con ataques, objetos y política |
+| [SE-P20-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/) | Idempotencia, reintentos y deduplicación | ¿Cómo sabe el servidor que esta solicitud ya ocurrió? | `retry-log.md` con duplicados, tormenta y ventana |
+| [SE-P20-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c007-jobs-colas-y-procesamiento-diferido/) | Jobs, colas y procesamiento diferido | ¿Qué pasa si el trabajador cae, si hay más trabajo que trabajadores o si un trabajo nunca termina? | `queue-log.md` con duplicados, espera y venenosos |
+| [SE-P20-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/) | Archivos, streaming y cargas extensas | ¿Qué pasa cuando el archivo es enorme, se corta o es hostil? | `files-log.md` con memoria, reanudación y límites |
+| [SE-P20-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/) | Caching, rate limiting y protección | ¿Qué se reutiliza, qué se limita y qué ocurre en el borde? | `protection-log.md` con caché, estampida y limitadores |
+| [SE-P20-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c010-health-readiness-y-shutdown-ordenado/) | Health, readiness y shutdown ordenado | ¿Está vivo, está listo y cómo se retira sin cortar nada? | `ops-log.md` con sondeos, apagado y calentamiento |
+| [SE-P20-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-taller-reparar-una-api-insegura-e-inconsistente/) | Taller: reparar una API insegura e inconsistente | ¿Qué defectos ve cada tipo de prueba y cuáles ninguna? | `workshop-log.md` con la matriz defecto × suite |
+| [SE-P20-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/) | Proyecto: servicio contractual operable | ¿Qué promete el servicio y cómo demuestro que lo cumple aun si algo cae? | `service-log.md`, contrato y comprobador |
 
 ## Proyecto integrador
 
-El proyecto **[SE-252](./se-252-proyecto-servicio-contractual-operable/README.md)** entrega un servicio con contrato comprobable: alta con clave de idempotencia y outbox, trabajo diferido con handler idempotente, errores de forma única, política de acceso con denegación por defecto, límites, sondeos y apagado ordenado. Lo acompañan la inyección de caídas con cuatro invariantes en dos diseños, un SLO con alertas por tasa de consumo, un comprobador de conformidad con sus mutaciones y la lista de promesas comprobadas, declaradas y supuestas. Se acompaña de los límites declarados: qué fallos no se inyectaron y qué cambios de significado no detecta el comprobador.
+El proyecto **[SE-P20-C012](./se-p20-c012-proyecto-servicio-contractual-operable/README.md)** entrega un servicio con contrato comprobable: alta con clave de idempotencia y outbox, trabajo diferido con handler idempotente, errores de forma única, política de acceso con denegación por defecto, límites, sondeos y apagado ordenado. Lo acompañan la inyección de caídas con cuatro invariantes en dos diseños, un SLO con alertas por tasa de consumo, un comprobador de conformidad con sus mutaciones y la lista de promesas comprobadas, declaradas y supuestas. Se acompaña de los límites declarados: qué fallos no se inyectaron y qué cambios de significado no detecta el comprobador.
 
 ## Criterios de salida
 

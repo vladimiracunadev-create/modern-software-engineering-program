@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **necesidad** es el resultado que una persona busca, expresado desde su perspectiva y sin nombrar la solución («necesito… para…») ([SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md)). Se distingue del requisito, que es una decisión del equipo sobre cómo satisfacerla.
+Una **necesidad** es el resultado que una persona busca, expresado desde su perspectiva y sin nombrar la solución («necesito… para…») ([SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md)). Se distingue del requisito, que es una decisión del equipo sobre cómo satisfacerla.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una necesidad bien formulada no menciona la solución y deja abiertas varias res
 
 ## Cómo funciona
 
-[SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md) cita el Service Manual del gobierno británico, que propone redactar las necesidades como «**necesito / quiero / espero… para…**», con palabras que la persona reconocería, basadas en evidencia y centradas en su problema, no en una solución. Su ejemplo es útil: la necesidad es un **recordatorio**, no un correo ni una carta; el correo y la carta son soluciones posibles.
+[SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md) cita el Service Manual del gobierno británico, que propone redactar las necesidades como «**necesito / quiero / espero… para…**», con palabras que la persona reconocería, basadas en evidencia y centradas en su problema, no en una solución. Su ejemplo es útil: la necesidad es un **recordatorio**, no un correo ni una carta; el correo y la carta son soluciones posibles.
 
 En la plataforma de entregas: «necesito saber que mi entrega llegó para no repetirla». Admite una confirmación en pantalla, un correo, un recibo descargable o un indicador de estado. Cada una es un requisito posible; la necesidad es una sola. La formulación tiene dos partes: **lo que la persona necesita** (saber que llegó) y **para qué** (no repetirla); el «para qué» es lo que permite juzgar si una solución sirve.
 
@@ -22,7 +22,7 @@ La clase conecta con el resto del descubrimiento: las peticiones se descomponen 
 
 ## Ejemplo
 
-Petición: «un correo de confirmación al entregar». Necesidad: «necesito saber que mi entrega llegó para no repetirla». Opciones: confirmación en pantalla con hora, correo, recibo con identificador, estado visible en la lista. Si se descubre que la mayoría entrega desde el móvil con conexión inestable y no revisa el correo, la confirmación en pantalla con recibo guardado sirve mejor que el correo. (Ilustración del enfoque de [SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md).)
+Petición: «un correo de confirmación al entregar». Necesidad: «necesito saber que mi entrega llegó para no repetirla». Opciones: confirmación en pantalla con hora, correo, recibo con identificador, estado visible en la lista. Si se descubre que la mayoría entrega desde el móvil con conexión inestable y no revisa el correo, la confirmación en pantalla con recibo guardado sirve mejor que el correo. (Ilustración del enfoque de [SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Las necesidades se infieren y se contrastan; son hipótesis hasta que las person
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Evidencia](../e/evidencia.md), [Resultado](../r/resultado.md), [Causa y evidencia](../c/causa-y-evidencia.md), [Oportunidades](../o/oportunidades.md), [Problemas](../p/problemas.md), [Síntomas y peticiones](../s/sintomas-y-peticiones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Las necesidades se infieren y se contrastan; son hipótesis hasta que las person
 
 **Se define o se desarrolla en:**
 
-- [SE-121 — Problemas, síntomas, necesidades y oportunidades](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C001 — Problemas, síntomas, necesidades y oportunidades](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (90 clases más lo mencionan; las que más):
 
-[SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md), [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md), [SE-433](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-433-modelos-de-calidad-y-atributos-medibles/README.md), [SE-615](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md), [SE-122](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-122-usuarios-actores-trabajos-y-contextos/README.md), [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md).
+[SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md), [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md), [SE-P36-C001](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c001-modelos-de-calidad-y-atributos-medibles/README.md), [SE-P51-C003](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c003-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md), [SE-P10-C002](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c002-usuarios-actores-trabajos-y-contextos/README.md), [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md).
 
 **Aparece en los casos de estudio:** [WhatsApp](../../../casos/exito/whatsapp.md), [CrowdStrike](../../../casos/fallo/crowdstrike.md), [Therac-25](../../../casos/fallo/therac-25.md), [Quibi](../../../casos/fallo/quibi.md), [Ariane 5, vuelo 501](../../../casos/fallo/ariane-5-vuelo-501.md).
 

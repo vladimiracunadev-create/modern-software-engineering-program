@@ -6,7 +6,7 @@
 
 ## Definición
 
-En ingeniería de requisitos, una **contradicción** es una relación entre requisitos que no pueden cumplirse todos a la vez, directamente o a través de otros. Es el sentido de [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md), que la sitúa junto a la ambigüedad y la incompletitud como los tres defectos clásicos de una especificación. [SE-560](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/README.md) usa la misma idea para instrucciones dadas a un modelo: las reglas contradictorias provocan elecciones arbitrarias entre ellas.
+En ingeniería de requisitos, una **contradicción** es una relación entre requisitos que no pueden cumplirse todos a la vez, directamente o a través de otros. Es el sentido de [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md), que la sitúa junto a la ambigüedad y la incompletitud como los tres defectos clásicos de una especificación. [SE-P46-C008](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c008-context-engineering-y-reduccion-de-ambiguedad/README.md) usa la misma idea para instrucciones dadas a un modelo: las reglas contradictorias provocan elecciones arbitrarias entre ellas.
 
 ## Por qué importa
 
@@ -14,28 +14,28 @@ Cambia cuándo se descubre que algo no se puede construir. Requisitos incompatib
 
 ## Cómo funciona
 
-[SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) distingue dos formas. La **contradicción directa** («guardar» frente a «no guardar») es rara y se ve a simple vista. La frecuente es la **indirecta**: requiere varias premisas para aparecer, y un conjunto puede ser inconsistente sin que ningún par lo sea. Por eso la revisión por pares, que compara requisitos de dos en dos, no encuentra las contradicciones más costosas.
+[SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) distingue dos formas. La **contradicción directa** («guardar» frente a «no guardar») es rara y se ve a simple vista. La frecuente es la **indirecta**: requiere varias premisas para aparecer, y un conjunto puede ser inconsistente sin que ningún par lo sea. Por eso la revisión por pares, que compara requisitos de dos en dos, no encuentra las contradicciones más costosas.
 
 La detección sistemática traduce los requisitos a una forma donde se pueda decidir si existe algún estado que los cumpla todos. Si no existe, se buscan **subconjuntos mínimos incompatibles**: los requisitos más pequeños que, juntos, no pueden satisfacerse. Eso señala qué conjunto de personas debe decidir. El hallazgo se registra como defecto con tipo, técnica y responsable, no como una observación suelta.
 
 ## Ejemplo
 
-En [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) el inventario de defectos muestra tres casos para comparar: una ambigüedad que desaparece al añadir un ejemplo, una contradicción que solo aparece tras un cambio hecho en [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md), y una celda abierta que resultó imposible por una regla de la interfaz. El inventario es útil cuando cada defecto tiene tipo, técnica y responsable; es peligroso cuando se reduce a observaciones sin dueño.
+En [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) el inventario de defectos muestra tres casos para comparar: una ambigüedad que desaparece al añadir un ejemplo, una contradicción que solo aparece tras un cambio hecho en [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md), y una celda abierta que resultó imposible por una regla de la interfaz. El inventario es útil cuando cada defecto tiene tipo, técnica y responsable; es peligroso cuando se reduce a observaciones sin dueño.
 
 ## Errores y confusiones comunes
 
-- **Revisar de dos en dos y declarar el conjunto consistente.** Hay contradicciones de orden tres o más; buscar subconjuntos mínimos incompatibles sobre las condiciones ([SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md)).
+- **Revisar de dos en dos y declarar el conjunto consistente.** Hay contradicciones de orden tres o más; buscar subconjuntos mínimos incompatibles sobre las condiciones ([SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md)).
 - **Confundir contradicción con ambigüedad.** Una contradicción persiste aunque cada requisito sea claro; una ambigüedad desaparece al precisarlo.
 - **Resolverla eligiendo al azar.** Debe decidir quien tiene autoridad sobre ambos requisitos.
 - **Pensar que solo existe entre requisitos funcionales.** También ocurre entre atributos de calidad.
 
 ## Límites y cuándo no aplica
 
-La detección formal exige expresar los requisitos con precisión suficiente; con texto libre solo se encuentran contradicciones evidentes. Un conjunto consistente no es un conjunto correcto: puede ser consistente y no resolver el problema. En requisitos de calidad la incompatibilidad suele ser un compromiso a negociar más que una contradicción lógica. Y los ejemplos de [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) usan identificadores y requisitos ilustrativos.
+La detección formal exige expresar los requisitos con precisión suficiente; con texto libre solo se encuentran contradicciones evidentes. Un conjunto consistente no es un conjunto correcto: puede ser consistente y no resolver el problema. En requisitos de calidad la incompatibilidad suele ser un compromiso a negociar más que una contradicción lógica. Y los ejemplos de [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) usan identificadores y requisitos ilustrativos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Combinación](./combinacion.md), [Regla](../r/regla.md), [Relación](../r/relacion.md), [Requisito](../r/requisito.md), [Ambigüedad](../a/ambiguedad.md), [Context engineering](./context-engineering.md).
 - **Se confunde con:** Un «no encuentro contradicciones» de un modelo no equivale a consistencia.
 
@@ -43,13 +43,13 @@ La detección formal exige expresar los requisitos con precisión suficiente; co
 
 **Se define o se desarrolla en:**
 
-- [SE-154 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
-- [SE-560 — Context engineering y reducción de ambigüedad](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
-- [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
+- [SE-P12-C010 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P46-C008 — Context engineering y reducción de ambigüedad](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c008-context-engineering-y-reduccion-de-ambiguedad/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
+- [SE-P51-C006 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c006-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (26 clases más lo mencionan; las que más):
 
-[SE-059](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/README.md), [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md), [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md), [SE-213](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-213-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md), [SE-011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md), [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md), [SE-201](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-201-licencias-de-software-y-obligaciones-basicas/README.md).
+[SE-P04-C011](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md), [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md), [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md), [SE-P17-C009](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c009-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md), [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md), [SE-P00-C011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md), [SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md), [SE-P16-C009](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c009-licencias-de-software-y-obligaciones-basicas/README.md).
 
 ## Sinónimos y traducción
 

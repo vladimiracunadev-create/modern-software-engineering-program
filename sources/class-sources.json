@@ -3,91 +3,91 @@
   "verified_on": "2026-10-02",
   "class_count": 624,
   "classes": {
-    "SE-001": {
+    "SE-P00-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-002": {
+    "SE-P00-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-003": {
+    "SE-P00-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-004": {
+    "SE-P00-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-005": {
+    "SE-P00-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-006": {
+    "SE-P00-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-007": {
+    "SE-P00-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-008": {
+    "SE-P00-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-009": {
+    "SE-P00-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-010": {
+    "SE-P00-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-011": {
+    "SE-P00-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-012": {
+    "SE-P00-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-013": {
+    "SE-P01-C001": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -98,7 +98,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-014": {
+    "SE-P01-C002": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -109,7 +109,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-015": {
+    "SE-P01-C003": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -120,7 +120,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-016": {
+    "SE-P01-C004": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -131,7 +131,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-017": {
+    "SE-P01-C005": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -142,7 +142,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-018": {
+    "SE-P01-C006": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -153,7 +153,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-019": {
+    "SE-P01-C007": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -164,7 +164,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-020": {
+    "SE-P01-C008": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -175,7 +175,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-021": {
+    "SE-P01-C009": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -186,7 +186,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-022": {
+    "SE-P01-C010": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -197,7 +197,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-023": {
+    "SE-P01-C011": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -208,7 +208,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-024": {
+    "SE-P01-C012": {
       "source_ids": [
         "RISCV-ISA",
         "UNICODE-18",
@@ -219,7 +219,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-025": {
+    "SE-P02-C001": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -230,7 +230,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-026": {
+    "SE-P02-C002": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -241,7 +241,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-027": {
+    "SE-P02-C003": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -252,7 +252,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-028": {
+    "SE-P02-C004": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -263,7 +263,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-029": {
+    "SE-P02-C005": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -274,7 +274,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-030": {
+    "SE-P02-C006": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -285,7 +285,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-031": {
+    "SE-P02-C007": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -296,7 +296,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-032": {
+    "SE-P02-C008": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -307,7 +307,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-033": {
+    "SE-P02-C009": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -318,7 +318,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-034": {
+    "SE-P02-C010": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -329,7 +329,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-035": {
+    "SE-P02-C011": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -340,7 +340,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-036": {
+    "SE-P02-C012": {
       "source_ids": [
         "POSIX-2024",
         "WINDOWS-DOCS",
@@ -351,7 +351,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-037": {
+    "SE-P03-C001": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -374,7 +374,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-038": {
+    "SE-P03-C002": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -397,7 +397,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-039": {
+    "SE-P03-C003": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -420,7 +420,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-040": {
+    "SE-P03-C004": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -443,7 +443,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-041": {
+    "SE-P03-C005": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -466,7 +466,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-042": {
+    "SE-P03-C006": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -489,7 +489,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-043": {
+    "SE-P03-C007": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -512,7 +512,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-044": {
+    "SE-P03-C008": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -535,7 +535,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-045": {
+    "SE-P03-C009": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -558,7 +558,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-046": {
+    "SE-P03-C010": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -581,7 +581,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-047": {
+    "SE-P03-C011": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -604,7 +604,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-048": {
+    "SE-P03-C012": {
       "source_ids": [
         "IETF-RFC-1122",
         "IETF-RFC-826",
@@ -627,7 +627,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-049": {
+    "SE-P04-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -636,7 +636,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-050": {
+    "SE-P04-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -645,7 +645,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-051": {
+    "SE-P04-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -654,7 +654,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-052": {
+    "SE-P04-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -663,7 +663,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-053": {
+    "SE-P04-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -672,7 +672,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-054": {
+    "SE-P04-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -681,7 +681,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-055": {
+    "SE-P04-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -690,7 +690,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-056": {
+    "SE-P04-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -699,7 +699,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-057": {
+    "SE-P04-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -708,7 +708,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-058": {
+    "SE-P04-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -717,7 +717,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-059": {
+    "SE-P04-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -726,7 +726,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-060": {
+    "SE-P04-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -735,7 +735,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-061": {
+    "SE-P05-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -743,7 +743,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-062": {
+    "SE-P05-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -751,7 +751,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-063": {
+    "SE-P05-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -759,7 +759,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-064": {
+    "SE-P05-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -767,7 +767,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-065": {
+    "SE-P05-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -775,7 +775,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-066": {
+    "SE-P05-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -783,7 +783,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-067": {
+    "SE-P05-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -791,7 +791,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-068": {
+    "SE-P05-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -799,7 +799,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-069": {
+    "SE-P05-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -807,7 +807,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-070": {
+    "SE-P05-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -815,7 +815,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-071": {
+    "SE-P05-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -823,7 +823,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-072": {
+    "SE-P05-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -831,7 +831,7 @@
       ],
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
-    "SE-073": {
+    "SE-P06-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -842,7 +842,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-074": {
+    "SE-P06-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -853,7 +853,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-075": {
+    "SE-P06-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -864,7 +864,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-076": {
+    "SE-P06-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -875,7 +875,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-077": {
+    "SE-P06-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -886,7 +886,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-078": {
+    "SE-P06-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -897,7 +897,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-079": {
+    "SE-P06-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -908,7 +908,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-080": {
+    "SE-P06-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -919,7 +919,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-081": {
+    "SE-P06-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -930,7 +930,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-082": {
+    "SE-P06-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -941,7 +941,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-083": {
+    "SE-P06-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -952,7 +952,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-084": {
+    "SE-P06-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -963,7 +963,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-085": {
+    "SE-P07-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -972,7 +972,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-086": {
+    "SE-P07-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -981,7 +981,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-087": {
+    "SE-P07-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -990,7 +990,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-088": {
+    "SE-P07-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -999,7 +999,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-089": {
+    "SE-P07-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1008,7 +1008,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-090": {
+    "SE-P07-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1017,7 +1017,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-091": {
+    "SE-P07-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1026,7 +1026,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-092": {
+    "SE-P07-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1035,7 +1035,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-093": {
+    "SE-P07-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1044,7 +1044,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-094": {
+    "SE-P07-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1053,7 +1053,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-095": {
+    "SE-P07-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1062,7 +1062,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-096": {
+    "SE-P07-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "MIT-MATH-CS",
@@ -1071,7 +1071,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-097": {
+    "SE-P08-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1082,7 +1082,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-098": {
+    "SE-P08-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1093,7 +1093,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-099": {
+    "SE-P08-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1104,7 +1104,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-100": {
+    "SE-P08-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1115,7 +1115,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-101": {
+    "SE-P08-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1126,7 +1126,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-102": {
+    "SE-P08-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1137,7 +1137,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-103": {
+    "SE-P08-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1148,7 +1148,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-104": {
+    "SE-P08-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1159,7 +1159,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-105": {
+    "SE-P08-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1170,7 +1170,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-106": {
+    "SE-P08-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1181,7 +1181,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-107": {
+    "SE-P08-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1192,7 +1192,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-108": {
+    "SE-P08-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1203,7 +1203,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-109": {
+    "SE-P09-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1215,7 +1215,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-110": {
+    "SE-P09-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1227,7 +1227,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-111": {
+    "SE-P09-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1239,7 +1239,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-112": {
+    "SE-P09-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1251,7 +1251,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-113": {
+    "SE-P09-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1263,7 +1263,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-114": {
+    "SE-P09-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1275,7 +1275,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-115": {
+    "SE-P09-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1287,7 +1287,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-116": {
+    "SE-P09-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1299,7 +1299,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-117": {
+    "SE-P09-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1311,7 +1311,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-118": {
+    "SE-P09-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1323,7 +1323,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-119": {
+    "SE-P09-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1335,7 +1335,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-120": {
+    "SE-P09-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -1347,1039 +1347,1039 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-121": {
+    "SE-P10-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-122": {
+    "SE-P10-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-123": {
+    "SE-P10-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-124": {
+    "SE-P10-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-125": {
+    "SE-P10-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-126": {
+    "SE-P10-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-127": {
+    "SE-P10-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-128": {
+    "SE-P10-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-129": {
+    "SE-P10-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-130": {
+    "SE-P10-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-131": {
+    "SE-P10-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-132": {
+    "SE-P10-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-133": {
+    "SE-P11-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-134": {
+    "SE-P11-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-135": {
+    "SE-P11-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-136": {
+    "SE-P11-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-137": {
+    "SE-P11-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-138": {
+    "SE-P11-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-139": {
+    "SE-P11-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-140": {
+    "SE-P11-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-141": {
+    "SE-P11-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-142": {
+    "SE-P11-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-143": {
+    "SE-P11-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-144": {
+    "SE-P11-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-145": {
+    "SE-P12-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-146": {
+    "SE-P12-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-147": {
+    "SE-P12-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-148": {
+    "SE-P12-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-149": {
+    "SE-P12-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-150": {
+    "SE-P12-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-151": {
+    "SE-P12-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-152": {
+    "SE-P12-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-153": {
+    "SE-P12-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-154": {
+    "SE-P12-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-155": {
+    "SE-P12-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-156": {
+    "SE-P12-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-157": {
+    "SE-P13-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-158": {
+    "SE-P13-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-159": {
+    "SE-P13-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-160": {
+    "SE-P13-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-161": {
+    "SE-P13-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-162": {
+    "SE-P13-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-163": {
+    "SE-P13-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-164": {
+    "SE-P13-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-165": {
+    "SE-P13-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-166": {
+    "SE-P13-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-167": {
+    "SE-P13-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-168": {
+    "SE-P13-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-169": {
+    "SE-P14-C001": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-170": {
+    "SE-P14-C002": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-171": {
+    "SE-P14-C003": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-172": {
+    "SE-P14-C004": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-173": {
+    "SE-P14-C005": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-174": {
+    "SE-P14-C006": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-175": {
+    "SE-P14-C007": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-176": {
+    "SE-P14-C008": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-177": {
+    "SE-P14-C009": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-178": {
+    "SE-P14-C010": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-179": {
+    "SE-P14-C011": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-180": {
+    "SE-P14-C012": {
       "source_ids": [
         "W3C-WCAG",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-181": {
+    "SE-P15-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-182": {
+    "SE-P15-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-183": {
+    "SE-P15-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-184": {
+    "SE-P15-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-185": {
+    "SE-P15-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-186": {
+    "SE-P15-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-187": {
+    "SE-P15-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-188": {
+    "SE-P15-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-189": {
+    "SE-P15-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-190": {
+    "SE-P15-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-191": {
+    "SE-P15-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-192": {
+    "SE-P15-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-193": {
+    "SE-P16-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-194": {
+    "SE-P16-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-195": {
+    "SE-P16-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-196": {
+    "SE-P16-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-197": {
+    "SE-P16-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-198": {
+    "SE-P16-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-199": {
+    "SE-P16-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-200": {
+    "SE-P16-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-201": {
+    "SE-P16-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-202": {
+    "SE-P16-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-203": {
+    "SE-P16-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-204": {
+    "SE-P16-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-205": {
+    "SE-P17-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-206": {
+    "SE-P17-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-207": {
+    "SE-P17-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-208": {
+    "SE-P17-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-209": {
+    "SE-P17-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-210": {
+    "SE-P17-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-211": {
+    "SE-P17-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-212": {
+    "SE-P17-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-213": {
+    "SE-P17-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-214": {
+    "SE-P17-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-215": {
+    "SE-P17-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-216": {
+    "SE-P17-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-217": {
+    "SE-P18-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-218": {
+    "SE-P18-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-219": {
+    "SE-P18-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-220": {
+    "SE-P18-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-221": {
+    "SE-P18-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-222": {
+    "SE-P18-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-223": {
+    "SE-P18-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-224": {
+    "SE-P18-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-225": {
+    "SE-P18-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-226": {
+    "SE-P18-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-227": {
+    "SE-P18-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-228": {
+    "SE-P18-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-229": {
+    "SE-P19-C001": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-230": {
+    "SE-P19-C002": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-231": {
+    "SE-P19-C003": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-232": {
+    "SE-P19-C004": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-233": {
+    "SE-P19-C005": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-234": {
+    "SE-P19-C006": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-235": {
+    "SE-P19-C007": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-236": {
+    "SE-P19-C008": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-237": {
+    "SE-P19-C009": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-238": {
+    "SE-P19-C010": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-239": {
+    "SE-P19-C011": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-240": {
+    "SE-P19-C012": {
       "source_ids": [
         "W3C-WCAG",
         "IETF-RFC-9110"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-241": {
+    "SE-P20-C001": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-242": {
+    "SE-P20-C002": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-243": {
+    "SE-P20-C003": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-244": {
+    "SE-P20-C004": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-245": {
+    "SE-P20-C005": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-246": {
+    "SE-P20-C006": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-247": {
+    "SE-P20-C007": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-248": {
+    "SE-P20-C008": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-249": {
+    "SE-P20-C009": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-250": {
+    "SE-P20-C010": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-251": {
+    "SE-P20-C011": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-252": {
+    "SE-P20-C012": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-253": {
+    "SE-P21-C001": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-254": {
+    "SE-P21-C002": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-255": {
+    "SE-P21-C003": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-256": {
+    "SE-P21-C004": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-257": {
+    "SE-P21-C005": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-258": {
+    "SE-P21-C006": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-259": {
+    "SE-P21-C007": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-260": {
+    "SE-P21-C008": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-261": {
+    "SE-P21-C009": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-262": {
+    "SE-P21-C010": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-263": {
+    "SE-P21-C011": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-264": {
+    "SE-P21-C012": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-265": {
+    "SE-P22-C001": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-266": {
+    "SE-P22-C002": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-267": {
+    "SE-P22-C003": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-268": {
+    "SE-P22-C004": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-269": {
+    "SE-P22-C005": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-270": {
+    "SE-P22-C006": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-271": {
+    "SE-P22-C007": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-272": {
+    "SE-P22-C008": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-273": {
+    "SE-P22-C009": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-274": {
+    "SE-P22-C010": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-275": {
+    "SE-P22-C011": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-276": {
+    "SE-P22-C012": {
       "source_ids": [
         "ISO-25010-2023",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-277": {
+    "SE-P23-C001": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2445,7 +2445,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-278": {
+    "SE-P23-C002": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2511,7 +2511,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-279": {
+    "SE-P23-C003": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2577,7 +2577,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-280": {
+    "SE-P23-C004": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2643,7 +2643,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-281": {
+    "SE-P23-C005": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2709,7 +2709,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-282": {
+    "SE-P23-C006": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2775,7 +2775,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-283": {
+    "SE-P23-C007": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2841,7 +2841,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-284": {
+    "SE-P23-C008": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2907,7 +2907,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-285": {
+    "SE-P23-C009": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -2973,7 +2973,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-286": {
+    "SE-P23-C010": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -3039,7 +3039,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-287": {
+    "SE-P23-C011": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -3105,7 +3105,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-288": {
+    "SE-P23-C012": {
       "source_ids": [
         "PYTHON-3",
         "OWASP-ASVS",
@@ -3171,163 +3171,163 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-289": {
+    "SE-P24-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-290": {
+    "SE-P24-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-291": {
+    "SE-P24-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-292": {
+    "SE-P24-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-293": {
+    "SE-P24-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-294": {
+    "SE-P24-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-295": {
+    "SE-P24-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-296": {
+    "SE-P24-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-297": {
+    "SE-P24-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-298": {
+    "SE-P24-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-299": {
+    "SE-P24-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-300": {
+    "SE-P24-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-301": {
+    "SE-P25-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-302": {
+    "SE-P25-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-303": {
+    "SE-P25-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-304": {
+    "SE-P25-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-305": {
+    "SE-P25-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-306": {
+    "SE-P25-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-307": {
+    "SE-P25-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-308": {
+    "SE-P25-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-309": {
+    "SE-P25-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-310": {
+    "SE-P25-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-311": {
+    "SE-P25-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-312": {
+    "SE-P25-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-313": {
+    "SE-P26-C001": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3349,7 +3349,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-314": {
+    "SE-P26-C002": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3371,7 +3371,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-315": {
+    "SE-P26-C003": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3393,7 +3393,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-316": {
+    "SE-P26-C004": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3415,7 +3415,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-317": {
+    "SE-P26-C005": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3437,7 +3437,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-318": {
+    "SE-P26-C006": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3459,7 +3459,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-319": {
+    "SE-P26-C007": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3481,7 +3481,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-320": {
+    "SE-P26-C008": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3503,7 +3503,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-321": {
+    "SE-P26-C009": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3525,7 +3525,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-322": {
+    "SE-P26-C010": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3547,7 +3547,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-323": {
+    "SE-P26-C011": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3569,7 +3569,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-324": {
+    "SE-P26-C012": {
       "source_ids": [
         "PYTHON-3",
         "ISO-25010-2023",
@@ -3591,91 +3591,91 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-325": {
+    "SE-P27-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-326": {
+    "SE-P27-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-327": {
+    "SE-P27-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-328": {
+    "SE-P27-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-329": {
+    "SE-P27-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-330": {
+    "SE-P27-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-331": {
+    "SE-P27-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-332": {
+    "SE-P27-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-333": {
+    "SE-P27-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-334": {
+    "SE-P27-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-335": {
+    "SE-P27-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-336": {
+    "SE-P27-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-337": {
+    "SE-P28-C001": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3714,7 +3714,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-338": {
+    "SE-P28-C002": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3753,7 +3753,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-339": {
+    "SE-P28-C003": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3792,7 +3792,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-340": {
+    "SE-P28-C004": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3831,7 +3831,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-341": {
+    "SE-P28-C005": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3870,7 +3870,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-342": {
+    "SE-P28-C006": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3909,7 +3909,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-343": {
+    "SE-P28-C007": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3948,7 +3948,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-344": {
+    "SE-P28-C008": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -3987,7 +3987,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-345": {
+    "SE-P28-C009": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4026,7 +4026,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-346": {
+    "SE-P28-C010": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4065,7 +4065,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-347": {
+    "SE-P28-C011": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4104,7 +4104,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-348": {
+    "SE-P28-C012": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4143,91 +4143,91 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-349": {
+    "SE-P29-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-350": {
+    "SE-P29-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-351": {
+    "SE-P29-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-352": {
+    "SE-P29-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-353": {
+    "SE-P29-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-354": {
+    "SE-P29-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-355": {
+    "SE-P29-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-356": {
+    "SE-P29-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-357": {
+    "SE-P29-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-358": {
+    "SE-P29-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-359": {
+    "SE-P29-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-360": {
+    "SE-P29-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-361": {
+    "SE-P30-C001": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4274,7 +4274,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-362": {
+    "SE-P30-C002": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4321,7 +4321,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-363": {
+    "SE-P30-C003": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4368,7 +4368,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-364": {
+    "SE-P30-C004": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4415,7 +4415,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-365": {
+    "SE-P30-C005": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4462,7 +4462,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-366": {
+    "SE-P30-C006": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4509,7 +4509,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-367": {
+    "SE-P30-C007": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4556,7 +4556,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-368": {
+    "SE-P30-C008": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4603,7 +4603,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-369": {
+    "SE-P30-C009": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4650,7 +4650,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-370": {
+    "SE-P30-C010": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4697,7 +4697,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-371": {
+    "SE-P30-C011": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4744,7 +4744,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-372": {
+    "SE-P30-C012": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -4791,259 +4791,259 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-373": {
+    "SE-P31-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-374": {
+    "SE-P31-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-375": {
+    "SE-P31-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-376": {
+    "SE-P31-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-377": {
+    "SE-P31-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-378": {
+    "SE-P31-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-379": {
+    "SE-P31-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-380": {
+    "SE-P31-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-381": {
+    "SE-P31-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-382": {
+    "SE-P31-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-383": {
+    "SE-P31-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-384": {
+    "SE-P31-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "OPENAPI-LATEST"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-385": {
+    "SE-P32-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-386": {
+    "SE-P32-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-387": {
+    "SE-P32-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-388": {
+    "SE-P32-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-389": {
+    "SE-P32-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-390": {
+    "SE-P32-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-391": {
+    "SE-P32-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-392": {
+    "SE-P32-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-393": {
+    "SE-P32-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-394": {
+    "SE-P32-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-395": {
+    "SE-P32-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-396": {
+    "SE-P32-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-397": {
+    "SE-P33-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-398": {
+    "SE-P33-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-399": {
+    "SE-P33-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-400": {
+    "SE-P33-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-401": {
+    "SE-P33-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-402": {
+    "SE-P33-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-403": {
+    "SE-P33-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-404": {
+    "SE-P33-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-405": {
+    "SE-P33-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-406": {
+    "SE-P33-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-407": {
+    "SE-P33-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-408": {
+    "SE-P33-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "NIST-SSDF-800-218"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-409": {
+    "SE-P34-C001": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5086,7 +5086,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-410": {
+    "SE-P34-C002": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5129,7 +5129,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-411": {
+    "SE-P34-C003": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5172,7 +5172,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-412": {
+    "SE-P34-C004": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5215,7 +5215,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-413": {
+    "SE-P34-C005": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5258,7 +5258,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-414": {
+    "SE-P34-C006": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5301,7 +5301,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-415": {
+    "SE-P34-C007": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5344,7 +5344,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-416": {
+    "SE-P34-C008": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5387,7 +5387,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-417": {
+    "SE-P34-C009": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5430,7 +5430,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-418": {
+    "SE-P34-C010": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5473,7 +5473,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-419": {
+    "SE-P34-C011": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5516,7 +5516,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-420": {
+    "SE-P34-C012": {
       "source_ids": [
         "PYTHON-3",
         "P34-AWS-SAAS-LENS",
@@ -5559,163 +5559,163 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-421": {
+    "SE-P35-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-422": {
+    "SE-P35-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-423": {
+    "SE-P35-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-424": {
+    "SE-P35-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-425": {
+    "SE-P35-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-426": {
+    "SE-P35-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-427": {
+    "SE-P35-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-428": {
+    "SE-P35-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-429": {
+    "SE-P35-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-430": {
+    "SE-P35-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-431": {
+    "SE-P35-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-432": {
+    "SE-P35-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-433": {
+    "SE-P36-C001": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-434": {
+    "SE-P36-C002": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-435": {
+    "SE-P36-C003": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-436": {
+    "SE-P36-C004": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-437": {
+    "SE-P36-C005": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-438": {
+    "SE-P36-C006": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-439": {
+    "SE-P36-C007": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-440": {
+    "SE-P36-C008": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-441": {
+    "SE-P36-C009": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-442": {
+    "SE-P36-C010": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-443": {
+    "SE-P36-C011": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-444": {
+    "SE-P36-C012": {
       "source_ids": [
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-445": {
+    "SE-P37-C001": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5746,7 +5746,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-446": {
+    "SE-P37-C002": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5777,7 +5777,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-447": {
+    "SE-P37-C003": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5808,7 +5808,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-448": {
+    "SE-P37-C004": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5839,7 +5839,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-449": {
+    "SE-P37-C005": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5870,7 +5870,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-450": {
+    "SE-P37-C006": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5901,7 +5901,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-451": {
+    "SE-P37-C007": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5932,7 +5932,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-452": {
+    "SE-P37-C008": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5963,7 +5963,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-453": {
+    "SE-P37-C009": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -5994,7 +5994,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-454": {
+    "SE-P37-C010": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -6025,7 +6025,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-455": {
+    "SE-P37-C011": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -6056,7 +6056,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-456": {
+    "SE-P37-C012": {
       "source_ids": [
         "PYTHON-3",
         "IEEE-SWEBOK-4A",
@@ -6087,343 +6087,343 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-457": {
+    "SE-P38-C001": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-458": {
+    "SE-P38-C002": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-459": {
+    "SE-P38-C003": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-460": {
+    "SE-P38-C004": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-461": {
+    "SE-P38-C005": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-462": {
+    "SE-P38-C006": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-463": {
+    "SE-P38-C007": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-464": {
+    "SE-P38-C008": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-465": {
+    "SE-P38-C009": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-466": {
+    "SE-P38-C010": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-467": {
+    "SE-P38-C011": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-468": {
+    "SE-P38-C012": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "OWASP-ASVS"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-469": {
+    "SE-P39-C001": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-470": {
+    "SE-P39-C002": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-471": {
+    "SE-P39-C003": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-472": {
+    "SE-P39-C004": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-473": {
+    "SE-P39-C005": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-474": {
+    "SE-P39-C006": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-475": {
+    "SE-P39-C007": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-476": {
+    "SE-P39-C008": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-477": {
+    "SE-P39-C009": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-478": {
+    "SE-P39-C010": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-479": {
+    "SE-P39-C011": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-480": {
+    "SE-P39-C012": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-481": {
+    "SE-P40-C001": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-482": {
+    "SE-P40-C002": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-483": {
+    "SE-P40-C003": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-484": {
+    "SE-P40-C004": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-485": {
+    "SE-P40-C005": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-486": {
+    "SE-P40-C006": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-487": {
+    "SE-P40-C007": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-488": {
+    "SE-P40-C008": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-489": {
+    "SE-P40-C009": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-490": {
+    "SE-P40-C010": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-491": {
+    "SE-P40-C011": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-492": {
+    "SE-P40-C012": {
       "source_ids": [
         "NIST-SSDF-800-218",
         "GITHUB-ACTIONS-SHA"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-493": {
+    "SE-P41-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-494": {
+    "SE-P41-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-495": {
+    "SE-P41-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-496": {
+    "SE-P41-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-497": {
+    "SE-P41-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-498": {
+    "SE-P41-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-499": {
+    "SE-P41-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-500": {
+    "SE-P41-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-501": {
+    "SE-P41-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-502": {
+    "SE-P41-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-503": {
+    "SE-P41-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-504": {
+    "SE-P41-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-505": {
+    "SE-P42-C001": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6461,7 +6461,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-506": {
+    "SE-P42-C002": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6499,7 +6499,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-507": {
+    "SE-P42-C003": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6537,7 +6537,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-508": {
+    "SE-P42-C004": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6575,7 +6575,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-509": {
+    "SE-P42-C005": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6613,7 +6613,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-510": {
+    "SE-P42-C006": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6651,7 +6651,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-511": {
+    "SE-P42-C007": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6689,7 +6689,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-512": {
+    "SE-P42-C008": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6727,7 +6727,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-513": {
+    "SE-P42-C009": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6765,7 +6765,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-514": {
+    "SE-P42-C010": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6803,7 +6803,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-515": {
+    "SE-P42-C011": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6841,7 +6841,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-516": {
+    "SE-P42-C012": {
       "source_ids": [
         "CHAOS-PRINCIPLES",
         "CHAOS-BASIRI-IEEE",
@@ -6879,163 +6879,163 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-517": {
+    "SE-P43-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-518": {
+    "SE-P43-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-519": {
+    "SE-P43-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-520": {
+    "SE-P43-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-521": {
+    "SE-P43-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-522": {
+    "SE-P43-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-523": {
+    "SE-P43-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-524": {
+    "SE-P43-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-525": {
+    "SE-P43-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-526": {
+    "SE-P43-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-527": {
+    "SE-P43-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-528": {
+    "SE-P43-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-529": {
+    "SE-P44-C001": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-530": {
+    "SE-P44-C002": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-531": {
+    "SE-P44-C003": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-532": {
+    "SE-P44-C004": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-533": {
+    "SE-P44-C005": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-534": {
+    "SE-P44-C006": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-535": {
+    "SE-P44-C007": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-536": {
+    "SE-P44-C008": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-537": {
+    "SE-P44-C009": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-538": {
+    "SE-P44-C010": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-539": {
+    "SE-P44-C011": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-540": {
+    "SE-P44-C012": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ACM-IEEE-SE2014"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-541": {
+    "SE-P45-C001": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7049,7 +7049,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-542": {
+    "SE-P45-C002": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7063,7 +7063,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-543": {
+    "SE-P45-C003": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7077,7 +7077,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-544": {
+    "SE-P45-C004": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7091,7 +7091,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-545": {
+    "SE-P45-C005": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7105,7 +7105,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-546": {
+    "SE-P45-C006": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7119,7 +7119,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-547": {
+    "SE-P45-C007": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7133,7 +7133,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-548": {
+    "SE-P45-C008": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7147,7 +7147,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-549": {
+    "SE-P45-C009": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7161,7 +7161,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-550": {
+    "SE-P45-C010": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7175,7 +7175,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-551": {
+    "SE-P45-C011": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7189,7 +7189,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-552": {
+    "SE-P45-C012": {
       "source_ids": [
         "CANON-TDD",
         "MOCKS-ARENT-STUBS",
@@ -7203,7 +7203,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-553": {
+    "SE-P46-C001": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7211,7 +7211,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-554": {
+    "SE-P46-C002": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7219,7 +7219,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-555": {
+    "SE-P46-C003": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7227,7 +7227,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-556": {
+    "SE-P46-C004": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7235,7 +7235,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-557": {
+    "SE-P46-C005": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7243,7 +7243,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-558": {
+    "SE-P46-C006": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7251,7 +7251,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-559": {
+    "SE-P46-C007": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7259,7 +7259,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-560": {
+    "SE-P46-C008": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7267,7 +7267,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-561": {
+    "SE-P46-C009": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7275,7 +7275,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-562": {
+    "SE-P46-C010": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7283,7 +7283,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-563": {
+    "SE-P46-C011": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7291,7 +7291,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-564": {
+    "SE-P46-C012": {
       "source_ids": [
         "NIST-AI-RMF",
         "NIST-AI-600-1",
@@ -7299,7 +7299,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-565": {
+    "SE-P47-C001": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7308,7 +7308,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-566": {
+    "SE-P47-C002": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7317,7 +7317,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-567": {
+    "SE-P47-C003": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7326,7 +7326,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-568": {
+    "SE-P47-C004": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7335,7 +7335,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-569": {
+    "SE-P47-C005": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7344,7 +7344,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-570": {
+    "SE-P47-C006": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7353,7 +7353,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-571": {
+    "SE-P47-C007": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7362,7 +7362,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-572": {
+    "SE-P47-C008": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7371,7 +7371,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-573": {
+    "SE-P47-C009": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7380,7 +7380,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-574": {
+    "SE-P47-C010": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7389,7 +7389,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-575": {
+    "SE-P47-C011": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7398,7 +7398,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-576": {
+    "SE-P47-C012": {
       "source_ids": [
         "GITHUB-SPEC-KIT",
         "MCP-2026-07-28",
@@ -7407,7 +7407,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-577": {
+    "SE-P48-C001": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7435,7 +7435,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-578": {
+    "SE-P48-C002": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7463,7 +7463,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-579": {
+    "SE-P48-C003": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7491,7 +7491,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-580": {
+    "SE-P48-C004": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7519,7 +7519,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-581": {
+    "SE-P48-C005": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7547,7 +7547,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-582": {
+    "SE-P48-C006": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7575,7 +7575,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-583": {
+    "SE-P48-C007": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7603,7 +7603,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-584": {
+    "SE-P48-C008": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7631,7 +7631,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-585": {
+    "SE-P48-C009": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7659,7 +7659,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-586": {
+    "SE-P48-C010": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7687,7 +7687,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-587": {
+    "SE-P48-C011": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7715,7 +7715,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-588": {
+    "SE-P48-C012": {
       "source_ids": [
         "HARNESS-FOWLER",
         "ANTHROPIC-EFFECTIVE-AGENTS",
@@ -7743,7 +7743,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-589": {
+    "SE-P49-C001": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7771,7 +7771,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-590": {
+    "SE-P49-C002": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7799,7 +7799,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-591": {
+    "SE-P49-C003": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7827,7 +7827,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-592": {
+    "SE-P49-C004": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7855,7 +7855,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-593": {
+    "SE-P49-C005": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7883,7 +7883,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-594": {
+    "SE-P49-C006": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7911,7 +7911,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-595": {
+    "SE-P49-C007": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7939,7 +7939,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-596": {
+    "SE-P49-C008": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7967,7 +7967,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-597": {
+    "SE-P49-C009": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -7995,7 +7995,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-598": {
+    "SE-P49-C010": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -8023,7 +8023,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-599": {
+    "SE-P49-C011": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -8051,7 +8051,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-600": {
+    "SE-P49-C012": {
       "source_ids": [
         "ANTHROPIC-BUILDING-AGENTS",
         "ANTHROPIC-MULTI-AGENT",
@@ -8079,7 +8079,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-601": {
+    "SE-P50-C001": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8134,7 +8134,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-602": {
+    "SE-P50-C002": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8189,7 +8189,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-603": {
+    "SE-P50-C003": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8244,7 +8244,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-604": {
+    "SE-P50-C004": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8299,7 +8299,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-605": {
+    "SE-P50-C005": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8354,7 +8354,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-606": {
+    "SE-P50-C006": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8409,7 +8409,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-607": {
+    "SE-P50-C007": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8464,7 +8464,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-608": {
+    "SE-P50-C008": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8519,7 +8519,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-609": {
+    "SE-P50-C009": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8574,7 +8574,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-610": {
+    "SE-P50-C010": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8629,7 +8629,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-611": {
+    "SE-P50-C011": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8684,7 +8684,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-612": {
+    "SE-P50-C012": {
       "source_ids": [
         "ISO-25010-2023",
         "PYTHON-3",
@@ -8739,7 +8739,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-613": {
+    "SE-P51-C001": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8759,7 +8759,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-614": {
+    "SE-P51-C002": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8779,7 +8779,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-615": {
+    "SE-P51-C003": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8799,7 +8799,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-616": {
+    "SE-P51-C004": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8819,7 +8819,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-617": {
+    "SE-P51-C005": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8839,7 +8839,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-618": {
+    "SE-P51-C006": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8859,7 +8859,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-619": {
+    "SE-P51-C007": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8879,7 +8879,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-620": {
+    "SE-P51-C008": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8899,7 +8899,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-621": {
+    "SE-P51-C009": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8919,7 +8919,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-622": {
+    "SE-P51-C010": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8939,7 +8939,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-623": {
+    "SE-P51-C011": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",
@@ -8959,7 +8959,7 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
-    "SE-624": {
+    "SE-P51-C012": {
       "source_ids": [
         "ISO-25010-2023",
         "IEEE-SWEBOK-4A",

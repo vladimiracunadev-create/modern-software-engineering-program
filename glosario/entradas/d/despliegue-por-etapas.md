@@ -6,11 +6,11 @@
 
 ## Definición
 
-Un **despliegue por etapas** (*staged rollout*) es la publicación de una versión a fracciones crecientes de la flota con una regla para detenerla. [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) (actualizaciones OTA y recuperación) lo enseña para flotas de dispositivos. La diferencia con un despliegue «de golpe» es doble: la exposición crece de a poco y cada paso tiene una condición explícita para avanzar o frenar.
+Un **despliegue por etapas** (*staged rollout*) es la publicación de una versión a fracciones crecientes de la flota con una regla para detenerla. [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) (actualizaciones OTA y recuperación) lo enseña para flotas de dispositivos. La diferencia con un despliegue «de golpe» es doble: la exposición crece de a poco y cada paso tiene una condición explícita para avanzar o frenar.
 
 ## Por qué importa
 
-Publicar a toda la flota a la vez expone a todos a un defecto. En dispositivos físicos recuperar uno es caro, y a veces imposible sin visita. [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) lo resume: limitar la exposición de una versión nueva acota el daño si falla.
+Publicar a toda la flota a la vez expone a todos a un defecto. En dispositivos físicos recuperar uno es caro, y a veces imposible sin visita. [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) lo resume: limitar la exposición de una versión nueva acota el daño si falla.
 
 ## Cómo funciona
 
@@ -19,7 +19,7 @@ Las etapas típicas son 1 %, 10 % y 100 %. Funcionan solo con dos condiciones:
 1. **Cada etapa es lo bastante grande para ver el defecto.**
 2. **El sistema recoge informes de fallo** y alguien (o una regla) los lee antes de avanzar.
 
-[SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) da la cuenta: si un defecto afecta a una fracción *f* de los dispositivos, una etapa de *n* dispositivos espera *n·f* fallos. Si *n·f* es menor que el umbral de informes, el defecto no se ve y el despliegue avanza, justo lo que no debía. Una etapa de 100 dispositivos con un defecto que afecta al 1 % espera un fallo, que puede pasar inadvertido o ser atribuido al ruido.
+[SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) da la cuenta: si un defecto afecta a una fracción *f* de los dispositivos, una etapa de *n* dispositivos espera *n·f* fallos. Si *n·f* es menor que el umbral de informes, el defecto no se ve y el despliegue avanza, justo lo que no debía. Una etapa de 100 dispositivos con un defecto que afecta al 1 % espera un fallo, que puede pasar inadvertido o ser atribuido al ruido.
 
 ## Ejemplo
 
@@ -34,11 +34,11 @@ Cálculo ilustrativo propio, con la fórmula de la clase: una flota de 10 000 di
 
 ## Límites y cuándo no aplica
 
-No detecta defectos que solo aparecen tras mucho tiempo o en un subconjunto no representado por la etapa (otro hardware, otra región). Requiere una forma de detener y de revertir. Las simulaciones de [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) usaron fallos independientes y valores del autor, no una flota real.
+No detecta defectos que solo aparecen tras mucho tiempo o en un subconjunto no representado por la etapa (otro hardware, otra región). Requiere una forma de detener y de revertir. Las simulaciones de [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) usaron fallos independientes y valores del autor, no una flota real.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-270](../../../classes/part-22-embedded-iot-y-tiempo-real/se-270-protocolos-iot-y-conectividad-intermitente/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C006](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c006-protocolos-iot-y-conectividad-intermitente/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Regla](../r/regla.md), [Versión](../v/version.md), [Actualización diferencial](../a/actualizacion-diferencial.md), [Actualización inalámbrica](../a/actualizacion-inalambrica.md), [Criterio de parada](../c/criterio-de-parada.md), [Ranura](../r/ranura.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,11 +46,11 @@ No detecta defectos que solo aparecen tras mucho tiempo o en un subconjunto no r
 
 **Se define o se desarrolla en:**
 
-- [SE-271 — Actualizaciones OTA y recuperación](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C007 — Actualizaciones OTA y recuperación](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-607](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-607-despliegue-seguro-de-modelos-shadow-canary-y-rollback/README.md), [SE-142](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-142-decisiones-reversibles-e-irreversibles/README.md), [SE-276](../../../classes/part-22-embedded-iot-y-tiempo-real/se-276-proyecto-dispositivo-simulado-operable-y-actualizable/README.md), [SE-608](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-608-monitoreo-deriva-y-reentrenamiento/README.md).
+[SE-P50-C007](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c007-despliegue-seguro-de-modelos-shadow-canary-y-rollback/README.md), [SE-P11-C010](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c010-decisiones-reversibles-e-irreversibles/README.md), [SE-P22-C012](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c012-proyecto-dispositivo-simulado-operable-y-actualizable/README.md), [SE-P50-C008](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c008-monitoreo-deriva-y-reentrenamiento/README.md).
 
 **Aparece en los casos de estudio:** [CrowdStrike](../../../casos/fallo/crowdstrike.md).
 

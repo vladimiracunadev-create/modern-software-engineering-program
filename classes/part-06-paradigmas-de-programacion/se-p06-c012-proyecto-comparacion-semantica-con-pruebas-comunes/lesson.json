@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P06-C012",
+  "title": "Proyecto: comparación semántica con pruebas comunes",
+  "stage": "B",
+  "part": "06",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK",
+    "SWI-PROLOG",
+    "REACTIVEX",
+    "ERLANG-PROCESSES"
+  ],
+  "path": "classes/part-06-paradigmas-de-programacion/se-p06-c012-proyecto-comparacion-semantica-con-pruebas-comunes"
+}

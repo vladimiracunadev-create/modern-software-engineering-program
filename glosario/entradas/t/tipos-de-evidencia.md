@@ -6,7 +6,7 @@
 
 ## Definición
 
-Los **tipos de evidencia** son una clasificación de la evidencia según su origen (dijo, hizo, comprometió, registro), con una ponderación explícita y revisable ([SE-132](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md)). Se usan al escribir un brief de producto para declarar cuánto pesa cada tipo de respaldo.
+Los **tipos de evidencia** son una clasificación de la evidencia según su origen (dijo, hizo, comprometió, registro), con una ponderación explícita y revisable ([SE-P10-C012](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia/README.md)). Se usan al escribir un brief de producto para declarar cuánto pesa cada tipo de respaldo.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Lo que alguien hizo o comprometió pesa distinto de lo que dijo, y el brief debe
 
 ## Cómo funciona
 
-[SE-132](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md) ordena los tipos por fiabilidad:
+[SE-P10-C012](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia/README.md) ordena los tipos por fiabilidad:
 
 - **Dijo**: lo que una persona afirma. Es el tipo **más barato y el menos fiable**.
 - **Hizo**: lo que la persona hace (por ejemplo, copia su texto a un documento aparte para no perderlo). Es más fiable, porque es comportamiento observado.
@@ -27,7 +27,7 @@ El mecanismo se conecta con la evidencia trazable: cada afirmación del brief de
 
 ## Ejemplo
 
-Afirmación: «los docentes necesitan ver quién no entregó». Evidencia: cinco docentes lo dijeron (dijo); dos copian a mano la lista de entregas a una hoja (hizo); una docente pidió acceso anticipado y reservó una hora para probarlo (comprometió); 42 tickets mensuales piden la lista (registro). La opinión de cinco pesa menos que el compromiso de una; el brief declara los pesos y muestra qué pasa si cambian. (Ilustración de la clasificación de [SE-132](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md).)
+Afirmación: «los docentes necesitan ver quién no entregó». Evidencia: cinco docentes lo dijeron (dijo); dos copian a mano la lista de entregas a una hoja (hizo); una docente pidió acceso anticipado y reservó una hora para probarlo (comprometió); 42 tickets mensuales piden la lista (registro). La opinión de cinco pesa menos que el compromiso de una; el brief declara los pesos y muestra qué pasa si cambian. (Ilustración de la clasificación de [SE-P10-C012](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ La ordenación es una guía, no una ley: un registro bien medido puede ser más 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-121](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-121-problemas-sintomas-necesidades-y-oportunidades/README.md), [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md), [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C001](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md), [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md), [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Evidencia](../e/evidencia.md), [Origen](../o/origen.md), [Registro](../r/registro.md), [Abandono y límites](../a/abandono-y-limites.md), [Brief como contrato de evidencia](../b/brief-como-contrato-de-evidencia.md), [Decisión con rangos](../d/decision-con-rangos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,11 +50,11 @@ La ordenación es una guía, no una ley: un registro bien medido puede ser más 
 
 **Se define o se desarrolla en:**
 
-- [SE-132 — Proyecto: product brief respaldado por evidencia](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C012 — Proyecto: product brief respaldado por evidencia](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (8 clases más lo mencionan; las que más):
 
-[SE-433](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-433-modelos-de-calidad-y-atributos-medibles/README.md), [SE-010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md), [SE-054](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-054-algoritmos-correccion-y-terminacion/README.md), [SE-284](../../../classes/part-23-runtimes-y-plataformas-modernas/se-284-computacion-cuantica-para-ingenieros-de-software/README.md), [SE-481](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-481-integracion-continua-y-feedback-temprano/README.md), [SE-517](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-517-mantenimiento-correctivo-adaptativo-y-perfectivo/README.md), [SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md), [SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md).
+[SE-P36-C001](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c001-modelos-de-calidad-y-atributos-medibles/README.md), [SE-P00-C010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md), [SE-P04-C006](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c006-algoritmos-correccion-y-terminacion/README.md), [SE-P23-C008](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c008-computacion-cuantica-para-ingenieros-de-software/README.md), [SE-P40-C001](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c001-integracion-continua-y-feedback-temprano/README.md), [SE-P43-C001](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c001-mantenimiento-correctivo-adaptativo-y-perfectivo/README.md), [SE-P46-C001](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md), [SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md).
 
 ## Sinónimos y traducción
 

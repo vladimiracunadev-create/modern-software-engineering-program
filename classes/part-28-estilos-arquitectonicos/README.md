@@ -8,7 +8,7 @@ La [Parte 26](../part-26-patrones-de-diseno-empresariales-y-de-resiliencia/READM
 
 ## Antes del recorrido clase por clase
 
-Esta parte no defiende un estilo ni recomienda una moda. Enseña a leer un estilo como un **paquete de restricciones con un costo medible**: qué propiedad compra, qué se paga y qué supuesto lo invalida. La primera clase construye el método de decisión con escenarios de calidad (`SE-337`). Las seis siguientes miden el costo de cada estilo con código: la extensión por complementos y su contrato (`SE-338`), la memoria y el orden de una cadena de filtros (`SE-339`), el precio de cruzar un proceso y la aritmética de una cadena de servicios (`SE-340`), los bytes y las rondas de una pantalla con un BFF y la confianza en el borde (`SE-341`) y las fugas entre inquilinos con el vecino ruidoso (`SE-342`). Después se trata la propiedad de los datos con una cola y cinco comprobaciones (`SE-343`), el radio de impacto de las celdas (`SE-344`), las propiedades de una aplicación que se puede copiar y reemplazar (`SE-345`) y el viaje de un estilo a otro con un comparador y escalones de tráfico (`SE-346`). La parte termina con un taller que decide con escenarios y sensibilidad (`SE-347`) y un proyecto que convierte la decisión en un registro con su prueba y su disparador (`SE-348`).
+Esta parte no defiende un estilo ni recomienda una moda. Enseña a leer un estilo como un **paquete de restricciones con un costo medible**: qué propiedad compra, qué se paga y qué supuesto lo invalida. La primera clase construye el método de decisión con escenarios de calidad (`SE-P28-C001`). Las seis siguientes miden el costo de cada estilo con código: la extensión por complementos y su contrato (`SE-P28-C002`), la memoria y el orden de una cadena de filtros (`SE-P28-C003`), el precio de cruzar un proceso y la aritmética de una cadena de servicios (`SE-P28-C004`), los bytes y las rondas de una pantalla con un BFF y la confianza en el borde (`SE-P28-C005`) y las fugas entre inquilinos con el vecino ruidoso (`SE-P28-C006`). Después se trata la propiedad de los datos con una cola y cinco comprobaciones (`SE-P28-C007`), el radio de impacto de las celdas (`SE-P28-C008`), las propiedades de una aplicación que se puede copiar y reemplazar (`SE-P28-C009`) y el viaje de un estilo a otro con un comparador y escalones de tráfico (`SE-P28-C010`). La parte termina con un taller que decide con escenarios y sensibilidad (`SE-P28-C011`) y un proyecto que convierte la decisión en un registro con su prueba y su disparador (`SE-P28-C012`).
 
 ![Diagrama de flujo con 12 pasos. Recorrido: «Fuerzas de calidad»; luego «Microkernel»; luego «Pipes and filters»; luego «Microservicios»; luego «BFF, gateway y malla»; luego «Multi-tenancy»; luego «Data mesh»; luego «Celdas»; luego «12-factor»; luego «Migración entre estilos»; luego «Taller: escenarios y sensibilidad»; luego «Proyecto: ADR defendido». Retornos: «Proyecto: ADR defendido» lleva a «Fuerzas de calidad» (disparador cumplido).](../../site/assets/figures/mermaid-6ea1208845.svg)
 
@@ -27,12 +27,12 @@ Podrás comparar un módulo heredado con su reemplazo en modo sombra, calcular c
 ## Prerrequisitos enlazados
 
 - [Parte 25 — Diseño, patrones y refactorización](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-25-diseno-patrones-y-refactorizacion/): cohesión, acoplamiento y refactor con red de seguridad.
-- [Parte 27 — Arquitectura de software y dominio](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/): drivers y atributos (`SE-325`), monolito y servicios (`SE-327`), fitness functions (`SE-332`), trade-offs y ADR (`SE-333`) y arquitectura socio-técnica (`SE-334`).
-- [Parte 35 — Estrategia y técnicas de prueba](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-35-estrategia-y-tecnicas-de-prueba/): pruebas de contrato y de integración (`SE-423`).
-- [Parte 36 — Calidad, rendimiento y resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-36-calidad-rendimiento-y-resiliencia/): modelos de calidad (`SE-433`), latencia y capacidad (`SE-436`), circuit breakers y bulkheads (`SE-439`) y disponibilidad (`SE-440`).
-- [Parte 45 — Metodologías de desarrollo: de TDD a ODD](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/): pruebas de contrato como oráculo (`SE-547`) y el caso *Avisos*.
+- [Parte 27 — Arquitectura de software y dominio](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/): drivers y atributos (`SE-P27-C001`), monolito y servicios (`SE-P27-C003`), fitness functions (`SE-P27-C008`), trade-offs y ADR (`SE-P27-C009`) y arquitectura socio-técnica (`SE-P27-C010`).
+- [Parte 35 — Estrategia y técnicas de prueba](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-35-estrategia-y-tecnicas-de-prueba/): pruebas de contrato y de integración (`SE-P35-C003`).
+- [Parte 36 — Calidad, rendimiento y resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-36-calidad-rendimiento-y-resiliencia/): modelos de calidad (`SE-P36-C001`), latencia y capacidad (`SE-P36-C004`), circuit breakers y bulkheads (`SE-P36-C007`) y disponibilidad (`SE-P36-C008`).
+- [Parte 45 — Metodologías de desarrollo: de TDD a ODD](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/): pruebas de contrato como oráculo (`SE-P45-C007`) y el caso *Avisos*.
 - [Parte 26 — Patrones de diseño, empresariales y de resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/): Strategy, Adapter y sidecar como antecedentes de escala menor.
-- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar. `SE-340` y `SE-341` abren servidores y proxies en `127.0.0.1` y `SE-345` lanza procesos de Python propios.
+- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar. `SE-P28-C004` y `SE-P28-C005` abren servidores y proxies en `127.0.0.1` y `SE-P28-C009` lanza procesos de Python propios.
 
 ## Bloques y progresión
 
@@ -45,13 +45,13 @@ Podrás comparar un módulo heredado con su reemplazo en modo sombra, calcular c
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11; los recuentos y los resultados de las simulaciones con semilla fija se repiten idénticos, y los tiempos de reloj y de arranque varían entre equipos. **No se invocó ningún modelo de lenguaje, no se ejecutó ninguna herramienta de terceros (Envoy, Istio, Kong, Kubernetes, plataformas de datos, herramientas de ADR o de arquitectura) y no se evaluó ningún sistema real.** Lo que se ejecutó es código propio de la parte con la biblioteca estándar. La parte se ejecutó solo en Windows; no se repitió en Linux.
 
-Los experimentos son: una matriz de seis estilos y siete atributos con cuatro perfiles de pesos, 10 000 juegos de pesos al azar y 2 000 perturbaciones de las valoraciones por perfil (`SE-337`); un núcleo que descubre complementos en un directorio temporal, con altas de tres canales, un complemento que falla y otro lento, ejecución por proceso con límite de tiempo y tres políticas ante un cambio de contrato (`SE-338`); una cadena de cuatro filtros sobre 100 000 registros medida con `tracemalloc`, dos órdenes de filtros contados y un productor y un consumidor con y sin cola acotada (`SE-339`); una llamada medida en proceso, serializada y por HTTP local en el mismo equipo, una cadena de uno a ocho servicios simulada con 20 000 peticiones, una espera en paralelo de uno a 16 servicios y dos topologías de ocho servicios (`SE-340`); cuatro servicios con respuestas JSON sintéticas, un modelo de red declarado, una petición interna falsificada contra dos políticas y un proxy TCP de verdad con uno y dos saltos en ocho rondas intercaladas de 500 llamadas (`SE-341`); doce consultas sobre una tabla de SQLite compartida por cinco inquilinos, una barrera con vistas temporales, 200 bases de SQLite en un directorio temporal y una simulación de eventos de un inquilino ruidoso (`SE-342`).
+Los experimentos son: una matriz de seis estilos y siete atributos con cuatro perfiles de pesos, 10 000 juegos de pesos al azar y 2 000 perturbaciones de las valoraciones por perfil (`SE-P28-C001`); un núcleo que descubre complementos en un directorio temporal, con altas de tres canales, un complemento que falla y otro lento, ejecución por proceso con límite de tiempo y tres políticas ante un cambio de contrato (`SE-P28-C002`); una cadena de cuatro filtros sobre 100 000 registros medida con `tracemalloc`, dos órdenes de filtros contados y un productor y un consumidor con y sin cola acotada (`SE-P28-C003`); una llamada medida en proceso, serializada y por HTTP local en el mismo equipo, una cadena de uno a ocho servicios simulada con 20 000 peticiones, una espera en paralelo de uno a 16 servicios y dos topologías de ocho servicios (`SE-P28-C004`); cuatro servicios con respuestas JSON sintéticas, un modelo de red declarado, una petición interna falsificada contra dos políticas y un proxy TCP de verdad con uno y dos saltos en ocho rondas intercaladas de 500 llamadas (`SE-P28-C005`); doce consultas sobre una tabla de SQLite compartida por cinco inquilinos, una barrera con vistas temporales, 200 bases de SQLite en un directorio temporal y una simulación de eventos de un inquilino ruidoso (`SE-P28-C006`).
 
-Siguen una simulación de una cola de varios servidores validada con la fórmula de Erlang C, un cálculo de personas por modelo de propiedad y un producto de datos de 1 000 filas con ocho derivas y un cambio legítimo (`SE-343`); una asignación de 100 000 inquilinos a ocho y nueve celdas con dos funciones, tres diseños ante un inquilino venenoso y un cálculo de capacidad con cargas lognormales (`SE-344`); un linter de cuatro señales sobre dos aplicaciones, una simulación de sesiones con tres instancias, el arranque de procesos Python reales, un modelo de parada y un mismo artefacto con tres configuraciones (`SE-345`); dos módulos de avisos sobre 20 000 peticiones, la detección en sombra con 500 repeticiones por fracción y la probabilidad de detectar un defecto por escalón (`SE-346`); un modelo de tres candidatos contra seis escenarios con un barrido de 2 a 30 equipos (`SE-347`); y un analizador de ADR con once criterios, una prueba de capas con árbol sintáctico sobre cuatro variantes de un paquete y una serie de 30 días para un disparador (`SE-348`).
+Siguen una simulación de una cola de varios servidores validada con la fórmula de Erlang C, un cálculo de personas por modelo de propiedad y un producto de datos de 1 000 filas con ocho derivas y un cambio legítimo (`SE-P28-C007`); una asignación de 100 000 inquilinos a ocho y nueve celdas con dos funciones, tres diseños ante un inquilino venenoso y un cálculo de capacidad con cargas lognormales (`SE-P28-C008`); un linter de cuatro señales sobre dos aplicaciones, una simulación de sesiones con tres instancias, el arranque de procesos Python reales, un modelo de parada y un mismo artefacto con tres configuraciones (`SE-P28-C009`); dos módulos de avisos sobre 20 000 peticiones, la detección en sombra con 500 repeticiones por fracción y la probabilidad de detectar un defecto por escalón (`SE-P28-C010`); un modelo de tres candidatos contra seis escenarios con un barrido de 2 a 30 equipos (`SE-P28-C011`); y un analizador de ADR con once criterios, una prueba de capas con árbol sintáctico sobre cuatro variantes de un paquete y una serie de 30 días para un disparador (`SE-P28-C012`).
 
-Los parámetros (las valoraciones y los pesos, los complementos, los registros, las latencias lognormales, las topologías, las consultas, las tasas de llegada y de servicio, la penalización de contexto, las derivas, el comportamiento del inquilino venenoso, las aplicaciones de ejemplo, los dos módulos de avisos con sus defectos sembrados, los escenarios y la función de utilidad, los ADR de ejemplo y la serie de mediciones) son construcciones del autor. Ninguna cifra es una medición de un sistema de producción: las mediciones de red, memoria, SQLite y arranque son de una máquina concreta, y las simulaciones son modelos con supuestos declarados. El 100 % de la flota compartida de `SE-344` y el 99,601 % de la cadena de microservicios de `SE-347` son supuestos de peor caso, no hechos.
+Los parámetros (las valoraciones y los pesos, los complementos, los registros, las latencias lognormales, las topologías, las consultas, las tasas de llegada y de servicio, la penalización de contexto, las derivas, el comportamiento del inquilino venenoso, las aplicaciones de ejemplo, los dos módulos de avisos con sus defectos sembrados, los escenarios y la función de utilidad, los ADR de ejemplo y la serie de mediciones) son construcciones del autor. Ninguna cifra es una medición de un sistema de producción: las mediciones de red, memoria, SQLite y arranque son de una máquina concreta, y las simulaciones son modelos con supuestos declarados. El 100 % de la flota compartida de `SE-P28-C008` y el 99,601 % de la cadena de microservicios de `SE-P28-C011` son supuestos de peor caso, no hechos.
 
-Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano, costo económico ni calidad de una organización; no se evaluó ninguna plataforma de microservicios, de malla, de datos ni de celdas; no se comprobó que ningún estilo mejore un atributo en la práctica más allá de los mecanismos ejecutados; y la cifra de 26 equipos de `SE-347` es un resultado del modelo, no una regla. Las afirmaciones sobre estilos se atribuyen a sus fuentes y se tratan como descripciones, no como resultados. Una revisión editorial humana independiente de la parte sigue pendiente.
+Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano, costo económico ni calidad de una organización; no se evaluó ninguna plataforma de microservicios, de malla, de datos ni de celdas; no se comprobó que ningún estilo mejore un atributo en la práctica más allá de los mecanismos ejecutados; y la cifra de 26 equipos de `SE-P28-C011` es un resultado del modelo, no una regla. Las afirmaciones sobre estilos se atribuyen a sus fuentes y se tratan como descripciones, no como resultados. Una revisión editorial humana independiente de la parte sigue pendiente.
 
 ## Guía razonada clase por clase
 
@@ -59,79 +59,79 @@ Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano, costo econ�
 
 ### Bloque 1 — Elegir y estructurar
 
-#### SE-337 — Estilos como respuestas a fuerzas de calidad
+#### SE-P28-C001 — Estilos como respuestas a fuerzas de calidad
 
 Una arquitectura es una respuesta a fuerzas de calidad, y cada fuerza necesita una medida. La clase evalúa seis estilos contra siete atributos en cuatro contextos, mide el margen del ganador y prueba cuánto aguanta el resultado si cambian los pesos o las valoraciones.
 
-El estudiante entrega una matriz de fuerzas con escenarios medibles, el ganador, el margen y el supuesto que invierte la decisión. `SE-338` estudia el primer estilo concreto.
+El estudiante entrega una matriz de fuerzas con escenarios medibles, el ganador, el margen y el supuesto que invierte la decisión. `SE-P28-C002` estudia el primer estilo concreto.
 
-#### SE-338 — Microkernel y arquitecturas de plugins
+#### SE-P28-C002 — Microkernel y arquitecturas de plugins
 
 Extender sin tocar el núcleo es una propiedad que se mide. La clase construye un núcleo que descubre complementos, añade tres canales sin cambiar una línea del núcleo y mide qué cuesta aislar a un complemento que falla o se bloquea y qué ocurre cuando el contrato sube de versión.
 
-El estudiante entrega el contrato de un complemento con su política de versión y su nivel de aislamiento. `SE-339` cambia la pregunta: cómo fluyen los datos.
+El estudiante entrega el contrato de un complemento con su política de versión y su nivel de aislamiento. `SE-P28-C003` cambia la pregunta: cómo fluyen los datos.
 
-#### SE-339 — Pipes and filters y arquitecturas de flujo
+#### SE-P28-C003 — Pipes and filters y arquitecturas de flujo
 
 Un flujo de filtros solo escala si cada paso procesa un elemento a la vez. La clase compara por lotes y en flujo sobre 100 000 registros, mide el efecto de un filtro que necesita todo, el orden de los filtros y la contrapresión de una cola acotada.
 
-El estudiante entrega la cadena de filtros de un proceso suyo con la memoria medida y la política de rechazos. `SE-340` pasa a separar procesos.
+El estudiante entrega la cadena de filtros de un proceso suyo con la memoria medida y la política de rechazos. `SE-P28-C004` pasa a separar procesos.
 
 ### Bloque 2 — Separar y proteger
 
-#### SE-340 — Microservicios y sus costes reales
+#### SE-P28-C004 — Microservicios y sus costes reales
 
 Separar en servicios compra autonomía y se paga con latencia, disponibilidad y acoplamiento de contratos. La clase mide una llamada en proceso, serializada y por HTTP local, simula cadenas de uno a ocho servicios y cuenta cuántos se coordinan ante un cambio incompatible.
 
-El estudiante entrega el costo de separar un módulo suyo con su camino crítico y su criterio. `SE-341` trata lo que se interpone entre clientes y servicios.
+El estudiante entrega el costo de separar un módulo suyo con su camino crítico y su criterio. `SE-P28-C005` trata lo que se interpone entre clientes y servicios.
 
-#### SE-341 — BFF, API gateway y service mesh
+#### SE-P28-C005 — BFF, API gateway y service mesh
 
 Gateway, BFF y malla responden preguntas distintas y confundirlos es caro. La clase mide bytes y rondas de una pantalla con cuatro servicios, demuestra que confiar solo en el borde acepta una petición falsificada y mide lo que añade cada salto de proxy.
 
-El estudiante entrega la tabla de responsabilidades por capa y por dueño, con la prueba de la petición que salta el borde. `SE-342` trata la identidad del inquilino.
+El estudiante entrega la tabla de responsabilidades por capa y por dueño, con la prueba de la petición que salta el borde. `SE-P28-C006` trata la identidad del inquilino.
 
-#### SE-342 — Multi-tenancy y aislamiento
+#### SE-P28-C006 — Multi-tenancy y aislamiento
 
 El aislamiento entre clientes se prueba y no se supone. La clase ejecuta doce consultas sobre una tabla compartida, prueba una barrera que no depende de cada consulta, mide el costo de una base por inquilino y simula un vecino ruidoso con y sin tope.
 
-El estudiante entrega el modelo de aislamiento con su prueba de dos inquilinos sobre todas las rutas. `SE-343` trata la propiedad de los datos.
+El estudiante entrega el modelo de aislamiento con su prueba de dos inquilinos sobre todas las rutas. `SE-P28-C007` trata la propiedad de los datos.
 
 ### Bloque 3 — Propiedad, fallo y viaje
 
-#### SE-343 — Data mesh y propiedad de los datos
+#### SE-P28-C007 — Data mesh y propiedad de los datos
 
 El data mesh es una decisión sobre quién responde por los datos, no una herramienta. La clase simula la cola del equipo central, calcula las personas que necesita cada modelo y pasa ocho derivas y un cambio legítimo por cinco comprobaciones de un contrato de datos.
 
-El estudiante entrega el contrato de un producto de datos con la matriz de derivas detectadas. `SE-344` convierte la propiedad en frontera de fallo.
+El estudiante entrega el contrato de un producto de datos con la matriz de derivas detectadas. `SE-P28-C008` convierte la propiedad en frontera de fallo.
 
-#### SE-344 — Arquitectura celular y radio de impacto
+#### SE-P28-C008 — Arquitectura celular y radio de impacto
 
 El radio de impacto es una propiedad que se diseña. La clase mide cuántos inquilinos se mueven al añadir una celda con dos funciones de asignación, compara flota compartida, celdas y fragmentación aleatoria ante un inquilino venenoso y calcula el costo de capacidad.
 
-El estudiante entrega el radio de impacto de su diseño con el costo y la lista de componentes compartidos. `SE-345` baja a la aplicación.
+El estudiante entrega el radio de impacto de su diseño con el costo y la lista de componentes compartidos. `SE-P28-C009` baja a la aplicación.
 
-#### SE-345 — 12-factor y aplicaciones nativas de la nube
+#### SE-P28-C009 — 12-factor y aplicaciones nativas de la nube
 
 Una aplicación se puede copiar y reemplazar si cumple ciertas propiedades verificables. La clase audita con un linter, simula sesiones en tres instancias, mide el arranque de procesos reales, compara parada ordenada y corte, y ejecuta un mismo artefacto con tres configuraciones.
 
-El estudiante entrega una auditoría de los doce factores con evidencia por fila. `SE-346` trata el cambio de un estilo a otro.
+El estudiante entrega una auditoría de los doce factores con evidencia por fila. `SE-P28-C010` trata el cambio de un estilo a otro.
 
-#### SE-346 — Evolución y migración entre estilos
+#### SE-P28-C010 — Evolución y migración entre estilos
 
 Una migración incremental sustituye la apuesta única por pasos reversibles y medidos. La clase compara un módulo heredado con su reemplazo sobre 20 000 peticiones, calcula con qué fracción del tráfico se ve cada divergencia y cuántos usuarios afecta un defecto según el escalón.
 
-El estudiante entrega un plan de migración con comparador, escalones y criterio de retiro. `SE-347` aplica todo el método a un caso.
+El estudiante entrega un plan de migración con comparador, escalones y criterio de retiro. `SE-P28-C011` aplica todo el método a un caso.
 
 ### Bloque 4 — Decidir y defender
 
-#### SE-347 — Taller: seleccionar un estilo con escenarios de calidad
+#### SE-P28-C011 — Taller: seleccionar un estilo con escenarios de calidad
 
 El resultado del taller no es el ganador sino el mapa de qué lo cambia. La clase modela tres candidatos contra seis escenarios, pondera en dos contextos, barre el número de equipos y encuentra que un solo supuesto de disponibilidad invierte la decisión.
 
-El estudiante entrega la decisión con escenarios, modelo, sensibilidad y supuesto de vigilancia. `SE-348` la convierte en un registro defendido.
+El estudiante entrega la decisión con escenarios, modelo, sensibilidad y supuesto de vigilancia. `SE-P28-C012` la convierte en un registro defendido.
 
-#### SE-348 — Proyecto: decisión arquitectónica defendida con ADR
+#### SE-P28-C012 — Proyecto: decisión arquitectónica defendida con ADR
 
 Un ADR bueno es una hipótesis con fecha de revisión. La clase analiza tres registros con once criterios, protege una restricción con una prueba de arquitectura que detecta una violación y un ciclo y no ve una importación dinámica, y evalúa un disparador sobre una serie de 30 días.
 
@@ -141,18 +141,18 @@ El estudiante entrega su ADR con la prueba que lo protege, sus supuestos de vigi
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-337](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-337-estilos-como-respuestas-a-fuerzas-de-calidad/) | Estilos como respuestas a fuerzas de calidad | Entrega una matriz de fuerzas con escenarios medibles, el ganador, el margen y el supuesto que invierte la decisión |
-| [SE-338](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-338-microkernel-y-arquitecturas-de-plugins/) | Microkernel y arquitecturas de plugins | Entrega el contrato de un complemento con su política de versión y su nivel de aislamiento |
-| [SE-339](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-339-pipes-and-filters-y-arquitecturas-de-flujo/) | Pipes and filters y arquitecturas de flujo | Entrega la cadena de filtros de un proceso suyo con la memoria medida y la política de rechazos |
-| [SE-340](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/) | Microservicios y sus costes reales | Entrega el costo de separar un módulo suyo con su camino crítico y su criterio |
-| [SE-341](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-341-bff-api-gateway-y-service-mesh/) | BFF, API gateway y service mesh | Entrega la tabla de responsabilidades por capa y por dueño, con la prueba de la petición que salta el borde |
-| [SE-342](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-342-multi-tenancy-y-aislamiento/) | Multi-tenancy y aislamiento | Entrega el modelo de aislamiento con su prueba de dos inquilinos sobre todas las rutas |
-| [SE-343](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-343-data-mesh-y-propiedad-de-los-datos/) | Data mesh y propiedad de los datos | Entrega el contrato de un producto de datos con la matriz de derivas detectadas |
-| [SE-344](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-344-arquitectura-celular-y-radio-de-impacto/) | Arquitectura celular y radio de impacto | Entrega el radio de impacto de su diseño con el costo y la lista de componentes compartidos |
-| [SE-345](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-345-12-factor-y-aplicaciones-nativas-de-la-nube/) | 12-factor y aplicaciones nativas de la nube | Entrega una auditoría de los doce factores con evidencia por fila |
-| [SE-346](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-346-evolucion-y-migracion-entre-estilos/) | Evolución y migración entre estilos | Entrega un plan de migración con comparador, escalones y criterio de retiro |
-| [SE-347](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/) | Taller: seleccionar un estilo con escenarios de calidad | Entrega la decisión con escenarios, modelo, sensibilidad y supuesto de vigilancia |
-| [SE-348](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-348-proyecto-decision-arquitectonica-defendida-con-adr/) | Proyecto: decisión arquitectónica defendida con ADR | Entrega su ADR con la prueba que lo protege, sus supuestos de vigilancia y su disparador |
+| [SE-P28-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c001-estilos-como-respuestas-a-fuerzas-de-calidad/) | Estilos como respuestas a fuerzas de calidad | Entrega una matriz de fuerzas con escenarios medibles, el ganador, el margen y el supuesto que invierte la decisión |
+| [SE-P28-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c002-microkernel-y-arquitecturas-de-plugins/) | Microkernel y arquitecturas de plugins | Entrega el contrato de un complemento con su política de versión y su nivel de aislamiento |
+| [SE-P28-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c003-pipes-and-filters-y-arquitecturas-de-flujo/) | Pipes and filters y arquitecturas de flujo | Entrega la cadena de filtros de un proceso suyo con la memoria medida y la política de rechazos |
+| [SE-P28-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/) | Microservicios y sus costes reales | Entrega el costo de separar un módulo suyo con su camino crítico y su criterio |
+| [SE-P28-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c005-bff-api-gateway-y-service-mesh/) | BFF, API gateway y service mesh | Entrega la tabla de responsabilidades por capa y por dueño, con la prueba de la petición que salta el borde |
+| [SE-P28-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c006-multi-tenancy-y-aislamiento/) | Multi-tenancy y aislamiento | Entrega el modelo de aislamiento con su prueba de dos inquilinos sobre todas las rutas |
+| [SE-P28-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c007-data-mesh-y-propiedad-de-los-datos/) | Data mesh y propiedad de los datos | Entrega el contrato de un producto de datos con la matriz de derivas detectadas |
+| [SE-P28-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/) | Arquitectura celular y radio de impacto | Entrega el radio de impacto de su diseño con el costo y la lista de componentes compartidos |
+| [SE-P28-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c009-12-factor-y-aplicaciones-nativas-de-la-nube/) | 12-factor y aplicaciones nativas de la nube | Entrega una auditoría de los doce factores con evidencia por fila |
+| [SE-P28-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c010-evolucion-y-migracion-entre-estilos/) | Evolución y migración entre estilos | Entrega un plan de migración con comparador, escalones y criterio de retiro |
+| [SE-P28-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c011-taller-seleccionar-un-estilo-con-escenarios-de-calidad/) | Taller: seleccionar un estilo con escenarios de calidad | Entrega la decisión con escenarios, modelo, sensibilidad y supuesto de vigilancia |
+| [SE-P28-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-28-estilos-arquitectonicos/se-p28-c012-proyecto-decision-arquitectonica-defendida-con-adr/) | Proyecto: decisión arquitectónica defendida con ADR | Entrega su ADR con la prueba que lo protege, sus supuestos de vigilancia y su disparador |
 
 ## Fuentes
 

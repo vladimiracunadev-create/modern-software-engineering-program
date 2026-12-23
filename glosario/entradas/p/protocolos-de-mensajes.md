@@ -6,11 +6,11 @@
 
 ## Definición
 
-Un **protocolo de mensajes** es, en [SE-081](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md), el acuerdo sobre la forma y el significado de los mensajes que intercambian los componentes de un modelo concurrente, como los actores. Un mensaje necesita **tipo, datos, correlación y respuesta esperada**. Quien envía y quien recibe no comparten variables: se comunican solo por mensajes, así que el protocolo es el contrato completo entre ellos. Cambiar la forma de un mensaje equivale a cambiar un contrato.
+Un **protocolo de mensajes** es, en [SE-P06-C009](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md), el acuerdo sobre la forma y el significado de los mensajes que intercambian los componentes de un modelo concurrente, como los actores. Un mensaje necesita **tipo, datos, correlación y respuesta esperada**. Quien envía y quien recibe no comparten variables: se comunican solo por mensajes, así que el protocolo es el contrato completo entre ellos. Cambiar la forma de un mensaje equivale a cambiar un contrato.
 
 ## Por qué importa
 
-En un modelo de actores se evitan los datos compartidos mutables (fuente de condiciones de carrera) sustituyéndolos por mensajes. Pero el problema no desaparece: se traslada a los protocolos. [SE-081](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md) lo dice: los actores **desplazan los problemas hacia protocolos, supervisión y entrega**. La decisión que cambia es dónde se ponen el cuidado y las pruebas: en el diseño de los mensajes (qué significan, qué orden asumen, qué pasa si no llegan) y no solo en cerrojos.
+En un modelo de actores se evitan los datos compartidos mutables (fuente de condiciones de carrera) sustituyéndolos por mensajes. Pero el problema no desaparece: se traslada a los protocolos. [SE-P06-C009](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md) lo dice: los actores **desplazan los problemas hacia protocolos, supervisión y entrega**. La decisión que cambia es dónde se ponen el cuidado y las pruebas: en el diseño de los mensajes (qué significan, qué orden asumen, qué pasa si no llegan) y no solo en cerrojos.
 
 ## Cómo funciona
 
@@ -34,7 +34,7 @@ Consultar   = namedtuple("Consultar",   "id_correlacion")
 Valor       = namedtuple("Valor",       "id_correlacion total")
 ```
 
-El actor procesa un mensaje a la vez desde su buzón, así que no hay carrera interna. El cliente envía `Consultar("c-17")` y espera `Valor("c-17", total)`; si llegan dos respuestas, la correlación dice a cuál petición corresponde. [SE-081](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md) contrasta el enfoque con los defectos de datos compartidos: totales distintos entre ejecuciones por leer-modificar-escribir sin exclusión mutua (se corrige con cerrojo, cola con dueño único u operación atómica) y cuatro hilos que no aceleran un cálculo por el bloqueo global del intérprete (se usan procesos o se libera el GIL en código nativo).
+El actor procesa un mensaje a la vez desde su buzón, así que no hay carrera interna. El cliente envía `Consultar("c-17")` y espera `Valor("c-17", total)`; si llegan dos respuestas, la correlación dice a cuál petición corresponde. [SE-P06-C009](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md) contrasta el enfoque con los defectos de datos compartidos: totales distintos entre ejecuciones por leer-modificar-escribir sin exclusión mutua (se corrige con cerrojo, cola con dueño único u operación atómica) y cuatro hilos que no aceleran un cálculo por el bloqueo global del intérprete (se usan procesos o se libera el GIL en código nativo).
 
 ## Errores y confusiones comunes
 
@@ -45,7 +45,7 @@ El actor procesa un mensaje a la vez desde su buzón, así que no hay carrera in
 
 ## Límites y cuándo no aplica
 
-Los actores no vuelven distribuido ni resiliente cualquier programa ([SE-081](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md)): añaden la necesidad de supervisión (qué ocurre si un actor falla), de gestión de buzones llenos y de pruebas de protocolo. Para un cálculo de un solo hilo, o para estado compartido pequeño bien protegido con un cerrojo, el modelo es más complejo de lo necesario. La clase siguiente construye un criterio para combinar modelos sin un collage arquitectónico.
+Los actores no vuelven distribuido ni resiliente cualquier programa ([SE-P06-C009](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md)): añaden la necesidad de supervisión (qué ocurre si un actor falla), de gestión de buzones llenos y de pruebas de protocolo. Para un cálculo de un solo hilo, o para estado compartido pequeño bien protegido con un cerrojo, el modelo es más complejo de lo necesario. La clase siguiente construye un criterio para combinar modelos sin un collage arquitectónico.
 
 ## Relación con otros conceptos
 
@@ -57,11 +57,11 @@ Los actores no vuelven distribuido ni resiliente cualquier programa ([SE-081](..
 
 **Se define o se desarrolla en:**
 
-- [SE-081 — Programación concurrente y actores](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C009 — Programación concurrente y actores](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md).
+[SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md).
 
 ## Sinónimos y traducción
 

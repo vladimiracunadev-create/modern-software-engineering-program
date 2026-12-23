@@ -8,21 +8,21 @@
 
 Estructura adicional que permite buscar por un atributo distinto de la clave.
 
-Definición de trabajo de [SE-350 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md).
+Definición de trabajo de [SE-P29-C002 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-350 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md), existe con este propósito: la clase existe para que elijas un modelo de almacenamiento por las preguntas que tendrá que contestar y por los cambios que tendrá que soportar, no por la moda de un motor, y para que midas qué se gana y qué se paga al sacar los mismos datos de las tablas.
+La clase donde se define, [SE-P29-C002 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md), existe con este propósito: la clase existe para que elijas un modelo de almacenamiento por las preguntas que tendrá que contestar y por los cambios que tendrá que soportar, no por la moda de un motor, y para que midas qué se gana y qué se paga al sacar los mismos datos de las tablas.
 
 ## Cómo funciona
 
-Según [SE-350 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md):
+Según [SE-P29-C002 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md):
 
-Un almacén de clave-valor devuelve el valor de una clave en un solo acceso y no sabe nada de su contenido. Para una sola pregunta («dame la entrega 123») es insuperable; para cualquier otra («las entregas del estudiante 17») hay que recorrerlo todo o mantener a mano un índice secundario. Ese índice son dos escrituras que el almacén no puede hacer atómicas, así que una interrupción en medio deja un índice que no refleja los datos. Es una buena opción para cachés y sesiones (`SE-356`) y una mala para datos que se consultan por varios atributos.
+Un almacén de clave-valor devuelve el valor de una clave en un solo acceso y no sabe nada de su contenido. Para una sola pregunta («dame la entrega 123») es insuperable; para cualquier otra («las entregas del estudiante 17») hay que recorrerlo todo o mantener a mano un índice secundario. Ese índice son dos escrituras que el almacén no puede hacer atómicas, así que una interrupción en medio deja un índice que no refleja los datos. Es una buena opción para cachés y sesiones (`SE-P29-C008`) y una mala para datos que se consultan por varios atributos.
 
 ## Ejemplo
 
-Ejemplo de [SE-350 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md) (sección «Ejemplo mínimo»):
+Ejemplo de [SE-P29-C002 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md) (sección «Ejemplo mínimo»):
 
 El fragmento muestra por qué un índice secundario manual no es seguro. Antes de ejecutarlo, predice cuántas entradas faltarán si la tercera escritura se interrumpe.
 
@@ -30,17 +30,17 @@ El fragmento muestra por qué un índice secundario manual no es seguro. Antes d
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Una entrega no se encuentra por estudiante** — causa: índice secundario manual desincronizado. Corrección: reconstruirlo desde los datos y comprobarlo con una tarea periódica. ([SE-350](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md))
+- **Una entrega no se encuentra por estudiante** — causa: índice secundario manual desincronizado. Corrección: reconstruirlo desde los datos y comprobarlo con una tarea periódica. ([SE-P29-C002](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Para una sola pregunta («dame la entrega 123») es insuperable; para cualquier otra («las entregas del estudiante 17») hay que recorrerlo todo o mantener a mano un índice secundario. ([SE-350](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md))
+- Para una sola pregunta («dame la entrega 123») es insuperable; para cualquier otra («las entregas del estudiante 17») hay que recorrerlo todo o mantener a mano un índice secundario. ([SE-P29-C002](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-349](../../../classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C001](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Atributo](../a/atributo.md), [Estructura](../e/estructura.md), [Ciclo](../c/ciclo.md), [Consulta recursiva](../c/consulta-recursiva.md), [Documento](../d/documento.md), [Documento embebido](../d/documento-embebido.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-350 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P29-C002 — Relacional, documental, clave-valor, grafos y series](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 
 ## Sinónimos y traducción
 

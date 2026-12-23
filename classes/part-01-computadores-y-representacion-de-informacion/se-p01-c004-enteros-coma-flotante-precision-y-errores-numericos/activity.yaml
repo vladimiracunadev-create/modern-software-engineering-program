@@ -1,0 +1,34 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P01-C004",
+  "mode": "class",
+  "environment": "CPython 3.11–3.14, terminal y biblioteca estándar",
+  "duration_hours": 4,
+  "steps": [
+    "predict-rounding",
+    "inspect-float-ratio",
+    "compare-domain-models",
+    "test-special-values",
+    "justify-tolerance",
+    "peer-review"
+  ],
+  "outputs": [
+    "numeric-decision.md",
+    "boundary-tests.json",
+    "review.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "RISCV-ISA",
+    "UNICODE-18",
+    "PYTHON-3",
+    "JVM-SE27",
+    "LLVM-DOCS",
+    "GSF-SCI"
+  ]
+}

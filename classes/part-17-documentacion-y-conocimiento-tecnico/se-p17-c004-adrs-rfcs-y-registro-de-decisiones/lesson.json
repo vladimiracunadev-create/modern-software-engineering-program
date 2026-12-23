@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P17-C004",
+  "title": "ADRs, RFCs y registro de decisiones",
+  "stage": "C",
+  "part": "17",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c004-adrs-rfcs-y-registro-de-decisiones"
+}

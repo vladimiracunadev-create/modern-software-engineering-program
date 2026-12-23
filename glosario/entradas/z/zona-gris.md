@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **zona gris** es el rango de resultados que no permite distinguir con la confianza declarada entre el éxito y el no éxito ([SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md)). Es el intervalo en que un experimento queda «inconcluso»: ni confirma la idea ni la descarta.
+La **zona gris** es el rango de resultados que no permite distinguir con la confianza declarada entre el éxito y el no éxito ([SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md)). Es el intervalo en que un experimento queda «inconcluso»: ni confirma la idea ni la descarta.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Con pocas personas, casi todo resultado cae entre «sí» y «no»; el diseño d
 
 ## Cómo funciona
 
-[SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) lo ilustra: si la tasa buena es 15 % y la mala 5 %, con 30 personas **muchas pruebas no podrán decir cuál es la real**: el resultado «inconcluso» es frecuente. Con 30 personas, 2 conversiones (6,7 %) y 4 (13,3 %) son compatibles con ambas tasas. La zona gris es el rango de resultados observados donde la evidencia no discrimina.
+[SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) lo ilustra: si la tasa buena es 15 % y la mala 5 %, con 30 personas **muchas pruebas no podrán decir cuál es la real**: el resultado «inconcluso» es frecuente. Con 30 personas, 2 conversiones (6,7 %) y 4 (13,3 %) son compatibles con ambas tasas. La zona gris es el rango de resultados observados donde la evidencia no discrimina.
 
 Reconocerla **obliga a decidir de antemano** entre tres acciones: **ampliar la muestra**, **aceptar la incertidumbre** (decidir con lo que hay, asumiendo el riesgo) o **cambiar de prueba** (una más informativa). Equivale a admitir que **no todo experimento decide**. La zona gris se dimensiona con el tamaño de muestra: más personas la estrechan; con muestras muy pequeñas ocupa casi todo el rango.
 
@@ -24,7 +24,7 @@ El error que previene es abandonar una idea que luego otro equipo hace funcionar
 
 ## Ejemplo
 
-Umbral de éxito: tasa ≥ 15 %; de no éxito: tasa ≤ 5 %. Con 30 personas: 0–1 conversiones, no éxito claro; 7 o más, éxito claro; entre 2 y 6, zona gris. Acción prevista para la zona gris: ampliar a 100 personas y reevaluar; si sigue en zona gris, parar y registrar «inconcluso». (Ilustración construida con las tasas de [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md); los límites del recuento son aproximados.)
+Umbral de éxito: tasa ≥ 15 %; de no éxito: tasa ≤ 5 %. Con 30 personas: 0–1 conversiones, no éxito claro; 7 o más, éxito claro; entre 2 y 6, zona gris. Acción prevista para la zona gris: ampliar a 100 personas y reevaluar; si sigue en zona gris, parar y registrar «inconcluso». (Ilustración construida con las tasas de [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md); los límites del recuento son aproximados.)
 
 ## Errores y confusiones comunes
 
@@ -35,11 +35,11 @@ Umbral de éxito: tasa ≥ 15 %; de no éxito: tasa ≤ 5 %. Con 30 personas: 0�
 
 ## Límites y cuándo no aplica
 
-La zona gris depende de las tasas hipotéticas y de la confianza declarada; con otras tasas cambia. Con muestras grandes es estrecha y puede ignorarse. Las cifras de [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) provienen de simulaciones con supuestos del autor.
+La zona gris depende de las tasas hipotéticas y de la confianza declarada; con otras tasas cambia. Con muestras grandes es estrecha y puede ignorarse. Las cifras de [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) provienen de simulaciones con supuestos del autor.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-129](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C009](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Confianza](../c/confianza.md), [Rango](../r/rango.md), [Resultado](../r/resultado.md), [Abandonar y conservar](../a/abandonar-y-conservar.md), [Coste hundido y compromiso](../c/coste-hundido-y-compromiso.md), [Éxito y no éxito](../e/exito-y-no-exito.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ La zona gris depende de las tasas hipotéticas y de la confianza declarada; con 
 
 **Se define o se desarrolla en:**
 
-- [SE-130 — Criterios de no éxito y decisiones de abandono](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C010 — Criterios de no éxito y decisiones de abandono](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md).
+[SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md).
 
 ## Sinónimos y traducción
 

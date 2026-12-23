@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **identificabilidad** es la posibilidad de distinguir a una persona de otras en un conjunto de datos, directamente o combinando atributos (cuasi-identificadores) ([SE-129](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md), [SE-226](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-226-telemetria-opt-in-y-privacidad-en-herramientas/README.md)). Un dato es identificable no solo si contiene un nombre o un número de documento, sino también si la combinación de sus atributos es lo bastante rara como para señalar a alguien.
+La **identificabilidad** es la posibilidad de distinguir a una persona de otras en un conjunto de datos, directamente o combinando atributos (cuasi-identificadores) ([SE-P10-C009](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md), [SE-P18-C010](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c010-telemetria-opt-in-y-privacidad-en-herramientas/README.md)). Un dato es identificable no solo si contiene un nombre o un número de documento, sino también si la combinación de sus atributos es lo bastante rara como para señalar a alguien.
 
 ## Por qué importa
 
@@ -14,17 +14,17 @@ Varios atributos inocuos, combinados, pueden identificar a una persona; **quitar
 
 ## Cómo funciona
 
-[SE-129](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) define el **cuasi-identificador**: un atributo que no identifica por sí mismo pero sí junto con otros, como región, rango de edad, rol, dispositivo e idioma. El mecanismo es combinatorio: cada atributo parte el conjunto en grupos más pequeños, y con cuatro o cinco atributos muchos grupos quedan reducidos a una persona.
+[SE-P10-C009](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) define el **cuasi-identificador**: un atributo que no identifica por sí mismo pero sí junto con otros, como región, rango de edad, rol, dispositivo e idioma. El mecanismo es combinatorio: cada atributo parte el conjunto en grupos más pequeños, y con cuatro o cinco atributos muchos grupos quedan reducidos a una persona.
 
 El **k-anonimato** mide esa propiedad: exige que cada combinación de cuasi-identificadores aparezca en al menos k personas. Si una combinación es única (k = 1), esa persona es reconocible por quien conozca esos atributos. La unicidad **crece rápidamente con el número de atributos** y depende del tamaño del grupo: en una población pequeña (un curso de 30 personas) se identifica con muy pocos atributos.
 
-La defensa es medir y actuar: calcular el **k mínimo** del conjunto, **generalizar** (rangos de edad en lugar de edad exacta, región amplia en lugar de ciudad) o **suprimir** valores raros, y no publicar combinaciones con k menor que el umbral. [SE-129](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) añade una trampa frecuente: los identificadores con hash se recuperan con un script corto cuando el hash no tiene clave y el espacio de posibles valores es pequeño (se prueban todos los valores y se comparan los hashes). La corrección es usar HMAC con una clave guardada aparte, o identificadores aleatorios sin relación con el original.
+La defensa es medir y actuar: calcular el **k mínimo** del conjunto, **generalizar** (rangos de edad en lugar de edad exacta, región amplia en lugar de ciudad) o **suprimir** valores raros, y no publicar combinaciones con k menor que el umbral. [SE-P10-C009](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) añade una trampa frecuente: los identificadores con hash se recuperan con un script corto cuando el hash no tiene clave y el espacio de posibles valores es pequeño (se prueban todos los valores y se comparan los hashes). La corrección es usar HMAC con una clave guardada aparte, o identificadores aleatorios sin relación con el original.
 
-[SE-226](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-226-telemetria-opt-in-y-privacidad-en-herramientas/README.md) recuerda el mismo principio en contexto de privacidad en el producto: atributos inocuos por separado identifican en conjunto.
+[SE-P18-C010](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c010-telemetria-opt-in-y-privacidad-en-herramientas/README.md) recuerda el mismo principio en contexto de privacidad en el producto: atributos inocuos por separado identifican en conjunto.
 
 ## Ejemplo
 
-Una tabla de uso de la plataforma sin nombres con columnas `curso`, `rol`, `rango de edad` e `idioma`. Una fila es la única «docente, 50–59, inglés» del curso de Física. Cualquiera que sepa que hay una única docente de ese perfil la reconoce y ve todo lo demás de su fila. Medido k = 1, se generaliza el curso a «área» o se suprime la fila antes de compartir. (Ilustración del mecanismo de [SE-129](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md).)
+Una tabla de uso de la plataforma sin nombres con columnas `curso`, `rol`, `rango de edad` e `idioma`. Una fila es la única «docente, 50–59, inglés» del curso de Física. Cualquiera que sepa que hay una única docente de ese perfil la reconoce y ve todo lo demás de su fila. Medido k = 1, se generaliza el curso a «área» o se suprime la fila antes de compartir. (Ilustración del mecanismo de [SE-P10-C009](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ El k-anonimato no protege contra quien conoce atributos sensibles homogéneos de
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-128](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-128-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C008](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c008-priorizacion-por-valor-riesgo-y-aprendizaje/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Cuasi-identificador](../c/cuasi-identificador.md), [Atributo](../a/atributo.md), [Conjunto](../c/conjunto.md), [Consentimiento](../c/consentimiento.md), [Consentimiento y finalidad](../c/consentimiento-y-finalidad.md), [Daño, retiro y revisión](../d/dano-retiro-y-revision.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,12 +47,12 @@ El k-anonimato no protege contra quien conoce atributos sensibles homogéneos de
 
 **Se define o se desarrolla en:**
 
-- [SE-129 — Ética del descubrimiento y protección de participantes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-129-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
-- [SE-226 — Telemetría opt-in y privacidad en herramientas](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-226-telemetria-opt-in-y-privacidad-en-herramientas/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
+- [SE-P10-C009 — Ética del descubrimiento y protección de participantes](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c009-etica-del-descubrimiento-y-proteccion-de-participantes/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P18-C010 — Telemetría opt-in y privacidad en herramientas](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c010-telemetria-opt-in-y-privacidad-en-herramientas/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-257](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-257-permisos-sensores-y-capacidades-del-dispositivo/README.md), [SE-137](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-137-telemetria-de-producto-y-consentimiento/README.md).
+[SE-P21-C005](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c005-permisos-sensores-y-capacidades-del-dispositivo/README.md), [SE-P11-C005](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c005-telemetria-de-producto-y-consentimiento/README.md).
 
 ## Sinónimos y traducción
 

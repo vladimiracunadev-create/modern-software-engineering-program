@@ -6,7 +6,7 @@
 
 ## Definición
 
-Los **requisitos de datos** son las condiciones sobre qué datos se guardan, por cuánto tiempo, quién accede, cómo se borran y qué excepciones existen ([SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md)). Forman parte de los requisitos de un sistema y suelen venir de obligaciones externas (privacidad, retención legal).
+Los **requisitos de datos** son las condiciones sobre qué datos se guardan, por cuánto tiempo, quién accede, cómo se borran y qué excepciones existen ([SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md)). Forman parte de los requisitos de un sistema y suelen venir de obligaciones externas (privacidad, retención legal).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Fijan qué se conserva, cuánto y con qué excepciones. Una regla de retención 
 
 ## Cómo funciona
 
-[SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md) propone que, para cada categoría de datos, un requisito completo responda:
+[SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md) propone que, para cada categoría de datos, un requisito completo responda:
 
 - **qué se guarda**;
 - **con qué finalidad**;
@@ -30,7 +30,7 @@ La prueba del requisito incluye **frontera** (un registro de 365 días y uno de 
 
 ## Ejemplo
 
-Categoría «borradores de entrega». Se guarda: texto y archivos adjuntos; finalidad: permitir recuperar el trabajo; plazo: 90 días desde la última edición; acceso: la estudiante y soporte con registro; borrado: tarea diaria que elimina contenido y conserva solo el identificador; excepción: marca de retención por reclamo abierto; evidencia: recuento diario de registros borrados. (Requisito ilustrativo con las preguntas de [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md).)
+Categoría «borradores de entrega». Se guarda: texto y archivos adjuntos; finalidad: permitir recuperar el trabajo; plazo: 90 días desde la última edición; acceso: la estudiante y soporte con registro; borrado: tarea diaria que elimina contenido y conserva solo el identificador; excepción: marca de retención por reclamo abierto; evidencia: recuento diario de registros borrados. (Requisito ilustrativo con las preguntas de [SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -45,7 +45,7 @@ Los plazos y excepciones los define quien interpreta la obligación (ver obligac
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Condición](../c/condicion.md), [Excepción](../e/excepcion.md), [Sobre](../s/sobre.md), [Amenazas y requisitos de seguridad](../a/amenazas-y-requisitos-de-seguridad.md), [Evidencia de cumplimiento](../e/evidencia-de-cumplimiento.md), [Obligaciones externas](../o/obligaciones-externas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,11 +53,11 @@ Los plazos y excepciones los define quien interpreta la obligación (ver obligac
 
 **Se define o se desarrolla en:**
 
-- [SE-152 — Requisitos regulatorios, de datos y seguridad](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C008 — Requisitos regulatorios, de datos y seguridad](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-610](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md).
+[SE-P50-C010](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md).
 
 ## Sinónimos y traducción
 

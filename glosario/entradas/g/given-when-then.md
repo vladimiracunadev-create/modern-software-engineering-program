@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Given-When-Then** (Dado–Cuando–Entonces) es una forma de escribir un ejemplo como contexto, acción y resultado observable ([SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md), [SE-158](../../../classes/part-13-especificaciones-contratos-y-modelos/se-158-specification-by-example-y-bdd/README.md)). Es la estructura de los escenarios del lenguaje Gherkin y de la especificación por ejemplos.
+**Given-When-Then** (Dado–Cuando–Entonces) es una forma de escribir un ejemplo como contexto, acción y resultado observable ([SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md), [SE-P13-C002](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md)). Es la estructura de los escenarios del lenguaje Gherkin y de la especificación por ejemplos.
 
 ## Por qué importa
 
@@ -20,9 +20,9 @@ La forma separa tres partes:
 - **Cuando** (la acción): lo que ocurre, «intenta entregarlo».
 - **Entonces** (el resultado observable): lo que debe observarse, «ve el mensaje del límite y la entrega no se guarda».
 
-[SE-158](../../../classes/part-13-especificaciones-contratos-y-modelos/se-158-specification-by-example-y-bdd/README.md) subraya que la utilidad **no es sintáctica**: obliga a separar lo que ya era verdad de lo que ocurre y de lo que debe observarse. Un escenario con dos acciones o con una verificación en el contexto suele indicar que son dos escenarios. Los pasos se redactan en el **lenguaje del dominio** («la entrega llega 30 horas tarde»), no en el de la interfaz.
+[SE-P13-C002](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md) subraya que la utilidad **no es sintáctica**: obliga a separar lo que ya era verdad de lo que ocurre y de lo que debe observarse. Un escenario con dos acciones o con una verificación en el contexto suele indicar que son dos escenarios. Los pasos se redactan en el **lenguaje del dominio** («la entrega llega 30 horas tarde»), no en el de la interfaz.
 
-Gherkin lo hace ejecutable: cada paso se vincula con código que prepara el contexto, ejecuta la acción y comprueba el resultado. Su riesgo, dice [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md), es la **verbosidad**: escenarios que describen la interfaz clic por clic en lugar del comportamiento se rompen con cada cambio visual y nadie los mantiene. La corrección es escribir el comportamiento de negocio y dejar el detalle de interfaz para la implementación de los pasos.
+Gherkin lo hace ejecutable: cada paso se vincula con código que prepara el contexto, ejecuta la acción y comprueba el resultado. Su riesgo, dice [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md), es la **verbosidad**: escenarios que describen la interfaz clic por clic en lugar del comportamiento se rompen con cada cambio visual y nadie los mantiene. La corrección es escribir el comportamiento de negocio y dejar el detalle de interfaz para la implementación de los pasos.
 
 Los escenarios sirven de criterios de aceptación y de fuente de casos de prueba. Los que se eligen deben incluir los **valores de frontera** (10 MB y 10,1 MB), no solo el camino típico.
 
@@ -37,7 +37,7 @@ Escenario: Archivo por encima del límite
   Y la entrega no se guarda
 ```
 
-Un escenario gemelo con un archivo de exactamente 10 MB y resultado «la entrega se guarda» fija la frontera. (Escenario ilustrativo basado en el ejemplo de [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md).)
+Un escenario gemelo con un archivo de exactamente 10 MB y resultado «la entrega se guarda» fija la frontera. (Escenario ilustrativo basado en el ejemplo de [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -52,7 +52,7 @@ Para reglas con muchas combinaciones, una tabla de decisión es más compacta qu
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Contextos](../c/contextos.md), [Resultado](../r/resultado.md), [Cobertura combinatoria](../c/cobertura-combinatoria.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Ejemplo como especificación](../e/ejemplo-como-especificacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -60,8 +60,8 @@ Para reglas con muchas combinaciones, una tabla de decisión es más compacta qu
 
 **Se define o se desarrolla en:**
 
-- [SE-149 — Criterios de aceptación y ejemplos](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
-- [SE-158 — Specification by Example y BDD](../../../classes/part-13-especificaciones-contratos-y-modelos/se-158-specification-by-example-y-bdd/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P12-C005 — Criterios de aceptación y ejemplos](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P13-C002 — Specification by Example y BDD](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 ## Sinónimos y traducción
 

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P13-C012",
+  "title": "Proyecto: paquete de especificaciones trazables",
+  "stage": "C",
+  "part": "13",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "OPENAPI-LATEST"
+  ],
+  "path": "classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables"
+}

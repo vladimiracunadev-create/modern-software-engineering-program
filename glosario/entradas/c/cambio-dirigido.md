@@ -6,11 +6,11 @@
 
 ## Definición
 
-Un **cambio dirigido** es, en el taller de [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), una modificación pequeña y fija que se introduce **después** de que varias soluciones ya son equivalentes en resultado: se añade una regla de negocio nueva a cada implementación y se observa el **diff** que cada una necesita. La palabra «dirigido» indica que el cambio lo elige quien compara, no cada autor, para que todas las soluciones se enfrenten exactamente al mismo cambio. Es un instrumento de comparación propio del programa, no un término estándar.
+Un **cambio dirigido** es, en el taller de [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), una modificación pequeña y fija que se introduce **después** de que varias soluciones ya son equivalentes en resultado: se añade una regla de negocio nueva a cada implementación y se observa el **diff** que cada una necesita. La palabra «dirigido» indica que el cambio lo elige quien compara, no cada autor, para que todas las soluciones se enfrenten exactamente al mismo cambio. Es un instrumento de comparación propio del programa, no un término estándar.
 
 ## Por qué importa
 
-Comparar paradigmas (imperativo, orientado a objetos, funcional, entre otros) por su gusto o por su elegancia no decide nada. Lo que se vive después, al mantener el código, es cuánto cuesta cambiarlo. El cambio dirigido convierte esa pregunta en un dato: cuántos archivos, funciones y pruebas se tocan. La decisión que cambia es el criterio de elección: no «la solución más corta», sino la que localiza mejor el cambio. [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) aclara el objetivo: medir **superficie de cambio**, no velocidad de tecleo.
+Comparar paradigmas (imperativo, orientado a objetos, funcional, entre otros) por su gusto o por su elegancia no decide nada. Lo que se vive después, al mantener el código, es cuánto cuesta cambiarlo. El cambio dirigido convierte esa pregunta en un dato: cuántos archivos, funciones y pruebas se tocan. La decisión que cambia es el criterio de elección: no «la solución más corta», sino la que localiza mejor el cambio. [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) aclara el objetivo: medir **superficie de cambio**, no velocidad de tecleo.
 
 ## Cómo funciona
 
@@ -25,7 +25,7 @@ La razón por la que funciona es la misma que sostiene la cohesión: si una deci
 
 ## Ejemplo
 
-En el motor de reglas comparado de [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), una recomendación contiene acción, evidencia usada, versión de política y explicación. Tras igualar las cinco versiones, se agrega una regla (por ejemplo, una condición nueva sobre la prioridad). En una versión la regla vive en una tabla de datos y el cambio es una fila; en otra está dispersa en tres métodos de tres clases. Registro de ilustración, con números inventados:
+En el motor de reglas comparado de [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), una recomendación contiene acción, evidencia usada, versión de política y explicación. Tras igualar las cinco versiones, se agrega una regla (por ejemplo, una condición nueva sobre la prioridad). En una versión la regla vive en una tabla de datos y el cambio es una fila; en otra está dispersa en tres métodos de tres clases. Registro de ilustración, con números inventados:
 
 ```text
 solucion    archivos  funciones  pruebas_nuevas
@@ -40,11 +40,11 @@ Los números no dicen cuál es «mejor» en general: dicen qué tan local fue es
 - **Medir antes de igualar.** Sin equivalencia, el diff más pequeño puede ser el de la solución incorrecta.
 - **Elegir un cambio que favorece a una solución.** El cambio debe fijarse antes de ver los diffs.
 - **Medir líneas tecleadas.** Importa la dispersión, no la longitud.
-- **Pruebas que no ejercitan la regla.** [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) advierte que un defecto plantado puede sobrevivir si falta el caso mínimo; hay que comprobar que el mutante falla. Y si dos versiones divergen solo con ciertos tipos, el contrato no definía los tipos inválidos.
+- **Pruebas que no ejercitan la regla.** [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) advierte que un defecto plantado puede sobrevivir si falta el caso mínimo; hay que comprobar que el mutante falla. Y si dos versiones divergen solo con ciertos tipos, el contrato no definía los tipos inválidos.
 
 ## Límites y cuándo no aplica
 
-El taller compara **un** cambio y una carga pequeña; no demuestra mantenibilidad a largo plazo ([SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Un solo cambio puede favorecer una forma y penalizar otra por azar; con otro cambio el orden podría invertirse. Por eso el proyecto siguiente amplía pruebas, criterios y reporte para una comparación defendible. No sustituye observar el costo de mantenimiento real en un sistema vivo ni sirve cuando el equipo no puede dedicar tiempo a implementar la misma solución varias veces.
+El taller compara **un** cambio y una carga pequeña; no demuestra mantenibilidad a largo plazo ([SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Un solo cambio puede favorecer una forma y penalizar otra por azar; con otro cambio el orden podría invertirse. Por eso el proyecto siguiente amplía pruebas, criterios y reporte para una comparación defendible. No sustituye observar el costo de mantenimiento real en un sistema vivo ni sirve cuando el equipo no puede dedicar tiempo a implementar la misma solución varias veces.
 
 ## Relación con otros conceptos
 
@@ -56,11 +56,11 @@ El taller compara **un** cambio y una carga pequeña; no demuestra mantenibilida
 
 **Se define o se desarrolla en:**
 
-- [SE-083 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C011 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-556](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-556-autocompletado-chat-edicion-y-generacion/README.md).
+[SE-P46-C004](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c004-autocompletado-chat-edicion-y-generacion/README.md).
 
 ## Sinónimos y traducción
 

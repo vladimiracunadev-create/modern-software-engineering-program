@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **pregunta crítica** es una pregunta cuya respuesta, si fuera desfavorable, cambiaría o cancelaría la decisión; se prioriza por riesgo y por costo de responderla ([SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md)). Es la pregunta sobre un supuesto del que depende toda la idea.
+Una **pregunta crítica** es una pregunta cuya respuesta, si fuera desfavorable, cambiaría o cancelaría la decisión; se prioriza por riesgo y por costo de responderla ([SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md)). Es la pregunta sobre un supuesto del que depende toda la idea.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Contrastar primero lo más riesgoso evita gastar semanas en lo que no podría hu
 
 ## Cómo funciona
 
-No todos los supuestos merecen una prueba. [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md) define: una pregunta es crítica cuando **una respuesta negativa invalida la idea y no hay cómo compensarla**. Ejemplo de la clase: «¿las docentes autorizarán que el sistema guarde borradores de sus alumnos?». Si la respuesta es no, la propuesta no funciona, y ninguna otra característica lo compensa.
+No todos los supuestos merecen una prueba. [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md) define: una pregunta es crítica cuando **una respuesta negativa invalida la idea y no hay cómo compensarla**. Ejemplo de la clase: «¿las docentes autorizarán que el sistema guarde borradores de sus alumnos?». Si la respuesta es no, la propuesta no funciona, y ninguna otra característica lo compensa.
 
 Se ordenan los supuestos con **dos ejes**: **cuánto mueve el resultado** (impacto, medido con la sensibilidad) y **cuán incierto es**. Los de alto impacto y alta incertidumbre se contrastan primero; los de bajo impacto se aceptan sin probar; los de alto impacto y baja incertidumbre se vigilan. El tercer criterio es el **costo de contrastar**: entre dos preguntas críticas, la barata va antes.
 
@@ -24,7 +24,7 @@ Un síntoma de no usarlas: el equipo mide el alcance durante semanas y no avanza
 
 ## Ejemplo
 
-Supuestos: (a) el alcance mensual es de 5.000 docentes (impacto bajo; incierto); (b) las docentes permiten guardar borradores (impacto alto, incierto, barato de preguntar); (c) la conversión de prueba a pago es del 10 % (impacto alto, incierto, caro de contrastar). Orden: primero (b), por barata y letal si falla; después (c) con un experimento de demanda; (a) se acepta con un rango. (Priorización ilustrativa según los ejes de [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md).)
+Supuestos: (a) el alcance mensual es de 5.000 docentes (impacto bajo; incierto); (b) las docentes permiten guardar borradores (impacto alto, incierto, barato de preguntar); (c) la conversión de prueba a pago es del 10 % (impacto alto, incierto, caro de contrastar). Orden: primero (b), por barata y letal si falla; después (c) con un experimento de demanda; (a) se acepta con un rango. (Priorización ilustrativa según los ejes de [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ La priorización depende de estimaciones de impacto e incertidumbre que son juic
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-123](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-123-investigacion-entrevistas-y-evidencia-cualitativa/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C003](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Costo](../c/costo.md), [Riesgo](../r/riesgo.md), [Evidencia y umbral](../e/evidencia-y-umbral.md), [Hipótesis falsable](../h/hipotesis-falsable.md), [Sensibilidad](../s/sensibilidad.md), [Supuestos](../s/supuestos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ La priorización depende de estimaciones de impacto e incertidumbre que son juic
 
 **Se define o se desarrolla en:**
 
-- [SE-124 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C004 — Hipótesis, supuestos y preguntas críticas](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-123](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-123-investigacion-entrevistas-y-evidencia-cualitativa/README.md), [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md).
+[SE-P10-C003](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md), [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md).
 
 **Aparece en los casos de estudio:** [Quibi](../../../casos/fallo/quibi.md).
 

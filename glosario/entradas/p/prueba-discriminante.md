@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **prueba discriminante** es un experimento ([SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)) u observación ([SE-035](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-035-taller-preparar-y-reparar-un-entorno-reproducible/README.md)) cuyo resultado separa hipótesis: da un resultado distinto según cuál sea cierta. No es cualquier prueba: una que pasa igual con las dos explicaciones no discrimina nada.
+Una **prueba discriminante** es un experimento ([SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)) u observación ([SE-P02-C011](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c011-taller-preparar-y-reparar-un-entorno-reproducible/README.md)) cuyo resultado separa hipótesis: da un resultado distinto según cuál sea cierta. No es cualquier prueba: una que pasa igual con las dos explicaciones no discrimina nada.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ En diagnóstico, es común acumular datos compatibles con todas las hipótesis y
 
 ## Cómo funciona
 
-[SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) presenta el método: después de la traza normal, se introduce un **único** fallo. La prueba debe producir un cambio **predicho**: un *override* de DNS, un puerto cerrado o una caché controlada. Si cambian varias señales, se vuelve a reducir antes de concluir. La estructura lógica es la de [SE-050](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-050-logica-proposicional-predicados-e-inferencia/README.md): «si H entonces O»; observar no-O refuta H (*modus tollens*), mientras observar O no prueba H (afirmar el consecuente es una falacia).
+[SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) presenta el método: después de la traza normal, se introduce un **único** fallo. La prueba debe producir un cambio **predicho**: un *override* de DNS, un puerto cerrado o una caché controlada. Si cambian varias señales, se vuelve a reducir antes de concluir. La estructura lógica es la de [SE-P04-C002](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c002-logica-proposicional-predicados-e-inferencia/README.md): «si H entonces O»; observar no-O refuta H (*modus tollens*), mientras observar O no prueba H (afirmar el consecuente es una falacia).
 
 Los pasos prácticos:
 
@@ -35,17 +35,17 @@ curl --resolve ejemplo.com:443:203.0.113.10 https://ejemplo.com/    # fija la IP
 
 ## Errores y confusiones comunes
 
-- **Informe con una lista de errores sin ordenar.** Causa: no se identificó la primera divergencia; corrección: comparar con el caso sano y señalar la primera fase que difiere ([SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)).
-- **Eventos de componentes que no se pueden unir.** Causa: falta un identificador propagado; corrección: generarlo en el borde, propagarlo y registrarlo en cada capa ([SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)).
+- **Informe con una lista de errores sin ordenar.** Causa: no se identificó la primera divergencia; corrección: comparar con el caso sano y señalar la primera fase que difiere ([SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)).
+- **Eventos de componentes que no se pueden unir.** Causa: falta un identificador propagado; corrección: generarlo en el borde, propagarlo y registrarlo en cada capa ([SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md)).
 - **Cambiar varias cosas a la vez.** Si cambian varias señales, no se sabe cuál separó las hipótesis.
 
 ## Límites y cuándo no aplica
 
-El taller de [SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) no garantiza visibilidad dentro de redes de terceros, y no deben recolectarse tokens ni cuerpos personales. Una prueba discriminante supone que las hipótesis son exhaustivas: si la causa real no estaba entre ellas, la prueba puede «confirmar» la menos mala. Y en sistemas con fallos intermitentes, una sola ejecución no discrimina: hay que repetir.
+El taller de [SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) no garantiza visibilidad dentro de redes de terceros, y no deben recolectarse tokens ni cuerpos personales. Una prueba discriminante supone que las hipótesis son exhaustivas: si la causa real no estaba entre ellas, la prueba puede «confirmar» la menos mala. Y en sistemas con fallos intermitentes, una sola ejecución no discrimina: hay que repetir.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-025](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md), [SE-034](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P02-C001](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md), [SE-P02-C010](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Hipótesis](../h/hipotesis.md), [Observación](../o/observacion.md), [Resultado](../r/resultado.md), [Alcance](../a/alcance.md), [Cambio mínimo](../c/cambio-minimo.md), [Diagnóstico](../d/diagnostico.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,12 +53,12 @@ El taller de [SE-047](../../../classes/part-03-redes-internet-y-protocolos/se-04
 
 **Se define o se desarrolla en:**
 
-- [SE-035 — Taller: preparar y reparar un entorno reproducible](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-035-taller-preparar-y-reparar-un-entorno-reproducible/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
-- [SE-047 — Taller: seguir una petición de extremo a extremo](../../../classes/part-03-redes-internet-y-protocolos/se-047-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
+- [SE-P02-C011 — Taller: preparar y reparar un entorno reproducible](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c011-taller-preparar-y-reparar-un-entorno-reproducible/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
+- [SE-P03-C011 — Taller: seguir una petición de extremo a extremo](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-033](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-033-logs-del-sistema-y-diagnostico-de-fallos/README.md), [SE-037](../../../classes/part-03-redes-internet-y-protocolos/se-037-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md).
+[SE-P02-C009](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c009-logs-del-sistema-y-diagnostico-de-fallos/README.md), [SE-P03-C001](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c001-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **ventana de exposición** es el tiempo transcurrido entre la publicación de un aviso de seguridad y el momento en que el sistema deja de usar la versión afectada ([SE-520](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/README.md)). [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) la formula en un sentido más amplio: el tiempo que transcurre entre que existe una vulnerabilidad y que se corrige o se mitiga.
+La **ventana de exposición** es el tiempo transcurrido entre la publicación de un aviso de seguridad y el momento en que el sistema deja de usar la versión afectada ([SE-P43-C004](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md)). [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) la formula en un sentido más amplio: el tiempo que transcurre entre que existe una vulnerabilidad y que se corrige o se mitiga.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Mientras la ventana está abierta, el sistema es vulnerable a una falla ya conoc
 
 ## Cómo funciona
 
-[SE-520](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/README.md) descompone la ventana en tres tramos:
+[SE-P43-C004](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) descompone la ventana en tres tramos:
 
 1. Hasta que el **proveedor publica** una versión corregida.
 2. Hasta que **tu política decide** aplicarla.
@@ -26,7 +26,7 @@ La clase explica por qué las actualizaciones espaciadas son más difíciles: se
 
 ## Ejemplo
 
-Se publica un aviso crítico sobre una biblioteca. El proveedor libera la corrección al día siguiente. Con política mensual, el equipo la aplica en la próxima ventana (hasta 30 días después); con política continua y carril rápido para explotación conocida, la aplica en un par de días. La diferencia es el tamaño del segundo tramo. Aplicación del razonamiento de [SE-520](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/README.md).
+Se publica un aviso crítico sobre una biblioteca. El proveedor libera la corrección al día siguiente. Con política mensual, el equipo la aplica en la próxima ventana (hasta 30 días después); con política continua y carril rápido para explotación conocida, la aplica en un par de días. La diferencia es el tamaño del segundo tramo. Aplicación del razonamiento de [SE-P43-C004](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ Se publica un aviso crítico sobre una biblioteca. El proveedor libera la correc
 
 ## Límites y cuándo no aplica
 
-El primer tramo (que el proveedor publique una corrección) escapa al control del equipo, y para dependencias sin soporte puede no cerrarse nunca; ahí corresponde mitigar o reemplazar. Una política continua exige pruebas fiables: sin ellas, actualizar rápido es arriesgado. [SE-520](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/README.md) presenta la cadencia como decisión con compromisos, no como una cifra única.
+El primer tramo (que el proveedor publique una corrección) escapa al control del equipo, y para dependencias sin soporte puede no cerrarse nunca; ahí corresponde mitigar o reemplazar. Una política continua exige pruebas fiables: sin ellas, actualizar rápido es arriesgado. [SE-P43-C004](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) presenta la cadencia como decisión con compromisos, no como una cifra única.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Seguridad](../s/seguridad.md), [Versión](./version.md), [Vulnerabilidad](./vulnerabilidad.md), [Archivo de bloqueo](../a/archivo-de-bloqueo.md), [Dependencia atrasada](../d/dependencia-atrasada.md), [Dependencia sin soporte](../d/dependencia-sin-soporte.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,12 +49,12 @@ El primer tramo (que el proveedor publique una corrección) escapa al control de
 
 **Se define o se desarrolla en:**
 
-- [SE-397 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
-- [SE-520 — Dependencias obsoletas y riesgo acumulado](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
+- [SE-P33-C001 — IaaS, PaaS, SaaS y responsabilidad compartida](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P43-C004 — Dependencias obsoletas y riesgo acumulado](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-484](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-484-credenciales-efimeras-y-oidc/README.md), [SE-401](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-401-redes-identidad-y-secretos-en-cloud/README.md), [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md), [SE-479](../../../classes/part-39-build-release-y-cadena-de-suministro/se-479-taller-verificar-la-procedencia-de-un-release/README.md).
+[SE-P40-C004](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/README.md), [SE-P33-C005](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/README.md), [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md), [SE-P39-C011](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md).
 
 ## Sinónimos y traducción
 

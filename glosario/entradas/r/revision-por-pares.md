@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **revisión por pares** es una lectura estructurada por personas con criterios distintos, que busca los defectos que una máquina no ve ([SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md)). En requisitos, complementa al validador de estructura: este comprueba la forma; la revisión busca contradicciones semánticas, umbrales absurdos y criterios que no prueban el requisito.
+La **revisión por pares** es una lectura estructurada por personas con criterios distintos, que busca los defectos que una máquina no ve ([SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md)). En requisitos, complementa al validador de estructura: este comprueba la forma; la revisión busca contradicciones semánticas, umbrales absurdos y criterios que no prueban el requisito.
 
 ## Por qué importa
 
@@ -16,13 +16,13 @@ Encuentra lo que el validador no ve, con límites que hay que conocer. Un valida
 
 Una revisión estructurada tiene lectoras que miran con **criterios distintos** (una el contenido, otra la consistencia, por ejemplo), de modo que no dependen de los mismos puntos ciegos. Es el mismo argumento de las comprobaciones correlacionadas: dos revisiones iguales encuentran lo mismo.
 
-Para saber **cuánto falta**, [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) toma prestada de la ecología la técnica de **captura–recaptura**: si dos revisoras encuentran n₁ y n₂ defectos y coinciden en m, el total estimado es n₁·n₂/m. Por ejemplo, si una encuentra 10, otra 8 y coinciden en 5, el total estimado es 10 × 8 / 5 = 16, de modo que quedan 16 − (10 + 8 − 5) = 3 por encontrar. La estimación **funciona si** las revisoras trabajan de forma independiente y los defectos son igualmente fáciles de encontrar; falla cuando hay defectos difíciles que ninguna ve (la correlación sesga el total hacia abajo).
+Para saber **cuánto falta**, [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) toma prestada de la ecología la técnica de **captura–recaptura**: si dos revisoras encuentran n₁ y n₂ defectos y coinciden en m, el total estimado es n₁·n₂/m. Por ejemplo, si una encuentra 10, otra 8 y coinciden en 5, el total estimado es 10 × 8 / 5 = 16, de modo que quedan 16 − (10 + 8 − 5) = 3 por encontrar. La estimación **funciona si** las revisoras trabajan de forma independiente y los defectos son igualmente fáciles de encontrar; falla cuando hay defectos difíciles que ninguna ve (la correlación sesga el total hacia abajo).
 
 La revisión es parte de la **decisión de entrega** de una especificación: el expediente registra las dos revisiones, los criterios de cada una y el defecto estimado restante con su incertidumbre. Y se combina con el validador y con las mutaciones, que miden qué detecta el validador. Un riesgo: confiar en la revisión porque «alguien la leyó»; sin criterios explícitos, cada lectora mira lo que le llama la atención.
 
 ## Ejemplo
 
-Dos revisoras leen la misma especificación con criterios distintos. Ana encuentra 12 defectos y Luis 9; coinciden en 6. El total estimado es 12 × 9 / 6 = 18. Hay 12 + 9 − 6 = 15 encontrados y quedan unos 3 sin encontrar. Si el equipo exigía como criterio de salida menos de 2, hace una tercera revisión. (Aritmética de captura–recaptura de [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md), con cifras ilustrativas.)
+Dos revisoras leen la misma especificación con criterios distintos. Ana encuentra 12 defectos y Luis 9; coinciden en 6. El total estimado es 12 × 9 / 6 = 18. Hay 12 + 9 − 6 = 15 encontrados y quedan unos 3 sin encontrar. Si el equipo exigía como criterio de salida menos de 2, hace una tercera revisión. (Aritmética de captura–recaptura de [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md), con cifras ilustrativas.)
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Dos revisoras leen la misma especificación con criterios distintos. Ana encuent
 
 ## Límites y cuándo no aplica
 
-La estimación supone independencia y homogeneidad que rara vez se cumplen. Las cifras de [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) son supuestos del autor. Para documentos muy pequeños, una revisión informal basta. Una revisión no sustituye la validación con quienes usarán el sistema.
+La estimación supone independencia y homogeneidad que rara vez se cumplen. Las cifras de [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) son supuestos del autor. Para documentos muy pequeños, una revisión informal basta. Una revisión no sustituye la validación con quienes usarán el sistema.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Camino crítico](../c/camino-critico.md), [Contenido de una especificación](../c/contenido-de-una-especificacion.md), [Decisión de entrega](../d/decision-de-entrega.md), [Validador de estructura](../v/validador-de-estructura.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ La estimación supone independencia y homogeneidad que rara vez se cumplen. Las 
 
 **Se define o se desarrolla en:**
 
-- [SE-156 — Proyecto: especificación de requisitos revisable](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C012 — Proyecto: especificación de requisitos revisable](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
 
-[SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md), [SE-333](../../../classes/part-27-arquitectura-de-software-y-dominio/se-333-trade-offs-adr-y-evaluacion-de-alternativas/README.md), [SE-434](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-434-revision-analisis-estatico-y-quality-gates/README.md), [SE-200](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-200-contribucion-gobernanza-y-comunidades-abiertas/README.md), [SE-334](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md), [SE-541](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md).
+[SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md), [SE-P27-C009](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c009-trade-offs-adr-y-evaluacion-de-alternativas/README.md), [SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md), [SE-P16-C008](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c008-contribucion-gobernanza-y-comunidades-abiertas/README.md), [SE-P27-C010](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md), [SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md).
 
 ## Sinónimos y traducción
 

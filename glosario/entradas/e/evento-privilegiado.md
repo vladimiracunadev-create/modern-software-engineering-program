@@ -6,15 +6,15 @@
 
 ## Definición
 
-Un **evento privilegiado** es un evento de activación de un flujo de integración continua cuyo flujo se ejecuta con secretos y permisos de escritura aunque lo origine un tercero. Es la definición de trabajo de [SE-491](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md), que lo ejemplifica con `pull_request_target` de GitHub Actions. Es un concepto de seguridad de la cadena de entrega: lo peligroso no es el evento por sí mismo, sino el privilegio con el que corre.
+Un **evento privilegiado** es un evento de activación de un flujo de integración continua cuyo flujo se ejecuta con secretos y permisos de escritura aunque lo origine un tercero. Es la definición de trabajo de [SE-P40-C011](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md), que lo ejemplifica con `pull_request_target` de GitHub Actions. Es un concepto de seguridad de la cadena de entrega: lo peligroso no es el evento por sí mismo, sino el privilegio con el que corre.
 
 ## Por qué importa
 
-Cambia una decisión de configuración de CI aparentemente inocente: «¿qué evento dispara este flujo?». Un flujo disparado por una solicitud de cambio de una bifurcación externa puede ejecutarse con los secretos del repositorio. Si además ejecuta el código del cambio, un tercero cualquiera consigue ejecutar código propio con esos secretos y permisos de escritura. [SE-491](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md) llama a ese patrón «solicitud pwn».
+Cambia una decisión de configuración de CI aparentemente inocente: «¿qué evento dispara este flujo?». Un flujo disparado por una solicitud de cambio de una bifurcación externa puede ejecutarse con los secretos del repositorio. Si además ejecuta el código del cambio, un tercero cualquiera consigue ejecutar código propio con esos secretos y permisos de escritura. [SE-P40-C011](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md) llama a ese patrón «solicitud pwn».
 
 ## Cómo funciona
 
-[SE-491](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md) contrasta dos eventos:
+[SE-P40-C011](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md) contrasta dos eventos:
 
 - **`pull_request`**: ejecuta el flujo *del cambio*, con permisos reducidos y sin secretos cuando viene de una bifurcación. Es seguro por diseño porque el código no revisado corre sin credenciales.
 - **`pull_request_target`**: ejecuta el flujo de la **rama base**, con acceso a secretos y permisos de escritura. Está pensado para tareas como etiquetar o comentar, que necesitan escribir.
@@ -25,11 +25,11 @@ Defensas de la clase: no descargar ni ejecutar código del cambio en un evento p
 
 ## Ejemplo
 
-Un flujo se dispara con `pull_request_target` para comentar el resultado de las pruebas. Para ello descarga el código de la solicitud y ejecuta las pruebas. Una persona externa abre una solicitud cuyo script de pruebas lee las credenciales del entorno y las envía fuera. Como el flujo corre con secretos, la fuga funciona. Corregido: un primer flujo con `pull_request` construye y prueba sin secretos y guarda el resultado como artefacto; un segundo flujo privilegiado lee ese resultado *como datos* y publica el comentario. (Ilustración construida a partir del patrón de [SE-491](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md).)
+Un flujo se dispara con `pull_request_target` para comentar el resultado de las pruebas. Para ello descarga el código de la solicitud y ejecuta las pruebas. Una persona externa abre una solicitud cuyo script de pruebas lee las credenciales del entorno y las envía fuera. Como el flujo corre con secretos, la fuga funciona. Corregido: un primer flujo con `pull_request` construye y prueba sin secretos y guarda el resultado como artefacto; un segundo flujo privilegiado lee ese resultado *como datos* y publica el comentario. (Ilustración construida a partir del patrón de [SE-P40-C011](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md).)
 
 ## Errores y confusiones comunes
 
-- **Una solicitud externa accede a secretos.** Causa: evento privilegiado más código del cambio; corrección ([SE-491](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md)): `pull_request` o dos flujos separados.
+- **Una solicitud externa accede a secretos.** Causa: evento privilegiado más código del cambio; corrección ([SE-P40-C011](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md)): `pull_request` o dos flujos separados.
 - **Creer que «corre el flujo de la base, luego es seguro».** Lo es solo mientras no procese código del tercero.
 - **Tratar el resultado del flujo no privilegiado como confiable.** Se consume como datos: se valida, no se ejecuta ni se interpola en comandos.
 - **Dar permisos amplios por defecto.** Reducir los permisos del flujo al mínimo necesario limita el daño si algo falla.
@@ -40,7 +40,7 @@ Es un término de la clase de CI/CD y del modelo de GitHub Actions; otras plataf
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-482](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-482-pipelines-jobs-matrices-y-caches/README.md), [SE-484](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-484-credenciales-efimeras-y-oidc/README.md), [SE-490](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-490-metricas-dora-y-mejora-sin-gaming/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P40-C002](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c002-pipelines-jobs-matrices-y-caches/README.md), [SE-P40-C004](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/README.md), [SE-P40-C010](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c010-metricas-dora-y-mejora-sin-gaming/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Activación](../a/activacion.md), [Evento](./evento.md), [Flujo](../f/flujo.md), [Permiso](../p/permiso.md), [Fijar por SHA](../f/fijar-por-sha.md), [Hallazgo](../h/hallazgo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Es un término de la clase de CI/CD y del modelo de GitHub Actions; otras plataf
 
 **Se define o se desarrolla en:**
 
-- [SE-491 — Taller: endurecer un pipeline vulnerable](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-491-taller-endurecer-un-pipeline-vulnerable/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
+- [SE-P40-C011 — Taller: endurecer un pipeline vulnerable](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
 ## Sinónimos y traducción
 

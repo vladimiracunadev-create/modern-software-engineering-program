@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P02-C011",
+  "title": "Taller: preparar y reparar un entorno reproducible",
+  "stage": "A",
+  "part": "02",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "POSIX-2024",
+    "WINDOWS-DOCS",
+    "POWERSHELL-DOCS",
+    "BASH-MANUAL",
+    "SYSTEMD-MAN",
+    "WSL-DOCS"
+  ],
+  "path": "classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c011-taller-preparar-y-reparar-un-entorno-reproducible"
+}

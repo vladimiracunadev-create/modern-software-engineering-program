@@ -8,36 +8,36 @@
 
 Producción del HTML antes de publicar y servicio desde archivos o una caché.
 
-Definición de trabajo de [SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md).
+Definición de trabajo de [SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md), existe con este propósito: la clase existe para que decidas, página por página, dónde se produce el HTML (en el navegador, en un servidor, antes de publicar o con regeneración periódica), sabiendo qué se paga en bytes, en tiempo de CPU del dispositivo, en obsolescencia y en riesgo de que el servidor y el cliente no coincidan, de modo que «usar el marco de moda» deje de ser un argumento.
+La clase donde se define, [SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md), existe con este propósito: la clase existe para que decidas, página por página, dónde se produce el HTML (en el navegador, en un servidor, antes de publicar o con regeneración periódica), sabiendo qué se paga en bytes, en tiempo de CPU del dispositivo, en obsolescencia y en riesgo de que el servidor y el cliente no coincidan, de modo que «usar el marco de moda» deje de ser un argumento.
 
 ## Cómo funciona
 
-[SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para esta clase y deben contrastarse con la documentación enlazada al final.
+[SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para esta clase y deben contrastarse con la documentación enlazada al final.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md):
 
 La plataforma divide sus páginas por contenido: la portada y la ayuda se generan al publicar; el catálogo de cursos usa regeneración cada hora; la lista de entregas de una persona se renderiza en servidor después de identificarla, con las fechas enviadas como instantes ISO que el cliente formatea en su zona tras hidratar; y el formulario de entrega se hidrata como componente aislado. Cada página declara en el repositorio su estrategia, su caducidad y qué dato obsoleto sería inaceptable.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md)) son:
 
 - **La página queda en blanco varios segundos en un móvil lento** — causa: todo el contenido depende de un paquete grande y de una petición en cadena. Corrección: enviar el contenido principal en el primer HTML o reducir la cadena.
 - **Aviso de desajuste al hidratar** — causa: valores que dependen de zona, región, reloj o azar. Corrección: pasar el valor desde el servidor o renderizarlo solo en el cliente.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md)) son: Las definiciones son operativas para esta clase y deben contrastarse con la documentación enlazada al final. Se ejecutaron tres experimentos con datos sintéticos en Windows y Ubuntu (WSL2) con resultados idénticos salvo el tiempo de render en Python. No se usó un navegador: los tiempos salen de un modelo con supuestos del autor y los cambios de datos y visitas son procesos sintéticos. La siguiente clase pregunta cómo se gestiona el estado de la interfaz una vez que el HTML existe.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md)) son: Las definiciones son operativas para esta clase y deben contrastarse con la documentación enlazada al final. Se ejecutaron tres experimentos con datos sintéticos en Windows y Ubuntu (WSL2) con resultados idénticos salvo el tiempo de render en Python. No se usó un navegador: los tiempos salen de un modelo con supuestos del autor y los cambios de datos y visitas son procesos sintéticos. La siguiente clase pregunta cómo se gestiona el estado de la interfaz una vez que el HTML existe.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-230](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-230-javascript-dom-y-eventos-del-navegador/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P19-C002](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c002-javascript-dom-y-eventos-del-navegador/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Producción](../p/produccion.md), [Servicio](../s/servicio.md), [Hidratación](../h/hidratacion.md), [Regeneración incremental](../r/regeneracion-incremental.md), [Renderizado en cliente](../r/renderizado-en-cliente.md), [Renderizado en servidor](../r/renderizado-en-servidor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-231 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
+- [SE-P19-C003 — Renderizado cliente, servidor, estático e híbrido](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 
 ## Sinónimos y traducción
 

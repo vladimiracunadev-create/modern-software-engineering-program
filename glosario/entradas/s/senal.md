@@ -6,11 +6,11 @@
 
 ## Definición
 
-Una **señal** es cualquier dato que un sistema emite sobre su propio comportamiento. [SE-493](../../../classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/README.md) distingue cuatro clases: **registros** (un evento discreto con contexto), **métricas** (un número agregado en el tiempo), **trazas** (el recorrido de una petición por varios servicios, formado por tramos llamados *spans*) y **perfiles** (dónde gasta tiempo o memoria el código). La **telemetría** es el conjunto de lo que se recoge y se envía fuera del proceso.
+Una **señal** es cualquier dato que un sistema emite sobre su propio comportamiento. [SE-P41-C001](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c001-senales-eventos-y-observabilidad-util/README.md) distingue cuatro clases: **registros** (un evento discreto con contexto), **métricas** (un número agregado en el tiempo), **trazas** (el recorrido de una petición por varios servicios, formado por tramos llamados *spans*) y **perfiles** (dónde gasta tiempo o memoria el código). La **telemetría** es el conjunto de lo que se recoge y se envía fuera del proceso.
 
 ## Por qué importa
 
-Lo que no emite señal no se puede diagnosticar. Elegir qué señales emitir decide qué preguntas podrán responderse cuando algo falle: [SE-493](../../../classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/README.md) pone la vara en la capacidad de decir qué pregunta *no* se podría responder y qué señal habría que añadir, no en que el servicio tenga un panel.
+Lo que no emite señal no se puede diagnosticar. Elegir qué señales emitir decide qué preguntas podrán responderse cuando algo falle: [SE-P41-C001](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c001-senales-eventos-y-observabilidad-util/README.md) pone la vara en la capacidad de decir qué pregunta *no* se podría responder y qué señal habría que añadir, no en que el servicio tenga un panel.
 
 ## Cómo funciona
 
@@ -18,7 +18,7 @@ Cada clase responde a preguntas distintas. El registro dice qué pasó en una un
 
 ## Ejemplo
 
-[SE-493](../../../classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/README.md): la guardia despierta al equipo de la pasarela, pero el servicio degradado es el de almacenamiento. Hipótesis rivales: defecto en la pasarela, red degradada, o duración inclusiva. Se compara el p99 de cada servicio con su línea base; si el mayor aumento relativo está en almacenamiento y la pasarela solo suma una constante, la duración inclusiva explica la señal.
+[SE-P41-C001](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c001-senales-eventos-y-observabilidad-util/README.md): la guardia despierta al equipo de la pasarela, pero el servicio degradado es el de almacenamiento. Hipótesis rivales: defecto en la pasarela, red degradada, o duración inclusiva. Se compara el p99 de cada servicio con su línea base; si el mayor aumento relativo está en almacenamiento y la pasarela solo suma una constante, la duración inclusiva explica la señal.
 
 ## Errores y confusiones comunes
 
@@ -31,7 +31,7 @@ Más señales no equivalen a más comprensión: cuestan almacenamiento y atenci�
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-433](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-433-modelos-de-calidad-y-atributos-medibles/README.md), [SE-436](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-436-latencia-throughput-saturacion-y-capacidad/README.md), [SE-492](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-492-proyecto-camino-a-produccion-con-rollback/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P36-C001](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c001-modelos-de-calidad-y-atributos-medibles/README.md), [SE-P36-C004](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c004-latencia-throughput-saturacion-y-capacidad/README.md), [SE-P40-C012](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c012-proyecto-camino-a-produccion-con-rollback/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Métrica](../m/metrica.md), [Registro](../r/registro.md), [Sobre](./sobre.md), [Traza](../t/traza.md), [Duración inclusiva](../d/duracion-inclusiva.md), [Evento ancho](../e/evento-ancho.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -39,11 +39,11 @@ Más señales no equivalen a más comprensión: cuestan almacenamiento y atenci�
 
 **Se define o se desarrolla en:**
 
-- [SE-493 — Señales, eventos y observabilidad útil](../../../classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
+- [SE-P41-C001 — Señales, eventos y observabilidad útil](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c001-senales-eventos-y-observabilidad-util/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 
 **También se usa en** (229 clases más lo mencionan; las que más):
 
-[SE-503](../../../classes/part-41-observabilidad-sre-e-incidentes/se-503-taller-diagnosticar-con-telemetria-incompleta/README.md), [SE-608](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-608-monitoreo-deriva-y-reentrenamiento/README.md), [SE-273](../../../classes/part-22-embedded-iot-y-tiempo-real/se-273-edge-gateways-y-procesamiento-local/README.md), [SE-510](../../../classes/part-42-ingenieria-del-caos/se-510-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md), [SE-175](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-175-diseno-visual-tipografia-color-y-contraste/README.md), [SE-508](../../../classes/part-42-ingenieria-del-caos/se-508-fallos-de-recursos-e-infraestructura-cpu-memoria-disco-y-nodos/README.md), [SE-601](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-601-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md), [SE-581](../../../classes/part-48-harness-y-agentic-engineering/se-581-loops-de-agentes-y-criterios-de-parada/README.md).
+[SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md), [SE-P50-C008](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c008-monitoreo-deriva-y-reentrenamiento/README.md), [SE-P22-C009](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c009-edge-gateways-y-procesamiento-local/README.md), [SE-P42-C006](../../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md), [SE-P14-C007](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c007-diseno-visual-tipografia-color-y-contraste/README.md), [SE-P42-C004](../../../classes/part-42-ingenieria-del-caos/se-p42-c004-fallos-de-recursos-e-infraestructura-cpu-memoria-disco-y-nodos/README.md), [SE-P50-C001](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md), [SE-P48-C005](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c005-loops-de-agentes-y-criterios-de-parada/README.md).
 
 **Aparece en los casos de estudio:** [Cloudflare](../../../casos/exito/cloudflare.md), [Caída global de Meta](../../../casos/fallo/meta-2021.md), [CrowdStrike](../../../casos/fallo/crowdstrike.md), [Therac-25](../../../casos/fallo/therac-25.md), [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md).
 

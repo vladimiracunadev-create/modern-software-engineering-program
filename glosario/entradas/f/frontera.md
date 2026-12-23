@@ -6,11 +6,11 @@
 
 ## Definición
 
-Una **frontera** es el punto donde cambian la autoridad, la semántica, el rendimiento o la propiedad ([SE-034](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md)). El programa usa la palabra en tres lugares:
+Una **frontera** es el punto donde cambian la autoridad, la semántica, el rendimiento o la propiedad ([SE-P02-C010](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md)). El programa usa la palabra en tres lugares:
 
-- **Frontera de análisis** ([SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)): declara qué elementos de un sistema se modelan con detalle y cuáles se tratan como entorno.
-- **Frontera de aislamiento** ([SE-034](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md)): hasta dónde un proceso, contenedor o máquina separa lo que ve y comparte con el anfitrión.
-- **Valor de frontera** ([SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md)): el valor de entrada donde cambia la clase de comportamiento; allí la comparación (`<` o `<=`) decide.
+- **Frontera de análisis** ([SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)): declara qué elementos de un sistema se modelan con detalle y cuáles se tratan como entorno.
+- **Frontera de aislamiento** ([SE-P02-C010](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md)): hasta dónde un proceso, contenedor o máquina separa lo que ve y comparte con el anfitrión.
+- **Valor de frontera** ([SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md)): el valor de entrada donde cambia la clase de comportamiento; allí la comparación (`<` o `<=`) decide.
 
 ## Por qué importa
 
@@ -18,13 +18,13 @@ Casi todo error serio vive en una frontera: donde dos autoridades se pasan un da
 
 ## Cómo funciona
 
-- **Análisis** ([SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)): se declara qué se modela con detalle y qué es entorno, y se acompaña de interfaces y supuestos, porque el entorno sigue condicionando el resultado. Externalizar pagos cambia quién opera el procesador; no externaliza el deber de informar un cobro incierto, reconciliarlo ni ofrecer reparación. Se necesitan las fronteras para responder preguntas distintas, normalmente entre dos y cuatro: una sola mezcla preguntas incompatibles; ocho producen un mapa que nadie mantiene.
-- **Aislamiento** ([SE-034](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md)): se enumeran las fronteras y las capacidades efectivas; compartir núcleo, montajes y privilegios debilita la frontera.
-- **Valores** ([SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md)): las clases de equivalencia terminan en fronteras, y los errores `<` contra `<=` solo aparecen probando justo en ellas y alrededor.
+- **Análisis** ([SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)): se declara qué se modela con detalle y qué es entorno, y se acompaña de interfaces y supuestos, porque el entorno sigue condicionando el resultado. Externalizar pagos cambia quién opera el procesador; no externaliza el deber de informar un cobro incierto, reconciliarlo ni ofrecer reparación. Se necesitan las fronteras para responder preguntas distintas, normalmente entre dos y cuatro: una sola mezcla preguntas incompatibles; ocho producen un mapa que nadie mantiene.
+- **Aislamiento** ([SE-P02-C010](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md)): se enumeran las fronteras y las capacidades efectivas; compartir núcleo, montajes y privilegios debilita la frontera.
+- **Valores** ([SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md)): las clases de equivalencia terminan en fronteras, y los errores `<` contra `<=` solo aparecen probando justo en ellas y alrededor.
 
 ## Ejemplo
 
-[SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md): la regla «descuento si el pedido es ≥ 100» se prueba con 99, 100 y 101. Una cobertura del 100 % con casos típicos (50 y 500) no rompe si alguien cambia `>=` por `>`; una tabla de fronteras y la medida con mutantes sí lo detecta. Ilustración:
+[SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md): la regla «descuento si el pedido es ≥ 100» se prueba con 99, 100 y 101. Una cobertura del 100 % con casos típicos (50 y 500) no rompe si alguien cambia `>=` por `>`; una tabla de fronteras y la medida con mutantes sí lo detecta. Ilustración:
 
 ```python
 assert descuento(99) == 0 and descuento(100) > 0 and descuento(101) > 0
@@ -32,13 +32,13 @@ assert descuento(99) == 0 and descuento(100) > 0 and descuento(101) > 0
 
 ## Errores y confusiones comunes
 
-- **La frontera coincide con el organigrama.** Causa: se modeló autoridad formal, no causalidad; corrección: seguir una solicitud real y mover la frontera según la pregunta ([SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)).
-- **«Está aislado porque está en un contenedor».** Causa: se ignoraron kernel, montajes y privilegios compartidos; corrección: enumerar fronteras y capacidades efectivas ([SE-034](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md)).
-- **Cobertura del 100 % sin valores de frontera.** Causa: casos típicos únicamente; corrección: tabla de fronteras y medida con mutantes ([SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md)).
+- **La frontera coincide con el organigrama.** Causa: se modeló autoridad formal, no causalidad; corrección: seguir una solicitud real y mover la frontera según la pregunta ([SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)).
+- **«Está aislado porque está en un contenedor».** Causa: se ignoraron kernel, montajes y privilegios compartidos; corrección: enumerar fronteras y capacidades efectivas ([SE-P02-C010](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md)).
+- **Cobertura del 100 % sin valores de frontera.** Causa: casos típicos únicamente; corrección: tabla de fronteras y medida con mutantes ([SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md)).
 
 ## Límites y cuándo no aplica
 
-Una frontera excesiva tiene el problema opuesto: incorpora toda la universidad, pierde responsables concretos y no permite verificar nada ([SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)). Los casos de prueba deben cubrir cada clase de comportamiento y cada frontera, no una cantidad fija. Y los tres sentidos no son intercambiables: una frontera de análisis no aísla nada.
+Una frontera excesiva tiene el problema opuesto: incorpora toda la universidad, pierde responsables concretos y no permite verificar nada ([SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)). Los casos de prueba deben cubrir cada clase de comportamiento y cada frontera, no una cantidad fija. Y los tres sentidos no son intercambiables: una frontera de análisis no aísla nada.
 
 ## Relación con otros conceptos
 
@@ -50,13 +50,13 @@ Una frontera excesiva tiene el problema opuesto: incorpora toda la universidad, 
 
 **Se define o se desarrolla en:**
 
-- [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
-- [SE-034 — Virtualización, WSL y aislamiento local](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
-- [SE-422 — Pruebas unitarias y diseño testable](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
+- [SE-P00-C001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
+- [SE-P02-C010 — Virtualización, WSL y aislamiento local](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c010-virtualizacion-wsl-y-aislamiento-local/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
+- [SE-P35-C002 — Pruebas unitarias y diseño testable](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 
 **También se usa en** (198 clases más lo mencionan; las que más):
 
-[SE-327](../../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md), [SE-282](../../../classes/part-23-runtimes-y-plataformas-modernas/se-282-contenedores-microvm-y-sandboxes/README.md), [SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md), [SE-398](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-398-maquinas-virtuales-contenedores-y-aislamiento/README.md), [SE-496](../../../classes/part-41-observabilidad-sre-e-incidentes/se-496-trazas-distribuidas-y-contexto/README.md), [SE-255](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-255-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md), [SE-323](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-323-taller-refactorizar-con-patrones-y-medir-su-costo/README.md).
+[SE-P27-C003](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/README.md), [SE-P23-C006](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c006-contenedores-microvm-y-sandboxes/README.md), [SE-P38-C001](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md), [SE-P33-C002](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c002-maquinas-virtuales-contenedores-y-aislamiento/README.md), [SE-P41-C004](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md), [SE-P21-C003](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md), [SE-P26-C011](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c011-taller-refactorizar-con-patrones-y-medir-su-costo/README.md).
 
 **Aparece en los casos de estudio:** [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [CrowdStrike](../../../casos/fallo/crowdstrike.md).
 

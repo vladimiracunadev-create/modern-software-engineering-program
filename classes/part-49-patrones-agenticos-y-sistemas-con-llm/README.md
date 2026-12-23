@@ -8,7 +8,7 @@ La [Parte 48](../part-48-harness-y-agentic-engineering/README.md) estudió el ha
 
 ## Antes del recorrido clase por clase
 
-Esta parte no defiende «los agentes» ni los desaconseja. Enseña a tratar cada patrón como una decisión de **quién controla el siguiente paso**, con un costo y un modo de fallo medibles. Compara un workflow fijo con un agente por tipo de solicitud (`SE-589`), mide una cadena con puertas, dos enrutadores y la paralelización con hilos reales (`SE-590`), reparte trabajo con un orquestador y mide un bucle de revisión con un verificador exacto y con un juez ruidoso (`SE-591`), contrasta ReAct con planificar y replanificar (`SE-592`), compara cinco estrategias de memoria (`SE-593`) y recupera sobre el corpus de las Partes [47](../part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) y [45](../part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md) con tres recuperadores (`SE-594`). Después habla con un servidor JSON-RPC real por entrada y salida estándar (`SE-595`), prueba un diario SQLite con caídas inyectadas (`SE-596`), mide la potencia de una puerta de evaluación y el sesgo de un juez (`SE-597`), modela costo, latencia y ataques (`SE-598`), elige un patrón y degrada ante un incidente (`SE-599`) y somete cuatro candidatos a una puerta de entrada a producción (`SE-600`).
+Esta parte no defiende «los agentes» ni los desaconseja. Enseña a tratar cada patrón como una decisión de **quién controla el siguiente paso**, con un costo y un modo de fallo medibles. Compara un workflow fijo con un agente por tipo de solicitud (`SE-P49-C001`), mide una cadena con puertas, dos enrutadores y la paralelización con hilos reales (`SE-P49-C002`), reparte trabajo con un orquestador y mide un bucle de revisión con un verificador exacto y con un juez ruidoso (`SE-P49-C003`), contrasta ReAct con planificar y replanificar (`SE-P49-C004`), compara cinco estrategias de memoria (`SE-P49-C005`) y recupera sobre el corpus de las Partes [47](../part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) y [45](../part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md) con tres recuperadores (`SE-P49-C006`). Después habla con un servidor JSON-RPC real por entrada y salida estándar (`SE-P49-C007`), prueba un diario SQLite con caídas inyectadas (`SE-P49-C008`), mide la potencia de una puerta de evaluación y el sesgo de un juez (`SE-P49-C009`), modela costo, latencia y ataques (`SE-P49-C010`), elige un patrón y degrada ante un incidente (`SE-P49-C011`) y somete cuatro candidatos a una puerta de entrada a producción (`SE-P49-C012`).
 
 ![Diagrama de flujo con 12 pasos. Recorrido: «Workflows frente a agentes»; luego «Encadenar, enrutar, paralelizar»; luego «Orquestador y evaluador»; luego «ReAct, plan y reflexión»; luego «Memoria»; luego «Recuperación»; luego «MCP y A2A»; luego «Ejecución durable»; luego «Evals y LLMOps»; luego «Costo, latencia, seguridad»; luego «Taller: elegir y degradar»; luego «Proyecto: sistema evaluado y operable». Retornos: «Proyecto: sistema evaluado y operable» lleva a «Workflows frente a agentes» (fallos reales).](../../site/assets/figures/mermaid-620e6808d8.svg)
 
@@ -34,9 +34,9 @@ Podrás diseñar un diario de pasos y una clave de idempotencia que hagan seguro
 - [Parte 38 — Seguridad, privacidad y cumplimiento](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-38-seguridad-privacidad-y-cumplimiento/): modelado de amenazas y mínimo privilegio.
 - [Parte 46 — Desarrollo de software asistido por IA](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-46-desarrollo-de-software-asistido-por-ia/): evaluaciones de asistentes.
 - [Parte 47 — SPEC, agentes y ciclo de vida agentic](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/): especificar, delegar y detener a un agente.
-- [Parte 45 — Metodologías de desarrollo: de TDD a ODD](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/): evaluaciones como puerta de release (`SE-549`) y política con evidencia (`SE-552`).
+- [Parte 45 — Metodologías de desarrollo: de TDD a ODD](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/): evaluaciones como puerta de release (`SE-P45-C009`) y política con evidencia (`SE-P45-C012`).
 - [Parte 48](../part-48-harness-y-agentic-engineering/README.md) (harness y agentic engineering): el entorno que gobierna a un agente; esta parte construye el sistema que lleva un modelo dentro.
-- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar. `SE-595` lanza un proceso hijo de Python y `SE-596` usa `sqlite3`.
+- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar. `SE-P49-C007` lanza un proceso hijo de Python y `SE-P49-C008` usa `sqlite3`.
 
 ## Bloques y progresión
 
@@ -50,13 +50,13 @@ Podrás diseñar un diario de pasos y una clave de idempotencia que hagan seguro
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con la biblioteca estándar de Python en este repositorio. **No se invocó ningún modelo de lenguaje, no se ejecutó ningún producto de agentes o de recuperación de terceros (MCP o A2A de terceros, Temporal, bases vectoriales, frameworks de agentes) y no se evaluó ningún proveedor.** El «modelo» de los experimentos es un componente sintético con semilla fija y tasas de error declaradas. Lo que es código real y medido es todo lo que rodea al modelo: las herramientas, el enrutador, el verificador, los hilos, la recuperación sobre el corpus real de las Partes [47](../part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) y [45](../part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), el servidor JSON-RPC por un proceso hijo, el diario SQLite y la política de capacidades.
 
-Los experimentos son: 2 000 solicitudes sintéticas con un workflow, un agente y un híbrido (`SE-589`); una cadena de tres pasos, dos enrutadores sobre 2 000 solicitudes, ocho subtareas con hilos reales y una votación (`SE-590`); 500 repasos con reparto fijo y dinámico y un bucle de revisión de un aviso con un verificador y con un juez ruidoso (`SE-591`); cuatro estrategias en 3 000 episodios por tasa de sorpresas (`SE-592`); cinco estrategias de memoria sobre 300 conversaciones de 80 turnos (`SE-593`); tres recuperadores sobre 835 fragmentos y 120 consultas sintéticas, con reformulación y abstención (`SE-594`).
+Los experimentos son: 2 000 solicitudes sintéticas con un workflow, un agente y un híbrido (`SE-P49-C001`); una cadena de tres pasos, dos enrutadores sobre 2 000 solicitudes, ocho subtareas con hilos reales y una votación (`SE-P49-C002`); 500 repasos con reparto fijo y dinámico y un bucle de revisión de un aviso con un verificador y con un juez ruidoso (`SE-P49-C003`); cuatro estrategias en 3 000 episodios por tasa de sorpresas (`SE-P49-C004`); cinco estrategias de memoria sobre 300 conversaciones de 80 turnos (`SE-P49-C005`); tres recuperadores sobre 835 fragmentos y 120 consultas sintéticas, con reformulación y abstención (`SE-P49-C006`).
 
-Siguen una sesión real contra un servidor JSON-RPC lanzado como proceso hijo, con 300 llamadas medidas, y una máquina de estados con 12 000 transiciones (`SE-595`); un diario SQLite con tres estrategias y cuatro puntos de caída y una simulación de reintentos de mil clientes (`SE-596`); una puerta estadística con 800 evaluaciones por celda y cuatro tamaños, un juez con sesgo y 30 ejecuciones de un mismo sistema (`SE-597`); un modelo de costo, una simulación de latencia con 20 000 cadenas y una de 4 000 solicitudes con cuatro defensas (`SE-598`); un selector con ocho tareas y un incidente de 1 000 solicitudes (`SE-599`); y la comparación de cuatro candidatos frente a una puerta (`SE-600`).
+Siguen una sesión real contra un servidor JSON-RPC lanzado como proceso hijo, con 300 llamadas medidas, y una máquina de estados con 12 000 transiciones (`SE-P49-C007`); un diario SQLite con tres estrategias y cuatro puntos de caída y una simulación de reintentos de mil clientes (`SE-P49-C008`); una puerta estadística con 800 evaluaciones por celda y cuatro tamaños, un juez con sesgo y 30 ejecuciones de un mismo sistema (`SE-P49-C009`); un modelo de costo, una simulación de latencia con 20 000 cadenas y una de 4 000 solicitudes con cuatro defensas (`SE-P49-C010`); un selector con ocho tareas y un incidente de 1 000 solicitudes (`SE-P49-C011`); y la comparación de cuatro candidatos frente a una puerta (`SE-P49-C012`).
 
-Los parámetros (la tasa de pasos equivocados, el acierto del extractor, el sesgo del juez, la probabilidad de que el modelo obedezca una inyección, los umbrales del interruptor y de la puerta, las unidades de costo y las distribuciones de latencia) son construcciones del autor. Ninguna cifra es una tasa real de ningún modelo, producto o equipo. Los tiempos de reloj (paralelización, latencia del servidor) varían entre equipos; los recuentos con semilla son reproducibles. El «vector» de `SE-594` es un hash de trigramas de caracteres y no un modelo de embeddings semántico; las consultas salen del propio corpus y favorecen la coincidencia léxica. El servidor de `SE-595` usa nombres de métodos de MCP sobre JSON-RPC pero no es una implementación conforme de su especificación.
+Los parámetros (la tasa de pasos equivocados, el acierto del extractor, el sesgo del juez, la probabilidad de que el modelo obedezca una inyección, los umbrales del interruptor y de la puerta, las unidades de costo y las distribuciones de latencia) son construcciones del autor. Ninguna cifra es una tasa real de ningún modelo, producto o equipo. Los tiempos de reloj (paralelización, latencia del servidor) varían entre equipos; los recuentos con semilla son reproducibles. El «vector» de `SE-P49-C006` es un hash de trigramas de caracteres y no un modelo de embeddings semántico; las consultas salen del propio corpus y favorecen la coincidencia léxica. El servidor de `SE-P49-C007` usa nombres de métodos de MCP sobre JSON-RPC pero no es una implementación conforme de su especificación.
 
-Lo que **no se hizo**: no se midió ningún modelo de lenguaje, proveedor, equipo ni sistema en producción; no se reprodujeron los resultados de los artículos citados; no se probó la seguridad contra ataques reales ni se auditó ningún servidor de terceros; la ejecución durable se ilustró con un diario SQLite y no con un motor real; el costo de la calidad que se pierde al degradar no se midió. Una revisión editorial humana independiente de la parte sigue pendiente. La ampliación de `SE-597` muestra con un clasificador pequeño cómo una evaluación contaminada infla la exactitud de un modelo que memoriza.
+Lo que **no se hizo**: no se midió ningún modelo de lenguaje, proveedor, equipo ni sistema en producción; no se reprodujeron los resultados de los artículos citados; no se probó la seguridad contra ataques reales ni se auditó ningún servidor de terceros; la ejecución durable se ilustró con un diario SQLite y no con un motor real; el costo de la calidad que se pierde al degradar no se midió. Una revisión editorial humana independiente de la parte sigue pendiente. La ampliación de `SE-P49-C009` muestra con un clasificador pequeño cómo una evaluación contaminada infla la exactitud de un modelo que memoriza.
 
 ## Guía razonada clase por clase
 
@@ -64,81 +64,81 @@ Lo que **no se hizo**: no se midió ningún modelo de lenguaje, proveedor, equip
 
 ### Bloque 1 — Elegir y componer el patrón
 
-#### SE-589 — Workflows frente a agentes: cuándo no usar un agente
+#### SE-P49-C001 — Workflows frente a agentes: cuándo no usar un agente
 
 La autonomía se paga en llamadas, tokens y cola de latencia. La clase compara, sobre 2 000 solicitudes sintéticas, un workflow fijo, un agente y un híbrido, y muestra que el agente cuesta más cuanto más fijo era el camino y que el workflow no resuelve lo que no se puede escribir de antemano.
 
-El estudiante entrega la clasificación de seis solicitudes de su sistema con una condición de revisión por decisión. `SE-590` construye los workflows.
+El estudiante entrega la clasificación de seis solicitudes de su sistema con una condición de revisión por decisión. `SE-P49-C002` construye los workflows.
 
-#### SE-590 — Encadenado, enrutamiento y paralelización
+#### SE-P49-C002 — Encadenado, enrutamiento y paralelización
 
 Dividir en pasos multiplica los errores; la puerta los corta. La clase mide una cadena con y sin puerta, un enrutador por reglas frente a uno estadístico con umbral, el beneficio de los hilos reales y por qué una votación con errores correlacionados compra menos de lo que parece.
 
-El estudiante entrega una puerta programática con sus pruebas y la regla de enrutamiento con su vía de escape. `SE-591` trata el trabajo que no se puede fijar.
+El estudiante entrega una puerta programática con sus pruebas y la regla de enrutamiento con su vía de escape. `SE-P49-C003` trata el trabajo que no se puede fijar.
 
-#### SE-591 — Orquestador-trabajadores y evaluador-optimizador
+#### SE-P49-C003 — Orquestador-trabajadores y evaluador-optimizador
 
 Dividir según la entrada y revisar contra un criterio son dos formas de autonomía acotada. La clase mide cuánto gana un orquestador con carga desigual y por qué un verificador exacto converge en tres vueltas mientras un juez ruidoso se estanca.
 
-El estudiante entrega un verificador con fallas concretas y un tope de vueltas con su acción al agotarlo. `SE-592` abre el bucle del agente.
+El estudiante entrega un verificador con fallas concretas y un tope de vueltas con su acción al agotarlo. `SE-P49-C004` abre el bucle del agente.
 
-#### SE-592 — ReAct, plan-and-execute y reflexión
+#### SE-P49-C004 — ReAct, plan-and-execute y reflexión
 
 La estabilidad del entorno decide el bucle. La clase compara cuatro estrategias en un entorno con contactos que faltan y muestra que el plan único cae del 100 % al 21 % cuando el 35 % de las observaciones sorprende, mientras la replanificación mantiene el 88 %.
 
-El estudiante entrega la estrategia elegida para tres tareas con su tasa de sorpresas y el validador del plan. `SE-593` trata la memoria del bucle.
+El estudiante entrega la estrategia elegida para tres tareas con su tasa de sorpresas y el validador del plan. `SE-P49-C005` trata la memoria del bucle.
 
 ### Bloque 2 — Dar estado y conocimiento al sistema
 
-#### SE-593 — Memoria y gestión de estado de agentes
+#### SE-P49-C005 — Memoria y gestión de estado de agentes
 
 La memoria de un agente es estado con costo y vigencia. La clase compara cinco estrategias y muestra que un almacén externo versionado recupera el 95 % de los hechos vigentes con 80 tokens y que uno sin versión devuelve el valor viejo.
 
-El estudiante entrega el esquema de memoria de su agente con versión, origen y caducidad. `SE-594` trata cómo se lee cuando no se conoce la clave.
+El estudiante entrega el esquema de memoria de su agente con versión, origen y caducidad. `SE-P49-C006` trata cómo se lee cuando no se conoce la clave.
 
-#### SE-594 — Embeddings, recuperación y agentic RAG
+#### SE-P49-C006 — Embeddings, recuperación y agentic RAG
 
 Buscar es un problema medible. La clase compara BM25, un vector de trigramas y su fusión sobre 835 fragmentos reales, mide la abstención por umbral y muestra que una reformulación automática no mejoró el acierto.
 
-El estudiante entrega 20 consultas etiquetadas de su corpus con el acierto de dos recuperadores y su política de citas. `SE-595` sale del proceso.
+El estudiante entrega 20 consultas etiquetadas de su corpus con el acierto de dos recuperadores y su política de citas. `SE-P49-C007` sale del proceso.
 
 ### Bloque 3 — Conectarlo y hacerlo durable
 
-#### SE-595 — Interoperabilidad entre agentes: MCP y A2A
+#### SE-P49-C007 — Interoperabilidad entre agentes: MCP y A2A
 
 Un protocolo común reduce integraciones y no resuelve la confianza. La clase ejecuta un servidor JSON-RPC real, distingue errores de protocolo y de herramienta, cuenta conectores con y sin protocolo y mide qué detecta un filtro de descripciones hostiles.
 
-El estudiante entrega la traza de una sesión, la regla de su cliente y la tabla de permisos mínimos. `SE-596` trata qué ocurre cuando una llamada se interrumpe.
+El estudiante entrega la traza de una sesión, la regla de su cliente y la tabla de permisos mínimos. `SE-P49-C008` trata qué ocurre cuando una llamada se interrumpe.
 
-#### SE-596 — Ejecución durable, reintentos e idempotencia
+#### SE-P49-C008 — Ejecución durable, reintentos e idempotencia
 
 El fallo que importa ocurre entre el efecto y su anotación. La clase prueba un diario SQLite con caídas inyectadas, muestra que solo la clave de idempotencia cierra esa ventana y compara tres políticas de reintento por el pico tras la recuperación.
 
-El estudiante entrega la lista de pasos con efecto de su sistema con su clave y una prueba de caída. `SE-597` trata cómo se mide.
+El estudiante entrega la lista de pasos con efecto de su sistema con su clave y una prueba de caída. `SE-P49-C009` trata cómo se mide.
 
 ### Bloque 4 — Medirlo y operarlo
 
-#### SE-597 — Evals y LLMOps de sistemas con LLM
+#### SE-P49-C009 — Evals y LLMOps de sistemas con LLM
 
 Una evaluación es un instrumento con ruido. La clase mide falsos positivos y potencia de una puerta con cuatro tamaños de conjunto, el sesgo de un juez y la variación de un mismo sistema, y define una traza estructurada. La ampliación añade cuándo ajustar un modelo (fine-tuning) frente a instrucciones y recuperación y qué condiciones impone a la evaluación; la [Parte 50](../part-50-machine-learning-en-produccion-y-mlops/README.md), aún no publicada, trata el ciclo de vida de modelos.
 
-El estudiante entrega 30 casos con su señal de calificación y una puerta fijada antes de medir. `SE-598` trata costo, latencia y seguridad.
+El estudiante entrega 30 casos con su señal de calificación y una puerta fijada antes de medir. `SE-P49-C010` trata costo, latencia y seguridad.
 
-#### SE-598 — Costo, latencia y seguridad en sistemas con LLM
+#### SE-P49-C010 — Costo, latencia y seguridad en sistemas con LLM
 
 El costo lo dicta el bucle, la latencia la cola y la seguridad la combinación de capacidades. La clase calcula el punto de equilibrio de una caché de prefijo, el p95 de cadenas y paralelos y compara cuatro defensas contra la inyección por lo que evitan y por lo que cuestan.
 
-El estudiante entrega el presupuesto de su sistema y la evaluación de capacidades de su agente. `SE-599` los usa para elegir y degradar.
+El estudiante entrega el presupuesto de su sistema y la evaluación de capacidades de su agente. `SE-P49-C011` los usa para elegir y degradar.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-599 — Taller: elegir y degradar un patrón agéntico
+#### SE-P49-C011 — Taller: elegir y degradar un patrón agéntico
 
 Un selector hace repetible la elección y una escalera hace ordenada la caída. La clase prueba un selector sobre ocho tareas y simula un incidente de 1 000 solicitudes en el que degradar sube el éxito del 60,4 % al 70,7 % y baja el p95 de 24,9 a 13,7 segundos.
 
-El estudiante entrega su selector con tres tareas propias y su escalera de degradación. `SE-600` la somete a una puerta de entrada.
+El estudiante entrega su selector con tres tareas propias y su escalera de degradación. `SE-P49-C012` la somete a una puerta de entrada.
 
-#### SE-600 — Proyecto: sistema con LLM evaluado y operable
+#### SE-P49-C012 — Proyecto: sistema con LLM evaluado y operable
 
 La calidad es una columna de cinco. La clase aplica una puerta de entrada a cuatro candidatos y muestra que solo el híbrido gobernado la supera; el estudiante repite el ejercicio con su propio sistema y documenta lo que no midió.
 
@@ -148,18 +148,18 @@ El estudiante entrega el dossier con la puerta, los resultados, las capacidades,
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-589](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-589-workflows-frente-a-agentes-cuando-no-usar-un-agente/) | Workflows frente a agentes: cuándo no usar un agente | Entrega la clasificación de seis solicitudes de su sistema con una condición de revisión por decisión |
-| [SE-590](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-590-encadenado-enrutamiento-y-paralelizacion/) | Encadenado, enrutamiento y paralelización | Entrega una puerta programática con sus pruebas y la regla de enrutamiento con su vía de escape |
-| [SE-591](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-591-orquestador-trabajadores-y-evaluador-optimizador/) | Orquestador-trabajadores y evaluador-optimizador | Entrega un verificador con fallas concretas y un tope de vueltas con su acción al agotarlo |
-| [SE-592](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-592-react-plan-and-execute-y-reflexion/) | ReAct, plan-and-execute y reflexión | Entrega la estrategia elegida para tres tareas con su tasa de sorpresas y el validador del plan |
-| [SE-593](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-593-memoria-y-gestion-de-estado-de-agentes/) | Memoria y gestión de estado de agentes | Entrega el esquema de memoria de su agente con versión, origen y caducidad |
-| [SE-594](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-594-embeddings-recuperacion-y-agentic-rag/) | Embeddings, recuperación y agentic RAG | Entrega 20 consultas etiquetadas de su corpus con el acierto de dos recuperadores y su política de citas |
-| [SE-595](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-595-interoperabilidad-entre-agentes-mcp-y-a2a/) | Interoperabilidad entre agentes: MCP y A2A | Entrega la traza de una sesión, la regla de su cliente y la tabla de permisos mínimos |
-| [SE-596](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-596-ejecucion-durable-reintentos-e-idempotencia/) | Ejecución durable, reintentos e idempotencia | Entrega la lista de pasos con efecto de su sistema con su clave y una prueba de caída |
-| [SE-597](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-597-evals-y-llmops-de-sistemas-con-llm/) | Evals y LLMOps de sistemas con LLM | Entrega 30 casos con su señal de calificación y una puerta fijada antes de medir |
-| [SE-598](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-598-costo-latencia-y-seguridad-en-sistemas-con-llm/) | Costo, latencia y seguridad en sistemas con LLM | Entrega el presupuesto de su sistema y la evaluación de capacidades de su agente |
-| [SE-599](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-599-taller-elegir-y-degradar-un-patron-agentico/) | Taller: elegir y degradar un patrón agéntico | Entrega su selector con tres tareas propias y su escalera de degradación |
-| [SE-600](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-600-proyecto-sistema-con-llm-evaluado-y-operable/) | Proyecto: sistema con LLM evaluado y operable | Entrega el dossier con la puerta, los resultados, las capacidades, la degradación, los límites y una condición de revisión |
+| [SE-P49-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c001-workflows-frente-a-agentes-cuando-no-usar-un-agente/) | Workflows frente a agentes: cuándo no usar un agente | Entrega la clasificación de seis solicitudes de su sistema con una condición de revisión por decisión |
+| [SE-P49-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c002-encadenado-enrutamiento-y-paralelizacion/) | Encadenado, enrutamiento y paralelización | Entrega una puerta programática con sus pruebas y la regla de enrutamiento con su vía de escape |
+| [SE-P49-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c003-orquestador-trabajadores-y-evaluador-optimizador/) | Orquestador-trabajadores y evaluador-optimizador | Entrega un verificador con fallas concretas y un tope de vueltas con su acción al agotarlo |
+| [SE-P49-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c004-react-plan-and-execute-y-reflexion/) | ReAct, plan-and-execute y reflexión | Entrega la estrategia elegida para tres tareas con su tasa de sorpresas y el validador del plan |
+| [SE-P49-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c005-memoria-y-gestion-de-estado-de-agentes/) | Memoria y gestión de estado de agentes | Entrega el esquema de memoria de su agente con versión, origen y caducidad |
+| [SE-P49-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c006-embeddings-recuperacion-y-agentic-rag/) | Embeddings, recuperación y agentic RAG | Entrega 20 consultas etiquetadas de su corpus con el acierto de dos recuperadores y su política de citas |
+| [SE-P49-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c007-interoperabilidad-entre-agentes-mcp-y-a2a/) | Interoperabilidad entre agentes: MCP y A2A | Entrega la traza de una sesión, la regla de su cliente y la tabla de permisos mínimos |
+| [SE-P49-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c008-ejecucion-durable-reintentos-e-idempotencia/) | Ejecución durable, reintentos e idempotencia | Entrega la lista de pasos con efecto de su sistema con su clave y una prueba de caída |
+| [SE-P49-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/) | Evals y LLMOps de sistemas con LLM | Entrega 30 casos con su señal de calificación y una puerta fijada antes de medir |
+| [SE-P49-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c010-costo-latencia-y-seguridad-en-sistemas-con-llm/) | Costo, latencia y seguridad en sistemas con LLM | Entrega el presupuesto de su sistema y la evaluación de capacidades de su agente |
+| [SE-P49-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c011-taller-elegir-y-degradar-un-patron-agentico/) | Taller: elegir y degradar un patrón agéntico | Entrega su selector con tres tareas propias y su escalera de degradación |
+| [SE-P49-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c012-proyecto-sistema-con-llm-evaluado-y-operable/) | Proyecto: sistema con LLM evaluado y operable | Entrega el dossier con la puerta, los resultados, las capacidades, la degradación, los límites y una condición de revisión |
 
 ## Fuentes
 

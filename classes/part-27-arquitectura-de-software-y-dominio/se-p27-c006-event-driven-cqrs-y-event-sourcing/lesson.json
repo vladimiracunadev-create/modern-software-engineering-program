@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P27-C006",
+  "title": "Event-driven, CQRS y event sourcing",
+  "stage": "E",
+  "part": "27",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing"
+}

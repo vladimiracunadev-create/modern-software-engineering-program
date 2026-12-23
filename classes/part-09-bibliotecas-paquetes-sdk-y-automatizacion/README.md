@@ -54,7 +54,7 @@ Los experimentos son scripts autónomos que usan ruedas y entornos sintéticos e
 equipo, usuarios ni direcciones reales en las figuras. Los tiempos son de un equipo y se leen como razones. Límites declarados: el inventario de licencias y los 3 194 archivos son de
 un solo entorno y del árbol de trabajo al medir; el validador SPDX conoce 24 identificadores y no es asesoría legal; setuptools 84.0.0 (Windows) y 68.1.2 (Linux) produjeron ruedas
 distintas con el mismo `pyproject.toml`; la reproducibilidad de la rueda se logró dentro de cada plataforma y no entre ellas; no se midieron otros constructores (hatchling, flit),
-otros gestores (uv, npm, Cargo), otro intérprete ni macOS, ni se ejecutó la herramienta `reuse`. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador [SE-120](./se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)
+otros gestores (uv, npm, Cargo), otro intérprete ni macOS, ni se ejecutó la herramienta `reuse`. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador [SE-P09-C012](./se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)
 define el contrato y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
@@ -66,7 +66,7 @@ como obligaciones, no como documentación posterior.
 
 ### Bloque 1 — Delimitar producto, contrato y distribución
 
-#### SE-109 — Biblioteca, framework, runtime, plataforma y SDK
+#### SE-P09-C001 — Biblioteca, framework, runtime, plataforma y SDK
 
 Estos términos describen relaciones de control y responsabilidad, no tamaños del
 repositorio. Una biblioteca es llamada por el consumidor; un framework suele invertir
@@ -75,10 +75,10 @@ modelos, herramientas y guía para una capacidad externa.
 
 El estudiante dibuja el producto reutilizable con SDK y CLI como capas, marca quién llama a quién y qué debe
 instalar u operar el consumidor. La evidencia incluye un caso donde una capa no se
-justifica. Esa frontera permite que `SE-110` enumere la superficie pública y clasifique
+justifica. Esa frontera permite que `SE-P09-C002` enumere la superficie pública y clasifique
 cambios por su impacto observable.
 
-#### SE-110 — SemVer, compatibilidad y contratos públicos
+#### SE-P09-C002 — SemVer, compatibilidad y contratos públicos
 
 SemVer solo tiene significado después de definir API pública. La clase incluye firmas,
 comportamiento, errores, formatos, CLI y extensiones; distingue compatibilidad de fuente,
@@ -87,10 +87,10 @@ salidas parseadas aunque parezca aditivo.
 
 El producto reutilizable con SDK y CLI publica un inventario de contrato y compara versiones con consumidores de
 prueba. El estudiante clasifica cambios, escribe migración y rechaza promesas que no
-puede verificar. `SE-111` estudia cómo restricciones de muchas dependencias se resuelven
+puede verificar. `SE-P09-C003` estudia cómo restricciones de muchas dependencias se resuelven
 en una instalación concreta.
 
-#### SE-111 — Resolución de dependencias y lockfiles
+#### SE-P09-C003 — Resolución de dependencias y lockfiles
 
 Declarar rangos no instala versiones: el resolvedor combina restricciones, marcadores,
 índices y plataforma. Un lock registra una solución para contextos definidos, pero no
@@ -99,10 +99,10 @@ dependencia directa, transitiva y opcional.
 
 El estudiante reproduce un conflicto del producto reutilizable con SDK y CLI, explica por qué no existe solución
 y genera una instalación fijada con hashes cuando el ecosistema lo permite. La evidencia
-se prueba en más de un entorno. `SE-112` convierte el árbol fuente y su metadata en
+se prueba en más de un entorno. `SE-P09-C004` convierte el árbol fuente y su metadata en
 artefactos que puedan instalarse sin el checkout.
 
-#### SE-112 — Paquetes, módulos y publicación
+#### SE-P09-C004 — Paquetes, módulos y publicación
 
 Un módulo organiza nombres; un paquete distribuye artefactos con identidad, versión,
 dependencias y contenido. La clase sigue fuente → build → wheel/sdist → índice →
@@ -111,12 +111,12 @@ publicación es inmutable y necesita procedencia y recuperación.
 
 El producto reutilizable con SDK y CLI construye artefactos, inspecciona su contenido y los instala en un entorno
 vacío. El estudiante detecta un archivo omitido o import accidental desde el checkout.
-Con una capacidad instalable, `SE-113` diseña la interfaz de línea de comandos que
+Con una capacidad instalable, `SE-P09-C005` diseña la interfaz de línea de comandos que
 personas y automatizaciones usarán.
 
 ### Bloque 2 — Diseñar interfaces para personas y automatizaciones
 
-#### SE-113 — CLI, flags, configuración y códigos de salida
+#### SE-P09-C005 — CLI, flags, configuración y códigos de salida
 
 Una CLI tiene contrato de argumentos, precedencia, `stdout`, `stderr`, códigos y
 señales. La clase separa datos de diagnóstico, diseña ayuda y errores accionables, y
@@ -124,10 +124,10 @@ evita que color, prompts o logs rompan tuberías. Cambiar texto parseado puede s
 ruptura pública.
 
 El estudiante crea comandos del producto reutilizable con SDK y CLI para seleccionar y explicar, prueba terminal
-interactiva y redirección, y conserva salida estructurada estable. `SE-114` compone esa
+interactiva y redirección, y conserva salida estructurada estable. `SE-P09-C006` compone esa
 CLI en tareas repetibles que deben sobrevivir a repetición, interrupción y reanudación.
 
-#### SE-114 — Scripting repetible y tareas idempotentes
+#### SE-P09-C006 — Scripting repetible y tareas idempotentes
 
 Un script confiable parte de precondiciones, falla temprano, deja estado observable y
 puede ejecutarse de nuevo. Idempotencia no significa ausencia de efectos: significa que
@@ -135,12 +135,12 @@ repetir bajo el mismo objetivo converge sin duplicar ni corromper. La clase trab
 temporales, transacciones compensatorias y reanudación.
 
 El producto reutilizable con SDK y CLI automatiza build, verificación e instalación local. El estudiante interrumpe
-cada fase y demuestra recuperación o limpieza. Los códigos conservan causa. `SE-115`
+cada fase y demuestra recuperación o limpieza. Los códigos conservan causa. `SE-P09-C007`
 abre el producto a extensiones sin entregar a cada plugin acceso implícito e ilimitado.
 
 ### Bloque 3 — Extender y reutilizar con procedencia
 
-#### SE-115 — Plugins, extensiones y puntos de integración
+#### SE-P09-C007 — Plugins, extensiones y puntos de integración
 
 Un plugin necesita descubrimiento, contrato, ciclo de vida, versión y aislamiento de
 fallos. Cargar código de terceros dentro del proceso amplía privilegios; un punto de
@@ -148,10 +148,10 @@ extensión estable es una promesa de compatibilidad, no un import dinámico cual
 
 El producto reutilizable con SDK y CLI define metadata y protocolo de plugin, rechaza incompatibles y conserva un
 modo seguro sin extensiones. El estudiante prueba fallo al cargar y durante ejecución.
-`SE-116` examina otra forma de extensión: producir código o configuración desde una
+`SE-P09-C008` examina otra forma de extensión: producir código o configuración desde una
 fuente declarativa.
 
-#### SE-116 — Generación de código y metaprogramación
+#### SE-P09-C008 — Generación de código y metaprogramación
 
 Generar reduce repetición cuando existe una fuente canónica, pero crea deriva si las
 salidas se editan a mano o el generador no es determinista. La clase compara plantillas,
@@ -160,10 +160,10 @@ en el nivel que la persona entiende.
 
 El estudiante genera clientes o modelos del producto reutilizable con SDK y CLI dos veces y comprueba salida
 idéntica, luego cambia el esquema y revisa el diff. Declara qué archivo se edita y cuál
-se regenera. `SE-117` pregunta si todos los componentes y salidas pueden reutilizarse y
+se regenera. `SE-P09-C009` pregunta si todos los componentes y salidas pueden reutilizarse y
 redistribuirse legalmente, con procedencia verificable.
 
-#### SE-117 — Licencias, procedencia y reutilización
+#### SE-P09-C009 — Licencias, procedencia y reutilización
 
 Código visible no equivale a permiso. La clase distingue licencia, copyright,
 compatibilidad de obligaciones, avisos, datos y marcas; usa identificadores SPDX y
@@ -172,12 +172,12 @@ componentes, pero no resuelve automáticamente compatibilidad ni riesgo.
 
 El producto reutilizable con SDK y CLI inventaría dependencias y artefactos generados, conserva textos y atribución
 y bloquea material sin licencia clara. El estudiante explica una decisión de uso y su
-límite sin dar asesoría jurídica. `SE-118` vuelve al consumidor para medir si todo ese
+límite sin dar asesoría jurídica. `SE-P09-C010` vuelve al consumidor para medir si todo ese
 contrato puede descubrirse y operarse.
 
 ### Bloque 4 — Verificar experiencia y compatibilidad desde fuera
 
-#### SE-118 — Diseño de experiencia para desarrolladores
+#### SE-P09-C010 — Diseño de experiencia para desarrolladores
 
 DX comprende descubrimiento, instalación, primer éxito, comprensión de errores,
 depuración, extensión, migración y retirada. La clase mide tiempo y bloqueos sin reducir
@@ -186,20 +186,20 @@ sistema de aprendizaje del producto.
 
 Una persona que no participó en el producto reutilizable con SDK y CLI sigue el quickstart y piensa en voz alta.
 El estudiante registra fricción, severidad y recuperación, y corrige el contrato o la
-guía según evidencia. `SE-119` somete el paquete completo a build, instalación y uso en
+guía según evidencia. `SE-P09-C011` somete el paquete completo a build, instalación y uso en
 un proyecto consumidor.
 
-#### SE-119 — Taller: empaquetar una capacidad reusable
+#### SE-P09-C011 — Taller: empaquetar una capacidad reusable
 
 El taller parte de la lógica funcional de la biblioteca de estructuras y algoritmos y exige separar API pública, CLI, metadata
 y artefactos. El estudiante construye en un entorno limpio, instala desde wheel y sdist,
 ejecuta un consumidor externo y prueba una versión incompatible o plugin rechazado.
 
 La entrega incluye hashes, inventario, quickstart, problemas conocidos y limpieza. Una
-prueba que importa desde el repositorio no cuenta. `SE-120` convierte el resultado en un
+prueba que importa desde el repositorio no cuenta. `SE-P09-C012` convierte el resultado en un
 release candidato con matriz de compatibilidad y migración.
 
-#### SE-120 — Proyecto: SDK y CLI con compatibilidad verificada
+#### SE-P09-C012 — Proyecto: SDK y CLI con compatibilidad verificada
 
 El proyecto publica una API Python, una CLI y un protocolo de plugin alineados alrededor
 de la misma capacidad. Define superficie pública, versión, errores y política de soporte;
@@ -215,22 +215,22 @@ producto merece construirse después.
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-109](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/) | Biblioteca, framework, runtime, plataforma y SDK | ¿Qué papel cumple cada capa reusable y quién controla el flujo? | Mapa de capas, control y responsabilidad |
-| [SE-110](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-110-semver-compatibilidad-y-contratos-publicos/) | SemVer, compatibilidad y contratos públicos | ¿Qué constituye la API pública y cuándo un cambio exige migración? | Inventario público y clasificación de cambios |
-| [SE-111](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-111-resolucion-de-dependencias-y-lockfiles/) | Resolución de dependencias y lockfiles | ¿Cómo convierte un resolvedor restricciones declaradas en una instalación concreta? | Grafo resuelto, conflicto y lock verificado |
-| [SE-112](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-112-paquetes-modulos-y-publicacion/) | Paquetes, módulos y publicación | ¿Qué transforma un árbol fuente en artefactos instalables, inmutables y verificables? | Wheel/sdist inspeccionados e instalados externamente |
-| [SE-113](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-113-cli-flags-configuracion-y-codigos-de-salida/) | CLI, flags, configuración y códigos de salida | ¿Cómo diseñar una CLI consumible por personas y automatizaciones sin mezclar datos con diagnóstico? | Contrato CLI con streams, ayuda y códigos |
-| [SE-114](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-114-scripting-repetible-y-tareas-idempotentes/) | Scripting repetible y tareas idempotentes | ¿Qué debe ocurrir al ejecutar una automatización dos veces, interrumpirla o retomarla? | Tarea repetida, interrumpida y recuperada |
-| [SE-115](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/) | Plugins, extensiones y puntos de integración | ¿Cómo ampliar un sistema sin convertir cada extensión en dependencia privilegiada e incompatible? | Plugin compatible, rechazo y aislamiento de fallo |
-| [SE-116](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-116-generacion-de-codigo-y-metaprogramacion/) | Generación de código y metaprogramación | ¿Cuándo generar código reduce duplicación y cuándo crea una segunda fuente imposible de reconciliar? | Generación determinista y diff trazable |
-| [SE-117](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-117-licencias-procedencia-y-reutilizacion/) | Licencias, procedencia y reutilización | ¿Qué derecho permite reutilizar cada componente y qué evidencia conserva su procedencia? | Inventario SPDX/REUSE y decisión de reutilización |
-| [SE-118](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/) | Diseño de experiencia para desarrolladores | ¿Qué fricción encuentra una persona desde el primer contacto hasta diagnosticar y migrar? | Ensayo de consumidor con tiempo y bloqueos |
-| [SE-119](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/) | Taller: empaquetar una capacidad reusable | ¿Cómo demostrar que una capacidad reusable sobrevive a build, instalación y uso externo? | Artefactos, hashes y proyecto consumidor limpio |
-| [SE-120](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/) | Proyecto: SDK y CLI con compatibilidad verificada | ¿Qué conjunto mínimo de artefactos y pruebas sostiene un SDK y CLI listos para consumidores reales? | Release candidate y matriz de compatibilidad |
+| [SE-P09-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/) | Biblioteca, framework, runtime, plataforma y SDK | ¿Qué papel cumple cada capa reusable y quién controla el flujo? | Mapa de capas, control y responsabilidad |
+| [SE-P09-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c002-semver-compatibilidad-y-contratos-publicos/) | SemVer, compatibilidad y contratos públicos | ¿Qué constituye la API pública y cuándo un cambio exige migración? | Inventario público y clasificación de cambios |
+| [SE-P09-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c003-resolucion-de-dependencias-y-lockfiles/) | Resolución de dependencias y lockfiles | ¿Cómo convierte un resolvedor restricciones declaradas en una instalación concreta? | Grafo resuelto, conflicto y lock verificado |
+| [SE-P09-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c004-paquetes-modulos-y-publicacion/) | Paquetes, módulos y publicación | ¿Qué transforma un árbol fuente en artefactos instalables, inmutables y verificables? | Wheel/sdist inspeccionados e instalados externamente |
+| [SE-P09-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c005-cli-flags-configuracion-y-codigos-de-salida/) | CLI, flags, configuración y códigos de salida | ¿Cómo diseñar una CLI consumible por personas y automatizaciones sin mezclar datos con diagnóstico? | Contrato CLI con streams, ayuda y códigos |
+| [SE-P09-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c006-scripting-repetible-y-tareas-idempotentes/) | Scripting repetible y tareas idempotentes | ¿Qué debe ocurrir al ejecutar una automatización dos veces, interrumpirla o retomarla? | Tarea repetida, interrumpida y recuperada |
+| [SE-P09-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/) | Plugins, extensiones y puntos de integración | ¿Cómo ampliar un sistema sin convertir cada extensión en dependencia privilegiada e incompatible? | Plugin compatible, rechazo y aislamiento de fallo |
+| [SE-P09-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c008-generacion-de-codigo-y-metaprogramacion/) | Generación de código y metaprogramación | ¿Cuándo generar código reduce duplicación y cuándo crea una segunda fuente imposible de reconciliar? | Generación determinista y diff trazable |
+| [SE-P09-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c009-licencias-procedencia-y-reutilizacion/) | Licencias, procedencia y reutilización | ¿Qué derecho permite reutilizar cada componente y qué evidencia conserva su procedencia? | Inventario SPDX/REUSE y decisión de reutilización |
+| [SE-P09-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/) | Diseño de experiencia para desarrolladores | ¿Qué fricción encuentra una persona desde el primer contacto hasta diagnosticar y migrar? | Ensayo de consumidor con tiempo y bloqueos |
+| [SE-P09-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/) | Taller: empaquetar una capacidad reusable | ¿Cómo demostrar que una capacidad reusable sobrevive a build, instalación y uso externo? | Artefactos, hashes y proyecto consumidor limpio |
+| [SE-P09-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/) | Proyecto: SDK y CLI con compatibilidad verificada | ¿Qué conjunto mínimo de artefactos y pruebas sostiene un SDK y CLI listos para consumidores reales? | Release candidate y matriz de compatibilidad |
 
 ## Proyecto integrador
 
-El proyecto **[SE-120](./se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)** entrega API, SDK, CLI y plugin de ejemplo; inventario de superficie
+El proyecto **[SE-P09-C012](./se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)** entrega API, SDK, CLI y plugin de ejemplo; inventario de superficie
 pública; artefactos wheel/sdist instalados desde fuera del checkout; matriz de
 compatibilidad; pruebas de consumidor; changelog, migración, hashes y procedencia. El
 release candidato solo respalda las combinaciones ejecutadas y conserva rollback.

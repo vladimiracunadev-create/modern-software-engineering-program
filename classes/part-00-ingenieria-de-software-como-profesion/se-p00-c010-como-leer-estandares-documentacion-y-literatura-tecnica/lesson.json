@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P00-C010",
+  "title": "Cómo leer estándares, documentación y literatura técnica",
+  "stage": "A",
+  "part": "00",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ACM-IEEE-SE2014"
+  ],
+  "path": "classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica"
+}

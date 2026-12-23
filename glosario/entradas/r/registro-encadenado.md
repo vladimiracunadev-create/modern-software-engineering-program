@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **registro encadenado** es una secuencia de entradas donde cada una incluye el resumen (huella, *hash*) de la anterior. [SE-288](../../../classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) (proyecto: plataforma de ejecución aislada con evidencia) lo usa como mecanismo de evidencia, y [SE-610](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md) (gobierno de IA y regulación) lo define como el registro en que cada entrada incluye la huella de la anterior. Es la misma idea de una cadena de bloques, sin consenso distribuido ni minería.
+Un **registro encadenado** es una secuencia de entradas donde cada una incluye el resumen (huella, *hash*) de la anterior. [SE-P23-C012](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) (proyecto: plataforma de ejecución aislada con evidencia) lo usa como mecanismo de evidencia, y [SE-P50-C010](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md) (gobierno de IA y regulación) lo define como el registro en que cada entrada incluye la huella de la anterior. Es la misma idea de una cadena de bloques, sin consenso distribuido ni minería.
 
 ## Por qué importa
 
@@ -22,11 +22,11 @@ Cada entrada contiene los datos del evento y el hash de la entrada anterior. La 
 
 Qué detecta y qué no: **detecta** modificación y borrado intermedios, e inserciones. **No detecta** el borrado de las últimas entradas ni la reescritura completa de todo el registro por quien controla el almacenamiento, a menos que la última huella se publique o se guarde fuera de su alcance. Por eso el patrón se acompaña de anclar la cabeza de la cadena en otro lugar.
 
-En [SE-288](../../../classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md), el expediente de la plataforma de ejecución aislada incluye un registro encadenado y una sección «no cubierta» que otra persona pueda discutir.
+En [SE-P23-C012](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md), el expediente de la plataforma de ejecución aislada incluye un registro encadenado y una sección «no cubierta» que otra persona pueda discutir.
 
 ## Ejemplo
 
-El proyecto de [SE-288](../../../classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) pide implementar la mínima plataforma que haga cumplir el contrato de ejecución de código de terceros, con registro encadenado y un expediente con lo que no cubre. En [SE-610](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md), el equipo de *Avisos-ML* construye una tabla de evidencia de gobierno; un registro encadenado respalda que las decisiones de aprobación no se modificaron después. Ilustración propia: tres entradas A, B, C; si se cambia B, la huella de C ya no corresponde.
+El proyecto de [SE-P23-C012](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) pide implementar la mínima plataforma que haga cumplir el contrato de ejecución de código de terceros, con registro encadenado y un expediente con lo que no cubre. En [SE-P50-C010](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md), el equipo de *Avisos-ML* construye una tabla de evidencia de gobierno; un registro encadenado respalda que las decisiones de aprobación no se modificaron después. Ilustración propia: tres entradas A, B, C; si se cambia B, la huella de C ya no corresponde.
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ No garantiza que lo registrado sea verdadero, solo que no se alteró después. V
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-277](../../../classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/README.md), [SE-287](../../../classes/part-23-runtimes-y-plataformas-modernas/se-287-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P23-C001](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/README.md), [SE-P23-C011](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Huella](../h/huella.md), [Registro](./registro.md), [Secuencia](../s/secuencia.md), [Alto riesgo](../a/alto-riesgo.md), [Cabeza de la cadena](../c/cabeza-de-la-cadena.md), [Contrato de ejecución](../c/contrato-de-ejecucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,12 +49,12 @@ No garantiza que lo registrado sea verdadero, solo que no se alteró después. V
 
 **Se define o se desarrolla en:**
 
-- [SE-288 — Proyecto: plataforma de ejecución aislada con evidencia](../../../classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
-- [SE-610 — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md) — [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md), Machine learning en producción y MLOps.
+- [SE-P23-C012 — Proyecto: plataforma de ejecución aislada con evidencia](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+- [SE-P50-C010 — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md) — [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md), Machine learning en producción y MLOps.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-466](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-466-cumplimiento-evidencia-y-limites-legales/README.md).
+[SE-P38-C010](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md).
 
 ## Sinónimos y traducción
 

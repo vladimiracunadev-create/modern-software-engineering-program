@@ -6,11 +6,11 @@
 
 ## Definición
 
-Una **matriz de compromisos** (en inglés, *trade-off matrix*) es la tabla donde el taller de [SE-095](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md) **registra, para cada alternativa evaluada, sus costos y propiedades en varias dimensiones**: **tiempo, espacio, orden, estabilidad, complejidad de implementación y recuperación** (cómo se comporta ante fallos o cómo se restablece). Cada fila es un candidato y cada columna un criterio, con valores medidos o razonados. Su propósito es hacer visible que ninguna alternativa gana en todo: mejorar una dimensión suele costar otra.
+Una **matriz de compromisos** (en inglés, *trade-off matrix*) es la tabla donde el taller de [SE-P07-C011](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md) **registra, para cada alternativa evaluada, sus costos y propiedades en varias dimensiones**: **tiempo, espacio, orden, estabilidad, complejidad de implementación y recuperación** (cómo se comporta ante fallos o cómo se restablece). Cada fila es un candidato y cada columna un criterio, con valores medidos o razonados. Su propósito es hacer visible que ninguna alternativa gana en todo: mejorar una dimensión suele costar otra.
 
 ## Por qué importa
 
-Cuando se elige una estructura de datos «por costumbre», no hay registro de qué se sacrificó. La matriz obliga a poner las dimensiones sobre la mesa y a comparar con evidencia. La decisión que cambia es cómo se justifica una elección: no «es la mejor», sino «es la mejor *para estos pesos*, y estos son los costos que aceptamos». [SE-095](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md) pide además dos cautelas que evitan que la matriz se convierta en una falsa autoridad: los pesos pertenecen al contexto y se someten a **sensibilidad**, y la tabla **organiza evidencia pero no genera una decisión automática**.
+Cuando se elige una estructura de datos «por costumbre», no hay registro de qué se sacrificó. La matriz obliga a poner las dimensiones sobre la mesa y a comparar con evidencia. La decisión que cambia es cómo se justifica una elección: no «es la mejor», sino «es la mejor *para estos pesos*, y estos son los costos que aceptamos». [SE-P07-C011](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md) pide además dos cautelas que evitan que la matriz se convierta en una falsa autoridad: los pesos pertenecen al contexto y se someten a **sensibilidad**, y la tabla **organiza evidencia pero no genera una decisión automática**.
 
 ## Cómo funciona
 
@@ -35,7 +35,7 @@ lista ordenada  O(n log n)   O(log n)     baja       sí       n/a           med
 set             O(n)         O(1) esp.    alta       no       n/a           trivial
 ```
 
-Con 10 consultas, la lista basta; con un millón, el `set` o la lista ordenada. La recomendación de [SE-095](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md) es de la forma: «con consultas > N por construcción, usar `set`; si la memoria supera X, usar lista ordenada; esta recomendación cambia si la carga se vuelve de escritura intensiva».
+Con 10 consultas, la lista basta; con un millón, el `set` o la lista ordenada. La recomendación de [SE-P07-C011](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md) es de la forma: «con consultas > N por construcción, usar `set`; si la memoria supera X, usar lista ordenada; esta recomendación cambia si la carga se vuelve de escritura intensiva».
 
 ## Errores y confusiones comunes
 
@@ -46,7 +46,7 @@ Con 10 consultas, la lista basta; con un millón, el `set` o la lista ordenada. 
 
 ## Límites y cuándo no aplica
 
-El taller cubre cargas sintéticas y una plataforma ([SE-095](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md)): las mediciones de la matriz valen para ese entorno. Una matriz con demasiadas filas y columnas oculta lo importante bajo detalle. Para decisiones pequeñas y reversibles, una discusión breve es suficiente; la matriz se justifica cuando el costo de equivocarse es alto o cuando se necesita convencer a otros con evidencia.
+El taller cubre cargas sintéticas y una plataforma ([SE-P07-C011](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md)): las mediciones de la matriz valen para ese entorno. Una matriz con demasiadas filas y columnas oculta lo importante bajo detalle. Para decisiones pequeñas y reversibles, una discusión breve es suficiente; la matriz se justifica cuando el costo de equivocarse es alto o cuando se necesita convencer a otros con evidencia.
 
 ## Relación con otros conceptos
 
@@ -58,7 +58,7 @@ El taller cubre cargas sintéticas y una plataforma ([SE-095](../../../classes/p
 
 **Se define o se desarrolla en:**
 
-- [SE-095 — Taller: elegir por carga y no por costumbre](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C011 — Taller: elegir por carga y no por costumbre](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **condición de aborto** es una regla evaluada de forma automática durante un experimento que, si se cumple, lo detiene y revierte la falla ([SE-506](../../../classes/part-42-ingenieria-del-caos/se-506-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md)). [SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md) la usa en el sentido de umbral de una métrica que detiene el experimento. Es el freno de seguridad de la ingeniería del caos.
+Una **condición de aborto** es una regla evaluada de forma automática durante un experimento que, si se cumple, lo detiene y revierte la falla ([SE-P42-C002](../../../classes/part-42-ingenieria-del-caos/se-p42-c002-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md)). [SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md) la usa en el sentido de umbral de una métrica que detiene el experimento. Es el freno de seguridad de la ingeniería del caos.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un experimento de falla inyectada puede salirse de lo previsto: el servicio pued
 
 ## Cómo funciona
 
-[SE-506](../../../classes/part-42-ingenieria-del-caos/se-506-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md) cita dos implementaciones reales. AWS FIS usa **condiciones de parada**: alarmas de CloudWatch construidas a partir del estado estable que detienen el experimento si el servicio alcanza un estado inaceptable; un experimento detenido no se puede reanudar. ChAP incorpora un interruptor propio que lo termina automáticamente si se supera un presupuesto de error predefinido.
+[SE-P42-C002](../../../classes/part-42-ingenieria-del-caos/se-p42-c002-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md) cita dos implementaciones reales. AWS FIS usa **condiciones de parada**: alarmas de CloudWatch construidas a partir del estado estable que detienen el experimento si el servicio alcanza un estado inaceptable; un experimento detenido no se puede reanudar. ChAP incorpora un interruptor propio que lo termina automáticamente si se supera un presupuesto de error predefinido.
 
 La clase da tres rasgos que separan una condición útil de una decorativa. El primero: se evalúa sobre el **grupo experimental** y no sobre el tráfico global, porque un grupo del 1 % no mueve el global. Los otros los muestra una simulación: el experimento planeado inyecta 20 % de errores, pero a los 60 s la falla empeora a 100 %. Se comparan cuatro políticas (sin aborto; abortar si el global falla más de 1 % en 10 s; abortar si el grupo experimental falla más de 50 % en 10 s; abortar al acumular 300 peticiones dañadas) y se mide el daño en peticiones. Sin aborto, el daño crece de 104 a 11 444 peticiones del radio menor al mayor; con 2 % del tráfico, los abortos por umbral se disparan a los 65 s y limitan el daño a 34.
 
@@ -24,18 +24,18 @@ Un experimento inyecta latencia en el 1 % del tráfico. Su condición de aborto 
 
 ## Errores y confusiones comunes
 
-- **El experimento «terminó» sin conclusión**: falta el estado estable o la condición de aborto; se definen antes y se registra el resultado ([SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md)).
+- **El experimento «terminó» sin conclusión**: falta el estado estable o la condición de aborto; se definen antes y se registra el resultado ([SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md)).
 - **Medir sobre el tráfico global**: un grupo pequeño no mueve el global y la condición nunca dispara.
-- **Condición inalcanzable**: un umbral que nunca se cumple es decorativo; un linter de forma, como el de [SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md), lo comprueba.
+- **Condición inalcanzable**: un umbral que nunca se cumple es decorativo; un linter de forma, como el de [SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md), lo comprueba.
 - **Confiar solo en el aborto**: no sustituye acotar el alcance.
 
 ## Límites y cuándo no aplica
 
-La condición reduce el daño pero no lo elimina: entre la causa y la detección hay una ventana, y el daño acumulado en esa ventana ya ocurrió. [SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md) permite experimentos en producción solo con alcance acotado, hipótesis medible, condición de aborto y ensayo previo en entornos de prueba. Las cifras de la simulación son del escenario construido en la clase; el valor del umbral y de la ventana depende de cada servicio.
+La condición reduce el daño pero no lo elimina: entre la causa y la detección hay una ventana, y el daño acumulado en esa ventana ya ocurrió. [SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md) permite experimentos en producción solo con alcance acotado, hipótesis medible, condición de aborto y ensayo previo en entornos de prueba. Las cifras de la simulación son del escenario construido en la clase; el valor del umbral y de la ventana depende de cada servicio.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-386](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-386-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md), [SE-393](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-393-replicacion-sharding-y-balanceo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C002](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md), [SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Métrica](../m/metrica.md), [Regla](../r/regla.md), [Costo del experimento](./costo-del-experimento.md), [Especificación del experimento](../e/especificacion-del-experimento.md), [Estado estable](../e/estado-estable.md), [Exploración con semilla](../e/exploracion-con-semilla.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,12 +43,12 @@ La condición reduce el daño pero no lo elimina: entre la causa y la detección
 
 **Se define o se desarrolla en:**
 
-- [SE-394 — Caos controlado y pruebas de distribución](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
-- [SE-506 — Diseñar experimentos de fallo: alcance y radio de impacto](../../../classes/part-42-ingenieria-del-caos/se-506-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
+- [SE-P32-C010 — Caos controlado y pruebas de distribución](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
+- [SE-P42-C002 — Diseñar experimentos de fallo: alcance y radio de impacto](../../../classes/part-42-ingenieria-del-caos/se-p42-c002-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-505](../../../classes/part-42-ingenieria-del-caos/se-505-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/README.md), [SE-507](../../../classes/part-42-ingenieria-del-caos/se-507-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-509](../../../classes/part-42-ingenieria-del-caos/se-509-caos-en-kubernetes-y-en-plataformas-cloud/README.md).
+[SE-P42-C001](../../../classes/part-42-ingenieria-del-caos/se-p42-c001-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/README.md), [SE-P42-C003](../../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-P42-C005](../../../classes/part-42-ingenieria-del-caos/se-p42-c005-caos-en-kubernetes-y-en-plataformas-cloud/README.md).
 
 ## Sinónimos y traducción
 

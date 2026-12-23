@@ -1,30 +1,32 @@
-"""Estado real del programa: qué partes existen y cuáles siguen planificadas.
+"""Estado real del programa: qué bloques existen y cuáles siguen planificados.
 
-Una parte está **desarrollada** si y solo si existen `content/part-NN/README.md` y los
-doce archivos `content/part-NN/SE-NNN.md` de su rango. Nada más decide el estado: ni una
-constante editada a mano ni un contador. Por eso añadir una parte nueva (las Partes 34 y
-42 están reservadas) solo exige añadir sus archivos de contenido; los contadores, los
-índices, el portal y los validadores se recalculan a partir de este módulo.
+La estructura (bloques, clases, orden, horas) la define **solo** ``curriculum/manifest.json`` (ADR-009), consultado con
+``curriculum_manifest``. Un bloque («parte») está **desarrollado** si y solo si existen ``content/part-NN/README.md`` y el
+archivo ``content/part-NN/<código>.md`` de **cada** clase que su manifiesto declara; nada más decide el estado: ni una constante
+editada a mano ni un contador, y ningún bloque tiene un número fijo de clases. Añadir una clase a un bloque o un bloque nuevo
+solo exige registrarlos en el manifiesto y aportar su contenido: los contadores, los índices, el portal y los validadores se
+recalculan desde aquí.
 
-El alcance planificado (52 partes, 624 clases, `SE-001`–`SE-624`; ADR-007 y ADR-008) está decidido en ADR-007,
-que ordenó el programa en secuencia pedagógica y reservó las Partes 34 y 42. La numeración
-histórica (49 partes, 588 clases; ADR-004 y ADR-006) se conserva en `docs/ID-MIGRATION.json`.
-Los títulos de las posiciones reservadas viven en `build_program_blueprint.py` para que cada
-parte nueva solo aporte contenido, no infraestructura.
+El alcance histórico (49 partes y 588 clases en ADR-004/006; 51 partes y 612 clases en ADR-007) se conserva en
+``docs/ID-MIGRATION.json``.
 """
 
 from __future__ import annotations
 
 from pathlib import Path
 
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import curriculum_manifest as cm  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 
-PLANNED_PART_COUNT = 52
-CLASSES_PER_PART = 12
-PLANNED_CLASS_COUNT = PLANNED_PART_COUNT * CLASSES_PER_PART  # 624
-LAST_PART_NUMBER = PLANNED_PART_COUNT - 1  # 51
-HOURS_PER_PART = 10 * 4 + 6 + 8  # diez clases, un taller y un proyecto
+PLANNED_PART_COUNT = len(cm.load()["blocks"])  # calculado desde el manifiesto
+PLANNED_CLASS_COUNT = len(cm.classes())
+LAST_PART_NUMBER = max(int(b["id"]) for b in cm.load()["blocks"])
+HOURS_PER_PART = 10 * 4 + 6 + 8  # forma habitual (diez clases, un taller y un proyecto); solo orientativa, las horas reales salen del manifiesto
 
 # Partes con contratos de actividad y rúbrica. La numeración pedagógica (ADR-007) dispersó las
 # antiguas Partes 15–29 de la fase 4; por eso el alcance se declara por parte y no por rango de SE-nnn.
@@ -42,24 +44,30 @@ def part_phase(part_number: int) -> int | None:
     return None
 
 
-def class_part(class_number: int) -> int:
-    return (class_number - 1) // CLASSES_PER_PART
+def _block(part_number: int) -> dict:
+    return cm.block(f"{part_number:02d}")
 
 
-def class_phase(class_number: int) -> int | None:
-    return part_phase(class_part(class_number))
+def class_part(code: str) -> int:
+    """Bloque de una clase, consultado en el manifiesto (no deducido de su número)."""
+    return int(cm.class_by_code(code)["block_id"])
 
 
-def part_first_class(part_number: int) -> int:
-    return part_number * CLASSES_PER_PART + 1
-
-
-def part_last_class(part_number: int) -> int:
-    return part_first_class(part_number) + CLASSES_PER_PART - 1
+def class_phase(code: str) -> int | None:
+    return part_phase(class_part(code))
 
 
 def class_ids(part_number: int) -> list[str]:
-    return [f"SE-{number:03d}" for number in range(part_first_class(part_number), part_last_class(part_number) + 1)]
+    """Códigos de las clases de un bloque, en su orden pedagógico."""
+    return [c["id"] for c in cm.block_classes(f"{part_number:02d}")]
+
+
+def part_first_class(part_number: int) -> str:
+    return class_ids(part_number)[0]
+
+
+def part_last_class(part_number: int) -> str:
+    return class_ids(part_number)[-1]
 
 
 def part_content_files(part_number: int) -> list[Path]:
@@ -77,25 +85,29 @@ def is_partial(part_number: int) -> bool:
     return any(path.is_file() for path in files) and not all(path.is_file() for path in files)
 
 
+def _all_parts() -> list[int]:
+    return sorted(int(b["id"]) for b in cm.load()["blocks"])
+
+
 def developed_parts() -> list[int]:
-    return [number for number in range(PLANNED_PART_COUNT) if is_developed(number)]
+    return [number for number in _all_parts() if is_developed(number)]
 
 
 def planned_parts() -> list[int]:
-    return [number for number in range(PLANNED_PART_COUNT) if not is_developed(number)]
+    return [number for number in _all_parts() if not is_developed(number)]
 
 
 def partial_parts() -> list[int]:
-    return [number for number in range(PLANNED_PART_COUNT) if is_partial(number)]
+    return [number for number in _all_parts() if is_partial(number)]
 
 
 def developed_class_count() -> int:
-    return len(developed_parts()) * CLASSES_PER_PART
+    return sum(len(class_ids(n)) for n in developed_parts())
 
 
 def planned_class_count() -> int:
     """Clases planificadas que todavía no tienen contenido."""
-    return len(planned_parts()) * CLASSES_PER_PART
+    return sum(len(class_ids(n)) for n in planned_parts())
 
 
 def _runs(numbers: list[int]) -> list[tuple[int, int]]:
@@ -120,11 +132,11 @@ def part_ranges(numbers: list[int]) -> str:
 
 
 def class_ranges(numbers: list[int], markup: bool = True) -> str:
-    """Rangos de clases para las partes dadas: `SE-001`–`SE-276`."""
+    """Rangos de clases para los bloques dados: `SE-P00-C001`–`SE-P22-C012` (de la primera clase del primer bloque a la última del último)."""
     pieces = []
     for first_part, last_part in _runs(numbers):
-        first = f"SE-{part_first_class(first_part):03d}"
-        last = f"SE-{part_last_class(last_part):03d}"
+        first = part_first_class(first_part)
+        last = part_last_class(last_part)
         pieces.append(f"`{first}`–`{last}`" if markup else f"{first}–{last}")
     return _join(pieces)
 
@@ -154,11 +166,11 @@ def planned_label() -> str:
 
 
 def developed_hours() -> int:
-    return len(developed_parts()) * HOURS_PER_PART
+    return sum(c["hours"] for n in developed_parts() for c in cm.block_classes(f"{n:02d}"))
 
 
 def planned_hours() -> int:
-    return PLANNED_PART_COUNT * HOURS_PER_PART
+    return sum(c["hours"] for c in cm.classes())
 
 
 def format_thousands(value: int) -> str:

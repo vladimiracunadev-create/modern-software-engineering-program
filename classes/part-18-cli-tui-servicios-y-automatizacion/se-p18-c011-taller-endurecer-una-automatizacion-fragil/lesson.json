@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P18-C011",
+  "title": "Taller: endurecer una automatización frágil",
+  "stage": "D",
+  "part": "18",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c011-taller-endurecer-una-automatizacion-fragil"
+}

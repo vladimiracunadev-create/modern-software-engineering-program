@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **tiempo agotado ambiguo** es la ausencia de respuesta que no permite saber si la operación se ejecutó ([SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md)). Cuando el cliente espera y no recibe nada, no puede distinguir entre varias historias posibles, y la decisión de qué hacer a continuación se toma a ciegas.
+Un **tiempo agotado ambiguo** es la ausencia de respuesta que no permite saber si la operación se ejecutó ([SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md)). Cuando el cliente espera y no recibe nada, no puede distinguir entre varias historias posibles, y la decisión de qué hacer a continuación se toma a ciegas.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Es la raíz de muchos duplicados y de muchas pérdidas en sistemas distribuidos.
 
 ## Cómo funciona
 
-[SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md) enumera las tres historias que caben cuando no hay respuesta:
+[SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md) enumera las tres historias que caben cuando no hay respuesta:
 
 1. La petición se perdió y **no se ejecutó**.
 2. Se ejecutó y **la respuesta se perdió**.
@@ -22,11 +22,11 @@ Es la raíz de muchos duplicados y de muchas pérdidas en sistemas distribuidos.
 
 Desde fuera son idénticas. La clase no las distingue, las reparte: con pérdidas simétricas, **más de la mitad** de los tiempos agotados corresponde a una operación ya ejecutada. Por eso reintentar sin precaución es peligroso.
 
-La consecuencia de diseño: reintentar es seguro solo si la operación es **idempotente** o va con una **clave de idempotencia** que permita al servidor reconocer el duplicado ([SE-392](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-392-idempotencia-y-procesamiento-distribuido/README.md)). Si no lo es, el cliente debe **consultar el estado** en lugar de repetir. Esto conecta con el detector de fallos, que tiene la misma incertidumbre a nivel de nodo (¿caído o lento?), con el presupuesto de reintentos, que acota el efecto de insistir, y con el timeout, que decide cuánto esperar antes de declarar la ambigüedad.
+La consecuencia de diseño: reintentar es seguro solo si la operación es **idempotente** o va con una **clave de idempotencia** que permita al servidor reconocer el duplicado ([SE-P32-C008](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/README.md)). Si no lo es, el cliente debe **consultar el estado** en lugar de repetir. Esto conecta con el detector de fallos, que tiene la misma incertidumbre a nivel de nodo (¿caído o lento?), con el presupuesto de reintentos, que acota el efecto de insistir, y con el timeout, que decide cuánto esperar antes de declarar la ambigüedad.
 
 ## Ejemplo
 
-Un cliente envía el cobro de una inscripción y el tiempo se agota. Si reintenta sin clave de idempotencia, puede cobrar dos veces. Con una clave de idempotencia, el servidor reconoce el segundo envío como duplicado y devuelve el resultado del primero. Alternativamente, el cliente consulta si la inscripción ya figura como pagada antes de repetir. Resolución descrita en [SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md).
+Un cliente envía el cobro de una inscripción y el tiempo se agota. Si reintenta sin clave de idempotencia, puede cobrar dos veces. Con una clave de idempotencia, el servidor reconoce el segundo envío como duplicado y devuelve el resultado del primero. Alternativamente, el cliente consulta si la inscripción ya figura como pagada antes de repetir. Resolución descrita en [SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ Un cliente envía el cobro de una inscripción y el tiempo se agota. Si reintent
 
 ## Límites y cuándo no aplica
 
-[SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md) indica que no midió ninguna red ni servicio real: las probabilidades, la distribución lognormal y los parámetros de reintentos son construcciones del autor. La cifra de «más de la mitad» depende del supuesto de pérdidas simétricas. En operaciones puramente de lectura, o idempotentes por naturaleza, la ambigüedad no causa daño y reintentar es seguro.
+[SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md) indica que no midió ninguna red ni servicio real: las probabilidades, la distribución lognormal y los parámetros de reintentos son construcciones del autor. La cifra de «más de la mitad» depende del supuesto de pérdidas simétricas. En operaciones puramente de lectura, o idempotentes por naturaleza, la ambigüedad no causa daño y reintentar es seguro.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-388](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-388-tiempo-relojes-y-orden-parcial/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P32-C004](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c004-tiempo-relojes-y-orden-parcial/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Operación](../o/operacion.md), [Detector de fallos](../d/detector-de-fallos.md), [Fallo parcial](../f/fallo-parcial.md), [Modelo de fallos](../m/modelo-de-fallos.md), [Presupuesto de reintentos](../p/presupuesto-de-reintentos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ Un cliente envía el cobro de una inscripción y el tiempo se agota. Si reintent
 
 **Se define o se desarrolla en:**
 
-- [SE-389 — Fallos parciales y modelos de red](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
+- [SE-P32-C005 — Fallos parciales y modelos de red](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-395](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-395-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
+[SE-P32-C011](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
 
 ## Sinónimos y traducción
 

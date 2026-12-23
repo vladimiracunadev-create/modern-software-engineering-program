@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P01-C009",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "reference graph explains reachability and separates memory from external resources"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "forced collection fails to release reachable objects and the retaining edge is removed"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

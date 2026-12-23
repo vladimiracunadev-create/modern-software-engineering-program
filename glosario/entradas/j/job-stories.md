@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **job story** es un relato que parte de una situación, una motivación y un resultado esperado, sin depender de un rol ([SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md)). Es una alternativa a la historia de usuario cuando el rol no explica el comportamiento.
+Una **job story** es un relato que parte de una situación, una motivación y un resultado esperado, sin depender de un rol ([SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md)). Es una alternativa a la historia de usuario cuando el rol no explica el comportamiento.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ El mismo rol se comporta de formas muy distintas según la situación, y esa sit
 
 ## Cómo funciona
 
-La plantilla es «**Cuando** [situación], **quiero** [motivación], **para** [resultado esperado]». [SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md) da el ejemplo: «Cuando mi sesión expira mientras escribo, quiero recuperar lo que escribí para no repetir el trabajo». No dice «como estudiante»: el rol es irrelevante, porque lo mismo le ocurre a un docente que redacta un comentario.
+La plantilla es «**Cuando** [situación], **quiero** [motivación], **para** [resultado esperado]». [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) da el ejemplo: «Cuando mi sesión expira mientras escribo, quiero recuperar lo que escribí para no repetir el trabajo». No dice «como estudiante»: el rol es irrelevante, porque lo mismo le ocurre a un docente que redacta un comentario.
 
 Es útil en dos casos. Cuando el **rol no explica el comportamiento**: la misma estudiante se comporta distinto desde el móvil en el bus que desde un escritorio. Y cuando el **actor es el mismo en situaciones muy distintas**. Se relaciona con los trabajos por hacer (jobs to be done), de donde toma la idea de que la gente «contrata» un producto para progresar en una situación.
 
-[SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md) aclara sus límites: **no sustituye al caso de uso**, que dice quién interactúa con qué, paso a paso, con alternativas. Las tres formas del requisito conductor (caso de uso, historia de usuario y job story) responden a preguntas distintas: el caso de uso, qué pasos y qué alternativas; la historia, qué valor y para quién; la job story, en qué situación y por qué. Y no hay moda que seguir: para un sistema con roles bien separados y permisos distintos, la historia de usuario sigue siendo clara. La decisión es de claridad.
+[SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) aclara sus límites: **no sustituye al caso de uso**, que dice quién interactúa con qué, paso a paso, con alternativas. Las tres formas del requisito conductor (caso de uso, historia de usuario y job story) responden a preguntas distintas: el caso de uso, qué pasos y qué alternativas; la historia, qué valor y para quién; la job story, en qué situación y por qué. Y no hay moda que seguir: para un sistema con roles bien separados y permisos distintos, la historia de usuario sigue siendo clara. La decisión es de claridad.
 
 ## Ejemplo
 
-Historia de usuario: «Como estudiante quiero recuperar mi borrador para no perder mi trabajo». Job story: «Cuando mi sesión expira mientras escribo la entrega desde el móvil, quiero recuperar lo que escribí para no repetir el trabajo». La segunda incluye la situación (expiración, móvil) que orienta el diseño: guardado automático local y recuperación al volver a entrar. (Ejemplo derivado del de [SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md).)
+Historia de usuario: «Como estudiante quiero recuperar mi borrador para no perder mi trabajo». Job story: «Cuando mi sesión expira mientras escribo la entrega desde el móvil, quiero recuperar lo que escribí para no repetir el trabajo». La segunda incluye la situación (expiración, móvil) que orienta el diseño: guardado automático local y recuperación al volver a entrar. (Ejemplo derivado del de [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Historia de usuario: «Como estudiante quiero recuperar mi borrador para no perd
 
 ## Límites y cuándo no aplica
 
-Cuando los permisos y funciones dependen del rol (administrar, calificar), el rol sí importa y la historia de usuario es más clara. [SE-148](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md) declara que no comparó la comprensión de las personas con cada forma de relato. Las job stories no incluyen criterios de aceptación; hay que añadirlos con ejemplos.
+Cuando los permisos y funciones dependen del rol (administrar, calificar), el rol sí importa y la historia de usuario es más clara. [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) declara que no comparó la comprensión de las personas con cada forma de relato. Las job stories no incluyen criterios de aceptación; hay que añadirlos con ejemplos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-147](../../../classes/part-12-ingenieria-de-requisitos/se-147-atributos-de-calidad-y-restricciones/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C003](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c003-atributos-de-calidad-y-restricciones/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Resultado](../r/resultado.md), [Actores y objetivos](../a/actores-y-objetivos.md), [Casos de uso](../c/casos-de-uso.md), [Corte vertical](../c/corte-vertical.md), [Historias de usuario](../h/historias-de-usuario.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Cuando los permisos y funciones dependen del rol (administrar, calificar), el ro
 
 **Se define o se desarrolla en:**
 
-- [SE-148 — Casos de uso, historias y job stories](../../../classes/part-12-ingenieria-de-requisitos/se-148-casos-de-uso-historias-y-job-stories/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C004 — Casos de uso, historias y job stories](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-147](../../../classes/part-12-ingenieria-de-requisitos/se-147-atributos-de-calidad-y-restricciones/README.md), [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md).
+[SE-P12-C003](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c003-atributos-de-calidad-y-restricciones/README.md), [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md).
 
 **Aparece en los casos de estudio:** [Post Office Horizon](../../../casos/fallo/post-office-horizon.md).
 

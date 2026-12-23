@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **experimento de demanda** es una prueba que registra una acción costosa para la persona (hacer clic, registrarse, pagar, comprometer tiempo) como señal de interés ([SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md)). Se opone a preguntar si alguien lo usaría: observa comportamiento, no opinión.
+Un **experimento de demanda** es una prueba que registra una acción costosa para la persona (hacer clic, registrarse, pagar, comprometer tiempo) como señal de interés ([SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md)). Se opone a preguntar si alguien lo usaría: observa comportamiento, no opinión.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Observar lo que la gente hace con un compromiso pequeño cuesta menos que constr
 
 ## Cómo funciona
 
-[SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) describe tres formas con grado creciente de compromiso del equipo:
+[SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) describe tres formas con grado creciente de compromiso del equipo:
 
 - una **puerta falsa**: se muestra la oferta y se mide cuántas personas hacen clic para pedirla;
 - un **mago de Oz**: el servicio se entrega a mano a unas pocas personas, como si fuera automático;
@@ -41,7 +41,7 @@ Mide interés inicial, no valor sostenido ni disposición a pagar a largo plazo.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Interés](../i/interes.md), [Señal](../s/senal.md), [Incertidumbre residual](../i/incertidumbre-residual.md), [Mirar los resultados](../m/mirar-los-resultados.md), [Prototipo y pregunta](../p/prototipo-y-pregunta.md), [Tamaño y potencia](../t/tamano-y-potencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Mide interés inicial, no valor sostenido ni disposición a pagar a largo plazo.
 
 **Se define o se desarrolla en:**
 
-- [SE-127 — Prototipos, experimentos y reducción de incertidumbre](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C007 — Prototipos, experimentos y reducción de incertidumbre](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

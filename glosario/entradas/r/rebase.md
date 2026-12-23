@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **rebase** es la reaplicación de commits sobre otra base, que crea commits nuevos con otros identificadores ([SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md)). Toma los commits de una rama y los reaplica uno por uno sobre otro punto de partida; el resultado es una historia lineal.
+El **rebase** es la reaplicación de commits sobre otra base, que crea commits nuevos con otros identificadores ([SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md)). Toma los commits de una rama y los reaplica uno por uno sobre otro punto de partida; el resultado es una historia lineal.
 
 ## Por qué importa
 
@@ -14,9 +14,9 @@ Cambia cómo se ve y cómo se comparte la historia. Un rebase limpia la bifurcac
 
 ## Cómo funciona
 
-Git toma cada commit de la rama, calcula su cambio respecto de su padre y lo aplica sobre la nueva base. Cada commit reaplicado es un **objeto nuevo con otro identificador**, aunque diga lo mismo, porque el identificador depende del contenido, del padre y de los metadatos. Los commits originales siguen existiendo hasta que dejan de ser alcanzables ([SE-193](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-193-modelo-de-objetos-y-areas-de-git/README.md)): el registro de movimientos (reflog) permite recuperarlos.
+Git toma cada commit de la rama, calcula su cambio respecto de su padre y lo aplica sobre la nueva base. Cada commit reaplicado es un **objeto nuevo con otro identificador**, aunque diga lo mismo, porque el identificador depende del contenido, del padre y de los metadatos. Los commits originales siguen existiendo hasta que dejan de ser alcanzables ([SE-P16-C001](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c001-modelo-de-objetos-y-areas-de-git/README.md)): el registro de movimientos (reflog) permite recuperarlos.
 
-Esa reescritura explica la regla central de [SE-195](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md): **rebasar solo ramas propias no publicadas, o ramas acordadas**. Si otra persona ya tiene los commits originales, tras el rebase tendrá commits «duplicados» con otro nombre, y al integrar aparecerán dos versiones del mismo trabajo. Un segundo problema es la repetición: una rama que vive semanas y se rebasa varias veces repite los mismos conflictos; `rerere` (reutilizar resoluciones registradas) ahorra la decisión, pero la rama larga es el problema de fondo ([SE-197](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-197-trunk-based-gitflow-y-estrategias-hibridas/README.md)).
+Esa reescritura explica la regla central de [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md): **rebasar solo ramas propias no publicadas, o ramas acordadas**. Si otra persona ya tiene los commits originales, tras el rebase tendrá commits «duplicados» con otro nombre, y al integrar aparecerán dos versiones del mismo trabajo. Un segundo problema es la repetición: una rama que vive semanas y se rebasa varias veces repite los mismos conflictos; `rerere` (reutilizar resoluciones registradas) ahorra la decisión, pero la rama larga es el problema de fondo ([SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md)).
 
 La clase insiste en elegir la estrategia por la rama y documentarla (squash para ramas cortas de intención única, fusión cuando importa quién hizo qué, rebase para correcciones urgentes antes de la revisión), en lugar de aplicar una sola a todo, porque se pierde la información que alguna rama sí necesitaba.
 
@@ -37,7 +37,7 @@ Reescribir historia ya publicada obliga a empujes forzados y a coordinar con el 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-194](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-194-commits-atomicos-historial-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C002](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c002-commits-atomicos-historial-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Base](../b/base.md), [Sobre](../s/sobre.md), [Conflicto](../c/conflicto.md), [Conflicto de texto](../c/conflicto-de-texto.md), [Fusión de tres vías](../f/fusion-de-tres-vias.md), [Rerere](./rerere.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Reescribir historia ya publicada obliga a empujes forzados y a coordinar con el 
 
 **Se define o se desarrolla en:**
 
-- [SE-195 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-195-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
+- [SE-P16-C003 — Ramas, integración, rebase y conflictos](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-196](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-196-pull-requests-y-revision-basada-en-riesgo/README.md), [SE-194](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-194-commits-atomicos-historial-y-recuperacion/README.md).
+[SE-P16-C004](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c004-pull-requests-y-revision-basada-en-riesgo/README.md), [SE-P16-C002](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c002-commits-atomicos-historial-y-recuperacion/README.md).
 
 ## Sinónimos y traducción
 

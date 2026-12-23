@@ -12,11 +12,11 @@ atención humana y sistemas heredados. El caso no pretende simular una empresa
 completa: ofrece un mismo objeto de estudio para observar cómo cambia una decisión
 cuando ampliamos la mirada.
 
-En `SE-001` dibujarás sus fronteras. Después explicarás por qué sus problemas no se
+En `SE-P00-C001` dibujarás sus fronteras. Después explicarás por qué sus problemas no se
 resuelven solo programando, distribuirás responsabilidades durante todo el ciclo de
 vida y enfrentarás una decisión que perjudica a un grupo de estudiantes. Las clases
 siguientes añaden colaboración, evidencia, calidad, riesgo e impacto. El taller
-`SE-011` integra esas lentes en un producto real; el proyecto `SE-012` convierte lo
+`SE-P00-C011` integra esas lentes en un producto real; el proyecto `SE-P00-C012` convierte lo
 aprendido en una ruta profesional verificable.
 
 ![Diagrama de flujo con 8 pasos. Recorrido: «Fronteras»; luego «Ciclo de vida»; luego «Responsabilidad»; luego «Evidencia»; luego «Calidad y riesgo»; luego «Impacto»; luego «Taller integrador»; luego «Proyecto profesional».](../../site/assets/figures/mermaid-1ed7d570ce.svg)
@@ -66,25 +66,25 @@ No se exige programación. Necesitas editar Markdown, navegar un repositorio y e
 
 ### Bloque 1 — Objeto y evolución de la disciplina
 
-`SE-001` delimita qué se está construyendo. `SE-002` muestra por qué escala, cambio y coordinación exigieron prácticas de ingeniería. `SE-003` lleva esas prácticas al ciclo completo.
+`SE-P00-C001` delimita qué se está construyendo. `SE-P00-C002` muestra por qué escala, cambio y coordinación exigieron prácticas de ingeniería. `SE-P00-C003` lleva esas prácticas al ciclo completo.
 
 **Pregunta de control:** si el código funciona hoy, ¿qué evidencia falta para afirmar que el producto puede operar, evolucionar y retirarse responsablemente?
 
 ### Bloque 2 — Responsabilidad y colaboración
 
-`SE-004` introduce interés público y reparación. `SE-005` distribuye autoridad entre especialidades. `SE-006` disciplina las afirmaciones mediante evidencia e incertidumbre.
+`SE-P00-C004` introduce interés público y reparación. `SE-P00-C005` distribuye autoridad entre especialidades. `SE-P00-C006` disciplina las afirmaciones mediante evidencia e incertidumbre.
 
 **Pregunta de control:** ¿quién puede sufrir la decisión, quién puede detenerla y qué observación cambiaría la conclusión?
 
 ### Bloque 3 — Calidad y decisiones bajo restricciones
 
-`SE-007` separa calidad interna, producto y uso. `SE-008` convierte conflictos de atributos en trade-offs explícitos. `SE-009` amplía el horizonte a efectos humanos, sociales y ambientales.
+`SE-P00-C007` separa calidad interna, producto y uso. `SE-P00-C008` convierte conflictos de atributos en trade-offs explícitos. `SE-P00-C009` amplía el horizonte a efectos humanos, sociales y ambientales.
 
 **Pregunta de control:** ¿qué métrica podría mejorar mientras el resultado importante empeora?
 
 ### Bloque 4 — Fuentes, integración y ruta
 
-`SE-010` enseña lectura trazable de fuentes. `SE-011` integra el bloque mediante la anatomía de un producto. `SE-012` transforma la evidencia en un contrato de aprendizaje revisable.
+`SE-P00-C010` enseña lectura trazable de fuentes. `SE-P00-C011` integra el bloque mediante la anatomía de un producto. `SE-P00-C012` transforma la evidencia en un contrato de aprendizaje revisable.
 
 **Pregunta de control:** ¿puede otra persona reconstruir tu afirmación, método, decisión y límite sin contexto oral?
 
@@ -98,7 +98,7 @@ profesional, el mecanismo que se aprende a observar, la decisión que se toma en
 
 ### Bloque 1 — Comprender qué se construye y por qué requiere ingeniería
 
-#### SE-001 — Software, sistemas y productos: fronteras de la disciplina
+#### SE-P00-C001 — Software, sistemas y productos: fronteras de la disciplina
 
 La entrada al programa no es una definición de diccionario, sino una decisión de
 alcance. Campus Abierto contiene código, configuración y datos, pero la capacidad de
@@ -113,9 +113,9 @@ matrícula— y sigue una solicitud a través de sus interfaces. Así descubre u
 se reutiliza en toda la parte: **estar fuera del control directo no equivale a estar
 fuera de la responsabilidad profesional**. El resultado es un mapa discutible, con
 capacidad, actores, interfaces, supuestos y propietarios; no un diagrama decorativo.
-Ese mapa será la unidad de análisis de `SE-002`.
+Ese mapa será la unidad de análisis de `SE-P00-C002`.
 
-#### SE-002 — De la crisis del software a la ingeniería continua
+#### SE-P00-C002 — De la crisis del software a la ingeniería continua
 
 Con la frontera trazada, Campus Abierto crece de una facultad a veinte. Aumentan los
 estados posibles, las interfaces y las decisiones que varias personas deben coordinar.
@@ -131,9 +131,9 @@ puede revelar incompatibilidades antes; no demuestra que se entendió la necesid
 Desplegar con frecuencia reduce el tamaño del lote; no vuelve reversible una migración.
 La evidencia es una cadena causa → práctica → señal → límite que impide adoptar una
 moda por su nombre y prepara la distribución temporal de responsabilidades de
-`SE-003`.
+`SE-P00-C003`.
 
-#### SE-003 — Ciclo de vida completo y responsabilidades profesionales
+#### SE-P00-C003 — Ciclo de vida completo y responsabilidades profesionales
 
 La tercera clase convierte el mapa estático en una película. Una capacidad se concibe,
 se diseña, se construye, se verifica, se transfiere, se opera, se adapta y finalmente
@@ -147,11 +147,11 @@ quién puede detener, qué acepta el receptor, qué evidencia autoriza el cambio
 revierte o se completa el retiro. Se distingue responsabilidad de ejecución, autoridad
 de decisión y custodia. El entregable combina mapa de ciclo, contrato de handoff y plan
 de retiro; deja visibles los puntos en que el poder técnico produce consecuencias que
-`SE-004` someterá a juicio ético.
+`SE-P00-C004` someterá a juicio ético.
 
 ### Bloque 2 — Responder por consecuencias y decidir con otros
 
-#### SE-004 — Ética, interés público y deber de cuidado
+#### SE-P00-C004 — Ética, interés público y deber de cuidado
 
 Campus Abierto introduce una priorización que mejora el promedio de atención, pero
 perjudica a estudiantes que trabajan y no ofrece apelación. La clase no entrega una
@@ -164,10 +164,10 @@ Legalidad, política institucional y ética profesional son fuentes distintas de
 obligación. Cumplir una instrucción no elimina el deber de advertir un daño previsible;
 tampoco todo desacuerdo habilita una acusación pública. El estudiante produce una
 decisión proporcional a severidad, escala, reversibilidad y posibilidad de impugnarla,
-incluye incertidumbre y documenta el escalamiento. `SE-005` toma esas obligaciones y
+incluye incertidumbre y documenta el escalamiento. `SE-P00-C005` toma esas obligaciones y
 pregunta qué combinación de voces, competencia y autoridad puede sostenerlas.
 
-#### SE-005 — Roles, especialidades y colaboración interdisciplinaria
+#### SE-P00-C005 — Roles, especialidades y colaboración interdisciplinaria
 
 Una lista de cargos no explica cómo circula una señal durante un incidente. En Campus
 Abierto, soporte observa síntomas, datos ve un patrón, seguridad limita accesos y
@@ -180,10 +180,10 @@ El estudiante reconstruye la cronología del incidente y diseña derechos de dec
 quién propone, quién decide, quién debe ser consultado, quién revisa de forma
 independiente y quién opera la consecuencia. También prueba qué ocurre cuando un rol
 tiene responsabilidad sin autoridad o cuando una misma persona propone y aprueba una
-decisión de alto impacto. El mapa resultante hace posible que `SE-006` evalúe no solo
+decisión de alto impacto. El mapa resultante hace posible que `SE-P00-C006` evalúe no solo
 quién opina, sino qué evidencia justifica cada explicación.
 
-#### SE-006 — Evidencia, incertidumbre y pensamiento crítico
+#### SE-P00-C006 — Evidencia, incertidumbre y pensamiento crítico
 
 Varias explicaciones plausibles compiten: la base de datos, el proveedor de identidad,
 la caché o el último despliegue. Esta clase separa observación, inferencia, hipótesis,
@@ -195,12 +195,12 @@ El estudiante formula predicciones rivales, busca contraevidencia, controla vari
 cuando puede y triangula cuando un experimento no es viable. Compara además el costo de
 seguir investigando con la consecuencia y reversibilidad de decidir. El registro final
 permite reproducir una medición, muestra qué resultado refutaría la hipótesis y declara
-cuándo revisar la decisión. Esa disciplina se usa en `SE-007` para transformar
+cuándo revisar la decisión. Esa disciplina se usa en `SE-P00-C007` para transformar
 “calidad” en afirmaciones que puedan examinarse.
 
 ### Bloque 3 — Hacer explícita la calidad, el riesgo y los costos desplazados
 
-#### SE-007 — Calidad interna, externa y calidad en uso
+#### SE-P00-C007 — Calidad interna, externa y calidad en uso
 
 Campus Abierto puede tener código analizable, pruebas que pasan y una API rápida, pero
 seguir impidiendo que una persona complete la matrícula desde una conexión inestable.
@@ -213,10 +213,10 @@ Cada adjetivo se convierte en escenario con fuente del estímulo, entorno, artef
 respuesta y medida. Después se examina cómo una métrica puede convertirse en objetivo
 y ocultar el resultado que pretendía representar. El estudiante construye escenarios
 encadenados, justifica umbrales, añade señales de protección y declara qué conclusión
-no permite cada medida. `SE-008` usa esos escenarios para mostrar que decidir calidad
+no permite cada medida. `SE-P00-C008` usa esos escenarios para mostrar que decidir calidad
 implica restricciones y pérdidas, no maximización abstracta.
 
-#### SE-008 — Restricciones, riesgos y compromisos entre atributos
+#### SE-P00-C008 — Restricciones, riesgos y compromisos entre atributos
 
 Reservar cupos de manera estricta mejora consistencia, pero puede aumentar latencia,
 dependencia y costo operativo. Relajarla puede responder más rápido y trasladar el
@@ -228,10 +228,10 @@ Las alternativas se comparan con la misma evidencia y sin sumar derechos fundame
 como si fueran puntos compensables. Se consideran reversibilidad, radio de impacto y
 valor de conservar opciones. La decisión no termina en “opción ganadora”: incorpora
 mitigación, contingencia, propietario, fecha y disparadores que obligan a revisarla.
-`SE-009` amplía la frontera para observar costos que la tabla de arquitectura podría
+`SE-P00-C009` amplía la frontera para observar costos que la tabla de arquitectura podría
 haber desplazado fuera del equipo.
 
-#### SE-009 — Sostenibilidad, inclusión y responsabilidad social
+#### SE-P00-C009 — Sostenibilidad, inclusión y responsabilidad social
 
 Digitalizar no elimina materia, trabajo ni desigualdad. Campus Abierto ahorra trámites
 presenciales, pero puede exigir dispositivos recientes, transferir más datos, excluir
@@ -245,11 +245,11 @@ analiza ciclo de vida de datos e infraestructura y busca posibles efectos rebote
 comunidades hipotéticas no sustituyen participación real: se registran como escenarios
 que necesitan validación, no como voz apropiada. El mapa de impacto termina en
 alternativas, medidas y reparación, y crea afirmaciones cuya procedencia se auditará en
-`SE-010`.
+`SE-P00-C010`.
 
 ### Bloque 4 — Fundamentar, integrar y convertir aprendizaje en evidencia
 
-#### SE-010 — Cómo leer estándares, documentación y literatura técnica
+#### SE-P00-C010 — Cómo leer estándares, documentación y literatura técnica
 
 Un enlace no respalda cualquier frase cercana. La décima clase enseña a identificar qué
 tipo de autoridad tiene una fuente, para qué objeto y versión, dentro de qué alcance y
@@ -261,10 +261,10 @@ El estudiante audita una afirmación previa y construye la cadena pregunta → f
 pasaje → interpretación → límite. Comprueba edición, vigencia y sustitución, distingue
 contenido normativo de material informativo y coloca la cita junto a la afirmación que
 realmente sustenta. Si el texto completo es inaccesible, no finge haberlo leído. Este
-método permite que la anatomía de `SE-011` se apoye en evidencia localizable y no en la
+método permite que la anatomía de `SE-P00-C011` se apoye en evidencia localizable y no en la
 autoridad aparente de una bibliografía extensa.
 
-#### SE-011 — Taller: anatomía verificable de un producto real
+#### SE-P00-C011 — Taller: anatomía verificable de un producto real
 
 El taller integra las diez lentes anteriores sobre un producto autorizado. La unidad de
 análisis es un flujo vertical: una necesidad atraviesa interfaz, contrato, validación,
@@ -276,10 +276,10 @@ La revisión comienza de forma estática y solo ejecuta lo expresamente autoriza
 inspeccionar instrucciones y efectos. Se siguen una ruta normal y otra degradada, se
 registran contradicciones y se priorizan huecos por consecuencia. Una segunda persona
 debe reproducir hallazgos sin explicación oral. La anatomía resultante demuestra cómo
-el estudiante investiga hoy; `SE-012` la convierte en evidencia para elegir qué
+el estudiante investiga hoy; `SE-P00-C012` la convierte en evidencia para elegir qué
 capacidad desarrollar después.
 
-#### SE-012 — Proyecto: mapa profesional y contrato personal de aprendizaje
+#### SE-P00-C012 — Proyecto: mapa profesional y contrato personal de aprendizaje
 
 La parte cierra sustituyendo aspiraciones vagas por capacidades observables. El
 estudiante reúne los artefactos de Campus Abierto y la anatomía del taller, distingue
@@ -292,24 +292,24 @@ identidad permanente. Cada brecha se transforma en un experimento acotado con pr
 feedback, criterio de salida, límite de trabajo en curso y plan ante bloqueo. El
 contrato incluye una fecha de revisión porque nueva evidencia puede cambiar la ruta.
 El resultado no promete empleo ni dominio total: establece una forma sostenible y
-auditable de continuar en `SE-013` y en las partes posteriores.
+auditable de continuar en `SE-P01-C001` y en las partes posteriores.
 
 ## Resumen operativo del recorrido
 
 | Clase | Capacidad construida | Evidencia principal |
 | --- | --- | --- |
-| [SE-001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) | trazar fronteras y responsabilidades | mapa de sistema y fronteras |
-| [SE-002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md) | explicar prácticas mediante causalidad histórica | línea causal y comparación |
-| [SE-003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md) | cubrir ciclo completo | mapa de ciclo, handoff y retiro |
-| [SE-004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md) | decidir con interés público | caso ético y apelación |
-| [SE-005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) | coordinar especialidades | mapa de autoridad y handoff |
-| [SE-006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md) | razonar bajo incertidumbre | log de evidencia y experimento |
-| [SE-007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-007-calidad-interna-externa-y-calidad-en-uso/README.md) | especificar calidad | escenarios y medidas |
-| [SE-008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-008-restricciones-riesgos-y-compromisos-entre-atributos/README.md) | comparar trade-offs | registro de riesgos y decisión |
-| [SE-009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-009-sostenibilidad-inclusion-y-responsabilidad-social/README.md) | ampliar impactos | mapa social, ambiental y técnico |
-| [SE-010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) | leer fuentes sin exagerar | trazabilidad de afirmaciones |
-| [SE-011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md) | integrar perspectivas | anatomía verificable del producto |
-| [SE-012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md) | planificar desarrollo profesional | mapa y contrato de aprendizaje |
+| [SE-P00-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) | trazar fronteras y responsabilidades | mapa de sistema y fronteras |
+| [SE-P00-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md) | explicar prácticas mediante causalidad histórica | línea causal y comparación |
+| [SE-P00-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md) | cubrir ciclo completo | mapa de ciclo, handoff y retiro |
+| [SE-P00-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md) | decidir con interés público | caso ético y apelación |
+| [SE-P00-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) | coordinar especialidades | mapa de autoridad y handoff |
+| [SE-P00-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md) | razonar bajo incertidumbre | log de evidencia y experimento |
+| [SE-P00-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c007-calidad-interna-externa-y-calidad-en-uso/README.md) | especificar calidad | escenarios y medidas |
+| [SE-P00-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c008-restricciones-riesgos-y-compromisos-entre-atributos/README.md) | comparar trade-offs | registro de riesgos y decisión |
+| [SE-P00-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c009-sostenibilidad-inclusion-y-responsabilidad-social/README.md) | ampliar impactos | mapa social, ambiental y técnico |
+| [SE-P00-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) | leer fuentes sin exagerar | trazabilidad de afirmaciones |
+| [SE-P00-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md) | integrar perspectivas | anatomía verificable del producto |
+| [SE-P00-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-00-ingenieria-de-software-como-profesion/se-p00-c012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md) | planificar desarrollo profesional | mapa y contrato de aprendizaje |
 
 ## Proyecto integrador y criterio de salida
 

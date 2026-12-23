@@ -6,7 +6,7 @@
 
 ## Definición
 
-Las **técnicas de detección** (de defectos de especificación) son procedimientos para buscar un tipo de defecto, cada uno ciego a los demás ([SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md)). El término agrupa la caja de herramientas de revisión de requisitos: no existe una técnica universal, sino una por tipo de defecto.
+Las **técnicas de detección** (de defectos de especificación) son procedimientos para buscar un tipo de defecto, cada uno ciego a los demás ([SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md)). El término agrupa la caja de herramientas de revisión de requisitos: no existe una técnica universal, sino una por tipo de defecto.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cada defecto se busca de forma distinta y ninguna técnica encuentra todos. Si u
 
 ## Cómo funciona
 
-[SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) empareja tipos de defecto con técnicas:
+[SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) empareja tipos de defecto con técnicas:
 
 - **Ambigüedad estructural** (una frase con varias lecturas): enumerar las lecturas y comparar sus resultados.
 - **Ambigüedad léxica** (una palabra vaga): un glosario y una lista de términos prohibidos sin criterio («rápido», «fácil»).
@@ -27,7 +27,7 @@ El resultado se organiza en un inventario del expediente con tipo de defecto, t�
 
 ## Ejemplo
 
-Tres requisitos de plazos que se revisan de dos en dos pasan la inspección. Traducidos a condiciones sobre variables (hora de cierre, hora de entrega, estado de la tarea), un resolutor encuentra que no existe ninguna asignación que los cumpla todos: hay una contradicción de orden tres que ninguna revisión por pares podía ver. Con una frase como «el sistema responderá rápido», en cambio, la técnica útil es la léxica: una lista de términos vagos la marca para reescribirla con un número. (Ilustración del mecanismo de [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md).)
+Tres requisitos de plazos que se revisan de dos en dos pasan la inspección. Traducidos a condiciones sobre variables (hora de cierre, hora de entrega, estado de la tarea), un resolutor encuentra que no existe ninguna asignación que los cumpla todos: hay una contradicción de orden tres que ninguna revisión por pares podía ver. Con una frase como «el sistema responderá rápido», en cambio, la técnica útil es la léxica: una lista de términos vagos la marca para reescribirla con un número. (Ilustración del mecanismo de [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ Las técnicas formales exigen que los requisitos se expresen como condiciones de
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Tipo](./tipo.md), [Ambigüedad](../a/ambiguedad.md), [Contradicción](../c/contradiccion.md), [Incompletitud](../i/incompletitud.md), [Resolución](../r/resolucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,11 +50,11 @@ Las técnicas formales exigen que los requisitos se expresen como condiciones de
 
 **Se define o se desarrolla en:**
 
-- [SE-154 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C010 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-518](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-518-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md), [SE-562](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-562-privacidad-propiedad-intelectual-y-codigo-inseguro/README.md).
+[SE-P43-C002](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c002-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md), [SE-P46-C010](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c010-privacidad-propiedad-intelectual-y-codigo-inseguro/README.md).
 
 ## Sinónimos y traducción
 

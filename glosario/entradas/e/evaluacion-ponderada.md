@@ -8,27 +8,27 @@
 
 Puntuación de las opciones que pasan las puertas con criterios y pesos explícitos.
 
-Definición de trabajo de [SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md).
+Definición de trabajo de [SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md), existe con este propósito: la clase existe para que decidas si construir, comprar o adoptar un componente con un proceso que se pueda auditar, y para que evalúes a un proveedor con evidencia en vez de con una presentación comercial.
+La clase donde se define, [SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md), existe con este propósito: la clase existe para que decidas si construir, comprar o adoptar un componente con un proceso que se pueda auditar, y para que evalúes a un proveedor con evidencia en vez de con una presentación comercial.
 
 ## Cómo funciona
 
-Según [SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md):
+Según [SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md):
 
 Una evaluación honesta tiene dos capas. La primera son las **puertas**: requisitos que descartan al proveedor si no se cumplen (cifrado en reposo, ubicación de datos acorde a la ley, exportación completa de datos, certificación o evidencia de seguridad). Se aplican con sí o no, y se documenta la evidencia de cada una; no se ponderan, porque un proveedor muy barato no compensa un incumplimiento legal. La segunda es la **evaluación ponderada** de quienes pasan las puertas: criterios con descripción, escala con anclas, pesos justificados, puntajes basados en pruebas (una prueba de concepto con datos propios, la lectura de la documentación, referencias) y no en la presentación comercial.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md):
 
 Escenario hipotético, construido para la clase y sin datos reales. El equipo define cuatro puertas (cifrado en reposo, almacenamiento en la región acordada, exportación completa con metadatos, evidencia de seguridad revisable); un proveedor queda fuera por la exportación. Con los cuatro restantes construye la matriz ponderada con pesos acordados con la dirección, hace una prueba de concepto con datos sintéticos que imitan las actas y puntúa a partir de ella.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md)) son:
 
 - **El proveedor elegido incumple un requisito legal** — causa: requisito tratado como preferencia. Corrección: convertirlo en puerta con evidencia.
 - **La elección cambia con otro grupo de pesos** — causa: diferencias pequeñas entre opciones. Corrección: prueba de sensibilidad y criterio de desempate.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- La segunda es la **evaluación ponderada** de quienes pasan las puertas: criterios con descripción, escala con anclas, pesos justificados, puntajes basados en pruebas (una prueba de concepto con datos propios, la lectura de la documentación, referencias) y no en la presentación comercial. ([SE-535](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md))
+- La segunda es la **evaluación ponderada** de quienes pasan las puertas: criterios con descripción, escala con anclas, pesos justificados, puntajes basados en pruebas (una prueba de concepto con datos propios, la lectura de la documentación, referencias) y no en la presentación comercial. ([SE-P44-C007](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-534](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-534-gestion-de-riesgos-y-decisiones-ejecutivas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C006](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c006-gestion-de-riesgos-y-decisiones-ejecutivas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Opción](../o/opcion.md), [Peso](../p/peso.md), [Puerta](../p/puerta.md), [Crédito de nivel de servicio](../c/credito-de-nivel-de-servicio.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Plan de salida](../p/plan-de-salida.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-535 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C007 — Compras, proveedores y evaluación técnica](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 ## Sinónimos y traducción
 

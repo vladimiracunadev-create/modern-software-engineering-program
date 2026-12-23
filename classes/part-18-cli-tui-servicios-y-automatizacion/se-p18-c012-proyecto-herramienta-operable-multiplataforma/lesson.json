@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P18-C012",
+  "title": "Proyecto: herramienta operable multiplataforma",
+  "stage": "D",
+  "part": "18",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c012-proyecto-herramienta-operable-multiplataforma"
+}

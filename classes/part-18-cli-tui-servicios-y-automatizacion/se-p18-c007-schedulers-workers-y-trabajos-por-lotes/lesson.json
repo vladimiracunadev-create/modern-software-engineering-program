@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P18-C007",
+  "title": "Schedulers, workers y trabajos por lotes",
+  "stage": "D",
+  "part": "18",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c007-schedulers-workers-y-trabajos-por-lotes"
+}

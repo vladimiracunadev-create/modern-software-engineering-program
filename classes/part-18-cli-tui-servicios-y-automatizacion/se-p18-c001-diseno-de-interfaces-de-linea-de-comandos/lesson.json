@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P18-C001",
+  "title": "Diseño de interfaces de línea de comandos",
+  "stage": "D",
+  "part": "18",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c001-diseno-de-interfaces-de-linea-de-comandos"
+}

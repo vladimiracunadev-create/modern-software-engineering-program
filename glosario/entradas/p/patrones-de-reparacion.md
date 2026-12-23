@@ -6,7 +6,7 @@
 
 ## Definición
 
-Los **patrones de reparación** son movimientos repetibles para volver verificable una frase de un requisito: cuantificar, acotar, condicionar y separar ([SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md)). Se aplican a requisitos con defectos de ambigüedad, vaguedad o compromiso múltiple.
+Los **patrones de reparación** son movimientos repetibles para volver verificable una frase de un requisito: cuantificar, acotar, condicionar y separar ([SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md)). Se aplican a requisitos con defectos de ambigüedad, vaguedad o compromiso múltiple.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Ofrecen movimientos repetibles para convertir adjetivos en criterios. «Rápido�
 
 ## Cómo funciona
 
-[SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) describe **cuatro movimientos recurrentes**:
+[SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) describe **cuatro movimientos recurrentes**:
 
 - **Cuantificar**: sustituir un adjetivo por un número con unidad («rápido» por «p95 ≤ 1.500 ms»).
 - **Acotar**: decir bajo qué carga o entorno («con 200 usuarios concurrentes»).
@@ -27,7 +27,7 @@ La reparación se acompaña de un **procedimiento de verificación** que dice c�
 
 ## Ejemplo
 
-Requisito original: «La subida de archivos debe ser rápida y segura». Separar: dos requisitos. Cuantificar y acotar el primero: «con conexión de 10 Mbit/s, un PDF de 10 MB se sube en menos de 12 s en el 95 % de los intentos». Condicionar el segundo: «cuando el archivo tiene una extensión no permitida, el sistema lo rechaza con un mensaje que indica las extensiones aceptadas». Cada uno se puede probar. (Reparación ilustrativa con los movimientos de [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md).)
+Requisito original: «La subida de archivos debe ser rápida y segura». Separar: dos requisitos. Cuantificar y acotar el primero: «con conexión de 10 Mbit/s, un PDF de 10 MB se sube en menos de 12 s en el 95 % de los intentos». Condicionar el segundo: «cuando el archivo tiene una extensión no permitida, el sistema lo rechaza con un mensaje que indica las extensiones aceptadas». Cada uno se puede probar. (Reparación ilustrativa con los movimientos de [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ No todo requisito debe cuantificarse: algunos se verifican con inspección o con
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C010](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Acotar](../a/acotar.md), [Procedimientos de verificación](./procedimientos-de-verificacion.md), [Reformulación](../r/reformulacion.md), [Requisitos universales y negativos](../r/requisitos-universales-y-negativos.md), [Verificabilidad](../v/verificabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,7 +50,7 @@ No todo requisito debe cuantificarse: algunos se verifican con inspección o con
 
 **Se define o se desarrolla en:**
 
-- [SE-155 — Taller: reparar requisitos no verificables](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C011 — Taller: reparar requisitos no verificables](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 ## Sinónimos y traducción
 

@@ -91,7 +91,7 @@ HISTORICAL_PREFIXES = (
     "CHANGELOG.md",
 )
 
-SE_RE = re.compile(r"(?<![\w/\\.\-])SE-(\d{3})(?![\w]|\.\w|-(?!SE-))")
+SE_RE = re.compile(r"(?<![\w/\\.\-])SE-(P\d{2,3}-C\d{3,})(?![\w]|\.\w|-(?!SE-))")
 # "Parte 5", "Parte 05"; el plural admite listas: "Partes 24–25, 27 y 29".
 PARTE_RE = re.compile(
     r"(?<![\w/\\.\-])(Partes?)\s+(\d{1,2})(?![\d\w]|\.\d)"
@@ -120,8 +120,8 @@ REFDEF_RE = re.compile(r"^\s{0,3}\[[^\]]+\]:\s")
 RAW_BLOCK_RE = re.compile(r"^\s{0,3}<(svg|pre|script|style)\b", re.IGNORECASE)
 LINK_PARTS_RE = re.compile(r"^\[(?P<label>.*)\]\((?P<target>[^)]*)\)$", re.DOTALL)
 PART_TARGET_RE = re.compile(r"(?:^|/)(?:part-(\d\d)-[^/)\s]+/(?:README\.md)?|parts/(\d\d)\.html|(\d\d)\.html)(?:#[^)\s]*)?$")
-LESSON_TARGET_RE = re.compile(r"(?:/|^)se-(\d{3})-[^/)\s]+/(?:README\.md)?(?:#[^)\s]*)?$")
-LESSON_LABEL_RE = re.compile(r"^(?P<head>SE-(?P<id>\d{3})\s*[—·]\s*)(?P<title>[^\[\]→]+?)$")
+LESSON_TARGET_RE = re.compile(r"(?:/|^)se-(p\d{2,3}-c\d{3,})-[^/)\s]+/(?:README\.md)?(?:#[^)\s]*)?$")
+LESSON_LABEL_RE = re.compile(r"^(?P<head>SE-(?P<id>P\d{2,3}-C\d{3,})\s*[—·]\s*)(?P<title>[^\[\]→]+?)$")
 
 
 @dataclass(frozen=True)
@@ -352,9 +352,9 @@ def _fix_link_label(link: str) -> str:
     target = parts.group("target")
     lesson_match = LESSON_TARGET_RE.search(target)
     if lesson_match:  # «SE-nnn — Título»: el título citado debe ser el real de la clase
-        reference = load_index().lessons.get(f"SE-{lesson_match.group(1)}")
+        reference = load_index().lessons.get(f"SE-{lesson_match.group(1).upper()}")
         label_match = LESSON_LABEL_RE.match(parts.group("label"))
-        if reference and label_match and label_match.group("id") == lesson_match.group(1) and label_match.group("title") != reference.title:
+        if reference and label_match and label_match.group("id") == lesson_match.group(1).upper() and label_match.group("title") != reference.title:
             return f"[{label_match.group('head')}{reference.title}]({target})"
         return link
     target_match = PART_TARGET_RE.search(target)

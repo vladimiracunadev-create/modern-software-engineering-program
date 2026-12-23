@@ -41,9 +41,9 @@ Al finalizar podrás defender una herramienta con un contrato probado, una polí
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu 24.04 bajo WSL2. Los datos son **sintéticos** o proceden de **procesos locales** creados por los propios experimentos, y las semillas están fijadas (217, 218, 220, 221, 223, 225, 226, 227 y 228, además de las de simulaciones auxiliares). Las salidas fueron idénticas en ambos sistemas salvo las diferencias que se informan como resultados: el tamaño de un mensaje de `argparse` (139 y 143 bytes), la excepción de una tubería cerrada (`OSError` con `errno` 22 en Windows y `BrokenPipeError` con `errno` 32 en Ubuntu), los códigos de salida fuera de 0–255 y los de procesos terminados por señal, la terminación de un hijo (`terminate()` forzado en Windows, `SIGTERM` capturable en Ubuntu), el reemplazo de un archivo abierto (rechazado en Windows, permitido en Ubuntu), el citado de nombres de archivo con `shell=True`, el hash de un archivo escrito con el modo de texto por defecto (`a5b38bad23415ba9` en Windows y `9105e05b084e0394` en Ubuntu, iguales con el salto de línea fijado) y todos los tiempos (arranque de Python, velocidad de resumen, hilos y procesos, falsos fallos de pruebas con espera fija), que son medidas de un equipo con 8 procesadores lógicos y variaron entre ejecuciones.
 
-Los experimentos son: 15 prefijos de flags antes y después de añadir tres opciones, el contrato observable de cinco invocaciones y la sugerencia de comandos ante 294 erratas (`SE-217`); la latencia de la primera línea por una tubería, el cierre anticipado del consumidor y el pico de memoria al leer 400 000 líneas (`SE-218`); seis resolvedores de precedencia frente a 64 combinaciones, catorce cadenas booleanas y la visibilidad de un secreto sintético (`SE-219`); trece formas de terminar un proceso, seis guiones de bash y tres políticas de reintento sobre 10 000 trabajos (`SE-220`); el coste del color en una tubería, 500 identificadores truncados y 1 000 nombres alineados (`SE-221`); la terminación de un hijo, la ventana entre «vivo» y «preparado» y 600 s de reinicios (`SE-222`); un trabajo cada 60 s con tres políticas de solape, hilos y procesos, y 1 000 trabajos con 35 venenosos (`SE-223`); siete operaciones repetidas, seis estrategias frente a 40 escenarios de caída y el reemplazo con el destino abierto (`SE-224`); las alteraciones de un archivo de 20 MB, 10 000 clientes con lanzamientos escalonados y el arranque y el orden de versiones (`SE-225`); la unicidad de 5 000 instalaciones, una compuerta de consentimiento con seis defectos y el sesgo de quien acepta telemetría (`SE-226`); diez fallos inyectados en una copia de seguridad, un contador compartido por tres procesos y el citado de doce nombres (`SE-227`); y trece pruebas de contrato con seis defectos, 102 mutantes de un manifiesto y las esperas fijas frente a las esperas por evento (`SE-228`).
+Los experimentos son: 15 prefijos de flags antes y después de añadir tres opciones, el contrato observable de cinco invocaciones y la sugerencia de comandos ante 294 erratas (`SE-P18-C001`); la latencia de la primera línea por una tubería, el cierre anticipado del consumidor y el pico de memoria al leer 400 000 líneas (`SE-P18-C002`); seis resolvedores de precedencia frente a 64 combinaciones, catorce cadenas booleanas y la visibilidad de un secreto sintético (`SE-P18-C003`); trece formas de terminar un proceso, seis guiones de bash y tres políticas de reintento sobre 10 000 trabajos (`SE-P18-C004`); el coste del color en una tubería, 500 identificadores truncados y 1 000 nombres alineados (`SE-P18-C005`); la terminación de un hijo, la ventana entre «vivo» y «preparado» y 600 s de reinicios (`SE-P18-C006`); un trabajo cada 60 s con tres políticas de solape, hilos y procesos, y 1 000 trabajos con 35 venenosos (`SE-P18-C007`); siete operaciones repetidas, seis estrategias frente a 40 escenarios de caída y el reemplazo con el destino abierto (`SE-P18-C008`); las alteraciones de un archivo de 20 MB, 10 000 clientes con lanzamientos escalonados y el arranque y el orden de versiones (`SE-P18-C009`); la unicidad de 5 000 instalaciones, una compuerta de consentimiento con seis defectos y el sesgo de quien acepta telemetría (`SE-P18-C010`); diez fallos inyectados en una copia de seguridad, un contador compartido por tres procesos y el citado de doce nombres (`SE-P18-C011`); y trece pruebas de contrato con seis defectos, 102 mutantes de un manifiesto y las esperas fijas frente a las esperas por evento (`SE-P18-C012`).
 
-Los parámetros (los nombres de flags, las duraciones lognormales con sigma 0,35, los porcentajes de trabajos venenosos y transitorios, la mezcla de fallos y la probabilidad de recuperación del 70 %, los retardos de arranque de 0,5 y 0,8 s, los atributos y las probabilidades de las 5 000 instalaciones, las tasas de aceptación de telemetría y de adopción, el umbral del 1 % de los escalones y las diez fallas del taller) son supuestos del autor, no datos de un producto, una organización ni de personas reales. Los defectos inyectados son variaciones escritas por el autor sobre herramientas de juguete: que una suite los detecte no prueba que no existan otros. La herramienta `notas.py` es sintética y de cien líneas. No se midió ningún terminal interactivo, lector de pantalla, servicio de Windows, unidad de systemd, orquestador, cron, cola real, firma digital, marco de actualización (TUF) ni telemetría de personas; no se usó macOS; no se auditó ningún producto ni se entrevistó a nadie; y no se evaluó el cumplimiento de ninguna norma de protección de datos. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-228` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (los nombres de flags, las duraciones lognormales con sigma 0,35, los porcentajes de trabajos venenosos y transitorios, la mezcla de fallos y la probabilidad de recuperación del 70 %, los retardos de arranque de 0,5 y 0,8 s, los atributos y las probabilidades de las 5 000 instalaciones, las tasas de aceptación de telemetría y de adopción, el umbral del 1 % de los escalones y las diez fallas del taller) son supuestos del autor, no datos de un producto, una organización ni de personas reales. Los defectos inyectados son variaciones escritas por el autor sobre herramientas de juguete: que una suite los detecte no prueba que no existan otros. La herramienta `notas.py` es sintética y de cien líneas. No se midió ningún terminal interactivo, lector de pantalla, servicio de Windows, unidad de systemd, orquestador, cron, cola real, firma digital, marco de actualización (TUF) ni telemetría de personas; no se usó macOS; no se auditó ningún producto ni se entrevistó a nadie; y no se evaluó el cumplimiento de ninguna norma de protección de datos. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P18-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -51,81 +51,81 @@ La herramienta `notas` mantiene una gramática, una tabla de códigos y un paque
 
 ### Bloque 1 — Superficie y flujos
 
-#### SE-217 — Diseño de interfaces de línea de comandos
+#### SE-P18-C001 — Diseño de interfaces de línea de comandos
 
 Una CLI es una API con dos lectores y cada flag aceptado es una promesa. La clase mide cuántas abreviaturas de flags dejan de valer al pasar de cinco a ocho opciones, verifica el código, el flujo y el tamaño de cada tipo de invocación y compara tres umbrales de sugerencia ante errores de tecleo, declarando que una sugerencia no debe ejecutarse sola.
 
-El estudiante escribe el contrato de la herramienta y su política de compatibilidad. `SE-218` pregunta cómo fluye la información por esa superficie.
+El estudiante escribe el contrato de la herramienta y su política de compatibilidad. `SE-P18-C002` pregunta cómo fluye la información por esa superficie.
 
-#### SE-218 — Entrada estándar, salida y composición por pipes
+#### SE-P18-C002 — Entrada estándar, salida y composición por pipes
 
 Una herramienta bien compuesta lee de un flujo, separa datos y diagnóstico, entrega a tiempo y calla cuando el consumidor se va. La clase mide cuándo llega la primera línea por una tubería con cuatro formas de vaciar el búfer, qué excepción recibe el productor en cada sistema cuando el consumidor cierra y cuánta memoria cuesta cargar un archivo frente a iterarlo.
 
-El estudiante entrega la tabla de flujos de `notas` y el manejo de la tubería rota. `SE-219` pregunta de dónde sale cada valor de configuración.
+El estudiante entrega la tabla de flujos de `notas` y el manejo de la tubería rota. `SE-P18-C003` pregunta de dónde sale cada valor de configuración.
 
 ### Bloque 2 — Configuración, códigos y presentación
 
-#### SE-219 — Configuración, flags, archivos y precedencia
+#### SE-P18-C003 — Configuración, flags, archivos y precedencia
 
 La precedencia se rompe en los bordes: vacío, cero, «false». La clase enumera 64 combinaciones para seis resolvedores defectuosos, interpreta catorce cadenas booleanas con `bool()` y con un analizador estricto y comprueba dónde es visible un secreto sintético según se pase por flag, entorno o archivo.
 
-El estudiante entrega la tabla de precedencia con sus casos de borde y la regla del secreto. `SE-220` pregunta qué dice la herramienta al terminar.
+El estudiante entrega la tabla de precedencia con sus casos de borde y la regla del secreto. `SE-P18-C004` pregunta qué dice la herramienta al terminar.
 
-#### SE-220 — Códigos de salida, errores y diagnóstico
+#### SE-P18-C004 — Códigos de salida, errores y diagnóstico
 
 Un código habilita una decisión solo si es portable y distingue lo temporal de lo permanente. La clase mide trece formas de terminar un proceso en Windows y en Ubuntu, seis guiones de bash que pierden o propagan fallos en una tubería y el coste de tres políticas de reintento sobre 10 000 trabajos.
 
-El estudiante entrega la tabla de códigos con la decisión de cada uno. `SE-221` pasa a la presentación para una persona.
+El estudiante entrega la tabla de códigos con la decisión de cada uno. `SE-P18-C005` pasa a la presentación para una persona.
 
-#### SE-221 — TUI, terminales y accesibilidad
+#### SE-P18-C005 — TUI, terminales y accesibilidad
 
 La presentación no debe romper la salida que otro programa lee ni depender del color. La clase mide el coste de bytes y de búsqueda de un informe con color en una tubería, cuántos de 500 identificadores siguen siendo distintos al truncarlos y cuántas de 1 000 filas con nombres Unicode se desalinean si se rellena con `len()`.
 
-El estudiante entrega la política de presentación de `notas` con modo plano. `SE-222` pasa de procesos que terminan a procesos de larga vida.
+El estudiante entrega la política de presentación de `notas` con modo plano. `SE-P18-C006` pasa de procesos que terminan a procesos de larga vida.
 
 ### Bloque 3 — Procesos de larga vida y trabajo programado
 
-#### SE-222 — Daemons, servicios y ciclo de vida
+#### SE-P18-C006 — Daemons, servicios y ciclo de vida
 
 Vivo no es preparado, y pedir terminar no es obligar. La clase compara `terminate()` con `CTRL_BREAK_EVENT` en Windows y con `SIGTERM` en Ubuntu, mide la ventana de peticiones que fallan según cuándo se declara preparado un servicio y cuenta los arranques de un servicio que siempre falla con cuatro políticas de reinicio.
 
-El estudiante entrega el ciclo de vida de `notas servir` con sondas, plazo de drenado y reinicio con espera. `SE-223` pregunta qué hace el servicio por dentro.
+El estudiante entrega el ciclo de vida de `notas servir` con sondas, plazo de drenado y reinicio con espera. `SE-P18-C007` pregunta qué hace el servicio por dentro.
 
-#### SE-223 — Schedulers, workers y trabajos por lotes
+#### SE-P18-C007 — Schedulers, workers y trabajos por lotes
 
 Un planificador promete arrancar, no terminar. La clase simula 1 440 ejecuciones con tres políticas de solape, mide cuándo ayudan los hilos y cuándo los procesos y sigue 1 000 trabajos con 35 venenosos bajo tres políticas de reintento, mostrando cómo un solo trabajo imposible puede dejar a 994 sin procesar.
 
-El estudiante entrega la política de solape, de concurrencia y de fallos de `notas`. `SE-224` hace cada operación repetible.
+El estudiante entrega la política de solape, de concurrencia y de fallos de `notas`. `SE-P18-C008` hace cada operación repetible.
 
-#### SE-224 — Automatización idempotente y reanudable
+#### SE-P18-C008 — Automatización idempotente y reanudable
 
 Reanudar sin una clave duplica o pierde, según el orden de escribir y marcar. La clase clasifica siete operaciones repetidas, evalúa seis estrategias de escritura frente a 40 escenarios de caída y compara el reemplazo de un archivo abierto en Windows y en Ubuntu.
 
-El estudiante entrega la clasificación de las operaciones y la publicación con claves y reemplazo atómico. `SE-225` aplica la técnica a la actualización de un binario.
+El estudiante entrega la clasificación de las operaciones y la publicación con claves y reemplazo atómico. `SE-P18-C009` aplica la técnica a la actualización de un binario.
 
 ### Bloque 4 — Entrega y privacidad
 
-#### SE-225 — Distribución de binarios y actualizaciones
+#### SE-P18-C009 — Distribución de binarios y actualizaciones
 
 Integridad no es origen, y un lanzamiento a todos a la vez convierte un defecto en una incidencia total. La clase mide qué alteraciones de un archivo de 20 MB detectan la longitud, un CRC32 y SHA-256, simula lanzamientos defectuosos con y sin escalones sobre 10 000 clientes y compara el orden de diez versiones como texto y como tuplas.
 
-El estudiante entrega el contrato de entrega con verificación, escalones y reversión. `SE-226` pregunta cómo obtener la señal de salud sin vigilar.
+El estudiante entrega el contrato de entrega con verificación, escalones y reversión. `SE-P18-C010` pregunta cómo obtener la señal de salud sin vigilar.
 
-#### SE-226 — Telemetría opt-in y privacidad en herramientas
+#### SE-P18-C010 — Telemetría opt-in y privacidad en herramientas
 
 Atributos inocuos identifican en conjunto, y quien acepta no representa a quien usa. La clase mide cuántas de 5 000 instalaciones quedan únicas al combinar uno a seis atributos, prueba una compuerta de consentimiento con seis defectos y cuantifica el sesgo de estimar solo con quienes aceptan.
 
-El estudiante entrega el inventario de eventos y la política de consentimiento. `SE-227` integra todo en un taller.
+El estudiante entrega el inventario de eventos y la política de consentimiento. `SE-P18-C011` integra todo en un taller.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-227 — Taller: endurecer una automatización frágil
+#### SE-P18-C011 — Taller: endurecer una automatización frágil
 
 Los fallos de una automatización son un conjunto finito y se inyectan. El taller clasifica diez escenarios de una copia de seguridad en dos versiones, mide la actualización perdida de un contador compartido con y sin bloqueo y compara el citado de doce nombres de archivo con `shell=True` y con una lista de argumentos.
 
-El estudiante deja la matriz antes y después y una lista de fallos que el taller no cubrió. `SE-228` los empaqueta.
+El estudiante deja la matriz antes y después y una lista de fallos que el taller no cubrió. `SE-P18-C012` los empaqueta.
 
-#### SE-228 — Proyecto: herramienta operable multiplataforma
+#### SE-P18-C012 — Proyecto: herramienta operable multiplataforma
 
 Un manifiesto declara; las pruebas de contrato comprueban; y lo que ninguno ve exige a una persona. El proyecto ejecuta trece pruebas de contrato en dos sistemas, las prueba con seis defectos inyectados, valida un manifiesto con 102 mutantes y compara esperas fijas con esperas por evento.
 
@@ -135,22 +135,22 @@ El estudiante entrega el paquete operable con la tabla de diferencias entre plat
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-217](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-217-diseno-de-interfaces-de-linea-de-comandos/) | Diseño de interfaces de línea de comandos | Escribe el contrato de la herramienta y su política de compatibilidad |
-| [SE-218](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-218-entrada-estandar-salida-y-composicion-por-pipes/) | Entrada estándar, salida y composición por pipes | Entrega la tabla de flujos de `notas` y el manejo de la tubería rota |
-| [SE-219](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-219-configuracion-flags-archivos-y-precedencia/) | Configuración, flags, archivos y precedencia | Entrega la tabla de precedencia con sus casos de borde y la regla del secreto |
-| [SE-220](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-220-codigos-de-salida-errores-y-diagnostico/) | Códigos de salida, errores y diagnóstico | Entrega la tabla de códigos con la decisión de cada uno |
-| [SE-221](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-221-tui-terminales-y-accesibilidad/) | TUI, terminales y accesibilidad | Entrega la política de presentación de `notas` con modo plano |
-| [SE-222](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-222-daemons-servicios-y-ciclo-de-vida/) | Daemons, servicios y ciclo de vida | Entrega el ciclo de vida de `notas servir` con sondas, plazo de drenado y reinicio con espera |
-| [SE-223](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-223-schedulers-workers-y-trabajos-por-lotes/) | Schedulers, workers y trabajos por lotes | Entrega la política de solape, de concurrencia y de fallos de `notas` |
-| [SE-224](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/) | Automatización idempotente y reanudable | Entrega la clasificación de las operaciones y la publicación con claves y reemplazo atómico |
-| [SE-225](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-225-distribucion-de-binarios-y-actualizaciones/) | Distribución de binarios y actualizaciones | Entrega el contrato de entrega con verificación, escalones y reversión |
-| [SE-226](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-226-telemetria-opt-in-y-privacidad-en-herramientas/) | Telemetría opt-in y privacidad en herramientas | Entrega el inventario de eventos y la política de consentimiento |
-| [SE-227](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-227-taller-endurecer-una-automatizacion-fragil/) | Taller: endurecer una automatización frágil | Deja la matriz antes y después y una lista de fallos que el taller no cubrió |
-| [SE-228](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-228-proyecto-herramienta-operable-multiplataforma/) | Proyecto: herramienta operable multiplataforma | Entrega el paquete operable con la tabla de diferencias entre plataformas y las decisiones humanas abiertas |
+| [SE-P18-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c001-diseno-de-interfaces-de-linea-de-comandos/) | Diseño de interfaces de línea de comandos | Escribe el contrato de la herramienta y su política de compatibilidad |
+| [SE-P18-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c002-entrada-estandar-salida-y-composicion-por-pipes/) | Entrada estándar, salida y composición por pipes | Entrega la tabla de flujos de `notas` y el manejo de la tubería rota |
+| [SE-P18-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c003-configuracion-flags-archivos-y-precedencia/) | Configuración, flags, archivos y precedencia | Entrega la tabla de precedencia con sus casos de borde y la regla del secreto |
+| [SE-P18-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/) | Códigos de salida, errores y diagnóstico | Entrega la tabla de códigos con la decisión de cada uno |
+| [SE-P18-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c005-tui-terminales-y-accesibilidad/) | TUI, terminales y accesibilidad | Entrega la política de presentación de `notas` con modo plano |
+| [SE-P18-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c006-daemons-servicios-y-ciclo-de-vida/) | Daemons, servicios y ciclo de vida | Entrega el ciclo de vida de `notas servir` con sondas, plazo de drenado y reinicio con espera |
+| [SE-P18-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c007-schedulers-workers-y-trabajos-por-lotes/) | Schedulers, workers y trabajos por lotes | Entrega la política de solape, de concurrencia y de fallos de `notas` |
+| [SE-P18-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/) | Automatización idempotente y reanudable | Entrega la clasificación de las operaciones y la publicación con claves y reemplazo atómico |
+| [SE-P18-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c009-distribucion-de-binarios-y-actualizaciones/) | Distribución de binarios y actualizaciones | Entrega el contrato de entrega con verificación, escalones y reversión |
+| [SE-P18-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c010-telemetria-opt-in-y-privacidad-en-herramientas/) | Telemetría opt-in y privacidad en herramientas | Entrega el inventario de eventos y la política de consentimiento |
+| [SE-P18-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c011-taller-endurecer-una-automatizacion-fragil/) | Taller: endurecer una automatización frágil | Deja la matriz antes y después y una lista de fallos que el taller no cubrió |
+| [SE-P18-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c012-proyecto-herramienta-operable-multiplataforma/) | Proyecto: herramienta operable multiplataforma | Entrega el paquete operable con la tabla de diferencias entre plataformas y las decisiones humanas abiertas |
 
 ## Proyecto integrador
 
-`SE-228` pide un paquete `operable-package/` con la herramienta, un manifiesto de 17 campos, una suite de contrato, la salida de esa suite en Windows y en Ubuntu, una tabla de diferencias entre plataformas, el registro de defectos inyectados y una lista de decisiones humanas abiertas. Quien lo revisa debe poder entender en diez minutos qué promete la herramienta y qué se comprobó, sin ejecutar nada, y decidir qué queda sin comprobar.
+`SE-P18-C012` pide un paquete `operable-package/` con la herramienta, un manifiesto de 17 campos, una suite de contrato, la salida de esa suite en Windows y en Ubuntu, una tabla de diferencias entre plataformas, el registro de defectos inyectados y una lista de decisiones humanas abiertas. Quien lo revisa debe poder entender en diez minutos qué promete la herramienta y qué se comprobó, sin ejecutar nada, y decidir qué queda sin comprobar.
 
 ## Criterios de salida
 

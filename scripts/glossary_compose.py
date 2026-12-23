@@ -178,7 +178,7 @@ def load_curated() -> dict[str, dict[str, str]]:
     if not CURATED_DIR.is_dir():
         return result
     for path in sorted(CURATED_DIR.glob("*.md")):
-        text = re.sub(r"`(SE-\d{3})`", r"\1", path.read_text(encoding="utf-8"))
+        text = re.sub(r"`(SE-P\d{2,3}-C\d{3,})`", r"\1", path.read_text(encoding="utf-8"))
         sections: dict[str, str] = {}
         current, buffer, fence = None, [], False
         for line in text.splitlines():

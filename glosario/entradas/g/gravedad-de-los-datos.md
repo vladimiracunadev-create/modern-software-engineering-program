@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **gravedad de los datos** es la tendencia de las aplicaciones a ubicarse donde están los datos, por el costo y el tiempo de moverlos ([SE-405](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md)). Mover código es barato; mover datos no. Cuanto más pesan los datos, más condicionan dónde vive todo lo demás.
+La **gravedad de los datos** es la tendencia de las aplicaciones a ubicarse donde están los datos, por el costo y el tiempo de moverlos ([SE-P33-C009](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md)). Mover código es barato; mover datos no. Cuanto más pesan los datos, más condicionan dónde vive todo lo demás.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Las decisiones de proveedor, de nube o de regiones se toman a menudo pensando en
 
 ## Cómo funciona
 
-[SE-405](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md) identifica tres componentes del costo de mover datos:
+[SE-P33-C009](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md) identifica tres componentes del costo de mover datos:
 
 - **Tiempo**: tarda según el tamaño y el ancho de banda.
 - **Dinero**: cuesta según la tarifa de salida del proveedor.
@@ -26,7 +26,7 @@ La respuesta que enseña la clase es de diseño: formatos abiertos y exportacion
 
 ## Ejemplo
 
-Una plataforma guarda el histórico de entregas en un servicio de un proveedor. Al querer ejecutar un análisis en otro proveedor, calcula el tiempo de transferencia según el ancho de banda y la tarifa de salida, y comprueba que la copia tarda días y cuesta más que el cómputo del análisis. Una exportación periódica en formato abierto habría permitido hacerlo con menos fricción. Razonamiento ilustrativo según [SE-405](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md), con cifras de proveedores ficticios.
+Una plataforma guarda el histórico de entregas en un servicio de un proveedor. Al querer ejecutar un análisis en otro proveedor, calcula el tiempo de transferencia según el ancho de banda y la tarifa de salida, y comprueba que la copia tarda días y cuesta más que el cómputo del análisis. Una exportación periódica en formato abierto habría permitido hacerlo con menos fricción. Razonamiento ilustrativo según [SE-P33-C009](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md), con cifras de proveedores ficticios.
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ Una plataforma guarda el histórico de entregas en un servicio de un proveedor. 
 
 ## Límites y cuándo no aplica
 
-[SE-405](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md) indica que sus proveedores son ficticios y que la disponibilidad, la independencia de fallos y el precio de salida son supuestos del autor; no hay medición de enlaces reales. Con volúmenes pequeños, mover los datos es barato y la gravedad es despreciable. Y la gravedad es una tendencia, no una ley: se puede reducir con replicación, formatos abiertos y arquitecturas pensadas para ejecutar cerca de los datos.
+[SE-P33-C009](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md) indica que sus proveedores son ficticios y que la disponibilidad, la independencia de fallos y el precio de salida son supuestos del autor; no hay medición de enlaces reales. Con volúmenes pequeños, mover los datos es barato y la gravedad es despreciable. Y la gravedad es una tendencia, no una ley: se puede reducir con replicación, formatos abiertos y arquitecturas pensadas para ejecutar cerca de los datos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-404](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-404-escalado-capacidad-y-costos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P33-C008](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c008-escalado-capacidad-y-costos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Costo](../c/costo.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Mínimo común denominador](../m/minimo-comun-denominador.md), [Multi-cloud](../m/multi-cloud.md), [Nube híbrida](../n/nube-hibrida.md), [Portabilidad](../p/portabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Una plataforma guarda el histórico de entregas en un servicio de un proveedor. 
 
 **Se define o se desarrolla en:**
 
-- [SE-405 — Multi-cloud, híbrido y portabilidad real](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P33-C009 — Multi-cloud, híbrido y portabilidad real](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
 ## Sinónimos y traducción
 

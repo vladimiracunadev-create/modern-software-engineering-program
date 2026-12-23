@@ -8,34 +8,34 @@
 
 Un breakpoint pausa antes o después de una ubicación según runtime y mapeo de fuente.
 
-Definición de trabajo de [SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md).
+Definición de trabajo de [SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md).
 
 ## Por qué importa
 
-En [SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md), el tema «Breakpoint y condición» importa porque un breakpoint pausa antes o después de una ubicación según runtime y mapeo de fuente.
+En [SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md), el tema «Breakpoint y condición» importa porque un breakpoint pausa antes o después de una ubicación según runtime y mapeo de fuente.
 
 ## Cómo funciona
 
-Según [SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md), en la sección «Breakpoint y condición»:
+Según [SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md), en la sección «Breakpoint y condición»:
 
 Un breakpoint pausa antes o después de una ubicación según runtime y mapeo de fuente. La condición reduce ruido, pero evaluar expresiones puede tener efectos o costo. Se elige una condición basada en identidad del caso, no en una línea que cambia con refactors.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md):
 
 En el entorno reproducible de diagnóstico, una investigación conserva síntoma, entorno, reproducción, hipótesis, observaciones, causa, corrección y regresión. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si produce una salida: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md)) son:
 
 - **El fallo desaparece al depurar** — causa: el depurador altera los tiempos. Corrección: observar con registros o `sys.monitoring` y comparar.
 - **Un proceso queda colgado en producción** — causa: `breakpoint()` olvidado. Corrección: regla de revisión y `PYTHONBREAKPOINT=0`.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. El debugger explica una ejecución, no dónde se consume tiempo o memoria en una carga. La siguiente clase usa perfiles dirigidos por pregunta.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md)) son: Las definiciones son operativas para el entorno reproducible de diagnóstico. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. El debugger explica una ejecución, no dónde se consume tiempo o memoria en una carga. La siguiente clase usa perfiles dirigidos por pregunta.
 
 ## Relación con otros conceptos
 
@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-098 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C002 — Depuradores, breakpoints y observación de estado](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

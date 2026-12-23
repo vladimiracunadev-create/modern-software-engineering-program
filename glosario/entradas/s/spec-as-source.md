@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Spec-as-source** es el uso de la especificación como único artefacto editable del que se genera el código ([SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-548](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/README.md)). Es el tercer nivel de uso de una especificación, después de spec-first (guía y se archiva) y spec-anchored (se mantiene anclada al código).
+**Spec-as-source** es el uso de la especificación como único artefacto editable del que se genera el código ([SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-P45-C008](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c008-sdd-spec-first-spec-anchored-y-spec-as-source/README.md)). Es el tercer nivel de uso de una especificación, después de spec-first (guía y se archiva) y spec-anchored (se mantiene anclada al código).
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ La especificación es lo que se edita; el código se genera y no se toca a mano.
 
 ## Cómo funciona
 
-En spec-as-source el humano **no toca el código generado**. Se edita la especificación y se regenera; editar el código a mano está desaconsejado y se marca con un comentario («GENERADO; no editar»). [SE-548](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/README.md) menciona a Tessl como la herramienta que, según Böckeler, explora este nivel, con una correspondencia de uno a uno entre un archivo de especificación y un archivo de código.
+En spec-as-source el humano **no toca el código generado**. Se edita la especificación y se regenera; editar el código a mano está desaconsejado y se marca con un comentario («GENERADO; no editar»). [SE-P45-C008](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c008-sdd-spec-first-spec-anchored-y-spec-as-source/README.md) menciona a Tessl como la herramienta que, según Böckeler, explora este nivel, con una correspondencia de uno a uno entre un archivo de especificación y un archivo de código.
 
-Los **costes** son reales, según [SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md): hay que **confiar en el generador** (y revisar lo que produce), la especificación debe ser **lo bastante expresiva** para cubrir el comportamiento deseado (si no lo es, la gente edita el código y rompe el modelo) y, con modelos generativos, la regeneración puede no ser determinista. De ahí que la generación determinista sea una condición: un generador que ordena toda su salida y **marca la región generada**, más una comprobación que regenera y compara huellas, y falla si hay diferencias.
+Los **costes** son reales, según [SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md): hay que **confiar en el generador** (y revisar lo que produce), la especificación debe ser **lo bastante expresiva** para cubrir el comportamiento deseado (si no lo es, la gente edita el código y rompe el modelo) y, con modelos generativos, la regeneración puede no ser determinista. De ahí que la generación determinista sea una condición: un generador que ordena toda su salida y **marca la región generada**, más una comprobación que regenera y compara huellas, y falla si hay diferencias.
 
 La práctica en la plataforma de entregas: los clientes de la API se generan desde el documento OpenAPI (spec-as-source), con un generador determinista, mientras el contrato mismo es spec-anchored y el documento de arquitectura es spec-first. Cada artefacto declara su nivel. Un fallo previsto: la regeneración borra trabajo manual porque se editó dentro de lo generado; se corrige delimitando la región generada y moviendo lo manual fuera.
 
 ## Ejemplo
 
-El equipo edita `entregas.openapi.yaml` para añadir el campo opcional `comentario`. Ejecuta el generador: el cliente en TypeScript y el servidor de esqueleto se regeneran, con los archivos marcados «GENERADO; no editar». Una comprobación en CI regenera de nuevo y compara huellas con lo comprometido; si alguien editó a mano un archivo generado, la comparación falla. (Ilustración del flujo descrito en [SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md).)
+El equipo edita `entregas.openapi.yaml` para añadir el campo opcional `comentario`. Ejecuta el generador: el cliente en TypeScript y el servidor de esqueleto se regeneran, con los archivos marcados «GENERADO; no editar». Una comprobación en CI regenera de nuevo y compara huellas con lo comprometido; si alguien editó a mano un archivo generado, la comparación falla. (Ilustración del flujo descrito en [SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Solo sirve donde la especificación puede expresar todo lo necesario; la lógica
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-164](../../../classes/part-13-especificaciones-contratos-y-modelos/se-164-compatibilidad-versionado-y-evolucion-de-contratos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C008](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c008-compatibilidad-versionado-y-evolucion-de-contratos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Artefacto](../a/artefacto.md), [Especificación](../e/especificacion.md), [Anclaje](../a/anclaje.md), [Archivo generado](../a/archivo-generado.md), [Deriva](../d/deriva.md), [Generación determinista](../g/generacion-determinista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ Solo sirve donde la especificación puede expresar todo lo necesario; la lógica
 
 **Se define o se desarrolla en:**
 
-- [SE-165 — Spec-first, spec-anchored y spec-as-source](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
-- [SE-548 — SDD: spec-first, spec-anchored y spec-as-source](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
+- [SE-P13-C009 — Spec-first, spec-anchored y spec-as-source](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P45-C008 — SDD: spec-first, spec-anchored y spec-as-source](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c008-sdd-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-164](../../../classes/part-13-especificaciones-contratos-y-modelos/se-164-compatibilidad-versionado-y-evolucion-de-contratos/README.md), [SE-166](../../../classes/part-13-especificaciones-contratos-y-modelos/se-166-especificaciones-ejecutables-y-pruebas-contractuales/README.md), [SE-547](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-547-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/README.md), [SE-549](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-549-edd-evaluaciones-como-especificacion-y-puerta-de-release/README.md).
+[SE-P13-C008](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c008-compatibilidad-versionado-y-evolucion-de-contratos/README.md), [SE-P13-C010](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c010-especificaciones-ejecutables-y-pruebas-contractuales/README.md), [SE-P45-C007](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c007-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/README.md), [SE-P45-C009](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c009-edd-evaluaciones-como-especificacion-y-puerta-de-release/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,15 +6,15 @@
 
 ## Definición
 
-Una **firma digital** es un valor calculado con una clave privada sobre unos datos, que cualquiera puede verificar con la clave pública correspondiente. [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md) (firmas, checksums y verificación) la define así; [SE-225](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-225-distribucion-de-binarios-y-actualizaciones/README.md) la presenta como prueba de que el publicador es quien dice ser y de que el contenido no cambió, y [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) subraya que quien no tiene la clave privada no puede producirla. Prueba procedencia (de la clave) e integridad (de esos bytes).
+Una **firma digital** es un valor calculado con una clave privada sobre unos datos, que cualquiera puede verificar con la clave pública correspondiente. [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md) (firmas, checksums y verificación) la define así; [SE-P18-C009](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c009-distribucion-de-binarios-y-actualizaciones/README.md) la presenta como prueba de que el publicador es quien dice ser y de que el contenido no cambió, y [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) subraya que quien no tiene la clave privada no puede producirla. Prueba procedencia (de la clave) e integridad (de esos bytes).
 
 ## Por qué importa
 
-Quien instala o actualiza software decide en qué confiar antes de ejecutarlo. [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md) existe para que sepas qué ataque detiene cada comprobación y cuál no: una huella (checksum) detecta corrupción pero no a un atacante que reemplaza archivo y huella; una firma sí, mientras la clave privada permanezca secreta.
+Quien instala o actualiza software decide en qué confiar antes de ejecutarlo. [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md) existe para que sepas qué ataque detiene cada comprobación y cuál no: una huella (checksum) detecta corrupción pero no a un atacante que reemplaza archivo y huella; una firma sí, mientras la clave privada permanezca secreta.
 
 ## Cómo funciona
 
-El publicador firma los datos con su clave privada; el verificador comprueba la firma con la clave pública. Dos propiedades de diseño que [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md) destaca:
+El publicador firma los datos con su clave privada; el verificador comprueba la firma con la clave pública. Dos propiedades de diseño que [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md) destaca:
 
 - **No hay secreto compartido.** Publicador y verificador no comparten un secreto, y cualquiera puede comprobar (a diferencia de un código de autenticación con clave compartida).
 - **Qué prueba y qué no.** Una verificación correcta prueba que quien posee la clave privada firmó *exactamente esos bytes*. No prueba quién es esa persona, que la clave sea de quien se cree, que el contenido sea benigno ni que sea reciente.
@@ -23,7 +23,7 @@ Ed25519, algoritmo moderno especificado en el RFC 8032, usa claves de 32 bytes y
 
 ## Ejemplo
 
-La API de entregas de [SE-473](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md) publica un manifiesto (`release.json`) con nombre, versión, número de secuencia y las huellas de los artefactos; la firma cubre el manifiesto. Quien instala verifica la firma y luego compara las huellas. Ilustración propia del paso: `verificar(clave_publica, manifiesto, firma)` devuelve verdadero o falso; si el atacante cambia un byte del manifiesto, falla.
+La API de entregas de [SE-P39-C005](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md) publica un manifiesto (`release.json`) con nombre, versión, número de secuencia y las huellas de los artefactos; la firma cubre el manifiesto. Quien instala verifica la firma y luego compara las huellas. Ilustración propia del paso: `verificar(clave_publica, manifiesto, firma)` devuelve verdadero o falso; si el atacante cambia un byte del manifiesto, falla.
 
 ## Errores y confusiones comunes
 
@@ -38,7 +38,7 @@ No resuelve la distribución de la clave pública: si el atacante cambia esa cla
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-224](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-224-automatizacion-idempotente-y-reanudable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P18-C008](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c008-automatizacion-idempotente-y-reanudable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Procedencia](../p/procedencia.md), [Valor](../v/valor.md), [Artefacto](../a/artefacto.md), [Confinamiento de rutas](../c/confinamiento-de-rutas.md), [Despliegue escalonado](../d/despliegue-escalonado.md), [Huella](../h/huella.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,13 +46,13 @@ No resuelve la distribución de la clave pública: si el atacante cambia esa cla
 
 **Se define o se desarrolla en:**
 
-- [SE-225 — Distribución de binarios y actualizaciones](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-225-distribucion-de-binarios-y-actualizaciones/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
-- [SE-262 — Firma, sandbox y seguridad del cliente](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
-- [SE-473 — Firmas, checksums y verificación](../../../classes/part-39-build-release-y-cadena-de-suministro/se-473-firmas-checksums-y-verificacion/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
+- [SE-P18-C009 — Distribución de binarios y actualizaciones](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c009-distribucion-de-binarios-y-actualizaciones/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
+- [SE-P21-C010 — Firma, sandbox y seguridad del cliente](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P39-C005 — Firmas, checksums y verificación](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c005-firmas-checksums-y-verificacion/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-296](../../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/README.md), [SE-564](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-564-proyecto-cambio-real-con-trazabilidad-y-revision-humana/README.md), [SE-285](../../../classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/README.md).
+[SE-P24-C008](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md), [SE-P46-C012](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c012-proyecto-cambio-real-con-trazabilidad-y-revision-humana/README.md), [SE-P23-C009](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md).
 
 ## Sinónimos y traducción
 

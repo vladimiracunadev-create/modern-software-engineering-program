@@ -8,25 +8,25 @@
 
 Paso de un cambio de un equipo a otro, con su cola.
 
-Definición de trabajo de [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md).
+Definición de trabajo de [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md).
 
 ## Por qué importa
 
-En [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md), el tema «Colas y traspasos» importa porque cada traspaso añade espera, y la espera no es trabajo.
+En [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md), el tema «Colas y traspasos» importa porque cada traspaso añade espera, y la espera no es trabajo.
 
 ## Cómo funciona
 
-Según [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md):
+Según [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md):
 
 Cada vez que un cambio pasa a otro equipo se añade una cola. Si cada equipo está ocupado al 90 %, el tiempo de espera de un traspaso es muy superior al trabajo que se hace, y los esperas se suman. La teoría de colas lo expresa con una relación no lineal: la espera crece mucho cuando la utilización se acerca a 1. Reducir traspasos tiene más efecto que acelerar a cada equipo. La métrica práctica es el tiempo de entrega del cambio completo (de la idea a producción) y su distribución, no el tiempo de trabajo de cada equipo. La investigación DORA usa el plazo de entrega de cambios como una de sus medidas centrales.
 
-Según [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md):
+Según [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md):
 
 Ajusta la arquitectura a la organización (fronteras que coincidan con los equipos existentes), reduce los traspasos con interfaces estables y documenta la coordinación que inevitablemente hace falta.
 
 ## Ejemplo
 
-Ejemplo de [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md) (sección «Preguntas frecuentes»):
 
 Ajusta la arquitectura a la organización (fronteras que coincidan con los equipos existentes), reduce los traspasos con interfaces estables y documenta la coordinación que inevitablemente hace falta.
 
@@ -34,17 +34,17 @@ Ajusta la arquitectura a la organización (fronteras que coincidan con los equip
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **El tiempo de entrega es varias veces el tiempo de trabajo** — causa: colas por traspasos con equipos muy ocupados. Corrección: reducir traspasos y la ocupación de los equipos. ([SE-334](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md))
+- **El tiempo de entrega es varias veces el tiempo de trabajo** — causa: colas por traspasos con equipos muy ocupados. Corrección: reducir traspasos y la ocupación de los equipos. ([SE-P27-C010](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- La figura dice que la espera crece más que linealmente con la ocupación y con los traspasos, y que acelerar a un equipo no ayuda si el cuello de botella es la cola. ([SE-334](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md))
+- La figura dice que la espera crece más que linealmente con la ocupación y con los traspasos, y que acelerar a un equipo no ayuda si el cuello de botella es la cola. ([SE-P27-C010](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-333](../../../classes/part-27-arquitectura-de-software-y-dominio/se-333-trade-offs-adr-y-evaluacion-de-alternativas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C009](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c009-trade-offs-adr-y-evaluacion-de-alternativas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Carga cognitiva de un equipo](../c/carga-cognitiva-de-un-equipo.md), [Factor de autobús](../f/factor-de-autobus.md), [Ley de Conway](../l/ley-de-conway.md), [Maniobra inversa de Conway](../m/maniobra-inversa-de-conway.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-334 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P27-C010 — Arquitectura socio-técnica y límites de equipo](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-361](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-361-del-dato-operacional-al-analitico/README.md), [SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md), [SE-360](../../../classes/part-29-datos-persistencia-y-recuperacion/se-360-proyecto-capa-de-datos-recuperable/README.md).
+[SE-P30-C001](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c001-del-dato-operacional-al-analitico/README.md), [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md), [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md).
 
 **Aparece en los casos de estudio:** [Amazon](../../../casos/exito/amazon.md), [Stripe](../../../casos/exito/stripe.md).
 

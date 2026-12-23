@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SUMMARY = "## Resumen operativo del recorrido"
 GUIDE = "## Guía razonada clase por clase"
-HEAD = re.compile(r"^#### (SE-(\d{3})) — (.+)$")
+HEAD = re.compile(r"^#### (SE-(P\d{2,3}-C\d{3,})) — (.+)$")
 INLINE_STANDALONE = re.compile(r"^\[Abrir la clase[^\]]*\]\([^)]*\)\s*$")
 INLINE_TRAILING = re.compile(r"\s*\[Abrir la clase[^\]]*\]\([^)]*\)\.?")
 # Una frase: admite puntos internos (nombres de archivo) que no van seguidos de espacio.
@@ -35,9 +35,10 @@ DELIVERY = (
 MAX_CONTRIBUTION = 170
 
 
-def class_dirs(part: str) -> tuple[Path, dict[int, str]]:
+def class_dirs(part: str) -> tuple[Path, dict[str, str]]:
     pdir = next((ROOT / "classes").glob(f"part-{part}-*"))
-    return pdir, {int(d.name[3:6]): d.name for d in pdir.glob("se-*") if d.is_dir()}
+    return pdir, {m.group(1).upper(): d.name for d in pdir.glob("se-*") if d.is_dir()
+                  for m in [re.match(r"se-(p\d{2,3}-c\d{3,})-", d.name)] if m}
 
 
 def strip_inline_links(lines: list[str]) -> list[str]:
@@ -95,12 +96,12 @@ def guide_bounds(lines: list[str]) -> tuple[int, int]:
 
 def build_table(part: str, guide: list[str]) -> list[str]:
     pdir, dirs = class_dirs(part)
-    sections: dict[int, tuple[str, list[str]]] = {}
+    sections: dict[str, tuple[str, list[str]]] = {}
     current = None
     for line in guide:
         match = HEAD.match(line)
         if match:
-            current = int(match.group(2))
+            current = match.group(2)
             sections[current] = (match.group(3).strip(), [])
         elif current is not None:
             sections[current][1].append(line)
@@ -110,7 +111,7 @@ def build_table(part: str, guide: list[str]) -> list[str]:
         text = " ".join(line.strip() for line in body if line.strip())
         rel = f"../../classes/{pdir.name}/{dirs[number]}/"
         rows.append(
-            f"| [SE-{number:03d}]({rel}) | {title.replace('|', '/')} | {contribution(text)} |"
+            f"| [SE-{number}]({rel}) | {title.replace('|', '/')} | {contribution(text)} |"
         )
     return rows
 

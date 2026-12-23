@@ -8,39 +8,39 @@
 
 Valor justo en el límite de una condición, y los vecinos inmediatos.
 
-Definición de trabajo de [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md).
+Definición de trabajo de [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md), existe con este propósito: la clase existe para que cambies la estructura de un código sin cambiar lo que hace, con una red de pruebas cuya capacidad de detectar errores hayas medido, y para que elijas el tamaño de cada paso por lo que cuesta encontrar un defecto, no por la prisa.
+La clase donde se define, [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md), existe con este propósito: la clase existe para que cambies la estructura de un código sin cambiar lo que hace, con una red de pruebas cuya capacidad de detectar errores hayas medido, y para que elijas el tamaño de cada paso por lo que cuesta encontrar un defecto, no por la prisa.
 
 ## Cómo funciona
 
-Según [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md):
+Según [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md):
 
 Registra síntoma, entrada mínima, hipótesis, observación que descarta cada hipótesis, causa, corrección y prueba de regresión. **Síntoma:** un cliente VIP con 20 kilos paga 9 pesos más después del refactor y la suite sigue en verde. **Hipótesis rivales:** (a) el cliente cambió de tarifa; (b) hay un error de redondeo; (c) la condición de la frontera cambió. **Prueba:** ejecuta la versión anterior y la nueva con `peso = 20`; si difieren y todos los ejemplos coinciden, la causa es (c). **Conclusión:** la red no tenía un valor de borde. **Regresión:** añade los valores 19,9, 20 y 20,1 como pruebas y la comparación con la versión anterior sobre 2000 entradas, y no cambies a la vez la condición y los ejemplos.
 
 ## Ejemplo
 
-Ejemplo de [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md) (sección «Caso conductor»):
+Ejemplo de [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md) (sección «Caso conductor»):
 
-El componente `tarifas` conserva el diagnóstico de `SE-306` y gana una red de pruebas con una puntuación de mutación medida, valores de borde derivados del código y una comparación con la versión anterior. `SE-308` examinará cómo diseñar para el cambio, la prueba y la operación desde el principio. Cambia después una sola decisión, el tamaño del paso, y observa cuántos sospechosos tiene el primer fallo.
+El componente `tarifas` conserva el diagnóstico de `SE-P25-C006` y gana una red de pruebas con una puntuación de mutación medida, valores de borde derivados del código y una comparación con la versión anterior. `SE-P25-C008` examinará cómo diseñar para el cambio, la prueba y la operación desde el principio. Cambia después una sola decisión, el tamaño del paso, y observa cuántos sospechosos tiene el primer fallo.
 
 ## Errores y confusiones comunes
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **El refactor pasó la suite y rompió una frontera** — causa: faltan valores de borde. Corrección: derivar bordes de cada comparación. ([SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md))
+- **El refactor pasó la suite y rompió una frontera** — causa: faltan valores de borde. Corrección: derivar bordes de cada comparación. ([SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- **Conclusión:** la red no tenía un valor de borde. ([SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md))
+- **Conclusión:** la red no tenía un valor de borde. ([SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-306](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-306-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Condición](../c/condicion.md), [Límite](../l/limite.md), [Valor](./valor.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md), [Red de pruebas](../r/red-de-pruebas.md), [Refactorización](../r/refactorizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
 
 ## Sinónimos y traducción
 

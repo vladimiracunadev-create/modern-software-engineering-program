@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P11-C012",
+  "title": "Proyecto: caso de viabilidad técnico-económica",
+  "stage": "C",
+  "part": "11",
+  "kind": "project",
+  "owner": "suite",
+  "estimated_hours": 8,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica"
+}

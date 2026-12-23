@@ -1,0 +1,31 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P05-C008",
+  "mode": "class",
+  "environment": "Python 3.11+, editor, terminal y Git",
+  "duration_hours": 4,
+  "steps": [
+    "draw-imports",
+    "mark-policy-mechanism",
+    "replace-stream",
+    "propose-csv-adapter",
+    "check-dependency-direction",
+    "test-public-interface"
+  ],
+  "outputs": [
+    "import-graph.md",
+    "adapter-proposal.md",
+    "public-interface-test.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "PYTHON",
+    "RUST",
+    "SWEBOK-4A"
+  ]
+}

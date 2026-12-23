@@ -6,19 +6,19 @@
 
 ## Definición
 
-En métricas de producto, el **resultado** (*outcome*) es el cambio observable en quien usa el producto o en su organización, con definición calculable y fuente de datos ([SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md)): la persona logra su objetivo, el docente tarda menos, el centro reduce reclamos. Es el tercer escalón de la cadena producción → actividad → resultado.
+En métricas de producto, el **resultado** (*outcome*) es el cambio observable en quien usa el producto o en su organización, con definición calculable y fuente de datos ([SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md)): la persona logra su objetivo, el docente tarda menos, el centro reduce reclamos. Es el tercer escalón de la cadena producción → actividad → resultado.
 
 ## Por qué importa
 
-Es lo que de verdad importa y lo que más cuesta medir. Cambia a qué se le llama éxito: no a cuántas funciones se lanzaron ni a cuánta gente entró, sino a si algo mejoró para alguien. [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md) lo contrasta con la producción: un equipo con alta producción y resultados nulos es posible, y también uno con poca producción y alto resultado.
+Es lo que de verdad importa y lo que más cuesta medir. Cambia a qué se le llama éxito: no a cuántas funciones se lanzaron ni a cuánta gente entró, sino a si algo mejoró para alguien. [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md) lo contrasta con la producción: un equipo con alta producción y resultados nulos es posible, y también uno con poca producción y alto resultado.
 
 ## Cómo funciona
 
 El resultado se mide con **eventos de logro, tiempos y encuestas** con definición calculable (numerador, denominador, ventana, filtros). «La entrega llegó» es un evento de logro; «el docente corrigió en menos tiempo» es un tiempo comparado; «el centro redujo reclamos» es un conteo por periodo. La definición calculable es lo que evita que dos paneles den cifras distintas para «lo mismo».
 
-Dos propiedades lo distinguen. Primero, es **más difícil de falsear** que la producción: cerrar más tickets se logra con fraccionarlos, pero hacer que más entregas lleguen requiere que el flujo funcione. Segundo, **se atribuye con cautela**: que el resultado mejore tras un cambio no prueba que el cambio lo causó, y [SE-138](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-138-experimentos-sesgos-y-causalidad-basica/README.md) enseña los experimentos, los controles y la regresión a la media precisamente para eso.
+Dos propiedades lo distinguen. Primero, es **más difícil de falsear** que la producción: cerrar más tickets se logra con fraccionarlos, pero hacer que más entregas lleguen requiere que el flujo funcione. Segundo, **se atribuye con cautela**: que el resultado mejore tras un cambio no prueba que el cambio lo causó, y [SE-P11-C006](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c006-experimentos-sesgos-y-causalidad-basica/README.md) enseña los experimentos, los controles y la regresión a la media precisamente para eso.
 
-Aun así, el resultado no se persigue solo: se acompaña de una **métrica contraria** (algo que no debe empeorar mientras se mejora, como la calidad de lo entregado o el tiempo de respuesta), y la regla de la auditoría de métricas de [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md) es que ninguna métrica se convierte en meta sin su contraria y sin la pregunta «qué haría distinto si bajara».
+Aun así, el resultado no se persigue solo: se acompaña de una **métrica contraria** (algo que no debe empeorar mientras se mejora, como la calidad de lo entregado o el tiempo de respuesta), y la regla de la auditoría de métricas de [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md) es que ninguna métrica se convierte en meta sin su contraria y sin la pregunta «qué haría distinto si bajara».
 
 ## Ejemplo
 
@@ -28,7 +28,7 @@ En la plataforma de entregas, **producción**: funciones lanzadas en el trimestr
 
 - **La meta se cumple y nadie mejora**: se premió la producción; corrección: reemplazar o acompañar con un resultado y su contraria.
 - **Un equipo gana premios con malos resultados**: se compararon producciones.
-- **Confundir resultado con actividad**: en el experimento de equipos de [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md), la actividad correlaciona 0,20 con el resultado.
+- **Confundir resultado con actividad**: en el experimento de equipos de [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md), la actividad correlaciona 0,20 con el resultado.
 - **Atribuir causalidad sin diseño**: una mejora tras un cambio puede tener otras causas.
 
 ## Límites y cuándo no aplica
@@ -37,7 +37,7 @@ Los resultados suelen tardar en notarse y requieren instrumentación y a veces e
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Organización](../o/organizacion.md), [Actividad](../a/actividad.md), [Alcance](../a/alcance.md), [Aplicación huérfana](../a/aplicacion-huerfana.md), [Duplicidad](../d/duplicidad.md), [Evaluación de arquitectura](../e/evaluacion-de-arquitectura.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ Los resultados suelen tardar en notarse y requieren instrumentación y a veces e
 
 **Se define o se desarrolla en:**
 
-- [SE-135 — Resultados, outputs, actividad y vanity metrics](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
-- [SE-623 — Taller: evaluar una institución de punta a punta](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
+- [SE-P11-C003 — Resultados, outputs, actividad y vanity metrics](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P51-C011 — Taller: evaluar una institución de punta a punta](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c011-taller-evaluar-una-institucion-de-punta-a-punta/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (613 clases más lo mencionan; las que más):
 
-[SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md), [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md), [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-539](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-539-taller-conducir-una-revision-de-decision-dificil/README.md), [SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md), [SE-127](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-127-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md), [SE-024](../../../classes/part-01-computadores-y-representacion-de-informacion/se-024-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md), [SE-049](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-049-descomposicion-abstraccion-y-reconocimiento-de-patrones/README.md).
+[SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md), [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md), [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-P44-C011](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c011-taller-conducir-una-revision-de-decision-dificil/README.md), [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md), [SE-P10-C007](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre/README.md), [SE-P01-C012](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md), [SE-P04-C001](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c001-descomposicion-abstraccion-y-reconocimiento-de-patrones/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [Mercado Libre](../../../casos/exito/mercado-libre.md), [Amazon](../../../casos/exito/amazon.md).
 

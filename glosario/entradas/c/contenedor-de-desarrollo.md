@@ -6,17 +6,17 @@
 
 ## Definición
 
-Un **contenedor de desarrollo** (*dev container*) es, en [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md), la descripción de un entorno de trabajo aislado: la imagen base, las *features* (componentes que se añaden), los *mounts* (carpetas del equipo que se montan), el usuario, los puertos y el *lifecycle* (comandos que se ejecutan al crear o al iniciar). Se escribe en un archivo del repositorio, de modo que quien lo abre obtiene el mismo entorno. Reutiliza la tecnología de los contenedores, pero con otro objetivo: la **experiencia de desarrollo**, no demostrar paridad con producción.
+Un **contenedor de desarrollo** (*dev container*) es, en [SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md), la descripción de un entorno de trabajo aislado: la imagen base, las *features* (componentes que se añaden), los *mounts* (carpetas del equipo que se montan), el usuario, los puertos y el *lifecycle* (comandos que se ejecutan al crear o al iniciar). Se escribe en un archivo del repositorio, de modo que quien lo abre obtiene el mismo entorno. Reutiliza la tecnología de los contenedores, pero con otro objetivo: la **experiencia de desarrollo**, no demostrar paridad con producción.
 
 ## Por qué importa
 
-Cada persona del equipo con un entorno ligeramente distinto produce fallos que solo ocurren en una máquina. Un contenedor de desarrollo convierte la preparación del entorno en código revisable y repetible, y lo hace **desechable**: si se corrompe, se destruye y se reconstruye. La decisión que cambia es cuánto vale el tiempo de incorporación y de diagnóstico: en lugar de seguir una lista de pasos manuales, se abre el proyecto y se trabaja. También permite reproducir el entorno de un defecto, requisito del diagnóstico de [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md).
+Cada persona del equipo con un entorno ligeramente distinto produce fallos que solo ocurren en una máquina. Un contenedor de desarrollo convierte la preparación del entorno en código revisable y repetible, y lo hace **desechable**: si se corrompe, se destruye y se reconstruye. La decisión que cambia es cuánto vale el tiempo de incorporación y de diagnóstico: en lugar de seguir una lista de pasos manuales, se abre el proyecto y se trabaja. También permite reproducir el entorno de un defecto, requisito del diagnóstico de [SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md).
 
 ## Cómo funciona
 
 El contenedor se define de forma declarativa y el editor (o una herramienta de línea de comandos) lo construye y se conecta a él. Cada elemento resuelve un problema:
 
-- **Imagen:** fija el sistema y las herramientas base. Si se identifica por una etiqueta mutable, la imagen puede cambiar sin que el repositorio cambie; la corrección de [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md) es **fijar el digest**.
+- **Imagen:** fija el sistema y las herramientas base. Si se identifica por una etiqueta mutable, la imagen puede cambiar sin que el repositorio cambie; la corrección de [SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md) es **fijar el digest**.
 - **Features:** instalan herramientas adicionales sin escribir un Dockerfile propio.
 - **Mounts:** el código vive en el equipo anfitrión y se ve dentro del contenedor, de modo que las ediciones persisten.
 - **Usuario y puertos:** evitan trabajar como superusuario y exponen lo necesario para ver la aplicación.
@@ -26,7 +26,7 @@ Como el contenedor es una capa sobre el motor de contenedores, depende de que es
 
 ## Ejemplo
 
-En el entorno reproducible de diagnóstico de [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md), el archivo `devcontainer.json` fija una imagen por digest, instala la versión del lenguaje con una *feature*, monta el repositorio y ejecuta al crear la instalación de dependencias. Un esquema mínimo (ilustración, los nombres de campos siguen la especificación de dev containers):
+En el entorno reproducible de diagnóstico de [SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md), el archivo `devcontainer.json` fija una imagen por digest, instala la versión del lenguaje con una *feature*, monta el repositorio y ejecuta al crear la instalación de dependencias. Un esquema mínimo (ilustración, los nombres de campos siguen la especificación de dev containers):
 
 ```json
 {
@@ -47,7 +47,7 @@ Quien clona el repositorio y abre el contenedor obtiene el mismo entorno que qui
 
 ## Límites y cuándo no aplica
 
-Un contenedor estable no reduce automáticamente un fallo ([SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md)): reproducir el entorno es solo el primer paso del diagnóstico. No congela hardware ni servicios externos, y las diferencias de sistema de archivos o de rendimiento entre anfitrión y contenedor pueden alterar un resultado. En equipos donde nadie puede ejecutar contenedores, o en proyectos triviales con un solo requisito, el costo de mantener la definición supera el beneficio.
+Un contenedor estable no reduce automáticamente un fallo ([SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md)): reproducir el entorno es solo el primer paso del diagnóstico. No congela hardware ni servicios externos, y las diferencias de sistema de archivos o de rendimiento entre anfitrión y contenedor pueden alterar un resultado. En equipos donde nadie puede ejecutar contenedores, o en proyectos triviales con un solo requisito, el costo de mantener la definición supera el beneficio.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ Un contenedor estable no reduce automáticamente un fallo ([SE-104](../../../cla
 
 **Se define o se desarrolla en:**
 
-- [SE-104 — Dev Containers y entornos desechables](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C008 — Dev Containers y entornos desechables](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

@@ -8,7 +8,7 @@ Las partes anteriores enseñaron a construir, probar, desplegar y operar softwar
 
 ## Antes del recorrido clase por clase
 
-Esta parte no defiende un runtime ni una moda: enseña a leer cada uno como un **paquete de garantías con un costo medible y un límite declarado**. Las dos primeras clases estudian el módulo de WebAssembly como unidad de aislamiento dentro de un proceso: su validación, su memoria lineal, el combustible que detiene un bucle, las importaciones que son sus únicas capacidades y WASI como modelo de capacidades (`SE-277`), y después lo que cuesta ejecutarlo en un servidor y en el borde, con la separación de compilar, serializar e instanciar, la política de instancias y el papel del modelo de componentes (`SE-278`). La tercera ejecuta de verdad programas eBPF en el núcleo de Linux de WSL2: nueve programas cargados, lo que el verificador acepta o rechaza con su mensaje real y el costo por ejecución (`SE-279`). Las dos siguientes tratan los aceleradores sin hardware disponible: el modelo de ejecución y de memoria con proxies de CPU y un modelo de divergencia (`SE-280`), y el rendimiento y el costo por petición con una tabla cuyos supuestos están a la vista (`SE-281`). Después vienen las fronteras de aislamiento, con el costo de crear un hilo, una instancia y un proceso y las comprobaciones que desmontan un sandbox casero (`SE-282`), y el hardware seguro, con la lógica de medición, cita y sellado y lo que la atestación no demuestra (`SE-283`). El bloque criptográfico es la computación cuántica simulada con NumPy (`SE-284`), la criptografía poscuántica con implementaciones reales de ML-KEM y ML-DSA y el plan de migración (`SE-285`) y la confianza cero con tokens de destinatario y vida corta (`SE-286`). Cierran un taller con una batería de comportamientos hostiles contra tres candidatos (`SE-287`) y un proyecto que une todo en una plataforma con evidencia encadenada y un informe firmado con un algoritmo poscuántico (`SE-288`).
+Esta parte no defiende un runtime ni una moda: enseña a leer cada uno como un **paquete de garantías con un costo medible y un límite declarado**. Las dos primeras clases estudian el módulo de WebAssembly como unidad de aislamiento dentro de un proceso: su validación, su memoria lineal, el combustible que detiene un bucle, las importaciones que son sus únicas capacidades y WASI como modelo de capacidades (`SE-P23-C001`), y después lo que cuesta ejecutarlo en un servidor y en el borde, con la separación de compilar, serializar e instanciar, la política de instancias y el papel del modelo de componentes (`SE-P23-C002`). La tercera ejecuta de verdad programas eBPF en el núcleo de Linux de WSL2: nueve programas cargados, lo que el verificador acepta o rechaza con su mensaje real y el costo por ejecución (`SE-P23-C003`). Las dos siguientes tratan los aceleradores sin hardware disponible: el modelo de ejecución y de memoria con proxies de CPU y un modelo de divergencia (`SE-P23-C004`), y el rendimiento y el costo por petición con una tabla cuyos supuestos están a la vista (`SE-P23-C005`). Después vienen las fronteras de aislamiento, con el costo de crear un hilo, una instancia y un proceso y las comprobaciones que desmontan un sandbox casero (`SE-P23-C006`), y el hardware seguro, con la lógica de medición, cita y sellado y lo que la atestación no demuestra (`SE-P23-C007`). El bloque criptográfico es la computación cuántica simulada con NumPy (`SE-P23-C008`), la criptografía poscuántica con implementaciones reales de ML-KEM y ML-DSA y el plan de migración (`SE-P23-C009`) y la confianza cero con tokens de destinatario y vida corta (`SE-P23-C010`). Cierran un taller con una batería de comportamientos hostiles contra tres candidatos (`SE-P23-C011`) y un proyecto que une todo en una plataforma con evidencia encadenada y un informe firmado con un algoritmo poscuántico (`SE-P23-C012`).
 
 ![Diagrama de flujo con 12 pasos. Recorrido: «Módulo de WebAssembly»; luego «Servidor, borde y componentes»; luego «eBPF en el núcleo»; luego «Aceleradores: modelo»; luego «Aceleradores: costo»; luego «Fronteras de aislamiento»; luego «Hardware seguro y atestación»; luego «Computación cuántica»; luego «Criptografía poscuántica»; luego «Confianza cero»; luego «Taller: batería hostil»; luego «Proyecto: plataforma con evidencia». Retornos: «Proyecto: plataforma con evidencia» lleva a «Fronteras de aislamiento» (incidente o cambio de supuesto).](../../site/assets/figures/mermaid-0145a0e880.svg)
 
@@ -26,12 +26,12 @@ Podrás ejecutar ML-KEM-768 y ML-DSA-65 reales, leer sus tamaños frente a X2551
 
 ## Prerrequisitos enlazados
 
-- [Parte 01 — Computadores y representación de información](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/): CPU e instrucciones (`SE-017`), memoria y cachés (`SE-018`), procesos e interrupciones (`SE-019`), compilación y JIT (`SE-020`) y runtimes y máquinas virtuales (`SE-021`).
-- [Parte 21 — Software móvil, escritorio y multiplataforma](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/): firma, sandbox y seguridad del cliente (`SE-262`).
-- [Parte 33 — Cloud, plataforma e infraestructura](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-33-cloud-plataforma-e-infraestructura/): máquinas virtuales, contenedores y aislamiento (`SE-398`), orquestación (`SE-399`), serverless (`SE-400`) y redes, identidad y secretos en cloud (`SE-401`).
-- [Parte 36 — Calidad, rendimiento y resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-36-calidad-rendimiento-y-resiliencia/): latencia, throughput y saturación (`SE-436`), perfiles y errores de medición (`SE-437`) y escalado y costos (`SE-404` en la [Parte 33](../part-33-cloud-plataforma-e-infraestructura/README.md)).
-- [Parte 38 — Seguridad, privacidad y cumplimiento](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-38-seguridad-privacidad-y-cumplimiento/): modelos de amenaza (`SE-457`), identidad y sesiones (`SE-458`), autorización y mínimo privilegio (`SE-459`), criptografía aplicada y claves (`SE-461`) y secretos (`SE-462`).
-- [Parte 39 — Build, release y cadena de suministro](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/): dependencias (`SE-471`), SBOM, procedencia y atestaciones (`SE-472`) y firmas y verificación (`SE-473`).
+- [Parte 01 — Computadores y representación de información](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-01-computadores-y-representacion-de-informacion/): CPU e instrucciones (`SE-P01-C005`), memoria y cachés (`SE-P01-C006`), procesos e interrupciones (`SE-P01-C007`), compilación y JIT (`SE-P01-C008`) y runtimes y máquinas virtuales (`SE-P01-C009`).
+- [Parte 21 — Software móvil, escritorio y multiplataforma](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/): firma, sandbox y seguridad del cliente (`SE-P21-C010`).
+- [Parte 33 — Cloud, plataforma e infraestructura](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-33-cloud-plataforma-e-infraestructura/): máquinas virtuales, contenedores y aislamiento (`SE-P33-C002`), orquestación (`SE-P33-C003`), serverless (`SE-P33-C004`) y redes, identidad y secretos en cloud (`SE-P33-C005`).
+- [Parte 36 — Calidad, rendimiento y resiliencia](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-36-calidad-rendimiento-y-resiliencia/): latencia, throughput y saturación (`SE-P36-C004`), perfiles y errores de medición (`SE-P36-C005`) y escalado y costos (`SE-P33-C008` en la [Parte 33](../part-33-cloud-plataforma-e-infraestructura/README.md)).
+- [Parte 38 — Seguridad, privacidad y cumplimiento](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-38-seguridad-privacidad-y-cumplimiento/): modelos de amenaza (`SE-P38-C001`), identidad y sesiones (`SE-P38-C002`), autorización y mínimo privilegio (`SE-P38-C003`), criptografía aplicada y claves (`SE-P38-C005`) y secretos (`SE-P38-C006`).
+- [Parte 39 — Build, release y cadena de suministro](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-39-build-release-y-cadena-de-suministro/): dependencias (`SE-P39-C003`), SBOM, procedencia y atestaciones (`SE-P39-C004`) y firmas y verificación (`SE-P39-C005`).
 - Python 3.11+ y terminal. Los experimentos usan la biblioteca estándar y NumPy; los de WebAssembly y criptografía poscuántica usan además `wasmtime`, `kyber-py` y `dilithium-py` con versión fija (si faltan, el script lo declara y no inventa un resultado). El experimento de eBPF necesita un Linux con permisos de administrador (se ejecutó en WSL2).
 
 ## Bloques y progresión
@@ -57,79 +57,79 @@ Los parámetros del autor (precios y capacidades de la tabla de costos, probabil
 
 ### Bloque 1 — Aislar código dentro del proceso y del núcleo
 
-#### SE-277 — WebAssembly y WASI
+#### SE-P23-C001 — WebAssembly y WASI
 
 Un módulo de WebAssembly es un binario validado que corre en una memoria lineal propia y solo toca el mundo por las importaciones que el anfitrión define. La clase compila a mano un módulo de 236 bytes, provoca una trampa, detiene un bucle infinito con combustible, comprueba que el anfitrión recorta la memoria que declara el módulo, repite WASI con y sin un directorio concedido y mide la misma suma en Wasm, Python y NumPy.
 
-El estudiante entrega la lista de importaciones que concedería a una regla de terceros con las tres pruebas de contención. `SE-278` pasa del módulo único al servicio con muchas peticiones.
+El estudiante entrega la lista de importaciones que concedería a una regla de terceros con las tres pruebas de contención. `SE-P23-C002` pasa del módulo único al servicio con muchas peticiones.
 
-#### SE-278 — WebAssembly en servidor y borde: component model
+#### SE-P23-C002 — WebAssembly en servidor y borde: component model
 
 El arranque en frío es la suma de pasos con costos muy distintos. La clase separa motor, compilación, deserialización e instancia, compara una instancia reutilizada con una nueva por petición, enlaza un módulo que pide una capacidad no concedida y describe lo que el modelo de componentes añade, declarando que no se ejecutó.
 
-El estudiante entrega el plan de ejecución con la tabla de costos por paso y la política de instancias. `SE-279` cambia de runtime: el núcleo de Linux.
+El estudiante entrega el plan de ejecución con la tabla de costos por paso y la política de instancias. `SE-P23-C003` cambia de runtime: el núcleo de Linux.
 
-#### SE-279 — eBPF: observabilidad, red y seguridad en el kernel
+#### SE-P23-C003 — eBPF: observabilidad, red y seguridad en el kernel
 
 eBPF permite ejecutar programas pequeños dentro del núcleo tras un verificador que decide antes de ejecutar. La clase ensambla y carga nueve programas en un núcleo real, lee los mensajes del verificador, muestra que rechaza por complejidad y no por «detectar bucles», ejecuta un contador cien mil veces y lo compara con la misma cuenta en Python.
 
-El estudiante entrega los veredictos con el mensaje literal y la política de quién carga. `SE-280` pasa a los aceleradores.
+El estudiante entrega los veredictos con el mensaje literal y la política de quién carga. `SE-P23-C004` pasa a los aceleradores.
 
 ### Bloque 2 — Aceleradores y fronteras
 
-#### SE-280 — GPU y aceleradores: modelo de ejecución
+#### SE-P23-C004 — GPU y aceleradores: modelo de ejecución
 
 Un acelerador gana con mucho trabajo regular por byte movido, y la memoria suele decidir. Sin GPU utilizable, la clase mide con NumPy la vectorización, el patrón de acceso y la intensidad aritmética, y modela la divergencia de un grupo de 32 hilos con semilla fija, declarando que es un proxy.
 
-El estudiante entrega el modelo de ejecución con tres cargas clasificadas. `SE-281` convierte el modelo en economía.
+El estudiante entrega el modelo de ejecución con tres cargas clasificadas. `SE-P23-C005` convierte el modelo en economía.
 
-#### SE-281 — Rendimiento y costo en aceleradores
+#### SE-P23-C005 — Rendimiento y costo en aceleradores
 
 El costo por petición depende de la utilización más que del precio por hora. La clase mide el efecto del lote (con una anomalía que se deja a la vista) y de la precisión, calcula Amdahl con transferencia y construye una tabla de costo por demanda con unidades enteras y supuestos declarados.
 
-El estudiante entrega la tabla con sus supuestos y la condición que cambiaría la decisión. `SE-282` estudia las fronteras para ejecutar código ajeno.
+El estudiante entrega la tabla con sus supuestos y la condición que cambiaría la decisión. `SE-P23-C006` estudia las fronteras para ejecutar código ajeno.
 
-#### SE-282 — Contenedores, microVM y sandboxes
+#### SE-P23-C006 — Contenedores, microVM y sandboxes
 
 Las fronteras se ordenan por lo que comparten con el anfitrión. La clase mide el costo de crear un hilo, una instancia de Wasm y un proceso, ejecuta cuatro comprobaciones que desmontan un sandbox casero y calcula cuánto suman las capas según compartan o no una causa de fallo.
 
-El estudiante entrega una matriz de decisión por confianza y por inquilino. `SE-283` baja al hardware.
+El estudiante entrega una matriz de decisión por confianza y por inquilino. `SE-P23-C007` baja al hardware.
 
 ### Bloque 3 — Confianza, cuántica y criptografía
 
-#### SE-283 — Hardware seguro: TEE y atestación
+#### SE-P23-C007 — Hardware seguro: TEE y atestación
 
 Un entorno de ejecución confiable promete aislar datos en uso y la atestación demuestra qué código corre, no que sea seguro. La clase construye la lógica de medición, cita con desafío y sellado, y modela una flota para mostrar qué detecta la atestación de arranque y qué no, declarando que no se ejecutó hardware de confianza.
 
-El estudiante entrega el protocolo de atestación de un servicio con sus amenazas fuera de alcance. `SE-284` cambia los supuestos de la criptografía.
+El estudiante entrega el protocolo de atestación de un servicio con sus amenazas fuera de alcance. `SE-P23-C008` cambia los supuestos de la criptografía.
 
-#### SE-284 — Computación cuántica para ingenieros de software
+#### SE-P23-C008 — Computación cuántica para ingenieros de software
 
 Un ordenador cuántico no prueba todo a la vez: organiza interferencia para un problema con estructura. La clase simula circuitos con NumPy, mide el costo exponencial de simularlos, ejecuta Grover (y su caída al pasarse de iteraciones) y la búsqueda de periodo de Shor para N = 15, y mide el ruido sobre un estado GHZ.
 
-El estudiante entrega una clasificación de afirmaciones por su respaldo y un inventario de criptografía de clave pública. `SE-285` es el plan.
+El estudiante entrega una clasificación de afirmaciones por su respaldo y un inventario de criptografía de clave pública. `SE-P23-C009` es el plan.
 
-#### SE-285 — Criptografía poscuántica y migración
+#### SE-P23-C009 — Criptografía poscuántica y migración
 
 La migración consiste en inventariar, priorizar por vida útil de los datos y probar que los nuevos tamaños no rompen nada. La clase ejecuta ML-KEM-768 y ML-DSA-65 reales, compara tamaños y segmentos de un saludo, enseña el rechazo implícito y la lección de una firma basada en resumen de un solo uso, aplica la desigualdad de Mosca y comprueba un esquema híbrido.
 
-El estudiante entrega un plan de migración con inventario, prioridad y riesgos de tamaño. `SE-286` decide quién puede pedir qué a quién.
+El estudiante entrega un plan de migración con inventario, prioridad y riesgos de tamaño. `SE-P23-C010` decide quién puede pedir qué a quién.
 
-#### SE-286 — Confianza cero en la práctica
+#### SE-P23-C010 — Confianza cero en la práctica
 
 La confianza cero se mide en radio de daño y en minutos de uso de una credencial robada. La clase emite y verifica tokens con destinatario y expiración, calcula servicios alcanzables en tres arquitecturas y modela la ventana de uso indebido según la vida de la credencial frente al retraso de detección.
 
-El estudiante entrega el mapa de flujos con su política y la política de fallo del punto de decisión. `SE-287` pone todo a prueba.
+El estudiante entrega el mapa de flujos con su política y la política de fallo del punto de decisión. `SE-P23-C011` pone todo a prueba.
 
 ### Bloque 4 — Elegir y construir con evidencia
 
-#### SE-287 — Taller: elegir y aislar un runtime para una carga no confiable
+#### SE-P23-C011 — Taller: elegir y aislar un runtime para una carga no confiable
 
 La elección de una frontera se confirma con una batería, no con una opinión. El taller ejecuta seis comportamientos hostiles contra `exec` sin funciones integradas, un proceso hijo con entorno vacío y un módulo de WebAssembly con combustible, y deriva una regla de decisión por carga.
 
-El estudiante entrega su matriz predicha frente a la medida y la regla de decisión. `SE-288` la convierte en una plataforma.
+El estudiante entrega su matriz predicha frente a la medida y la regla de decisión. `SE-P23-C012` la convierte en una plataforma.
 
-#### SE-288 — Proyecto: plataforma de ejecución aislada con evidencia
+#### SE-P23-C012 — Proyecto: plataforma de ejecución aislada con evidencia
 
 Un mecanismo sin una prueba que falle si falta no es evidencia. El proyecto une validador de subida, límites por petición, política de falla, registro encadenado por resúmenes e informe firmado con ML-DSA-65, y exige una tabla amenaza-mecanismo-prueba y una sección «no cubierto».
 
@@ -139,18 +139,18 @@ El estudiante entrega el expediente de su plataforma con las pruebas que lo resp
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-277](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/) | WebAssembly y WASI | Entrega la lista de importaciones que concedería a una regla de terceros con las tres pruebas de contención |
-| [SE-278](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-278-webassembly-en-servidor-y-borde-component-model/) | WebAssembly en servidor y borde: component model | Entrega el plan de ejecución con la tabla de costos por paso y la política de instancias |
-| [SE-279](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-279-ebpf-observabilidad-red-y-seguridad-en-el-kernel/) | eBPF: observabilidad, red y seguridad en el kernel | Entrega los veredictos del verificador con su mensaje literal y la política de quién carga |
-| [SE-280](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-280-gpu-y-aceleradores-modelo-de-ejecucion/) | GPU y aceleradores: modelo de ejecución | Entrega el modelo de ejecución con tres cargas clasificadas |
-| [SE-281](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-281-rendimiento-y-costo-en-aceleradores/) | Rendimiento y costo en aceleradores | Entrega la tabla de costo por demanda con sus supuestos y la condición de revisión |
-| [SE-282](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-282-contenedores-microvm-y-sandboxes/) | Contenedores, microVM y sandboxes | Entrega la matriz de decisión por confianza, inquilinos y frontera |
-| [SE-283](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-283-hardware-seguro-tee-y-atestacion/) | Hardware seguro: TEE y atestación | Entrega el protocolo de atestación de un servicio con sus amenazas fuera de alcance |
-| [SE-284](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-284-computacion-cuantica-para-ingenieros-de-software/) | Computación cuántica para ingenieros de software | Entrega la clasificación de afirmaciones y el inventario de criptografía de clave pública |
-| [SE-285](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-285-criptografia-poscuantica-y-migracion/) | Criptografía poscuántica y migración | Entrega el plan de migración con inventario, prioridad y riesgos de tamaño |
-| [SE-286](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/) | Confianza cero en la práctica | Entrega el mapa de flujos con su política y la política de fallo del punto de decisión |
-| [SE-287](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-287-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/) | Taller: elegir y aislar un runtime para una carga no confiable | Entrega la matriz predicha frente a la medida y la regla de decisión por carga |
-| [SE-288](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/) | Proyecto: plataforma de ejecución aislada con evidencia | Entrega el expediente de su plataforma con la tabla amenaza-mecanismo-prueba y las pruebas que la respaldan |
+| [SE-P23-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/) | WebAssembly y WASI | Entrega la lista de importaciones que concedería a una regla de terceros con las tres pruebas de contención |
+| [SE-P23-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c002-webassembly-en-servidor-y-borde-component-model/) | WebAssembly en servidor y borde: component model | Entrega el plan de ejecución con la tabla de costos por paso y la política de instancias |
+| [SE-P23-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c003-ebpf-observabilidad-red-y-seguridad-en-el-kernel/) | eBPF: observabilidad, red y seguridad en el kernel | Entrega los veredictos del verificador con su mensaje literal y la política de quién carga |
+| [SE-P23-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c004-gpu-y-aceleradores-modelo-de-ejecucion/) | GPU y aceleradores: modelo de ejecución | Entrega el modelo de ejecución con tres cargas clasificadas |
+| [SE-P23-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c005-rendimiento-y-costo-en-aceleradores/) | Rendimiento y costo en aceleradores | Entrega la tabla de costo por demanda con sus supuestos y la condición de revisión |
+| [SE-P23-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c006-contenedores-microvm-y-sandboxes/) | Contenedores, microVM y sandboxes | Entrega la matriz de decisión por confianza, inquilinos y frontera |
+| [SE-P23-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c007-hardware-seguro-tee-y-atestacion/) | Hardware seguro: TEE y atestación | Entrega el protocolo de atestación de un servicio con sus amenazas fuera de alcance |
+| [SE-P23-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c008-computacion-cuantica-para-ingenieros-de-software/) | Computación cuántica para ingenieros de software | Entrega la clasificación de afirmaciones y el inventario de criptografía de clave pública |
+| [SE-P23-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/) | Criptografía poscuántica y migración | Entrega el plan de migración con inventario, prioridad y riesgos de tamaño |
+| [SE-P23-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/) | Confianza cero en la práctica | Entrega el mapa de flujos con su política y la política de fallo del punto de decisión |
+| [SE-P23-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/) | Taller: elegir y aislar un runtime para una carga no confiable | Entrega la matriz predicha frente a la medida y la regla de decisión por carga |
+| [SE-P23-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/) | Proyecto: plataforma de ejecución aislada con evidencia | Entrega el expediente de su plataforma con la tabla amenaza-mecanismo-prueba y las pruebas que la respaldan |
 
 ## Fuentes
 

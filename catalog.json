@@ -4,13 +4,13 @@
   "stages": 8,
   "parts": 52,
   "classes": 624,
-  "estimated_hours": 2808,
+  "estimated_hours": 2806,
   "planned_parts": 52,
   "planned_classes": 624,
   "unpublished_parts": [],
   "phase_3_target": {
-    "first_class": "SE-001",
-    "last_class": "SE-180",
+    "first_class": "SE-P00-C001",
+    "last_class": "SE-P14-C012",
     "classes": 180
   },
   "phase_4_target": {

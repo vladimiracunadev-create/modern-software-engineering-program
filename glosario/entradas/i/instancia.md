@@ -6,7 +6,7 @@
 
 ## Definición
 
-En el sentido principal de [SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) (modelos de aplicación móvil y de escritorio), una **instancia** es una copia de la aplicación en ejecución; un modelo puede permitir varias a la vez o una sola. [SE-277](../../../classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/README.md) usa el término de otra manera: en WebAssembly, una instancia es un módulo con su memoria y sus importaciones ya enlazadas. «Instancia» también aparece en la expresión «instancia de un servicio», que se acerca al sentido principal.
+En el sentido principal de [SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) (modelos de aplicación móvil y de escritorio), una **instancia** es una copia de la aplicación en ejecución; un modelo puede permitir varias a la vez o una sola. [SE-P23-C001](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/README.md) usa el término de otra manera: en WebAssembly, una instancia es un módulo con su memoria y sus importaciones ya enlazadas. «Instancia» también aparece en la expresión «instancia de un servicio», que se acerca al sentido principal.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Permitir varias copias convierte cada archivo local en un recurso compartido con
 
 ## Cómo funciona
 
-[SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md): un escritorio permite abrir la misma aplicación varias veces, salvo que se prohíba; un teléfono normalmente presenta una sola. Cuando hay varias, el archivo del borrador tiene dos escritores que no se conocen, y la última escritura pisa a la otra (el mismo mecanismo de la actualización perdida). Hay tres salidas:
+[SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md): un escritorio permite abrir la misma aplicación varias veces, salvo que se prohíba; un teléfono normalmente presenta una sola. Cuando hay varias, el archivo del borrador tiene dos escritores que no se conocen, y la última escritura pisa a la otra (el mismo mecanismo de la actualización perdida). Hay tres salidas:
 
 1. **Aceptar la competencia y detectarla** (por ejemplo, con una versión en el archivo).
 2. **Coordinar con un bloqueo** de archivo.
@@ -22,11 +22,11 @@ Permitir varias copias convierte cada archivo local en un recurso compartido con
 
 Cada solución añade una regla que hay que explicar a quien usa la aplicación.
 
-En WebAssembly ([SE-277](../../../classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/README.md)), instanciar es enlazar el módulo con su memoria e importaciones; de un mismo módulo pueden crearse varias instancias independientes.
+En WebAssembly ([SE-P23-C001](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/README.md)), instanciar es enlazar el módulo con su memoria e importaciones; de un mismo módulo pueden crearse varias instancias independientes.
 
 ## Ejemplo
 
-El equipo del cliente de entregas ([SE-253](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md)) escribe una tabla de supuestos con una fila por modelo (teléfono, escritorio, ventana dividida) y una columna por supuesto: proceso permanente, copia única, ancho mínimo, estado en memoria. Cada celda es «se cumple», «no se cumple» o «depende», con su fuente; las «depende» se vuelven pruebas. La decisión: guardar el borrador en disco en cada pausa, impedir la segunda instancia en el escritorio y diseñar primero a 320 píxeles.
+El equipo del cliente de entregas ([SE-P21-C001](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md)) escribe una tabla de supuestos con una fila por modelo (teléfono, escritorio, ventana dividida) y una columna por supuesto: proceso permanente, copia única, ancho mínimo, estado en memoria. Cada celda es «se cumple», «no se cumple» o «depende», con su fuente; las «depende» se vuelven pruebas. La decisión: guardar el borrador en disco en cada pausa, impedir la segunda instancia en el escritorio y diseñar primero a 320 píxeles.
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ La tabla de supuestos describe modelos de plataforma de la fecha de la clase; la
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-252](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-252-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Importación](./importacion.md), [Modelo](../m/modelo.md), [Módulo](../m/modulo.md), [Arranque en frío](../a/arranque-en-frio.md), [Capacidad](../c/capacidad.md), [Combustible](../c/combustible.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,12 +49,12 @@ La tabla de supuestos describe modelos de plataforma de la fecha de la clase; la
 
 **Se define o se desarrolla en:**
 
-- [SE-253 — Modelos de aplicación móvil y de escritorio](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
-- [SE-277 — WebAssembly y WASI](../../../classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+- [SE-P21-C001 — Modelos de aplicación móvil y de escritorio](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P23-C001 — WebAssembly y WASI](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
 
 **También se usa en** (64 clases más lo mencionan; las que más):
 
-[SE-250](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-250-health-readiness-y-shutdown-ordenado/README.md), [SE-404](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-404-escalado-capacidad-y-costos/README.md), [SE-278](../../../classes/part-23-runtimes-y-plataformas-modernas/se-278-webassembly-en-servidor-y-borde-component-model/README.md), [SE-345](../../../classes/part-28-estilos-arquitectonicos/se-345-12-factor-y-aplicaciones-nativas-de-la-nube/README.md), [SE-331](../../../classes/part-27-arquitectura-de-software-y-dominio/se-331-arquitecturas-serverless-edge-y-peer-to-peer/README.md), [SE-462](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-462-secretos-configuracion-y-separacion-de-ambientes/README.md), [SE-400](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-400-serverless-y-ejecucion-gestionada/README.md), [SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md).
+[SE-P20-C010](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c010-health-readiness-y-shutdown-ordenado/README.md), [SE-P33-C008](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c008-escalado-capacidad-y-costos/README.md), [SE-P23-C002](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c002-webassembly-en-servidor-y-borde-component-model/README.md), [SE-P28-C009](../../../classes/part-28-estilos-arquitectonicos/se-p28-c009-12-factor-y-aplicaciones-nativas-de-la-nube/README.md), [SE-P27-C007](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/README.md), [SE-P38-C006](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c006-secretos-configuracion-y-separacion-de-ambientes/README.md), [SE-P33-C004](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c004-serverless-y-ejecucion-gestionada/README.md), [SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [Uber](../../../casos/exito/uber.md), [Amazon](../../../casos/exito/amazon.md), [Spotify](../../../casos/exito/spotify.md), [Airbnb](../../../casos/exito/airbnb.md).
 

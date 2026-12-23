@@ -6,15 +6,15 @@
 
 ## Definición
 
-El **radio de daño** (*blast radius*) es el conjunto de recursos alcanzables con una credencial comprometida. Es el sentido de [SE-286](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/README.md) (confianza cero en la práctica). [SE-569](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-569-agentes-herramientas-permisos-y-limites-de-autoridad/README.md) lo extiende a agentes: el conjunto de efectos que una acción errónea o maliciosa puede causar con la autoridad disponible. Es una medida de lo que se puede perder, no de la probabilidad de que ocurra.
+El **radio de daño** (*blast radius*) es el conjunto de recursos alcanzables con una credencial comprometida. Es el sentido de [SE-P23-C010](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/README.md) (confianza cero en la práctica). [SE-P47-C005](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c005-agentes-herramientas-permisos-y-limites-de-autoridad/README.md) lo extiende a agentes: el conjunto de efectos que una acción errónea o maliciosa puede causar con la autoridad disponible. Es una medida de lo que se puede perder, no de la probabilidad de que ocurra.
 
 ## Por qué importa
 
-Según [SE-286](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/README.md), es la métrica que importa. No importa cuántos controles tiene un sistema, sino *cuántos servicios alcanza una credencial robada y durante cuánto tiempo*. Pasa la pregunta de «¿nos pueden entrar?» a «si entran, ¿hasta dónde llegan?».
+Según [SE-P23-C010](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/README.md), es la métrica que importa. No importa cuántos controles tiene un sistema, sino *cuántos servicios alcanza una credencial robada y durante cuánto tiempo*. Pasa la pregunta de «¿nos pueden entrar?» a «si entran, ¿hasta dónde llegan?».
 
 ## Cómo funciona
 
-[SE-286](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/README.md) modela 200 servicios en 5 segmentos y una credencial robada de un servicio elegido al azar (5 000 repeticiones, semilla 48):
+[SE-P23-C010](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/README.md) modela 200 servicios en 5 segmentos y una credencial robada de un servicio elegido al azar (5 000 repeticiones, semilla 48):
 
 - **Red plana de confianza interna:** el atacante alcanza 200 servicios.
 - **Segmentación de red en cinco partes:** 40.
@@ -22,11 +22,11 @@ Según [SE-286](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-
 
 Son valores del modelo, no medidas, pero la estructura es el punto: segmentar divide por el número de segmentos, y limitar por destinatario reduce el alcance al grado de dependencia del servicio comprometido. Ambas se combinan: la segmentación contiene lo que la política no previó. Para tu sistema, la cifra se calcula con el mapa real de dependencias.
 
-En agentes ([SE-569](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-569-agentes-herramientas-permisos-y-limites-de-autoridad/README.md)), el radio es lo que el agente *podría* hacer con las herramientas y permisos que tiene; se reduce con mínimo privilegio y confirmación humana para efectos graves.
+En agentes ([SE-P47-C005](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c005-agentes-herramientas-permisos-y-limites-de-autoridad/README.md)), el radio es lo que el agente *podría* hacer con las herramientas y permisos que tiene; se reduce con mínimo privilegio y confirmación humana para efectos graves.
 
 ## Ejemplo
 
-Tras un incidente, el equipo de *Avisos* hace en [SE-286](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/README.md) tres cambios por orden de rendimiento. Primero, mapea los flujos entre servicios y descubre que el servicio de informes llamaba a doce servicios cuando solo necesitaba dos: reduce permisos por destinatario y el radio de daño de una credencial de ese servicio pasa de doce a dos.
+Tras un incidente, el equipo de *Avisos* hace en [SE-P23-C010](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/README.md) tres cambios por orden de rendimiento. Primero, mapea los flujos entre servicios y descubre que el servicio de informes llamaba a doce servicios cuando solo necesitaba dos: reduce permisos por destinatario y el radio de daño de una credencial de ese servicio pasa de doce a dos.
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ El número del modelo es de una simulación, no una medida de un sistema. El rad
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-282](../../../classes/part-23-runtimes-y-plataformas-modernas/se-282-contenedores-microvm-y-sandboxes/README.md), [SE-283](../../../classes/part-23-runtimes-y-plataformas-modernas/se-283-hardware-seguro-tee-y-atestacion/README.md), [SE-401](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-401-redes-identidad-y-secretos-en-cloud/README.md), [SE-458](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-458-identidad-autenticacion-y-sesiones/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P23-C006](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c006-contenedores-microvm-y-sandboxes/README.md), [SE-P23-C007](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c007-hardware-seguro-tee-y-atestacion/README.md), [SE-P33-C005](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/README.md), [SE-P38-C002](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c002-identidad-autenticacion-y-sesiones/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Efecto](../e/efecto.md), [Recurso](./recurso.md), [Aislamiento del sistema operativo](../a/aislamiento-del-sistema-operativo.md), [Audiencia](../a/audiencia.md), [Autoridad de un agente](../a/autoridad-de-un-agente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,8 +49,8 @@ El número del modelo es de una simulación, no una medida de un sistema. El rad
 
 **Se define o se desarrolla en:**
 
-- [SE-286 — Confianza cero en la práctica](../../../classes/part-23-runtimes-y-plataformas-modernas/se-286-confianza-cero-en-la-practica/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
-- [SE-569 — Agentes, herramientas, permisos y límites de autoridad](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-569-agentes-herramientas-permisos-y-limites-de-autoridad/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-P23-C010 — Confianza cero en la práctica](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c010-confianza-cero-en-la-practica/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+- [SE-P47-C005 — Agentes, herramientas, permisos y límites de autoridad](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c005-agentes-herramientas-permisos-y-limites-de-autoridad/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
 
 ## Sinónimos y traducción
 

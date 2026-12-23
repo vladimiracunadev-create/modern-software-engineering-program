@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P11-C011",
+  "title": "Taller: diseñar un árbol de métricas",
+  "stage": "C",
+  "part": "11",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas"
+}

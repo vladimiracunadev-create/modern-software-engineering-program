@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **latencia de cola** (*tail latency*) es la latencia de las peticiones más lentas, resumida con un percentil alto como el p99. [SE-436](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-436-latencia-throughput-saturacion-y-capacidad/README.md) (latencia, throughput, saturación y capacidad) la define así; [SE-281](../../../classes/part-23-runtimes-y-plataformas-modernas/se-281-rendimiento-y-costo-en-aceleradores/README.md) la usa para los aceleradores: la latencia que no supera el p95 o el p99 de las peticiones. «Cola» alude a la cola derecha de la distribución de tiempos, no a una cola de espera.
+La **latencia de cola** (*tail latency*) es la latencia de las peticiones más lentas, resumida con un percentil alto como el p99. [SE-P36-C004](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c004-latencia-throughput-saturacion-y-capacidad/README.md) (latencia, throughput, saturación y capacidad) la define así; [SE-P23-C005](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c005-rendimiento-y-costo-en-aceleradores/README.md) la usa para los aceleradores: la latencia que no supera el p95 o el p99 de las peticiones. «Cola» alude a la cola derecha de la distribución de tiempos, no a una cola de espera.
 
 ## Por qué importa
 
@@ -16,11 +16,11 @@ El promedio oculta a quienes más sufren. Si el p99 es diez veces la mediana, un
 
 Una distribución de latencias suele tener una masa grande de peticiones rápidas y una cola larga de lentas (por esperas en cola, recolección de basura, reintentos, fallos de caché). Se resume con percentiles: p50 (mediana), p95, p99.
 
-[SE-340](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md) (microservicios y sus costos reales) añade la **amplificación**: si una petición del usuario espera a varias llamadas internas, basta que una caiga en la cola para que toda la petición sea lenta. Con *n* llamadas independientes, la probabilidad de que al menos una supere su p99 es 1 − 0,99ⁿ; con 100 llamadas, ronda el 63 %. Por eso la latencia de cola de la petición completa empeora con cada servicio añadido, junto con la disponibilidad multiplicada.
+[SE-P28-C004](../../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md) (microservicios y sus costos reales) añade la **amplificación**: si una petición del usuario espera a varias llamadas internas, basta que una caiga en la cola para que toda la petición sea lenta. Con *n* llamadas independientes, la probabilidad de que al menos una supere su p99 es 1 − 0,99ⁿ; con 100 llamadas, ronda el 63 %. Por eso la latencia de cola de la petición completa empeora con cada servicio añadido, junto con la disponibilidad multiplicada.
 
 ## Ejemplo
 
-*Avisos*, en [SE-340](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md), evalúa separar el cálculo de avisos. La clase da el precio: más de mil veces una llamada en proceso, disponibilidad multiplicada, latencia de cola amplificada y un riesgo de acoplamiento por contrato. Ilustración numérica propia: una página que llama a 20 servicios con p99 de 200 ms cada uno tiene aproximadamente 18 % de probabilidad de que al menos una llamada pase de 200 ms.
+*Avisos*, en [SE-P28-C004](../../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md), evalúa separar el cálculo de avisos. La clase da el precio: más de mil veces una llamada en proceso, disponibilidad multiplicada, latencia de cola amplificada y un riesgo de acoplamiento por contrato. Ilustración numérica propia: una página que llama a 20 servicios con p99 de 200 ms cada uno tiene aproximadamente 18 % de probabilidad de que al menos una llamada pase de 200 ms.
 
 ## Errores y confusiones comunes
 
@@ -35,7 +35,7 @@ El p99 solo describe bien con muchas observaciones; con pocas, es ruidoso. La cu
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-280](../../../classes/part-23-runtimes-y-plataformas-modernas/se-280-gpu-y-aceleradores-modelo-de-ejecucion/README.md), [SE-404](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-404-escalado-capacidad-y-costos/README.md), [SE-436](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-436-latencia-throughput-saturacion-y-capacidad/README.md), [SE-437](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-437-perfiles-benchmarks-y-errores-de-medicion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P23-C004](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c004-gpu-y-aceleradores-modelo-de-ejecucion/README.md), [SE-P33-C008](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c008-escalado-capacidad-y-costos/README.md), [SE-P36-C004](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c004-latencia-throughput-saturacion-y-capacidad/README.md), [SE-P36-C005](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Latencia](./latencia.md), [Percentil](../p/percentil.md), [Camino crítico](../c/camino-critico.md), [Contrato compatible](../c/contrato-compatible.md), [Lector tolerante](./lector-tolerante.md), [Ley de Amdahl](./ley-de-amdahl.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,13 +43,13 @@ El p99 solo describe bien con muchas observaciones; con pocas, es ruidoso. La cu
 
 **Se define o se desarrolla en:**
 
-- [SE-281 — Rendimiento y costo en aceleradores](../../../classes/part-23-runtimes-y-plataformas-modernas/se-281-rendimiento-y-costo-en-aceleradores/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
-- [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
-- [SE-436 — Latencia, throughput, saturación y capacidad](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-436-latencia-throughput-saturacion-y-capacidad/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P23-C005 — Rendimiento y costo en aceleradores](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c005-rendimiento-y-costo-en-aceleradores/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+- [SE-P28-C004 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
+- [SE-P36-C004 — Latencia, throughput, saturación y capacidad](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c004-latencia-throughput-saturacion-y-capacidad/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md), [SE-046](../../../classes/part-03-redes-internet-y-protocolos/se-046-captura-medicion-y-diagnostico-de-trafico/README.md), [SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md), [SE-495](../../../classes/part-41-observabilidad-sre-e-incidentes/se-495-metricas-dimensiones-y-cardinalidad/README.md), [SE-497](../../../classes/part-41-observabilidad-sre-e-incidentes/se-497-sli-slo-sla-y-presupuestos-de-error/README.md).
+[SE-P01-C010](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md), [SE-P03-C010](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c010-captura-medicion-y-diagnostico-de-trafico/README.md), [SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md), [SE-P41-C003](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c003-metricas-dimensiones-y-cardinalidad/README.md), [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md).
 
 ## Sinónimos y traducción
 

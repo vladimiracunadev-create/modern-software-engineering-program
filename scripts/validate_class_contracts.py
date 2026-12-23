@@ -33,7 +33,7 @@ def main() -> int:
             missing = [section for section in REQUIRED_CLASS_SECTIONS if section not in text]
             if missing:
                 failures.append(f"contract sections missing: {lesson['id']}: {missing}")
-            if lesson["number"] <= 360 and "Pendiente de desarrollar" in text:
+            if int(part["id"]) <= 29 and "Pendiente de desarrollar" in text:
                 failures.append(f"class still contains placeholders: {lesson['id']}")
             checked += 1
     if failures:

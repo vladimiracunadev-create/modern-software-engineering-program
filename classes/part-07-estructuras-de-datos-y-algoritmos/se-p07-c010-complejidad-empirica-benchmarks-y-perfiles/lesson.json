@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "SE-P07-C010",
+  "title": "Complejidad empírica, benchmarks y perfiles",
+  "stage": "B",
+  "part": "07",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "MIT-MATH-CS",
+    "MIT-ALG-6006",
+    "PYTHON-3"
+  ],
+  "path": "classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles"
+}

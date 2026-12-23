@@ -40,9 +40,9 @@ Al finalizar podrás defender una arquitectura con sus escenarios, su modelo, su
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan simulaciones y mediciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas, salvo dos mediciones reales de tiempo (el coste de una llamada de `SE-327` y la velocidad de las pruebas de `SE-328`), cuyos valores dependen de la máquina y se publican como rangos de cinco ejecuciones en Windows y cuatro en Ubuntu. Ningún experimento mide un sistema, un equipo, una persona ni un proveedor reales: no se usó ningún servicio en la nube, agente de mensajería, almacén de eventos, base de datos de producción ni red; los precios son unidades ficticias y los tiempos de arranque, los tiempos de servicio y las disponibilidades de cada componente son supuestos del autor.
+Las figuras y los ejemplos de esta parte usan simulaciones y mediciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas, salvo dos mediciones reales de tiempo (el coste de una llamada de `SE-P27-C003` y la velocidad de las pruebas de `SE-P27-C004`), cuyos valores dependen de la máquina y se publican como rangos de cinco ejecuciones en Windows y cuatro en Ubuntu. Ningún experimento mide un sistema, un equipo, una persona ni un proveedor reales: no se usó ningún servicio en la nube, agente de mensajería, almacén de eventos, base de datos de producción ni red; los precios son unidades ficticias y los tiempos de arranque, los tiempos de servicio y las disponibilidades de cada componente son supuestos del autor.
 
-Los experimentos son: la capacidad que exige un pico de entrega, la disponibilidad de una cadena en serie con y sin causa común y los candidatos que sobreviven a restricciones y dominancia (`SE-325`); las dependencias no declaradas que revelan las trazas, el radio de explosión de cuatro topologías y la latencia de una cadena de servicios (`SE-326`); el coste de una llamada en proceso, serializada y por TCP en bucle local, las operaciones inconsistentes entre tres servicios y un comprobador de fronteras con `ast` (`SE-327`); los módulos que arrastra cambiar la base de datos, la velocidad de una prueba con tres implementaciones del puerto y los defectos de un doble que detecta un contrato (`SE-328`); la probabilidad de afectar a otro equipo con un modelo único y con contextos, las intercalaciones que rompen un invariante de agregado y el redondeo de una nota (`SE-329`); consumidores de eventos bajo duplicados y desorden, el coste de reconstruir un agregado con instantáneas y el retraso de un modelo de lectura (`SE-330`); los arranques en frío por patrón de tráfico, el equilibrio de costo entre pago por uso y un servidor fijo y la difusión por rumor (`SE-331`); el coste de corregir una violación según cuándo se detecta, las falsas alarmas y regresiones perdidas de una prueba de rendimiento y tres alarmas sobre una deriva (`SE-332`); el ganador de una matriz según pesos y puntajes, un comprobador de ADR y cuánto esperar antes de decidir (`SE-333`); los cambios que cruzan equipos, los módulos huérfanos y los tiempos de entrega con colas (`SE-334`); la revisión de una arquitectura contra doce escenarios, la cobertura según quién revisa y la sensibilidad por parámetro (`SE-335`); y el validador de un dossier con 200 mutaciones, mil meses simulados de cuatro arquitecturas y el impacto de revertir cada decisión (`SE-336`).
+Los experimentos son: la capacidad que exige un pico de entrega, la disponibilidad de una cadena en serie con y sin causa común y los candidatos que sobreviven a restricciones y dominancia (`SE-P27-C001`); las dependencias no declaradas que revelan las trazas, el radio de explosión de cuatro topologías y la latencia de una cadena de servicios (`SE-P27-C002`); el coste de una llamada en proceso, serializada y por TCP en bucle local, las operaciones inconsistentes entre tres servicios y un comprobador de fronteras con `ast` (`SE-P27-C003`); los módulos que arrastra cambiar la base de datos, la velocidad de una prueba con tres implementaciones del puerto y los defectos de un doble que detecta un contrato (`SE-P27-C004`); la probabilidad de afectar a otro equipo con un modelo único y con contextos, las intercalaciones que rompen un invariante de agregado y el redondeo de una nota (`SE-P27-C005`); consumidores de eventos bajo duplicados y desorden, el coste de reconstruir un agregado con instantáneas y el retraso de un modelo de lectura (`SE-P27-C006`); los arranques en frío por patrón de tráfico, el equilibrio de costo entre pago por uso y un servidor fijo y la difusión por rumor (`SE-P27-C007`); el coste de corregir una violación según cuándo se detecta, las falsas alarmas y regresiones perdidas de una prueba de rendimiento y tres alarmas sobre una deriva (`SE-P27-C008`); el ganador de una matriz según pesos y puntajes, un comprobador de ADR y cuánto esperar antes de decidir (`SE-P27-C009`); los cambios que cruzan equipos, los módulos huérfanos y los tiempos de entrega con colas (`SE-P27-C010`); la revisión de una arquitectura contra doce escenarios, la cobertura según quién revisa y la sensibilidad por parámetro (`SE-P27-C011`); y el validador de un dossier con 200 mutaciones, mil meses simulados de cuatro arquitecturas y el impacto de revertir cada decisión (`SE-P27-C012`).
 
 Los parámetros (el pico de 40 peticiones por segundo, el servicio lognormal de mediana 100 ms, las disponibilidades de 99,5 % a 99,99 %, el 30 % de causa común, las probabilidades de arista y de lectura por equipo, el 5 % de duplicados, el arranque en frío de 0,8 s, los precios ficticios, el 3 % de uso nuevo por commit, la deriva de 0,05 por semana, los puntajes de la matriz, el sesgo ×4 de los revisores, las salidas independientes de personas, las caídas exponenciales de 20 minutos y las mutaciones del dossier) son supuestos del autor y se declaran en cada clase. Dos de los validadores (el de ADR y el del dossier) se escribieron mirando los mismos casos con que se evalúan y por eso sus tasas de detección son optimistas; el validador de fronteras detecta las 16 violaciones estáticas que se le propusieron y ninguna de las 10 dinámicas. La parte no tiene laboratorio en `labs/` y no sustituye una revisión por personas con experiencia en arquitectura de sistemas, en operación de plataformas y en el dominio de cada decisión.
 
@@ -52,81 +52,81 @@ La plataforma de entregas mantiene un caso, un modelo y un dossier estables mien
 
 ### Bloque 1 — Fuerzas y vistas
 
-#### SE-325 — Drivers, restricciones y atributos de arquitectura
+#### SE-P27-C001 — Drivers, restricciones y atributos de arquitectura
 
 Un estilo arquitectónico solo se evalúa contra algo que se haya dicho en números. La clase simula cuántos trabajadores exige un pico de 40 peticiones por segundo y localiza el umbral de saturación, calcula cuánto cae una ruta de seis componentes con y sin réplicas y con un tercio de causa común, y cuenta qué candidatos sobreviven a restricciones y dominancia antes de ponderar.
 
-El estudiante entrega los drivers, las restricciones y cinco escenarios medibles. `SE-326` los mira desde vistas distintas.
+El estudiante entrega los drivers, las restricciones y cinco escenarios medibles. `SE-P27-C002` los mira desde vistas distintas.
 
-#### SE-326 — Vistas lógica, runtime, datos y despliegue
+#### SE-P27-C002 — Vistas lógica, runtime, datos y despliegue
 
 Cada vista responde una pregunta y omite casi todo lo demás. La clase compara la vista lógica con trazas de ejecución y calcula cuántas peticiones hacen falta para ver una dependencia rara, cuenta los recorridos que rompe la caída de cada nodo en cuatro topologías y mide cómo se alarga una petición que atraviesa ocho servicios en serie y en paralelo.
 
-El estudiante entrega un modelo único del que salen las vistas. `SE-327` decide qué fronteras son de red.
+El estudiante entrega un modelo único del que salen las vistas. `SE-P27-C003` decide qué fronteras son de red.
 
-#### SE-327 — Monolito, modular monolith y servicios
+#### SE-P27-C003 — Monolito, modular monolith y servicios
 
 Cruzar una frontera cuesta tres cosas distintas y la mayor parte de su beneficio puede obtenerse sin la red. La clase mide una llamada local, serializada y por TCP en bucle local, simula una operación entre tres servicios con y sin compensación y escribe un comprobador de fronteras con análisis estático que detecta 16 de 26 violaciones.
 
-El estudiante entrega la decisión de agrupación con su escenario y su sacrificio. `SE-328` ordena las dependencias dentro de cada módulo.
+El estudiante entrega la decisión de agrupación con su escenario y su sacrificio. `SE-P27-C004` ordena las dependencias dentro de cada módulo.
 
 ### Bloque 2 — Estructura
 
-#### SE-328 — Capas, hexagonal, clean y ports and adapters
+#### SE-P27-C004 — Capas, hexagonal, clean y ports and adapters
 
 La dirección de las dependencias, no el número de capas, decide cuánto arrastra un cambio. La clase calcula los módulos que dependen de la base de datos en tres estructuras (17 frente a 2), mide una prueba con un doble y con una base real y compara tres ejemplos con una suite de contrato sobre siete defectos sembrados.
 
-El estudiante entrega un módulo con dependencias hacia adentro y un contrato. `SE-329` define el lenguaje de ese dominio.
+El estudiante entrega un módulo con dependencias hacia adentro y un contrato. `SE-P27-C005` define el lenguaje de ese dominio.
 
-#### SE-329 — Domain-Driven Design estratégico y táctico
+#### SE-P27-C005 — Domain-Driven Design estratégico y táctico
 
 Una misma palabra significa cosas distintas en equipos distintos. La clase compara la probabilidad de afectar a otro equipo con un modelo único y con contextos, enumera las intercalaciones de comandos concurrentes que rompen un invariante de agregado con y sin control de versión y mide el redondeo de una nota con cuatro representaciones.
 
-El estudiante entrega un mapa de contextos con un contrato mínimo. `SE-330` decide cómo viajan los hechos entre ellos.
+El estudiante entrega un mapa de contextos con un contrato mínimo. `SE-P27-C006` decide cómo viajan los hechos entre ellos.
 
 ### Bloque 3 — Comunicación y ejecución
 
-#### SE-330 — Event-driven, CQRS y event sourcing
+#### SE-P27-C006 — Event-driven, CQRS y event sourcing
 
 Los eventos desacoplan en el tiempo y obligan al consumidor a tolerar duplicados, desorden y retraso. La clase mide cuatro consumidores bajo duplicados y desorden, cuenta los eventos que hay que aplicar para reconstruir un agregado con instantáneas y mide el retraso de un modelo de lectura y la fracción de personas que no ve su propia escritura.
 
-El estudiante entrega el contrato de los eventos y los consumidores. `SE-331` decide dónde corren.
+El estudiante entrega el contrato de los eventos y los consumidores. `SE-P27-C007` decide dónde corren.
 
-#### SE-331 — Arquitecturas serverless, edge y peer-to-peer
+#### SE-P27-C007 — Arquitecturas serverless, edge y peer-to-peer
 
 El patrón de tráfico, no la moda, decide el estilo. La clase simula los arranques en frío de tres patrones y su concentración en los primeros segundos de un pico, calcula el tráfico a partir del cual un servidor fijo cuesta menos que pagar por uso y simula la difusión por rumor en una red con pares desconectados.
 
-El estudiante entrega la asignación de piezas a estilos con sus condiciones de invalidez. `SE-332` las convierte en pruebas.
+El estudiante entrega la asignación de piezas a estilos con sus condiciones de invalidez. `SE-P27-C008` las convierte en pruebas.
 
 ### Bloque 4 — Evolución y decisiones
 
-#### SE-332 — Fitness functions y arquitectura evolutiva
+#### SE-P27-C008 — Fitness functions y arquitectura evolutiva
 
 Una función de aptitud se juzga por sus dos errores. La clase mide cuánto crece el coste de corregir una violación según cuándo se detecta, las falsas alarmas y las regresiones perdidas de una prueba de rendimiento con tres tamaños de muestra y tres alarmas (umbral, trinquete y pendiente) sobre una deriva lenta.
 
-El estudiante entrega un catálogo de funciones de aptitud con umbrales justificados. `SE-333` registra las decisiones que defienden.
+El estudiante entrega un catálogo de funciones de aptitud con umbrales justificados. `SE-P27-C009` registra las decisiones que defienden.
 
-#### SE-333 — Trade-offs, ADR y evaluación de alternativas
+#### SE-P27-C009 — Trade-offs, ADR y evaluación de alternativas
 
 Una matriz no decide, muestra qué supuestos hay que defender. La clase mide quién gana una matriz cuando cambian pesos y puntajes, evalúa un comprobador de ADR contra defectos de forma y de sentido (48 de 48 frente a 0 de 48) y calcula cuánto conviene esperar antes de decidir según el coste de revertir.
 
-El estudiante entrega cuatro ADR con alternativas, sacrificios y condiciones de reapertura. `SE-334` mira a las personas que los ejecutan.
+El estudiante entrega cuatro ADR con alternativas, sacrificios y condiciones de reapertura. `SE-P27-C010` mira a las personas que los ejecutan.
 
-#### SE-334 — Arquitectura socio-técnica y límites de equipo
+#### SE-P27-C010 — Arquitectura socio-técnica y límites de equipo
 
 La estructura de los equipos es parte de la arquitectura. La clase mide qué fracción de los cambios cruza equipos según el reparto de módulos (de 16,3 % a 72,5 %), qué fracción de módulos queda sin nadie que los conozca según cuántas personas los conocen y cuánto se alarga un cambio que pasa por varios equipos ocupados.
 
-El estudiante entrega un reparto de equipos con su sacrificio y su señal de revisión. `SE-335` lo somete a una revisión completa.
+El estudiante entrega un reparto de equipos con su sacrificio y su señal de revisión. `SE-P27-C011` lo somete a una revisión completa.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-335 — Taller: revisar una arquitectura contra escenarios
+#### SE-P27-C011 — Taller: revisar una arquitectura contra escenarios
 
 Una revisión es una evaluación de escenarios contra un modelo, con sesgos conocidos. El taller ejecuta un modelo de arquitectura contra doce escenarios (seis fallan en la variante en servicios), estima la cobertura de las debilidades según cuántas personas revisan y de qué especialidades (de 2,0 % a 89,4 %) y mide qué parámetros invierten algún veredicto (8 de 144).
 
-El estudiante entrega la revisión con riesgos, puntos de sensibilidad y compromisos con dueño. `SE-336` los integra.
+El estudiante entrega la revisión con riesgos, puntos de sensibilidad y compromisos con dueño. `SE-P27-C012` los integra.
 
-#### SE-336 — Proyecto: arquitectura defendible y verificable
+#### SE-P27-C012 — Proyecto: arquitectura defendible y verificable
 
 Un dossier completo en forma no es una arquitectura defendida. El proyecto valida la forma de un dossier con 200 mutaciones (150 detectadas), simula mil meses de cuatro arquitecturas con picos y caídas y calcula el impacto de revertir cada decisión, que los ADR declaran solo en parte. La [Parte 29](../part-29-datos-persistencia-y-recuperacion/README.md) lleva las decisiones a los datos.
 
@@ -136,22 +136,22 @@ El estudiante entrega el dossier, el validador, la simulación y la lista de lo 
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-325](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/) | Drivers, restricciones y atributos de arquitectura | ¿Qué escenario medible fuerza la estructura? | `drivers.md` con escenarios, capacidad y disponibilidad |
-| [SE-326](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/) | Vistas lógica, runtime, datos y despliegue | ¿Qué vista contesta cada pregunta y se contradicen? | `views.md` con modelo único y comparación con trazas |
-| [SE-327](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/) | Monolito, modular monolith y servicios | ¿Qué fronteras deben ser de red? | `boundaries.md` con coste de llamada y comprobador |
-| [SE-328](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-328-capas-hexagonal-clean-y-ports-and-adapters/) | Capas, hexagonal, clean y ports and adapters | ¿Hacia dónde apuntan las dependencias? | `dependencies.md` con grafos, tiempos y contrato |
-| [SE-329](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/) | Domain-Driven Design estratégico y táctico | ¿Qué significa cada palabra y qué regla no puede romperse? | `domain.md` con contextos, agregado y nota |
-| [SE-330](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/) | Event-driven, CQRS y event sourcing | ¿Qué debe saber un consumidor con duplicados y desorden? | `events.md` con consumidores y proyector |
-| [SE-331](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-331-arquitecturas-serverless-edge-y-peer-to-peer/) | Arquitecturas serverless, edge y peer-to-peer | ¿Dónde corre cada pieza y en qué tráfico cambia? | `runtime-styles.md` con frío, costo y rumor |
-| [SE-332](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/) | Fitness functions y arquitectura evolutiva | ¿Qué prueba avisaría y con qué errores? | `fitness.md` con catálogo y umbrales |
-| [SE-333](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-333-trade-offs-adr-y-evaluacion-de-alternativas/) | Trade-offs, ADR y evaluación de alternativas | ¿Qué se descartó y cuándo se reabre? | `decisions.md` con ADR y sensibilidad |
-| [SE-334](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/) | Arquitectura socio-técnica y límites de equipo | ¿Qué coordinación exige este reparto de equipos? | `teams.md` con cruces, huérfanos y colas |
-| [SE-335](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/) | Taller: revisar una arquitectura contra escenarios | ¿Qué escenarios falla y qué parámetro lo decide? | `review.md` con veredictos y sensibilidad |
-| [SE-336](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-336-proyecto-arquitectura-defendible-y-verificable/) | Proyecto: arquitectura defendible y verificable | ¿Puede otra persona refutar el dossier ejecutando algo? | `architecture-dossier/`, validador y simulación |
+| [SE-P27-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/) | Drivers, restricciones y atributos de arquitectura | ¿Qué escenario medible fuerza la estructura? | `drivers.md` con escenarios, capacidad y disponibilidad |
+| [SE-P27-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/) | Vistas lógica, runtime, datos y despliegue | ¿Qué vista contesta cada pregunta y se contradicen? | `views.md` con modelo único y comparación con trazas |
+| [SE-P27-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/) | Monolito, modular monolith y servicios | ¿Qué fronteras deben ser de red? | `boundaries.md` con coste de llamada y comprobador |
+| [SE-P27-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/) | Capas, hexagonal, clean y ports and adapters | ¿Hacia dónde apuntan las dependencias? | `dependencies.md` con grafos, tiempos y contrato |
+| [SE-P27-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/) | Domain-Driven Design estratégico y táctico | ¿Qué significa cada palabra y qué regla no puede romperse? | `domain.md` con contextos, agregado y nota |
+| [SE-P27-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/) | Event-driven, CQRS y event sourcing | ¿Qué debe saber un consumidor con duplicados y desorden? | `events.md` con consumidores y proyector |
+| [SE-P27-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/) | Arquitecturas serverless, edge y peer-to-peer | ¿Dónde corre cada pieza y en qué tráfico cambia? | `runtime-styles.md` con frío, costo y rumor |
+| [SE-P27-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/) | Fitness functions y arquitectura evolutiva | ¿Qué prueba avisaría y con qué errores? | `fitness.md` con catálogo y umbrales |
+| [SE-P27-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c009-trade-offs-adr-y-evaluacion-de-alternativas/) | Trade-offs, ADR y evaluación de alternativas | ¿Qué se descartó y cuándo se reabre? | `decisions.md` con ADR y sensibilidad |
+| [SE-P27-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c010-arquitectura-socio-tecnica-y-limites-de-equipo/) | Arquitectura socio-técnica y límites de equipo | ¿Qué coordinación exige este reparto de equipos? | `teams.md` con cruces, huérfanos y colas |
+| [SE-P27-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c011-taller-revisar-una-arquitectura-contra-escenarios/) | Taller: revisar una arquitectura contra escenarios | ¿Qué escenarios falla y qué parámetro lo decide? | `review.md` con veredictos y sensibilidad |
+| [SE-P27-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-27-arquitectura-de-software-y-dominio/se-p27-c012-proyecto-arquitectura-defendible-y-verificable/) | Proyecto: arquitectura defendible y verificable | ¿Puede otra persona refutar el dossier ejecutando algo? | `architecture-dossier/`, validador y simulación |
 
 ## Proyecto integrador
 
-El proyecto **[SE-336](./se-336-proyecto-arquitectura-defendible-y-verificable/README.md)** entrega un dossier de arquitectura con cuatro drivers, doce escenarios medibles, cuatro ADR con alternativas, cuatro vistas generadas desde un modelo único, seis funciones de aptitud y un modelo ejecutable; un validador de forma con 200 mutaciones; la simulación de mil meses de cuatro arquitecturas; el impacto calculado de revertir cada decisión; y la lista de lo que ni el validador ni el modelo ven, con responsable y señal para dejar de ser un supuesto.
+El proyecto **[SE-P27-C012](./se-p27-c012-proyecto-arquitectura-defendible-y-verificable/README.md)** entrega un dossier de arquitectura con cuatro drivers, doce escenarios medibles, cuatro ADR con alternativas, cuatro vistas generadas desde un modelo único, seis funciones de aptitud y un modelo ejecutable; un validador de forma con 200 mutaciones; la simulación de mil meses de cuatro arquitecturas; el impacto calculado de revertir cada decisión; y la lista de lo que ni el validador ni el modelo ven, con responsable y señal para dejar de ser un supuesto.
 
 ## Criterios de salida
 

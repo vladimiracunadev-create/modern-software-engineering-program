@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P10-C002",
+  "title": "Usuarios, actores, trabajos y contextos",
+  "stage": "C",
+  "part": "10",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ACM-IEEE-SE2014"
+  ],
+  "path": "classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c002-usuarios-actores-trabajos-y-contextos"
+}

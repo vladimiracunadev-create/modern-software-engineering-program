@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P02-C010",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "isolation map states which kernel, mounts, network and resources are shared or replaced for VM, WSL and container"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "an isolation or performance claim is withdrawn when the available probe cannot establish the responsible layer"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

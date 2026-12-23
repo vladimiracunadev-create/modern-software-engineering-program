@@ -384,7 +384,8 @@
      "canonical_path": "classes/part-00-ingenieria-de-software-como-profesion/se-p00-c012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "01",
@@ -734,7 +735,8 @@
      "canonical_path": "classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "02",
@@ -1087,7 +1089,8 @@
      "canonical_path": "classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c012-proyecto-kit-de-diagnostico-multiplataforma",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "03",
@@ -1434,7 +1437,8 @@
      "canonical_path": "classes/part-03-redes-internet-y-protocolos/se-p03-c012-proyecto-servicio-observable-y-tolerante-a-fallos-de-red",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "04",
@@ -1757,7 +1761,8 @@
      "canonical_path": "classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c012-proyecto-especificacion-y-solucion-contrastable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "05",
@@ -2080,7 +2085,8 @@
      "canonical_path": "classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "06",
@@ -2403,7 +2409,8 @@
      "canonical_path": "classes/part-06-paradigmas-de-programacion/se-p06-c012-proyecto-comparacion-semantica-con-pruebas-comunes",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "07",
@@ -2726,7 +2733,8 @@
      "canonical_path": "classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "08",
@@ -3049,7 +3057,8 @@
      "canonical_path": "classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "09",
@@ -3372,7 +3381,8 @@
      "canonical_path": "classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "10",
@@ -3721,7 +3731,8 @@
      "canonical_path": "classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "11",
@@ -4068,7 +4079,8 @@
      "canonical_path": "classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "12",
@@ -4415,7 +4427,8 @@
      "canonical_path": "classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "13",
@@ -4762,7 +4775,8 @@
      "canonical_path": "classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "14",
@@ -5111,7 +5125,8 @@
      "canonical_path": "classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c012-proyecto-prototipo-accesible-evaluado-con-usuarios",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "15",
@@ -5458,7 +5473,8 @@
      "canonical_path": "classes/part-15-procesos-planificacion-y-estimacion/se-p15-c012-proyecto-plan-adaptativo-con-evidencia-y-guardrails",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "16",
@@ -5805,7 +5821,8 @@
      "canonical_path": "classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c012-proyecto-contribucion-revisable-de-extremo-a-extremo",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "17",
@@ -6152,7 +6169,8 @@
      "canonical_path": "classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c012-proyecto-portal-documental-versionado",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "18",
@@ -6500,7 +6518,8 @@
      "canonical_path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c012-proyecto-herramienta-operable-multiplataforma",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "19",
@@ -6850,7 +6869,8 @@
      "canonical_path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "20",
@@ -7202,7 +7222,8 @@
      "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "21",
@@ -7557,7 +7578,8 @@
      "canonical_path": "classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "22",
@@ -7904,7 +7926,8 @@
      "canonical_path": "classes/part-22-embedded-iot-y-tiempo-real/se-p22-c012-proyecto-dispositivo-simulado-operable-y-actualizable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "23",
@@ -8350,7 +8373,8 @@
      "canonical_path": "classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "24",
@@ -8759,7 +8783,8 @@
      "canonical_path": "classes/part-24-software-especializado-y-dominios/se-p24-c012-proyecto-diseno-profundo-de-un-dominio-elegido",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "25",
@@ -9173,7 +9198,8 @@
      "canonical_path": "classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c012-proyecto-evolucion-compatible-de-un-componente",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "26",
@@ -9588,7 +9614,8 @@
      "canonical_path": "classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c012-proyecto-catalogo-de-patrones-de-un-sistema-real",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "27",
@@ -9997,7 +10024,8 @@
      "canonical_path": "classes/part-27-arquitectura-de-software-y-dominio/se-p27-c012-proyecto-arquitectura-defendible-y-verificable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "28",
@@ -10425,7 +10453,8 @@
      "canonical_path": "classes/part-28-estilos-arquitectonicos/se-p28-c012-proyecto-decision-arquitectonica-defendida-con-adr",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "29",
@@ -10836,7 +10865,8 @@
      "canonical_path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "30",
@@ -11274,7 +11304,8 @@
      "canonical_path": "classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c012-proyecto-plataforma-de-datos-minima-gobernada",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "31",
@@ -11681,7 +11712,8 @@
      "canonical_path": "classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "32",
@@ -12101,7 +12133,8 @@
      "canonical_path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "33",
@@ -12511,7 +12544,8 @@
      "canonical_path": "classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c012-proyecto-plataforma-minima-reproducible",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "34",
@@ -12876,9 +12910,9 @@
      "position": 12,
      "title": "Taller y proyecto integrador: producto SaaS mínimo con evidencia",
      "slug": "taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia",
-     "kind": "taller",
+     "kind": "proyecto",
      "status": "developed",
-     "hours": 6,
+     "hours": 8,
      "prerequisites": [
       "cls-85df9b48ff15",
       "cls-ce6c64db0ca3",
@@ -12897,7 +12931,8 @@
      "canonical_path": "classes/part-34-saas-y-plataformas-de-producto/se-p34-c012-taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "35",
@@ -13315,7 +13350,8 @@
      "canonical_path": "classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c012-proyecto-estrategia-ejecutable-por-riesgo",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "36",
@@ -13725,7 +13761,8 @@
      "canonical_path": "classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "37",
@@ -14167,7 +14204,8 @@
      "canonical_path": "classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "38",
@@ -14576,7 +14614,8 @@
      "canonical_path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "39",
@@ -14987,7 +15026,8 @@
      "canonical_path": "classes/part-39-build-release-y-cadena-de-suministro/se-p39-c012-proyecto-release-firmado-y-recuperable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "40",
@@ -15397,7 +15437,8 @@
      "canonical_path": "classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c012-proyecto-camino-a-produccion-con-rollback",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "41",
@@ -15808,7 +15849,8 @@
      "canonical_path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "42",
@@ -16180,7 +16222,8 @@
      "canonical_path": "classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "43",
@@ -16591,7 +16634,8 @@
      "canonical_path": "classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "44",
@@ -16999,7 +17043,8 @@
      "canonical_path": "classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c012-proyecto-dossier-profesional-defendible",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "45",
@@ -17412,7 +17457,8 @@
      "canonical_path": "classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c012-proyecto-politica-metodologica-de-equipo-con-evidencia",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "46",
@@ -17825,7 +17871,8 @@
      "canonical_path": "classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c012-proyecto-cambio-real-con-trazabilidad-y-revision-humana",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "47",
@@ -18233,7 +18280,8 @@
      "canonical_path": "classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "48",
@@ -18653,7 +18701,8 @@
      "canonical_path": "classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "49",
@@ -19067,7 +19116,8 @@
      "canonical_path": "classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c012-proyecto-sistema-con-llm-evaluado-y-operable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "50",
@@ -19519,7 +19569,8 @@
      "canonical_path": "classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c012-proyecto-sistema-de-ml-operable-con-evidencia",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   },
   {
    "id": "51",
@@ -19874,7 +19925,8 @@
      "canonical_path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c012-proyecto-dossier-de-arquitectura-empresarial-trazable",
      "content_version": 1
     }
-   ]
+   ],
+   "owner": "suite"
   }
  ]
 }

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **propuesta de valor** es una promesa específica de un progreso que una persona logra en su trabajo con este producto y no con la alternativa actual ([SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md)). No es un eslogan ni una lista de funciones: nombra un trabajo concreto, la alternativa con que se compite y el progreso que la persona notaría.
+Una **propuesta de valor** es una promesa específica de un progreso que una persona logra en su trabajo con este producto y no con la alternativa actual ([SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md)). No es un eslogan ni una lista de funciones: nombra un trabajo concreto, la alternativa con que se compite y el progreso que la persona notaría.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Dice qué progreso se promete a qué trabajo, y eso da criterio para decidir qu�
 
 ## Cómo funciona
 
-[SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) contrasta dos formulaciones. «Recuperación de borradores con historial» describe una **función**. «Cuando se acerca el plazo, comprobar en menos de diez segundos que mi trabajo está a salvo» describe un **progreso**. La segunda se redacta como «cuando… puedo… sin…» y permite medir si se cumple.
+[SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) contrasta dos formulaciones. «Recuperación de borradores con historial» describe una **función**. «Cuando se acerca el plazo, comprobar en menos de diez segundos que mi trabajo está a salvo» describe un **progreso**. La segunda se redacta como «cuando… puedo… sin…» y permite medir si se cumple.
 
 El lienzo de propuesta de valor organiza la relación en dos lados: del cliente, sus trabajos, frustraciones y ganancias; del producto, sus aliviadores de frustraciones y creadores de ganancias. La clase subraya que es una **hipótesis estructurada, no un resultado**: se completa con suposiciones que luego se contrastan.
 
@@ -33,11 +33,11 @@ Función: «historial de versiones del borrador». Promesa: «cuando se acerca e
 
 ## Límites y cuándo no aplica
 
-Una propuesta clara no garantiza que alguien pague o use el producto: se valida con experimentos. En productos que sirven a varios trabajos muy distintos, una sola propuesta es insuficiente y hace falta una por segmento. Los datos de [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) son sintéticos, de modo que muestran el método y no el ranking real de ningún producto.
+Una propuesta clara no garantiza que alguien pague o use el producto: se valida con experimentos. En productos que sirven a varios trabajos muy distintos, una sola propuesta es insuficiente y hace falta una por segmento. Los datos de [SE-P10-C005](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) son sintéticos, de modo que muestran el método y no el ranking real de ningún producto.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Producto](./producto.md), [Progreso](./progreso.md), [Trabajo](../t/trabajo.md), [Indicadores y demora](../i/indicadores-y-demora.md), [Oportunidad y ranking](../o/oportunidad-y-ranking.md), [Resultados deseados](../r/resultados-deseados.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Una propuesta clara no garantiza que alguien pague o use el producto: se valida 
 
 **Se define o se desarrolla en:**
 
-- [SE-125 — Propuesta de valor y resultados deseados](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C005 — Propuesta de valor y resultados deseados](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c005-propuesta-de-valor-y-resultados-deseados/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-124](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-126](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-126-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-132](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md).
+[SE-P10-C004](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md), [SE-P10-C006](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c006-segmentacion-mercado-y-alternativas-existentes/README.md), [SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-P10-C012](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c012-proyecto-product-brief-respaldado-por-evidencia/README.md).
 
 **Aparece en los casos de estudio:** [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md), [Quibi](../../../casos/fallo/quibi.md).
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **retrospectiva** es una reunión periódica para examinar cómo trabajó el equipo y acordar cambios que puedan evaluarse ([SE-190](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md)). Es la práctica con la que un equipo inspecciona su propio método. No debe confundirse con la retrospectiva basada en evidencia (una variante que el programa trata aparte) ni con el postmortem de un incidente, que examina un evento concreto.
+La **retrospectiva** es una reunión periódica para examinar cómo trabajó el equipo y acordar cambios que puedan evaluarse ([SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md)). Es la práctica con la que un equipo inspecciona su propio método. No debe confundirse con la retrospectiva basada en evidencia (una variante que el programa trata aparte) ni con el postmortem de un incidente, que examina un evento concreto.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Es el lugar donde el equipo decide qué probar para mejorar. Sin una pausa delib
 
 ## Cómo funciona
 
-[SE-190](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) dice que su valor no está en el formato (hay muchos) sino en **tres propiedades**:
+[SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) dice que su valor no está en el formato (hay muchos) sino en **tres propiedades**:
 
 1. **Parte de datos y hechos**, no de impresiones: el tablero de flujo, las métricas y la hoja de acciones previas.
 2. **Termina con pocos cambios concretos**: uno o dos, no veinte.
@@ -22,11 +22,11 @@ Es el lugar donde el equipo decide qué probar para mejorar. Sin una pausa delib
 
 La causa de cada propiedad es práctica. Sin datos, las impresiones recientes dominan. Con muchos cambios, ninguno se hace. Sin revisión de los previos, el equipo acumula intenciones sin saber si sirven. Y por eso la clase dice que lo que una retrospectiva produce se mide por **los cambios que ocurren después**, no por la calidad de la conversación.
 
-Un riesgo que [SE-190](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) señala es que solo salgan causas externas, por falta de seguridad para hablar de las internas; se corrige facilitando de forma que no se busque culpables.
+Un riesgo que [SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) señala es que solo salgan causas externas, por falta de seguridad para hablar de las internas; se corrige facilitando de forma que no se busque culpables.
 
 ## Ejemplo
 
-El equipo de la plataforma de entregas rediseña su retrospectiva ([SE-190](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md)). Antes de la reunión, quien facilita prepara el tablero de la clase [SE-189](../../../classes/part-15-procesos-planificacion-y-estimacion/se-189-metricas-de-flujo-calidad-y-resultados/README.md) y la hoja de acciones previas con su estado. La reunión dedica diez minutos a evaluar el cambio anterior con su señal; 20 a identificar qué parte del sistema produce el plazo largo (con la cola y la ley de Little como lentes); y 15 a elegir una acción, máximo dos. Al final queda una acción con responsable, fecha y la señal con la que se evaluará.
+El equipo de la plataforma de entregas rediseña su retrospectiva ([SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md)). Antes de la reunión, quien facilita prepara el tablero de la clase [SE-P15-C009](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c009-metricas-de-flujo-calidad-y-resultados/README.md) y la hoja de acciones previas con su estado. La reunión dedica diez minutos a evaluar el cambio anterior con su señal; 20 a identificar qué parte del sistema produce el plazo largo (con la cola y la ley de Little como lentes); y 15 a elegir una acción, máximo dos. Al final queda una acción con responsable, fecha y la señal con la que se evaluará.
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ No sustituye la medición continua ni la gestión de incidentes. Si el equipo no
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-189](../../../classes/part-15-procesos-planificacion-y-estimacion/se-189-metricas-de-flujo-calidad-y-resultados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P15-C009](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c009-metricas-de-flujo-calidad-y-resultados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Trabajo](../t/trabajo.md), [Capacidad de mejora](../c/capacidad-de-mejora.md), [Intervención sobre el sistema](../i/intervencion-sobre-el-sistema.md), [Mirada repetida](../m/mirada-repetida.md), [Potencia](../p/potencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ No sustituye la medición continua ni la gestión de incidentes. Si el equipo no
 
 **Se define o se desarrolla en:**
 
-- [SE-190 — Retrospectivas y mejora del sistema de trabajo](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) — [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md), Procesos, planificación y estimación.
+- [SE-P15-C010 — Retrospectivas y mejora del sistema de trabajo](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) — [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md), Procesos, planificación y estimación.
 
 **También se usa en** (11 clases más lo mencionan; las que más):
 
-[SE-511](../../../classes/part-42-ingenieria-del-caos/se-511-game-days-y-ejercicios-de-respuesta-a-incidentes/README.md), [SE-191](../../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/README.md), [SE-182](../../../classes/part-15-procesos-planificacion-y-estimacion/se-182-agile-como-principios-y-no-como-ceremonia/README.md), [SE-501](../../../classes/part-41-observabilidad-sre-e-incidentes/se-501-postmortems-sin-culpa-y-aprendizaje/README.md), [SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md), [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), [SE-189](../../../classes/part-15-procesos-planificacion-y-estimacion/se-189-metricas-de-flujo-calidad-y-resultados/README.md), [SE-503](../../../classes/part-41-observabilidad-sre-e-incidentes/se-503-taller-diagnosticar-con-telemetria-incompleta/README.md).
+[SE-P42-C007](../../../classes/part-42-ingenieria-del-caos/se-p42-c007-game-days-y-ejercicios-de-respuesta-a-incidentes/README.md), [SE-P15-C011](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md), [SE-P15-C002](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c002-agile-como-principios-y-no-como-ceremonia/README.md), [SE-P41-C009](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c009-postmortems-sin-culpa-y-aprendizaje/README.md), [SE-P00-C005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md), [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), [SE-P15-C009](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c009-metricas-de-flujo-calidad-y-resultados/README.md), [SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **estructura persistente** es una estructura de datos en la que **una actualización produce una nueva versión que comparte partes inmutables con la anterior**, de modo que las versiones previas siguen disponibles sin haber sido modificadas ([SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md)). La palabra «persistente» designa aquí **conservar versiones**, no necesariamente guardar en disco: una estructura persistente puede vivir solo en memoria. Es un uso técnico distinto del coloquial «persistencia» de datos en una base de datos.
+Una **estructura persistente** es una estructura de datos en la que **una actualización produce una nueva versión que comparte partes inmutables con la anterior**, de modo que las versiones previas siguen disponibles sin haber sido modificadas ([SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md)). La palabra «persistente» designa aquí **conservar versiones**, no necesariamente guardar en disco: una estructura persistente puede vivir solo en memoria. Es un uso técnico distinto del coloquial «persistencia» de datos en una base de datos.
 
 ## Por qué importa
 
@@ -16,11 +16,11 @@ Cuando se necesita conservar el estado anterior (para deshacer, para auditar, pa
 
 El mecanismo más sencillo es la **copia del camino** (*path copying*) en un árbol: para «cambiar» una hoja se crean copias solo de los nodos desde la raíz hasta esa hoja; el resto de los nodos se comparte entre la versión vieja y la nueva. La nueva raíz es la nueva versión; la raíz antigua sigue válida. Como ningún nodo compartido se modifica, la versión anterior permanece intacta.
 
-Esto tiene un costo y un beneficio medibles. El costo de una actualización es proporcional a la altura del árbol (`O(log n)` si está equilibrado). El beneficio es memoria: se almacenan los nodos copiados, no la estructura completa. El costo oculto, que [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) advierte, es que **compartir retiene memoria mientras haya referencias a raíces antiguas**: una versión vieja que sigue referenciada mantiene vivos todos sus nodos, incluidos los que la versión nueva ya no usa.
+Esto tiene un costo y un beneficio medibles. El costo de una actualización es proporcional a la altura del árbol (`O(log n)` si está equilibrado). El beneficio es memoria: se almacenan los nodos copiados, no la estructura completa. El costo oculto, que [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) advierte, es que **compartir retiene memoria mientras haya referencias a raíces antiguas**: una versión vieja que sigue referenciada mantiene vivos todos sus nodos, incluidos los que la versión nueva ya no usa.
 
 ## Ejemplo
 
-[SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) mide esto con un árbol binario equilibrado de 4 095 nodos. Al insertar una clave copiando solo el camino desde la raíz, se crearon **13 nodos nuevos** y **4 083 quedaron compartidos** entre las dos versiones; en memoria existen 4 108 nodos distintos, no 8 190 (el doble). Copiar la lista completa de 4 095 referencias tardó entre 13,6 y 19,0 µs y copiar el camino entre 6,6 y 16,0 µs: el **tiempo fue parecido**; la ganancia es de memoria y de poder conservar ambas versiones.
+[SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) mide esto con un árbol binario equilibrado de 4 095 nodos. Al insertar una clave copiando solo el camino desde la raíz, se crearon **13 nodos nuevos** y **4 083 quedaron compartidos** entre las dos versiones; en memoria existen 4 108 nodos distintos, no 8 190 (el doble). Copiar la lista completa de 4 095 referencias tardó entre 13,6 y 19,0 µs y copiar el camino entre 6,6 y 16,0 µs: el **tiempo fue parecido**; la ganancia es de memoria y de poder conservar ambas versiones.
 
 ```python
 class Nodo:
@@ -57,11 +57,11 @@ Si no hace falta conservar versiones, una estructura mutable es más simple y su
 
 **Se define o se desarrolla en:**
 
-- [SE-093 — Índices, probabilísticas y estructuras persistentes](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C009 — Índices, probabilísticas y estructuras persistentes](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-076](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md), [SE-092](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/README.md), [SE-094](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/README.md).
+[SE-P06-C004](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md), [SE-P07-C008](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md), [SE-P07-C010](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md).
 
 ## Sinónimos y traducción
 

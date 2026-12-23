@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **guía práctica** (*how-to guide*) es, en [SE-206](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-206-tutoriales-how-to-referencia-y-explicacion/README.md), una página orientada a un objetivo de trabajo concreto que supone competencia previa y admite bifurcaciones. Es uno de los cuatro tipos de documentación que distingue la clase: tutorial, guía práctica, referencia y explicación. No debe confundirse con el uso coloquial de «guía» como manual general.
+Una **guía práctica** (*how-to guide*) es, en [SE-P17-C002](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c002-tutoriales-how-to-referencia-y-explicacion/README.md), una página orientada a un objetivo de trabajo concreto que supone competencia previa y admite bifurcaciones. Es uno de los cuatro tipos de documentación que distingue la clase: tutorial, guía práctica, referencia y explicación. No debe confundirse con el uso coloquial de «guía» como manual general.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ Resuelve un problema de quien ya sabe lo básico y necesita hacer algo específi
 
 Una guía responde a un objetivo del trabajo («cambiar el tope de penalización de un curso»), da por sentado que quien la lee sabe lo básico y evita enseñar. Es una receta con **precondiciones**, **pasos** y una **forma de comprobar** que funcionó. Se distingue del tutorial porque admite bifurcaciones («si el curso tiene prórrogas activas, antes haz esto») y porque no garantiza que sea la primera vez de nadie: el tutorial guía a un principiante por un camino único y seguro.
 
-El error típico que describe [SE-206](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-206-tutoriales-how-to-referencia-y-explicacion/README.md) es que la guía **crece**: se le añaden definiciones, el porqué del tope, una tabla de parámetros, y deja de ser una guía. La regla es que lo que sobra se enlaza: las definiciones y el porqué van a la explicación y los parámetros a la referencia. Empezar la guía con la historia de la política es la mezcla de contexto con procedimiento, y se corrige moviendo esa historia a la explicación y enlazándola desde el primer párrafo.
+El error típico que describe [SE-P17-C002](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c002-tutoriales-how-to-referencia-y-explicacion/README.md) es que la guía **crece**: se le añaden definiciones, el porqué del tope, una tabla de parámetros, y deja de ser una guía. La regla es que lo que sobra se enlaza: las definiciones y el porqué van a la explicación y los parámetros a la referencia. Empezar la guía con la historia de la política es la mezcla de contexto con procedimiento, y se corrige moviendo esa historia a la explicación y enlazándola desde el primer párrafo.
 
 ## Ejemplo
 
@@ -35,7 +35,7 @@ No sirve a quien aún no sabe lo básico (necesita un tutorial) ni a quien quier
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Competencia](../c/competencia.md), [Página](../p/pagina.md), [Trabajo](../t/trabajo.md), [Explicación](../e/explicacion.md), [Página mixta](../p/pagina-mixta.md), [Referencia](../r/referencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ No sirve a quien aún no sabe lo básico (necesita un tutorial) ni a quien quier
 
 **Se define o se desarrolla en:**
 
-- [SE-206 — Tutoriales, how-to, referencia y explicación](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-206-tutoriales-how-to-referencia-y-explicacion/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
+- [SE-P17-C002 — Tutoriales, how-to, referencia y explicación](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c002-tutoriales-how-to-referencia-y-explicacion/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-123](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-123-investigacion-entrevistas-y-evidencia-cualitativa/README.md), [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md), [SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md), [SE-207](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-207-readme-instalacion-y-primer-exito/README.md).
+[SE-P10-C003](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md), [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md), [SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md), [SE-P17-C003](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c003-readme-instalacion-y-primer-exito/README.md).
 
 ## Sinónimos y traducción
 

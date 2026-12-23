@@ -8,27 +8,27 @@
 
 Dependencia declarada en el tipo, aunque el cliente no use todos sus métodos.
 
-Definición de trabajo de [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md).
+Definición de trabajo de [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md).
 
 ## Por qué importa
 
-En [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), el tema «Segregación de interfaces» importa porque reduce la dependencia nominal de cada cliente.
+En [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md), el tema «Segregación de interfaces» importa porque reduce la dependencia nominal de cada cliente.
 
 ## Cómo funciona
 
-Según [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md):
+Según [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md):
 
 Un cliente no debe depender de métodos que no usa. Una interfaz ancha obliga a cada cliente a revisar, recompilar o doblar métodos ajenos, y vuelve incierto qué cambio afecta a quién. La segregación crea interfaces por rol (leer tarifa, calcular recargo, cobrar). Reduce la dependencia nominal, no la real: si el cambio es en un método que sí usan, el cliente se afecta igual.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md):
 
 El equipo no aplica los cinco principios a la vez: elige por cambio. Para los descuentos, que marketing añade cada trimestre, introduce el registro de reglas y deja la política de combinación (el máximo) escrita en un solo lugar con una prueba. Para `TarifaExpress`, escribe la prueba de contrato de `Tarifa`, la ejecuta contra todas las subclases y convierte la restricción de 20 kilos en una validación explícita que ningún cliente espera de una `Tarifa` general.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md)) son:
 
 - **Cada regla nueva reabre la misma función** — causa: cadena de condicionales sin punto de extensión. Corrección: registrar reglas y escribir la política de combinación en un solo sitio.
 - **Una subclase pasa los ejemplos y falla con datos reales** — causa: contrato no escrito como prueba, o probado solo con camino feliz. Corrección: ejecutar una prueba de contrato con azar y bordes contra todas las subclases.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Reduce la dependencia nominal, no la real: si el cambio es en un método que sí usan, el cliente se afecta igual. ([SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md))
+- Reduce la dependencia nominal, no la real: si el cambio es en un método que sí usan, el cliente se afecta igual. ([SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-301](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-301-cohesion-acoplamiento-y-encapsulacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P25-C001](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c001-cohesion-acoplamiento-y-encapsulacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Dependencia](./dependencia.md), [Método](../m/metodo.md), [Tipo](../t/tipo.md), [Contrato](../c/contrato.md), [Prueba de contrato](../p/prueba-de-contrato.md), [Punto de extensión](../p/punto-de-extension.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
 
 ## Sinónimos y traducción
 

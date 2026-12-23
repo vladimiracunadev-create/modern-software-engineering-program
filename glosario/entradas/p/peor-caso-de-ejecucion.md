@@ -6,11 +6,11 @@
 
 ## Definición
 
-El **peor caso de ejecución** (*WCET*, *worst-case execution time*) es la cota superior del tiempo de cómputo de una tarea sobre todas las entradas y estados posibles. Es el sentido de [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) (sistemas de tiempo real y deadlines); [SE-451](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md) lo llama el insumo más difícil de obtener para planificar. No es el tiempo promedio ni el mayor observado en pruebas: es un límite que ninguna ejecución posible debe superar.
+El **peor caso de ejecución** (*WCET*, *worst-case execution time*) es la cota superior del tiempo de cómputo de una tarea sobre todas las entradas y estados posibles. Es el sentido de [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) (sistemas de tiempo real y deadlines); [SE-P37-C007](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md) lo llama el insumo más difícil de obtener para planificar. No es el tiempo promedio ni el mayor observado en pruebas: es un límite que ninguna ejecución posible debe superar.
 
 ## Por qué importa
 
-El análisis de planificación (si las tareas cumplen sus plazos) usa el peor caso, no el medio. Con la media, un plazo se incumple con una frecuencia que depende de la variabilidad. [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) lo dice: si un trabajo se pasa de su periodo, retrasa al siguiente y la sobrecarga se encadena; por eso la utilización media no basta, importa la cola de la distribución.
+El análisis de planificación (si las tareas cumplen sus plazos) usa el peor caso, no el medio. Con la media, un plazo se incumple con una frecuencia que depende de la variabilidad. [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) lo dice: si un trabajo se pasa de su periodo, retrasa al siguiente y la sobrecarga se encadena; por eso la utilización media no basta, importa la cola de la distribución.
 
 ## Cómo funciona
 
@@ -23,7 +23,7 @@ Las fuentes de incertidumbre son cachés, ramas poco frecuentes y esperas de per
 
 ## Ejemplo
 
-El laboratorio de [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) ordena 8 elementos con salida anticipada: 56 pasos de mediana, 80 pasos como máximo observado en 1000 entradas al azar y 84 pasos en el peor caso real (entrada en orden inverso), que 1000 entradas aleatorias no generan. La marca de agua observada queda 4,8 % por debajo del peor caso real. Moraleja: el máximo observado subestima el WCET cuando el peor caso es raro.
+El laboratorio de [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) ordena 8 elementos con salida anticipada: 56 pasos de mediana, 80 pasos como máximo observado en 1000 entradas al azar y 84 pasos en el peor caso real (entrada en orden inverso), que 1000 entradas aleatorias no generan. La marca de agua observada queda 4,8 % por debajo del peor caso real. Moraleja: el máximo observado subestima el WCET cuando el peor caso es raro.
 
 ## Errores y confusiones comunes
 
@@ -38,7 +38,7 @@ En procesadores modernos con cachés, predicción de saltos y varios núcleos, o
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Peor caso](./peor-caso.md), [Cota](../c/cota.md), [Estado](../e/estado.md), [Interferencia](../i/interferencia.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Inversión de prioridad](../i/inversion-de-prioridad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,8 +46,8 @@ En procesadores modernos con cachés, predicción de saltos y varios núcleos, o
 
 **Se define o se desarrolla en:**
 
-- [SE-268 — Sistemas de tiempo real y deadlines](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
-- [SE-451 — RTOS y planificación de tiempo real](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
+- [SE-P22-C004 — Sistemas de tiempo real y deadlines](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P37-C007 — RTOS y planificación de tiempo real](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
 
 ## Sinónimos y traducción
 

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P03-C001",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "each observation is located at a boundary without treating OSI or TCP/IP as a literal implementation"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "a layer label without discriminating evidence is replaced by two rival hypotheses and a next probe"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

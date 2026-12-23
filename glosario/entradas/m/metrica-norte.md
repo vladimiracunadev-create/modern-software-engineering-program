@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **métrica norte** (*north star metric*) es la medida única de resultado que resume el valor entregado y orienta las decisiones del equipo ([SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md)). Es la cifra que mejor representa que el producto está haciendo lo que debe, y que el equipo puede mover.
+La **métrica norte** (*north star metric*) es la medida única de resultado que resume el valor entregado y orienta las decisiones del equipo ([SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md)). Es la cifra que mejor representa que el producto está haciendo lo que debe, y que el equipo puede mover.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Orienta decisiones de todo el equipo; si no representa valor, orienta mal a todo
 
 ## Cómo funciona
 
-[SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md) pide tres propiedades. Debe ser un **resultado y no una actividad** ([SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md)): cambio en lo que consiguen las personas, no movimiento dentro del producto. Debe ser **calculable**, con definición explícita (numerador, denominador, ventana y filtros). Y debe ser **sensible al cambio**: moverse cuando el equipo mejora algo, en un plazo útil para decidir.
+[SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md) pide tres propiedades. Debe ser un **resultado y no una actividad** ([SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md)): cambio en lo que consiguen las personas, no movimiento dentro del producto. Debe ser **calculable**, con definición explícita (numerador, denominador, ventana y filtros). Y debe ser **sensible al cambio**: moverse cuando el equipo mejora algo, en un plazo útil para decidir.
 
 En la plataforma de entregas, «entregas aceptadas a tiempo por estudiante activo de la semana» es un candidato: es resultado (la entrega fue aceptada y a tiempo), está definida con denominador explícito y responde a mejoras del flujo. «Sesiones» no lo es: es actividad, puede subir sin valor.
 
@@ -24,7 +24,7 @@ Otro fallo que la clase señala: la métrica norte cambia de tendencia sin razó
 
 ## Ejemplo
 
-Definición: numerador, entregas aceptadas antes del plazo en la semana; denominador, estudiantes con al menos una entrega aceptada o intento en la semana; ventana, semanal. Guardas: tasa de reclamos de nota por entrega no debe subir más de 10 %; tiempo de respuesta de la subida p95 no debe superar 3 s. Si un experimento sube la norte un 5 % pero los reclamos suben un 15 %, se detiene. (Definición ilustrativa en el estilo de [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md).)
+Definición: numerador, entregas aceptadas antes del plazo en la semana; denominador, estudiantes con al menos una entrega aceptada o intento en la semana; ventana, semanal. Guardas: tasa de reclamos de nota por entrega no debe subir más de 10 %; tiempo de respuesta de la subida p95 no debe superar 3 s. Si un experimento sube la norte un 5 % pero los reclamos suben un 15 %, se detiene. (Definición ilustrativa en el estilo de [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ Un producto con propósitos muy distintos (varios trabajos) difícilmente se res
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-138](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-138-experimentos-sesgos-y-causalidad-basica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C006](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c006-experimentos-sesgos-y-causalidad-basica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Medida](./medida.md), [Resultado](../r/resultado.md), [Valor](../v/valor.md), [Corrección por comparaciones múltiples](../c/correccion-por-comparaciones-multiples.md), [Descomposición](../d/descomposicion.md), [Guarda](../g/guarda.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ Un producto con propósitos muy distintos (varios trabajos) difícilmente se res
 
 **Se define o se desarrolla en:**
 
-- [SE-139 — North Star, guardrails y métricas contrarias](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C007 — North Star, guardrails y métricas contrarias](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md), [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md), [SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md).
+[SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md), [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md), [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,15 +6,15 @@
 
 ## Definición
 
-El **descarte de carga** (*load shedding*) es el rechazo deliberado de solicitudes cuando la demanda supera la capacidad. Es la definición de trabajo de [SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md). El principio es que, cuando la carga excede lo que el sistema puede atender, algo no se va a atender; la única pregunta es qué, y si se decide de antemano o se deja al azar.
+El **descarte de carga** (*load shedding*) es el rechazo deliberado de solicitudes cuando la demanda supera la capacidad. Es la definición de trabajo de [SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md). El principio es que, cuando la carga excede lo que el sistema puede atender, algo no se va a atender; la única pregunta es qué, y si se decide de antemano o se deja al azar.
 
 ## Por qué importa
 
-Cambia el comportamiento ante el peor momento. Sin control, el sistema intenta atenderlo todo: las colas crecen, casi nada llega a tiempo y además trabaja para clientes que ya se fueron ([SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md)). El resultado es peor que rechazar a algunos, porque degrada a *todos*. Descartar a propósito protege la latencia de lo que entra y deja elegir qué se sacrifica.
+Cambia el comportamiento ante el peor momento. Sin control, el sistema intenta atenderlo todo: las colas crecen, casi nada llega a tiempo y además trabaja para clientes que ya se fueron ([SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md)). El resultado es peor que rechazar a algunos, porque degrada a *todos*. Descartar a propósito protege la latencia de lo que entra y deja elegir qué se sacrifica.
 
 ## Cómo funciona
 
-[SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) describe dos niveles:
+[SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) describe dos niveles:
 
 - **Cola acotada:** rechaza lo que excede un límite. Protege la latencia de lo aceptado, pero no distingue entre solicitudes.
 - **Descarte por prioridad:** atiende primero lo crítico (entregar una tarea) y rechaza antes lo secundario (listar el historial).
@@ -25,7 +25,7 @@ La causa de que funcione está en la ley de Little: con capacidad fija, una cola
 
 ## Ejemplo
 
-Ilustración sobre la API de entregas de [SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) (sus experimentos usan tiempo virtual y semillas fijas): si la demanda supera la capacidad y no hay descarte, la cola crece y la latencia de todo se dispara. Con cola acotada, lo aceptado conserva su latencia y el resto recibe un rechazo inmediato. Con descarte por prioridad, entregar una tarea sigue funcionando mientras se rechaza antes listar el historial. Un rechazo de la forma siguiente cuesta casi nada y ordena el reintento:
+Ilustración sobre la API de entregas de [SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) (sus experimentos usan tiempo virtual y semillas fijas): si la demanda supera la capacidad y no hay descarte, la cola crece y la latencia de todo se dispara. Con cola acotada, lo aceptado conserva su latencia y el resto recibe un rechazo inmediato. Con descarte por prioridad, entregar una tarea sigue funcionando mientras se rechaza antes listar el historial. Un rechazo de la forma siguiente cuesta casi nada y ordena el reintento:
 
 ```text
 HTTP/1.1 429 Too Many Requests
@@ -34,18 +34,18 @@ Retry-After: 5
 
 ## Errores y confusiones comunes
 
-- **Una dependencia secundaria tumba la función principal.** Causa: pool compartido; corrección: mamparos por dependencia o por criticidad ([SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md)).
+- **Una dependencia secundaria tumba la función principal.** Causa: pool compartido; corrección: mamparos por dependencia o por criticidad ([SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md)).
 - **El interruptor se abre y cierra sin parar.** Umbral demasiado bajo para fallos aleatorios: subirlo o usar una ventana con fracción de fallos.
 - **Descartar sin avisar al cliente.** Un error genérico invita a reintentar de inmediato.
 - **Confundirlo con el cortacircuitos.** El cortacircuitos deja de *llamar* a una dependencia enferma; el descarte rechaza solicitudes que *entran*.
 
 ## Límites y cuándo no aplica
 
-[SE-439](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) es operativa para la API de entregas y sus experimentos usan tiempo virtual, con resultados idénticos en Windows y Ubuntu (WSL2), no tráfico real. Descartar exige poder clasificar bien: si la prioridad está mal asignada, se sacrifica lo crítico. No sustituye a aumentar capacidad cuando la demanda sostenida la supera; solo da tiempo y evita el colapso. Y requiere clientes que respeten la señal de espera: sin ello, el rechazo se convierte en tormenta de reintentos.
+[SE-P36-C007](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) es operativa para la API de entregas y sus experimentos usan tiempo virtual, con resultados idénticos en Windows y Ubuntu (WSL2), no tráfico real. Descartar exige poder clasificar bien: si la prioridad está mal asignada, se sacrifica lo crítico. No sustituye a aumentar capacidad cuando la demanda sostenida la supera; solo da tiempo y evita el colapso. Y requiere clientes que respeten la señal de espera: sin ello, el rechazo se convierte en tormenta de reintentos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-438](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-438-timeouts-retries-backoff-y-jitter/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P36-C006](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c006-timeouts-retries-backoff-y-jitter/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Capacidad](../c/capacidad.md), [Bulkhead](../b/bulkhead.md), [Circuit breaker](../c/circuit-breaker.md), [Criticidad](../c/criticidad.md), [Degradación elegante](./degradacion-elegante.md), [Interruptor de circuito](../i/interruptor-de-circuito.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,11 +53,11 @@ Retry-After: 5
 
 **Se define o se desarrolla en:**
 
-- [SE-439 — Circuit breakers, bulkheads y degradación](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P36-C007 — Circuit breakers, bulkheads y degradación](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-507](../../../classes/part-42-ingenieria-del-caos/se-507-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-443](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-443-taller-someter-un-sistema-a-presion-controlada/README.md).
+[SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md), [SE-P42-C003](../../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-P36-C011](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c011-taller-someter-un-sistema-a-presion-controlada/README.md).
 
 **Aparece en los casos de estudio:** [Stripe](../../../casos/exito/stripe.md).
 

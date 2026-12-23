@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **temperatura** es el parámetro de muestreo de un modelo de lenguaje que concentra o reparte la probabilidad entre las continuaciones posibles ([SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md)).
+La **temperatura** es el parámetro de muestreo de un modelo de lenguaje que concentra o reparte la probabilidad entre las continuaciones posibles ([SE-P46-C001](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md)).
 
 ## Por qué importa
 
-Un modelo recibe un contexto y calcula una distribución de probabilidad sobre el siguiente símbolo; se elige uno, se añade y se repite. De ahí [SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md) deduce: la salida no es una consulta a una base de hechos, es la continuación *probable* de un texto, y una continuación probable puede ser falsa. La temperatura decide cuánto se arriesga al elegir.
+Un modelo recibe un contexto y calcula una distribución de probabilidad sobre el siguiente símbolo; se elige uno, se añade y se repite. De ahí [SE-P46-C001](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md) deduce: la salida no es una consulta a una base de hechos, es la continuación *probable* de un texto, y una continuación probable puede ser falsa. La temperatura decide cuánto se arriesga al elegir.
 
 ## Cómo funciona
 
@@ -22,7 +22,7 @@ Para extraer un campo estructurado se usa temperatura baja; para generar variant
 
 ## Errores y confusiones comunes
 
-- **Creer que temperatura cero da la respuesta correcta.** [SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md): es la más probable, no la correcta; da repetibilidad, no corrección.
+- **Creer que temperatura cero da la respuesta correcta.** [SE-P46-C001](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md): es la más probable, no la correcta; da repetibilidad, no corrección.
 - **Se acepta una respuesta porque «suena segura».** Tono no es calibración; medir acierto por tramos con tareas del equipo.
 - **Votar entre varias respuestas y confirmar un error.** Los errores están correlacionados; añadir un comprobador externo.
 
@@ -32,7 +32,7 @@ La temperatura no existe como control en todos los modelos o servicios. No susti
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-540](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-540-proyecto-dossier-profesional-defendible/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C012](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c012-proyecto-dossier-profesional-defendible/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Muestreo](../m/muestreo.md), [Parámetro](../p/parametro.md), [Calibración](../c/calibracion.md), [Confabulación](../c/confabulacion.md), [Modelo generativo](../m/modelo-generativo.md), [Modo de fallo](../m/modo-de-fallo.md).
 - **Se confunde con:** Obtienes la respuesta más probable según el modelo, que no es lo mismo que la correcta; y aun con temperatura cero algunos servicios devuelven variaciones por otras fuentes de no determinismo.
 
@@ -40,11 +40,11 @@ La temperatura no existe como control en todos los modelos o servicios. No susti
 
 **Se define o se desarrolla en:**
 
-- [SE-553 — Capacidades y límites de los modelos generativos](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
+- [SE-P46-C001 — Capacidades y límites de los modelos generativos](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
 
 **También se usa en** (17 clases más lo mencionan; las que más):
 
-[SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md), [SE-454](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-454-verificacion-y-cobertura-mc-dc-hil-y-sil/README.md), [SE-273](../../../classes/part-22-embedded-iot-y-tiempo-real/se-273-edge-gateways-y-procesamiento-local/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-446](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-446-iec-61508-y-niveles-de-integridad-de-seguridad/README.md), [SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md), [SE-275](../../../classes/part-22-embedded-iot-y-tiempo-real/se-275-taller-modelar-fallos-fisicos-y-digitales/README.md), [SE-452](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-452-codificacion-segura-misra-y-cert/README.md).
+[SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md), [SE-P37-C010](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c010-verificacion-y-cobertura-mc-dc-hil-y-sil/README.md), [SE-P22-C009](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c009-edge-gateways-y-procesamiento-local/README.md), [SE-P37-C001](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-P37-C002](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c002-iec-61508-y-niveles-de-integridad-de-seguridad/README.md), [SE-P22-C005](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md), [SE-P22-C011](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/README.md), [SE-P37-C008](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c008-codificacion-segura-misra-y-cert/README.md).
 
 ## Sinónimos y traducción
 

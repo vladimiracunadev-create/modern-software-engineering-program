@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P04-C004",
+  "mode": "class",
+  "environment": "editor, Python opcional y diagramas Mermaid",
+  "duration_hours": 4,
+  "steps": [
+    "state-preconditions",
+    "state-subset-invariant",
+    "state-postcondition",
+    "inject-incomplete-outcome",
+    "reject-unauthorized-test",
+    "exhaust-budget"
+  ],
+  "outputs": [
+    "contracts.md",
+    "negative-cases.json",
+    "invariant-check.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "MIT-MATH-CS",
+    "SWEBOK-4A"
+  ]
+}

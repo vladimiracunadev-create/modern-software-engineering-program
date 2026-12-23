@@ -6,11 +6,11 @@
 
 ## Definición
 
-Un **release candidate** (RC, candidato a versión) es, en el proyecto de [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), una versión **candidata a publicarse tal cual**: se construye con **artefactos inmutables**, con *changelog*, **hashes** y **guía de migración**, y se somete a verificación completa. Si no aparecen problemas, ese mismo artefacto es el que se publica como versión final. En versionado semántico, un RC se publica como *prerelease* (por ejemplo `1.3.0rc1`). Es un uso estándar del término en distribución de software; el programa añade el rigor de verificar exactamente lo que se entrega.
+Un **release candidate** (RC, candidato a versión) es, en el proyecto de [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), una versión **candidata a publicarse tal cual**: se construye con **artefactos inmutables**, con *changelog*, **hashes** y **guía de migración**, y se somete a verificación completa. Si no aparecen problemas, ese mismo artefacto es el que se publica como versión final. En versionado semántico, un RC se publica como *prerelease* (por ejemplo `1.3.0rc1`). Es un uso estándar del término en distribución de software; el programa añade el rigor de verificar exactamente lo que se entrega.
 
 ## Por qué importa
 
-El fallo clásico de un lanzamiento es probar una cosa y publicar otra: la suite pasó sobre un árbol de trabajo, pero el artefacto que se sube se construyó después, con otro entorno, y difiere. La decisión que cambia es qué se prueba: **se instala exactamente el artefacto que se pretende publicar**. Y qué ocurre si algo cambia: según [SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), **si cambia un byte tras la prueba, se genera otro *prerelease***, no se «arregla» silenciosamente el anterior.
+El fallo clásico de un lanzamiento es probar una cosa y publicar otra: la suite pasó sobre un árbol de trabajo, pero el artefacto que se sube se construyó después, con otro entorno, y difiere. La decisión que cambia es qué se prueba: **se instala exactamente el artefacto que se pretende publicar**. Y qué ocurre si algo cambia: según [SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md), **si cambia un byte tras la prueba, se genera otro *prerelease***, no se «arregla» silenciosamente el anterior.
 
 ## Cómo funciona
 
@@ -47,7 +47,7 @@ Si una corrección de última hora cambia un archivo, el artefacto cambia, los h
 
 ## Límites y cuándo no aplica
 
-El proyecto acredita un RC dentro de su matriz, no disponibilidad, seguridad ni soporte productivo ([SE-120](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)). Un RC no sustituye la observación posterior a la publicación (monitoreo, reversión). Para bibliotecas de uso interno con un solo consumidor que se actualiza a la vez, el ritual completo puede ser excesivo; se justifica cuando hay consumidores externos que no controlas.
+El proyecto acredita un RC dentro de su matriz, no disponibilidad, seguridad ni soporte productivo ([SE-P09-C012](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md)). Un RC no sustituye la observación posterior a la publicación (monitoreo, reversión). Para bibliotecas de uso interno con un solo consumidor que se actualiza a la vez, el ritual completo puede ser excesivo; se justifica cuando hay consumidores externos que no controlas.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ El proyecto acredita un RC dentro de su matriz, no disponibilidad, seguridad ni 
 
 **Se define o se desarrolla en:**
 
-- [SE-120 — Proyecto: SDK y CLI con compatibilidad verificada](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-120-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P09-C012 — Proyecto: SDK y CLI con compatibilidad verificada](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
 
 ## Sinónimos y traducción
 

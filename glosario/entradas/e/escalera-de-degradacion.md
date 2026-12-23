@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **escalera de degradación** es la secuencia ordenada de estados de menor servicio que adopta un sistema ante un fallo, cada uno con su límite declarado ([SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md)). [SE-599](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-599-taller-elegir-y-degradar-un-patron-agentico/README.md) la usa en el sentido más amplio de secuencia ordenada de niveles de servicio, aplicada a sistemas con modelos de lenguaje.
+Una **escalera de degradación** es la secuencia ordenada de estados de menor servicio que adopta un sistema ante un fallo, cada uno con su límite declarado ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md)). [SE-P49-C011](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c011-taller-elegir-y-degradar-un-patron-agentico/README.md) la usa en el sentido más amplio de secuencia ordenada de niveles de servicio, aplicada a sistemas con modelos de lenguaje.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cuando una dependencia cae, entre «todo funciona» y «error 500» hay peldaño
 
 ## Cómo funciona
 
-[SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) describe tres peldaños:
+[SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) describe tres peldaños:
 
 1. **Servir lecturas obsoletas** de una caché, con una antigüedad máxima declarada y una etiqueta visible.
 2. **Encolar las escrituras** localmente y reenviarlas al volver la dependencia, con un tamaño máximo de cola y una promesa honesta («tu entrega está recibida y se confirmará en unos minutos»).
@@ -26,7 +26,7 @@ La parte delicada es la promesa. Aceptar una entrega que aún no está en la bas
 
 ## Ejemplo
 
-La base de entregas cae durante 60 s. Peldaño 1: la lista de entregas se sirve desde caché con una etiqueta «datos de hace 90 s». Peldaño 2: las nuevas entregas se encolan hasta un máximo de elementos y se responde «recibida». Si la cola se llena, peldaño 3: se rechaza con un mensaje claro. Escenario sintético de [SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) (la caída de 60 s es una construcción del autor).
+La base de entregas cae durante 60 s. Peldaño 1: la lista de entregas se sirve desde caché con una etiqueta «datos de hace 90 s». Peldaño 2: las nuevas entregas se encolan hasta un máximo de elementos y se responde «recibida». Si la cola se llena, peldaño 3: se rechaza con un mensaje claro. Escenario sintético de [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (la caída de 60 s es una construcción del autor).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ La base de entregas cae durante 60 s. Peldaño 1: la lista de entregas se sirve 
 
 ## Límites y cuándo no aplica
 
-[SE-396](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) indica que sus experimentos son deterministas, sin servicio desplegado ni carga real: la caída de 60 s, la sobrecarga del 50 %, la proporción 30/70 y las mutaciones del paquete son construcciones del autor, y el validador se escribió conociendo las mutaciones. La escalera exige que la degradación sea aceptable para el negocio; donde no lo es (por ejemplo, ciertos datos que no pueden estar obsoletos), el único peldaño válido es rechazar.
+[SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) indica que sus experimentos son deterministas, sin servicio desplegado ni carga real: la caída de 60 s, la sobrecarga del 50 %, la proporción 30/70 y las mutaciones del paquete son construcciones del autor, y el validador se escribió conociendo las mutaciones. La escalera exige que la degradación sea aceptable para el negocio; donde no lo es (por ejemplo, ciertos datos que no pueden estar obsoletos), el único peldaño válido es rechazar.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-385](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-385-concurrencia-paralelismo-y-asincronia/README.md), [SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md), [SE-395](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-395-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C001](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md), [SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md), [SE-P32-C011](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Límite declarado](../l/limite-declarado.md), [Estado](./estado.md), [Límite](../l/limite.md), [Secuencia](../s/secuencia.md), [Archivo de límites](../a/archivo-de-limites.md), [Cobertura de un nivel](../c/cobertura-de-un-nivel.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,12 +49,12 @@ La base de entregas cae durante 60 s. Peldaño 1: la lista de entregas se sirve 
 
 **Se define o se desarrolla en:**
 
-- [SE-396 — Proyecto: servicio distribuido con degradación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
-- [SE-599 — Taller: elegir y degradar un patrón agéntico](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-599-taller-elegir-y-degradar-un-patron-agentico/README.md) — [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md), Patrones agénticos y sistemas con LLM.
+- [SE-P32-C012 — Proyecto: servicio distribuido con degradación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
+- [SE-P49-C011 — Taller: elegir y degradar un patrón agéntico](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c011-taller-elegir-y-degradar-un-patron-agentico/README.md) — [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md), Patrones agénticos y sistemas con LLM.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-600](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-600-proyecto-sistema-con-llm-evaluado-y-operable/README.md).
+[SE-P49-C012](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c012-proyecto-sistema-con-llm-evaluado-y-operable/README.md).
 
 ## Sinónimos y traducción
 

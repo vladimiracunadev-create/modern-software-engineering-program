@@ -6,11 +6,11 @@
 
 ## Definición
 
-Una **prueba unitaria** es la comprobación de una unidad pequeña cuyo resultado no depende de recursos que la prueba no controla ([SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md)). Llama a la unidad (una función o una clase pequeña) con una entrada conocida y afirma algo sobre el resultado o el efecto visible.
+Una **prueba unitaria** es la comprobación de una unidad pequeña cuyo resultado no depende de recursos que la prueba no controla ([SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md)). Llama a la unidad (una función o una clase pequeña) con una entrada conocida y afirma algo sobre el resultado o el efecto visible.
 
 ## Por qué importa
 
-Es la prueba más barata y rápida, y la base de la pirámide, pero solo vale por lo que *protege*. [SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md) lo dice así: ejecutar una línea no es comprobarla; una prueba sin aserciones, o con una aserción que no puede fallar, «cubre» código sin protegerlo.
+Es la prueba más barata y rápida, y la base de la pirámide, pero solo vale por lo que *protege*. [SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md) lo dice así: ejecutar una línea no es comprobarla; una prueba sin aserciones, o con una aserción que no puede fallar, «cubre» código sin protegerlo.
 
 ## Cómo funciona
 
@@ -28,7 +28,7 @@ Los valores 4,0 y 3,9 están en la frontera; una prueba con solo 6,0 no detectar
 
 ## Errores y confusiones comunes
 
-- **La cobertura es 100 % y un cambio de operador no rompe ninguna prueba.** Casos típicos sin valores de frontera; tabla de fronteras y medida con mutantes ([SE-422](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md)).
+- **La cobertura es 100 % y un cambio de operador no rompe ninguna prueba.** Casos típicos sin valores de frontera; tabla de fronteras y medida con mutantes ([SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md)).
 - **Una prueba falla de vez en cuando sin cambios en el código.** Depende del reloj, del azar o del orden; inyectar la hora y la semilla.
 
 ## Límites y cuándo no aplica
@@ -37,7 +37,7 @@ No ve defectos de integración entre piezas (para eso, pruebas de integración y
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-421](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-421-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P35-C001](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c001-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Recurso](../r/recurso.md), [Resultado](../r/resultado.md), [Costura](../c/costura.md), [Frontera](../f/frontera.md), [Mutante equivalente](../m/mutante-equivalente.md), [Variante defectuosa](../v/variante-defectuosa.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ No ve defectos de integración entre piezas (para eso, pruebas de integración y
 
 **Se define o se desarrolla en:**
 
-- [SE-422 — Pruebas unitarias y diseño testable](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-422-pruebas-unitarias-y-diseno-testable/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
+- [SE-P35-C002 — Pruebas unitarias y diseño testable](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 
 **También se usa en** (22 clases más lo mencionan; las que más):
 
-[SE-119](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/README.md), [SE-421](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-421-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md), [SE-188](../../../classes/part-15-procesos-planificacion-y-estimacion/se-188-definition-of-ready-done-y-aceptacion/README.md), [SE-423](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-423-integracion-componentes-y-contratos/README.md), [SE-323](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-323-taller-refactorizar-con-patrones-y-medir-su-costo/README.md), [SE-519](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-519-pruebas-de-caracterizacion-y-seams/README.md), [SE-006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-012](../../../classes/part-00-ingenieria-de-software-como-profesion/se-012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md).
+[SE-P09-C011](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md), [SE-P35-C001](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c001-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md), [SE-P15-C008](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c008-definition-of-ready-done-y-aceptacion/README.md), [SE-P35-C003](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c003-integracion-componentes-y-contratos/README.md), [SE-P26-C011](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c011-taller-refactorizar-con-patrones-y-medir-su-costo/README.md), [SE-P43-C003](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c003-pruebas-de-caracterizacion-y-seams/README.md), [SE-P00-C006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-P00-C012](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md).
 
 **Aparece en los casos de estudio:** [Therac-25](../../../casos/fallo/therac-25.md).
 

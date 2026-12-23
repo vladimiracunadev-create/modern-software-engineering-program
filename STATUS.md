@@ -8,12 +8,12 @@ Este archivo es generado por `scripts/build_phase2.py`. No editar manualmente.
 | Etapas | 8 especificadas |
 | Partes | 52 desarrolladas (00–51) |
 | Clases | 624 desarrolladas |
-| Contenido desarrollado | Partes [00](./classes/part-00-ingenieria-de-software-como-profesion/README.md)–[51](./classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md) (`SE-001`–`SE-624`), pendiente de revisión editorial humana independiente |
+| Contenido desarrollado | Partes [00](./classes/part-00-ingenieria-de-software-como-profesion/README.md)–[51](./classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md) (`SE-P00-C001`–`SE-P51-C012`), pendiente de revisión editorial humana independiente |
 | Borradores publicados | ninguno |
 | Estructura pendiente | ninguna |
-| Alcance de fase 3 | 180 clases (`SE-001`–`SE-180`) |
+| Alcance de fase 3 | 180 clases (`SE-P00-C001`–`SE-P14-C012`) |
 | Alcance de fase 4 | 180 clases (Partes [15](./classes/part-15-procesos-planificacion-y-estimacion/README.md)–[22](./classes/part-22-embedded-iot-y-tiempo-real/README.md), [24](./classes/part-24-software-especializado-y-dominios/README.md)–[25](./classes/part-25-diseno-patrones-y-refactorizacion/README.md), [27](./classes/part-27-arquitectura-de-software-y-dominio/README.md), [29](./classes/part-29-datos-persistencia-y-recuperacion/README.md) y [31](./classes/part-31-integracion-eventos-y-mensajeria/README.md)–[33](./classes/part-33-cloud-plataforma-e-infraestructura/README.md)) |
-| Horas | 2.808 estimadas; pendientes de validación por contenido |
+| Horas | 2.806 estimadas; pendientes de validación por contenido |
 | Metadatos de clase | 624 archivos generados |
 | Registro bibliográfico | 624 entradas sembradas desde fuentes base |
 | Rutas profesionales | 47 guías con responsabilidades, límites, recorrido y evidencia |

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P03-C004",
+  "mode": "class",
+  "environment": "navegador, curl y utilidades de diagnóstico de red",
+  "duration_hours": 4,
+  "steps": [
+    "list-required-guarantees",
+    "compare-transport-semantics",
+    "run-connect-timeout-loss",
+    "bound-deadline",
+    "justify-safe-retry",
+    "construct-nonidempotent-counterexample"
+  ],
+  "outputs": [
+    "transport-decision.md",
+    "retry-matrix.json",
+    "unknown-outcome.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "RFC-8200",
+    "RFC-8446",
+    "RFC-9000",
+    "RFC-9110"
+  ]
+}

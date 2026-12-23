@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P04-C003",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "sets, relations, functions and graphs are selected by the question and multiplicity they preserve"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "a cycle terminates through visited state and is not silently treated as a hierarchy"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

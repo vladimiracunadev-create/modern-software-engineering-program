@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **clave sustituta** es un identificador generado por el modelo, distinto de la clave de negocio, que identifica una fila de forma estable y no tiene significado de negocio ([SE-349](../../../classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/README.md), [SE-363](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-363-modelado-analitico-hechos-dimensiones-y-granularidad/README.md)). Puede ser un entero secuencial, un identificador aleatorio o un hash. Se contrapone a la clave **natural**, que sale de los datos del dominio.
+Una **clave sustituta** es un identificador generado por el modelo, distinto de la clave de negocio, que identifica una fila de forma estable y no tiene significado de negocio ([SE-P29-C001](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md), [SE-P30-C003](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c003-modelado-analitico-hechos-dimensiones-y-granularidad/README.md)). Puede ser un entero secuencial, un identificador aleatorio o un hash. Se contrapone a la clave **natural**, que sale de los datos del dominio.
 
 ## Por qué importa
 
@@ -14,9 +14,9 @@ Toda fila necesita algo que la identifique y no cambie. El correo de un estudian
 
 ## Cómo funciona
 
-[SE-349](../../../classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/README.md) explica por qué funciona: la clave sustituta no significa nada, y por eso no tiene motivo para cambiar. El dato natural puede modificarse sin tocar las referencias. El costo es doble: oculta duplicados si no se añade además una **restricción de unicidad** sobre el dato natural, y su elección entre entero y UUID, que parece estética, tiene costos medibles de espacio, de orden de inserción y de exposición (un entero secuencial revela cuántas entregas hay).
+[SE-P29-C001](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md) explica por qué funciona: la clave sustituta no significa nada, y por eso no tiene motivo para cambiar. El dato natural puede modificarse sin tocar las referencias. El costo es doble: oculta duplicados si no se añade además una **restricción de unicidad** sobre el dato natural, y su elección entre entero y UUID, que parece estética, tiene costos medibles de espacio, de orden de inserción y de exposición (un entero secuencial revela cuántas entregas hay).
 
-[SE-363](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-363-modelado-analitico-hechos-dimensiones-y-granularidad/README.md) lleva la idea a la ingeniería de datos. La clave de negocio del sistema operacional puede cambiar, repetirse entre sistemas o reutilizarse. Una clave sustituta aísla las tablas analíticas de esos cambios y permite **varias versiones de la misma entidad**, una por fila de la dimensión con historia. Ese aislamiento tiene un costo operativo: cada carga debe resolver de clave de negocio a clave sustituta, y los hechos sin dimensión (huérfanos) necesitan una fila especial «desconocido» para no desaparecer en una unión interna.
+[SE-P30-C003](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c003-modelado-analitico-hechos-dimensiones-y-granularidad/README.md) lleva la idea a la ingeniería de datos. La clave de negocio del sistema operacional puede cambiar, repetirse entre sistemas o reutilizarse. Una clave sustituta aísla las tablas analíticas de esos cambios y permite **varias versiones de la misma entidad**, una por fila de la dimensión con historia. Ese aislamiento tiene un costo operativo: cada carga debe resolver de clave de negocio a clave sustituta, y los hechos sin dimensión (huérfanos) necesitan una fila especial «desconocido» para no desaparecer en una unión interna.
 
 ## Ejemplo
 
@@ -35,7 +35,7 @@ No siempre hace falta: cuando existe una clave natural verdaderamente estable y 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-336](../../../classes/part-27-arquitectura-de-software-y-dominio/se-336-proyecto-arquitectura-defendible-y-verificable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C012](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c012-proyecto-arquitectura-defendible-y-verificable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Clave de negocio](./clave-de-negocio.md), [Modelo](../m/modelo.md), [Abanico de uniones](../a/abanico-de-uniones.md), [Anomalía de actualización](../a/anomalia-de-actualizacion.md), [Cardinalidad](./cardinalidad.md), [Dependencia funcional](../d/dependencia-funcional.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,8 +43,8 @@ No siempre hace falta: cuando existe una clave natural verdaderamente estable y 
 
 **Se define o se desarrolla en:**
 
-- [SE-349 — Modelado conceptual, lógico y físico](../../../classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
-- [SE-363 — Modelado analítico: hechos, dimensiones y granularidad](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-363-modelado-analitico-hechos-dimensiones-y-granularidad/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
+- [SE-P29-C001 — Modelado conceptual, lógico y físico](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P30-C003 — Modelado analítico: hechos, dimensiones y granularidad](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c003-modelado-analitico-hechos-dimensiones-y-granularidad/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
 
 ## Sinónimos y traducción
 

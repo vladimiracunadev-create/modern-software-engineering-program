@@ -8,36 +8,36 @@
 
 Descripción de un trabajo con comando reproducible, resultado con unidades, entorno, decisión y alternativa, enlace a evidencia y límites.
 
-Definición de trabajo de [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md).
+Definición de trabajo de [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md), existe con este propósito: la clase existe para que presentes tu trabajo de modo que otra persona pueda comprobarlo, y para que entiendas cómo se evalúa a una persona ingeniera cuando alguien decide contratarla, ascenderla o confiarle una decisión.
+La clase donde se define, [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md), existe con este propósito: la clase existe para que presentes tu trabajo de modo que otra persona pueda comprobarlo, y para que entiendas cómo se evalúa a una persona ingeniera cuando alguien decide contratarla, ascenderla o confiarle una decisión.
 
 ## Cómo funciona
 
-[SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para el equipo de plataforma educativa. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con las fuentes primarias enlazadas al final.
+[SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para el equipo de plataforma educativa. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con las fuentes primarias enlazadas al final.
 
 ## Ejemplo
 
-Ejemplo de [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md) (sección «Caso conductor»):
+Ejemplo de [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md) (sección «Caso conductor»):
 
-El equipo de plataforma educativa es el caso conductor de la [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md). Esta clase deja el décimo artefacto: entradas de portafolio comprobables, una autoevaluación por niveles y una defensa por profundidad. `SE-539` preguntará cómo se conduce una revisión de una decisión difícil, donde esta defensa se vuelve un ejercicio colectivo, y `SE-540` reunirá todo en un dossier. Cambia después un solo dato, el porcentaje de acierto por azar en las preguntas profundas de 20 % a 50 %, y observa cuánto se acerca la impresión de defender todo a la de declarar el límite.
+El equipo de plataforma educativa es el caso conductor de la [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md). Esta clase deja el décimo artefacto: entradas de portafolio comprobables, una autoevaluación por niveles y una defensa por profundidad. `SE-P44-C011` preguntará cómo se conduce una revisión de una decisión difícil, donde esta defensa se vuelve un ejercicio colectivo, y `SE-P44-C012` reunirá todo en un dossier. Cambia después un solo dato, el porcentaje de acierto por azar en las preguntas profundas de 20 % a 50 %, y observa cuánto se acerca la impresión de defender todo a la de declarar el límite.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md)) son:
 
 - **Nadie puede reproducir mis resultados** — causa: sin comando, versión ni datos. Corrección: incluir comando, entorno y datos sintéticos.
 - **El comité duda de mi alcance** — causa: se describe participación y no autoría. Corrección: atribuir con precisión qué decidiste y hiciste.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md)) son: Las definiciones son operativas para el equipo de plataforma educativa. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con las fuentes primarias enlazadas al final. Se ejecutaron tres experimentos con datos sintéticos y un verificador sobre cuatro entradas escritas por el autor, en Windows y Ubuntu (WSL2), con resultados idénticos.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md)) son: Las definiciones son operativas para el equipo de plataforma educativa. No convierten términos con una historia más amplia en sinónimos y deben contrastarse con las fuentes primarias enlazadas al final. Se ejecutaron tres experimentos con datos sintéticos y un verificador sobre cuatro entradas escritas por el autor, en Windows y Ubuntu (WSL2), con resultados idénticos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-537](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Comando](../c/comando.md), [Enlace](./enlace.md), [Entorno](./entorno.md), [Evidencia](./evidencia.md), [Defensa por profundidad](../d/defensa-por-profundidad.md), [Efecto halo](./efecto-halo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-538 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C010 — Portafolio, entrevistas y defensa profesional](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 ## Sinónimos y traducción
 

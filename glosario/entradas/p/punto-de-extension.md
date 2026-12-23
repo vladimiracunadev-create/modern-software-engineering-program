@@ -6,22 +6,22 @@
 
 ## Definición
 
-Un **punto de extensión** es un lugar declarado de un sistema donde se pueden **añadir variantes o complementos sin editar el código existente**. El programa lo define de tres maneras que coinciden: [SE-115](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/README.md) lo describe como una interfaz con ciclo de vida, errores y compatibilidad definidos; [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), como el lugar donde se pueden añadir variantes sin editar el código existente (la idea de «abierto a la extensión» de SOLID); [SE-338](../../../classes/part-28-estilos-arquitectonicos/se-338-microkernel-y-arquitecturas-de-plugins/README.md), como el lugar declarado donde un complemento puede engancharse. Lo esencial es que está **declarado**: el sistema promete aceptar extensiones allí y en ningún otro sitio.
+Un **punto de extensión** es un lugar declarado de un sistema donde se pueden **añadir variantes o complementos sin editar el código existente**. El programa lo define de tres maneras que coinciden: [SE-P09-C007](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/README.md) lo describe como una interfaz con ciclo de vida, errores y compatibilidad definidos; [SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md), como el lugar donde se pueden añadir variantes sin editar el código existente (la idea de «abierto a la extensión» de SOLID); [SE-P28-C002](../../../classes/part-28-estilos-arquitectonicos/se-p28-c002-microkernel-y-arquitecturas-de-plugins/README.md), como el lugar declarado donde un complemento puede engancharse. Lo esencial es que está **declarado**: el sistema promete aceptar extensiones allí y en ningún otro sitio.
 
 ## Por qué importa
 
-Una cadena de condicionales que crece con cada regla nueva obliga a reabrir la misma función cada vez, con el riesgo de romper lo existente. Un punto de extensión mueve esa variabilidad a un lugar estable. [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) documenta el síntoma: cada regla nueva reabre la misma función por una cadena de condicionales sin punto de extensión; la corrección es registrar reglas y escribir la política de combinación en un solo sitio. La decisión que cambia es dónde se paga el costo de añadir una variante: con el punto de extensión, en el archivo nuevo; sin él, en el núcleo.
+Una cadena de condicionales que crece con cada regla nueva obliga a reabrir la misma función cada vez, con el riesgo de romper lo existente. Un punto de extensión mueve esa variabilidad a un lugar estable. [SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) documenta el síntoma: cada regla nueva reabre la misma función por una cadena de condicionales sin punto de extensión; la corrección es registrar reglas y escribir la política de combinación en un solo sitio. La decisión que cambia es dónde se paga el costo de añadir una variante: con el punto de extensión, en el archivo nuevo; sin él, en el núcleo.
 
 ## Cómo funciona
 
-Un punto de extensión define cuatro cosas ([SE-115](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/README.md)):
+Un punto de extensión define cuatro cosas ([SE-P09-C007](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/README.md)):
 
 - **Interfaz:** qué debe ofrecer un complemento (qué funciones, qué datos).
 - **Ciclo de vida:** cuándo se crea, se activa, se usa y se cierra.
 - **Errores:** qué ocurre si el complemento falla o lanza una excepción, sin derribar al anfitrión.
 - **Compatibilidad:** qué versión del contrato soporta cada complemento y cuál es la política de cambios.
 
-Es **más estrecho que exponer los internos**: en lugar de dejar que los complementos modifiquen cualquier parte del sistema, se les da una superficie pequeña y estable. Esa estrechez es lo que permite evolucionar el sistema sin romper complementos. [SE-115](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/README.md) advierte que los *hooks* (ganchos) **sin orden o reentrancia documentada producen interacciones invisibles entre plugins**: si dos complementos se enganchan al mismo evento, el orden en que se ejecutan y si uno puede disparar al otro cambian el resultado, y nadie lo sabe.
+Es **más estrecho que exponer los internos**: en lugar de dejar que los complementos modifiquen cualquier parte del sistema, se les da una superficie pequeña y estable. Esa estrechez es lo que permite evolucionar el sistema sin romper complementos. [SE-P09-C007](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/README.md) advierte que los *hooks* (ganchos) **sin orden o reentrancia documentada producen interacciones invisibles entre plugins**: si dos complementos se enganchan al mismo evento, el orden en que se ejecutan y si uno puede disparar al otro cambian el resultado, y nadie lo sabe.
 
 ## Ejemplo
 
@@ -42,7 +42,7 @@ def combinar(casos):          # política de combinación: un solo sitio
     return max(casos, key=lambda c: puntaje[c["id"]])
 ```
 
-Añadir una regla de descuento no toca `combinar`. [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) agrega la salvedad: para «añadir una regla» se puede cerrar el cálculo detrás de este punto, pero para «cambiar cómo se combinan las reglas» ese mismo punto no ayuda: la extensión protege solo contra la variación que se previó.
+Añadir una regla de descuento no toca `combinar`. [SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) agrega la salvedad: para «añadir una regla» se puede cerrar el cálculo detrás de este punto, pero para «cambiar cómo se combinan las reglas» ese mismo punto no ayuda: la extensión protege solo contra la variación que se previó.
 
 ## Errores y confusiones comunes
 
@@ -53,7 +53,7 @@ Añadir una regla de descuento no toca `combinar`. [SE-302](../../../classes/par
 
 ## Límites y cuándo no aplica
 
-Con dos o tres variantes previsibles y un solo equipo, un condicional o una interfaz con implementaciones en el mismo repositorio es más simple que un mecanismo de extensión ([SE-338](../../../classes/part-28-estilos-arquitectonicos/se-338-microkernel-y-arquitecturas-de-plugins/README.md)). Cada punto de extensión es una API pública que hay que mantener, documentar y versionar. Si nadie ajeno va a extender el sistema, es complejidad sin retorno.
+Con dos o tres variantes previsibles y un solo equipo, un condicional o una interfaz con implementaciones en el mismo repositorio es más simple que un mecanismo de extensión ([SE-P28-C002](../../../classes/part-28-estilos-arquitectonicos/se-p28-c002-microkernel-y-arquitecturas-de-plugins/README.md)). Cada punto de extensión es una API pública que hay que mantener, documentar y versionar. Si nadie ajeno va a extender el sistema, es complejidad sin retorno.
 
 ## Relación con otros conceptos
 
@@ -65,13 +65,13 @@ Con dos o tres variantes previsibles y un solo equipo, un condicional o una inte
 
 **Se define o se desarrolla en:**
 
-- [SE-115 — Plugins, extensiones y puntos de integración](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
-- [SE-302 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
-- [SE-338 — Microkernel y arquitecturas de plugins](../../../classes/part-28-estilos-arquitectonicos/se-338-microkernel-y-arquitecturas-de-plugins/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
+- [SE-P09-C007 — Plugins, extensiones y puntos de integración](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P28-C002 — Microkernel y arquitecturas de plugins](../../../classes/part-28-estilos-arquitectonicos/se-p28-c002-microkernel-y-arquitecturas-de-plugins/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
 
 **También se usa en** (12 clases más lo mencionan; las que más):
 
-[SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md), [SE-110](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-110-semver-compatibilidad-y-contratos-publicos/README.md), [SE-111](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-111-resolucion-de-dependencias-y-lockfiles/README.md), [SE-112](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-112-paquetes-modulos-y-publicacion/README.md), [SE-113](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-113-cli-flags-configuracion-y-codigos-de-salida/README.md), [SE-114](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-114-scripting-repetible-y-tareas-idempotentes/README.md), [SE-116](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-116-generacion-de-codigo-y-metaprogramacion/README.md), [SE-117](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-117-licencias-procedencia-y-reutilizacion/README.md).
+[SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md), [SE-P09-C002](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c002-semver-compatibilidad-y-contratos-publicos/README.md), [SE-P09-C003](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c003-resolucion-de-dependencias-y-lockfiles/README.md), [SE-P09-C004](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c004-paquetes-modulos-y-publicacion/README.md), [SE-P09-C005](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c005-cli-flags-configuracion-y-codigos-de-salida/README.md), [SE-P09-C006](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c006-scripting-repetible-y-tareas-idempotentes/README.md), [SE-P09-C008](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c008-generacion-de-codigo-y-metaprogramacion/README.md), [SE-P09-C009](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c009-licencias-procedencia-y-reutilizacion/README.md).
 
 ## Sinónimos y traducción
 

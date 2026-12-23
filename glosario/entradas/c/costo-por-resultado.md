@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **costo por resultado útil** es el costo total de operar el servicio dividido por los resultados útiles logrados, por ejemplo entregas aceptadas, y no por las solicitudes recibidas. Es el sentido de [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md) (FinOps de producto). Une el gasto con el valor entregado en una sola razón.
+El **costo por resultado útil** es el costo total de operar el servicio dividido por los resultados útiles logrados, por ejemplo entregas aceptadas, y no por las solicitudes recibidas. Es el sentido de [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md) (FinOps de producto). Une el gasto con el valor entregado en una sola razón.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ Cambia qué se optimiza. El costo por solicitud mezcla fallas y reintentos: una 
 
 El numerador es el costo total de operar el servicio en un periodo (infraestructura, soporte, el reparto del costo compartido). El denominador es el número de resultados que cumplen el criterio de «útil», definido antes de medir. La diferencia con el costo por solicitud importa cuando hay reintentos: cada intento cuesta y solo uno produce resultado, de modo que una tasa de fallas mayor eleva el costo por resultado aunque la infraestructura no cambie.
 
-Esto enlaza con la tasa de aceptación de [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md): si la aceptación baja, el denominador baja y el costo por resultado sube. [SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md) pide medir ambas juntas. El reparto del costo compartido entre centros es una regla explícita, y cambiar una sola regla de reparto modifica la cuota de cada centro, por lo que debe quedar escrita. [SE-141](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-141-portafolio-opciones-y-secuenciacion-de-inversion/README.md) usa estos costos para comparar iniciativas y [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md) los integra en el caso de viabilidad.
+Esto enlaza con la tasa de aceptación de [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md): si la aceptación baja, el denominador baja y el costo por resultado sube. [SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md) pide medir ambas juntas. El reparto del costo compartido entre centros es una regla explícita, y cambiar una sola regla de reparto modifica la cuota de cada centro, por lo que debe quedar escrita. [SE-P11-C009](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c009-portafolio-opciones-y-secuenciacion-de-inversion/README.md) usa estos costos para comparar iniciativas y [SE-P11-C012](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica/README.md) los integra en el caso de viabilidad.
 
 ## Ejemplo
 
@@ -24,7 +24,7 @@ En la plataforma de entregas, un mes con el mismo gasto de infraestructura pasa 
 
 ## Errores y confusiones comunes
 
-- **El costo por resultado sube sin que cambie la infraestructura.** Subieron las fallas y reintentos; medir la tasa de aceptación junto con el costo ([SE-140](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md)).
+- **El costo por resultado sube sin que cambie la infraestructura.** Subieron las fallas y reintentos; medir la tasa de aceptación junto con el costo ([SE-P11-C008](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md)).
 - **Dividir por solicitudes.** Premia el volumen, no el valor.
 - **Definir «útil» después de ver los datos.** Permite ajustar el resultado a la conclusión.
 - **Repartir el costo compartido sin regla escrita.** Las cuotas se vuelven discutibles.
@@ -35,7 +35,7 @@ Requiere una definición estable de «resultado útil»; en productos donde el v
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Costo](./costo.md), [Resultado](../r/resultado.md), [Servicio](../s/servicio.md), [Compromiso de capacidad](./compromiso-de-capacidad.md), [Costo fijo y variable](./costo-fijo-y-variable.md), [Reparto de costo compartido](../r/reparto-de-costo-compartido.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ Requiere una definición estable de «resultado útil»; en productos donde el v
 
 **Se define o se desarrolla en:**
 
-- [SE-140 — FinOps de producto y costo por resultado](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-140-finops-de-producto-y-costo-por-resultado/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C008 — FinOps de producto y costo por resultado](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
 
-[SE-141](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-141-portafolio-opciones-y-secuenciacion-de-inversion/README.md), [SE-139](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-139-north-star-guardrails-y-metricas-contrarias/README.md), [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md), [SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md), [SE-415](../../../classes/part-34-saas-y-plataformas-de-producto/se-415-precios-empaquetado-y-limites-por-plan/README.md).
+[SE-P11-C009](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c009-portafolio-opciones-y-secuenciacion-de-inversion/README.md), [SE-P11-C007](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md), [SE-P11-C012](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica/README.md), [SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md), [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md), [SE-P34-C007](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c007-precios-empaquetado-y-limites-por-plan/README.md).
 
 ## Sinónimos y traducción
 

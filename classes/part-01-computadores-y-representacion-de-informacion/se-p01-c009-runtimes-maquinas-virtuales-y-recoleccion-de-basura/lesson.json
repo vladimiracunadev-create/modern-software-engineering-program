@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P01-C009",
+  "title": "Runtimes, máquinas virtuales y recolección de basura",
+  "stage": "A",
+  "part": "01",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "RISCV-ISA",
+    "UNICODE-18",
+    "PYTHON-3",
+    "JVM-SE27",
+    "LLVM-DOCS",
+    "GSF-SCI"
+  ],
+  "path": "classes/part-01-computadores-y-representacion-de-informacion/se-p01-c009-runtimes-maquinas-virtuales-y-recoleccion-de-basura"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P15-C002",
+  "title": "Agile como principios y no como ceremonia",
+  "stage": "C",
+  "part": "15",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-15-procesos-planificacion-y-estimacion/se-p15-c002-agile-como-principios-y-no-como-ceremonia"
+}

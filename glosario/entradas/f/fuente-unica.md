@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **fuente única** (*single source of truth*) es el lugar donde un dato se escribe una vez; las demás menciones lo enlazan, lo incluyen o se generan desde él ([SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md)). No obliga a que exista un solo documento: obliga a que cada dato tenga un solo lugar donde se escribe.
+La **fuente única** (*single source of truth*) es el lugar donde un dato se escribe una vez; las demás menciones lo enlazan, lo incluyen o se generan desde él ([SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md)). No obliga a que exista un solo documento: obliga a que cada dato tenga un solo lugar donde se escribe.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ Cada copia añade una oportunidad de olvido, y el coste crece con el número de 
 
 En la plataforma de entregas, el tope del 50 % de la penalización vive en la política académica versionada, y las demás páginas lo **citan con enlace**. Cuando el tope cambia, hay un único commit en la fuente; las páginas que lo enlazan se actualizan solas o se marcan para revisar. Las formas de reutilizar sin copiar son tres: **enlazar** (una referencia), **incluir** (una transclusión que muestra el contenido) y **generar** (un artefacto producido desde la fuente, como una referencia generada de la configuración).
 
-[SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md) reconoce **dos excepciones razonables**: una página que debe leerse sin conexión (un PDF para el acta) puede copiar el dato si la copia declara su origen y fecha; y un texto que debe permanecer inalterado por razones de auditoría. En ambos casos la copia no es la fuente, y se comprueba que coincide con ella.
+[SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md) reconoce **dos excepciones razonables**: una página que debe leerse sin conexión (un PDF para el acta) puede copiar el dato si la copia declara su origen y fecha; y un texto que debe permanecer inalterado por razones de auditoría. En ambos casos la copia no es la fuente, y se comprueba que coincide con ella.
 
 Para que funcione hay que **vigilarlo**: un comprobador de enlaces que falle cuando una página cita una fuente inexistente, y una lista de verificación que señale las vistas a revisar cuando la fuente cambia. El síntoma contrario es el de dos páginas con topes de penalización distintos porque el dato se copió en lugar de enlazarse; la corrección es elegir una fuente, enlazar desde las demás y añadir un comprobador de enlaces.
 
@@ -24,7 +24,7 @@ La fuente única se complementa con el inventario de tareas por audiencia: cada 
 
 ## Ejemplo
 
-El tope de penalización está en `politica/penalizacion.md`. La página para estudiantes dice «el descuento tiene un tope (ver la política)» con enlace; la guía para docentes, igual; la referencia de parámetros se genera de la configuración. Al cambiar el tope al 30 %, se edita un solo archivo y la lista de verificación marca las cuatro vistas por revisar. El PDF del acta, que sí copia el valor, lleva la fecha y la versión de la política de la que proviene. (Ilustración del mecanismo de [SE-205](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md).)
+El tope de penalización está en `politica/penalizacion.md`. La página para estudiantes dice «el descuento tiene un tope (ver la política)» con enlace; la guía para docentes, igual; la referencia de parámetros se genera de la configuración. Al cambiar el tope al 30 %, se edita un solo archivo y la lista de verificación marca las cuatro vistas por revisar. El PDF del acta, que sí copia el valor, lleva la fecha y la versión de la política de la que proviene. (Ilustración del mecanismo de [SE-P17-C001](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ Enlazar introduce dependencias: si la fuente se mueve o se borra, los enlaces se
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-204](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-204-proyecto-contribucion-revisable-de-extremo-a-extremo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P16-C012](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c012-proyecto-contribucion-revisable-de-extremo-a-extremo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Audiencia](../a/audiencia.md), [Prueba de recorrido](../p/prueba-de-recorrido.md), [Tarea](../t/tarea.md), [Vista](../v/vista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ Enlazar introduce dependencias: si la fuente se mueve o se borra, los enlaces se
 
 **Se define o se desarrolla en:**
 
-- [SE-205 — Documentación orientada a tareas y audiencias](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
+- [SE-P17-C001 — Documentación orientada a tareas y audiencias](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md) — [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md), Documentación y conocimiento técnico.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-216](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-216-proyecto-portal-documental-versionado/README.md), [SE-232](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-232-estado-componentes-y-gestion-de-datos/README.md), [SE-593](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-593-memoria-y-gestion-de-estado-de-agentes/README.md), [SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md).
+[SE-P17-C012](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c012-proyecto-portal-documental-versionado/README.md), [SE-P19-C004](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c004-estado-componentes-y-gestion-de-datos/README.md), [SE-P49-C005](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c005-memoria-y-gestion-de-estado-de-agentes/README.md), [SE-P46-C001](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md).
 
 ## Sinónimos y traducción
 

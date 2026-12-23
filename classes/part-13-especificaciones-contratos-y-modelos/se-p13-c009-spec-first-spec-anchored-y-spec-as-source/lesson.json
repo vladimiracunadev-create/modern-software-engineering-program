@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P13-C009",
+  "title": "Spec-first, spec-anchored y spec-as-source",
+  "stage": "C",
+  "part": "13",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "OPENAPI-LATEST"
+  ],
+  "path": "classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source"
+}

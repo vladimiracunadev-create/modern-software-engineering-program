@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **nodo completo** de un árbol de métricas es un nodo con nombre, fórmula o fuente, responsable nombrado, decisión que informa y, en la raíz, métrica contraria ([SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md)). Es la unidad de un árbol de métricas, que descompone una métrica raíz (por ejemplo, ingresos o entregas aceptadas) en factores y hojas medibles.
+Un **nodo completo** de un árbol de métricas es un nodo con nombre, fórmula o fuente, responsable nombrado, decisión que informa y, en la raíz, métrica contraria ([SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md)). Es la unidad de un árbol de métricas, que descompone una métrica raíz (por ejemplo, ingresos o entregas aceptadas) en factores y hojas medibles.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un nodo sin responsable, fuente o decisión es una métrica sin dueño ni uso. U
 
 ## Cómo funciona
 
-[SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) enumera los campos de cada nodo:
+[SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) enumera los campos de cada nodo:
 
 - **nombre**;
 - **fórmula** (si el nodo no es hoja, cómo se calcula a partir de sus hijos) o **fuente** (si es hoja, de dónde viene el dato);
@@ -30,7 +30,7 @@ El validador comprueba la completitud de forma mecánica; que la decisión sea r
 
 ## Ejemplo
 
-Raíz: «entregas aceptadas a tiempo por semana» = «estudiantes activos» × «entregas por estudiante» × «tasa de aceptación a tiempo». Nodo hoja «tasa de aceptación a tiempo»: fuente, tabla de entregas; responsable, la coordinadora de producto; decisión que informa, si se revisa el flujo de validación; sin métrica contraria porque no es la raíz. La raíz lleva como contraria la tasa de reclamos. (Árbol ilustrativo en el estilo de [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md).)
+Raíz: «entregas aceptadas a tiempo por semana» = «estudiantes activos» × «entregas por estudiante» × «tasa de aceptación a tiempo». Nodo hoja «tasa de aceptación a tiempo»: fuente, tabla de entregas; responsable, la coordinadora de producto; decisión que informa, si se revisa el flujo de validación; sin métrica contraria porque no es la raíz. La raíz lleva como contraria la tasa de reclamos. (Árbol ilustrativo en el estilo de [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -41,11 +41,11 @@ Raíz: «entregas aceptadas a tiempo por semana» = «estudiantes activos» × �
 
 ## Límites y cuándo no aplica
 
-Un árbol completo no garantiza que las métricas sean las correctas ni que el responsable actúe. El validador de [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) se evaluó con dieciséis mutaciones elegidas por el autor, de modo que su exactitud real es desconocida. Para métricas efímeras de un experimento, la formalidad completa puede ser excesiva.
+Un árbol completo no garantiza que las métricas sean las correctas ni que el responsable actúe. El validador de [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) se evaluó con dieciséis mutaciones elegidas por el autor, de modo que su exactitud real es desconocida. Para métricas efímeras de un experimento, la formalidad completa puede ser excesiva.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-142](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-142-decisiones-reversibles-e-irreversibles/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C010](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c010-decisiones-reversibles-e-irreversibles/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Métrica contraria](../m/metrica-contraria.md), [Métrica](../m/metrica.md), [Raíz](../r/raiz.md), [Árbol de métricas](../a/arbol-de-metricas.md), [Descomposición exacta](../d/descomposicion-exacta.md), [Efecto por costo](../e/efecto-por-costo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -53,7 +53,7 @@ Un árbol completo no garantiza que las métricas sean las correctas ni que el r
 
 **Se define o se desarrolla en:**
 
-- [SE-143 — Taller: diseñar un árbol de métricas](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C011 — Taller: diseñar un árbol de métricas](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 ## Sinónimos y traducción
 

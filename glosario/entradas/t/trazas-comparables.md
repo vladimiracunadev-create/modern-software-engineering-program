@@ -6,11 +6,11 @@
 
 ## Definición
 
-Las **trazas comparables** son, en el taller de [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), registros del razonamiento de un programa que tienen **la misma forma en todas las implementaciones** y por eso pueden contrastarse: se registra la **entrada normalizada, las reglas consideradas, la decisión, el error y los efectos**. Una traza responde a «¿cómo llegó el programa a este resultado?»; que sea *comparable* significa que las cinco versiones de la regla (en cinco paradigmas) la producen con el mismo esquema, aunque la calculen de maneras distintas.
+Las **trazas comparables** son, en el taller de [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), registros del razonamiento de un programa que tienen **la misma forma en todas las implementaciones** y por eso pueden contrastarse: se registra la **entrada normalizada, las reglas consideradas, la decisión, el error y los efectos**. Una traza responde a «¿cómo llegó el programa a este resultado?»; que sea *comparable* significa que las cinco versiones de la regla (en cinco paradigmas) la producen con el mismo esquema, aunque la calculen de maneras distintas.
 
 ## Por qué importa
 
-Dos implementaciones pueden devolver el mismo resultado final por razones distintas, o coincidir **por accidente**. Si solo se compara la salida, esas coincidencias parecen equivalencias. [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) lo dice: **comparar solo el resultado final oculta por qué dos programas coinciden por accidente**. La decisión que cambia es qué se compara: el resultado y el camino. Con trazas comparables, una divergencia aparece en la regla exacta donde las implementaciones empiezan a diferir, en lugar de solo en el resultado, donde puede ya ser tarde para entenderla.
+Dos implementaciones pueden devolver el mismo resultado final por razones distintas, o coincidir **por accidente**. Si solo se compara la salida, esas coincidencias parecen equivalencias. [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) lo dice: **comparar solo el resultado final oculta por qué dos programas coinciden por accidente**. La decisión que cambia es qué se compara: el resultado y el camino. Con trazas comparables, una divergencia aparece en la regla exacta donde las implementaciones empiezan a diferir, en lugar de solo en el resultado, donde puede ya ser tarde para entenderla.
 
 ## Cómo funciona
 
@@ -50,7 +50,7 @@ Si la versión de objetos produce `"reglas"` en otro orden o la versión funcion
 
 ## Límites y cuándo no aplica
 
-El taller compara un cambio y una carga pequeña; no demuestra mantenibilidad a largo plazo ([SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Registrar trazas tiene costo (tiempo, espacio y posible exposición de datos); en producción deben revisarse por privacidad. Para reglas triviales de un solo paso, la traza es redundante con la decisión. Y las trazas muestran qué pasó, no si la regla era la correcta: eso lo da el fixture con resultados esperados.
+El taller compara un cambio y una carga pequeña; no demuestra mantenibilidad a largo plazo ([SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Registrar trazas tiene costo (tiempo, espacio y posible exposición de datos); en producción deben revisarse por privacidad. Para reglas triviales de un solo paso, la traza es redundante con la decisión. Y las trazas muestran qué pasó, no si la regla era la correcta: eso lo da el fixture con resultados esperados.
 
 ## Relación con otros conceptos
 
@@ -62,7 +62,7 @@ El taller compara un cambio y una carga pequeña; no demuestra mantenibilidad a 
 
 **Se define o se desarrolla en:**
 
-- [SE-083 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C011 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

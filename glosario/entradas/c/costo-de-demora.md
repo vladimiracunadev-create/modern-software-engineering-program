@@ -8,25 +8,25 @@
 
 Pérdida por unidad de tiempo que se retrasa la entrega de una iniciativa.
 
-Definición de trabajo de [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md).
+Definición de trabajo de [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md).
 
 ## Por qué importa
 
-En [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md), el tema «Costo de demora y orden» importa porque el orden de ejecución cambia el costo de esperar.
+En [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md), el tema «Costo de demora y orden» importa porque el orden de ejecución cambia el costo de esperar.
 
 ## Cómo funciona
 
-Según [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md):
+Según [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md):
 
 El **costo de demora** de una iniciativa es lo que se pierde por cada unidad de tiempo que tarda en entregarse (ingresos que no llegan, multas que se pagan, riesgo que se mantiene). Con una sola capacidad de ejecución, el orden importa: el costo total de esperar es la suma, para cada iniciativa, de su costo de demora por el tiempo hasta terminarla. Smith demostró en 1956 que se minimiza ejecutando primero las de mayor razón entre costo de demora y duración. Es la lógica de la priorización por **costo de demora dividido por tamaño** que usan marcos como WSJF y que Reinertsen hizo central en el desarrollo de producto.
 
-Según [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md):
+Según [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md):
 
 Escenario hipotético, construido para la clase y sin datos reales. El equipo estima el costo de demora de sus doce iniciativas con quienes las piden: la que evita una multa semanal vale 40 por semana y dura dos semanas; otra, un rediseño de portal, vale 6 por semana y dura ocho. La razón entre costo y duración (20 y 0,75) coloca la primera al inicio, aunque la dirección había pedido el rediseño primero. Calcula el costo de la espera del orden por llegada frente al propuesto y lo presenta como rango, porque las estimaciones son inciertas.
 
 ## Ejemplo
 
-Ejemplo de [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md) (sección «Ejemplo profesional»):
 
 Escenario hipotético, construido para la clase y sin datos reales. El equipo estima el costo de demora de sus doce iniciativas con quienes las piden: la que evita una multa semanal vale 40 por semana y dura dos semanas; otra, un rediseño de portal, vale 6 por semana y dura ocho. La razón entre costo y duración (20 y 0,75) coloca la primera al inicio, aunque la dirección había pedido el rediseño primero. Calcula el costo de la espera del orden por llegada frente al propuesto y lo presenta como rango, porque las estimaciones son inciertas.
 
@@ -34,17 +34,17 @@ Escenario hipotético, construido para la clase y sin datos reales. El equipo es
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Se ejecutan primero las iniciativas más antiguas** — causa: orden por llegada. Corrección: ordenar por costo de demora entre duración. ([SE-537](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md))
+- **Se ejecutan primero las iniciativas más antiguas** — causa: orden por llegada. Corrección: ordenar por costo de demora entre duración. ([SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- El **costo de demora** de una iniciativa es lo que se pierde por cada unidad de tiempo que tarda en entregarse (ingresos que no llegan, multas que se pagan, riesgo que se mantiene). ([SE-537](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md))
+- El **costo de demora** de una iniciativa es lo que se pierde por cada unidad de tiempo que tarda en entregarse (ingresos que no llegan, multas que se pagan, riesgo que se mantiene). ([SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-536](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-536-propiedad-intelectual-contratos-y-etica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P44-C008](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c008-propiedad-intelectual-contratos-y-etica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [CAPEX y OPEX](./capex-y-opex.md), [Punto de equilibrio](../p/punto-de-equilibrio.md), [Tasa interna de retorno](../t/tasa-interna-de-retorno.md), [Valor presente neto](../v/valor-presente-neto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,11 +52,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-537 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C009 — Economía del software y costo total](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-534](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-534-gestion-de-riesgos-y-decisiones-ejecutivas/README.md).
+[SE-P44-C006](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c006-gestion-de-riesgos-y-decisiones-ejecutivas/README.md).
 
 ## Sinónimos y traducción
 

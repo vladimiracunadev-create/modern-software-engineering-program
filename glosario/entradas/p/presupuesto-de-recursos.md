@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **presupuesto de recursos** es el conjunto de límites medibles de tiempo de respuesta, energía y memoria que el producto acepta en un dispositivo de referencia. Es el sentido de [SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md) (rendimiento, batería y recursos limitados). [SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) lo usa en dispositivos embebidos con un matiz: una lista de supuestos de energía, memoria y precisión con las consecuencias de cada uno.
+El **presupuesto de recursos** es el conjunto de límites medibles de tiempo de respuesta, energía y memoria que el producto acepta en un dispositivo de referencia. Es el sentido de [SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md) (rendimiento, batería y recursos limitados). [SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) lo usa en dispositivos embebidos con un matiz: una lista de supuestos de energía, memoria y precisión con las consecuencias de cada uno.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Convierte «rápido» y «ligero» en números con un responsable. Sin un númer
 
 ## Cómo funciona
 
-[SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md): el presupuesto fija
+[SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md): el presupuesto fija
 
 - **cuánto tiempo puede tardar** en responder cada pantalla,
 - **cuánta energía puede gastar** en segundo plano,
@@ -22,18 +22,18 @@ Convierte «rápido» y «ligero» en números con un responsable. Sin un númer
 
 todo medido en un **dispositivo de referencia modesto**. Debe medirse y revisarse, y su cifra depende del dispositivo: la de un equipo de escritorio no sirve para un teléfono. Un presupuesto sin medición automática ni dueño es una intención.
 
-En el mundo embebido ([SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md)), el presupuesto es la lista de supuestos y sus consecuencias: cuánta corriente media consume el dispositivo (determinada por el ciclo de trabajo), cuánta memoria deja libre el firmware y qué precisión numérica se acepta. Cada supuesto se anota con lo que ocurre si no se cumple.
+En el mundo embebido ([SE-P22-C003](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md)), el presupuesto es la lista de supuestos y sus consecuencias: cuánta corriente media consume el dispositivo (determinada por el ciclo de trabajo), cuánta memoria deja libre el firmware y qué precisión numérica se acepta. Cada supuesto se anota con lo que ocurre si no se cumple.
 
 ## Ejemplo
 
-El cliente de entregas de la [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md) deja en [SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md) su presupuesto de recursos y sus decisiones de lista, sincronización y caché. Luego [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) revisa la superficie de seguridad que cada decisión añade, [SE-263](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md) mide diferencias entre dos plataformas y [SE-264](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-264-proyecto-cliente-multiplataforma-con-sincronizacion/README.md) integra el presupuesto en el proyecto. Cambiar una sola decisión, el sondeo cada 5 minutos por notificaciones por empuje, muestra qué cifras cambian: menos despertares y menos energía, con otra dependencia.
+El cliente de entregas de la [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md) deja en [SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md) su presupuesto de recursos y sus decisiones de lista, sincronización y caché. Luego [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) revisa la superficie de seguridad que cada decisión añade, [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md) mide diferencias entre dos plataformas y [SE-P21-C012](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion/README.md) integra el presupuesto en el proyecto. Cambiar una sola decisión, el sondeo cada 5 minutos por notificaciones por empuje, muestra qué cifras cambian: menos despertares y menos energía, con otra dependencia.
 
 ## Errores y confusiones comunes
 
 - **Fijarlo sin dispositivo de referencia** o con el equipo de desarrollo, que es potente.
 - **Medirlo una vez y no revisarlo.**
 - **Un presupuesto sin dueño ni acción al superarlo.**
-- **Confundirlo con el presupuesto de rendimiento web,** que se mide en bytes y métricas de carga ([SE-235](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-235-rendimiento-web-y-presupuestos/README.md)), o con el presupuesto de fotograma, que es un plazo de dibujo.
+- **Confundirlo con el presupuesto de rendimiento web,** que se mide en bytes y métricas de carga ([SE-P19-C007](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md)), o con el presupuesto de fotograma, que es un plazo de dibujo.
 
 ## Límites y cuándo no aplica
 
@@ -41,7 +41,7 @@ El dispositivo de referencia envejece: lo modesto de hoy no lo es en dos años. 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Tiempo de respuesta](../t/tiempo-de-respuesta.md), [Conjunto](../c/conjunto.md), [Consecuencia](../c/consecuencia.md), [Dispositivo](../d/dispositivo.md), [Caché LRU](../c/cache-lru.md), [Ciclo de trabajo](../c/ciclo-de-trabajo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,8 +49,8 @@ El dispositivo de referencia envejece: lo modesto de hoy no lo es en dos años. 
 
 **Se define o se desarrolla en:**
 
-- [SE-261 — Rendimiento, batería y recursos limitados](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
-- [SE-267 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P21-C009 — Rendimiento, batería y recursos limitados](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P22-C003 — Restricciones de memoria, energía y cómputo](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 ## Sinónimos y traducción
 

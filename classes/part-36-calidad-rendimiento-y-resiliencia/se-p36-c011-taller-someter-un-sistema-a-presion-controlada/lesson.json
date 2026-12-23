@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P36-C011",
+  "title": "Taller: someter un sistema a presión controlada",
+  "stage": "F",
+  "part": "36",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c011-taller-someter-un-sistema-a-presion-controlada"
+}

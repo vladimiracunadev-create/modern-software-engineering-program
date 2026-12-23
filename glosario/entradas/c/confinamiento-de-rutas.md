@@ -6,11 +6,11 @@
 
 ## Definición
 
-El **confinamiento de rutas** (*path confinement*) es la comprobación de que una ruta resuelta queda dentro de una carpeta permitida, tras normalizarla. [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) (firma, sandbox y seguridad del cliente) lo presenta como defensa de la debilidad CWE-22 (recorrido de rutas); [SE-570](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/README.md) y [SE-579](../../../classes/part-48-harness-y-agentic-engineering/se-579-herramientas-permisos-y-superficies-de-accion/README.md) lo reutilizan para el agente: resolver la ruta y comprobar que queda dentro de la raíz permitida.
+El **confinamiento de rutas** (*path confinement*) es la comprobación de que una ruta resuelta queda dentro de una carpeta permitida, tras normalizarla. [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) (firma, sandbox y seguridad del cliente) lo presenta como defensa de la debilidad CWE-22 (recorrido de rutas); [SE-P47-C006](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/README.md) y [SE-P48-C003](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c003-herramientas-permisos-y-superficies-de-accion/README.md) lo reutilizan para el agente: resolver la ruta y comprobar que queda dentro de la raíz permitida.
 
 ## Por qué importa
 
-Cuando una aplicación construye una ruta con una entrada externa (un nombre de archivo, un parámetro de una herramienta), esa entrada puede escapar de la carpeta prevista. [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) insiste en que una ruta recibida de fuera debe normalizarse y compararse con la raíz, no filtrarse por apariencia. [SE-570](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/README.md) lo llama el control más repetido y el que más se escribe mal.
+Cuando una aplicación construye una ruta con una entrada externa (un nombre de archivo, un parámetro de una herramienta), esa entrada puede escapar de la carpeta prevista. [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) insiste en que una ruta recibida de fuera debe normalizarse y compararse con la raíz, no filtrarse por apariencia. [SE-P47-C006](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/README.md) lo llama el control más repetido y el que más se escribe mal.
 
 ## Cómo funciona
 
@@ -19,7 +19,7 @@ La debilidad CWE-22 consiste en construir una ruta con entrada externa sin limit
 - **Comprobar el prefijo:** `/datos/curso` también es prefijo de `/datos/curso-secreto`; la carpeta con nombre parecido pasa.
 - **Rechazar `..`:** no cubre separadores distintos (`\` frente a `/`) ni rutas absolutas que reemplazan la base.
 
-La defensa correcta, según [SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md):
+La defensa correcta, según [SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md):
 
 1. **Normalizar** la ruta resultante (resolver `.`, `..` y separadores).
 2. **Comprobar que está dentro de la raíz usando el separador**, es decir, que la raíz seguida del separador es prefijo, o que la ruta es la propia raíz.
@@ -42,13 +42,13 @@ def confinar(raiz: str, pedida: str) -> Path:
     return destino
 ```
 
-[SE-570](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/README.md) lo aplica a los controles del agente del servicio *Avisos*: ganchos, habilidades y confinamiento de rutas, junto con la declaración del entorno donde se ejecuta.
+[SE-P47-C006](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/README.md) lo aplica a los controles del agente del servicio *Avisos*: ganchos, habilidades y confinamiento de rutas, junto con la declaración del entorno donde se ejecuta.
 
 ## Errores y confusiones comunes
 
 - **Comprobar solo el prefijo de texto**, que acepta carpetas de nombre parecido.
 - **Filtrar «..» como cadena**, que ignora rutas absolutas y otros separadores.
-- **Olvidar los enlaces simbólicos** en un disco real ([SE-262](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md)).
+- **Olvidar los enlaces simbólicos** en un disco real ([SE-P21-C010](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md)).
 - **Creer que el confinamiento reemplaza al sandbox:** es una capa, no el aislamiento del proceso.
 
 ## Límites y cuándo no aplica
@@ -57,7 +57,7 @@ La comprobación se hace en un momento y el sistema de archivos puede cambiar de
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-257](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-257-permisos-sensores-y-capacidades-del-dispositivo/README.md), [SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md), [SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P21-C005](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c005-permisos-sensores-y-capacidades-del-dispositivo/README.md), [SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md), [SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Base](../b/base.md), [Raíz](../r/raiz.md), [Resolver](../r/resolver.md), [Ruta](../r/ruta.md), [Entorno aislado](../e/entorno-aislado.md), [Extensión](../e/extension.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -65,13 +65,13 @@ La comprobación se hace en un momento y el sistema de archivos puede cambiar de
 
 **Se define o se desarrolla en:**
 
-- [SE-262 — Firma, sandbox y seguridad del cliente](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
-- [SE-570 — Skills, plugins, hooks y entornos aislados](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
-- [SE-579 — Herramientas, permisos y superficies de acción](../../../classes/part-48-harness-y-agentic-engineering/se-579-herramientas-permisos-y-superficies-de-accion/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
+- [SE-P21-C010 — Firma, sandbox y seguridad del cliente](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P47-C006 — Skills, plugins, hooks y entornos aislados](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-P48-C003 — Herramientas, permisos y superficies de acción](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c003-herramientas-permisos-y-superficies-de-accion/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-569](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-569-agentes-herramientas-permisos-y-limites-de-autoridad/README.md), [SE-576](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-576-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-582](../../../classes/part-48-harness-y-agentic-engineering/se-582-sandboxes-reversibilidad-y-control-de-dano/README.md), [SE-588](../../../classes/part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md).
+[SE-P47-C005](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c005-agentes-herramientas-permisos-y-limites-de-autoridad/README.md), [SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-P48-C006](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c006-sandboxes-reversibilidad-y-control-de-dano/README.md), [SE-P48-C012](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md).
 
 ## Sinónimos y traducción
 

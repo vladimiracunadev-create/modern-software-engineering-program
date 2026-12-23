@@ -1,4 +1,6 @@
-"""Add claim-level pedagogical traceability to Parts 01-09 without deleting drafts.
+"""NOTA HISTÓRICA (ADR-009): escrita con la numeración v3 (SE-NNN); su objetivo —Partes 01–09— ya se cumplió y no se ejecuta. Se conserva como registro.
+
+Add claim-level pedagogical traceability to Parts 01-09 without deleting drafts.
 
 This migration aid inserts a reviewed, class-specific learning purpose and writes a
 machine-readable audit record. It refuses to overwrite an existing traceability section.

@@ -68,7 +68,7 @@ def main() -> int:
             text = readme.read_text(encoding="utf-8")
             if "Pendiente de desarrollar" in text:
                 failures.append(f"unfinished generated content: {lesson['id']}")
-            if lesson["number"] <= 72:
+            if int(part["id"]) <= 5:
                 for marker in (
                     "## Antes de empezar",
                     "## Errores comunes y cómo corregirlos",
@@ -92,7 +92,7 @@ def main() -> int:
                     failures.append(
                         f"guided class lacks an integrated worked case: {lesson['id']}"
                     )
-            if 13 <= lesson["number"] <= 120:
+            if 1 <= int(part["id"]) <= 9:
                 missing_traceability = [
                     marker for marker in PEDAGOGICAL_TRACEABILITY if marker not in text
                 ]

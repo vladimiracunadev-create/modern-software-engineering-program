@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **relleno por lotes** es la actualización de una columna en muchas filas dividida en transacciones cortas e idempotentes ([SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md)). Es el paso de una migración que lleva los datos existentes a la estructura nueva sin bloquear el sistema.
+El **relleno por lotes** es la actualización de una columna en muchas filas dividida en transacciones cortas e idempotentes ([SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md)). Es el paso de una migración que lleva los datos existentes a la estructura nueva sin bloquear el sistema.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Actualizar cien mil filas con una sola sentencia parece lo más simple, pero man
 
 ## Cómo funciona
 
-[SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) explica el daño de la transacción larga según el motor. En uno con **bloqueo de escritura**, los demás escritores esperan todo ese tiempo. En uno con **versiones**, la transacción retiene espacio y retrasa la limpieza. En ambos, la aplicación se degrada mientras dura la migración.
+[SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) explica el daño de la transacción larga según el motor. En uno con **bloqueo de escritura**, los demás escritores esperan todo ese tiempo. En uno con **versiones**, la transacción retiene espacio y retrasa la limpieza. En ambos, la aplicación se degrada mientras dura la migración.
 
 El remedio es **dividir en lotes**: cada uno es una transacción corta que confirma y libera. El tamaño es un equilibrio: lotes pequeños reducen el bloqueo pero aumentan el número de transacciones y la sobrecarga; lotes grandes hacen lo contrario. La clase lo mide en un experimento y propone elegir según el tiempo de bloqueo tolerable.
 
@@ -27,7 +27,7 @@ Es la fase de «migrar» del patrón de expandir y contraer: la estructura nueva
 
 ## Ejemplo
 
-Para rellenar `calificacion` desde `nota` en 100 000 filas, un trabajo procesa 1 000 filas por transacción, actualizando solo las que tienen `calificacion` nula, y avanza por identificador. Si se interrumpe, al relanzarlo solo procesa lo que falta. La aplicación sigue respondiendo porque ninguna transacción dura mucho. Ejemplo de la línea de [SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md).
+Para rellenar `calificacion` desde `nota` en 100 000 filas, un trabajo procesa 1 000 filas por transacción, actualizando solo las que tienen `calificacion` nula, y avanza por identificador. Si se interrumpe, al relanzarlo solo procesa lo que falta. La aplicación sigue respondiendo porque ninguna transacción dura mucho. Ejemplo de la línea de [SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md).
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ Para tablas pequeñas, una sola sentencia puede ser aceptable y más simple. El 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-353](../../../classes/part-29-datos-persistencia-y-recuperacion/se-353-consultas-indices-y-patrones-de-acceso/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C005](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c005-consultas-indices-y-patrones-de-acceso/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Idempotente](../i/idempotente.md), [Transacción](../t/transaccion.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Escritura condicional](../e/escritura-condicional.md), [Expandir y contraer](../e/expandir-y-contraer.md), [Idempotencia](../i/idempotencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,8 +50,8 @@ Para tablas pequeñas, una sola sentencia puede ser aceptable y más simple. El 
 
 **Se define o se desarrolla en:**
 
-- [SE-354 — Migraciones compatibles y evolución de esquema](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
-- [SE-523 — Migraciones de datos sin interrupción](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-523-migraciones-de-datos-sin-interrupcion/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
+- [SE-P29-C006 — Migraciones compatibles y evolución de esquema](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P43-C007 — Migraciones de datos sin interrupción](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c007-migraciones-de-datos-sin-interrupcion/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 
 ## Sinónimos y traducción
 

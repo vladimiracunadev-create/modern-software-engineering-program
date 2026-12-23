@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **vista lógica** es la vista arquitectónica que muestra módulos o componentes y las dependencias *permitidas* entre ellos ([SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md)). Responde a la pregunta «¿qué puedo cambiar sin romper a quién?» y gobierna la modificabilidad.
+La **vista lógica** es la vista arquitectónica que muestra módulos o componentes y las dependencias *permitidas* entre ellos ([SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md)). Responde a la pregunta «¿qué puedo cambiar sin romper a quién?» y gobierna la modificabilidad.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un diagrama de módulos suele leerse como una descripción del sistema, pero des
 
 ## Cómo funciona
 
-[SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md) señala el defecto característico de la vista lógica: **declara lo permitido, no lo que ocurre**. Con el tiempo, el código acumula dependencias que nadie dibujó: un módulo importa algo de otro por comodidad, y el diagrama sigue mostrando las flechas originales. La vista deja de ser un mapa fiel y pasa a ser una ilusión de orden.
+[SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md) señala el defecto característico de la vista lógica: **declara lo permitido, no lo que ocurre**. Con el tiempo, el código acumula dependencias que nadie dibujó: un módulo importa algo de otro por comodidad, y el diagrama sigue mostrando las flechas originales. La vista deja de ser un mapa fiel y pasa a ser una ilusión de orden.
 
 La corrección es tratarla como una regla comprobable: comparar con las dependencias reales del código (un comprobador de importaciones) o con las trazas de ejecución en cada cambio. Hay dos señales de desajuste:
 
@@ -25,7 +25,7 @@ Se relaciona con el monolito modular, que impone justo esta clase de regla con u
 
 ## Ejemplo
 
-La vista lógica dice que Avisos puede depender de Entregas pero no de Calificaciones. Un comprobador recorre las importaciones y detecta que Avisos importa una función interna de Calificaciones, una arista que nadie dibujó. La integración falla hasta que se corrige. Aplicación del principio de [SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md).
+La vista lógica dice que Avisos puede depender de Entregas pero no de Calificaciones. Un comprobador recorre las importaciones y detecta que Avisos importa una función interna de Calificaciones, una arista que nadie dibujó. La integración falla hasta que se corrige. Aplicación del principio de [SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md).
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ La vista lógica solo dice qué dependencias están permitidas, no cuánto se us
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C001](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Dependencia](../d/dependencia.md), [Módulo](../m/modulo.md), [Vista](./vista.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md), [Vista arquitectónica](./vista-arquitectonica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ La vista lógica solo dice qué dependencias están permitidas, no cuánto se us
 
 **Se define o se desarrolla en:**
 
-- [SE-326 — Vistas lógica, runtime, datos y despliegue](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P27-C002 — Vistas lógica, runtime, datos y despliegue](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-327](../../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md), [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-209](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md), [SE-616](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md).
+[SE-P27-C003](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/README.md), [SE-P27-C001](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-P17-C005](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md), [SE-P51-C004](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c004-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md).
 
 **Aparece en los casos de estudio:** [Caída global de Meta](../../../casos/fallo/meta-2021.md).
 

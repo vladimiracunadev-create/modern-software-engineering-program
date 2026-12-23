@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P08-C007",
+  "title": "Entornos virtuales y aislamiento de dependencias",
+  "stage": "B",
+  "part": "08",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "LSP-318",
+    "DAP",
+    "DEVCONTAINERS",
+    "W3C-WCAG"
+  ],
+  "path": "classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias"
+}

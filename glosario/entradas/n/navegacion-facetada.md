@@ -8,21 +8,21 @@
 
 Conjunto de filtros combinables que produce muchas URLs de listas que se solapan.
 
-Definición de trabajo de [SE-238 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md).
+Definición de trabajo de [SE-P19-C010 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-238 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md), existe con este propósito: la clase existe para que trates la descubribilidad como una propiedad técnica de la web con tres etapas distintas (rastrear, indexar, mostrar), con herramientas que controlan cosas distintas (robots.txt, `noindex`, canónicas, mapas del sitio, datos estructurados) y con límites que conviene declarar, de modo que «hacer SEO» no signifique añadir etiquetas sin saber qué problema resuelve cada una.
+La clase donde se define, [SE-P19-C010 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md), existe con este propósito: la clase existe para que trates la descubribilidad como una propiedad técnica de la web con tres etapas distintas (rastrear, indexar, mostrar), con herramientas que controlan cosas distintas (robots.txt, `noindex`, canónicas, mapas del sitio, datos estructurados) y con límites que conviene declarar, de modo que «hacer SEO» no signifique añadir etiquetas sin saber qué problema resuelve cada una.
 
 ## Cómo funciona
 
-Según [SE-238 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md):
+Según [SE-P19-C010 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md):
 
 Una navegación facetada (filtros combinables) produce una explosión de URLs que muestran subconjuntos de lo mismo; un buscador puede gastar su presupuesto de rastreo en ellas sin llegar a lo importante. Se contiene combinando medidas: enlaces de filtro que no se siguen, `canonical` hacia la lista base, `noindex` en las combinaciones sin valor propio, `robots.txt` para patrones que nunca interesan y un orden fijo de parámetros. La canónica es una **señal**, no una orden: el buscador puede ignorarla si la considera incoherente.
 
 ## Ejemplo
 
-Caso medido en la sección «Cuántas URLs expone una navegación facetada» de [SE-238 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md):
+Caso medido en la sección «Cuántas URLs expone una navegación facetada» de [SE-P19-C010 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md):
 
 Se tomó una lista con seis filtros de 4, 5, 6, 3, 7 y 4 valores (más «sin filtro»), tres órdenes y veinte páginas. Con los parámetros siempre en el mismo orden hay 5 × 6 × 7 × 4 × 8 × 5 = **33 600** combinaciones de filtros, y con orden y paginación, **2 016 000** URLs. Si los parámetros pueden llegar en cualquier orden, cada subconjunto de filtros activos admite además todas sus permutaciones y el total es **544 467 960**.
 
@@ -30,17 +30,17 @@ Se tomó una lista con seis filtros de 4, 5, 6, 3, 7 y 4 valores (más «sin fil
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **El rastreador se pierde en filtros** — causa: navegación facetada sin contención. Corrección: orden fijo de parámetros, canónica a la lista base y `noindex` en combinaciones. ([SE-238](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md))
+- **El rastreador se pierde en filtros** — causa: navegación facetada sin contención. Corrección: orden fijo de parámetros, canónica a la lista base y `noindex` en combinaciones. ([SE-P19-C010](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Una navegación facetada (filtros combinables) produce una explosión de URLs que muestran subconjuntos de lo mismo; un buscador puede gastar su presupuesto de rastreo en ellas sin llegar a lo importante. ([SE-238](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md))
+- Una navegación facetada (filtros combinables) produce una explosión de URLs que muestran subconjuntos de lo mismo; un buscador puede gastar su presupuesto de rastreo en ellas sin llegar a lo importante. ([SE-P19-C010](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-237](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P19-C009](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Filtro](../f/filtro.md), [Indexar](../i/indexar.md), [Noindex](./noindex.md), [Rastrear](../r/rastrear.md), [URL canónica](../u/url-canonica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-238 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-238-seo-metadatos-y-descubribilidad/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
+- [SE-P19-C010 — SEO, metadatos y descubribilidad](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 
 ## Sinónimos y traducción
 

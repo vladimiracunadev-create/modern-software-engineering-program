@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **linter** es una herramienta de análisis estático que **detecta patrones sospechosos, usos riesgosos de una API o incumplimientos de convenciones** en el código fuente, sin ejecutarlo. En [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) se distingue de otras herramientas: el compilador (verifica la sintaxis y traduce), el formateador (solo cambia la presentación) y el **verificador de tipos**. El linter aplica reglas sobre la **forma** del código, por ejemplo importaciones sin usar o nombres no definidos; el verificador de tipos razona sobre los tipos declarados y detecta usos incompatibles. Cubren defectos distintos y se complementan.
+Un **linter** es una herramienta de análisis estático que **detecta patrones sospechosos, usos riesgosos de una API o incumplimientos de convenciones** en el código fuente, sin ejecutarlo. En [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) se distingue de otras herramientas: el compilador (verifica la sintaxis y traduce), el formateador (solo cambia la presentación) y el **verificador de tipos**. El linter aplica reglas sobre la **forma** del código, por ejemplo importaciones sin usar o nombres no definidos; el verificador de tipos razona sobre los tipos declarados y detecta usos incompatibles. Cubren defectos distintos y se complementan.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un linter encuentra defectos baratos antes de ejecutar nada: una variable que nu
 
 ## Cómo funciona
 
-El linter analiza el código a un árbol sintáctico y recorre ese árbol comprobando cada **regla**. Cada regla tiene tres rasgos que [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) pide tener presentes:
+El linter analiza el código a un árbol sintáctico y recorre ese árbol comprobando cada **regla**. Cada regla tiene tres rasgos que [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) pide tener presentes:
 
 - **Intención:** qué defecto o convención protege («no dejar variables sin usar»).
 - **Severidad:** si es un error que bloquea o una advertencia.
@@ -38,7 +38,7 @@ La salida del linter apunta a la línea y a la regla. Si en un caso concreto una
 import modulo_con_registro  # noqa: F401  (registra plugins al importarse)
 ```
 
-[SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) documenta un caso inverso: el linter pasa pero hay un defecto conocido porque la regla no está activa; la corrección es revisar el conjunto de reglas y activar la relevante.
+[SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) documenta un caso inverso: el linter pasa pero hay un defecto conocido porque la regla no está activa; la corrección es revisar el conjunto de reglas y activar la relevante.
 
 ## Errores y confusiones comunes
 
@@ -49,7 +49,7 @@ import modulo_con_registro  # noqa: F401  (registra plugins al importarse)
 
 ## Límites y cuándo no aplica
 
-La señal estática no sustituye la experimentación y puede ser ruidosa durante la exploración ([SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md)): en un cuaderno de pruebas, las reglas de estilo estorban. Un linter no detecta errores de lógica ni de comportamiento en tiempo de ejecución; solo patrones reconocibles. Y un conjunto muy grande de reglas puede abrumar; es preferible un conjunto pequeño que se respete a uno exhaustivo que se ignore.
+La señal estática no sustituye la experimentación y puede ser ruidosa durante la exploración ([SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md)): en un cuaderno de pruebas, las reglas de estilo estorban. Un linter no detecta errores de lógica ni de comportamiento en tiempo de ejecución; solo patrones reconocibles. Y un conjunto muy grande de reglas puede abrumar; es preferible un conjunto pequeño que se respete a uno exhaustivo que se ignore.
 
 ## Relación con otros conceptos
 
@@ -61,11 +61,11 @@ La señal estática no sustituye la experimentación y puede ser ruidosa durante
 
 **Se define o se desarrolla en:**
 
-- [SE-100 — Compiladores, linters, formatters y análisis estático](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C004 — Compiladores, linters, formatters y análisis estático](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (22 clases más lo mencionan; las que más):
 
-[SE-163](../../../classes/part-13-especificaciones-contratos-y-modelos/se-163-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md), [SE-212](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-212-docs-as-code-revision-y-publicacion/README.md), [SE-229](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-229-plataforma-web-html-semantico-y-css/README.md), [SE-211](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-211-runbooks-playbooks-y-documentacion-operacional/README.md), [SE-208](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-208-adrs-rfcs-y-registro-de-decisiones/README.md), [SE-345](../../../classes/part-28-estilos-arquitectonicos/se-345-12-factor-y-aplicaciones-nativas-de-la-nube/README.md), [SE-167](../../../classes/part-13-especificaciones-contratos-y-modelos/se-167-taller-convertir-intencion-en-contrato-comprobable/README.md), [SE-394](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/README.md).
+[SE-P13-C007](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c007-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md), [SE-P17-C008](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c008-docs-as-code-revision-y-publicacion/README.md), [SE-P19-C001](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c001-plataforma-web-html-semantico-y-css/README.md), [SE-P17-C007](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c007-runbooks-playbooks-y-documentacion-operacional/README.md), [SE-P17-C004](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c004-adrs-rfcs-y-registro-de-decisiones/README.md), [SE-P28-C009](../../../classes/part-28-estilos-arquitectonicos/se-p28-c009-12-factor-y-aplicaciones-nativas-de-la-nube/README.md), [SE-P13-C011](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c011-taller-convertir-intencion-en-contrato-comprobable/README.md), [SE-P32-C010](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md).
 
 ## Sinónimos y traducción
 

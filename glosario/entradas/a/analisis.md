@@ -6,15 +6,15 @@
 
 ## Definición
 
-En ingeniería de requisitos, **análisis** es el tratamiento del conjunto recogido para encontrar duplicados, conflictos, dependencias y huecos, y convertirlos en decisiones o preguntas. Es el sentido de [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), que lo sitúa tras la elicitación y antes de la especificación y la validación. «Análisis» tiene otros usos en el programa (análisis de impacto, estático, de datos); aquí se trata únicamente de lo que se hace con los requisitos ya recogidos.
+En ingeniería de requisitos, **análisis** es el tratamiento del conjunto recogido para encontrar duplicados, conflictos, dependencias y huecos, y convertirlos en decisiones o preguntas. Es el sentido de [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), que lo sitúa tras la elicitación y antes de la especificación y la validación. «Análisis» tiene otros usos en el programa (análisis de impacto, estático, de datos); aquí se trata únicamente de lo que se hace con los requisitos ya recogidos.
 
 ## Por qué importa
 
-Decide cuándo se descubren los conflictos: antes de comprometer diseño o después. Cada persona consultada ve su parte; solo quien trata lo recogido como conjunto ve que dos partes chocan. [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) lo ilustra con una simulación en la que hablar con todo el mundo cubre apenas el 77 % de lo necesario: recoger más no sustituye a analizar. Un conflicto hallado al analizar cuesta una conversación; hallado en producción cuesta un rediseño.
+Decide cuándo se descubren los conflictos: antes de comprometer diseño o después. Cada persona consultada ve su parte; solo quien trata lo recogido como conjunto ve que dos partes chocan. [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) lo ilustra con una simulación en la que hablar con todo el mundo cubre apenas el 77 % de lo necesario: recoger más no sustituye a analizar. Un conflicto hallado al analizar cuesta una conversación; hallado en producción cuesta un rediseño.
 
 ## Cómo funciona
 
-Analizar es tratar lo recogido como un conjunto, no como una lista. [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) enumera cuatro búsquedas:
+Analizar es tratar lo recogido como un conjunto, no como una lista. [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) enumera cuatro búsquedas:
 
 - **Duplicados:** dos personas piden lo mismo con palabras distintas.
 - **Conflictos:** dos personas piden cosas incompatibles.
@@ -25,11 +25,11 @@ El producto del análisis no es un texto más pulido sino una lista de preguntas
 
 ## Ejemplo
 
-En la plataforma de entregas de [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), los requisitos recogidos de docentes, estudiantes, secretaría y auditoría se cruzan. Retención de datos aparece con dos plazos incompatibles; la solución no la elige quien analiza, sino que se registra como pregunta dirigida a quien tiene la decisión. Mientras no se resuelva, el requisito queda marcado como en conflicto, no como aprobado con un valor arbitrario.
+En la plataforma de entregas de [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), los requisitos recogidos de docentes, estudiantes, secretaría y auditoría se cruzan. Retención de datos aparece con dos plazos incompatibles; la solución no la elige quien analiza, sino que se registra como pregunta dirigida a quien tiene la decisión. Mientras no se resuelva, el requisito queda marcado como en conflicto, no como aprobado con un valor arbitrario.
 
 ## Errores y confusiones comunes
 
-- **Confundir elicitar con analizar.** Hablar con el cliente es una técnica de elicitación; el análisis empieza cuando lo recogido se trata como conjunto ([SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md)).
+- **Confundir elicitar con analizar.** Hablar con el cliente es una técnica de elicitación; el análisis empieza cuando lo recogido se trata como conjunto ([SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md)).
 - **Pulir la redacción en lugar de buscar conflictos.** Mejorar el texto no resuelve la contradicción de fondo.
 - **Resolver el conflicto en silencio.** Elegir un valor sin que decida quien corresponde oculta el problema.
 - **Mezclar requisito y solución.** Dos equipos discuten una frase una hora porque mezcla ambas cosas; la corrección es separar necesidad, requisito y supuesto y registrar el origen de cada uno.
@@ -40,7 +40,7 @@ El análisis solo encuentra lo que está en el conjunto: si la elicitación no r
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C012](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conflicto](../c/conflicto.md), [Conjunto](../c/conjunto.md), [Dependencia](../d/dependencia.md), [Hueco](../h/hueco.md), [Conocimiento tácito y supuestos](../c/conocimiento-tacito-y-supuestos.md), [Elicitación](../e/elicitacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ El análisis solo encuentra lo que está en el conjunto: si la elicitación no r
 
 **Se define o se desarrolla en:**
 
-- [SE-145 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C001 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (371 clases más lo mencionan; las que más):
 
-[SE-451](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md), [SE-455](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-455-taller-analizar-un-fallo-real-frente-a-las-normas/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md), [SE-566](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md), [SE-449](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-449-dispositivos-medicos-iec-62304/README.md), [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md), [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md).
+[SE-P37-C007](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md), [SE-P37-C011](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c011-taller-analizar-un-fallo-real-frente-a-las-normas/README.md), [SE-P37-C001](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-P22-C004](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md), [SE-P47-C002](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md), [SE-P37-C005](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c005-dispositivos-medicos-iec-62304/README.md), [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md), [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [Mercado Libre](../../../casos/exito/mercado-libre.md), [Amazon](../../../casos/exito/amazon.md).
 

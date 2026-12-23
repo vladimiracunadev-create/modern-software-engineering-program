@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **Language Server Protocol** (LSP, protocolo de servidor de lenguaje) es, según [SE-097](../../../classes/part-08-entornos-herramientas-y-depuracion/se-097-editores-ide-y-servidores-de-lenguaje/README.md), un protocolo que **estandariza los mensajes JSON-RPC entre un cliente (el editor) y un servidor de lenguaje** para funciones como completado, ir a la definición, buscar referencias y diagnósticos. Lo define y mantiene Microsoft como especificación abierta. El editor habla con el servidor mediante mensajes de solicitud y respuesta; el servidor entiende el lenguaje de programación y el editor lo presenta. Es un protocolo de comunicación, no un servidor concreto ni un análisis de código.
+El **Language Server Protocol** (LSP, protocolo de servidor de lenguaje) es, según [SE-P08-C001](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c001-editores-ide-y-servidores-de-lenguaje/README.md), un protocolo que **estandariza los mensajes JSON-RPC entre un cliente (el editor) y un servidor de lenguaje** para funciones como completado, ir a la definición, buscar referencias y diagnósticos. Lo define y mantiene Microsoft como especificación abierta. El editor habla con el servidor mediante mensajes de solicitud y respuesta; el servidor entiende el lenguaje de programación y el editor lo presenta. Es un protocolo de comunicación, no un servidor concreto ni un análisis de código.
 
 ## Por qué importa
 
@@ -20,7 +20,7 @@ La comunicación es un diálogo con tres fases:
 2. **Sincronización de documentos:** el cliente notifica que se abrió o cambió un documento, con un **número de versión**, para que el servidor analice el mismo texto que el usuario ve. Si las versiones se desincronizan, los resultados se refieren a un texto distinto.
 3. **Solicitudes y notificaciones:** el cliente pide, por ejemplo, completado en una posición; el servidor responde. El servidor también envía diagnósticos por su cuenta.
 
-[SE-097](../../../classes/part-08-entornos-herramientas-y-depuracion/se-097-editores-ide-y-servidores-de-lenguaje/README.md) precisa un límite: el protocolo **no garantiza la calidad del análisis**. Define cómo se piden y se entregan los resultados, no que sean buenos; un servidor puede responder rápido y mal. Dos síntomas documentados: «el editor no completa» porque se asumió que el servidor ofrecía completado (se revisan las capacidades declaradas en `initialize`) y el editor y la integración continua discrepan por versiones o configuración distintas (se fijan versión y configuración en el repositorio).
+[SE-P08-C001](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c001-editores-ide-y-servidores-de-lenguaje/README.md) precisa un límite: el protocolo **no garantiza la calidad del análisis**. Define cómo se piden y se entregan los resultados, no que sean buenos; un servidor puede responder rápido y mal. Dos síntomas documentados: «el editor no completa» porque se asumió que el servidor ofrecía completado (se revisan las capacidades declaradas en `initialize`) y el editor y la integración continua discrepan por versiones o configuración distintas (se fijan versión y configuración en el repositorio).
 
 ## Ejemplo
 
@@ -43,7 +43,7 @@ Y la respuesta lista los candidatos. Si el servidor no declaró la capacidad de 
 
 ## Límites y cuándo no aplica
 
-Un diagnóstico estático no muestra necesariamente el estado que llevó al fallo ([SE-097](../../../classes/part-08-entornos-herramientas-y-depuracion/se-097-editores-ide-y-servidores-de-lenguaje/README.md)): LSP ofrece análisis sin ejecutar, no depuración. El protocolo cubre funciones de edición de lenguaje, no construcción ni ejecución del proyecto. Para tareas no ligadas a un lenguaje o editores muy simples, la integración puede no compensar el costo de configurarla.
+Un diagnóstico estático no muestra necesariamente el estado que llevó al fallo ([SE-P08-C001](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c001-editores-ide-y-servidores-de-lenguaje/README.md)): LSP ofrece análisis sin ejecutar, no depuración. El protocolo cubre funciones de edición de lenguaje, no construcción ni ejecución del proyecto. Para tareas no ligadas a un lenguaje o editores muy simples, la integración puede no compensar el costo de configurarla.
 
 ## Relación con otros conceptos
 
@@ -55,11 +55,11 @@ Un diagnóstico estático no muestra necesariamente el estado que llevó al fall
 
 **Se define o se desarrolla en:**
 
-- [SE-097 — Editores, IDE y servidores de lenguaje](../../../classes/part-08-entornos-herramientas-y-depuracion/se-097-editores-ide-y-servidores-de-lenguaje/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C001 — Editores, IDE y servidores de lenguaje](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c001-editores-ide-y-servidores-de-lenguaje/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 **También se usa en** (11 clases más lo mencionan; las que más):
 
-[SE-098](../../../classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/README.md), [SE-099](../../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md), [SE-101](../../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-102](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md), [SE-103](../../../classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/README.md), [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md), [SE-105](../../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md).
+[SE-P08-C002](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/README.md), [SE-P08-C003](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/README.md), [SE-P08-C004](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md), [SE-P08-C005](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/README.md), [SE-P08-C006](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md), [SE-P08-C007](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/README.md), [SE-P08-C008](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/README.md), [SE-P08-C009](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/README.md).
 
 ## Sinónimos y traducción
 

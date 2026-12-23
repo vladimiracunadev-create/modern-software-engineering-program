@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P18-C006",
+  "title": "Daemons, servicios y ciclo de vida",
+  "stage": "D",
+  "part": "18",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c006-daemons-servicios-y-ciclo-de-vida"
+}

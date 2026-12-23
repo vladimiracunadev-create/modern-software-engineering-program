@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **separación de funciones** es el principio de que ninguna persona complete sola una actividad crítica ([SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). Es un control de NIST: quien propone un cambio no es quien lo aprueba, quien despliega no puede alterar el registro de auditoría, quien crea usuarios no puede asignarles administración.
+La **separación de funciones** es el principio de que ninguna persona complete sola una actividad crítica ([SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). Es un control de NIST: quien propone un cambio no es quien lo aprueba, quien despliega no puede alterar el registro de auditoría, quien crea usuarios no puede asignarles administración.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Si una sola persona puede iniciar, aprobar y ocultar una acción, un error o un 
 
 ## Cómo funciona
 
-[SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) propone expresar cada **par prohibido** como una regla comprobable sobre los **permisos efectivos**. Ejemplos de pares: proponer y aprobar un cambio; desplegar y alterar el registro de auditoría; crear usuarios y asignarles administración. La regla se evalúa automáticamente contra la configuración de permisos real.
+[SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) propone expresar cada **par prohibido** como una regla comprobable sobre los **permisos efectivos**. Ejemplos de pares: proponer y aprobar un cambio; desplegar y alterar el registro de auditoría; crear usuarios y asignarles administración. La regla se evalúa automáticamente contra la configuración de permisos real.
 
 La dificultad que señala la clase es la **combinación**: un rol puede ser inocuo y la suma de dos, no. Por eso se revisa la **unión** de los roles de cada persona y no cada rol por separado. Una persona con el rol A y el rol B puede tener, en conjunto, los dos permisos que el par prohíbe aunque ninguno de sus roles lo haga individualmente.
 
@@ -22,7 +22,7 @@ Conecta con otros mecanismos del mismo tema. El **acceso de emergencia** es la e
 
 ## Ejemplo
 
-Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción» y «modificar el registro de auditoría». El verificador calcula los permisos efectivos de cada persona (suma de todos sus roles) y detecta que una persona, por pertenecer a dos grupos, tiene ambos. Se corrige antes de que ocurra un incidente. Mecanismo descrito en [SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md).
+Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción» y «modificar el registro de auditoría». El verificador calcula los permisos efectivos de cada persona (suma de todos sus roles) y detecta que una persona, por pertenecer a dos grupos, tiene ambos. Se corrige antes de que ocurra un incidente. Mecanismo descrito en [SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md).
 
 ## Errores y confusiones comunes
 
@@ -33,11 +33,11 @@ Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción
 
 ## Límites y cuándo no aplica
 
-En equipos muy pequeños puede no haber dos personas para cada función; entonces se compensa con registros inmutables y revisión posterior, y se declara el límite. La separación añade fricción y tiempo de espera: se aplica a las actividades críticas, no a todas. [SE-403](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) aclara que sus experimentos son sintéticos (12 permisos y 6 pares de ejemplo) y no evalúan ninguna organización real.
+En equipos muy pequeños puede no haber dos personas para cada función; entonces se compensa con registros inmutables y revisión posterior, y se declara el límite. La separación añade fricción y tiempo de espera: se aplica a las actividades críticas, no a todas. [SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) aclara que sus experimentos son sintéticos (12 permisos y 6 pares de ejemplo) y no evalúan ninguna organización real.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-402](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-402-infraestructura-como-codigo-y-estado/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P33-C006](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Actividad](../a/actividad.md), [Acceso de emergencia](../a/acceso-de-emergencia.md), [Paridad de entornos](../p/paridad-de-entornos.md), [Promoción](../p/promocion.md), [Radio de explosión](../r/radio-de-explosion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ En equipos muy pequeños puede no haber dos personas para cada función; entonce
 
 **Se define o se desarrolla en:**
 
-- [SE-403 — Entornos, cuentas y separación de responsabilidades](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P33-C007 — Entornos, cuentas y separación de responsabilidades](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-513](../../../classes/part-42-ingenieria-del-caos/se-513-seguridad-y-gobernanza-de-los-experimentos-abortar-autorizar-y-registrar/README.md), [SE-369](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-369-gobierno-privacidad-y-retencion-de-datos/README.md).
+[SE-P42-C009](../../../classes/part-42-ingenieria-del-caos/se-p42-c009-seguridad-y-gobernanza-de-los-experimentos-abortar-autorizar-y-registrar/README.md), [SE-P30-C009](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c009-gobierno-privacidad-y-retencion-de-datos/README.md).
 
 ## Sinónimos y traducción
 

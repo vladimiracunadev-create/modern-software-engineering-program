@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P08-C008",
+  "title": "Dev Containers y entornos desechables",
+  "stage": "B",
+  "part": "08",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "LSP-318",
+    "DAP",
+    "DEVCONTAINERS",
+    "W3C-WCAG"
+  ],
+  "path": "classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables"
+}

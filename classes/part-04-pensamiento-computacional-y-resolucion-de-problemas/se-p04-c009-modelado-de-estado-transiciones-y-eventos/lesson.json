@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "SE-P04-C009",
+  "title": "Modelado de estado, transiciones y eventos",
+  "stage": "A",
+  "part": "04",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "MIT-MATH-CS",
+    "MIT-ALG-6006",
+    "MIT-TOC-18404"
+  ],
+  "path": "classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c009-modelado-de-estado-transiciones-y-eventos"
+}

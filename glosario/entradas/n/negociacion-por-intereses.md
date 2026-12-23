@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **negociación por intereses** es un enfoque de acuerdo que parte de las razones de cada posición y no de las posiciones mismas ([SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md)). Una **posición** es lo que alguien pide («retener 730 días»); un **interés** es por qué lo pide («poder responder a una auditoría de dos años»). La distinción es la de la literatura de negociación basada en principios (Fisher y Ury), que el programa aplica a requisitos en conflicto.
+La **negociación por intereses** es un enfoque de acuerdo que parte de las razones de cada posición y no de las posiciones mismas ([SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md)). Una **posición** es lo que alguien pide («retener 730 días»); un **interés** es por qué lo pide («poder responder a una auditoría de dos años»). La distinción es la de la literatura de negociación basada en principios (Fisher y Ury), que el programa aplica a requisitos en conflicto.
 
 ## Por qué importa
 
@@ -14,13 +14,13 @@ Convierte posiciones incompatibles en objetivos que pueden coexistir. Si dos ár
 
 ## Cómo funciona
 
-El mecanismo es preguntar «¿para qué?» tras cada posición hasta llegar a la necesidad subyacente. [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) lo ilustra con un conflicto de retención de datos: Auditoría pide retener 730 días; Privacidad pide no conservar datos personales más de 365. Las posiciones son incompatibles. Los intereses no: Auditoría necesita **demostrar el contenido** durante 730 días; Privacidad necesita **no tener datos personales** más de 365. Una copia anonimizada de los metadatos por 730 días satisface a ambos.
+El mecanismo es preguntar «¿para qué?» tras cada posición hasta llegar a la necesidad subyacente. [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) lo ilustra con un conflicto de retención de datos: Auditoría pide retener 730 días; Privacidad pide no conservar datos personales más de 365. Las posiciones son incompatibles. Los intereses no: Auditoría necesita **demostrar el contenido** durante 730 días; Privacidad necesita **no tener datos personales** más de 365. Una copia anonimizada de los metadatos por 730 días satisface a ambos.
 
-La causa de que funcione es estructural: una posición es una solución propuesta entre muchas posibles, y puede haber otra solución que sirva mejor a los intereses de todos. Negociar sobre intereses **expande el conjunto de soluciones**; negociar sobre posiciones solo lo reparte. Esta técnica se apoya en el análisis ([SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md)), que hace aparecer el conflicto con nombre y responsable, y se complementa con técnicas de priorización como MoSCoW cuando, aun después de entender los intereses, los recursos no alcanzan para todo.
+La causa de que funcione es estructural: una posición es una solución propuesta entre muchas posibles, y puede haber otra solución que sirva mejor a los intereses de todos. Negociar sobre intereses **expande el conjunto de soluciones**; negociar sobre posiciones solo lo reparte. Esta técnica se apoya en el análisis ([SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md)), que hace aparecer el conflicto con nombre y responsable, y se complementa con técnicas de priorización como MoSCoW cuando, aun después de entender los intereses, los recursos no alcanzan para todo.
 
 ## Ejemplo
 
-El ejemplo de [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md): dos áreas, un dato, 730 días contra 365. La pregunta «¿para qué quieren conservarlo?» saca a la luz que lo que Auditoría necesita demostrar es el contenido de las operaciones, no los datos personales de cada persona; la solución es una copia anonimizada de los metadatos por 730 días y la eliminación de los datos personales a los 365. Ninguna parte cedió su interés; se cambió la solución.
+El ejemplo de [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md): dos áreas, un dato, 730 días contra 365. La pregunta «¿para qué quieren conservarlo?» saca a la luz que lo que Auditoría necesita demostrar es el contenido de las operaciones, no los datos personales de cada persona; la solución es una copia anonimizada de los metadatos por 730 días y la eliminación de los datos personales a los 365. Ninguna parte cedió su interés; se cambió la solución.
 
 ## Errores y confusiones comunes
 
@@ -35,7 +35,7 @@ No funciona cuando una de las partes oculta sus intereses o cuando los intereses
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C005](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c005-criterios-de-aceptacion-y-ejemplos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Decisión colectiva](../d/decision-colectiva.md), [Dependencia](../d/dependencia.md), [MoSCoW](../m/moscow.md), [Valor, costo y riesgo](../v/valor-costo-y-riesgo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ No funciona cuando una de las partes oculta sus intereses o cuando los intereses
 
 **Se define o se desarrolla en:**
 
-- [SE-150 — Priorización, dependencias y negociación](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C006 — Priorización, dependencias y negociación](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 ## Sinónimos y traducción
 

@@ -6,22 +6,22 @@
 
 ## Definición
 
-Un **informe de límites** es el apartado de un entregable que declara lo que se hizo, lo que no se hizo y lo que ningún validador detecta. Es la definición de trabajo de [SE-516](../../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md); [SE-588](../../../classes/part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md) lo precisa como la declaración de lo no probado, lo no cubierto y lo no medido. No es una disculpa ni un descargo: es información técnica que permite a quien recibe el trabajo saber hasta dónde puede apoyarse en él.
+Un **informe de límites** es el apartado de un entregable que declara lo que se hizo, lo que no se hizo y lo que ningún validador detecta. Es la definición de trabajo de [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md); [SE-P48-C012](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) lo precisa como la declaración de lo no probado, lo no cubierto y lo no medido. No es una disculpa ni un descargo: es información técnica que permite a quien recibe el trabajo saber hasta dónde puede apoyarse en él.
 
 ## Por qué importa
 
-Un resultado sin límites se lee como más general de lo que es. Quien recibe un paquete de experimentos o un informe de un agente decide según lo que cree que cubre. [SE-588](../../../classes/part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md) lo resume así: «un informe sin límites es un anuncio». El informe de límites cambia la decisión del lector de «¿me convence?» a «¿para qué sirve y para qué no?», y de paso protege a quien lo escribe de que se le atribuya una garantía que nunca dio.
+Un resultado sin límites se lee como más general de lo que es. Quien recibe un paquete de experimentos o un informe de un agente decide según lo que cree que cubre. [SE-P48-C012](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) lo resume así: «un informe sin límites es un anuncio». El informe de límites cambia la decisión del lector de «¿me convence?» a «¿para qué sirve y para qué no?», y de paso protege a quien lo escribe de que se le atribuya una garantía que nunca dio.
 
 ## Cómo funciona
 
-El informe tiene un contenido reconocible, que [SE-588](../../../classes/part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md) ilustra con un informe de un agente que debe responder a un comité tres preguntas: qué puede tocar, cómo se detiene y cómo se verifica. Y declara cuatro tipos de límite:
+El informe tiene un contenido reconocible, que [SE-P48-C012](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) ilustra con un informe de un agente que debe responder a un comité tres preguntas: qué puede tocar, cómo se detiene y cómo se verifica. Y declara cuatro tipos de límite:
 
 1. **Lo que no se probó:** un adversario adaptativo, un modelo real.
 2. **Lo que el confinamiento no cubre:** procesos hijos, red.
 3. **Lo que la verificación no ve:** un error que ninguna prueba ejerce, o una prueba que replica el error.
 4. **Lo que no se midió:** productividad, costo.
 
-En [SE-516](../../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md) el informe forma parte de un **paquete** de experimentos junto con el catálogo, y su función es que otra persona pueda entenderlo sin ayuda. La causa de su utilidad es que ningún validador automático detecta lo que *falta*: las pruebas confirman lo que se probó; el informe nombra lo que quedó fuera.
+En [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md) el informe forma parte de un **paquete** de experimentos junto con el catálogo, y su función es que otra persona pueda entenderlo sin ayuda. La causa de su utilidad es que ningún validador automático detecta lo que *falta*: las pruebas confirman lo que se probó; el informe nombra lo que quedó fuera.
 
 ## Ejemplo
 
@@ -29,7 +29,7 @@ Un paquete de experimentos de caos sobre la API de entregas incluye un informe c
 
 ## Errores y confusiones comunes
 
-- **El paquete no lo entiende nadie más.** Falta el informe de límites y el catálogo ([SE-516](../../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md)); corrección: revisión por otra persona sin ayuda del autor.
+- **El paquete no lo entiende nadie más.** Falta el informe de límites y el catálogo ([SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md)); corrección: revisión por otra persona sin ayuda del autor.
 - **Escribirlo como lista de excusas.** El límite útil dice qué conclusión *no* se puede sacar y por qué.
 - **Declarar solo límites obvios.** Los valiosos son los que el lector no adivinaría: qué no ve la verificación, qué no se midió.
 - **Dejarlo para el final sin datos.** Se escribe mientras se hace el trabajo, cuando se sabe qué se omitió.
@@ -40,7 +40,7 @@ Declarar límites no sustituye a hacer el trabajo: un informe honesto de un trab
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-505](../../../classes/part-42-ingenieria-del-caos/se-505-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/README.md), [SE-515](../../../classes/part-42-ingenieria-del-caos/se-515-taller-ejecutar-un-experimento-de-caos-acotado-con-criterio-de-aborto/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P42-C001](../../../classes/part-42-ingenieria-del-caos/se-p42-c001-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/README.md), [SE-P42-C011](../../../classes/part-42-ingenieria-del-caos/se-p42-c011-taller-ejecutar-un-experimento-de-caos-acotado-con-criterio-de-aborto/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Contención](../c/contencion.md), [Escalada](../e/escalada.md), [Escenario adverso](../e/escenario-adverso.md), [Especificación del experimento](../e/especificacion-del-experimento.md), [Harness gobernado](../h/harness-gobernado.md), [Huella](../h/huella.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,12 +48,12 @@ Declarar límites no sustituye a hacer el trabajo: un informe honesto de un trab
 
 **Se define o se desarrolla en:**
 
-- [SE-516 — Proyecto: programa de caos de un servicio con evidencia y remediación](../../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
-- [SE-588 — Proyecto: harness mínimo gobernado y evaluado](../../../classes/part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
+- [SE-P42-C012 — Proyecto: programa de caos de un servicio con evidencia y remediación](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
+- [SE-P48-C012 — Proyecto: harness mínimo gobernado y evaluado](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-240](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-240-proyecto-aplicacion-web-accesible-y-offline/README.md).
+[SE-P19-C012](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline/README.md).
 
 ## Sinónimos y traducción
 

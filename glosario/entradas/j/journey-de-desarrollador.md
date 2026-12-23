@@ -6,15 +6,15 @@
 
 ## Definición
 
-El **journey de desarrollador** es el recorrido completo que una persona hace con una biblioteca, SDK o API, y que [SE-118](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md) descompone en ocho etapas: **descubrir, evaluar, instalar, lograr el primer éxito, integrar, depurar, actualizar y abandonar**. Es una aplicación del mapa de recorrido de usuario al producto técnico: quien consume una biblioteca es un usuario con tareas, tiempos y frustraciones. El término *DX* (*developer experience*, experiencia de desarrollo) designa la calidad de ese recorrido.
+El **journey de desarrollador** es el recorrido completo que una persona hace con una biblioteca, SDK o API, y que [SE-P09-C010](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md) descompone en ocho etapas: **descubrir, evaluar, instalar, lograr el primer éxito, integrar, depurar, actualizar y abandonar**. Es una aplicación del mapa de recorrido de usuario al producto técnico: quien consume una biblioteca es un usuario con tareas, tiempos y frustraciones. El término *DX* (*developer experience*, experiencia de desarrollo) designa la calidad de ese recorrido.
 
 ## Por qué importa
 
-Es habitual optimizar solo el inicio: un *quickstart* brillante que consigue el primer éxito en cinco minutos. Pero la mayor parte de la vida con una biblioteca ocurre después: integrar con el código propio, diagnosticar errores, actualizar de versión, y, a veces, dejarla. [SE-118](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md) lo dice así: **optimizar solo el quickstart oculta el mantenimiento**. La decisión que cambia es dónde se invierte el esfuerzo de diseño: en las etapas donde las personas pasan más tiempo o abandonan, que no siempre son las primeras.
+Es habitual optimizar solo el inicio: un *quickstart* brillante que consigue el primer éxito en cinco minutos. Pero la mayor parte de la vida con una biblioteca ocurre después: integrar con el código propio, diagnosticar errores, actualizar de versión, y, a veces, dejarla. [SE-P09-C010](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md) lo dice así: **optimizar solo el quickstart oculta el mantenimiento**. La decisión que cambia es dónde se invierte el esfuerzo de diseño: en las etapas donde las personas pasan más tiempo o abandonan, que no siempre son las primeras.
 
 ## Cómo funciona
 
-Cada etapa tiene cuatro elementos que [SE-118](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md) pide registrar: la **tarea** que la persona intenta, el **tiempo** que le toma, el **error** más probable y la **evidencia** de que funciona. Recorridas con alguien que no conoce el producto, aparecen las fricciones:
+Cada etapa tiene cuatro elementos que [SE-P09-C010](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md) pide registrar: la **tarea** que la persona intenta, el **tiempo** que le toma, el **error** más probable y la **evidencia** de que funciona. Recorridas con alguien que no conoce el producto, aparecen las fricciones:
 
 - **Descubrir y evaluar:** ¿se entiende qué hace y si sirve para mi caso? La documentación y los ejemplos deciden.
 - **Instalar y primer éxito:** ¿cuántos pasos y requisitos ocultos hasta ver un resultado? El síntoma documentado es que los usuarios abandonan antes de la primera llamada por demasiados pasos o requisitos previos ocultos; se corrige midiendo el recorrido con alguien nuevo, eliminando pasos o dando valores por defecto.
@@ -46,7 +46,7 @@ Una persona nueva la recorre y se anotan los bloqueos. Esa observación alimenta
 
 ## Límites y cuándo no aplica
 
-Una evaluación interna de DX no sustituye investigación diversa ni soporte real ([SE-118](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md)): personas con otros entornos, experiencia o idioma encuentran fricciones que el equipo no ve. El modelo de ocho etapas es una guía, no un estándar; un producto con un solo consumidor interno puede no necesitar tanto formalismo. Y el recorrido no reemplaza datos de uso reales (abandonos, tickets) cuando existen.
+Una evaluación interna de DX no sustituye investigación diversa ni soporte real ([SE-P09-C010](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md)): personas con otros entornos, experiencia o idioma encuentran fricciones que el equipo no ve. El modelo de ocho etapas es una guía, no un estándar; un producto con un solo consumidor interno puede no necesitar tanto formalismo. Y el recorrido no reemplaza datos de uso reales (abandonos, tickets) cuando existen.
 
 ## Relación con otros conceptos
 
@@ -58,7 +58,7 @@ Una evaluación interna de DX no sustituye investigación diversa ni soporte rea
 
 **Se define o se desarrolla en:**
 
-- [SE-118 — Diseño de experiencia para desarrolladores](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-118-diseno-de-experiencia-para-desarrolladores/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P09-C010 — Diseño de experiencia para desarrolladores](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c010-diseno-de-experiencia-para-desarrolladores/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
 
 ## Sinónimos y traducción
 

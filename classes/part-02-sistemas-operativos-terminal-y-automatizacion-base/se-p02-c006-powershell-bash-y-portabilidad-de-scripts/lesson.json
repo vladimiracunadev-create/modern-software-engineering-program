@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P02-C006",
+  "title": "PowerShell, Bash y portabilidad de scripts",
+  "stage": "A",
+  "part": "02",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "POSIX-2024",
+    "WINDOWS-DOCS",
+    "POWERSHELL-DOCS",
+    "BASH-MANUAL",
+    "SYSTEMD-MAN",
+    "WSL-DOCS"
+  ],
+  "path": "classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c006-powershell-bash-y-portabilidad-de-scripts"
+}

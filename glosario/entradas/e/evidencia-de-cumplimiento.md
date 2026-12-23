@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **evidencia de cumplimiento** son los artefactos fechados que sostienen una afirmación de que se cumple una obligación ([SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md)). [SE-514](../../../classes/part-42-ingenieria-del-caos/se-514-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) la formula como un registro verificable de un procedimiento de prueba, su criterio y su resultado. Cumplir es una afirmación; la evidencia es lo que la sostiene.
+La **evidencia de cumplimiento** son los artefactos fechados que sostienen una afirmación de que se cumple una obligación ([SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md)). [SE-P42-C010](../../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) la formula como un registro verificable de un procedimiento de prueba, su criterio y su resultado. Cumplir es una afirmación; la evidencia es lo que la sostiene.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ Una afirmación de cumplimiento vale lo que la evidencia que la sostiene. Una no
 
 ## Cómo funciona
 
-[SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md) enumera ejemplos: la configuración vigente, el resultado fechado de una prueba, el registro del borrado. Una auditoría pregunta por ambas cosas, el control y la evidencia. Tres propiedades se piden a la evidencia: que pueda **generarse sin intervención heroica** (automática o con poco esfuerzo, no reconstruida a mano antes de la auditoría), que **no exponga datos personales** (el recuento de registros borrados por día, no los registros) y que sea **verificable por un tercero**.
+[SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md) enumera ejemplos: la configuración vigente, el resultado fechado de una prueba, el registro del borrado. Una auditoría pregunta por ambas cosas, el control y la evidencia. Tres propiedades se piden a la evidencia: que pueda **generarse sin intervención heroica** (automática o con poco esfuerzo, no reconstruida a mano antes de la auditoría), que **no exponga datos personales** (el recuento de registros borrados por día, no los registros) y que sea **verificable por un tercero**.
 
 Un requisito sin una forma de generar su evidencia cumplida es un requisito que no se puede demostrar. Por eso el síntoma «una auditoría pide evidencia del borrado y no hay» tiene como corrección definir la evidencia junto con el requisito, sin guardar contenido. También las excepciones de la regla (retención legal) deben incluirse en el requisito y en las pruebas.
 
-[SE-514](../../../classes/part-42-ingenieria-del-caos/se-514-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) la sitúa en la resiliencia: el reglamento europeo DORA sobre resiliencia operativa digital del sector financiero incluye requisitos de gestión del riesgo de TIC y de pruebas de resiliencia, y la guía de planificación de contingencias del NIST trata la elaboración, la prueba y el mantenimiento de los planes. La clase aclara que no se aplican a la plataforma como obligaciones; sirven de marco para ver qué clase de evidencia piden. El paquete de cumplimiento se estructura con estado del requisito, control, prueba, evidencia, fecha, alcance y dueño, y la evidencia es el resultado ejecutable de una prueba, no una captura de pantalla.
+[SE-P42-C010](../../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) la sitúa en la resiliencia: el reglamento europeo DORA sobre resiliencia operativa digital del sector financiero incluye requisitos de gestión del riesgo de TIC y de pruebas de resiliencia, y la guía de planificación de contingencias del NIST trata la elaboración, la prueba y el mantenimiento de los planes. La clase aclara que no se aplican a la plataforma como obligaciones; sirven de marco para ver qué clase de evidencia piden. El paquete de cumplimiento se estructura con estado del requisito, control, prueba, evidencia, fecha, alcance y dueño, y la evidencia es el resultado ejecutable de una prueba, no una captura de pantalla.
 
 ## Ejemplo
 
-Requisito: «los datos de entregas se borran a los 365 días». Evidencia: un informe diario generado por la tarea de borrado con el recuento de registros eliminados por día y la fecha de corte, más el resultado de una prueba que crea un registro de 366 días y comprueba que desaparece. No se guardan los registros borrados. Un auditor puede verificar el control sin ver datos personales. (Ilustración del tipo de evidencia de [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md).)
+Requisito: «los datos de entregas se borran a los 365 días». Evidencia: un informe diario generado por la tarea de borrado con el recuento de registros eliminados por día y la fecha de corte, más el resultado de una prueba que crea un registro de 366 días y comprueba que desaparece. No se guardan los registros borrados. Un auditor puede verificar el control sin ver datos personales. (Ilustración del tipo de evidencia de [SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ La evidencia demuestra que el control se aplicó en un momento, no que sea sufic
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Afirmación](../a/afirmacion.md), [Artefacto](../a/artefacto.md), [Registro](../r/registro.md), [Resultado](../r/resultado.md), [Amenazas y requisitos de seguridad](../a/amenazas-y-requisitos-de-seguridad.md), [Caos de seguridad](../c/caos-de-seguridad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ La evidencia demuestra que el control se aplicó en un momento, no que sea sufic
 
 **Se define o se desarrolla en:**
 
-- [SE-152 — Requisitos regulatorios, de datos y seguridad](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
-- [SE-514 — Aprender de los experimentos: hallazgos, métricas y mejora](../../../classes/part-42-ingenieria-del-caos/se-514-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
+- [SE-P12-C008 — Requisitos regulatorios, de datos y seguridad](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P42-C010 — Aprender de los experimentos: hallazgos, métricas y mejora](../../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-367](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-367-linaje-catalogo-y-metadatos/README.md), [SE-466](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-466-cumplimiento-evidencia-y-limites-legales/README.md).
+[SE-P30-C007](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c007-linaje-catalogo-y-metadatos/README.md), [SE-P38-C010](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md).
 
 ## Sinónimos y traducción
 

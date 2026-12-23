@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **resolución por PATH** es el mecanismo por el que el *shell* decide qué ejecutable corre cuando se escribe un nombre de comando como `python`. Según [SE-102](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md), el *shell* busca el ejecutable según el **PATH** (la lista ordenada de directorios de búsqueda), pero también según **alias**, **launchers** (lanzadores como `py` en Windows) y **shims** (ejecutables intermedios de los gestores de versiones). El resultado puede cambiar según la terminal y el directorio: el mismo nombre no identifica un único programa.
+La **resolución por PATH** es el mecanismo por el que el *shell* decide qué ejecutable corre cuando se escribe un nombre de comando como `python`. Según [SE-P08-C006](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md), el *shell* busca el ejecutable según el **PATH** (la lista ordenada de directorios de búsqueda), pero también según **alias**, **launchers** (lanzadores como `py` en Windows) y **shims** (ejecutables intermedios de los gestores de versiones). El resultado puede cambiar según la terminal y el directorio: el mismo nombre no identifica un único programa.
 
 ## Por qué importa
 
-Un script que invoca `python` a secas depende de qué `python` resuelva el *shell* en ese momento. En otra máquina, otra terminal o tras activar un entorno, es otro intérprete, con otra versión y otros paquetes. [SE-102](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md) documenta el síntoma: el script usa otro Python en otra máquina porque se invoca `python` a secas; la corrección es declarar la versión y verificarla al inicio. La decisión que cambia es cómo se diagnostica y cómo se escribe: se sabe qué ejecutable se está usando realmente, y no se asume.
+Un script que invoca `python` a secas depende de qué `python` resuelva el *shell* en ese momento. En otra máquina, otra terminal o tras activar un entorno, es otro intérprete, con otra versión y otros paquetes. [SE-P08-C006](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md) documenta el síntoma: el script usa otro Python en otra máquina porque se invoca `python` a secas; la corrección es declarar la versión y verificarla al inicio. La decisión que cambia es cómo se diagnostica y cómo se escribe: se sabe qué ejecutable se está usando realmente, y no se asume.
 
 ## Cómo funciona
 
@@ -20,7 +20,7 @@ La búsqueda sigue un orden:
 2. **Directorios del PATH, de izquierda a derecha:** el primero que contenga un ejecutable con ese nombre gana. Por eso el orden del PATH importa: añadir un directorio al principio hace que sus programas tapen a los de más abajo.
 3. **Shims y lanzadores:** programas pequeños que ocupan un nombre y delegan en otro ejecutable según una regla (un archivo del proyecto, una variable). Los gestores de versiones se basan en ellos.
 
-Todo esto ocurre **en cada terminal por separado**, con el PATH que esa terminal tenga: una terminal abierta antes de modificar el PATH no ve el cambio. Y varía por directorio si el gestor lee un archivo de configuración del proyecto. Para diagnosticar, [SE-102](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md) aconseja **registrar la ruta absoluta observada** (con `which python`, `where python` o, desde el propio programa, `sys.executable`). En cambio, **escribir esa ruta fija dentro del proyecto reduce la portabilidad**: la ruta de un equipo no existe en otro.
+Todo esto ocurre **en cada terminal por separado**, con el PATH que esa terminal tenga: una terminal abierta antes de modificar el PATH no ve el cambio. Y varía por directorio si el gestor lee un archivo de configuración del proyecto. Para diagnosticar, [SE-P08-C006](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md) aconseja **registrar la ruta absoluta observada** (con `which python`, `where python` o, desde el propio programa, `sys.executable`). En cambio, **escribir esa ruta fija dentro del proyecto reduce la portabilidad**: la ruta de un equipo no existe en otro.
 
 ## Ejemplo
 
@@ -49,7 +49,7 @@ Otra consecuencia que la clase documenta: una medición no se repite en otro equ
 
 ## Límites y cuándo no aplica
 
-Fijar el *runtime* no aísla los paquetes instalados ([SE-102](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md)): la resolución dice qué intérprete corre, no qué bibliotecas ve. En contenedores o entornos con PATH controlado, la resolución es estable y el diagnóstico más sencillo. Y la sintaxis y los nombres de las herramientas de diagnóstico (`which`, `where`, `Get-Command`) varían según el sistema y el *shell*.
+Fijar el *runtime* no aísla los paquetes instalados ([SE-P08-C006](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md)): la resolución dice qué intérprete corre, no qué bibliotecas ve. En contenedores o entornos con PATH controlado, la resolución es estable y el diagnóstico más sencillo. Y la sintaxis y los nombres de las herramientas de diagnóstico (`which`, `where`, `Get-Command`) varían según el sistema y el *shell*.
 
 ## Relación con otros conceptos
 
@@ -61,7 +61,7 @@ Fijar el *runtime* no aísla los paquetes instalados ([SE-102](../../../classes/
 
 **Se define o se desarrolla en:**
 
-- [SE-102 — Gestores de versiones de runtimes](../../../classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C006 — Gestores de versiones de runtimes](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

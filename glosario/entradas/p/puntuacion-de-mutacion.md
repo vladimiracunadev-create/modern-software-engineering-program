@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **puntuación de mutación** es la fracción de mutantes no equivalentes que alguna prueba mata ([SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md)). [SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md) la usa en el mismo sentido: la fracción de mutantes no equivalentes que una batería detecta. Mide la capacidad de una batería de pruebas para notar cambios en el código.
+La **puntuación de mutación** es la fracción de mutantes no equivalentes que alguna prueba mata ([SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md)). [SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md) la usa en el mismo sentido: la fracción de mutantes no equivalentes que una batería detecta. Mide la capacidad de una batería de pruebas para notar cambios en el código.
 
 ## Por qué importa
 
@@ -18,13 +18,13 @@ Un **mutante** es una copia del programa con un cambio pequeño y deliberado (in
 
 mutantes muertos ÷ mutantes no equivalentes.
 
-[SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) explica por qué difiere de la cobertura. Para una batería con aserciones débiles, la diferencia es grande: ejecutar todas las líneas y no comprobar casi ningún valor da cobertura alta y puntuación baja. Por eso añadir casos que ejecutan líneas sin afirmar fronteras sube la cobertura pero no la cantidad de mutantes muertos; la corrección es medir la puntuación al añadir casos.
+[SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) explica por qué difiere de la cobertura. Para una batería con aserciones débiles, la diferencia es grande: ejecutar todas las líneas y no comprobar casi ningún valor da cobertura alta y puntuación baja. Por eso añadir casos que ejecutan líneas sin afirmar fronteras sube la cobertura pero no la cantidad de mutantes muertos; la corrección es medir la puntuación al añadir casos.
 
-La clase aclara su sentido: la puntuación no es una probabilidad de detectar defectos reales; es una **comparación entre baterías sobre el mismo conjunto de mutantes**. [SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md) la usa como red de seguridad antes de refactorizar: si la puntuación es baja, la batería no detectaría un cambio de comportamiento.
+La clase aclara su sentido: la puntuación no es una probabilidad de detectar defectos reales; es una **comparación entre baterías sobre el mismo conjunto de mutantes**. [SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md) la usa como red de seguridad antes de refactorizar: si la puntuación es baja, la batería no detectaría un cambio de comportamiento.
 
 ## Ejemplo
 
-El módulo sintético de [SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) tiene 21 líneas, 18 mutantes y cuatro defectos escritos por el autor. Una batería recorre todas las líneas (cobertura del 100 %) pero solo mata una parte de los mutantes, porque casi no comprueba valores de frontera. Al añadir casos que afirman los bordes, la puntuación sube. Un mutante que cambia `<` por `<=` sobrevive hasta que un caso lo prueba en el valor exacto.
+El módulo sintético de [SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) tiene 21 líneas, 18 mutantes y cuatro defectos escritos por el autor. Una batería recorre todas las líneas (cobertura del 100 %) pero solo mata una parte de los mutantes, porque casi no comprueba valores de frontera. Al añadir casos que afirman los bordes, la puntuación sube. Un mutante que cambia `<` por `<=` sobrevive hasta que un caso lo prueba en el valor exacto.
 
 ## Errores y confusiones comunes
 
@@ -35,11 +35,11 @@ El módulo sintético de [SE-426](../../../classes/part-35-estrategia-y-tecnicas
 
 ## Límites y cuándo no aplica
 
-[SE-426](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) precisa que usó un módulo sintético de 21 líneas, 18 mutantes y cuatro defectos del autor, sin herramienta de mutación ni fuzzer real; los generadores contienen valores que el autor sabía que importaban, y la equivalencia se decidió con una rejilla finita. Decidir si un mutante es equivalente puede ser indecidible en general. Generar y ejecutar mutantes cuesta tiempo, lo que obliga a acotar el alcance en bases de código grandes.
+[SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) precisa que usó un módulo sintético de 21 líneas, 18 mutantes y cuatro defectos del autor, sin herramienta de mutación ni fuzzer real; los generadores contienen valores que el autor sabía que importaban, y la equivalencia se decidió con una rejilla finita. Decidir si un mutante es equivalente puede ser indecidible en general. Generar y ejecutar mutantes cuesta tiempo, lo que obliga a acotar el alcance en bases de código grandes.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-306](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-306-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Variante defectuosa](../v/variante-defectuosa.md), [Corpus](../c/corpus.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Red de pruebas](../r/red-de-pruebas.md), [Refactorización](../r/refactorizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,12 +47,12 @@ El módulo sintético de [SE-426](../../../classes/part-35-estrategia-y-tecnicas
 
 **Se define o se desarrolla en:**
 
-- [SE-307 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
-- [SE-426 — Mutación, fuzzing y generación de casos](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-426-mutacion-fuzzing-y-generacion-de-casos/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
+- [SE-P25-C007 — Refactorización segura apoyada por pruebas](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P35-C006 — Mutación, fuzzing y generación de casos](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-308](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-308-diseno-para-cambio-prueba-y-operacion/README.md), [SE-558](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-558-generacion-de-pruebas-documentacion-y-migraciones/README.md).
+[SE-P25-C008](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c008-diseno-para-cambio-prueba-y-operacion/README.md), [SE-P46-C006](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c006-generacion-de-pruebas-documentacion-y-migraciones/README.md).
 
 ## Sinónimos y traducción
 

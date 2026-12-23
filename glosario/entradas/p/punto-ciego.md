@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **punto ciego** es una familia de cambios que ninguna regla detecta ([SE-372](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-372-proyecto-plataforma-de-datos-minima-gobernada/README.md)). [SE-541](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) la precisa para pruebas: una clase de defecto que un oráculo no puede ver. Dos mecanismos de comprobación que miran lo mismo desde el mismo ángulo comparten el punto ciego.
+Un **punto ciego** es una familia de cambios que ninguna regla detecta ([SE-P30-C012](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c012-proyecto-plataforma-de-datos-minima-gobernada/README.md)). [SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) la precisa para pruebas: una clase de defecto que un oráculo no puede ver. Dos mecanismos de comprobación que miran lo mismo desde el mismo ángulo comparten el punto ciego.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un conjunto de comprobaciones verde no dice que todo esté bien, sino que lo que
 
 ## Cómo funciona
 
-[SE-541](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) observa que cada oráculo mira una parte del comportamiento:
+[SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) observa que cada oráculo mira una parte del comportamiento:
 
 - Las **pruebas de ejemplo** miran los casos que alguien imaginó.
 - El **contrato** mira propiedades generales, no valores concretos.
@@ -23,11 +23,11 @@ Un conjunto de comprobaciones verde no dice que todo esté bien, sino que lo que
 
 El punto ciego aparece donde ninguno mira. En el laboratorio de la clase, las ocho pruebas y los escenarios dejan vivo el mismo mutante, uno que avisa en el instante exacto del vencimiento, porque ninguno prueba esa hora exacta. Ese cambio no lo ve ningún oráculo, aunque cada uno sea razonable por separado.
 
-La consecuencia, según la clase, es que la pregunta «¿cuál oráculo basta?» no tiene respuesta única, porque mezcla preguntas distintas. Ninguna técnica mata todos los mutantes por sí sola, salvo el modelo de referencia, que comparte los malentendidos de la especificación. Lo defendible es una combinación con puntos ciegos distintos. [SE-372](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-372-proyecto-plataforma-de-datos-minima-gobernada/README.md) lo aplica a datos: familias de cambios que ninguna regla de calidad detecta.
+La consecuencia, según la clase, es que la pregunta «¿cuál oráculo basta?» no tiene respuesta única, porque mezcla preguntas distintas. Ninguna técnica mata todos los mutantes por sí sola, salvo el modelo de referencia, que comparte los malentendidos de la especificación. Lo defendible es una combinación con puntos ciegos distintos. [SE-P30-C012](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c012-proyecto-plataforma-de-datos-minima-gobernada/README.md) lo aplica a datos: familias de cambios que ninguna regla de calidad detecta.
 
 ## Ejemplo
 
-Un recordatorio debe avisar antes del vencimiento. Un mutante cambia la comparación para avisar también en el instante exacto. Las pruebas de ejemplo no usan esa hora; el contrato no la fija; los escenarios eligen horas distintas. Solo un caso de borde en el instante exacto lo detectaría. Esa hora es el punto ciego de todo el conjunto. Es el caso del laboratorio de [SE-541](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md).
+Un recordatorio debe avisar antes del vencimiento. Un mutante cambia la comparación para avisar también en el instante exacto. Las pruebas de ejemplo no usan esa hora; el contrato no la fija; los escenarios eligen horas distintas. Solo un caso de borde en el instante exacto lo detectaría. Esa hora es el punto ciego de todo el conjunto. Es el caso del laboratorio de [SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md).
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ El punto ciego se conoce solo cuando se encuentra: no existe un método para lis
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-360](../../../classes/part-29-datos-persistencia-y-recuperacion/se-360-proyecto-capa-de-datos-recuperable/README.md), [SE-361](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-361-del-dato-operacional-al-analitico/README.md), [SE-371](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-371-taller-reparar-un-pipeline-defectuoso/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md), [SE-P30-C001](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c001-del-dato-operacional-al-analitico/README.md), [SE-P30-C011](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c011-taller-reparar-un-pipeline-defectuoso/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Oráculo](../o/oraculo.md), [Regla](../r/regla.md), [Cobertura](../c/cobertura.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Evidencia de ejecución](../e/evidencia-de-ejecucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,12 +50,12 @@ El punto ciego se conoce solo cuando se encuentra: no existe un método para lis
 
 **Se define o se desarrolla en:**
 
-- [SE-372 — Proyecto: plataforma de datos mínima gobernada](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-372-proyecto-plataforma-de-datos-minima-gobernada/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
-- [SE-541 — Mapa de metodologías: qué decide cada una y cómo elegir](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
+- [SE-P30-C012 — Proyecto: plataforma de datos mínima gobernada](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c012-proyecto-plataforma-de-datos-minima-gobernada/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
+- [SE-P45-C001 — Mapa de metodologías: qué decide cada una y cómo elegir](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
 
 **También se usa en** (9 clases más lo mencionan; las que más):
 
-[SE-551](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-551-taller-un-mismo-cambio-con-cinco-metodologias/README.md), [SE-568](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-568-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md), [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-179](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-179-taller-auditar-y-reparar-un-flujo-excluyente/README.md), [SE-313](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-313-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-365](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-365-calidad-y-observabilidad-de-datos/README.md), [SE-382](../../../classes/part-31-integracion-eventos-y-mensajeria/se-382-observabilidad-y-seguridad-de-integraciones/README.md), [SE-547](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-547-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/README.md).
+[SE-P45-C011](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c011-taller-un-mismo-cambio-con-cinco-metodologias/README.md), [SE-P47-C004](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c004-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md), [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P14-C011](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c011-taller-auditar-y-reparar-un-flujo-excluyente/README.md), [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-P30-C005](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c005-calidad-y-observabilidad-de-datos/README.md), [SE-P31-C010](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c010-observabilidad-y-seguridad-de-integraciones/README.md), [SE-P45-C007](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c007-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/README.md).
 
 ## Sinónimos y traducción
 

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **filtro de Bloom** (*Bloom filter*) es una estructura probabilística que responde a «¿está este elemento en el conjunto?» con solo dos respuestas posibles: **«posiblemente presente»** o **«definitivamente ausente»**. En [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) se describe como un arreglo de bits donde cada elemento marca varios bits mediante varias funciones hash. Admite **falsos positivos** (dice «posiblemente» de algo que nunca se insertó) pero, bajo operación correcta y sin borrado, no admite **falsos negativos**. A cambio ocupa mucha menos memoria que guardar los elementos.
+Un **filtro de Bloom** (*Bloom filter*) es una estructura probabilística que responde a «¿está este elemento en el conjunto?» con solo dos respuestas posibles: **«posiblemente presente»** o **«definitivamente ausente»**. En [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) se describe como un arreglo de bits donde cada elemento marca varios bits mediante varias funciones hash. Admite **falsos positivos** (dice «posiblemente» de algo que nunca se insertó) pero, bajo operación correcta y sin borrado, no admite **falsos negativos**. A cambio ocupa mucha menos memoria que guardar los elementos.
 
 ## Por qué importa
 
@@ -19,7 +19,7 @@ El filtro tiene `m` bits en cero y `k` funciones hash.
 - **Insertar:** se calculan `k` posiciones del elemento y se ponen esos bits en 1.
 - **Consultar:** si alguno de los `k` bits está en 0, el elemento **seguro no** se insertó; si todos están en 1, puede que sí, o que otros elementos hayan marcado esas mismas posiciones.
 
-Por eso no hay falsos negativos: insertar solo enciende bits, y un elemento insertado dejó todos los suyos encendidos. Los falsos positivos aparecen por colisiones, y su tasa crece con el número de elementos `n` respecto a `m`. Con parámetros bien elegidos la tasa esperada se aproxima por `(1 - e^(-kn/m))^k`, y existe un `k` óptimo cercano a `(m/n)·ln 2`. Por eso [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) insiste en que tamaño, hashes y tasa esperada **se calculan para la carga**; no se eligen por intuición. Un filtro estándar no permite borrar: apagar un bit podría ocultar a otro elemento y crearía falsos negativos.
+Por eso no hay falsos negativos: insertar solo enciende bits, y un elemento insertado dejó todos los suyos encendidos. Los falsos positivos aparecen por colisiones, y su tasa crece con el número de elementos `n` respecto a `m`. Con parámetros bien elegidos la tasa esperada se aproxima por `(1 - e^(-kn/m))^k`, y existe un `k` óptimo cercano a `(m/n)·ln 2`. Por eso [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) insiste en que tamaño, hashes y tasa esperada **se calculan para la carga**; no se eligen por intuición. Un filtro estándar no permite borrar: apagar un bit podría ocultar a otro elemento y crearía falsos negativos.
 
 ## Ejemplo
 
@@ -31,7 +31,7 @@ falsos = sum(1 for a in ausentes if a in filtro)
 print(falsos / len(ausentes))  # tasa observada de falsos positivos
 ```
 
-En [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md), el síntoma «el filtro reporta *posiblemente* demasiado a menudo» tiene como causa pocos bits por elemento o demasiadas inserciones, y la corrección es dimensionar `m` y `k` según el error objetivo y verificarlo con ausentes.
+En [SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md), el síntoma «el filtro reporta *posiblemente* demasiado a menudo» tiene como causa pocos bits por elemento o demasiadas inserciones, y la corrección es dimensionar `m` y `k` según el error objetivo y verificarlo con ausentes.
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ En [SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-in
 
 ## Límites y cuándo no aplica
 
-Una garantía teórica no predice constantes, asignaciones ni la distribución real de las claves ([SE-093](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md)); hay que medir con datos del uso. No sirve cuando se necesita recuperar los elementos o contarlos, ni cuando el conjunto es lo bastante pequeño para guardarlo exacto sin problema de memoria. Si cada falso positivo es costoso o peligroso, la estructura no es la adecuada.
+Una garantía teórica no predice constantes, asignaciones ni la distribución real de las claves ([SE-P07-C009](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md)); hay que medir con datos del uso. No sirve cuando se necesita recuperar los elementos o contarlos, ni cuando el conjunto es lo bastante pequeño para guardarlo exacto sin problema de memoria. Si cada falso positivo es costoso o peligroso, la estructura no es la adecuada.
 
 ## Relación con otros conceptos
 
@@ -54,7 +54,7 @@ Una garantía teórica no predice constantes, asignaciones ni la distribución r
 
 **Se define o se desarrolla en:**
 
-- [SE-093 — Índices, probabilísticas y estructuras persistentes](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C009 — Índices, probabilísticas y estructuras persistentes](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

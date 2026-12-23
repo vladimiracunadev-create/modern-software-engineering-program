@@ -8,27 +8,27 @@
 
 Cambio que empeora la capacidad de resistir una falla sin romper ninguna prueba funcional.
 
-Definición de trabajo de [SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md).
+Definición de trabajo de [SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md).
 
 ## Por qué importa
 
-En [SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md), el tema «Regresión de resiliencia» importa porque una protección que se retira sin que ninguna prueba falle no estaba protegida.
+En [SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md), el tema «Regresión de resiliencia» importa porque una protección que se retira sin que ninguna prueba falle no estaba protegida.
 
 ## Cómo funciona
 
-Según [SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md):
+Según [SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md):
 
 Una **regresión de resiliencia** es un cambio que empeora la capacidad del sistema de resistir una falla sin romper ninguna prueba funcional. Ocurre porque las pruebas funcionales verifican lo que el sistema hace cuando todo va bien, y la protección solo se ejerce cuando algo va mal. Netflix lo explica al motivar la automatización de ChAP: cualquier cambio en el entorno de producción cambia la resiliencia del sistema, y con cientos de despliegues diarios, la confianza en un resultado experimental disminuye pronto; antes de integrar los experimentos con el sistema de entrega, una vulnerabilidad podía identificarse, corregirse y volver a aparecer causando un incidente. La respuesta fue ejecutar los experimentos de forma continua como parte del camino hacia producción, que es la idea de esta clase:
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md):
 
 Supón, como caso hipotético y no como medición, que el equipo de la API de entregas agrega a su pipeline una etapa de resiliencia con tres piezas. La lectura estática corre en cada commit y bloquea el cambio si falta alguna de cinco reglas.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md)) son:
 
 - **El pipeline aprueba un cambio que quita una protección** — causa: solo hay pruebas de camino feliz. Corrección: añadir una suite de fallas y reglas de configuración.
 - **La suite falla al azar y se ignora** — causa: sin dobles de prueba ni reloj controlado. Corrección: aislar la suite, usar semillas y mayoría de ejecuciones.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Una **regresión de resiliencia** es un cambio que empeora la capacidad del sistema de resistir una falla sin romper ninguna prueba funcional. ([SE-512](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md))
+- Una **regresión de resiliencia** es un cambio que empeora la capacidad del sistema de resistir una falla sin romper ninguna prueba funcional. ([SE-P42-C008](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-482](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-482-pipelines-jobs-matrices-y-caches/README.md), [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md), [SE-507](../../../classes/part-42-ingenieria-del-caos/se-507-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-509](../../../classes/part-42-ingenieria-del-caos/se-509-caos-en-kubernetes-y-en-plataformas-cloud/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P40-C002](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c002-pipelines-jobs-matrices-y-caches/README.md), [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md), [SE-P42-C003](../../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md), [SE-P42-C005](../../../classes/part-42-ingenieria-del-caos/se-p42-c005-caos-en-kubernetes-y-en-plataformas-cloud/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Capacidad](../c/capacidad.md), [Doble de prueba](../d/doble-de-prueba.md), [Falsa alarma](../f/falsa-alarma.md), [Lectura estática de la configuración](../l/lectura-estatica-de-la-configuracion.md), [Suite dinámica de fallas](../s/suite-dinamica-de-fallas.md), [Tapado](../t/tapado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-512 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
+- [SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md) — [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md), Ingeniería del caos.
 
 ## Sinónimos y traducción
 

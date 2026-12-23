@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **clave caliente** es una clave que recibe una fracción desproporcionada de las peticiones ([SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md)). En un sistema particionado por clave, la partición que la contiene soporta una carga muy superior a la de las demás, aunque los datos estén repartidos de forma equilibrada.
+Una **clave caliente** es una clave que recibe una fracción desproporcionada de las peticiones ([SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md)). En un sistema particionado por clave, la partición que la contiene soporta una carga muy superior a la de las demás, aunque los datos estén repartidos de forma equilibrada.
 
 ## Por qué importa
 
@@ -14,19 +14,19 @@ Particionar por clave promete escalar horizontalmente: más nodos, más capacida
 
 ## Cómo funciona
 
-El reparto por clave solo equilibra la carga si la popularidad de las claves es aproximadamente uniforme. [SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) señala el caso real: unos pocos estudiantes o cursos concentran muchas peticiones. Como una clave vive en una sola partición, esa partición recibe todo el tráfico de la clave, y **añadir nodos no la alivia** porque la clave no se reparte entre ellos. En la simulación de [SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) la popularidad sigue una distribución de Zipf (supuesto del autor), donde pocas claves acumulan la mayoría de las peticiones.
+El reparto por clave solo equilibra la carga si la popularidad de las claves es aproximadamente uniforme. [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) señala el caso real: unos pocos estudiantes o cursos concentran muchas peticiones. Como una clave vive en una sola partición, esa partición recibe todo el tráfico de la clave, y **añadir nodos no la alivia** porque la clave no se reparte entre ellos. En la simulación de [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) la popularidad sigue una distribución de Zipf (supuesto del autor), donde pocas claves acumulan la mayoría de las peticiones.
 
-[SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) da tres salidas:
+[SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) da tres salidas:
 
 1. **Cambiar la clave**, repartiendo por un campo más fino.
 2. **Dividir la clave caliente en subclaves**: las escrituras se reparten, a costa de que las lecturas deban consultar todas y de complejidad adicional.
-3. **Servirla desde una caché** ([SE-356](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md)), que absorbe las lecturas repetidas.
+3. **Servirla desde una caché** ([SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md)), que absorbe las lecturas repetidas.
 
 Y un agravante: un rango contiguo de identificadores es la peor elección cuando los identificadores recientes son los populares, porque todo el tráfico cae en la última partición.
 
 ## Ejemplo
 
-Una plataforma de entregas particiona por identificador de curso. Un curso muy activo en fecha de entrega recibe la mayor parte del tráfico y su nodo se satura, mientras los otros están ociosos. Duplicar los nodos no cambia nada. Repartir por curso y estudiante reparte la carga; o se divide el curso caliente en subclaves, o se sirve su lectura desde caché. Ilustración del escenario de [SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md).
+Una plataforma de entregas particiona por identificador de curso. Un curso muy activo en fecha de entrega recibe la mayor parte del tráfico y su nodo se satura, mientras los otros están ociosos. Duplicar los nodos no cambia nada. Repartir por curso y estudiante reparte la carga; o se divide el curso caliente en subclaves, o se sirve su lectura desde caché. Ilustración del escenario de [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,11 +37,11 @@ Una plataforma de entregas particiona por identificador de curso. Un curso muy a
 
 ## Límites y cuándo no aplica
 
-[SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) advierte que sus tres simulaciones con semilla fija no usaron base distribuida ni red; el retardo exponencial, la lectura uniforme y la popularidad Zipf son supuestos del autor, y no se midió latencia ni el costo de mover datos. El concepto aplica a sistemas particionados por clave; con carga realmente uniforme o con un solo nodo, no es el problema. La caché solo ayuda con lecturas, no con escrituras sobre la misma clave.
+[SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) advierte que sus tres simulaciones con semilla fija no usaron base distribuida ni red; el retardo exponencial, la lectura uniforme y la popularidad Zipf son supuestos del autor, y no se midió latencia ni el costo de mover datos. El concepto aplica a sistemas particionados por clave; con carga realmente uniforme o con un solo nodo, no es el problema. La caché solo ayuda con lecturas, no con escrituras sobre la misma clave.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Cuórum](./cuorum.md), [Hash consistente](../h/hash-consistente.md), [Lectura de la propia escritura](../l/lectura-de-la-propia-escritura.md), [Replicación asíncrona](../r/replicacion-asincrona.md), [Retardo de replicación](../r/retardo-de-replicacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ Una plataforma de entregas particiona por identificador de curso. Un curso muy a
 
 **Se define o se desarrolla en:**
 
-- [SE-355 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P29-C007 — Replicación, partición y distribución](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md), [SE-290](../../../classes/part-24-software-especializado-y-dominios/se-290-ingenieria-de-datos-y-procesamiento-analitico/README.md).
+[SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md), [SE-P24-C002](../../../classes/part-24-software-especializado-y-dominios/se-p24-c002-ingenieria-de-datos-y-procesamiento-analitico/README.md).
 
 ## Sinónimos y traducción
 

@@ -41,9 +41,9 @@ Al finalizar podrás defender un portal con dueños, tipos, decisiones, comproba
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2; los que usan Git se ejecutaron con la versión 2.55 en Windows y 2.43 en Ubuntu. Los datos son **sintéticos** y las semillas están fijadas: las salidas fueron idénticas en ambos sistemas. Hubo dos hallazgos que dependieron del sistema y se corrigieron durante el trabajo: un servidor HTTP local que responde 413 sin leer el cuerpo de la petición provocó una conexión abortada en Windows y no en Ubuntu, y un archivo zip construido con orden, fecha y permisos fijos tuvo huellas distintas en cada sistema hasta fijar también el campo de sistema de origen, cuyo valor por defecto es 0 en Windows y 3 en Linux.
 
-Los experimentos son: clics esperados en un árbol por componente frente a un índice de tareas, coherencia de un dato repetido en k páginas y legibilidad de Fernández Huerta de cuatro textos (`SE-205`); un clasificador léxico de los cuatro tipos de Diátaxis sobre párrafos puros y mezclados, palabras leídas antes de los pasos y un tutorial ejecutado contra tres versiones de una biblioteca (`SE-206`); un embudo de pasos de instalación, un detector de deriva entre el README y un analizador de argumentos y la omisión de cada paso de un README (`SE-207`); un linter de 300 ADR, la integridad de un grafo de sustituciones y la caducidad de las suposiciones (`SE-208`); cruces de aristas con y sin ordenación por baricentro, un generador de Mermaid estable y la comparación de un diagrama con las importaciones de un paquete (`SE-209`); diez ejemplos de una API frente a cinco cambios, la documentación de diez módulos de la biblioteca estándar y 600 peticiones a un servidor local (`SE-210`); ocho pasos de un runbook ejecutados dos veces, la cobertura de incidentes con un reparto de Zipf y un linter de runbooks (`SE-211`); un comprobador de enlaces y anclas, un linter con y sin contexto y una página construida con ocho semillas de hash (`SE-212`); una búsqueda BM25 con sinónimos, conflictos de definiciones por similitud léxica y las páginas huérfanas de un sitio (`SE-213`); fragmentación de documentos, validación de metadatos con antigüedad y un filtro de instrucciones ocultas (`SE-214`); el factor de camión de un repositorio, la arqueología de un cambio con `git log -S` y fuentes que se copian (`SE-215`); versiones de un portal desde etiquetas de Git, un paquete zip reproducible y una auditoría con 12 defectos sembrados (`SE-216`).
+Los experimentos son: clics esperados en un árbol por componente frente a un índice de tareas, coherencia de un dato repetido en k páginas y legibilidad de Fernández Huerta de cuatro textos (`SE-P17-C001`); un clasificador léxico de los cuatro tipos de Diátaxis sobre párrafos puros y mezclados, palabras leídas antes de los pasos y un tutorial ejecutado contra tres versiones de una biblioteca (`SE-P17-C002`); un embudo de pasos de instalación, un detector de deriva entre el README y un analizador de argumentos y la omisión de cada paso de un README (`SE-P17-C003`); un linter de 300 ADR, la integridad de un grafo de sustituciones y la caducidad de las suposiciones (`SE-P17-C004`); cruces de aristas con y sin ordenación por baricentro, un generador de Mermaid estable y la comparación de un diagrama con las importaciones de un paquete (`SE-P17-C005`); diez ejemplos de una API frente a cinco cambios, la documentación de diez módulos de la biblioteca estándar y 600 peticiones a un servidor local (`SE-P17-C006`); ocho pasos de un runbook ejecutados dos veces, la cobertura de incidentes con un reparto de Zipf y un linter de runbooks (`SE-P17-C007`); un comprobador de enlaces y anclas, un linter con y sin contexto y una página construida con ocho semillas de hash (`SE-P17-C008`); una búsqueda BM25 con sinónimos, conflictos de definiciones por similitud léxica y las páginas huérfanas de un sitio (`SE-P17-C009`); fragmentación de documentos, validación de metadatos con antigüedad y un filtro de instrucciones ocultas (`SE-P17-C010`); el factor de camión de un repositorio, la arqueología de un cambio con `git log -S` y fuentes que se copian (`SE-P17-C011`); versiones de un portal desde etiquetas de Git, un paquete zip reproducible y una auditoría con 12 defectos sembrados (`SE-P17-C012`).
 
-Los parámetros (los árboles de cinco hijos, el 0,85 de actualización de una copia, los cuatro textos, las probabilidades de fallo por paso, los 300 registros de ADR, las tasas de cambio de suposiciones, el reparto de incidentes de Zipf con 8 % de tipos nuevos, el vocabulario cerrado de 40 conceptos, los 140 registros de metadatos, los 22 textos del filtro, la autoría concentrada de cinco personas y la fiabilidad de 0,8 de las fuentes) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas se afinaron con pocos ejemplos y se probaron con casos que el autor construyó para evadirlas, de modo que su exactitud real es desconocida. No se usó ningún modelo de lenguaje ni agente, ninguna herramienta de documentación de producción (Sphinx, MkDocs, Docusaurus, un buscador, un asistente), no se auditó ningún portal ni API reales y no se observó a nadie leyendo. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-216` define el portal y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (los árboles de cinco hijos, el 0,85 de actualización de una copia, los cuatro textos, las probabilidades de fallo por paso, los 300 registros de ADR, las tasas de cambio de suposiciones, el reparto de incidentes de Zipf con 8 % de tipos nuevos, el vocabulario cerrado de 40 conceptos, los 140 registros de metadatos, los 22 textos del filtro, la autoría concentrada de cinco personas y la fiabilidad de 0,8 de las fuentes) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas se afinaron con pocos ejemplos y se probaron con casos que el autor construyó para evadirlas, de modo que su exactitud real es desconocida. No se usó ningún modelo de lenguaje ni agente, ninguna herramienta de documentación de producción (Sphinx, MkDocs, Docusaurus, un buscador, un asistente), no se auditó ningún portal ni API reales y no se observó a nadie leyendo. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P17-C012` define el portal y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -51,81 +51,81 @@ El portal de la plataforma de entregas mantiene una regla, un conjunto de págin
 
 ### Bloque 1 — Orientar
 
-#### SE-205 — Documentación orientada a tareas y audiencias
+#### SE-P17-C001 — Documentación orientada a tareas y audiencias
 
 Una página sirve a una audiencia y a una tarea, y un dato repetido en varias páginas termina contradiciéndose. La clase estima los clics hasta una página en un árbol por componente frente a un índice de tareas, calcula cuántos datos siguen coherentes con k copias y mide la legibilidad de cuatro textos sobre la misma regla.
 
-El estudiante entrega un inventario de tareas por audiencia, una fuente única y cuatro vistas que la enlazan. `SE-206` pregunta de qué tipo es cada página.
+El estudiante entrega un inventario de tareas por audiencia, una fuente única y cuatro vistas que la enlazan. `SE-P17-C002` pregunta de qué tipo es cada página.
 
-#### SE-206 — Tutoriales, how-to, referencia y explicación
+#### SE-P17-C002 — Tutoriales, how-to, referencia y explicación
 
 Mezclar tipos de página obliga a leer lo que no se busca y esconde lo que se puede ejecutar. La clase muestra que un clasificador léxico no reconoce las dos mitades de una página mixta, mide cuántas palabras atraviesa quien busca los pasos y ejecuta un tutorial contra versiones modificadas de una biblioteca.
 
-El estudiante entrega cuatro páginas por tipo y un tutorial que se ejecuta. `SE-207` aplica la distinción a la portada del proyecto.
+El estudiante entrega cuatro páginas por tipo y un tutorial que se ejecuta. `SE-P17-C003` aplica la distinción a la portada del proyecto.
 
-#### SE-207 — README, instalación y primer éxito
+#### SE-P17-C003 — README, instalación y primer éxito
 
 El README es el camino más corto hasta ver algo funcionar. La clase calcula qué fracción de personas llega al primer éxito según los pasos, compara las opciones citadas con las de un analizador de argumentos y omite cada paso de la instalación para ver dónde aparece el fallo.
 
-El estudiante entrega un README con primer éxito comprobable y un comparador de opciones. `SE-208` pasa de cómo usar el sistema a por qué es así.
+El estudiante entrega un README con primer éxito comprobable y un comparador de opciones. `SE-P17-C004` pasa de cómo usar el sistema a por qué es así.
 
 ### Bloque 2 — Registrar y mostrar
 
-#### SE-208 — ADRs, RFCs y registro de decisiones
+#### SE-P17-C004 — ADRs, RFCs y registro de decisiones
 
 Una decisión vale mientras valgan sus suposiciones. La clase mide qué ve y qué no ve un linter de 300 ADR, comprueba la integridad de un grafo de sustituciones y calcula la probabilidad de que una suposición haya cambiado con el tiempo.
 
-El estudiante entrega tres ADR con suposiciones y fecha de revisión, y un RFC. `SE-209` pasa del texto al dibujo.
+El estudiante entrega tres ADR con suposiciones y fecha de revisión, y un RFC. `SE-P17-C005` pasa del texto al dibujo.
 
-#### SE-209 — Diagramas, modelos y documentación visual
+#### SE-P17-C005 — Diagramas, modelos y documentación visual
 
 Un diagrama es una afirmación que debe poder contrastarse. La clase mide los cruces de aristas al crecer el grafo, compara un generador que reordena con uno estable y contrasta un diagrama de dependencias con las importaciones de un paquete.
 
-El estudiante entrega un modelo en texto, un generador estable y diagramas con pregunta y alternativa textual. `SE-210` documenta lo que otros consumen.
+El estudiante entrega un modelo en texto, un generador estable y diagramas con pregunta y alternativa textual. `SE-P17-C006` documenta lo que otros consumen.
 
 ### Bloque 3 — Documentar lo que otros usan y operan
 
-#### SE-210 — API docs, ejemplos y contratos publicados
+#### SE-P17-C006 — API docs, ejemplos y contratos publicados
 
 Una API documentada es una promesa a terceros, y quien la usa pasa más tiempo equivocándose que acertando. La clase ejecuta diez ejemplos contra cinco cambios, mide la documentación de diez módulos de la biblioteca estándar y compara los códigos de 600 peticiones con los documentados.
 
-El estudiante entrega ejemplos ejecutables, una página de errores y una declaración de estabilidad. `SE-211` documenta lo que hace quien opera el servicio.
+El estudiante entrega ejemplos ejecutables, una página de errores y una declaración de estabilidad. `SE-P17-C007` documenta lo que hace quien opera el servicio.
 
-#### SE-211 — Runbooks, playbooks y documentación operacional
+#### SE-P17-C007 — Runbooks, playbooks y documentación operacional
 
 Un procedimiento se juzga por lo que ocurre cuando se repite o se interrumpe. La clase clasifica los pasos de un runbook por idempotencia, estima la cobertura de incidentes con un reparto de cola larga y prueba un linter de riesgos.
 
-El estudiante entrega un runbook con precondición, verificación y reversión por paso, y un playbook. `SE-212` pone todo esto en un proceso.
+El estudiante entrega un runbook con precondición, verificación y reversión por paso, y un playbook. `SE-P17-C008` pone todo esto en un proceso.
 
 ### Bloque 4 — Mantener y encontrar
 
-#### SE-212 — Docs as code, revisión y publicación
+#### SE-P17-C008 — Docs as code, revisión y publicación
 
 Versionar Markdown no es mantener documentación. La clase mide los enlaces que rompe un renombrado, el ruido de un linter que ignora los bloques de código y las huellas de una página construida con ocho semillas de hash.
 
-El estudiante entrega un comprobador de enlaces, un linter con contexto y una construcción reproducible. `SE-213` pregunta si alguien llega a lo publicado.
+El estudiante entrega un comprobador de enlaces, un linter con contexto y una construcción reproducible. `SE-P17-C009` pregunta si alguien llega a lo publicado.
 
-#### SE-213 — Búsqueda, glosarios y arquitectura de conocimiento
+#### SE-P17-C009 — Búsqueda, glosarios y arquitectura de conocimiento
 
 Una página que no se encuentra no existe para quien la busca. La clase mide los aciertos de una búsqueda BM25 con y sin sinónimos, muestra que la similitud léxica no separa conflictos de paráfrasis y recorre un sitio en anchura para hallar huérfanas.
 
-El estudiante entrega un glosario con alternativas y un comprobador de alcance. `SE-214` añade a las máquinas como lectoras.
+El estudiante entrega un glosario con alternativas y un comprobador de alcance. `SE-P17-C010` añade a las máquinas como lectoras.
 
-#### SE-214 — Documentación para humanos, máquinas y LLM
+#### SE-P17-C010 — Documentación para humanos, máquinas y LLM
 
 El texto que lee un agente es dato, no instrucción. La clase mide cuántos pares regla-excepción conservan tres estrategias de fragmentación, valida metadatos con una regla de antigüedad y prueba un filtro léxico contra instrucciones ocultas.
 
-El estudiante entrega un esquema de metadatos, una fragmentación por estructura y una política de permisos mínimos. `SE-215` ensaya el caso en que nada de esto existía.
+El estudiante entrega un esquema de metadatos, una fragmentación por estructura y una política de permisos mínimos. `SE-P17-C011` ensaya el caso en que nada de esto existía.
 
 ### Bloque 5 — Recuperar e integrar
 
-#### SE-215 — Taller: reconstruir conocimiento perdido
+#### SE-P17-C011 — Taller: reconstruir conocimiento perdido
 
 El historial dice cuándo y quién, casi nunca por qué. El taller calcula cuántos archivos quedan sin responsable al irse personas, localiza un cambio con `git log -S` donde la búsqueda por mensaje no encuentra nada y mide cuánto suman varias fuentes según cuánto se copian.
 
-El estudiante entrega una tabla de afirmaciones clasificadas y un ADR retrospectivo. `SE-216` lo reúne todo.
+El estudiante entrega una tabla de afirmaciones clasificadas y un ADR retrospectivo. `SE-P17-C012` lo reúne todo.
 
-#### SE-216 — Proyecto: portal documental versionado
+#### SE-P17-C012 — Proyecto: portal documental versionado
 
 Una auditoría en verde no es un portal correcto. El proyecto construye tres versiones desde etiquetas de Git y cuenta sus enlaces rotos, empaqueta de forma reproducible con la misma huella en dos sistemas y audita un portal de 40 páginas con 12 defectos sembrados.
 
@@ -135,22 +135,22 @@ El estudiante entrega el portal, la política de retirada, el paquete con su hue
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-205](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-205-documentacion-orientada-a-tareas-y-audiencias/) | Documentación orientada a tareas y audiencias | ¿Quién lee esto y qué quiere conseguir? | `recorrido.md` con tareas, fuente única y vistas |
-| [SE-206](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-206-tutoriales-how-to-referencia-y-explicacion/) | Tutoriales, how-to, referencia y explicación | ¿De qué tipo es esta página y qué se rompe si mezcla? | `tipos.md` con palabras por tipo y tutorial ejecutable |
-| [SE-207](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-207-readme-instalacion-y-primer-exito/) | README, instalación y primer éxito | ¿Cuántos llegan a ver funcionar algo y dónde se pierden? | `recorrido.md` con embudo, comparador y omisiones |
-| [SE-208](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-208-adrs-rfcs-y-registro-de-decisiones/) | ADR, RFC y registro de decisiones | ¿Por qué es así y cuándo dejará de valer? | `registro.md` con ADR, grafo y caducidad |
-| [SE-209](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/) | Diagramas, modelos y documentación visual | ¿Qué pregunta responde este dibujo y sigue siendo cierto? | `diagramas.md` con modelo, generador y comparador |
-| [SE-210](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-210-api-docs-ejemplos-y-contratos-publicados/) | API docs, ejemplos y contratos publicados | ¿Qué ve el cliente cuando se equivoca y se ejecutan los ejemplos? | `api-docs.md` con ejemplos, cobertura y códigos |
-| [SE-211](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-211-runbooks-playbooks-y-documentacion-operacional/) | Runbooks, playbooks y documentación operacional | ¿Qué pasa si se repite o se interrumpe un paso? | `operacion.md` con idempotencia, reanudación y linter |
-| [SE-212](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-212-docs-as-code-revision-y-publicacion/) | Docs as code, revisión y publicación | ¿Lo publicado es lo revisado y las comprobaciones no cansan? | `canalizacion.md` con enlaces, linter y huellas |
-| [SE-213](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-213-busqueda-glosarios-y-arquitectura-de-conocimiento/) | Búsqueda, glosarios y arquitectura de conocimiento | ¿Se encuentra con las palabras de quien busca? | `recuperabilidad.md` con aciertos, conflictos y alcance |
-| [SE-214](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-214-documentacion-para-humanos-maquinas-y-llm/) | Documentación para humanos, máquinas y LLM | ¿Qué estructura necesita una máquina y qué no debe obedecer? | `maquinas.md` con metadatos, fragmentos y permisos |
-| [SE-215](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-215-taller-reconstruir-conocimiento-perdido/) | Taller: reconstruir conocimiento perdido | ¿Qué es observado, qué inferido y qué hipótesis? | `reconstruccion.md` con afirmaciones y ADR retrospectivo |
-| [SE-216](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-216-proyecto-portal-documental-versionado/) | Proyecto: portal documental versionado | ¿Puede otra persona mantener y verificar este portal? | `informe-de-entrega.md`, versiones, paquete y auditoría |
+| [SE-P17-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/) | Documentación orientada a tareas y audiencias | ¿Quién lee esto y qué quiere conseguir? | `recorrido.md` con tareas, fuente única y vistas |
+| [SE-P17-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c002-tutoriales-how-to-referencia-y-explicacion/) | Tutoriales, how-to, referencia y explicación | ¿De qué tipo es esta página y qué se rompe si mezcla? | `tipos.md` con palabras por tipo y tutorial ejecutable |
+| [SE-P17-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c003-readme-instalacion-y-primer-exito/) | README, instalación y primer éxito | ¿Cuántos llegan a ver funcionar algo y dónde se pierden? | `recorrido.md` con embudo, comparador y omisiones |
+| [SE-P17-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c004-adrs-rfcs-y-registro-de-decisiones/) | ADR, RFC y registro de decisiones | ¿Por qué es así y cuándo dejará de valer? | `registro.md` con ADR, grafo y caducidad |
+| [SE-P17-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/) | Diagramas, modelos y documentación visual | ¿Qué pregunta responde este dibujo y sigue siendo cierto? | `diagramas.md` con modelo, generador y comparador |
+| [SE-P17-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c006-api-docs-ejemplos-y-contratos-publicados/) | API docs, ejemplos y contratos publicados | ¿Qué ve el cliente cuando se equivoca y se ejecutan los ejemplos? | `api-docs.md` con ejemplos, cobertura y códigos |
+| [SE-P17-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c007-runbooks-playbooks-y-documentacion-operacional/) | Runbooks, playbooks y documentación operacional | ¿Qué pasa si se repite o se interrumpe un paso? | `operacion.md` con idempotencia, reanudación y linter |
+| [SE-P17-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c008-docs-as-code-revision-y-publicacion/) | Docs as code, revisión y publicación | ¿Lo publicado es lo revisado y las comprobaciones no cansan? | `canalizacion.md` con enlaces, linter y huellas |
+| [SE-P17-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c009-busqueda-glosarios-y-arquitectura-de-conocimiento/) | Búsqueda, glosarios y arquitectura de conocimiento | ¿Se encuentra con las palabras de quien busca? | `recuperabilidad.md` con aciertos, conflictos y alcance |
+| [SE-P17-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c010-documentacion-para-humanos-maquinas-y-llm/) | Documentación para humanos, máquinas y LLM | ¿Qué estructura necesita una máquina y qué no debe obedecer? | `maquinas.md` con metadatos, fragmentos y permisos |
+| [SE-P17-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c011-taller-reconstruir-conocimiento-perdido/) | Taller: reconstruir conocimiento perdido | ¿Qué es observado, qué inferido y qué hipótesis? | `reconstruccion.md` con afirmaciones y ADR retrospectivo |
+| [SE-P17-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c012-proyecto-portal-documental-versionado/) | Proyecto: portal documental versionado | ¿Puede otra persona mantener y verificar este portal? | `informe-de-entrega.md`, versiones, paquete y auditoría |
 
 ## Proyecto integrador
 
-El proyecto **[SE-216](./se-216-proyecto-portal-documental-versionado/README.md)** entrega un portal documental con páginas por tipo, dueños y fechas, decisiones registradas con suposiciones, una API con ejemplos ejecutados, runbooks con pasos clasificados, un glosario, metadatos validados, una política para las páginas retiradas, tres versiones etiquetadas, una auditoría que reúne los comprobadores de la parte, un paquete con huella reproducible en dos sistemas y un informe que separa lo comprobado, lo inferido y lo no ejecutado. Se acompaña de los límites declarados y de la lista de defectos que ninguna comprobación ve.
+El proyecto **[SE-P17-C012](./se-p17-c012-proyecto-portal-documental-versionado/README.md)** entrega un portal documental con páginas por tipo, dueños y fechas, decisiones registradas con suposiciones, una API con ejemplos ejecutados, runbooks con pasos clasificados, un glosario, metadatos validados, una política para las páginas retiradas, tres versiones etiquetadas, una auditoría que reúne los comprobadores de la parte, un paquete con huella reproducible en dos sistemas y un informe que separa lo comprobado, lo inferido y lo no ejecutado. Se acompaña de los límites declarados y de la lista de defectos que ninguna comprobación ve.
 
 ## Criterios de salida
 

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P10-C007",
+  "title": "Prototipos, experimentos y reducción de incertidumbre",
+  "stage": "C",
+  "part": "10",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "ACM-IEEE-SE2014"
+  ],
+  "path": "classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c007-prototipos-experimentos-y-reduccion-de-incertidumbre"
+}

@@ -40,11 +40,11 @@ Al finalizar podrás defender una capa de datos con sus invariantes, su plan de 
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 (SQLite 3.45.3) y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2 (SQLite 3.45.1). Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas en todas las cifras salvo dos excepciones, ambas del entorno y no del método: los pasos de la máquina virtual de SQLite del relleno por lotes de `SE-354` difirieron un 7 % entre las dos versiones del motor con la misma proporción entre tamaños de lote (por ejemplo, 1 400 021 y 1 500 021 pasos en la transacción única), y los bytes comprimidos con zlib de `SE-360` difirieron menos de un 1 %. Ninguno mide tiempo de reloj. Todo el código usa solo la biblioteca estándar.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 (SQLite 3.45.3) y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2 (SQLite 3.45.1). Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas en todas las cifras salvo dos excepciones, ambas del entorno y no del método: los pasos de la máquina virtual de SQLite del relleno por lotes de `SE-P29-C006` difirieron un 7 % entre las dos versiones del motor con la misma proporción entre tamaños de lote (por ejemplo, 1 400 021 y 1 500 021 pasos en la transacción única), y los bytes comprimidos con zlib de `SE-P29-C012` difirieron menos de un 1 %. Ninguno mide tiempo de reloj. Todo el código usa solo la biblioteca estándar.
 
-Los experimentos son: una tabla plana frente a un modelo normalizado, el tamaño del archivo con tres claves primarias y los falsos positivos de una lista separada por comas (`SE-349`); las lecturas y reescrituras de filas frente a documentos embebidos, la búsqueda por clave, por posición y por atributo con un índice secundario manual, y una consulta recursiva de prerrequisitos con y sin ciclo (`SE-350`); tres clientes que suben un contador en las 90 intercalaciones, una transferencia cortada en cada paso y dos retiradas de guardia en las 70 intercalaciones bajo tres niveles de aislamiento, con una ejecución real en SQLite (`SE-351`); ocho familias de filas inválidas frente a cuatro capas de restricciones, tres clientes que comprueban y luego insertan en las 90 intercalaciones, y el borrado de un curso con cuatro acciones de clave foránea encendida y apagada (`SE-352`); los pasos de ejecución con y sin índice con 50 000 filas, cinco consultas frente a tres índices compuestos, el costo de escritura de cero a cuatro índices y el patrón de una consulta por elemento (`SE-353`); la matriz de compatibilidad entre dos versiones de la aplicación y cuatro estados del esquema, el relleno de 100 000 filas con cinco tamaños de lote y seis migraciones aplicadas y revertidas (`SE-354`); las lecturas obsoletas de réplicas asíncronas y de un cuórum, las claves movidas por el reparto con módulo y con un anillo de hash y el desequilibrio de carga con popularidad Zipf (`SE-355`); seis políticas de caché sobre 200 000 operaciones, la estampida de mil claves que expiran a la vez y una carrera de lectura y escritura en seis órdenes (`SE-356`); la pérdida por intervalo de copia, una copia del archivo de una base en uso frente a la copia en línea y 200 copias alteradas frente a seis niveles de verificación (`SE-357`); los restos de un valor tras `DELETE`, `secure_delete` y `VACUUM`, las filas vencidas con cuatro políticas de retención, la unicidad de 5 000 personas sintéticas según los atributos combinados y un hash de correo contra un diccionario (`SE-358`); un analizador de texto sobre 200 mutaciones de una migración, seis migraciones defectuosas en tres entornos de ensayo y una migración de cinco pasos cortada en cada punto (`SE-359`); y un validador de paquetes sobre 200 mutaciones, un mes simulado con un borrado y una corrupción silenciosa bajo tres estrategias de respaldo y el costo comprimido de retener copias (`SE-360`).
+Los experimentos son: una tabla plana frente a un modelo normalizado, el tamaño del archivo con tres claves primarias y los falsos positivos de una lista separada por comas (`SE-P29-C001`); las lecturas y reescrituras de filas frente a documentos embebidos, la búsqueda por clave, por posición y por atributo con un índice secundario manual, y una consulta recursiva de prerrequisitos con y sin ciclo (`SE-P29-C002`); tres clientes que suben un contador en las 90 intercalaciones, una transferencia cortada en cada paso y dos retiradas de guardia en las 70 intercalaciones bajo tres niveles de aislamiento, con una ejecución real en SQLite (`SE-P29-C003`); ocho familias de filas inválidas frente a cuatro capas de restricciones, tres clientes que comprueban y luego insertan en las 90 intercalaciones, y el borrado de un curso con cuatro acciones de clave foránea encendida y apagada (`SE-P29-C004`); los pasos de ejecución con y sin índice con 50 000 filas, cinco consultas frente a tres índices compuestos, el costo de escritura de cero a cuatro índices y el patrón de una consulta por elemento (`SE-P29-C005`); la matriz de compatibilidad entre dos versiones de la aplicación y cuatro estados del esquema, el relleno de 100 000 filas con cinco tamaños de lote y seis migraciones aplicadas y revertidas (`SE-P29-C006`); las lecturas obsoletas de réplicas asíncronas y de un cuórum, las claves movidas por el reparto con módulo y con un anillo de hash y el desequilibrio de carga con popularidad Zipf (`SE-P29-C007`); seis políticas de caché sobre 200 000 operaciones, la estampida de mil claves que expiran a la vez y una carrera de lectura y escritura en seis órdenes (`SE-P29-C008`); la pérdida por intervalo de copia, una copia del archivo de una base en uso frente a la copia en línea y 200 copias alteradas frente a seis niveles de verificación (`SE-P29-C009`); los restos de un valor tras `DELETE`, `secure_delete` y `VACUUM`, las filas vencidas con cuatro políticas de retención, la unicidad de 5 000 personas sintéticas según los atributos combinados y un hash de correo contra un diccionario (`SE-P29-C010`); un analizador de texto sobre 200 mutaciones de una migración, seis migraciones defectuosas en tres entornos de ensayo y una migración de cinco pasos cortada en cada punto (`SE-P29-C011`); y un validador de paquetes sobre 200 mutaciones, un mes simulado con un borrado y una corrupción silenciosa bajo tres estrategias de respaldo y el costo comprimido de retener copias (`SE-P29-C012`).
 
-Los parámetros (los 5 000 y 50 000 registros, el corte del lote tras 100 filas, el fallo del 1 % entre dos escrituras, el retardo exponencial de 50 ms y la lectura entre 0 y 200 ms, la popularidad Zipf con exponentes 1,0 y 1,1, el 5 % de escrituras, el 90 % de entregas «enviadas», el plazo de retención de 12 meses, la tasa de 20 000 eventos al mes, los atributos uniformes e independientes de las 5 000 personas, los siete correos duplicados y las treinta notas en cero, los 200 registros por día y los dos incidentes del mes simulado) son supuestos del autor, no datos de una plataforma, una institución ni de personas reales. Las reglas léxicas de los dos validadores se ajustaron con los mismos casos que los evalúan: su exactitud real es desconocida. El modelo de niveles de aislamiento, el cuórum, las cachés y la bitácora del mes simulado son modelos del autor y no reproducen un motor concreto. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. Los plazos de retención no son una interpretación de una ley ni de una norma institucional y esta parte no evalúa el cumplimiento de ninguna. No se usó ningún servidor de bases de datos (solo SQLite), motor documental, de clave-valor o de grafos, base distribuida, caché, red, nube ni proveedor; no se midió latencia, tiempo de restauración, rendimiento ni carga; y no se probó cifrado, discos de estado sólido ni sistemas de archivos con instantáneas. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-360` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (los 5 000 y 50 000 registros, el corte del lote tras 100 filas, el fallo del 1 % entre dos escrituras, el retardo exponencial de 50 ms y la lectura entre 0 y 200 ms, la popularidad Zipf con exponentes 1,0 y 1,1, el 5 % de escrituras, el 90 % de entregas «enviadas», el plazo de retención de 12 meses, la tasa de 20 000 eventos al mes, los atributos uniformes e independientes de las 5 000 personas, los siete correos duplicados y las treinta notas en cero, los 200 registros por día y los dos incidentes del mes simulado) son supuestos del autor, no datos de una plataforma, una institución ni de personas reales. Las reglas léxicas de los dos validadores se ajustaron con los mismos casos que los evalúan: su exactitud real es desconocida. El modelo de niveles de aislamiento, el cuórum, las cachés y la bitácora del mes simulado son modelos del autor y no reproducen un motor concreto. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. Los plazos de retención no son una interpretación de una ley ni de una norma institucional y esta parte no evalúa el cumplimiento de ninguna. No se usó ningún servidor de bases de datos (solo SQLite), motor documental, de clave-valor o de grafos, base distribuida, caché, red, nube ni proveedor; no se midió latencia, tiempo de restauración, rendimiento ni carga; y no se probó cifrado, discos de estado sólido ni sistemas de archivos con instantáneas. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P29-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -52,83 +52,83 @@ La capa de datos de la plataforma mantiene un modelo, un esquema y un paquete es
 
 ### Bloque 1 — Modelar los datos
 
-#### SE-349 — Modelado conceptual, lógico y físico
+#### SE-P29-C001 — Modelado conceptual, lógico y físico
 
 Mezclar los tres niveles hace que un detalle del motor se convierta en una propiedad del negocio que nadie decidió. La clase mide las tres anomalías de una tabla plana, cuánto cuesta una clave de texto frente a una entera y cuántos resultados falsos devuelve buscar identificadores en una lista dentro de una columna.
 
-El estudiante entrega un modelo conceptual y un `schema.sql` con cada decisión clasificada. `SE-350` compara qué cambia cuando los datos se guardan de otras formas.
+El estudiante entrega un modelo conceptual y un `schema.sql` con cada decisión clasificada. `SE-P29-C002` compara qué cambia cuando los datos se guardan de otras formas.
 
-#### SE-350 — Relacional, documental, clave-valor, grafos y series
+#### SE-P29-C002 — Relacional, documental, clave-valor, grafos y series
 
 Cada modelo abarata una pregunta y encarece un cambio. La clase cuenta lo que toca cada operación con filas y con documentos embebidos, mide la búsqueda por clave y por atributo con un índice manual desincronizable y recorre un grafo de prerrequisitos con una consulta recursiva, con y sin ciclo.
 
-El estudiante entrega una matriz de preguntas frecuentes contra modelos con lo medido. `SE-351` pregunta qué ocurre cuando varias personas cambian los datos a la vez.
+El estudiante entrega una matriz de preguntas frecuentes contra modelos con lo medido. `SE-P29-C003` pregunta qué ocurre cuando varias personas cambian los datos a la vez.
 
 ### Bloque 2 — Corrección bajo concurrencia
 
-#### SE-351 — Transacciones, aislamiento y concurrencia
+#### SE-P29-C003 — Transacciones, aislamiento y concurrencia
 
 La atomicidad evita el corte a mitad y no que otra operación lea un valor viejo. La clase enumera 90 intercalaciones de tres clientes que suben un contador, corta una transferencia antes de cada paso y enumera las 70 intercalaciones que dejan sin docentes de guardia a la plataforma según el nivel de aislamiento.
 
-El estudiante entrega las operaciones concurrentes con su invariante, su mecanismo y su prueba de intercalaciones. `SE-352` pregunta qué invariantes puede imponer el propio motor.
+El estudiante entrega las operaciones concurrentes con su invariante, su mecanismo y su prueba de intercalaciones. `SE-P29-C004` pregunta qué invariantes puede imponer el propio motor.
 
-#### SE-352 — Restricciones, invariantes y consistencia
+#### SE-P29-C004 — Restricciones, invariantes y consistencia
 
 La última defensa contra un dato inválido es la que no depende de cada cliente. La clase mide cuántas de 1 600 filas inválidas deja pasar cada capa de restricciones, enumera los órdenes de tres clientes que comprueban y luego insertan y muestra qué hace borrar un curso con la clave foránea apagada.
 
-El estudiante entrega un catálogo de invariantes con mecanismo y prueba de humo. `SE-353` mide cómo se consultan eficientemente.
+El estudiante entrega un catálogo de invariantes con mecanismo y prueba de humo. `SE-P29-C005` mide cómo se consultan eficientemente.
 
 ### Bloque 3 — Rendimiento y cambio
 
-#### SE-353 — Consultas, índices y patrones de acceso
+#### SE-P29-C005 — Consultas, índices y patrones de acceso
 
 Un índice ayuda a las consultas que coinciden con su forma y cobra en cada escritura. La clase mide el trabajo de ejecución con y sin índice según la selectividad, el efecto del orden de las columnas de un índice compuesto frente a cinco consultas y el costo de insertar con cero a cuatro índices.
 
-El estudiante entrega un catálogo de patrones de acceso con índices justificados. `SE-354` cambia el esquema sin detener a nadie.
+El estudiante entrega un catálogo de patrones de acceso con índices justificados. `SE-P29-C006` cambia el esquema sin detener a nadie.
 
-#### SE-354 — Migraciones compatibles y evolución de esquema
+#### SE-P29-C006 — Migraciones compatibles y evolución de esquema
 
 Durante un despliegue conviven dos versiones del código con el mismo esquema. La clase construye la matriz de compatibilidad de un renombrado directo y de una migración en fases, mide el tamaño de la transacción más larga con cinco tamaños de lote y cuenta qué datos pierde aplicar y revertir seis migraciones.
 
-El estudiante entrega un plan expandir-migrar-contraer con su punto de no retorno. `SE-355` pregunta qué ocurre cuando los datos viven en más de una máquina.
+El estudiante entrega un plan expandir-migrar-contraer con su punto de no retorno. `SE-P29-C007` pregunta qué ocurre cuando los datos viven en más de una máquina.
 
 ### Bloque 4 — Distribución y capas
 
-#### SE-355 — Replicación, partición y distribución
+#### SE-P29-C007 — Replicación, partición y distribución
 
 Replicar copia el mismo dato y particionar reparte datos distintos, y cada uno introduce su propio riesgo. La clase simula lecturas obsoletas de réplicas y de un cuórum, mide las claves que se mueven con un módulo y con un anillo de hash y calcula el desequilibrio por una clave caliente.
 
-El estudiante entrega la decisión de replicar o particionar con su garantía de lectura propia. `SE-356` mira las copias que se guardan entre capas.
+El estudiante entrega la decisión de replicar o particionar con su garantía de lectura propia. `SE-P29-C008` mira las copias que se guardan entre capas.
 
-#### SE-356 — Cachés y consistencia entre capas
+#### SE-P29-C008 — Cachés y consistencia entre capas
 
 Una caché es una segunda fuente de verdad con garantías más débiles que una réplica. La clase compara seis políticas por aciertos y lecturas obsoletas, calcula el pico de una estampida con y sin variación del TTL y enumera el orden de un lector y un escritor que deja la caché vieja.
 
-El estudiante entrega la política de caché por dato con su frescura máxima. `SE-357` pregunta qué pasa cuando todo falla.
+El estudiante entrega la política de caché por dato con su frescura máxima. `SE-P29-C009` pregunta qué pasa cuando todo falla.
 
 ### Bloque 5 — Recuperación y ciclo de vida
 
-#### SE-357 — Backups, restauración y pruebas de recuperación
+#### SE-P29-C009 — Backups, restauración y pruebas de recuperación
 
 Una copia que no se ha restaurado es una hipótesis. La clase calcula la pérdida según el intervalo, compara copiar el archivo de una base en uso con la copia en línea y mide qué detecta cada uno de seis niveles de verificación sobre 200 copias alteradas.
 
-El estudiante entrega los objetivos de recuperación, el procedimiento y la verificación con su manifiesto de negocio. `SE-358` pregunta qué datos no deberían conservarse.
+El estudiante entrega los objetivos de recuperación, el procedimiento y la verificación con su manifiesto de negocio. `SE-P29-C010` pregunta qué datos no deberían conservarse.
 
-#### SE-358 — Privacidad, retención y ciclo de vida del dato
+#### SE-P29-C010 — Privacidad, retención y ciclo de vida del dato
 
 Borrar una fila no borra el dato. La clase cuenta lo que queda de un valor tras `DELETE`, `secure_delete` y `VACUUM`, calcula las filas vencidas con cuatro políticas de retención y mide cuántas personas son únicas según los atributos combinados y cuántos correos recupera un diccionario de un hash sin clave.
 
-El estudiante entrega un inventario de datos personales con retención, borrado y política de anonimización. `SE-359` pone a prueba las migraciones con un taller.
+El estudiante entrega un inventario de datos personales con retención, borrado y política de anonimización. `SE-P29-C011` pone a prueba las migraciones con un taller.
 
 ### Bloque 6 — Aplicar e integrar
 
-#### SE-359 — Taller: corregir una migración peligrosa
+#### SE-P29-C011 — Taller: corregir una migración peligrosa
 
 Los defectos más caros de una migración tienen la forma correcta y el contenido equivocado. El taller mide qué detecta un analizador de texto sobre 200 mutaciones, qué ve cada uno de tres entornos de ensayo y cuántos cortes de una migración de cinco pasos dejan un estado intermedio.
 
-El estudiante entrega una migración corregida en fases con invariantes y punto de no retorno. `SE-360` la integra en un paquete.
+El estudiante entrega una migración corregida en fases con invariantes y punto de no retorno. `SE-P29-C012` la integra en un paquete.
 
-#### SE-360 — Proyecto: capa de datos recuperable
+#### SE-P29-C012 — Proyecto: capa de datos recuperable
 
 Un paquete completo no es un paquete correcto. El proyecto mide qué detecta un validador sobre 200 mutaciones de un paquete, simula un mes con un borrado y una corrupción silenciosa bajo tres estrategias de respaldo y calcula el costo comprimido de retener copias.
 
@@ -138,18 +138,18 @@ El estudiante entrega un paquete de capa de datos con su restauración ensayada 
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-349](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/) | Modelado conceptual, lógico y físico | Entrega un modelo conceptual y un `schema.sql` con cada decisión clasificada |
-| [SE-350](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-350-relacional-documental-clave-valor-grafos-y-series/) | Relacional, documental, clave-valor, grafos y series | Entrega una matriz de preguntas frecuentes contra modelos con lo medido |
-| [SE-351](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-351-transacciones-aislamiento-y-concurrencia/) | Transacciones, aislamiento y concurrencia | Entrega las operaciones concurrentes con su invariante, su mecanismo y su prueba de intercalaciones |
-| [SE-352](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-352-restricciones-invariantes-y-consistencia/) | Restricciones, invariantes y consistencia | Entrega un catálogo de invariantes con mecanismo y prueba de humo |
-| [SE-353](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-353-consultas-indices-y-patrones-de-acceso/) | Consultas, índices y patrones de acceso | Entrega un catálogo de patrones de acceso con índices justificados |
-| [SE-354](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/) | Migraciones compatibles y evolución de esquema | Entrega un plan expandir-migrar-contraer con su punto de no retorno |
-| [SE-355](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/) | Replicación, partición y distribución | Entrega la decisión de replicar o particionar con su garantía de lectura propia |
-| [SE-356](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/) | Cachés y consistencia entre capas | Entrega la política de caché por dato con su frescura máxima |
-| [SE-357](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-357-backups-restauracion-y-pruebas-de-recuperacion/) | Backups, restauración y pruebas de recuperación | Entrega los objetivos de recuperación, el procedimiento y la verificación con su manifiesto de negocio |
-| [SE-358](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-358-privacidad-retencion-y-ciclo-de-vida-del-dato/) | Privacidad, retención y ciclo de vida del dato | Entrega un inventario de datos personales con retención, borrado y política de anonimización |
-| [SE-359](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-359-taller-corregir-una-migracion-peligrosa/) | Taller: corregir una migración peligrosa | Entrega una migración corregida en fases con invariantes y punto de no retorno |
-| [SE-360](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-360-proyecto-capa-de-datos-recuperable/) | Proyecto: capa de datos recuperable | Entrega un paquete de capa de datos con su restauración ensayada y `LIMITES.md` |
+| [SE-P29-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/) | Modelado conceptual, lógico y físico | Entrega un modelo conceptual y un `schema.sql` con cada decisión clasificada |
+| [SE-P29-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/) | Relacional, documental, clave-valor, grafos y series | Entrega una matriz de preguntas frecuentes contra modelos con lo medido |
+| [SE-P29-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c003-transacciones-aislamiento-y-concurrencia/) | Transacciones, aislamiento y concurrencia | Entrega las operaciones concurrentes con su invariante, su mecanismo y su prueba de intercalaciones |
+| [SE-P29-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c004-restricciones-invariantes-y-consistencia/) | Restricciones, invariantes y consistencia | Entrega un catálogo de invariantes con mecanismo y prueba de humo |
+| [SE-P29-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c005-consultas-indices-y-patrones-de-acceso/) | Consultas, índices y patrones de acceso | Entrega un catálogo de patrones de acceso con índices justificados |
+| [SE-P29-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/) | Migraciones compatibles y evolución de esquema | Entrega un plan expandir-migrar-contraer con su punto de no retorno |
+| [SE-P29-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/) | Replicación, partición y distribución | Entrega la decisión de replicar o particionar con su garantía de lectura propia |
+| [SE-P29-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/) | Cachés y consistencia entre capas | Entrega la política de caché por dato con su frescura máxima |
+| [SE-P29-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c009-backups-restauracion-y-pruebas-de-recuperacion/) | Backups, restauración y pruebas de recuperación | Entrega los objetivos de recuperación, el procedimiento y la verificación con su manifiesto de negocio |
+| [SE-P29-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c010-privacidad-retencion-y-ciclo-de-vida-del-dato/) | Privacidad, retención y ciclo de vida del dato | Entrega un inventario de datos personales con retención, borrado y política de anonimización |
+| [SE-P29-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c011-taller-corregir-una-migracion-peligrosa/) | Taller: corregir una migración peligrosa | Entrega una migración corregida en fases con invariantes y punto de no retorno |
+| [SE-P29-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/) | Proyecto: capa de datos recuperable | Entrega un paquete de capa de datos con su restauración ensayada y `LIMITES.md` |
 
 ## Fuentes
 

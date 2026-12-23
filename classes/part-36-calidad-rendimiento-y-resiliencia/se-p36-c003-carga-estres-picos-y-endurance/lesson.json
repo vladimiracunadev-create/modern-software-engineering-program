@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P36-C003",
+  "title": "Carga, estrés, picos y endurance",
+  "stage": "F",
+  "part": "36",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c003-carga-estres-picos-y-endurance"
+}

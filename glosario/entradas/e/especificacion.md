@@ -6,21 +6,21 @@
 
 ## Definición
 
-Una **especificación** es el texto acordado de lo que el sistema debe hacer, escrito para que pueda construirse, probarse y auditarse sin preguntar a su autor ([SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md)). [SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md) la precisa para el trabajo con agentes: documento versionado que declara qué comportamiento observable debe tener un sistema y por qué, con requisitos identificables y criterios comprobables. [SE-060](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-060-proyecto-especificacion-y-solucion-contrastable/README.md) la reduce a una descripción verificable de comportamiento y restricciones.
+Una **especificación** es el texto acordado de lo que el sistema debe hacer, escrito para que pueda construirse, probarse y auditarse sin preguntar a su autor ([SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md)). [SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md) la precisa para el trabajo con agentes: documento versionado que declara qué comportamiento observable debe tener un sistema y por qué, con requisitos identificables y criterios comprobables. [SE-P04-C012](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c012-proyecto-especificacion-y-solucion-contrastable/README.md) la reduce a una descripción verificable de comportamiento y restricciones.
 
 ## Por qué importa
 
-Es el punto donde un deseo se vuelve contrato. Sin ella, quien construye, quien prueba y quien audita trabajan con tres lecturas distintas. Con agentes que implementan ([SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md)) importa más: lo que no está especificado lo decide la máquina, y la entrega puede «funcionar» y no ser lo pedido.
+Es el punto donde un deseo se vuelve contrato. Sin ella, quien construye, quien prueba y quien audita trabajan con tres lecturas distintas. Con agentes que implementan ([SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md)) importa más: lo que no está especificado lo decide la máquina, y la entrega puede «funcionar» y no ser lo pedido.
 
 ## Cómo funciona
 
-[SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), siguiendo a Zave y Jackson, separa tres cosas que suelen mezclarse:
+[SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), siguiendo a Zave y Jackson, separa tres cosas que suelen mezclarse:
 
 - **Requisito:** lo que se quiere en el mundo («la estudiante recupera su trabajo»).
 - **Supuestos del dominio:** lo que se cree del mundo («la sesión dura 30 minutos y el navegador conserva el almacenamiento local»).
 - **Especificación:** lo que el sistema hará («guardará el borrador cada 30 s»).
 
-El programa satisface el requisito solo si especificación y supuestos, juntos, lo implican. Si un supuesto es falso (el navegador borra el almacenamiento al cerrar), la especificación puede cumplirse al pie de la letra y el requisito no. De ahí dos prácticas: listar los supuestos con responsable y forma de comprobarlos, y escribir los criterios en la especificación *antes* de implementar ([SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md)).
+El programa satisface el requisito solo si especificación y supuestos, juntos, lo implican. Si un supuesto es falso (el navegador borra el almacenamiento al cerrar), la especificación puede cumplirse al pie de la letra y el requisito no. De ahí dos prácticas: listar los supuestos con responsable y forma de comprobarlos, y escribir los criterios en la especificación *antes* de implementar ([SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md)).
 
 ## Ejemplo
 
@@ -32,13 +32,13 @@ REQ-12: tras cerrar y reabrir, el borrador coincide con el último guardado (<= 
 
 ## Errores y confusiones comunes
 
-- **Especificación completa y sistema que decepciona.** Causa: solo se entrevistó a quien paga y no se elicitó el conocimiento tácito; corrección: observar el trabajo real y validar con quien usa ([SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md)).
-- **Cumple la especificación y falla en producción.** Causa: un supuesto falso que nadie escribió; corrección: listar supuestos ([SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md)).
-- **Pruebas que pasan con otro comportamiento.** Causa: las escribió quien implementó, desde su propia lectura; corrección: criterios en la especificación antes de implementar ([SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md)).
+- **Especificación completa y sistema que decepciona.** Causa: solo se entrevistó a quien paga y no se elicitó el conocimiento tácito; corrección: observar el trabajo real y validar con quien usa ([SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md)).
+- **Cumple la especificación y falla en producción.** Causa: un supuesto falso que nadie escribió; corrección: listar supuestos ([SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md)).
+- **Pruebas que pasan con otro comportamiento.** Causa: las escribió quien implementó, desde su propia lectura; corrección: criterios en la especificación antes de implementar ([SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md)).
 
 ## Límites y cuándo no aplica
 
-Un documento de requisitos que nadie compara con el sistema es una especificación en el nombre, no en la práctica ([SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md)). En exploración temprana, especificar en detalle algo que se está descubriendo cuesta más de lo que protege. Y ninguna especificación es completa: dónde se detiene es una decisión, y lo omitido queda delegado.
+Un documento de requisitos que nadie compara con el sistema es una especificación en el nombre, no en la práctica ([SE-P47-C001](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md)). En exploración temprana, especificar en detalle algo que se está descubriendo cuesta más de lo que protege. Y ninguna especificación es completa: dónde se detiene es una decisión, y lo omitido queda delegado.
 
 ## Relación con otros conceptos
 
@@ -50,14 +50,14 @@ Un documento de requisitos que nadie compara con el sistema es una especificaci�
 
 **Se define o se desarrolla en:**
 
-- [SE-010 — Cómo leer estándares, documentación y literatura técnica](../../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
-- [SE-060 — Proyecto: especificación y solución contrastable](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-060-proyecto-especificacion-y-solucion-contrastable/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
-- [SE-145 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
-- [SE-565 — De la intención a la especificación durable](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-P00-C010 — Cómo leer estándares, documentación y literatura técnica](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
+- [SE-P04-C012 — Proyecto: especificación y solución contrastable](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c012-proyecto-especificacion-y-solucion-contrastable/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
+- [SE-P12-C001 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P47-C001 — De la intención a la especificación durable](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
 
 **También se usa en** (157 clases más lo mencionan; las que más):
 
-[SE-548](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md), [SE-516](../../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md), [SE-566](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md), [SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md), [SE-567](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/README.md), [SE-558](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-558-generacion-de-pruebas-documentacion-y-migraciones/README.md).
+[SE-P45-C008](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c008-sdd-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md), [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md), [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md), [SE-P47-C002](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md), [SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md), [SE-P47-C003](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md), [SE-P46-C006](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c006-generacion-de-pruebas-documentacion-y-migraciones/README.md).
 
 **Aparece en los casos de estudio:** [WhatsApp](../../../casos/exito/whatsapp.md), [Therac-25](../../../casos/fallo/therac-25.md), [Ariane 5, vuelo 501](../../../casos/fallo/ariane-5-vuelo-501.md).
 

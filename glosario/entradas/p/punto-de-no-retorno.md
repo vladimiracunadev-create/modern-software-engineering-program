@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **punto de no retorno** es el paso de una migración desde el cual volver atrás exige un respaldo anterior a él ([SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md)). [SE-528](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md) lo formula como el paso a partir del cual volver atrás es imposible o destruye datos. Todo cambio que pierde información tiene uno.
+El **punto de no retorno** es el paso de una migración desde el cual volver atrás exige un respaldo anterior a él ([SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md)). [SE-P43-C012](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md) lo formula como el paso a partir del cual volver atrás es imposible o destruye datos. Todo cambio que pierde información tiene uno.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ Una migración con varios pasos mezcla pasos reversibles y otros que no lo son. 
 
 ## Cómo funciona
 
-[SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) lo ubica dentro del patrón expandir y contraer. Las fases de expandir y migrar son reversibles: se puede volver al código anterior sin perder datos. Contraer, es decir, quitar la columna o estructura vieja, no lo es: una vez eliminada, volver exige restaurar desde un respaldo anterior a ese paso ([SE-357](../../../classes/part-29-datos-persistencia-y-recuperacion/se-357-backups-restauracion-y-pruebas-de-recuperacion/README.md)). Por eso la clase pide que el plan lo diga con todas las letras: «el paso 4 (quitar `nombre`) es el punto de no retorno; antes de él se toma un respaldo verificado y se espera una semana sin instancias viejas».
+[SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) lo ubica dentro del patrón expandir y contraer. Las fases de expandir y migrar son reversibles: se puede volver al código anterior sin perder datos. Contraer, es decir, quitar la columna o estructura vieja, no lo es: una vez eliminada, volver exige restaurar desde un respaldo anterior a ese paso ([SE-P29-C009](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c009-backups-restauracion-y-pruebas-de-recuperacion/README.md)). Por eso la clase pide que el plan lo diga con todas las letras: «el paso 4 (quitar `nombre`) es el punto de no retorno; antes de él se toma un respaldo verificado y se espera una semana sin instancias viejas».
 
 La clase observa el riesgo de ocultarlo: las migraciones que mezclan pasos reversibles e irreversibles en un solo despliegue esconden ese punto y obligan a decidir bajo presión. Separar los pasos en despliegues distintos hace que el punto sea un lugar concreto del calendario, con su preparación: respaldo verificado (con prueba de restauración), un periodo de espera sin versiones viejas y la decisión explícita de cruzarlo.
 
-[SE-528](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md) aplica la misma idea a la modernización de sistemas heredados: identificar el paso desde el cual el sistema antiguo ya no se puede reanudar y preparar el ensayo de vuelta atrás antes.
+[SE-P43-C012](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md) aplica la misma idea a la modernización de sistemas heredados: identificar el paso desde el cual el sistema antiguo ya no se puede reanudar y preparar el ensayo de vuelta atrás antes.
 
 ## Ejemplo
 
-Para separar una columna `direccion` en varias, el plan descompone el cambio en fases compatibles. Las tres primeras (añadir columnas nuevas, escribir en ambas, migrar lecturas) son reversibles. La cuarta, quitar `direccion`, es el punto de no retorno: antes se toma un respaldo verificado y se espera una semana sin instancias de la versión vieja. Ejercicio de transferencia de [SE-354](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md).
+Para separar una columna `direccion` en varias, el plan descompone el cambio en fases compatibles. Las tres primeras (añadir columnas nuevas, escribir en ambas, migrar lecturas) son reversibles. La cuarta, quitar `direccion`, es el punto de no retorno: antes se toma un respaldo verificado y se espera una semana sin instancias de la versión vieja. Ejercicio de transferencia de [SE-P29-C006](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md).
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ No toda migración lo tiene: un cambio solo aditivo y compatible puede revertirs
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-353](../../../classes/part-29-datos-persistencia-y-recuperacion/se-353-consultas-indices-y-patrones-de-acceso/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C005](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c005-consultas-indices-y-patrones-de-acceso/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Respaldo](../r/respaldo.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Ensayo de vuelta atrás](../e/ensayo-de-vuelta-atras.md), [Expandir y contraer](../e/expandir-y-contraer.md), [Fase reversible](../f/fase-reversible.md), [Migración](../m/migracion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ No toda migración lo tiene: un cambio solo aditivo y compatible puede revertirs
 
 **Se define o se desarrolla en:**
 
-- [SE-354 — Migraciones compatibles y evolución de esquema](../../../classes/part-29-datos-persistencia-y-recuperacion/se-354-migraciones-compatibles-y-evolucion-de-esquema/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
-- [SE-528 — Proyecto: migración incremental reversible](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
+- [SE-P29-C006 — Migraciones compatibles y evolución de esquema](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c006-migraciones-compatibles-y-evolucion-de-esquema/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P43-C012 — Proyecto: migración incremental reversible](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-359](../../../classes/part-29-datos-persistencia-y-recuperacion/se-359-taller-corregir-una-migracion-peligrosa/README.md), [SE-525](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-525-retiro-archivado-y-disposicion-de-sistemas/README.md), [SE-003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-114](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-114-scripting-repetible-y-tareas-idempotentes/README.md), [SE-360](../../../classes/part-29-datos-persistencia-y-recuperacion/se-360-proyecto-capa-de-datos-recuperable/README.md).
+[SE-P29-C011](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c011-taller-corregir-una-migracion-peligrosa/README.md), [SE-P43-C009](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c009-retiro-archivado-y-disposicion-de-sistemas/README.md), [SE-P00-C003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-P09-C006](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c006-scripting-repetible-y-tareas-idempotentes/README.md), [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md).
 
 ## Sinónimos y traducción
 

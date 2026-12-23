@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **algoritmo voraz** (*greedy*) construye una solución tomando en cada paso la **mejor opción local** y **no retrocede** ([SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md)). No explora alternativas ni deshace decisiones: cada elección es definitiva. Es una técnica de diseño, no un algoritmo concreto, y su virtud es la simplicidad y la rapidez. Su riesgo es que lo localmente mejor puede no llevar al mejor resultado global; por eso la clase lo contrasta con la programación dinámica y con la exploración con retroceso.
+Un **algoritmo voraz** (*greedy*) construye una solución tomando en cada paso la **mejor opción local** y **no retrocede** ([SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md)). No explora alternativas ni deshace decisiones: cada elección es definitiva. Es una técnica de diseño, no un algoritmo concreto, y su virtud es la simplicidad y la rapidez. Su riesgo es que lo localmente mejor puede no llevar al mejor resultado global; por eso la clase lo contrasta con la programación dinámica y con la exploración con retroceso.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cuando funciona, una estrategia voraz resuelve en tiempo casi lineal problemas q
 
 ## Cómo funciona
 
-Para que una regla voraz sea correcta, el problema debe tener dos propiedades ([SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md)):
+Para que una regla voraz sea correcta, el problema debe tener dos propiedades ([SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md)):
 
 - **Elección segura (propiedad de elección voraz):** existe una solución óptima que contiene la decisión local que se toma. Es decir, tomarla no cierra el camino a lo mejor.
 - **Subestructura óptima:** tras tomar esa decisión, lo que queda es un subproblema del mismo tipo cuya solución óptima, unida a la decisión, da una solución óptima del conjunto.
@@ -23,7 +23,7 @@ La demostración habitual es un **argumento de intercambio**: se toma cualquier 
 
 ## Ejemplo
 
-[SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) documenta dos fallos reales. Primero, el cambio devuelto usa más monedas de las necesarias porque se usó una regla voraz con un sistema de monedas **no canónico**; la corrección es programación dinámica o demostrar que el sistema es canónico. Segundo, un conteo de actividades menor al esperado porque se ordenó por **inicio**; el criterio correcto para elegir el máximo de actividades compatibles es ordenar por **fin**, y se contrasta con fuerza bruta en casos pequeños.
+[SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) documenta dos fallos reales. Primero, el cambio devuelto usa más monedas de las necesarias porque se usó una regla voraz con un sistema de monedas **no canónico**; la corrección es programación dinámica o demostrar que el sistema es canónico. Segundo, un conteo de actividades menor al esperado porque se ordenó por **inicio**; el criterio correcto para elegir el máximo de actividades compatibles es ordenar por **fin**, y se contrasta con fuerza bruta en casos pequeños.
 
 ```python
 def max_actividades(acts):             # acts: lista de (inicio, fin)
@@ -45,7 +45,7 @@ Ordenar por fin deja el máximo de tiempo libre para las siguientes, y ese es el
 
 ## Límites y cuándo no aplica
 
-Cuando no hay elección segura ni subestructura óptima, la regla local no basta, y hay que explorar (retroceso) o resolver subproblemas superpuestos con una tabla (programación dinámica). Esta última **exige un estado finito y manejable** ([SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md)). En problemas donde una solución aproximada con garantía acotada es aceptable, una estrategia voraz sin optimalidad puede seguir siendo una buena decisión de ingeniería, siempre que se declare como aproximación.
+Cuando no hay elección segura ni subestructura óptima, la regla local no basta, y hay que explorar (retroceso) o resolver subproblemas superpuestos con una tabla (programación dinámica). Esta última **exige un estado finito y manejable** ([SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md)). En problemas donde una solución aproximada con garantía acotada es aceptable, una estrategia voraz sin optimalidad puede seguir siendo una buena decisión de ingeniería, siempre que se declare como aproximación.
 
 ## Relación con otros conceptos
 
@@ -57,11 +57,11 @@ Cuando no hay elección segura ni subestructura óptima, la regla local no basta
 
 **Se define o se desarrolla en:**
 
-- [SE-091 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C007 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-090](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md).
+[SE-P07-C006](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md).
 
 ## Sinónimos y traducción
 

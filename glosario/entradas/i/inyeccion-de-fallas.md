@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **inyección de fallas** es introducir a propósito una falla controlada para comprobar que el sistema la detecta y se recupera ([SE-611](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/README.md)). [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) la usa en el sentido más concreto de provocar caídas, duplicados, retrasos y mensajes inválidos para comprobar las invariantes de un flujo. Es la técnica de base de la ingeniería del caos.
+La **inyección de fallas** es introducir a propósito una falla controlada para comprobar que el sistema la detecta y se recupera ([SE-P50-C011](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/README.md)). [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) la usa en el sentido más concreto de provocar caídas, duplicados, retrasos y mensajes inválidos para comprobar las invariantes de un flujo. Es la técnica de base de la ingeniería del caos.
 
 ## Por qué importa
 
@@ -14,19 +14,19 @@ Un diseño que *declara* resiliencia (hay tiempos de espera, reintentos y cortac
 
 ## Cómo funciona
 
-El mecanismo es el de un experimento: se define qué se espera (el estado estable o las invariantes), se provoca una falla acotada y se observa si lo esperado se mantiene. En [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), las fallas provocadas son caídas del consumidor, duplicados, retrasos y mensajes inválidos; lo que se comprueba son las cinco invariantes del flujo (una calificación por entrega, un aviso como máximo, etc.). Si una invariante se viola, se sabe qué mecanismo falta.
+El mecanismo es el de un experimento: se define qué se espera (el estado estable o las invariantes), se provoca una falla acotada y se observa si lo esperado se mantiene. En [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), las fallas provocadas son caídas del consumidor, duplicados, retrasos y mensajes inválidos; lo que se comprueba son las cinco invariantes del flujo (una calificación por entrega, un aviso como máximo, etc.). Si una invariante se viola, se sabe qué mecanismo falta.
 
-[SE-611](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/README.md) fija las precondiciones. Ensayar con inyección de fallas en un sistema que **no tiene aún monitores ni runbook** produce un incidente en lugar de un ensayo: primero el diseño y las pruebas por separado. Y en producción real las fallas necesitan **límites**: un segmento, una fracción, una hora acordada, y un acuerdo previo con quien está de guardia. Esos límites son los mismos que usa la ingeniería del caos: alcance acotado, grupo de control, condición de aborto.
+[SE-P50-C011](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/README.md) fija las precondiciones. Ensayar con inyección de fallas en un sistema que **no tiene aún monitores ni runbook** produce un incidente en lugar de un ensayo: primero el diseño y las pruebas por separado. Y en producción real las fallas necesitan **límites**: un segmento, una fracción, una hora acordada, y un acuerdo previo con quien está de guardia. Esos límites son los mismos que usa la ingeniería del caos: alcance acotado, grupo de control, condición de aborto.
 
-La clase además es honesta con su alcance: el taller usa un modelo y datos sintéticos en una máquina de escritorio, y no sustituye un ensayo de recuperación completo con la infraestructura real ([SE-502](../../../classes/part-41-observabilidad-sre-e-incidentes/se-502-continuidad-disaster-recovery-y-ejercicios/README.md)).
+La clase además es honesta con su alcance: el taller usa un modelo y datos sintéticos en una máquina de escritorio, y no sustituye un ensayo de recuperación completo con la infraestructura real ([SE-P41-C010](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c010-continuidad-disaster-recovery-y-ejercicios/README.md)).
 
 ## Ejemplo
 
-Un equipo quiere comprobar que un mensaje inválido no detiene el flujo. Inyecta un mensaje mal formado entre mil válidos y observa: los demás se procesan y el inválido termina en la cola de mensajes fallidos, visible y con alarma. Si el flujo se detuviera, la prueba habría revelado la falta de esa cola. Escenario basado en [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md).
+Un equipo quiere comprobar que un mensaje inválido no detiene el flujo. Inyecta un mensaje mal formado entre mil válidos y observa: los demás se procesan y el inválido termina en la cola de mensajes fallidos, visible y con alarma. Si el flujo se detuviera, la prueba habría revelado la falta de esa cola. Escenario basado en [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md).
 
 ## Errores y confusiones comunes
 
-- **Inyectar sin monitores ni runbook**: produce un incidente real en vez de un ensayo ([SE-611](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/README.md)).
+- **Inyectar sin monitores ni runbook**: produce un incidente real en vez de un ensayo ([SE-P50-C011](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/README.md)).
 - **Inyectar sin límites** en producción: segmento, fracción y hora acordada son parte del diseño.
 - **Confundirla con una prueba de carga**: busca fallos, no capacidad.
 - **Considerar el ensayo sintético un ensayo de recuperación completo**.
@@ -37,7 +37,7 @@ No se hace en sistemas que no pueden ya observarse ni recuperarse, ni sin permis
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-383](../../../classes/part-31-integracion-eventos-y-mensajeria/se-383-taller-provocar-y-contener-mensajes-duplicados/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C011](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c011-taller-provocar-y-contener-mensajes-duplicados/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Invariante](./invariante.md), [Recuperación](../r/recuperacion.md), [Cola de mensajes fallidos](../c/cola-de-mensajes-fallidos.md), [Exposición](../e/exposicion.md), [Falla inyectada](../f/falla-inyectada.md), [Horizonte de reintentos](../h/horizonte-de-reintentos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,12 +45,12 @@ No se hace en sistemas que no pueden ya observarse ni recuperarse, ni sin permis
 
 **Se define o se desarrolla en:**
 
-- [SE-384 — Proyecto: flujo integrado tolerante a reintentos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
-- [SE-611 — Taller: degradar y recuperar un modelo](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/README.md) — [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md), Machine learning en producción y MLOps.
+- [SE-P31-C012 — Proyecto: flujo integrado tolerante a reintentos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P50-C011 — Taller: degradar y recuperar un modelo](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/README.md) — [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md), Machine learning en producción y MLOps.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-509](../../../classes/part-42-ingenieria-del-caos/se-509-caos-en-kubernetes-y-en-plataformas-cloud/README.md), [SE-512](../../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md).
+[SE-P42-C005](../../../classes/part-42-ingenieria-del-caos/se-p42-c005-caos-en-kubernetes-y-en-plataformas-cloud/README.md), [SE-P42-C008](../../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md).
 
 ## Sinónimos y traducción
 

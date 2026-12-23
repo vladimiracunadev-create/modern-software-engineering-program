@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **vista de ejecución** (también de procesos) es la vista arquitectónica que muestra qué se llama en tiempo de ejecución, en qué orden, de forma síncrona o asíncrona y con qué concurrencia ([SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md)). Responde a la pregunta «¿qué pasa cuando llega esta petición?» y gobierna la latencia y la capacidad.
+La **vista de ejecución** (también de procesos) es la vista arquitectónica que muestra qué se llama en tiempo de ejecución, en qué orden, de forma síncrona o asíncrona y con qué concurrencia ([SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md)). Responde a la pregunta «¿qué pasa cuando llega esta petición?» y gobierna la latencia y la capacidad.
 
 ## Por qué importa
 
@@ -14,13 +14,13 @@ Un sistema con módulos bien separados puede ser lento por la forma en que sus p
 
 ## Cómo funciona
 
-[SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md) explica lo que la vista permite ver. Una petición que atraviesa ocho servicios en **serie** suma ocho latencias y hereda la cola de cada una. En **paralelo**, solo espera a la más lenta. La clase cita a Dean y Barroso para el efecto de fondo: cuando una petición depende de muchas llamadas, la probabilidad de tocar una lenta crece rápidamente, aunque cada servicio sea rápido casi siempre; es la razón por la que la cola de la distribución importa más que la mediana.
+[SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md) explica lo que la vista permite ver. Una petición que atraviesa ocho servicios en **serie** suma ocho latencias y hereda la cola de cada una. En **paralelo**, solo espera a la más lenta. La clase cita a Dean y Barroso para el efecto de fondo: cuando una petición depende de muchas llamadas, la probabilidad de tocar una lenta crece rápidamente, aunque cada servicio sea rápido casi siempre; es la razón por la que la cola de la distribución importa más que la mediana.
 
 La vista complementa a otras. La **vista lógica** muestra módulos y dependencias permitidas (modificabilidad); la de ejecución muestra lo que realmente sucede (latencia y capacidad). La clase enseña que mezclar módulos, procesos y servidores en un solo diagrama produce un dibujo que no responde las preguntas de operaciones; la corrección es separar las vistas y decir qué pregunta responde cada una. Y para comprobar que la vista lógica coincide con la realidad, se compara con **trazas** de ejecución o con el código en cada cambio.
 
 ## Ejemplo
 
-Una petición de «ver mis entregas» llama en serie a autenticación, entregas, calificaciones y avisos. La vista de ejecución muestra que las latencias se suman y que la cola de cada servicio se hereda. Llamar a calificaciones y avisos en paralelo reduce el tiempo total a la más lenta de las dos. Escenario de [SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md).
+Una petición de «ver mis entregas» llama en serie a autenticación, entregas, calificaciones y avisos. La vista de ejecución muestra que las latencias se suman y que la cola de cada servicio se hereda. Llamar a calificaciones y avisos en paralelo reduce el tiempo total a la más lenta de las dos. Escenario de [SE-P27-C002](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md).
 
 ## Errores y confusiones comunes
 
@@ -35,7 +35,7 @@ La vista muestra la estructura de las llamadas, no su costo exacto: para eso hay
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C001](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Concurrencia](../c/concurrencia.md), [Vista](./vista.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md), [Vista arquitectónica](./vista-arquitectonica.md), [Vista lógica](./vista-logica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ La vista muestra la estructura de las llamadas, no su costo exacto: para eso hay
 
 **Se define o se desarrolla en:**
 
-- [SE-326 — Vistas lógica, runtime, datos y despliegue](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P27-C002 — Vistas lógica, runtime, datos y despliegue](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c002-vistas-logica-runtime-datos-y-despliegue/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 
 ## Sinónimos y traducción
 

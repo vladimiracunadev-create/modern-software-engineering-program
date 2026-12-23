@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P04-C005",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "base case, structural reduction and a decreasing measure connect recursion to induction"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "removing visited state exposes nontermination when graph-shaped data was assumed to be a tree"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

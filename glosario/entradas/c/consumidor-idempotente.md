@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **consumidor idempotente** es un consumidor de mensajes cuyo efecto no cambia si recibe el mismo mensaje más de una vez ([SE-330](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md)). [SE-376](../../../classes/part-31-integracion-eventos-y-mensajeria/se-376-entrega-orden-duplicacion-y-semanticas/README.md) lo formula como el receptor que, ante un mensaje repetido, no repite el efecto. Es la contrapartida, en quien recibe, de la clave de idempotencia de quien envía.
+Un **consumidor idempotente** es un consumidor de mensajes cuyo efecto no cambia si recibe el mismo mensaje más de una vez ([SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md)). [SE-P31-C004](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md) lo formula como el receptor que, ante un mensaje repetido, no repite el efecto. Es la contrapartida, en quien recibe, de la clave de idempotencia de quien envía.
 
 ## Por qué importa
 
@@ -14,15 +14,15 @@ Hace correcto un sistema donde los mensajes pueden llegar duplicados. En mensaje
 
 ## Cómo funciona
 
-[SE-330](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md) y [SE-376](../../../classes/part-31-integracion-eventos-y-mensajeria/se-376-entrega-orden-duplicacion-y-semanticas/README.md) explican por qué no basta confiar en «exactamente una vez». Los productos que lo prometen lo hacen **dentro de un perímetro**: combinan identificadores de productor, transacciones del corredor y lectura-proceso-escritura atómica dentro de su propio almacén. Fuera de ese perímetro (un correo enviado, una nota escrita en otra base) la promesa se rompe, porque el efecto externo no participa en la transacción.
+[SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md) y [SE-P31-C004](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md) explican por qué no basta confiar en «exactamente una vez». Los productos que lo prometen lo hacen **dentro de un perímetro**: combinan identificadores de productor, transacciones del corredor y lectura-proceso-escritura atómica dentro de su propio almacén. Fuera de ese perímetro (un correo enviado, una nota escrita en otra base) la promesa se rompe, porque el efecto externo no participa en la transacción.
 
 La forma práctica de lograr un efecto único es **entrega al menos una vez más consumidor idempotente**: lo que se consigue es un efecto único, no una entrega única. El consumidor lo logra con un **identificador de evento**: guarda los identificadores ya procesados (en la misma transacción que el efecto) y descarta los repetidos. Cuando la operación es naturalmente idempotente (fijar un valor, no sumarlo), basta aplicarla de nuevo.
 
-Un segundo problema es el orden: un estado antiguo puede sobrescribir uno nuevo si los mensajes llegan desordenados. La corrección es la **secuencia por entidad**: se aplican solo los eventos con secuencia mayor a la última vista. El fragmento de [SE-330](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md) muestra un consumidor idempotente y con orden, y pide predecir el estado final.
+Un segundo problema es el orden: un estado antiguo puede sobrescribir uno nuevo si los mensajes llegan desordenados. La corrección es la **secuencia por entidad**: se aplican solo los eventos con secuencia mayor a la última vista. El fragmento de [SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md) muestra un consumidor idempotente y con orden, y pide predecir el estado final.
 
 ## Ejemplo
 
-Un consumidor suma cada evento `entrega_recibida` a un contador. El corredor reenvía un evento tras un fallo y el contador queda mayor que la realidad. Con idempotencia: la tabla `procesados(id_evento)` tiene una restricción única; en una sola transacción se inserta el identificador y se incrementa el contador; si el insert falla por duplicado, no se suma. (Ilustración del mecanismo de [SE-330](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md).)
+Un consumidor suma cada evento `entrega_recibida` a un contador. El corredor reenvía un evento tras un fallo y el contador queda mayor que la realidad. Con idempotencia: la tabla `procesados(id_evento)` tiene una restricción única; en una sola transacción se inserta el identificador y se incrementa el contador; si el insert falla por duplicado, no se suma. (Ilustración del mecanismo de [SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Guardar identificadores consume espacio y exige una política de retención; pas
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-162](../../../classes/part-13-especificaciones-contratos-y-modelos/se-162-esquemas-de-datos-y-validacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C006](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c006-esquemas-de-datos-y-validacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Efecto](../e/efecto.md), [Contrato de interfaz](./contrato-de-interfaz.md), [Evento](../e/evento.md), [Evento de dominio](../e/evento-de-dominio.md), [GraphQL](../g/graphql.md), [Instantánea](../i/instantanea.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,13 +45,13 @@ Guardar identificadores consume espacio y exige una política de retención; pas
 
 **Se define o se desarrolla en:**
 
-- [SE-163 — OpenAPI, AsyncAPI, GraphQL y contratos de eventos](../../../classes/part-13-especificaciones-contratos-y-modelos/se-163-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
-- [SE-330 — Event-driven, CQRS y event sourcing](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
-- [SE-376 — Entrega, orden, duplicación y semánticas](../../../classes/part-31-integracion-eventos-y-mensajeria/se-376-entrega-orden-duplicacion-y-semanticas/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P13-C007 — OpenAPI, AsyncAPI, GraphQL y contratos de eventos](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c007-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P27-C006 — Event-driven, CQRS y event sourcing](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P31-C004 — Entrega, orden, duplicación y semánticas](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-079](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md), [SE-270](../../../classes/part-22-embedded-iot-y-tiempo-real/se-270-protocolos-iot-y-conectividad-intermitente/README.md).
+[SE-P06-C007](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md), [SE-P22-C006](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c006-protocolos-iot-y-conectividad-intermitente/README.md).
 
 ## Sinónimos y traducción
 

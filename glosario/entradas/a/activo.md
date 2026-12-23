@@ -6,7 +6,7 @@
 
 ## Definición
 
-En seguridad, un **activo** es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día del cierre ([SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md)). Es el punto de partida del modelo de amenazas.
+En seguridad, un **activo** es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día del cierre ([SE-P38-C001](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md)). Es el punto de partida del modelo de amenazas.
 
 ## Por qué importa
 
@@ -14,11 +14,11 @@ Un modelo de amenazas empieza por lo que se quiere conservar y no por lo que se 
 
 ## Cómo funciona
 
-Cada activo se asocia a una propiedad que hay que proteger y a un atacante con una razón distinta. En la plataforma de [SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md): las **calificaciones** (integridad: que nadie las altere), las **entregas** de cada estudiante (confidencialidad: que solo las lea quien debe), la **disponibilidad el día del cierre** y la **confianza de las familias**. Los atacantes concretan capacidad, paciencia y recursos: un estudiante que desea mejorar su nota conoce la plataforma por dentro y tiene una cuenta válida; un tercero que busca datos de menores parte de internet sin ninguna.
+Cada activo se asocia a una propiedad que hay que proteger y a un atacante con una razón distinta. En la plataforma de [SE-P38-C001](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md): las **calificaciones** (integridad: que nadie las altere), las **entregas** de cada estudiante (confidencialidad: que solo las lea quien debe), la **disponibilidad el día del cierre** y la **confianza de las familias**. Los atacantes concretan capacidad, paciencia y recursos: un estudiante que desea mejorar su nota conoce la plataforma por dentro y tiene una cuenta válida; un tercero que busca datos de menores parte de internet sin ninguna.
 
 ## Ejemplo
 
-[SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md) dibuja fronteras, enumera amenazas por elemento, calcula el camino más barato hasta el activo y lo recalcula tras cada decisión. Pide, como transferencia, repetirlo en otro dominio (un taller que gestiona citas): cambian activos y actores, no el procedimiento.
+[SE-P38-C001](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md) dibuja fronteras, enumera amenazas por elemento, calcula el camino más barato hasta el activo y lo recalcula tras cada decisión. Pide, como transferencia, repetirlo en otro dominio (un taller que gestiona citas): cambian activos y actores, no el procedimiento.
 
 ## Errores y confusiones comunes
 
@@ -32,7 +32,7 @@ Los activos de la clase pertenecen a una plataforma educativa concreta. En otro 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Ventana de gracia](../v/ventana-de-gracia.md), [Capacidad](../c/capacidad.md), [Daño](../d/dano.md), [Disponibilidad](../d/disponibilidad.md), [Frontera de confianza](../f/frontera-de-confianza.md), [Grafo de ataque](../g/grafo-de-ataque.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -40,11 +40,11 @@ Los activos de la clase pertenecen a una plataforma educativa concreta. En otro 
 
 **Se define o se desarrolla en:**
 
-- [SE-457 — Principios de seguridad y modelos de amenaza](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P38-C001 — Principios de seguridad y modelos de amenaza](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 **También se usa en** (96 clases más lo mencionan; las que más):
 
-[SE-235](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-235-rendimiento-web-y-presupuestos/README.md), [SE-367](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-367-linaje-catalogo-y-metadatos/README.md), [SE-135](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-135-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md), [SE-136](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-136-metricas-de-adopcion-retencion-y-tarea-util/README.md), [SE-609](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-609-seguridad-y-robustez-de-sistemas-de-ml/README.md), [SE-409](../../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/README.md), [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md).
+[SE-P19-C007](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md), [SE-P30-C007](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c007-linaje-catalogo-y-metadatos/README.md), [SE-P11-C003](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md), [SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md), [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md), [SE-P50-C009](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c009-seguridad-y-robustez-de-sistemas-de-ml/README.md), [SE-P34-C001](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/README.md), [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [Mercado Libre](../../../casos/exito/mercado-libre.md), [Spotify](../../../casos/exito/spotify.md).
 

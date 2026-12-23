@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **webhook** es una petición HTTP `POST` que un sistema (el proveedor) dirige a una dirección de otro (el receptor) para avisarle de un evento, con un cuerpo que describe lo ocurrido ([SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md)). [SE-412](../../../classes/part-34-saas-y-plataformas-de-producto/se-412-suscripciones-ciclos-de-facturacion-y-dunning/README.md) lo usa en el contexto de pagos: el mensaje que el procesador envía al producto para notificar un evento.
+Un **webhook** es una petición HTTP `POST` que un sistema (el proveedor) dirige a una dirección de otro (el receptor) para avisarle de un evento, con un cuerpo que describe lo ocurrido ([SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md)). [SE-P34-C004](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md) lo usa en el contexto de pagos: el mensaje que el procesador envía al producto para notificar un evento.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ En lugar de preguntar periódicamente al proveedor si algo cambió, el receptor 
 
 ## Cómo funciona
 
-[SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md) describe cuatro partes del contrato implícito:
+[SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md) describe cuatro partes del contrato implícito:
 
 1. El receptor debe **responder rápido** con un código de éxito: el proveedor considera fallida cualquier respuesta lenta o de error, y reintenta.
 2. **No se garantiza orden** entre eventos.
@@ -27,7 +27,7 @@ Como no hay garantía de recibirlos todos, el webhook se combina con una **recon
 
 ## Ejemplo
 
-Un procesador de pagos envía un webhook «pago confirmado». El manejador verifica la firma HMAC, guarda el evento en una cola y devuelve 200 en milisegundos. Un trabajador lo procesa de forma idempotente, de modo que si el evento llega dos veces no se activa la suscripción dos veces. Cada hora, un trabajo lista los pagos recientes del proveedor y procesa los que faltaron. Mecanismo de [SE-379](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md).
+Un procesador de pagos envía un webhook «pago confirmado». El manejador verifica la firma HMAC, guarda el evento en una cola y devuelve 200 en milisegundos. Un trabajador lo procesa de forma idempotente, de modo que si el evento llega dos veces no se activa la suscripción dos veces. Cada hora, un trabajo lista los pagos recientes del proveedor y procesa los que faltaron. Mecanismo de [SE-P31-C007](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md).
 
 ## Errores y confusiones comunes
 
@@ -42,7 +42,7 @@ No sirve como única fuente de verdad: puede perder eventos y no garantiza orden
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Evento](../e/evento.md), [Producto](../p/producto.md), [Ancla del ciclo](../a/ancla-del-ciclo.md), [Dunning](../d/dunning.md), [Factura](../f/factura.md), [HMAC](../h/hmac.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,12 +50,12 @@ No sirve como única fuente de verdad: puede perder eventos y no garantiza orden
 
 **Se define o se desarrolla en:**
 
-- [SE-379 — Webhooks, polling y suscripciones](../../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
-- [SE-412 — Suscripciones, ciclos de facturación y dunning](../../../classes/part-34-saas-y-plataformas-de-producto/se-412-suscripciones-ciclos-de-facturacion-y-dunning/README.md) — [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md), SaaS y plataformas de producto.
+- [SE-P31-C007 — Webhooks, polling y suscripciones](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P34-C004 — Suscripciones, ciclos de facturación y dunning](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md) — [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md), SaaS y plataformas de producto.
 
 **También se usa en** (11 clases más lo mencionan; las que más):
 
-[SE-378](../../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md), [SE-338](../../../classes/part-28-estilos-arquitectonicos/se-338-microkernel-y-arquitecturas-de-plugins/README.md), [SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md), [SE-298](../../../classes/part-24-software-especializado-y-dominios/se-298-low-code-no-code-y-automatizacion-visual/README.md), [SE-414](../../../classes/part-34-saas-y-plataformas-de-producto/se-414-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md), [SE-079](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md), [SE-319](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-319-enterprise-integration-patterns-como-lenguaje-comun/README.md), [SE-382](../../../classes/part-31-integracion-eventos-y-mensajeria/se-382-observabilidad-y-seguridad-de-integraciones/README.md).
+[SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md), [SE-P28-C002](../../../classes/part-28-estilos-arquitectonicos/se-p28-c002-microkernel-y-arquitecturas-de-plugins/README.md), [SE-P31-C008](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c008-compatibilidad-de-esquemas-y-registros/README.md), [SE-P24-C010](../../../classes/part-24-software-especializado-y-dominios/se-p24-c010-low-code-no-code-y-automatizacion-visual/README.md), [SE-P34-C006](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c006-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md), [SE-P06-C007](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md), [SE-P26-C007](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c007-enterprise-integration-patterns-como-lenguaje-comun/README.md), [SE-P31-C010](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c010-observabilidad-y-seguridad-de-integraciones/README.md).
 
 **Aparece en los casos de estudio:** [Mercado Libre](../../../casos/exito/mercado-libre.md), [Stripe](../../../casos/exito/stripe.md), [Shopify](../../../casos/exito/shopify.md), [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md).
 

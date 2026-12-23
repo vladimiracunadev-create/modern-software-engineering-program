@@ -8,27 +8,27 @@
 
 Derecho reconocido por la organización a decidir, asignar trabajo o vetar un cambio.
 
-Definición de trabajo de [SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md).
+Definición de trabajo de [SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md), existe con este propósito: la clase existe para que puedas conseguir que una decisión técnica se adopte sin poder ordenarla.
+La clase donde se define, [SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md), existe con este propósito: la clase existe para que puedas conseguir que una decisión técnica se adopte sin poder ordenarla.
 
 ## Cómo funciona
 
-Según [SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md):
+Según [SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md):
 
 La **autoridad formal** es el derecho reconocido a decidir o asignar trabajo; la **influencia** es la capacidad de cambiar lo que otras personas hacen sin ese derecho; la **responsabilidad** es responder por un resultado. El desajuste habitual del liderazgo técnico es tener responsabilidad sin autoridad: a la ingeniera se le pide que «mejore la calidad del diseño» pero no puede asignar tiempo ni vetar un cambio. Eso no es una injusticia a resolver sino una restricción de diseño: sin autoridad, las acciones eficaces son las que bajan el costo de acertar para los demás (preparar la plantilla, escribir el primer ejemplo, ofrecer una revisión rápida) y las que hacen visible el costo de no hacerlo (un incidente anterior, una restricción conocida por una sola persona).
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md):
 
 Escenario hipotético, construido para la clase y sin datos reales. La ingeniera quiere que el equipo registre sus decisiones de diseño. Mapea los vínculos: dos personas revisan casi todos los cambios de las demás y otra mantiene la exportación al ministerio. Siembra por ahí: pide a las dos revisoras que usen el registro en su siguiente cambio y envía el borrador de una decisión a la responsable de la exportación antes de implementar.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md)) son:
 
 - **Se aprueba en reunión y no ocurre nada** — causa: anuncio sin siembra ni responsables. Corrección: elegir a las primeras personas y fechar la revisión.
 - **Todo pasa por una persona y se atrasa** — causa: se delegaron tareas y no criterios. Corrección: escribir criterios y condiciones de consulta.
@@ -37,11 +37,11 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- La **autoridad formal** es el derecho reconocido a decidir o asignar trabajo; la **influencia** es la capacidad de cambiar lo que otras personas hacen sin ese derecho; la **responsabilidad** es responder por un resultado. ([SE-529](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md))
+- La **autoridad formal** es el derecho reconocido a decidir o asignar trabajo; la **influencia** es la capacidad de cambiar lo que otras personas hacen sin ese derecho; la **responsabilidad** es responder por un resultado. ([SE-P44-C001](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-528](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P43-C012](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Derecho](../d/derecho.md), [Organización](../o/organizacion.md), [Trabajo](../t/trabajo.md), [Criterio delegado](../c/criterio-delegado.md), [Escalamiento](../e/escalamiento.md), [Influencia](../i/influencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-529 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P44-C001 — Liderazgo técnico sin autoridad formal](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-530](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-530-diseno-de-equipos-y-ownership/README.md), [SE-528](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md), [SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md).
+[SE-P44-C002](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/README.md), [SE-P43-C012](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md), [SE-P00-C005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md).
 
 **Aparece en los casos de estudio:** [Post Office Horizon](../../../casos/fallo/post-office-horizon.md).
 

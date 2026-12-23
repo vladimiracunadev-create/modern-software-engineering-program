@@ -39,11 +39,11 @@ Al finalizar podrás defender un servicio distribuido con garantías declaradas 
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos y modelos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. No se midió ningún servicio, red, base de datos distribuida, cola de mensajes ni equipo real: los datos son **sintéticos**, las semillas están fijadas y los parámetros son supuestos del autor. Las salidas de los doce experimentos fueron idénticas en ambos sistemas en todas las cifras salvo dos excepciones propias del entorno, no del método: la resolución de los relojes de Python (15,6 ms en Windows y 1 ns en Ubuntu, `SE-388`) y el resultado de una versión real con dos hilos, dos cerrojos y un tiempo límite, que depende de la temporización (en Windows ambos hilos agotaron el tiempo y en Ubuntu uno completó, `SE-386`).
+Las figuras y los ejemplos de esta parte usan experimentos y modelos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. No se midió ningún servicio, red, base de datos distribuida, cola de mensajes ni equipo real: los datos son **sintéticos**, las semillas están fijadas y los parámetros son supuestos del autor. Las salidas de los doce experimentos fueron idénticas en ambos sistemas en todas las cifras salvo dos excepciones propias del entorno, no del método: la resolución de los relojes de Python (15,6 ms en Windows y 1 ns en Ubuntu, `SE-P32-C004`) y el resultado de una versión real con dos hilos, dos cerrojos y un tiempo límite, que depende de la temporización (en Windows ambos hilos agotaron el tiempo y en Ubuntu uno completó, `SE-P32-C002`).
 
-Los experimentos son: la comparación de un planificador en tiempo virtual entre ejecución secuencial, concurrente y paralela, los latidos que emite un bucle de eventos de `asyncio` según cada cuánto cede un cálculo y la tabla de la ley de Amdahl (`SE-385`); las 70 intercalaciones de un contador con y sin cerrojo (y cuatro hilos reales que no mostraron la carrera en tres ejecuciones), el modelo exhaustivo de dos hilos y dos cerrojos y la fracción de trabajo que avanza con tres granularidades de cerrojo (`SE-386`); el orden que conserva un buzón de `asyncio` en 2 000 ejecuciones, una cola sin límite y dos acotadas frente a un productor tres veces más rápido, y `TaskGroup` frente a `gather` y la cancelación de una transferencia de cuatro pasos con y sin escudo (`SE-387`); relojes de Lamport y vectoriales sobre 300 sucesos de tres nodos, la pérdida de escrituras por desfase con la regla del último escritor y la resolución y el retroceso de los relojes de Python (`SE-388`); la proporción de tiempos agotados que corresponden a una operación ejecutada, la amplificación de reintentos con presupuesto y jitter y un detector de fallos con cinco tiempos límite (`SE-389`); una partición de 300 de 1 000 operaciones con rechazo o aceptación, la enumeración de cuórums de tres réplicas y una reparación con último escritor frente a un contador por réplica y una unión de conjuntos (`SE-390`); las biparticiones de cinco nodos con una regla ingenua y con mayoría, titulares caducados con y sin testigo de cerco y una elección con plazos aleatorios (`SE-391`); tres órdenes de aplicar y confirmar sobre SQLite real, una tabla de claves con huella y retención, y un trabajo de 200 tareas con anexión o escritura por clave (`SE-392`); cuatro políticas de balanceo con tamaños de cola pesada, la pérdida al conmutar con tres modos de replicación y el reparto por hash o por rango (`SE-393`); un cliente con reintentos e interruptor frente a un fallo creciente, cuatro planificadores que exploran un defecto de concurrencia y un linter de planes de caos sobre 200 mutaciones (`SE-394`); la reducción de un calendario fallido de 40 pasos a 6, la enumeración de puntos de fallo de un flujo de cinco pasos y las repeticiones necesarias para ver un fallo raro (`SE-395`); y una caída de la base con tres estrategias, una sobrecarga del 50 % con tres políticas y un validador de paquete sobre 200 mutaciones (`SE-396`).
+Los experimentos son: la comparación de un planificador en tiempo virtual entre ejecución secuencial, concurrente y paralela, los latidos que emite un bucle de eventos de `asyncio` según cada cuánto cede un cálculo y la tabla de la ley de Amdahl (`SE-P32-C001`); las 70 intercalaciones de un contador con y sin cerrojo (y cuatro hilos reales que no mostraron la carrera en tres ejecuciones), el modelo exhaustivo de dos hilos y dos cerrojos y la fracción de trabajo que avanza con tres granularidades de cerrojo (`SE-P32-C002`); el orden que conserva un buzón de `asyncio` en 2 000 ejecuciones, una cola sin límite y dos acotadas frente a un productor tres veces más rápido, y `TaskGroup` frente a `gather` y la cancelación de una transferencia de cuatro pasos con y sin escudo (`SE-P32-C003`); relojes de Lamport y vectoriales sobre 300 sucesos de tres nodos, la pérdida de escrituras por desfase con la regla del último escritor y la resolución y el retroceso de los relojes de Python (`SE-P32-C004`); la proporción de tiempos agotados que corresponden a una operación ejecutada, la amplificación de reintentos con presupuesto y jitter y un detector de fallos con cinco tiempos límite (`SE-P32-C005`); una partición de 300 de 1 000 operaciones con rechazo o aceptación, la enumeración de cuórums de tres réplicas y una reparación con último escritor frente a un contador por réplica y una unión de conjuntos (`SE-P32-C006`); las biparticiones de cinco nodos con una regla ingenua y con mayoría, titulares caducados con y sin testigo de cerco y una elección con plazos aleatorios (`SE-P32-C007`); tres órdenes de aplicar y confirmar sobre SQLite real, una tabla de claves con huella y retención, y un trabajo de 200 tareas con anexión o escritura por clave (`SE-P32-C008`); cuatro políticas de balanceo con tamaños de cola pesada, la pérdida al conmutar con tres modos de replicación y el reparto por hash o por rango (`SE-P32-C009`); un cliente con reintentos e interruptor frente a un fallo creciente, cuatro planificadores que exploran un defecto de concurrencia y un linter de planes de caos sobre 200 mutaciones (`SE-P32-C010`); la reducción de un calendario fallido de 40 pasos a 6, la enumeración de puntos de fallo de un flujo de cinco pasos y las repeticiones necesarias para ver un fallo raro (`SE-P32-C011`); y una caída de la base con tres estrategias, una sobrecarga del 50 % con tres políticas y un validador de paquete sobre 200 mutaciones (`SE-P32-C012`).
 
-Los parámetros (las 200 solicitudes de 10 ms de CPU y 90 de espera, el 5 % de serie de Amdahl, los 8 trabajadores con claves Zipf 1,1, los tres emisores con retardos de 0 a 3 turnos, la tasa de 3 mensajes por turno frente a 1, los desfases de ±50 a ±1 000 ms, el ajuste de reloj de −80 ms, las probabilidades de pérdida y de lentitud, la distribución lognormal del retardo, la partición de 300 de 1 000 operaciones, las pausas exponenciales de media 4 s, los retardos de mensajes de hasta 25 ms, la caída del 5 % del consumidor, la carga del 85 % con tamaños Pareto de forma 1,5, el retraso de réplica de 30 ms, los ocho fragmentos, la capacidad de 100, los 4,84 % del planificador pegajoso, la caída de 60 s y la sobrecarga de 150 contra 100) son construcciones del autor y no se extrapolan a otros sistemas, cargas ni redes. Los verificadores de forma (el linter de planes de caos y el validador de paquetes) se escribieron conociendo las mutaciones, de modo que cada tipo sale al 0 % o al 100 % y su exactitud real sobre material de personas es desconocida. No se evaluó ningún producto concreto, no se ejecutó Raft ni Paxos, y no se mide el costo de operar nada de lo descrito. Las ampliaciones añaden un modelo reducido de Raft con 20 000 calendarios aleatorios (`SE-391`) y tres diseños de conjunto replicado con 5 000 corridas cada uno (`SE-390`).
+Los parámetros (las 200 solicitudes de 10 ms de CPU y 90 de espera, el 5 % de serie de Amdahl, los 8 trabajadores con claves Zipf 1,1, los tres emisores con retardos de 0 a 3 turnos, la tasa de 3 mensajes por turno frente a 1, los desfases de ±50 a ±1 000 ms, el ajuste de reloj de −80 ms, las probabilidades de pérdida y de lentitud, la distribución lognormal del retardo, la partición de 300 de 1 000 operaciones, las pausas exponenciales de media 4 s, los retardos de mensajes de hasta 25 ms, la caída del 5 % del consumidor, la carga del 85 % con tamaños Pareto de forma 1,5, el retraso de réplica de 30 ms, los ocho fragmentos, la capacidad de 100, los 4,84 % del planificador pegajoso, la caída de 60 s y la sobrecarga de 150 contra 100) son construcciones del autor y no se extrapolan a otros sistemas, cargas ni redes. Los verificadores de forma (el linter de planes de caos y el validador de paquetes) se escribieron conociendo las mutaciones, de modo que cada tipo sale al 0 % o al 100 % y su exactitud real sobre material de personas es desconocida. No se evaluó ningún producto concreto, no se ejecutó Raft ni Paxos, y no se mide el costo de operar nada de lo descrito. Las ampliaciones añaden un modelo reducido de Raft con 20 000 calendarios aleatorios (`SE-P32-C007`) y tres diseños de conjunto replicado con 5 000 corridas cada uno (`SE-P32-C006`).
 
 ## Guía razonada clase por clase
 
@@ -51,81 +51,81 @@ El servicio de entregas mantiene un contador, un cupo, una réplica y una depend
 
 ### Bloque 1 — Concurrencia dentro de un proceso
 
-#### SE-385 — Concurrencia, paralelismo y asincronía
+#### SE-P32-C001 — Concurrencia, paralelismo y asincronía
 
 Elegir mal entre solapar esperas y repartir cálculo significa pagar complejidad sin ganar tiempo. La clase compara cuatro modelos de ejecución de un mismo lote con tres proporciones de espera y cálculo, cuenta cuántos latidos alcanza a emitir un servicio mientras otra tarea calcula sin ceder y calcula cuántos trabajadores justifica una parte secuencial.
 
-El estudiante entrega una clasificación de tareas en espera y cálculo con una regla de decisión. `SE-386` pregunta qué ocurre cuando dos de esas tareas tocan el mismo dato.
+El estudiante entrega una clasificación de tareas en espera y cálculo con una regla de decisión. `SE-P32-C002` pregunta qué ocurre cuando dos de esas tareas tocan el mismo dato.
 
-#### SE-386 — Memoria compartida, locks y condiciones de carrera
+#### SE-P32-C002 — Memoria compartida, locks y condiciones de carrera
 
 Un cerrojo resuelve la carrera a cambio de dos problemas nuevos. La clase enumera las 70 intercalaciones de un contador, explora el interbloqueo de dos hilos con orden opuesto y mide cuánto trabajo avanza con un cerrojo global, por fragmentos y por curso con claves uniformes y con popularidad concentrada.
 
-El estudiante entrega un orden global de adquisición y la clasificación de cada dato compartido. `SE-387` propone evitar el problema pasando mensajes.
+El estudiante entrega un orden global de adquisición y la clasificación de cada dato compartido. `SE-P32-C003` propone evitar el problema pasando mensajes.
 
-#### SE-387 — Actores, canales y structured concurrency
+#### SE-P32-C003 — Actores, canales y structured concurrency
 
 Un dueño único y un buzón sustituyen al estado compartido, pero el orden global no existe y una cola sin límite solo traslada el problema a la memoria. La clase cuenta los órdenes de tres emisores, compara colas sin límite y acotadas ante un productor más rápido y observa qué dejan un grupo de tareas y tareas sueltas ante un error y una cancelación.
 
-El estudiante entrega el diseño de un actor con buzón acotado y operaciones cancelables clasificadas. `SE-388` pregunta cómo ordenar sucesos sin reloj común.
+El estudiante entrega el diseño de un actor con buzón acotado y operaciones cancelables clasificadas. `SE-P32-C004` pregunta cómo ordenar sucesos sin reloj común.
 
 ### Bloque 2 — Tiempo, fallos y garantías
 
-#### SE-388 — Tiempo, relojes y orden parcial
+#### SE-P32-C004 — Tiempo, relojes y orden parcial
 
 La hora no es un orden. La clase mide cuántos pares de sucesos son concurrentes y cuántos de ellos ordena un reloj de Lamport de forma aparente, calcula desde qué desfase una regla de último escritor pierde escrituras posteriores y compara la resolución y los retrocesos de los relojes de dos sistemas operativos.
 
-El estudiante entrega la decisión de reloj por uso y la política ante vectores incomparables. `SE-389` pregunta qué se sabe cuando una respuesta no llega.
+El estudiante entrega la decisión de reloj por uso y la política ante vectores incomparables. `SE-P32-C005` pregunta qué se sabe cuando una respuesta no llega.
 
-#### SE-389 — Fallos parciales y modelos de red
+#### SE-P32-C005 — Fallos parciales y modelos de red
 
 Un tiempo agotado es un resultado desconocido. La clase reparte los silencios entre petición perdida, respuesta perdida y respuesta tardía, calcula cuántos intentos recibe el servicio final cuando varias capas reintentan y mide las falsas sospechas y el retraso de un detector con cinco tiempos límite.
 
-El estudiante entrega un modelo de fallos, una política de reintentos y el límite de un detector justificado. `SE-390` pregunta qué se mantiene cuando la red se parte.
+El estudiante entrega un modelo de fallos, una política de reintentos y el límite de un detector justificado. `SE-P32-C006` pregunta qué se mantiene cuando la red se parte.
 
-#### SE-390 — Consistencia, disponibilidad y particiones
+#### SE-P32-C006 — Consistencia, disponibilidad y particiones
 
 La elección entre consistencia y disponibilidad se hace por operación y mientras dura la partición. La clase compara rechazar y aceptar con una réplica aislada, enumera los cuórums de tres réplicas con su disponibilidad y compara una reparación por último escritor con tipos que se fusionan. La ampliación compara tres diseños de conjunto replicado (orden de llegada, último escritor y OR-Set) y separa converger de ser correcto.
 
-El estudiante entrega la decisión por operación y el cuórum por dato. `SE-391` pregunta cómo se ponen de acuerdo los nodos cuando no cabe divergir.
+El estudiante entrega la decisión por operación y el cuórum por dato. `SE-P32-C007` pregunta cómo se ponen de acuerdo los nodos cuando no cabe divergir.
 
 ### Bloque 3 — Acuerdo y repetición
 
-#### SE-391 — Consenso, elección y coordinación
+#### SE-P32-C007 — Consenso, elección y coordinación
 
 La mayoría impide dos líderes y el testigo de cerco impide que un titular caducado escriba. La clase enumera las biparticiones de cinco nodos con dos reglas, mide cuántas escrituras de un titular pausado acepta un almacén con y sin cerco y ajusta los plazos de una elección aleatoria. La ampliación abre Raft y Paxos: explica las tres reglas de seguridad de Raft y mide con un modelo reducido qué pasa si se quita cada una.
 
-El estudiante entrega la clasificación de funciones con titular único y el cerco por recurso. `SE-392` hace repetible lo que aun así se ejecuta dos veces.
+El estudiante entrega la clasificación de funciones con titular único y el cerco por recurso. `SE-P32-C008` hace repetible lo que aun así se ejecuta dos veces.
 
-#### SE-392 — Idempotencia y procesamiento distribuido
+#### SE-P32-C008 — Idempotencia y procesamiento distribuido
 
 No hay exactamente una vez entre sistemas; hay efecto único. La clase compara tres órdenes de aplicar y confirmar sobre SQLite, mide cuántos duplicados escapan a una clave según su retención y compara anexar con escribir por clave en un trabajo con reintentos.
 
-El estudiante entrega la clasificación de operaciones y la retención de claves justificada. `SE-393` reparte el trabajo ya repetible.
+El estudiante entrega la clasificación de operaciones y la retención de claves justificada. `SE-P32-C009` reparte el trabajo ya repetible.
 
 ### Bloque 4 — Reparto y evidencia
 
-#### SE-393 — Replicación, sharding y balanceo
+#### SE-P32-C009 — Replicación, sharding y balanceo
 
 Igualar solicitudes no iguala trabajo y confirmar antes de replicar cuesta escrituras. La clase compara cuatro políticas de balanceo con cola pesada, mide la pérdida al conmutar con tres modos de replicación y cuenta dónde caen las escrituras y cuántos fragmentos toca una consulta con hash y con rango.
 
-El estudiante entrega la política de balanceo, el RPO por dato y la clave de reparto con su consulta cara. `SE-394` comprueba que todo esto resiste fallos.
+El estudiante entrega la política de balanceo, el RPO por dato y la clave de reparto con su consulta cara. `SE-P32-C010` comprueba que todo esto resiste fallos.
 
-#### SE-394 — Caos controlado y pruebas de distribución
+#### SE-P32-C010 — Caos controlado y pruebas de distribución
 
 Una suite verde no demuestra resistencia a fallos. La clase mide el éxito y las llamadas de tres estrategias de cliente ante un fallo creciente, cuenta cuántas ejecuciones expone un defecto según el planificador y evalúa un linter de planes de caos sobre 200 mutaciones.
 
-El estudiante entrega un plan de experimento completo y una estrategia de exploración con semillas. `SE-395` reproduce los fallos hasta lo esencial.
+El estudiante entrega un plan de experimento completo y una estrategia de exploración con semillas. `SE-P32-C011` reproduce los fallos hasta lo esencial.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-395 — Taller: reproducir una carrera y un fallo parcial
+#### SE-P32-C011 — Taller: reproducir una carrera y un fallo parcial
 
 Un fallo que no se reproduce no se corrige. El taller enumera las intercalaciones de un cupo, reduce un calendario de 40 pasos a 6, separa corte y respuesta perdida en un flujo de cinco pasos y calcula cuántas repeticiones hacen falta para ver un fallo raro.
 
-El estudiante entrega un reproductor mínimo con una regresión que falla antes y pasa después. `SE-396` lo integra en un servicio.
+El estudiante entrega un reproductor mínimo con una regresión que falla antes y pasa después. `SE-P32-C012` lo integra en un servicio.
 
-#### SE-396 — Proyecto: servicio distribuido con degradación
+#### SE-P32-C012 — Proyecto: servicio distribuido con degradación
 
 Un paquete completo no es un paquete correcto. El proyecto compara tres estrategias ante una caída de la base, tres políticas ante una sobrecarga del 50 % y mide qué detecta un validador de forma sobre 200 mutaciones de un paquete.
 
@@ -135,18 +135,18 @@ El estudiante entrega un paquete de servicio con garantías, presupuestos, escal
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-385](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-385-concurrencia-paralelismo-y-asincronia/) | Concurrencia, paralelismo y asincronía | Entrega una clasificación de tareas en espera y cálculo con una regla de decisión |
-| [SE-386](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-386-memoria-compartida-locks-y-condiciones-de-carrera/) | Memoria compartida, locks y condiciones de carrera | Entrega un orden global de adquisición y la clasificación de cada dato compartido |
-| [SE-387](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-387-actores-canales-y-structured-concurrency/) | Actores, canales y structured concurrency | Entrega el diseño de un actor con buzón acotado y operaciones cancelables clasificadas |
-| [SE-388](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-388-tiempo-relojes-y-orden-parcial/) | Tiempo, relojes y orden parcial | Entrega la decisión de reloj por uso y la política ante vectores incomparables |
-| [SE-389](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/) | Fallos parciales y modelos de red | Entrega un modelo de fallos, una política de reintentos y el límite de un detector justificado |
-| [SE-390](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-390-consistencia-disponibilidad-y-particiones/) | Consistencia, disponibilidad y particiones | Entrega la decisión por operación y el cuórum por dato |
-| [SE-391](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-391-consenso-eleccion-y-coordinacion/) | Consenso, elección y coordinación | Entrega la clasificación de funciones con titular único y el cerco por recurso |
-| [SE-392](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-392-idempotencia-y-procesamiento-distribuido/) | Idempotencia y procesamiento distribuido | Entrega la clasificación de operaciones y la retención de claves justificada |
-| [SE-393](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-393-replicacion-sharding-y-balanceo/) | Replicación, sharding y balanceo | Entrega la política de balanceo, el RPO por dato y la clave de reparto con su consulta cara |
-| [SE-394](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-394-caos-controlado-y-pruebas-de-distribucion/) | Caos controlado y pruebas de distribución | Entrega un plan de experimento completo y una estrategia de exploración con semillas |
-| [SE-395](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-395-taller-reproducir-una-carrera-y-un-fallo-parcial/) | Taller: reproducir una carrera y un fallo parcial | Entrega un reproductor mínimo con una regresión que falla antes y pasa después |
-| [SE-396](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-396-proyecto-servicio-distribuido-con-degradacion/) | Proyecto: servicio distribuido con degradación | Entrega un paquete de servicio con garantías, presupuestos, escalera de degradación, protección ante sobrecarga, pruebas por promesa y `LIMITES.md` |
+| [SE-P32-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/) | Concurrencia, paralelismo y asincronía | Entrega una clasificación de tareas en espera y cálculo con una regla de decisión |
+| [SE-P32-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/) | Memoria compartida, locks y condiciones de carrera | Entrega un orden global de adquisición y la clasificación de cada dato compartido |
+| [SE-P32-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/) | Actores, canales y structured concurrency | Entrega el diseño de un actor con buzón acotado y operaciones cancelables clasificadas |
+| [SE-P32-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c004-tiempo-relojes-y-orden-parcial/) | Tiempo, relojes y orden parcial | Entrega la decisión de reloj por uso y la política ante vectores incomparables |
+| [SE-P32-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/) | Fallos parciales y modelos de red | Entrega un modelo de fallos, una política de reintentos y el límite de un detector justificado |
+| [SE-P32-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c006-consistencia-disponibilidad-y-particiones/) | Consistencia, disponibilidad y particiones | Entrega la decisión por operación y el cuórum por dato |
+| [SE-P32-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c007-consenso-eleccion-y-coordinacion/) | Consenso, elección y coordinación | Entrega la clasificación de funciones con titular único y el cerco por recurso |
+| [SE-P32-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/) | Idempotencia y procesamiento distribuido | Entrega la clasificación de operaciones y la retención de claves justificada |
+| [SE-P32-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/) | Replicación, sharding y balanceo | Entrega la política de balanceo, el RPO por dato y la clave de reparto con su consulta cara |
+| [SE-P32-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/) | Caos controlado y pruebas de distribución | Entrega un plan de experimento completo y una estrategia de exploración con semillas |
+| [SE-P32-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/) | Taller: reproducir una carrera y un fallo parcial | Entrega un reproductor mínimo con una regresión que falla antes y pasa después |
+| [SE-P32-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/) | Proyecto: servicio distribuido con degradación | Entrega un paquete de servicio con garantías, presupuestos, escalera de degradación, protección ante sobrecarga, pruebas por promesa y `LIMITES.md` |
 
 ## Fuentes
 

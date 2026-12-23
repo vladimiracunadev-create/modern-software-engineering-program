@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **regla de negocio** es una decisión de la organización, independiente del sistema, sobre qué se acepta, se calcula o se rechaza ([SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md)). Existiría aunque no hubiera software: «una entrega en gracia pierde el 10 % de la nota» es una regla de la institución, no del sistema.
+Una **regla de negocio** es una decisión de la organización, independiente del sistema, sobre qué se acepta, se calcula o se rechaza ([SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md)). Existiría aunque no hubiera software: «una entrega en gracia pierde el 10 % de la nota» es una regla de la institución, no del sistema.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Pertenece a la organización y cambia con la política, no con el código. Disti
 
 ## Cómo funciona
 
-[SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) separa dos cosas. La **regla** dice qué se aplica («una entrega en gracia pierde el 10 %»). El **requisito funcional** dice cómo el sistema la aplica («calculará la nota final aplicando BR-07»). Esa separación permite que quien decide la política la cambie sin tocar el código, y que el requisito cambie solo cuando cambia **cómo** se aplica la regla.
+[SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) separa dos cosas. La **regla** dice qué se aplica («una entrega en gracia pierde el 10 %»). El **requisito funcional** dice cómo el sistema la aplica («calculará la nota final aplicando BR-07»). Esa separación permite que quien decide la política la cambie sin tocar el código, y que el requisito cambie solo cuando cambia **cómo** se aplica la regla.
 
 La práctica de la clase es darle a la regla **identificador, texto, responsable y fecha**, registrada aparte del requisito que la aplica. El identificador permite referirla desde requisitos, pruebas y código; el responsable dice a quién preguntar; la fecha, desde cuándo rige. Y vive en **un solo punto**: el síntoma de lo contrario es que dos módulos calculan una nota distinta para la misma entrega porque la regla vive duplicada y cada copia evolucionó por su lado. La corrección es extraerla a un único lugar con identificador y responsable.
 
@@ -22,7 +22,7 @@ Las reglas con varias condiciones se especifican con tablas de decisión, para e
 
 ## Ejemplo
 
-BR-07: «Una entrega en gracia pierde el 10 % de la nota». Responsable: coordinación académica. Vigente desde: inicio del semestre. Requisito que la aplica: «Cuando una estudiante envíe una entrega después del plazo y dentro de la gracia, el sistema calculará la nota final aplicando BR-07 y mostrará el descuento». Si la coordinación cambia el 10 % al 15 %, cambia la regla; el requisito no cambia. (Ejemplo basado en [SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md).)
+BR-07: «Una entrega en gracia pierde el 10 % de la nota». Responsable: coordinación académica. Vigente desde: inicio del semestre. Requisito que la aplica: «Cuando una estudiante envíe una entrega después del plazo y dentro de la gracia, el sistema calculará la nota final aplicando BR-07 y mostrará el descuento». Si la coordinación cambia el 10 % al 15 %, cambia la regla; el requisito no cambia. (Ejemplo basado en [SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ No toda condición del sistema es una regla de negocio; las restricciones técni
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Organización](../o/organizacion.md), [Sobre](../s/sobre.md), [Estados e invariantes](../e/estados-e-invariantes.md), [Requisito funcional](./requisito-funcional.md), [Tablas de decisión](../t/tablas-de-decision.md), [Tiempo, plazos y zonas](../t/tiempo-plazos-y-zonas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ No toda condición del sistema es una regla de negocio; las restricciones técni
 
 **Se define o se desarrolla en:**
 
-- [SE-146 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C002 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (32 clases más lo mencionan; las que más):
 
-[SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-147](../../../classes/part-12-ingenieria-de-requisitos/se-147-atributos-de-calidad-y-restricciones/README.md), [SE-200](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-200-contribucion-gobernanza-y-comunidades-abiertas/README.md), [SE-294](../../../classes/part-24-software-especializado-y-dominios/se-294-fintech-contabilidad-e-invariantes-monetarias/README.md), [SE-328](../../../classes/part-27-arquitectura-de-software-y-dominio/se-328-capas-hexagonal-clean-y-ports-and-adapters/README.md), [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md), [SE-084](../../../classes/part-06-paradigmas-de-programacion/se-084-proyecto-comparacion-semantica-con-pruebas-comunes/README.md), [SE-162](../../../classes/part-13-especificaciones-contratos-y-modelos/se-162-esquemas-de-datos-y-validacion/README.md).
+[SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), [SE-P12-C003](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c003-atributos-de-calidad-y-restricciones/README.md), [SE-P16-C008](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c008-contribucion-gobernanza-y-comunidades-abiertas/README.md), [SE-P24-C006](../../../classes/part-24-software-especializado-y-dominios/se-p24-c006-fintech-contabilidad-e-invariantes-monetarias/README.md), [SE-P27-C004](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/README.md), [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md), [SE-P06-C012](../../../classes/part-06-paradigmas-de-programacion/se-p06-c012-proyecto-comparacion-semantica-con-pruebas-comunes/README.md), [SE-P13-C006](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c006-esquemas-de-datos-y-validacion/README.md).
 
 ## Sinónimos y traducción
 

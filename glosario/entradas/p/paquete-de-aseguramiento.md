@@ -8,19 +8,19 @@
 
 Conjunto ordenado de peligros, requisitos, pruebas, resultados y argumento que respalda una afirmación de seguridad.
 
-Definición de trabajo de [SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md).
+Definición de trabajo de [SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md), existe con este propósito: el proyecto final de la parte pide algo que un profesional de sistemas críticos hace de verdad: armar el **paquete de aseguramiento** de un controlador, es decir, el conjunto ordenado de peligros, requisitos, pruebas, resultados y análisis que permite a otra persona preguntar «¿cómo sabes que esto es suficientemente seguro?» y encontrar la respuesta, o encontrar el hueco.
+La clase donde se define, [SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md), existe con este propósito: el proyecto final de la parte pide algo que un profesional de sistemas críticos hace de verdad: armar el **paquete de aseguramiento** de un controlador, es decir, el conjunto ordenado de peligros, requisitos, pruebas, resultados y análisis que permite a otra persona preguntar «¿cómo sabes que esto es suficientemente seguro?» y encontrar la respuesta, o encontrar el hueco.
 
 ## Cómo funciona
 
-[SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
+[SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md):
 
 *Escenario ilustrativo: las cifras y los resultados que aparecen en este ejemplo son supuestos de la narración, no mediciones.*
 
@@ -30,7 +30,7 @@ Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md)) son: El paquete es mínimo y sintético, el comprobador verifica estructura y cambios y no calidad, el manifiesto es de granularidad de archivo, no hay revisión independiente de contenido y no se afirma que el *Horno de curado* sea seguro ni que cumpla ninguna norma. Con esta clase termina la [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md); el criterio de argumentar y no declarar acompaña al resto del programa.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md)) son: El paquete es mínimo y sintético, el comprobador verifica estructura y cambios y no calidad, el manifiesto es de granularidad de archivo, no hay revisión independiente de contenido y no se afirma que el *Horno de curado* sea seguro ni que cumpla ninguna norma. Con esta clase termina la [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md); el criterio de argumentar y no declarar acompaña al resto del programa.
 
 ## Relación con otros conceptos
 
@@ -42,11 +42,11 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-456 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
+- [SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-455](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-455-taller-analizar-un-fallo-real-frente-a-las-normas/README.md).
+[SE-P37-C011](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c011-taller-analizar-un-fallo-real-frente-a-las-normas/README.md).
 
 ## Sinónimos y traducción
 

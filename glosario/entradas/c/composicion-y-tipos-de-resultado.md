@@ -8,34 +8,34 @@
 
 Funciones pequeñas se conectan cuando la salida de una satisface la entrada de otra.
 
-Definición de trabajo de [SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md).
+Definición de trabajo de [SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md).
 
 ## Por qué importa
 
-En [SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md), el tema «Composición y tipos de resultado» importa porque funciones pequeñas se conectan cuando la salida de una satisface la entrada de otra.
+En [SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md), el tema «Composición y tipos de resultado» importa porque funciones pequeñas se conectan cuando la salida de una satisface la entrada de otra.
 
 ## Cómo funciona
 
-Según [SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md), en la sección «Composición y tipos de resultado»:
+Según [SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md), en la sección «Composición y tipos de resultado»:
 
 Funciones pequeñas se conectan cuando la salida de una satisface la entrada de otra. Un resultado explícito distingue éxito y error sin lanzar a distancia. La composición falla si cada paso usa convenciones distintas para ausencia, error o contexto.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md):
 
 En el motor de reglas comparado, una recomendación contiene acción, evidencia usada, versión de política y explicación. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si devuelve una cadena: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md)) son:
 
 - **Todas las funciones de una lista devuelven el último valor** — causa: cierre que captura la variable y no su valor. Corrección: capturar con argumento por defecto o `partial`.
 - **Una «tupla inmutable» cambia** — causa: contiene un objeto mutable. Corrección: usar contenidos inmutables o copiar al construir.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md)) son: Las definiciones son operativas para el motor de reglas comparado. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Pureza y composición no resuelven automáticamente interacción, latencia ni grandes flujos. La siguiente clase expresa el resultado deseado como reglas declarativas.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md)) son: Las definiciones son operativas para el motor de reglas comparado. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Pureza y composición no resuelven automáticamente interacción, latencia ni grandes flujos. La siguiente clase expresa el resultado deseado como reglas declarativas.
 
 ## Relación con otros conceptos
 
@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-076 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-076-programacion-funcional-composicion-e-inmutabilidad/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C004 — Programación funcional, composición e inmutabilidad](../../../classes/part-06-paradigmas-de-programacion/se-p06-c004-programacion-funcional-composicion-e-inmutabilidad/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

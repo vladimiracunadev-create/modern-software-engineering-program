@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **generación determinista** es la propiedad de un generador que produce salida idéntica para la misma entrada ([SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md)). Un generador (de clientes, de documentación, de diagramas, de índices) es determinista si ejecutarlo dos veces sobre la misma fuente da exactamente los mismos bytes.
+La **generación determinista** es la propiedad de un generador que produce salida idéntica para la misma entrada ([SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md)). Un generador (de clientes, de documentación, de diagramas, de índices) es determinista si ejecutarlo dos veces sobre la misma fuente da exactamente los mismos bytes.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un generador que no es reproducible hace imposible comparar y revisar lo generad
 
 ## Cómo funciona
 
-[SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md) señala las **fuentes habituales de no determinación**:
+[SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md) señala las **fuentes habituales de no determinación**:
 
 - **Iterar estructuras sin orden garantizado**: en Python, el orden de iteración de un conjunto de cadenas puede cambiar entre procesos porque el valor de hash de las cadenas se aleatoriza por proceso; recorrerlo y emitir en ese orden da salidas distintas.
 - **Marcas de tiempo** o **rutas absolutas** incrustadas en la salida.
@@ -28,7 +28,7 @@ El segundo fallo que la clase enlaza es la **regeneración que borra trabajo man
 
 ## Ejemplo
 
-Un generador emite un diagrama con las dependencias de un conjunto de servicios iterando un `set` de Python. En cada ejecución las aristas salen en distinto orden y el archivo cambia, así que cada regeneración produce un diff de decenas de líneas aunque nada cambió. Al ordenar nodos y aristas alfabéticamente antes de emitir, la salida es idéntica y el diff vacío. (Ilustración del mecanismo de [SE-165](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md) y [SE-209](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-209-diagramas-modelos-y-documentacion-visual/README.md).)
+Un generador emite un diagrama con las dependencias de un conjunto de servicios iterando un `set` de Python. En cada ejecución las aristas salen en distinto orden y el archivo cambia, así que cada regeneración produce un diff de decenas de líneas aunque nada cambió. Al ordenar nodos y aristas alfabéticamente antes de emitir, la salida es idéntica y el diff vacío. (Ilustración del mecanismo de [SE-P13-C009](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md) y [SE-P17-C005](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c005-diagramas-modelos-y-documentacion-visual/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -43,7 +43,7 @@ El determinismo se pierde si cambian la versión del generador o sus dependencia
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-164](../../../classes/part-13-especificaciones-contratos-y-modelos/se-164-compatibilidad-versionado-y-evolucion-de-contratos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C008](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c008-compatibilidad-versionado-y-evolucion-de-contratos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Generador](./generador.md), [Propiedad](../p/propiedad.md), [Deriva](../d/deriva.md), [Spec-anchored](../s/spec-anchored.md), [Spec-as-source](../s/spec-as-source.md), [Spec-first](../s/spec-first.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,11 +51,11 @@ El determinismo se pierde si cambian la versión del generador o sus dependencia
 
 **Se define o se desarrolla en:**
 
-- [SE-165 — Spec-first, spec-anchored y spec-as-source](../../../classes/part-13-especificaciones-contratos-y-modelos/se-165-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C009 — Spec-first, spec-anchored y spec-as-source](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c009-spec-first-spec-anchored-y-spec-as-source/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-116](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-116-generacion-de-codigo-y-metaprogramacion/README.md).
+[SE-P09-C008](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c008-generacion-de-codigo-y-metaprogramacion/README.md).
 
 ## Sinónimos y traducción
 

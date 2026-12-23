@@ -6,21 +6,21 @@
 
 ## Definición
 
-Un **contexto delimitado** (*bounded context*) es la frontera dentro de la cual un modelo y su lenguaje son consistentes y tienen un significado único y preciso ([SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md), [SE-329](../../../classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/README.md), [SE-381](../../../classes/part-31-integracion-eventos-y-mensajeria/se-381-anti-corruption-layers-y-traduccion-de-modelos/README.md)). Es un concepto del diseño orientado al dominio: la consistencia se garantiza dentro del límite, no en todo el sistema.
+Un **contexto delimitado** (*bounded context*) es la frontera dentro de la cual un modelo y su lenguaje son consistentes y tienen un significado único y preciso ([SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md), [SE-P27-C005](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/README.md), [SE-P31-C009](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c009-anti-corruption-layers-y-traduccion-de-modelos/README.md)). Es un concepto del diseño orientado al dominio: la consistencia se garantiza dentro del límite, no en todo el sistema.
 
 ## Por qué importa
 
-La misma palabra significa cosas distintas en áreas distintas del negocio. Pretender un modelo único para todo el sistema produce, según [SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md), un objeto con campos para todos los usos que nadie entiende por completo. La decisión que cambia es dónde trazar las fronteras: en lugar de unificar definiciones, se acepta que cada contexto tiene la suya y se invierte en una traducción explícita entre ellas.
+La misma palabra significa cosas distintas en áreas distintas del negocio. Pretender un modelo único para todo el sistema produce, según [SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md), un objeto con campos para todos los usos que nadie entiende por completo. La decisión que cambia es dónde trazar las fronteras: en lugar de unificar definiciones, se acepta que cada contexto tiene la suya y se invierte en una traducción explícita entre ellas.
 
 ## Cómo funciona
 
-[SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) da un ejemplo sobre la palabra «entrega». En el contexto académico, una entrega es el trabajo de una persona estudiante, con un estado «pendiente» o «recibida». En el contexto de avisos, una entrega es un elemento con vencimiento y un indicador de si ya se entregó. Los dos contextos no necesitan acordar una definición única; necesitan una **traducción explícita en su frontera**.
+[SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) da un ejemplo sobre la palabra «entrega». En el contexto académico, una entrega es el trabajo de una persona estudiante, con un estado «pendiente» o «recibida». En el contexto de avisos, una entrega es un elemento con vencimiento y un indicador de si ya se entregó. Los dos contextos no necesitan acordar una definición única; necesitan una **traducción explícita en su frontera**.
 
-Esa traducción es el punto de contacto: la capa anticorrupción convierte el vocabulario de un contexto al del otro, y es el único lugar donde se conocen ambos. Dentro de cada contexto, el modelo puede ser simple y coherente, porque no tiene que servir a usos ajenos. Las fronteras se relacionan en el mapa de contextos, que registra qué contexto depende de cuál y de qué manera: por ejemplo, adoptando el modelo ajeno tal cual (conformista) o traduciéndolo. [SE-329](../../../classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/README.md) lo trata como una decisión de arquitectura de dominio y [SE-381](../../../classes/part-31-integracion-eventos-y-mensajeria/se-381-anti-corruption-layers-y-traduccion-de-modelos/README.md) como una frontera de integración, donde un modelo y su vocabulario tienen un significado único.
+Esa traducción es el punto de contacto: la capa anticorrupción convierte el vocabulario de un contexto al del otro, y es el único lugar donde se conocen ambos. Dentro de cada contexto, el modelo puede ser simple y coherente, porque no tiene que servir a usos ajenos. Las fronteras se relacionan en el mapa de contextos, que registra qué contexto depende de cuál y de qué manera: por ejemplo, adoptando el modelo ajeno tal cual (conformista) o traduciéndolo. [SE-P27-C005](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/README.md) lo trata como una decisión de arquitectura de dominio y [SE-P31-C009](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c009-anti-corruption-layers-y-traduccion-de-modelos/README.md) como una frontera de integración, donde un modelo y su vocabulario tienen un significado único.
 
 ## Ejemplo
 
-El contexto académico guarda `entrega` con `estado = recibida`. El contexto de avisos guarda `entrega` con `vence_en` y `entregada = true/false`. Entre ambos, una función traduce `recibida` a `true`. Si mañana el contexto académico añade «en revisión», se decide en un solo lugar si cuenta como entregada. Ejemplo de [SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md).
+El contexto académico guarda `entrega` con `estado = recibida`. El contexto de avisos guarda `entrega` con `vence_en` y `entregada = true/false`. Entre ambos, una función traduce `recibida` a `true`. Si mañana el contexto académico añade «en revisión», se decide en un solo lugar si cuenta como entregada. Ejemplo de [SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md).
 
 ## Errores y confusiones comunes
 
@@ -31,11 +31,11 @@ El contexto académico guarda `entrega` con `estado = recibida`. El contexto de 
 
 ## Límites y cuándo no aplica
 
-[SE-546](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) lo limita expresamente: los contextos delimitados importan cuando hay dos o más modelos con la misma palabra; en un sistema con un solo modelo no hacen falta. Trazar fronteras tiene costo (traducción, mantenimiento) y un sistema pequeño o con un vocabulario único no lo recupera. Y las fronteras no se descubren por decreto: dependen de entender el dominio con quienes lo conocen.
+[SE-P45-C006](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) lo limita expresamente: los contextos delimitados importan cuando hay dos o más modelos con la misma palabra; en un sistema con un solo modelo no hacen falta. Trazar fronteras tiene costo (traducción, mantenimiento) y un sistema pequeño o con un vocabulario único no lo recupera. Y las fronteras no se descubren por decreto: dependen de entender el dominio con quienes lo conocen.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-328](../../../classes/part-27-arquitectura-de-software-y-dominio/se-328-capas-hexagonal-clean-y-ports-and-adapters/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C004](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Frontera](../f/frontera.md), [Modelo](../m/modelo.md), [Agregado](../a/agregado.md), [Capa anticorrupción](./capa-anticorrupcion.md), [Conformista](./conformista.md), [Cuarentena](./cuarentena.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,13 +43,13 @@ El contexto académico guarda `entrega` con `estado = recibida`. El contexto de 
 
 **Se define o se desarrolla en:**
 
-- [SE-329 — Domain-Driven Design estratégico y táctico](../../../classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
-- [SE-381 — Anti-corruption layers y traducción de modelos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-381-anti-corruption-layers-y-traduccion-de-modelos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
-- [SE-546 — DDD como lenguaje ubicuo y contexto para agentes](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
+- [SE-P27-C005 — Domain-Driven Design estratégico y táctico](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P31-C009 — Anti-corruption layers y traducción de modelos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c009-anti-corruption-layers-y-traduccion-de-modelos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P45-C006 — DDD como lenguaje ubicuo y contexto para agentes](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-330](../../../classes/part-27-arquitectura-de-software-y-dominio/se-330-event-driven-cqrs-y-event-sourcing/README.md).
+[SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md).
 
 ## Sinónimos y traducción
 

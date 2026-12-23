@@ -6,11 +6,11 @@
 
 ## Definición
 
-Un **slice reusable** (porción reutilizable) es, en el taller de [SE-119](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/README.md), la **capacidad pequeña** que se extrae de un sistema para empaquetarla y consumirla por separado, elegida porque tiene **entrada, salida, errores y dependencias claros**. «Slice» significa rebanada: no se empaqueta todo el sistema, sino una parte con una frontera nítida. El término es propio del programa; en otros contextos se habla de extraer un módulo o un componente.
+Un **slice reusable** (porción reutilizable) es, en el taller de [SE-P09-C011](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md), la **capacidad pequeña** que se extrae de un sistema para empaquetarla y consumirla por separado, elegida porque tiene **entrada, salida, errores y dependencias claros**. «Slice» significa rebanada: no se empaqueta todo el sistema, sino una parte con una frontera nítida. El término es propio del programa; en otros contextos se habla de extraer un módulo o un componente.
 
 ## Por qué importa
 
-La tentación al crear una biblioteca es extraer «todo lo que sirva». Pero [SE-119](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/README.md) advierte que **extraer todo el sistema crea una API extensa antes de entender a los consumidores**: cada función expuesta es una promesa que mantener, y se promete sin saber qué se usará. La decisión que cambia es el tamaño del primer paso: una capacidad pequeña, probada de punta a punta como paquete instalable, que enseña qué hace falta antes de ampliar. Es una forma de aprender barato.
+La tentación al crear una biblioteca es extraer «todo lo que sirva». Pero [SE-P09-C011](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md) advierte que **extraer todo el sistema crea una API extensa antes de entender a los consumidores**: cada función expuesta es una promesa que mantener, y se promete sin saber qué se usará. La decisión que cambia es el tamaño del primer paso: una capacidad pequeña, probada de punta a punta como paquete instalable, que enseña qué hace falta antes de ampliar. Es una forma de aprender barato.
 
 ## Cómo funciona
 
@@ -50,7 +50,7 @@ Es pequeña, tiene frontera clara y se puede probar desde un directorio externo.
 
 ## Límites y cuándo no aplica
 
-El taller verifica una versión y un entorno principal ([SE-119](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/README.md)); la compatibilidad entre versiones y plataformas la construye el proyecto siguiente. Si la capacidad solo se usa en un lugar, empaquetarla es esfuerzo sin retorno. Un *slice* demasiado pequeño (una función de tres líneas) cuesta más mantener como paquete que copiar. Y a veces la frontera no es nítida: si la capacidad está entrelazada con el resto, la primera tarea es separar, no empaquetar.
+El taller verifica una versión y un entorno principal ([SE-P09-C011](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md)); la compatibilidad entre versiones y plataformas la construye el proyecto siguiente. Si la capacidad solo se usa en un lugar, empaquetarla es esfuerzo sin retorno. Un *slice* demasiado pequeño (una función de tres líneas) cuesta más mantener como paquete que copiar. Y a veces la frontera no es nítida: si la capacidad está entrelazada con el resto, la primera tarea es separar, no empaquetar.
 
 ## Relación con otros conceptos
 
@@ -62,7 +62,7 @@ El taller verifica una versión y un entorno principal ([SE-119](../../../classe
 
 **Se define o se desarrolla en:**
 
-- [SE-119 — Taller: empaquetar una capacidad reusable](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-119-taller-empaquetar-una-capacidad-reusable/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P09-C011 — Taller: empaquetar una capacidad reusable](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
 
 ## Sinónimos y traducción
 

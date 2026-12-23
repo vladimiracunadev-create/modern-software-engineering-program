@@ -6,18 +6,18 @@
 
 ## Definición
 
-**Semántica antes que sintaxis** es el principio de comparación de [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md): **dos implementaciones son comparables si aceptan el mismo dominio y producen resultados equivalentes para casos normales, límite y de error**. La semántica es lo que el programa *significa* (qué devuelve, qué rechaza, en qué orden resuelve un empate); la sintaxis, cómo está escrito. Antes de comparar la longitud, la elegancia o el estilo de dos soluciones, hay que haber establecido que hacen lo mismo.
+**Semántica antes que sintaxis** es el principio de comparación de [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md): **dos implementaciones son comparables si aceptan el mismo dominio y producen resultados equivalentes para casos normales, límite y de error**. La semántica es lo que el programa *significa* (qué devuelve, qué rechaza, en qué orden resuelve un empate); la sintaxis, cómo está escrito. Antes de comparar la longitud, la elegancia o el estilo de dos soluciones, hay que haber establecido que hacen lo mismo.
 
 ## Por qué importa
 
-Es fácil comparar implementaciones por lo visible: cuántas líneas tienen, cuántos *tokens*. Pero [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) advierte que **contar líneas o *tokens* sin verificar la semántica premia las omisiones**: la versión más corta puede serlo porque no valida entradas, no maneja el empate o ignora un caso de error. La decisión que cambia es el orden de las preguntas: primero «¿hacen lo mismo?» y solo si la respuesta es sí, «¿cuál es más clara, corta o mantenible?».
+Es fácil comparar implementaciones por lo visible: cuántas líneas tienen, cuántos *tokens*. Pero [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) advierte que **contar líneas o *tokens* sin verificar la semántica premia las omisiones**: la versión más corta puede serlo porque no valida entradas, no maneja el empate o ignora un caso de error. La decisión que cambia es el orden de las preguntas: primero «¿hacen lo mismo?» y solo si la respuesta es sí, «¿cuál es más clara, corta o mantenible?».
 
 ## Cómo funciona
 
 El procedimiento de la clase es:
 
 1. **Congelar el contrato:** la entrada aceptada, la salida, el **orden de empate**, los errores y los casos (normales, límite, error).
-2. **Buscar una representación equivalente** en cada modelo. [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) da ejemplos de mapeos: `None` puede corresponder a `Option`; una excepción recuperable, a `Result`; un diccionario heterogéneo, a un registro con campos (*struct*).
+2. **Buscar una representación equivalente** en cada modelo. [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) da ejemplos de mapeos: `None` puede corresponder a `Option`; una excepción recuperable, a `Result`; un diccionario heterogéneo, a un registro con campos (*struct*).
 3. **Juzgar la equivalencia por comportamiento, no por parecido textual,** con fixtures comunes. Solo se normalizan diferencias de **presentación** (formato de un texto de salida), no de decisión.
 
 La razón de fondo es que los lenguajes y paradigmas representan el mismo concepto de maneras distintas, y un parecido textual engaña: dos funciones que se parecen mucho pueden diferir en un caso límite, y dos que no se parecen nada pueden ser equivalentes. Solo ejecutar el mismo conjunto de casos lo revela.
@@ -37,7 +37,7 @@ def aprobar_b(c):
     return c["puntaje"] > 60
 ```
 
-A es tres veces más corta y pierde frente a B en solidez: ante un caso sin puntaje, A lanza `KeyError`, y ante un puntaje de texto, `TypeError`; el contrato congelado decía que debía lanzar `ValueError("puntaje inválido")`. Con el fixture común (que incluye «dato inválido») las dos no son comparables hasta que A cumpla el mismo contrato. Solo entonces tiene sentido comparar longitud y claridad. [SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) documenta dos riesgos relacionados: elegir un paradigma por moda, por falta de criterios explícitos, y que la comparación favorezca al paradigma conocido porque las reglas son simples y no ejercitan lo propio de otros (se incluye una regla que dependa de otra o de estado).
+A es tres veces más corta y pierde frente a B en solidez: ante un caso sin puntaje, A lanza `KeyError`, y ante un puntaje de texto, `TypeError`; el contrato congelado decía que debía lanzar `ValueError("puntaje inválido")`. Con el fixture común (que incluye «dato inválido») las dos no son comparables hasta que A cumpla el mismo contrato. Solo entonces tiene sentido comparar longitud y claridad. [SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) documenta dos riesgos relacionados: elegir un paradigma por moda, por falta de criterios explícitos, y que la comparación favorezca al paradigma conocido porque las reglas son simples y no ejercitan lo propio de otros (se incluye una regla que dependa de otra o de estado).
 
 ## Errores y confusiones comunes
 
@@ -48,7 +48,7 @@ A es tres veces más corta y pierde frente a B en solidez: ante un caso sin punt
 
 ## Límites y cuándo no aplica
 
-Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-082](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). La equivalencia total es difícil en la práctica: los paradigmas expresan ciertos casos con dificultad o no los expresan, y esa imposibilidad es información, no un defecto del método. Para decisiones de estilo puro, donde ambas versiones ya son equivalentes y probadas, la comparación sintáctica es legítima.
+Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimiento ([SE-P06-C010](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md)). La equivalencia total es difícil en la práctica: los paradigmas expresan ciertos casos con dificultad o no los expresan, y esa imposibilidad es información, no un defecto del método. Para decisiones de estilo puro, donde ambas versiones ya son equivalentes y probadas, la comparación sintáctica es legítima.
 
 ## Relación con otros conceptos
 
@@ -60,8 +60,8 @@ Una matriz organiza el juicio, no sustituye un prototipo ni datos de mantenimien
 
 **Se define o se desarrolla en:**
 
-- [SE-071 — Taller: transferir una solución entre lenguajes](../../../classes/part-05-fundamentos-de-programacion/se-071-taller-transferir-una-solucion-entre-lenguajes/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
-- [SE-082 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-082-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P05-C011 — Taller: transferir una solución entre lenguajes](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
+- [SE-P06-C010 — Selección y combinación responsable de paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c010-seleccion-y-combinacion-responsable-de-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

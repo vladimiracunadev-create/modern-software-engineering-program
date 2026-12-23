@@ -11,11 +11,15 @@ from pathlib import Path
 
 try:
     import cross_references
+    import curriculum_manifest as cm
+    import curriculum_nav as nav
     import glossary_links
     import mermaid_render as mr
     import program_state as ps
 except ModuleNotFoundError:  # importado como scripts.build_phase3
     from scripts import cross_references
+    from scripts import curriculum_manifest as cm
+    from scripts import curriculum_nav as nav
     from scripts import glossary_links
     from scripts import mermaid_render as mr
     from scripts import program_state as ps
@@ -202,12 +206,12 @@ def source_catalog(program: dict) -> dict:
 
 
 def context(program: dict) -> dict[str, tuple[dict, dict, dict | None, dict | None]]:
-    flat = [(part, lesson) for part in program["parts"] for lesson in part["lessons"]]
+    near = nav.neighbor_map(program["parts"])
     result = {}
-    for index, (part, lesson) in enumerate(flat):
-        previous = flat[index - 1][1] if index else None
-        following = flat[index + 1][1] if index + 1 < len(flat) else None
-        result[lesson["id"]] = (part, lesson, previous, following)
+    for part in program["parts"]:
+        for lesson in part["lessons"]:
+            previous, following = near[lesson["id"]]
+            result[lesson["id"]] = (part, lesson, previous, following)
     return result
 
 
@@ -255,7 +259,7 @@ def _lesson_readme_source(part: dict, lesson: dict, previous: dict | None, follo
     profile = PROFILES[part["id"]]
     teaching = TEACHING[part["id"]]
     terms = words(lesson["title"], profile)
-    product = PRODUCTS[(lesson["number"] - 1) % len(PRODUCTS)]
+    product = PRODUCTS[nav.ordinal(lesson["id"]) % len(PRODUCTS)]
     source_lines = "\n".join(
         f"- **{SOURCES[source_id][0]}** — {SOURCES[source_id][1]}. [{SOURCES[source_id][2]}]({SOURCES[source_id][2]}) — se usa para contrastar vocabulario, límites y criterios aplicables."
         for source_id in profile["sources"]
@@ -775,7 +779,7 @@ def rubric(part: dict, lesson: dict) -> dict:
     }
 
 
-SITE_LESSON_PATH = re.compile(r"classes/part-\d\d-[^/]+/se-(\d{3})-[^/]+(?:/README\.md|/)?")
+SITE_LESSON_PATH = re.compile(r"classes/part-\d\d-[^/]+/se-(p\d{2,3}-c\d{3,})-[^/]+(?:/README\.md|/)?")
 SITE_PART_PATH = re.compile(r"classes/part-(\d\d)-[^/]+(?:/README\.md|/)?")
 SITE_GLOSSARY_PATH = re.compile(r"glosario/entradas/([^/]+)/([^/]+)\.md")
 
@@ -794,7 +798,7 @@ def site_href(href: str, page: str, source_dir: str) -> str:
     suffix = hash_mark + anchor
     lesson = SITE_LESSON_PATH.fullmatch(resolved)
     if lesson:
-        target = f"SE-{lesson.group(1)}.html"
+        target = f"SE-{lesson.group(1).upper()}.html"
         return (target if page == "classes" else f"../classes/{target}") + suffix
     glossary = SITE_GLOSSARY_PATH.fullmatch(resolved)
     if glossary:
@@ -953,10 +957,10 @@ def site_page(
     phase = ps.part_phase(int(part["id"])) or 4
     toc = "".join(f'<li><a href="#{anchor}">{html.escape(label)}</a></li>' for anchor, label in headings)
     repository_url = f"https://github.com/vladimiracunadev-create/modern-software-engineering-program/tree/main/{lesson['path']}"
-    previous_link = f'<a href="{previous["id"]}.html">← {previous["id"]}</a>' if previous else '<span>Inicio</span>'
-    following_link = f'<a href="{following["id"]}.html">{following["id"]} →</a>' if following else '<span>Fin</span>'
+    previous_link = f'<a href="{nav.lesson_href(previous)}">← {previous["id"]}</a>' if previous else '<span>Inicio</span>'
+    following_link = f'<a href="{nav.lesson_href(following)}">{following["id"]} →</a>' if following else '<span>Fin</span>'
     navigation = f'<nav class="class-nav" aria-label="Navegación entre clases">{previous_link}<a href="../parts/{part["id"]}.html">Parte {part["id"]}</a><a href="../index.html">Índice</a>{following_link}</nav>'
-    developed = ps.is_developed((lesson["number"] - 1) // ps.CLASSES_PER_PART)
+    developed = ps.is_developed(int(part["id"]))
     description = ("Clase desarrollada" if developed else "Contenido en revisión") + f" {lesson['id']}: {lesson['title']}"
     notice = (
         "Contenido desarrollado como parte del recorrido completo del programa."

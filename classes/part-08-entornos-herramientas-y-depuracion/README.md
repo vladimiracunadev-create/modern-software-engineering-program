@@ -58,7 +58,7 @@ camino cuando altera demasiado el fenómeno.
 
 ### Bloque 1 — Comprender y observar la ejecución
 
-#### SE-097 — Editores, IDE y servidores de lenguaje
+#### SE-P08-C001 — Editores, IDE y servidores de lenguaje
 
 Una importación aparece válida en el editor y falla en CI. La clase separa edición,
 integración del proyecto y análisis semántico; explica cómo LSP negocia capacidades y
@@ -67,10 +67,10 @@ observa. Un subrayado no es evidencia del runtime real.
 
 El estudiante registra intérprete, rutas y configuración desde terminal y editor, y
 reproduce la discrepancia sin exportar preferencias personales. El artefacto es un mapa
-cliente–servidor–workspace. `SE-098` usa ese contexto para detener el proceso donde el
+cliente–servidor–workspace. `SE-P08-C002` usa ese contexto para detener el proceso donde el
 estado empieza a divergir.
 
-#### SE-098 — Depuradores, breakpoints y observación de estado
+#### SE-P08-C002 — Depuradores, breakpoints y observación de estado
 
 Un breakpoint cambia el tiempo y puede ocultar carreras, pero permite inspeccionar
 frames, variables y flujo en un punto preciso. La clase distingue depurador, adaptador y
@@ -79,10 +79,10 @@ excepciones, sin convertir la pausa final en causa.
 
 El entorno reproducible de diagnóstico compara una ejecución correcta y otra degradada hasta el primer estado distinto.
 El estudiante registra expresión, frame y condición, y limita datos sensibles. Si el
-síntoma es costo o acumulación y no un valor incorrecto, `SE-099` cambia de instrumento
+síntoma es costo o acumulación y no un valor incorrecto, `SE-P08-C003` cambia de instrumento
 a perfiles de recursos.
 
-#### SE-099 — Profilers de CPU, memoria, I/O y red
+#### SE-P08-C003 — Profilers de CPU, memoria, I/O y red
 
 CPU ocupada, espera de I/O, crecimiento de memoria y latencia de red producen síntomas
 parecidos y requieren señales distintas. La clase compara muestreo e instrumentación,
@@ -91,12 +91,12 @@ solo describe la carga observada.
 
 El estudiante perfila la biblioteca de estructuras y algoritmos con corpus fijo, separa preparación de operación y atribuye
 el cuello a una función o frontera. Repite sin instrumento para estimar perturbación.
-`SE-100` pregunta qué defectos pueden detectarse antes de ejecutar y qué garantías no
+`SE-P08-C004` pregunta qué defectos pueden detectarse antes de ejecutar y qué garantías no
 ofrece el análisis estático.
 
 ### Bloque 2 — Analizar y explorar sin perder reproducibilidad
 
-#### SE-100 — Compiladores, linters, formatters y análisis estático
+#### SE-P08-C004 — Compiladores, linters, formatters y análisis estático
 
 Compilador, linter, formatter y analizador de tipos operan sobre modelos diferentes. La
 clase separa error de sintaxis, incompatibilidad de tipos, regla de estilo y propiedad
@@ -105,10 +105,10 @@ de vulnerabilidades.
 
 El entorno reproducible de diagnóstico fija versiones y configuración, ejecuta cada herramienta por separado y relaciona
 un diagnóstico con el defecto que previene. El estudiante conserva también un falso
-positivo o límite. `SE-101` permite explorar hipótesis rápidamente, pero exige volver
+positivo o límite. `SE-P08-C005` permite explorar hipótesis rápidamente, pero exige volver
 explícitos orden y estado.
 
-#### SE-101 — REPL, notebooks y desarrollo exploratorio
+#### SE-P08-C005 — REPL, notebooks y desarrollo exploratorio
 
 REPL y notebooks acortan el ciclo de pregunta y observación, pero el historial y orden
 de celdas pueden producir un resultado imposible desde inicio limpio. La clase distingue
@@ -117,22 +117,22 @@ scripts y pruebas.
 
 El estudiante reproduce la anomalía del entorno reproducible de diagnóstico en una sesión, reinicia y ejecuta de arriba
 abajo; cualquier diferencia se trata como señal. El resultado es un caso exportado y
-autónomo. `SE-102` fija el runtime para que esa reproducción no dependa de cuál ejecutable
+autónomo. `SE-P08-C006` fija el runtime para que esa reproducción no dependa de cuál ejecutable
 apareció primero en `PATH`.
 
 ### Bloque 3 — Fijar runtime, dependencias y sistema de herramientas
 
-#### SE-102 — Gestores de versiones de runtimes
+#### SE-P08-C006 — Gestores de versiones de runtimes
 
 Instalar varias versiones no garantiza que shell, editor, CI y tareas usen la misma. La
 clase explica descubrimiento, shims, archivos de selección, arquitectura y precedencia
 de `PATH`; diferencia versión solicitada, resuelta y realmente ejecutada.
 
 El entorno reproducible de diagnóstico añade un manifiesto y un autochequeo que imprime ruta y versión, y prueba entrada
-desde terminal e IDE. La evidencia evita depender del gestor concreto. `SE-103` aísla
+desde terminal e IDE. La evidencia evita depender del gestor concreto. `SE-P08-C007` aísla
 las dependencias del proyecto sin prometer aislamiento del sistema completo.
 
-#### SE-103 — Entornos virtuales y aislamiento de dependencias
+#### SE-P08-C007 — Entornos virtuales y aislamiento de dependencias
 
 Un entorno virtual selecciona intérprete y rutas de paquetes; comparte kernel,
 bibliotecas del sistema y, según configuración, cachés o variables. La clase estudia
@@ -140,10 +140,10 @@ creación, activación como conveniencia, ejecución por ruta, resolución y des
 un entorno no sustituye declarar cómo reconstruirlo.
 
 El estudiante crea el entorno reproducible de diagnóstico desde cero, instala dependencias fijadas y demuestra que una
-versión distinta reproduce la regresión. Luego elimina y reconstruye. `SE-104` amplía la
+versión distinta reproduce la regresión. Luego elimina y reconstruye. `SE-P08-C008` amplía la
 captura a herramientas y sistema de usuario mediante un contenedor de desarrollo.
 
-#### SE-104 — Dev Containers y entornos desechables
+#### SE-P08-C008 — Dev Containers y entornos desechables
 
 Un Dev Container describe imagen, características, montajes, usuario y ciclo de vida,
 pero builds no fijados, secretos y volúmenes pueden reintroducir estado. La clase
@@ -152,12 +152,12 @@ a sandbox hostil.
 
 El entorno reproducible de diagnóstico construye desde checkout limpio con versiones identificables, sin incrustar
 credenciales, y verifica eliminación. El estudiante compara resultado local y contenido
-y registra lo compartido. Con el entorno capturado, `SE-105` reduce el caso hasta separar
+y registra lo compartido. Con el entorno capturado, `SE-P08-C009` reduce el caso hasta separar
 causa de coincidencia.
 
 ### Bloque 4 — Reducir, hacer accesible y entregar la investigación
 
-#### SE-105 — Reproducción de errores y reducción de casos
+#### SE-P08-C009 — Reproducción de errores y reducción de casos
 
 Reducir no significa borrar hasta que el fallo desaparezca, sino conservar el síntoma y
 eliminar variables de manera controlada. La clase define firma del fallo, fixture,
@@ -165,11 +165,11 @@ automatización y primera divergencia; usa reducción sistemática y restaura el
 comprobar causalidad.
 
 El estudiante transforma la regresión de la biblioteca de estructuras y algoritmos en un caso mínimo con comando y resultado
-esperado. Una variante que ya no reproduce documenta el límite. `SE-106` revisa si el
+esperado. Una variante que ya no reproduce documenta el límite. `SE-P08-C010` revisa si el
 entorno y la evidencia pueden ser usados por personas con capacidades y formas de
 interacción distintas.
 
-#### SE-106 — Ergonomía, accesibilidad y productividad del entorno
+#### SE-P08-C010 — Ergonomía, accesibilidad y productividad del entorno
 
 Productividad no se reduce a velocidad de quien configuró la herramienta. La clase
 examina teclado, foco, contraste, movimiento, zoom, lectores, carga cognitiva y
@@ -178,10 +178,10 @@ empeorar diagnóstico o accesibilidad.
 
 El entorno reproducible de diagnóstico documenta rutas equivalentes por CLI e interfaz, estados de foco y comandos
 observables. El estudiante prueba navegación por teclado y recuperación de errores, sin
-declarar conformidad universal. `SE-107` integra herramientas y criterios frente a un
+declarar conformidad universal. `SE-P08-C011` integra herramientas y criterios frente a un
 fallo no anunciado.
 
-#### SE-107 — Taller: diagnosticar un fallo desconocido
+#### SE-P08-C011 — Taller: diagnosticar un fallo desconocido
 
 El taller entrega un síntoma y un repositorio, no la herramienta correcta. El estudiante
 captura entorno, reproduce, formula hipótesis y elige entre análisis estático, debugger,
@@ -190,10 +190,10 @@ la investigación.
 
 La entrega conserva cronología, intentos descartados, primera divergencia, causa y prueba
 de regresión; después limpia procesos y artefactos. Una revisión cruzada intenta repetir
-el resultado. `SE-108` empaqueta este método dentro de un entorno autocontenido y
+el resultado. `SE-P08-C012` empaqueta este método dentro de un entorno autocontenido y
 desechable.
 
-#### SE-108 — Proyecto: entorno de desarrollo autocontenido
+#### SE-P08-C012 — Proyecto: entorno de desarrollo autocontenido
 
 El proyecto entrega el entorno reproducible de diagnóstico como contrato de incorporación y diagnóstico: runtime,
 dependencias, herramientas, configuración mínima, corpus y comandos de prueba. Debe
@@ -209,22 +209,22 @@ producto consumible y compatible.
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-097](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-097-editores-ide-y-servidores-de-lenguaje/) | Editores, IDE y servidores de lenguaje | ¿Qué trabajo pertenece al editor, al IDE y al servidor que entiende el lenguaje? | Mapa editor–LSP–workspace e intérprete efectivo |
-| [SE-098](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-098-depuradores-breakpoints-y-observacion-de-estado/) | Depuradores, breakpoints y observación de estado | ¿Dónde detener la ejecución para observar la primera divergencia y no solo el síntoma final? | Traza comparada de frames y primera divergencia |
-| [SE-099](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/) | Profilers de CPU, memoria, I/O y red | ¿Qué recurso está realmente saturado y qué herramienta puede atribuirlo? | Perfil atribuido y perturbación del instrumento |
-| [SE-100](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/) | Compiladores, linters, formatters y análisis estático | ¿Qué garantía aporta cada herramienta estática y qué no puede concluir sin ejecutar? | Matriz herramienta–garantía–límite con versión |
-| [SE-101](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/) | REPL, notebooks y desarrollo exploratorio | ¿Cómo explorar rápidamente sin convertir estado invisible y orden de celdas en evidencia falsa? | Exploración reiniciable convertida en script y prueba |
-| [SE-102](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-102-gestores-de-versiones-de-runtimes/) | Gestores de versiones de runtimes | ¿Cómo garantizar que terminal, editor, CI y contenedor ejecuten el mismo runtime esperado? | Matriz de runtime solicitado, resuelto y ejecutado |
-| [SE-103](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-103-entornos-virtuales-y-aislamiento-de-dependencias/) | Entornos virtuales y aislamiento de dependencias | ¿Qué aísla realmente un entorno virtual y qué sigue compartiendo con el sistema? | Entorno eliminado y reconstruido desde declaración |
-| [SE-104](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/) | Dev Containers y entornos desechables | ¿Qué debe declarar un Dev Container para ser reconstruible, seguro y prescindible? | Build de contenedor, fronteras y limpieza verificadas |
-| [SE-105](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/) | Reproducción de errores y reducción de casos | ¿Cuál es el menor caso que conserva el síntoma y separa causa de coincidencia? | Reproducción mínima y variante que no falla |
-| [SE-106](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-106-ergonomia-accesibilidad-y-productividad-del-entorno/) | Ergonomía, accesibilidad y productividad del entorno | ¿Cómo reducir fricción sin imponer una única capacidad física, interfaz o estilo de trabajo? | Recorridos equivalentes y prueba de teclado/foco |
-| [SE-107](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-107-taller-diagnosticar-un-fallo-desconocido/) | Taller: diagnosticar un fallo desconocido | ¿Cómo investigar un fallo desconocido sin saltar de herramienta en herramienta? | Bitácora causal, prueba de regresión y limpieza |
-| [SE-108](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/) | Proyecto: entorno de desarrollo autocontenido | ¿Qué evidencia demuestra que un entorno de desarrollo puede reconstruirse, diagnosticarse y eliminarse con seguridad? | Entorno autocontenido y ensayo desde checkout limpio |
+| [SE-P08-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c001-editores-ide-y-servidores-de-lenguaje/) | Editores, IDE y servidores de lenguaje | ¿Qué trabajo pertenece al editor, al IDE y al servidor que entiende el lenguaje? | Mapa editor–LSP–workspace e intérprete efectivo |
+| [SE-P08-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c002-depuradores-breakpoints-y-observacion-de-estado/) | Depuradores, breakpoints y observación de estado | ¿Dónde detener la ejecución para observar la primera divergencia y no solo el síntoma final? | Traza comparada de frames y primera divergencia |
+| [SE-P08-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c003-profilers-de-cpu-memoria-i-o-y-red/) | Profilers de CPU, memoria, I/O y red | ¿Qué recurso está realmente saturado y qué herramienta puede atribuirlo? | Perfil atribuido y perturbación del instrumento |
+| [SE-P08-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/) | Compiladores, linters, formatters y análisis estático | ¿Qué garantía aporta cada herramienta estática y qué no puede concluir sin ejecutar? | Matriz herramienta–garantía–límite con versión |
+| [SE-P08-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c005-repl-notebooks-y-desarrollo-exploratorio/) | REPL, notebooks y desarrollo exploratorio | ¿Cómo explorar rápidamente sin convertir estado invisible y orden de celdas en evidencia falsa? | Exploración reiniciable convertida en script y prueba |
+| [SE-P08-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c006-gestores-de-versiones-de-runtimes/) | Gestores de versiones de runtimes | ¿Cómo garantizar que terminal, editor, CI y contenedor ejecuten el mismo runtime esperado? | Matriz de runtime solicitado, resuelto y ejecutado |
+| [SE-P08-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c007-entornos-virtuales-y-aislamiento-de-dependencias/) | Entornos virtuales y aislamiento de dependencias | ¿Qué aísla realmente un entorno virtual y qué sigue compartiendo con el sistema? | Entorno eliminado y reconstruido desde declaración |
+| [SE-P08-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c008-dev-containers-y-entornos-desechables/) | Dev Containers y entornos desechables | ¿Qué debe declarar un Dev Container para ser reconstruible, seguro y prescindible? | Build de contenedor, fronteras y limpieza verificadas |
+| [SE-P08-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/) | Reproducción de errores y reducción de casos | ¿Cuál es el menor caso que conserva el síntoma y separa causa de coincidencia? | Reproducción mínima y variante que no falla |
+| [SE-P08-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/) | Ergonomía, accesibilidad y productividad del entorno | ¿Cómo reducir fricción sin imponer una única capacidad física, interfaz o estilo de trabajo? | Recorridos equivalentes y prueba de teclado/foco |
+| [SE-P08-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c011-taller-diagnosticar-un-fallo-desconocido/) | Taller: diagnosticar un fallo desconocido | ¿Cómo investigar un fallo desconocido sin saltar de herramienta en herramienta? | Bitácora causal, prueba de regresión y limpieza |
+| [SE-P08-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/) | Proyecto: entorno de desarrollo autocontenido | ¿Qué evidencia demuestra que un entorno de desarrollo puede reconstruirse, diagnosticarse y eliminarse con seguridad? | Entorno autocontenido y ensayo desde checkout limpio |
 
 ## Proyecto integrador
 
-El proyecto **[SE-108](./se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md)** entrega configuración versionada de runtime, dependencias,
+El proyecto **[SE-P08-C012](./se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md)** entrega configuración versionada de runtime, dependencias,
 herramientas y contenedor; un corpus mínimo que reproduce la regresión; comandos de
 construcción, prueba, diagnóstico y limpieza; y un informe de incorporación desde
 checkout limpio. El entorno se considera desechable: debe poder reconstruirse y retirarse.

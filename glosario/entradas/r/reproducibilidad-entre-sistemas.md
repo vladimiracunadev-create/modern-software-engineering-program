@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define [SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) para informes de calidad y [SE-468](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-468-proyecto-producto-con-seguridad-verificable/README.md) la aplica a las huellas de contenido; el sentido es el mismo en ambas.
+Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) para informes de calidad y [SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) la aplica a las huellas de contenido; el sentido es el mismo en ambas.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Un resultado que solo se obtiene en una máquina no es verificable por nadie má
 
 ## Cómo funciona
 
-[SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) distingue qué coincide y qué no. Los **números** de un experimento con semilla fija suelen coincidir entre sistemas. Los **bytes de los archivos escritos**, no siempre. Las causas habituales son:
+[SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) distingue qué coincide y qué no. Los **números** de un experimento con semilla fija suelen coincidir entre sistemas. Los **bytes de los archivos escritos**, no siempre. Las causas habituales son:
 
 - la **codificación** por defecto;
 - el **fin de línea** de los archivos de texto;
@@ -24,7 +24,7 @@ Un resultado que solo se obtiene en una máquina no es verificable por nadie má
 
 Algunas variaciones son **defectos de escritura** y se corrigen (abrir con `newline=""` y `encoding="utf-8"`, fijar el terminador). Otras son **legítimas** (el reloj) y se excluyen del hash o se declaran.
 
-[SE-468](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-468-proyecto-producto-con-seguridad-verificable/README.md) extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
+[SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
 
 ## Ejemplo
 
@@ -35,22 +35,22 @@ with open("informe.csv", "w", newline="", encoding="utf-8") as f:
     w.writerow(["ruta", "p95_ms"])
 ```
 
-Sin `newline=""`, en Windows el modo texto convierte el `\r\n` del módulo `csv` en `\r\r\n` y el hash difiere del de Ubuntu aunque los datos sean idénticos. [SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) ejecuta tres experimentos en Windows y Ubuntu (WSL2) con resultados idénticos en el validador y la selección y con diferencias esperables en los artefactos que dependen del sistema.
+Sin `newline=""`, en Windows el modo texto convierte el `\r\n` del módulo `csv` en `\r\r\n` y el hash difiere del de Ubuntu aunque los datos sean idénticos. [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) ejecuta tres experimentos en Windows y Ubuntu (WSL2) con resultados idénticos en el validador y la selección y con diferencias esperables en los artefactos que dependen del sistema.
 
 ## Errores y confusiones comunes
 
-- **Otra persona no puede reproducir el informe.** Faltan entorno, comando o semillas; corrección ([SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md)): un manifiesto con esos tres y ejecución en un sistema limpio.
+- **Otra persona no puede reproducir el informe.** Faltan entorno, comando o semillas; corrección ([SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md)): un manifiesto con esos tres y ejecución en un sistema limpio.
 - **Los hashes difieren entre Windows y Ubuntu.** Escritura en modo texto sin `newline` ni `encoding`; abrir con `newline=""` y `encoding="utf-8"` y fijar terminadores.
 - **Hashear lo que depende del reloj.** La hora es una variación legítima: se excluye o se declara.
 - **Confundir reproducible con correcto.** El resultado puede ser idéntico y equivocado.
 
 ## Límites y cuándo no aplica
 
-[SE-444](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) es operativa para el informe de calidad de la API de entregas y declara «diferencias esperables» en artefactos que dependen del sistema, de modo que no toda variación es evitable. La reproducibilidad *byte a byte* de binarios compilados exige además entradas declaradas y entornos controlados (véase la reconstrucción independiente). Y con aritmética de punto flotante en hardware distinto, la reproducibilidad numérica exacta puede no darse aunque el código sea idéntico; eso es un límite del cálculo, no de la escritura de archivos.
+[SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) es operativa para el informe de calidad de la API de entregas y declara «diferencias esperables» en artefactos que dependen del sistema, de modo que no toda variación es evitable. La reproducibilidad *byte a byte* de binarios compilados exige además entradas declaradas y entornos controlados (véase la reconstrucción independiente). Y con aritmética de punto flotante en hardware distinto, la reproducibilidad numérica exacta puede no darse aunque el código sea idéntico; eso es un límite del cálculo, no de la escritura de archivos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-443](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-443-taller-someter-un-sistema-a-presion-controlada/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P36-C011](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c011-taller-someter-un-sistema-a-presion-controlada/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Análisis confirmatorio y exploratorio](../a/analisis-confirmatorio-y-exploratorio.md), [Excepción](../e/excepcion.md), [Huella](../h/huella.md), [Huella canónica](../h/huella-canonica.md), [Manifiesto](../m/manifiesto.md), [Paquete de evidencia](../p/paquete-de-evidencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -58,9 +58,9 @@ Sin `newline=""`, en Windows el modo texto convierte el `\r\n` del módulo `csv`
 
 **Se define o se desarrolla en:**
 
-- [SE-444 — Proyecto: informe reproducible de calidad](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-444-proyecto-informe-reproducible-de-calidad/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
-- [SE-468 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-468-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
-- [SE-504 — Proyecto: operación observable y recuperable](../../../classes/part-41-observabilidad-sre-e-incidentes/se-504-proyecto-operacion-observable-y-recuperable/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
+- [SE-P36-C012 — Proyecto: informe reproducible de calidad](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-P38-C012 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P41-C012 — Proyecto: operación observable y recuperable](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 
 ## Sinónimos y traducción
 

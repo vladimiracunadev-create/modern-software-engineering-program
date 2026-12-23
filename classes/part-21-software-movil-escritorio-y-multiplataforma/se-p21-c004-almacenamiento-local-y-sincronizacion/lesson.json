@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P21-C004",
+  "title": "Almacenamiento local y sincronización",
+  "stage": "D",
+  "part": "21",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "ISO-25010-2023"
+  ],
+  "path": "classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion"
+}

@@ -175,7 +175,7 @@ def prefix_ids(body: str, key: str) -> tuple[str, set[str]]:
 
 
 # ------------------------------------------------------- resolución de enlaces ----
-CLASS_REPO = re.compile(r"^classes/part-(\d\d)-[^/]+/se-(\d{3})-[^/]+(?:/.*)?$")
+CLASS_REPO = re.compile(r"^classes/part-(\d\d)-[^/]+/se-(p\d{2,3}-c\d{3,})-[^/]+(?:/.*)?$")
 PART_REPO = re.compile(r"^classes/part-(\d\d)-[^/]+(?:/README\.md)?/?$")
 
 
@@ -183,7 +183,7 @@ def canonical_key(path: str) -> str | None:
     """Convierte una ruta del sitio o del repositorio en la clave de ancla del PDF."""
     path = path.lstrip("/")
     for pattern, fmt in (
-        (r"^classes/(SE-\d{3})\.html$", "c-{0}"),
+        (r"^classes/(SE-P\d{2,3}-C\d{3,})\.html$", "c-{0}"),
         (r"^parts/(\d\d)\.html$", "p-{0}"),
         (r"^anexos/index\.html$", "annexes-index"),
         (r"^anexos/([a-z0-9-]+)\.(?:html|md)$", "annex-{0}"),
@@ -200,7 +200,7 @@ def canonical_key(path: str) -> str | None:
             return fmt.format(*match.groups())
     match = CLASS_REPO.match(path)
     if match:
-        return f"c-SE-{match.group(2)}"
+        return f"c-SE-{match.group(2).upper()}"
     match = PART_REPO.match(path)
     if match:
         return f"p-{match.group(1)}"
@@ -317,7 +317,7 @@ def absolutize_images(body: str, unit: Unit, stats: dict) -> str:
     return re.sub(r"<img[^>]*>", fix, body)
 
 
-BARE_SE = re.compile(r"(?<![\w/.-])SE-(\d{3})(?![\w-])")
+BARE_SE = re.compile(r"(?<![\w/.-])SE-(P\d{2,3}-C\d{3,})(?![\w-])")
 
 
 def link_bare_references(body: str, present: set[str], stats: dict) -> str:
@@ -362,7 +362,7 @@ def load_part(part: dict) -> Unit:
                 part=number, stage=part["stage"], meta=meta, base=f"parts/{number}.html")
     unit.html = (demote_headings(intro, 2) if intro else "") + body
     # los títulos «SE-nnn — …» de la guía por clases enlazan a la clase (en el portal son texto)
-    unit.html = re.sub(r"(<h[1-6][^>]*>)(SE-(\d{3}) — [^<]*)(</h[1-6]>)",
+    unit.html = re.sub(r"(<h[1-6][^>]*>)(SE-(P\d{2,3}-C\d{3,}) — [^<]*)(</h[1-6]>)",
                        lambda m: f'{m.group(1)}<a href="../classes/SE-{m.group(3)}.html">{m.group(2)}</a>{m.group(4)}', unit.html)
     return unit
 

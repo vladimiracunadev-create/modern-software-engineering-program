@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **convergencia** es el estado en que un verificador independiente no encuentra ningún criterio de la especificación sin cumplir ([SE-567](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/README.md)). Es la única condición de parada «feliz» de un bucle de agente.
+La **convergencia** es el estado en que un verificador independiente no encuentra ningún criterio de la especificación sin cumplir ([SE-P47-C003](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md)). Es la única condición de parada «feliz» de un bucle de agente.
 
 ## Por qué importa
 
@@ -14,11 +14,11 @@ La **convergencia** es el estado en que un verificador independiente no encuentr
 
 ## Cómo funciona
 
-[SE-567](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/README.md) define el bucle: el agente trabaja, el verificador revisa los criterios, y el bucle acaba cuando no queda ninguno abierto. Las otras condiciones (máximo de pasadas, sin progreso, presupuesto, regresión) detienen sin convergencia y llaman a una persona. El valor de la convergencia depende de la **cobertura del verificador**: si no mira un criterio, no puede declararlo cumplido, por lo que la clase pide publicar la cobertura y medir su capacidad de detección con variantes defectuosas.
+[SE-P47-C003](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md) define el bucle: el agente trabaja, el verificador revisa los criterios, y el bucle acaba cuando no queda ninguno abierto. Las otras condiciones (máximo de pasadas, sin progreso, presupuesto, regresión) detienen sin convergencia y llaman a una persona. El valor de la convergencia depende de la **cobertura del verificador**: si no mira un criterio, no puede declararlo cumplido, por lo que la clase pide publicar la cobertura y medir su capacidad de detección con variantes defectuosas.
 
 ## Ejemplo
 
-[SE-567](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/README.md) (asistente de *Avisos*): un agente migra textos de una intranet a otro formato. Sin verificador independiente, declara haber terminado y la revisión encuentra incumplimientos. Con criterios ejecutables previos, la convergencia significa que el verificador recorrió todos y no halló ninguno abierto.
+[SE-P47-C003](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md) (asistente de *Avisos*): un agente migra textos de una intranet a otro formato. Sin verificador independiente, declara haber terminado y la revisión encuentra incumplimientos. Con criterios ejecutables previos, la convergencia significa que el verificador recorrió todos y no halló ninguno abierto.
 
 ## Errores y confusiones comunes
 
@@ -30,7 +30,7 @@ La convergencia es tan fiable como el verificador: una variante defectuosa que n
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-566](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P47-C002](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Verificador independiente](../v/verificador-independiente.md), [Especificación](../e/especificacion.md), [Estado](../e/estado.md), [Verificador](../v/verificador.md), [Cobertura del verificador](./cobertura-del-verificador.md), [Condición de parada](./condicion-de-parada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -38,11 +38,11 @@ La convergencia es tan fiable como el verificador: una variante defectuosa que n
 
 **Se define o se desarrolla en:**
 
-- [SE-567 — Implementación, análisis y convergencia contra SPEC](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-P47-C003 — Implementación, análisis y convergencia contra SPEC](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
 
 **También se usa en** (12 clases más lo mencionan; las que más):
 
-[SE-576](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-576-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-568](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-568-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md), [SE-167](../../../classes/part-13-especificaciones-contratos-y-modelos/se-167-taller-convertir-intencion-en-contrato-comprobable/README.md), [SE-184](../../../classes/part-15-procesos-planificacion-y-estimacion/se-184-lean-teoria-de-colas-y-limites-de-trabajo/README.md), [SE-186](../../../classes/part-15-procesos-planificacion-y-estimacion/se-186-planificacion-de-entregas-y-gestion-de-dependencias/README.md), [SE-331](../../../classes/part-27-arquitectura-de-software-y-dominio/se-331-arquitecturas-serverless-edge-y-peer-to-peer/README.md), [SE-531](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/README.md), [SE-566](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md).
+[SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md), [SE-P47-C004](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c004-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md), [SE-P13-C011](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c011-taller-convertir-intencion-en-contrato-comprobable/README.md), [SE-P15-C004](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c004-lean-teoria-de-colas-y-limites-de-trabajo/README.md), [SE-P15-C006](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c006-planificacion-de-entregas-y-gestion-de-dependencias/README.md), [SE-P27-C007](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/README.md), [SE-P44-C003](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/README.md), [SE-P47-C002](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md).
 
 ## Sinónimos y traducción
 

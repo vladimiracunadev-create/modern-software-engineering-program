@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "SE-P51-C005",
+  "title": "C4 y UML: del contexto al despliegue",
+  "stage": "E",
+  "part": "51",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "ISO-25010-2023",
+    "IEEE-SWEBOK-4A",
+    "EA-TOGAF",
+    "EA-ARCHIMATE",
+    "EA-BPMN",
+    "EA-DMN",
+    "EA-UML",
+    "EA-ISO-42010",
+    "EA-KRUCHTEN-41",
+    "EA-ATAM",
+    "EA-ZACHMAN",
+    "EA-FEAF",
+    "EA-C4",
+    "EA-ADR",
+    "EA-NYGARD-ADR"
+  ],
+  "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue"
+}

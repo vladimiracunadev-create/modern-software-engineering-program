@@ -6,17 +6,17 @@
 
 ## Definición
 
-El **análisis de alcance** determina los elementos que un cambio obliga a revisar, a partir de las dependencias y los enlaces entre artefactos ([SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md)). No debe confundirse con definir el «alcance del proyecto» (qué entra y qué no): aquí el alcance es el conjunto de lo afectado por un cambio concreto. Es muy cercano al análisis de impacto, que [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) y [SE-168](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md) formulan con el mismo mecanismo.
+El **análisis de alcance** determina los elementos que un cambio obliga a revisar, a partir de las dependencias y los enlaces entre artefactos ([SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md)). No debe confundirse con definir el «alcance del proyecto» (qué entra y qué no): aquí el alcance es el conjunto de lo afectado por un cambio concreto. Es muy cercano al análisis de impacto, que [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md) y [SE-P13-C012](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c012-proyecto-paquete-de-especificaciones-trazables/README.md) formulan con el mismo mecanismo.
 
 ## Por qué importa
 
-Estima el costo y el riesgo de un cambio antes de aprobarlo. Un cambio aparentemente pequeño en una especificación puede obligar a tocar media especificación; saberlo antes permite decidir con información. Sin análisis, el síntoma que [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) describe es un cambio «pequeño» que rompe media especificación porque nadie calculó el alcance.
+Estima el costo y el riesgo de un cambio antes de aprobarlo. Un cambio aparentemente pequeño en una especificación puede obligar a tocar media especificación; saberlo antes permite decidir con información. Sin análisis, el síntoma que [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) describe es un cambio «pequeño» que rompe media especificación porque nadie calculó el alcance.
 
 ## Cómo funciona
 
-El alcance de un cambio es el conjunto de elementos que habría que revisar: los **requisitos que dependen del modificado**, los **criterios y pruebas enlazados**, los módulos, la documentación y las obligaciones. Con el grafo de enlaces de [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) se obtiene **recorriendo las dependencias hacia quienes dependen del cambiado**: se parte del elemento que cambia y se sigue cada arista hacia sus consumidores, de forma transitiva.
+El alcance de un cambio es el conjunto de elementos que habría que revisar: los **requisitos que dependen del modificado**, los **criterios y pruebas enlazados**, los módulos, la documentación y las obligaciones. Con el grafo de enlaces de [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md) se obtiene **recorriendo las dependencias hacia quienes dependen del cambiado**: se parte del elemento que cambia y se sigue cada arista hacia sus consumidores, de forma transitiva.
 
-El tamaño del resultado informa la decisión. Un cambio con alcance cero es un ajuste local. Uno con muchos dependientes transitivos es una decisión de arquitectura de los requisitos y merece más cuidado: revisión específica, aviso a los dueños de lo afectado y, a menudo, una solicitud de cambio formal contra la línea base. [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) pide registrar el resultado en la solicitud de cambio, de modo que quien decide vea el alcance y quien revisa sepa qué mirar.
+El tamaño del resultado informa la decisión. Un cambio con alcance cero es un ajuste local. Uno con muchos dependientes transitivos es una decisión de arquitectura de los requisitos y merece más cuidado: revisión específica, aviso a los dueños de lo afectado y, a menudo, una solicitud de cambio formal contra la línea base. [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) pide registrar el resultado en la solicitud de cambio, de modo que quien decide vea el alcance y quien revisa sepa qué mirar.
 
 El análisis es tan bueno como el grafo: si faltan enlaces, el alcance se subestima; si se enlazó todo con todo, se sobrestima. Por eso va de la mano de una granularidad de enlaces que responda a las preguntas reales.
 
@@ -37,7 +37,7 @@ Solo ve dependencias enlazadas; las implícitas (datos compartidos, configuraci�
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Dependencia](../d/dependencia.md), [Comité y cadencia](../c/comite-y-cadencia.md), [Identidad de una versión](../i/identidad-de-una-version.md), [Línea base](../l/linea-base.md), [Solicitud de cambio](../s/solicitud-de-cambio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Solo ve dependencias enlazadas; las implícitas (datos compartidos, configuraci�
 
 **Se define o se desarrolla en:**
 
-- [SE-153 — Gestión de cambios y líneas base](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C009 — Gestión de cambios y líneas base](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-478](../../../classes/part-39-build-release-y-cadena-de-suministro/se-478-riesgos-de-ci-y-dependencias-comprometidas/README.md), [SE-170](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-170-arquitectura-de-informacion-y-navegacion/README.md).
+[SE-P39-C010](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md), [SE-P14-C002](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c002-arquitectura-de-informacion-y-navegacion/README.md).
 
 ## Sinónimos y traducción
 

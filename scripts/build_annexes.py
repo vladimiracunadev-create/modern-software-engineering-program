@@ -90,9 +90,9 @@ def site_target(source_dir: str, target: str) -> str:
     path, _, anchor = target.partition("#")
     suffix = f"#{anchor}" if anchor else ""
     resolved = posixpath.normpath(posixpath.join(source_dir, path))
-    class_match = re.fullmatch(r"classes/part-\d\d-[^/]+/se-(\d{3})-[^/]+/README\.md", resolved)
+    class_match = re.fullmatch(r"classes/part-\d\d-[^/]+/se-(p\d{2,3}-c\d{3,})-[^/]+/README\.md", resolved)
     if class_match:
-        return f"../classes/SE-{class_match.group(1)}.html{suffix}"
+        return f"../classes/SE-{class_match.group(1).upper()}.html{suffix}"
     part_match = re.fullmatch(r"classes/part-(\d\d)-[^/]+/README\.md", resolved)
     if part_match:
         return f"../parts/{part_match.group(1)}.html{suffix}"

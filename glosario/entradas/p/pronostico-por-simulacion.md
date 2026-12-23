@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **pronóstico por simulación** es la distribución del resultado obtenida repitiendo muchas veces un modelo del proceso con datos extraídos de la historia ([SE-191](../../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/README.md)). [SE-533](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-533-estimacion-organizacional-y-compromisos/README.md) lo formula como la estimación de la distribución de plazos remuestreando un historial de entrega. Es el enfoque de «Monte Carlo» aplicado a la pregunta «¿cuándo termina?».
+El **pronóstico por simulación** es la distribución del resultado obtenida repitiendo muchas veces un modelo del proceso con datos extraídos de la historia ([SE-P15-C011](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md)). [SE-P44-C005](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c005-estimacion-organizacional-y-compromisos/README.md) lo formula como la estimación de la distribución de plazos remuestreando un historial de entrega. Es el enfoque de «Monte Carlo» aplicado a la pregunta «¿cuándo termina?».
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Convierte la historia en una distribución de fechas sin suponer una fórmula. E
 
 ## Cómo funciona
 
-[SE-191](../../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/README.md) describe el procedimiento. Se toma la **historia de rendimiento semanal** (por ejemplo, ocho semanas con media 5,8 elementos terminados), se parte de un **desglose del trabajo pendiente** (62 elementos) y se **simula el futuro**: se eligen al azar semanas de esa historia, con reposición, hasta completar el trabajo pendiente, y se anota cuántas semanas tomó. Se repite miles de veces. El resultado es una **distribución de semanas hasta terminar**, de la que se leen **percentiles**.
+[SE-P15-C011](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md) describe el procedimiento. Se toma la **historia de rendimiento semanal** (por ejemplo, ocho semanas con media 5,8 elementos terminados), se parte de un **desglose del trabajo pendiente** (62 elementos) y se **simula el futuro**: se eligen al azar semanas de esa historia, con reposición, hasta completar el trabajo pendiente, y se anota cuántas semanas tomó. Se repite miles de veces. El resultado es una **distribución de semanas hasta terminar**, de la que se leen **percentiles**.
 
 Es la aplicación directa del **remuestreo** de Efron: no supone una forma para el rendimiento (normal, por ejemplo), solo que el futuro se parece a la historia observada. Su utilidad es que respeta la variabilidad real: semanas buenas y malas, sin necesidad de ajustar una distribución.
 
@@ -22,7 +22,7 @@ Dos fuentes de error, con su corrección. El percentil 85 que se cumple solo dos
 
 ## Ejemplo
 
-Historia: 4, 6, 5, 7, 6, 5, 8, 5 elementos por semana. Pendiente: 62 elementos. En cada simulación se sortean semanas de esa lista hasta sumar 62; tras 10.000 simulaciones, el percentil 50 de semanas es 11 y el percentil 85 es 13. Con crecimiento de alcance de 0 a 15 %, el percentil 85 sube a unas 15. Se comunica «entre 11 y 15 semanas, con 85 % de confianza». (Simulación ilustrativa con el método de [SE-191](../../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/README.md); las cifras son de ejemplo.)
+Historia: 4, 6, 5, 7, 6, 5, 8, 5 elementos por semana. Pendiente: 62 elementos. En cada simulación se sortean semanas de esa lista hasta sumar 62; tras 10.000 simulaciones, el percentil 50 de semanas es 11 y el percentil 85 es 13. Con crecimiento de alcance de 0 a 15 %, el percentil 85 sube a unas 15. Se comunica «entre 11 y 15 semanas, con 85 % de confianza». (Simulación ilustrativa con el método de [SE-P15-C011](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md); las cifras son de ejemplo.)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Supone que el futuro se parece al pasado; si el equipo, el producto o el proceso
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-190](../../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Modelo](../m/modelo.md), [Plazo](./plazo.md), [Proceso](./proceso.md), [Resultado](../r/resultado.md), [Calibración](../c/calibracion.md), [Colchón de proyecto](../c/colchon-de-proyecto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,8 +45,8 @@ Supone que el futuro se parece al pasado; si el equipo, el producto o el proceso
 
 **Se define o se desarrolla en:**
 
-- [SE-191 — Taller: planificar bajo incertidumbre explícita](../../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/README.md) — [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md), Procesos, planificación y estimación.
-- [SE-533 — Estimación organizacional y compromisos](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-533-estimacion-organizacional-y-compromisos/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
+- [SE-P15-C011 — Taller: planificar bajo incertidumbre explícita](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md) — [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md), Procesos, planificación y estimación.
+- [SE-P44-C005 — Estimación organizacional y compromisos](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c005-estimacion-organizacional-y-compromisos/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
 ## Sinónimos y traducción
 

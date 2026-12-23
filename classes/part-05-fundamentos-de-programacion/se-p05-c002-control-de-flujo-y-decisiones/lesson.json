@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "SE-P05-C002",
+  "title": "Control de flujo y decisiones",
+  "stage": "B",
+  "part": "05",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK"
+  ],
+  "path": "classes/part-05-fundamentos-de-programacion/se-p05-c002-control-de-flujo-y-decisiones"
+}

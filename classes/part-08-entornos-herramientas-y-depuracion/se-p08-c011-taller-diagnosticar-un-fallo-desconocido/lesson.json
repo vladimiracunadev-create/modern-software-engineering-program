@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P08-C011",
+  "title": "Taller: diagnosticar un fallo desconocido",
+  "stage": "B",
+  "part": "08",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "LSP-318",
+    "DAP",
+    "DEVCONTAINERS",
+    "W3C-WCAG"
+  ],
+  "path": "classes/part-08-entornos-herramientas-y-depuracion/se-p08-c011-taller-diagnosticar-un-fallo-desconocido"
+}

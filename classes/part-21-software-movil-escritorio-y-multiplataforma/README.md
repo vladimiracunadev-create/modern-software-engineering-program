@@ -37,11 +37,11 @@ Al finalizar podrás defender las decisiones de un cliente con evidencia medida,
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas deterministas fueron idénticas en ambos sistemas salvo los tiempos medidos (guardado atómico, serialización, construcción de listas, SQLite y servidor local), la versión de SQLite (3.45.3 en Windows y 3.45.1 en Ubuntu) y los siete comportamientos del sistema de archivos y de la codificación que `SE-263` mide precisamente porque difieren.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas deterministas fueron idénticas en ambos sistemas salvo los tiempos medidos (guardado atómico, serialización, construcción de listas, SQLite y servidor local), la versión de SQLite (3.45.3 en Windows y 3.45.1 en Ubuntu) y los siete comportamientos del sistema de archivos y de la codificación que `SE-P21-C011` mide precisamente porque difieren.
 
-Los experimentos son: dos copias sobre un archivo compartido, doce controles según el ancho y arranques en frío según la recuperación de memoria (`SE-253`); ediciones perdidas por política de guardado, restauración de un estado con tres políticas de lectura y coste de guardar de forma atómica (`SE-254`); pesos sorteados de cuatro opciones, coste de cruzar una frontera y capacidades comunes (`SE-255`); 500 inserciones en SQLite, terminación a mitad de escritura y fusión por registro o por campo (`SE-256`); combinaciones de estados de permiso, usos tras revocar y unicidad de la ubicación (`SE-257`); acierto de toques simulados, recorrido del orden de foco y contraste (`SE-258`); adopción por canal, clientes rotos al retirar un campo y descarga por bloques (`SE-259`); estructuras replicadas, duplicados con identificador y relojes desfasados (`SE-260`); lista completa o ventana, sondeo, lote y empuje, y tamaño de caché (`SE-261`); integridad, confinamiento de rutas y secretos incrustados (`SE-262`); siete diferencias entre Windows y Ubuntu, coste con intervalo y contrato de adaptadores (`SE-263`); y sincronización con fallos, servidor local con clave de idempotencia y 240 mutaciones del paquete (`SE-264`).
+Los experimentos son: dos copias sobre un archivo compartido, doce controles según el ancho y arranques en frío según la recuperación de memoria (`SE-P21-C001`); ediciones perdidas por política de guardado, restauración de un estado con tres políticas de lectura y coste de guardar de forma atómica (`SE-P21-C002`); pesos sorteados de cuatro opciones, coste de cruzar una frontera y capacidades comunes (`SE-P21-C003`); 500 inserciones en SQLite, terminación a mitad de escritura y fusión por registro o por campo (`SE-P21-C004`); combinaciones de estados de permiso, usos tras revocar y unicidad de la ubicación (`SE-P21-C005`); acierto de toques simulados, recorrido del orden de foco y contraste (`SE-P21-C006`); adopción por canal, clientes rotos al retirar un campo y descarga por bloques (`SE-P21-C007`); estructuras replicadas, duplicados con identificador y relojes desfasados (`SE-P21-C008`); lista completa o ventana, sondeo, lote y empuje, y tamaño de caché (`SE-P21-C009`); integridad, confinamiento de rutas y secretos incrustados (`SE-P21-C010`); siete diferencias entre Windows y Ubuntu, coste con intervalo y contrato de adaptadores (`SE-P21-C011`); y sincronización con fallos, servidor local con clave de idempotencia y 240 mutaciones del paquete (`SE-P21-C012`).
 
-Los parámetros (el 35 % de episodios terminados sin aviso, las puntuaciones de las cuatro opciones, el error de 2 a 4 mm del dedo, las probabilidades diarias de actualización, el 20 % de pérdida y 10 % de duplicado del canal, los costes de energía, la ciudad de 20 por 20 km y los rangos de coste de adaptación) son supuestos del autor, no datos de un producto, una tienda, una institución ni de personas reales. No se usó ningún teléfono, emulador, SDK, tienda ni biblioteca de producción; no se midió la batería, no se cortó la energía a un equipo, no se usó un lector de pantalla ni criptografía asimétrica, y los doce casos de ruta y los secretos son ficticios. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-264` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (el 35 % de episodios terminados sin aviso, las puntuaciones de las cuatro opciones, el error de 2 a 4 mm del dedo, las probabilidades diarias de actualización, el 20 % de pérdida y 10 % de duplicado del canal, los costes de energía, la ciudad de 20 por 20 km y los rangos de coste de adaptación) son supuestos del autor, no datos de un producto, una tienda, una institución ni de personas reales. No se usó ningún teléfono, emulador, SDK, tienda ni biblioteca de producción; no se midió la batería, no se cortó la energía a un equipo, no se usó un lector de pantalla ni criptografía asimétrica, y los doce casos de ruta y los secretos son ficticios. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P21-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -49,79 +49,79 @@ El cliente de la plataforma de entregas mantiene un borrador, un protocolo y un 
 
 ### Bloque 1 — Entender el entorno del cliente
 
-#### SE-253 — Modelos de aplicación móvil y de escritorio
+#### SE-P21-C001 — Modelos de aplicación móvil y de escritorio
 
 Un cliente no es una versión pequeña de otro: el sistema decide cuántas copias hay, cuánto vive el proceso y cuánta pantalla se recibe. La clase mide cuántas actualizaciones pierden dos copias sobre un archivo compartido, cuántos controles quedan alcanzables al estrechar la ventana y qué fracción de regresos parte de cero.
 
-El estudiante entrega la tabla de supuestos por modelo. `SE-254` pregunta qué se guarda en cada transición.
+El estudiante entrega la tabla de supuestos por modelo. `SE-P21-C002` pregunta qué se guarda en cada transición.
 
-#### SE-254 — Ciclo de vida, suspensión y reanudación
+#### SE-P21-C002 — Ciclo de vida, suspensión y reanudación
 
 Cerrar, suspender y terminar no son el mismo evento. La clase mide las ediciones que pierde cada política de guardado, restaura el estado de una versión con tres políticas de lectura y mide cuánto cuesta guardar de forma atómica.
 
-El estudiante entrega la máquina de estados y la política de guardado. `SE-255` pregunta con qué construir el cliente.
+El estudiante entrega la máquina de estados y la política de guardado. `SE-P21-C003` pregunta con qué construir el cliente.
 
-#### SE-255 — Nativo, híbrido, web wrapper y cross-platform
+#### SE-P21-C003 — Nativo, híbrido, web wrapper y cross-platform
 
 Una tabla de puntuaciones no decide sola. La clase sortea los pesos de cuatro opciones, mide el coste de cruzar una frontera entre capas con mensajes sueltos y calcula cuántas capacidades comunes quedan al añadir plataformas.
 
-El estudiante entrega la decisión con su sensibilidad. `SE-256` pregunta dónde vive el estado.
+El estudiante entrega la decisión con su sensibilidad. `SE-P21-C004` pregunta dónde vive el estado.
 
 ### Bloque 2 — Datos, permisos y entrada
 
-#### SE-256 — Almacenamiento local y sincronización
+#### SE-P21-C004 — Almacenamiento local y sincronización
 
 Cada garantía de escritura tiene un precio y cada política de fusión sacrifica una intención. La clase mide 500 inserciones en SQLite según el modo, termina un proceso a mitad de una escritura con tres formas de guardar y compara fusionar por registro o por campo.
 
-El estudiante entrega el inventario de datos y la política de fusión. `SE-257` pregunta qué capacidades pide el cliente.
+El estudiante entrega el inventario de datos y la política de fusión. `SE-P21-C005` pregunta qué capacidades pide el cliente.
 
-#### SE-257 — Permisos, sensores y capacidades del dispositivo
+#### SE-P21-C005 — Permisos, sensores y capacidades del dispositivo
 
 Un permiso es un estado que cambia fuera del control del cliente. La clase cuenta las combinaciones de estados, mide los usos de una capacidad tras su revocación y calcula cómo la precisión de ubicación cambia la identificabilidad de un par de lugares.
 
-El estudiante entrega la tabla de capacidades y la matriz de estados. `SE-258` pasa a las formas de interactuar.
+El estudiante entrega la tabla de capacidades y la matriz de estados. `SE-P21-C006` pasa a las formas de interactuar.
 
-#### SE-258 — Interacción táctil, teclado, mouse y accesibilidad
+#### SE-P21-C006 — Interacción táctil, teclado, mouse y accesibilidad
 
 Una interfaz que solo se maneja con una entrada excluye a quien usa otra. La clase calcula el acierto de toques simulados, recorre un orden de foco con cuatro defectos y calcula el contraste de una paleta con la fórmula de WCAG.
 
-El estudiante entrega la tabla de entradas y las comprobaciones automáticas. `SE-259` pregunta cómo llegan las versiones.
+El estudiante entrega la tabla de entradas y las comprobaciones automáticas. `SE-P21-C007` pregunta cómo llegan las versiones.
 
 ### Bloque 3 — Llegar y operar en condiciones reales
 
-#### SE-259 — Actualizaciones, tiendas y distribución empresarial
+#### SE-P21-C007 — Actualizaciones, tiendas y distribución empresarial
 
 Publicar no es actualizar a todos. La clase simula la adopción en cuatro canales, calcula cuántos clientes rompe retirar un campo a distintos plazos y mide cuánto ahorra descargar solo los bloques que cambiaron.
 
-El estudiante entrega el plan de lanzamiento y la regla de retirada. `SE-260` pregunta qué pasa cuando el cliente trabaja sin conexión.
+El estudiante entrega el plan de lanzamiento y la regla de retirada. `SE-P21-C008` pregunta qué pasa cuando el cliente trabaja sin conexión.
 
-#### SE-260 — Offline-first y resolución de conflictos
+#### SE-P21-C008 — Offline-first y resolución de conflictos
 
 Convergir no es conservar la intención. La clase compara cuatro estructuras replicadas con la última operación real, mide el efecto de aplicar dos veces una operación duplicada y el de ordenar por un reloj desfasado.
 
-El estudiante entrega la política de conflicto por dato. `SE-261` mide el coste en recursos.
+El estudiante entrega la política de conflicto por dato. `SE-P21-C009` mide el coste en recursos.
 
-#### SE-261 — Rendimiento, batería y recursos limitados
+#### SE-P21-C009 — Rendimiento, batería y recursos limitados
 
 El rendimiento es un presupuesto, no un adjetivo. La clase mide el coste de construir una lista completa o una ventana, compara sondeo, lote y empuje en un modelo explícito de energía y calcula cuánta memoria compra una caché.
 
-El estudiante entrega el presupuesto de recursos. `SE-262` revisa la seguridad del cliente.
+El estudiante entrega el presupuesto de recursos. `SE-P21-C010` revisa la seguridad del cliente.
 
 ### Bloque 4 — Proteger, adaptar e integrar
 
-#### SE-262 — Firma, sandbox y seguridad del cliente
+#### SE-P21-C010 — Firma, sandbox y seguridad del cliente
 
 Lo que está en el cliente lo tiene quien posee el dispositivo. La clase compara CRC, hash y código con clave, evalúa tres comprobaciones de confinamiento de rutas contra doce casos y prueba cuatro formas de ocultar un secreto ficticio.
 
-El estudiante entrega el modelo de amenazas. `SE-263` aplica todo a dos plataformas.
+El estudiante entrega el modelo de amenazas. `SE-P21-C011` aplica todo a dos plataformas.
 
-#### SE-263 — Taller: adaptar un producto a dos plataformas
+#### SE-P21-C011 — Taller: adaptar un producto a dos plataformas
 
 Dos plataformas difieren de formas que nadie recordó. El taller mide siete comportamientos entre Windows y Ubuntu, estima el coste de adaptar con un intervalo y ejecuta un contrato de adaptadores contra cuatro mutaciones.
 
-El estudiante entrega el inventario de diferencias y los contratos. `SE-264` integra todo.
+El estudiante entrega el inventario de diferencias y los contratos. `SE-P21-C012` integra todo.
 
-#### SE-264 — Proyecto: cliente multiplataforma con sincronización
+#### SE-P21-C012 — Proyecto: cliente multiplataforma con sincronización
 
 Un cliente que sincroniza sin fallos no está probado. El proyecto simula un canal con pérdidas, duplicados y desorden, reproduce la respuesta perdida con un servidor local y muta 240 veces el paquete para medir qué ve el validador.
 
@@ -131,22 +131,22 @@ El estudiante entrega el paquete y la lista de decisiones abiertas. La [Parte 22
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-253](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-253-modelos-de-aplicacion-movil-y-de-escritorio/) | Modelos de aplicación móvil y de escritorio | ¿Qué supuestos del escritorio dejan de valer en un teléfono? | `platform-model-log.md` con supuestos y simulaciones |
-| [SE-254](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-254-ciclo-de-vida-suspension-y-reanudacion/) | Ciclo de vida, suspensión y reanudación | ¿Qué se guarda en cada transición y cómo se lee después? | `lifecycle-log.md` con pérdidas y migraciones |
-| [SE-255](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-255-nativo-hibrido-web-wrapper-y-cross-platform/) | Nativo, híbrido, web wrapper y cross-platform | ¿Qué decisión de construcción resiste un cambio de pesos? | `stack-decision-log.md` con sensibilidad y frontera |
-| [SE-256](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-256-almacenamiento-local-y-sincronizacion/) | Almacenamiento local y sincronización | ¿Dónde vive cada dato y qué intención pierde la fusión? | `storage-log.md` con garantías y fusión |
-| [SE-257](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-257-permisos-sensores-y-capacidades-del-dispositivo/) | Permisos, sensores y capacidades del dispositivo | ¿Qué capacidad mínima se pide y qué ocurre en cada estado? | `permissions-log.md` con estados y revocación |
-| [SE-258](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-258-interaccion-tactil-teclado-mouse-y-accesibilidad/) | Interacción táctil, teclado, mouse y accesibilidad | ¿Puede manejarse con otra entrada y qué se comprueba solo? | `interaction-log.md` con toque, foco y contraste |
-| [SE-259](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-259-actualizaciones-tiendas-y-distribucion-empresarial/) | Actualizaciones, tiendas y distribución empresarial | ¿Cuántas versiones conviven y cuándo se puede retirar algo? | `distribution-log.md` con adopción y retirada |
-| [SE-260](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/) | Offline-first y resolución de conflictos | ¿Qué intención sacrifica cada política de conflicto? | `offline-log.md` con réplicas y duplicados |
-| [SE-261](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/) | Rendimiento, batería y recursos limitados | ¿Qué presupuesto se acepta y qué decisión lo gasta? | `resources-log.md` con lista, energía y caché |
-| [SE-262](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-262-firma-sandbox-y-seguridad-del-cliente/) | Firma, sandbox y seguridad del cliente | ¿Quién puede recalcular la comprobación y qué no puede vivir en el cliente? | `client-security-log.md` con integridad, rutas y secretos |
-| [SE-263](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/) | Taller: adaptar un producto a dos plataformas | ¿Qué difiere de verdad entre dos plataformas y cuánto cuesta? | `adaptation-log.md` con diferencias y contrato |
-| [SE-264](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-264-proyecto-cliente-multiplataforma-con-sincronizacion/) | Proyecto: cliente multiplataforma con sincronización | ¿Puede otra persona repetir las comprobaciones y ver lo no comprobado? | `client-package-log.md` con sincronización y paquete |
+| [SE-P21-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/) | Modelos de aplicación móvil y de escritorio | ¿Qué supuestos del escritorio dejan de valer en un teléfono? | `platform-model-log.md` con supuestos y simulaciones |
+| [SE-P21-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/) | Ciclo de vida, suspensión y reanudación | ¿Qué se guarda en cada transición y cómo se lee después? | `lifecycle-log.md` con pérdidas y migraciones |
+| [SE-P21-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/) | Nativo, híbrido, web wrapper y cross-platform | ¿Qué decisión de construcción resiste un cambio de pesos? | `stack-decision-log.md` con sensibilidad y frontera |
+| [SE-P21-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/) | Almacenamiento local y sincronización | ¿Dónde vive cada dato y qué intención pierde la fusión? | `storage-log.md` con garantías y fusión |
+| [SE-P21-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c005-permisos-sensores-y-capacidades-del-dispositivo/) | Permisos, sensores y capacidades del dispositivo | ¿Qué capacidad mínima se pide y qué ocurre en cada estado? | `permissions-log.md` con estados y revocación |
+| [SE-P21-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c006-interaccion-tactil-teclado-mouse-y-accesibilidad/) | Interacción táctil, teclado, mouse y accesibilidad | ¿Puede manejarse con otra entrada y qué se comprueba solo? | `interaction-log.md` con toque, foco y contraste |
+| [SE-P21-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c007-actualizaciones-tiendas-y-distribucion-empresarial/) | Actualizaciones, tiendas y distribución empresarial | ¿Cuántas versiones conviven y cuándo se puede retirar algo? | `distribution-log.md` con adopción y retirada |
+| [SE-P21-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/) | Offline-first y resolución de conflictos | ¿Qué intención sacrifica cada política de conflicto? | `offline-log.md` con réplicas y duplicados |
+| [SE-P21-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/) | Rendimiento, batería y recursos limitados | ¿Qué presupuesto se acepta y qué decisión lo gasta? | `resources-log.md` con lista, energía y caché |
+| [SE-P21-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c010-firma-sandbox-y-seguridad-del-cliente/) | Firma, sandbox y seguridad del cliente | ¿Quién puede recalcular la comprobación y qué no puede vivir en el cliente? | `client-security-log.md` con integridad, rutas y secretos |
+| [SE-P21-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/) | Taller: adaptar un producto a dos plataformas | ¿Qué difiere de verdad entre dos plataformas y cuánto cuesta? | `adaptation-log.md` con diferencias y contrato |
+| [SE-P21-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion/) | Proyecto: cliente multiplataforma con sincronización | ¿Puede otra persona repetir las comprobaciones y ver lo no comprobado? | `client-package-log.md` con sincronización y paquete |
 
 ## Proyecto integrador
 
-El proyecto **[SE-264](./se-264-proyecto-cliente-multiplataforma-con-sincronizacion/README.md)** entrega un paquete del cliente de la plataforma de entregas con la matriz de ciclo de vida, la decisión de construcción, el esquema local, el protocolo de sincronización con operaciones idempotentes, la política de conflicto, los permisos, el plan de distribución y el modelo de amenazas, una prueba de extremo a extremo con un canal con pérdidas, duplicados y desorden, un validador con sus 240 mutaciones medidas y las decisiones humanas abiertas con responsable y fecha.
+El proyecto **[SE-P21-C012](./se-p21-c012-proyecto-cliente-multiplataforma-con-sincronizacion/README.md)** entrega un paquete del cliente de la plataforma de entregas con la matriz de ciclo de vida, la decisión de construcción, el esquema local, el protocolo de sincronización con operaciones idempotentes, la política de conflicto, los permisos, el plan de distribución y el modelo de amenazas, una prueba de extremo a extremo con un canal con pérdidas, duplicados y desorden, un validador con sus 240 mutaciones medidas y las decisiones humanas abiertas con responsable y fecha.
 
 ## Criterios de salida
 

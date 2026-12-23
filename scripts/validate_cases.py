@@ -37,7 +37,7 @@ MIN_SOURCES = 5
 
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 IMAGE = re.compile(r"!\[([^\n]*?)\]\(([^)\s]+)(?:\s+\"([^\"]*)\")?\)")
-CLASS_LINK = re.compile(r"\]\((?:\.\./)+classes/part-\d\d-[^/]+/se-(\d{3})-[^/]+/README\.md\)")
+CLASS_LINK = re.compile(r"\]\((?:\.\./)+classes/part-\d\d-[^/]+/se-(p\d{2,3}-c\d{3,})-[^/]+/README\.md\)")
 
 
 def required_headings(kind: str) -> list[str]:

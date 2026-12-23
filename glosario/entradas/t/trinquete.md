@@ -8,25 +8,25 @@
 
 Regla que impide que una medida empeore respecto de su mejor valor histórico más una tolerancia.
 
-Definición de trabajo de [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md).
+Definición de trabajo de [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md).
 
 ## Por qué importa
 
-En [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md), el tema «Tendencias y trinquetes» importa porque detectan el deterioro lento que un umbral fijo no ve.
+En [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md), el tema «Tendencias y trinquetes» importa porque detectan el deterioro lento que un umbral fijo no ve.
 
 ## Cómo funciona
 
-Según [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md):
+Según [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md):
 
 Un umbral absoluto avisa cuando el daño ya está hecho. Dos alternativas avisan antes. El **trinquete** impide empeorar: la alarma salta si la medida supera el mejor valor histórico más una tolerancia, de modo que el listón solo sube. La **alarma por tendencia** mira la pendiente en una ventana y avisa del deterioro lento. Ambas adelantan la detección y ambas tienen un coste: son sensibles al ruido y generan más falsas alarmas. La combinación habitual es un trinquete con tolerancia más una revisión humana de las alarmas, y un umbral absoluto como red de seguridad de último recurso.
 
-Según [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md):
+Según [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md):
 
 El equipo de la plataforma escribe un catálogo de siete funciones de aptitud: cuatro atómicas en cada commit (dominio sin importaciones de infraestructura, sin ciclos entre módulos, tamaño máximo del paquete, endpoints sin cambios incompatibles) y tres holísticas nocturnas (p95 del recorrido de entrega bajo 800 ms con 5 peticiones por segundo, capacidad en el pico, y tiempo de restauración). Para la de latencia usa 500 muestras y margen ×1,10, porque con 30 las falsas alarmas eran del 25 %; para el acoplamiento usa un trinquete con tolerancia 2 y una revisión semanal de las alarmas. Cada función lleva su responsable y el ADR que la origina, y cuando se acepta un ADR que cambia el umbral se actualiza la función en el mismo cambio.
 
 ## Ejemplo
 
-Ejemplo de [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md) (sección «Ejemplo profesional»):
 
 El equipo de la plataforma escribe un catálogo de siete funciones de aptitud: cuatro atómicas en cada commit (dominio sin importaciones de infraestructura, sin ciclos entre módulos, tamaño máximo del paquete, endpoints sin cambios incompatibles) y tres holísticas nocturnas (p95 del recorrido de entrega bajo 800 ms con 5 peticiones por segundo, capacidad en el pico, y tiempo de restauración). Para la de latencia usa 500 muestras y margen ×1,10, porque con 30 las falsas alarmas eran del 25 %; para el acoplamiento usa un trinquete con tolerancia 2 y una revisión semanal de las alarmas.
 
@@ -34,17 +34,17 @@ El equipo de la plataforma escribe un catálogo de siete funciones de aptitud: c
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **La alarma por tendencia avisa constantemente** — causa: ventana corta frente al ruido. Corrección: ventana más larga, trinquete con tolerancia y revisión humana. ([SE-332](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md))
+- **La alarma por tendencia avisa constantemente** — causa: ventana corta frente al ruido. Corrección: ventana más larga, trinquete con tolerancia y revisión humana. ([SE-P27-C008](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- El **trinquete** impide empeorar: la alarma salta si la medida supera el mejor valor histórico más una tolerancia, de modo que el listón solo sube. ([SE-332](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md))
+- El **trinquete** impide empeorar: la alarma salta si la medida supera el mejor valor histórico más una tolerancia, de modo que el listón solo sube. ([SE-P27-C008](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-331](../../../classes/part-27-arquitectura-de-software-y-dominio/se-331-arquitecturas-serverless-edge-y-peer-to-peer/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P27-C007](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Medida](../m/medida.md), [Regla](../r/regla.md), [Valor](../v/valor.md), [Alarma perdida](../a/alarma-perdida.md), [Erosión arquitectónica](../e/erosion-arquitectonica.md), [Falsa alarma](../f/falsa-alarma.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -52,7 +52,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-332 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-332-fitness-functions-y-arquitectura-evolutiva/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-P27-C008 — Fitness functions y arquitectura evolutiva](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c008-fitness-functions-y-arquitectura-evolutiva/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 
 **Aparece en los casos de estudio:** [WhatsApp](../../../casos/exito/whatsapp.md).
 

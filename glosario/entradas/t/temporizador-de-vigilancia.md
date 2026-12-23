@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **temporizador de vigilancia** (*watchdog*) es un temporizador que reinicia el sistema si el firmware no lo reinicia periódicamente. Es el sentido de [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) (safety, seguridad y vida útil prolongada). El firmware «lo alimenta» (reinicia su cuenta) mientras funciona; si deja de hacerlo, el temporizador vence y fuerza un reinicio.
+Un **temporizador de vigilancia** (*watchdog*) es un temporizador que reinicia el sistema si el firmware no lo reinicia periódicamente. Es el sentido de [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) (safety, seguridad y vida útil prolongada). El firmware «lo alimenta» (reinicia su cuenta) mientras funciona; si deja de hacerlo, el temporizador vence y fuerza un reinicio.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Recupera de cuelgues y de bucles infinitos sin intervención humana, algo esenci
 
 ## Cómo funciona
 
-[SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) da dos reglas de diseño:
+[SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) da dos reglas de diseño:
 
 1. **El plazo se fija con la distribución del tiempo de las operaciones más largas,** no con la intuición.
 2. **La alimentación se hace solo cuando varias comprobaciones de salud pasan,** no desde una interrupción que sigue viva aunque el programa principal esté colgado.
@@ -25,7 +25,7 @@ Se combina con el **estado seguro**: qué hace el dispositivo mientras reinicia 
 
 ## Ejemplo
 
-El análisis de peligros del nodo en [SE-274](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) incluye: peligro, el firmware se cuelga; defensa, temporizador de vigilancia con plazo de 5 s, alimentado solo tras una comprobación de salud, y operaciones largas partidas en pasos de 200 ms. Así, una operación legítima nunca excede el plazo, y un bucle infinito lo vence en 5 segundos. Los otros peligros de la misma tabla (un contador que da la vuelta, un atacante que apaga el extractor) se tratan con otras defensas.
+El análisis de peligros del nodo en [SE-P22-C010](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) incluye: peligro, el firmware se cuelga; defensa, temporizador de vigilancia con plazo de 5 s, alimentado solo tras una comprobación de salud, y operaciones largas partidas en pasos de 200 ms. Así, una operación legítima nunca excede el plazo, y un bucle infinito lo vence en 5 segundos. Los otros peligros de la misma tabla (un contador que da la vuelta, un atacante que apaga el extractor) se tratan con otras defensas.
 
 ## Errores y confusiones comunes
 
@@ -40,7 +40,7 @@ No arregla fallos que sobreviven al reinicio (datos corruptos, hardware dañado)
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-273](../../../classes/part-22-embedded-iot-y-tiempo-real/se-273-edge-gateways-y-procesamiento-local/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P22-C009](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c009-edge-gateways-y-procesamiento-local/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Firmware](../f/firmware.md), [Causa común](../c/causa-comun.md), [Estado seguro](../e/estado-seguro.md), [Safety](../s/safety.md), [Seguridad](../s/seguridad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,11 +48,11 @@ No arregla fallos que sobreviven al reinicio (datos corruptos, hardware dañado)
 
 **Se define o se desarrolla en:**
 
-- [SE-274 — Safety, seguridad y vida útil prolongada](../../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
+- [SE-P22-C010 — Safety, seguridad y vida útil prolongada](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/README.md) — [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md), Embedded, IoT y tiempo real.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-276](../../../classes/part-22-embedded-iot-y-tiempo-real/se-276-proyecto-dispositivo-simulado-operable-y-actualizable/README.md), [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md).
+[SE-P22-C012](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c012-proyecto-dispositivo-simulado-operable-y-actualizable/README.md), [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md).
 
 ## Sinónimos y traducción
 

@@ -8,19 +8,19 @@
 
 Lenguaje de modelado con diagramas estructurales y de comportamiento.
 
-Definición de trabajo de [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md).
+Definición de trabajo de [SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md), existe con este propósito: la clase existe para que puedas dibujar una arquitectura de modo que otra persona la lea sin que se la expliques, y para que sepas qué aporta cada lenguaje.
+La clase donde se define, [SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md), existe con este propósito: la clase existe para que puedas dibujar una arquitectura de modo que otra persona la lea sin que se la expliques, y para que sepas qué aporta cada lenguaje.
 
 ## Cómo funciona
 
-[SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
+[SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md):
 
 Ejecución del verificador sobre el modelo defectuoso y sobre el corregido:
 
@@ -30,11 +30,11 @@ Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md)) son: Las nueve reglas son un conjunto didáctico del autor; el verificador comprueba consistencia interna y no que el modelo describa un sistema real. El sistema de permisos y sus contenedores son ficticios. No se evaluó ninguna herramienta de modelado. El siguiente paso, `SE-618`, describe procesos y decisiones con BPMN y DMN, y mide dónde se va el tiempo de un trámite.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md)) son: Las nueve reglas son un conjunto didáctico del autor; el verificador comprueba consistencia interna y no que el modelo describa un sistema real. El sistema de permisos y sus contenedores son ficticios. No se evaluó ninguna herramienta de modelado. El siguiente paso, `SE-P51-C006`, describe procesos y decisiones con BPMN y DMN, y mide dónde se va el tiempo de un trámite.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-616](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P51-C004](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c004-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Diagrama](../d/diagrama.md), [Componente](../c/componente.md), [Contenedor](../c/contenedor.md), [Diagrama de estados](../d/diagrama-de-estados.md), [Diagrama de secuencia](../d/diagrama-de-secuencia.md), [Relación](../r/relacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -42,7 +42,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
+- [SE-P51-C005 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 ## Sinónimos y traducción
 

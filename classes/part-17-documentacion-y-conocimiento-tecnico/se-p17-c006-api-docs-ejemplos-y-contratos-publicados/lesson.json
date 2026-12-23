@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "SE-P17-C006",
+  "title": "API docs, ejemplos y contratos publicados",
+  "stage": "C",
+  "part": "17",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A"
+  ],
+  "path": "classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c006-api-docs-ejemplos-y-contratos-publicados"
+}

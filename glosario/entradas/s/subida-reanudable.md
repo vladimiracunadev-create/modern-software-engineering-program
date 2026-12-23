@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **subida reanudable** (*resumable upload*) es un protocolo que permite continuar una subida interrumpida desde el último desplazamiento confirmado. Es el sentido de [SE-248](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md) (archivos, streaming y cargas extensas). No es una subida «más rápida»: es una subida que sobrevive a cortes sin repetir lo ya recibido.
+Una **subida reanudable** (*resumable upload*) es un protocolo que permite continuar una subida interrumpida desde el último desplazamiento confirmado. Es el sentido de [SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) (archivos, streaming y cargas extensas). No es una subida «más rápida»: es una subida que sobrevive a cortes sin repetir lo ya recibido.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Con caídas frecuentes (redes móviles, archivos grandes), reiniciar multiplica 
 
 ## Cómo funciona
 
-[SE-248](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md): si la conexión cae al 80 %, reiniciar descarta 80 MiB ya enviados. En una subida reanudable:
+[SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md): si la conexión cae al 80 %, reiniciar descarta 80 MiB ya enviados. En una subida reanudable:
 
 1. El cliente **divide el archivo en trozos.**
 2. El servidor **recuerda cuántos bytes recibió** (el desplazamiento confirmado).
@@ -30,7 +30,7 @@ Ilustración numérica propia con la cifra de la clase: un archivo de 100 MiB, c
 
 ## Errores y confusiones comunes
 
-- **El servidor se queda sin memoria con pocas subidas:** lee el cuerpo completo. Corrección: procesar por trozos y limitar subidas simultáneas ([SE-248](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md)).
+- **El servidor se queda sin memoria con pocas subidas:** lee el cuerpo completo. Corrección: procesar por trozos y limitar subidas simultáneas ([SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md)).
 - **Una caída obliga a empezar de cero:** falta el protocolo de reanudación.
 - **No verificar la integridad del archivo ensamblado.**
 - **Dejar sesiones de subida abiertas indefinidamente,** que consumen almacenamiento.
@@ -41,7 +41,7 @@ Para archivos pequeños la sobrecarga de confirmaciones no compensa. Requiere es
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-247](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-247-jobs-colas-y-procesamiento-diferido/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C007](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c007-jobs-colas-y-procesamiento-diferido/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Desplazamiento](../d/desplazamiento.md), [Almacenamiento temporal](../a/almacenamiento-temporal.md), [Bloque en memoria](../b/bloque-en-memoria.md), [Bomba de descompresión](../b/bomba-de-descompresion.md), [Flujo](../f/flujo.md), [Huella](../h/huella.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,7 +49,7 @@ Para archivos pequeños la sobrecarga de confirmaciones no compensa. Requiere es
 
 **Se define o se desarrolla en:**
 
-- [SE-248 — Archivos, streaming y cargas extensas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-248-archivos-streaming-y-cargas-extensas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C008 — Archivos, streaming y cargas extensas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 ## Sinónimos y traducción
 

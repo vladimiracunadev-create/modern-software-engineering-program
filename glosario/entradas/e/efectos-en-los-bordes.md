@@ -6,11 +6,11 @@
 
 ## Definición
 
-**Efectos en los bordes** es el patrón de diseño por el que el **núcleo** de un programa calcula una decisión a partir de valores, mientras los **adaptadores** situados en los límites leen entradas y escriben salidas. En [SE-074](../../../classes/part-06-paradigmas-de-programacion/se-074-programacion-procedural-y-descomposicion-funcional/README.md) el ejemplo es: el núcleo calcula una recomendación y los adaptadores leen JSON o escriben texto. El término designa tanto la separación como el lugar donde se confinan los efectos: el borde del sistema, no su interior.
+**Efectos en los bordes** es el patrón de diseño por el que el **núcleo** de un programa calcula una decisión a partir de valores, mientras los **adaptadores** situados en los límites leen entradas y escriben salidas. En [SE-P06-C002](../../../classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional/README.md) el ejemplo es: el núcleo calcula una recomendación y los adaptadores leen JSON o escriben texto. El término designa tanto la separación como el lugar donde se confinan los efectos: el borde del sistema, no su interior.
 
 ## Por qué importa
 
-Si el cálculo y el contacto con el exterior están mezclados, repetir una decisión implica repetir su efecto: reenviar el correo, escribir otra vez el archivo, volver a consultar el servicio. [SE-074](../../../classes/part-06-paradigmas-de-programacion/se-074-programacion-procedural-y-descomposicion-funcional/README.md) lo plantea como la razón práctica de la separación: permite **repetir la decisión sin repetir un efecto**. La decisión profesional que cambia es cómo se prueba y se reproduce el comportamiento: el núcleo se prueba con valores y se vuelve reproducible; los adaptadores, más delgados, se prueban aparte con dobles o con pruebas de integración.
+Si el cálculo y el contacto con el exterior están mezclados, repetir una decisión implica repetir su efecto: reenviar el correo, escribir otra vez el archivo, volver a consultar el servicio. [SE-P06-C002](../../../classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional/README.md) lo plantea como la razón práctica de la separación: permite **repetir la decisión sin repetir un efecto**. La decisión profesional que cambia es cómo se prueba y se reproduce el comportamiento: el núcleo se prueba con valores y se vuelve reproducible; los adaptadores, más delgados, se prueban aparte con dobles o con pruebas de integración.
 
 ## Cómo funciona
 
@@ -20,7 +20,7 @@ La estructura tiene tres zonas:
 2. **Núcleo:** funciones que reciben esos valores y devuelven un resultado. No abren archivos, no consultan el reloj, no hacen red.
 3. **Adaptador de salida:** convierte el resultado en texto, archivo o llamada y lo envía.
 
-El mecanismo que lo hace valer es que **todo lo que el núcleo necesita llega como argumento**. Si necesita la hora, se le pasa como valor; si necesita datos, se le pasan. Así, la misma entrada produce siempre la misma decisión. [SE-074](../../../classes/part-06-paradigmas-de-programacion/se-074-programacion-procedural-y-descomposicion-funcional/README.md) señala dónde se rompe el límite: cuando una función **supuestamente pura** consulta el reloj, el entorno o un *singleton* sin declararlo. La dependencia oculta devuelve al núcleo la imprevisibilidad que se quería dejar fuera. La separación también se conoce como núcleo funcional con cáscara imperativa (*functional core, imperative shell*) en la literatura de diseño; aquí se usa el nombre del programa.
+El mecanismo que lo hace valer es que **todo lo que el núcleo necesita llega como argumento**. Si necesita la hora, se le pasa como valor; si necesita datos, se le pasan. Así, la misma entrada produce siempre la misma decisión. [SE-P06-C002](../../../classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional/README.md) señala dónde se rompe el límite: cuando una función **supuestamente pura** consulta el reloj, el entorno o un *singleton* sin declararlo. La dependencia oculta devuelve al núcleo la imprevisibilidad que se quería dejar fuera. La separación también se conoce como núcleo funcional con cáscara imperativa (*functional core, imperative shell*) en la literatura de diseño; aquí se usa el nombre del programa.
 
 ## Ejemplo
 
@@ -47,7 +47,7 @@ Para reproducir una decisión pasada se llama a `recomendar` con el mismo caso, 
 
 ## Límites y cuándo no aplica
 
-La descomposición procedural no define por sí misma cómo representar entidades con identidad o ciclos de vida largos ([SE-074](../../../classes/part-06-paradigmas-de-programacion/se-074-programacion-procedural-y-descomposicion-funcional/README.md)): el patrón supone transformaciones de datos. En programas cuyo propósito principal son los efectos (copiar archivos, sincronizar servicios), el «núcleo» es casi vacío y la separación aporta poco. Y cuando el cálculo depende de datos que solo se saben a mitad del proceso (consultas encadenadas), pasar todo como argumento antes de empezar no siempre es posible.
+La descomposición procedural no define por sí misma cómo representar entidades con identidad o ciclos de vida largos ([SE-P06-C002](../../../classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional/README.md)): el patrón supone transformaciones de datos. En programas cuyo propósito principal son los efectos (copiar archivos, sincronizar servicios), el «núcleo» es casi vacío y la separación aporta poco. Y cuando el cálculo depende de datos que solo se saben a mitad del proceso (consultas encadenadas), pasar todo como argumento antes de empezar no siempre es posible.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ La descomposición procedural no define por sí misma cómo representar entidade
 
 **Se define o se desarrolla en:**
 
-- [SE-074 — Programación procedural y descomposición funcional](../../../classes/part-06-paradigmas-de-programacion/se-074-programacion-procedural-y-descomposicion-funcional/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C002 — Programación procedural y descomposición funcional](../../../classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

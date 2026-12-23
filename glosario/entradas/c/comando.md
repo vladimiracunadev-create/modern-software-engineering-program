@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **comando** es un mensaje que expresa una intención dirigida a un destinatario esperado y que puede ser rechazada ([SE-374](../../../classes/part-31-integracion-eventos-y-mensajeria/se-374-mensajes-eventos-comandos-y-documentos/README.md)). Se nombra en imperativo («califica esta entrega») y se contrapone al evento, que describe un hecho ya ocurrido.
+Un **comando** es un mensaje que expresa una intención dirigida a un destinatario esperado y que puede ser rechazada ([SE-P31-C002](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c002-mensajes-eventos-comandos-y-documentos/README.md)). Se nombra en imperativo («califica esta entrega») y se contrapone al evento, que describe un hecho ya ocurrido.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Distinguir comando de evento decide quién conoce a quién y qué ocurre si nadi
 
 ## Cómo funciona
 
-Tres rasgos lo definen en [SE-374](../../../classes/part-31-integracion-eventos-y-mensajeria/se-374-mensajes-eventos-comandos-y-documentos/README.md):
+Tres rasgos lo definen en [SE-P31-C002](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c002-mensajes-eventos-comandos-y-documentos/README.md):
 
 1. **Destinatario esperado**: está dirigido a quien debe ejecutarlo. Un comando sin manejador es un error que debe ser visible, no un mensaje que se pierde en silencio.
 2. **Imperativo**: nombra lo que se quiere que ocurra, no lo que ocurrió.
@@ -24,11 +24,11 @@ La diferencia con el evento es de cardinalidad y de acoplamiento: un comando esp
 
 ## Ejemplo
 
-`CalificarEntrega(entrega_id=17, nota=8)` va a un manejador concreto. Este puede rechazarlo si la entrega no existe o si el plazo venció, y responde aceptado o rechazado. En cambio `EntregaCalificada` es un evento: se publica después de que ocurrió y lo pueden leer cero, uno o varios servicios (aviso por correo, estadísticas) sin que el emisor lo sepa. Ejemplo ilustrativo siguiendo la distinción de [SE-374](../../../classes/part-31-integracion-eventos-y-mensajeria/se-374-mensajes-eventos-comandos-y-documentos/README.md).
+`CalificarEntrega(entrega_id=17, nota=8)` va a un manejador concreto. Este puede rechazarlo si la entrega no existe o si el plazo venció, y responde aceptado o rechazado. En cambio `EntregaCalificada` es un evento: se publica después de que ocurrió y lo pueden leer cero, uno o varios servicios (aviso por correo, estadísticas) sin que el emisor lo sepa. Ejemplo ilustrativo siguiendo la distinción de [SE-P31-C002](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c002-mensajes-eventos-comandos-y-documentos/README.md).
 
 ## Errores y confusiones comunes
 
-- **Una acción se ejecuta varias veces**: un comando se difundió a varios oyentes; se corrige con un destinatario por comando y rechazo si no hay uno ([SE-374](../../../classes/part-31-integracion-eventos-y-mensajeria/se-374-mensajes-eventos-comandos-y-documentos/README.md)).
+- **Una acción se ejecuta varias veces**: un comando se difundió a varios oyentes; se corrige con un destinatario por comando y rechazo si no hay uno ([SE-P31-C002](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c002-mensajes-eventos-comandos-y-documentos/README.md)).
 - **Nombrarlo en pasado**: un comando en pasado se lee como evento y oculta quién debe actuar.
 - **Ignorar el rechazo**: asumir que fue aceptado sin confirmar.
 - **Enviar un evento esperando que alguien lo ejecute**: el evento no garantiza ningún destinatario.
@@ -39,7 +39,7 @@ El comando es adecuado cuando el emisor sabe qué quiere y quién debe hacerlo. 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-373](../../../classes/part-31-integracion-eventos-y-mensajeria/se-373-integracion-sincrona-y-asincrona/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P31-C001](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c001-integracion-sincrona-y-asincrona/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Intención](../i/intencion.md), [Documento](../d/documento.md), [Evento](../e/evento.md), [Sobre](../s/sobre.md), [Transferencia de estado en el evento](../t/transferencia-de-estado-en-el-evento.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,11 +47,11 @@ El comando es adecuado cuando el emisor sabe qué quiere y quién debe hacerlo. 
 
 **Se define o se desarrolla en:**
 
-- [SE-374 — Mensajes, eventos, comandos y documentos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-374-mensajes-eventos-comandos-y-documentos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
+- [SE-P31-C002 — Mensajes, eventos, comandos y documentos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c002-mensajes-eventos-comandos-y-documentos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 
 **También se usa en** (484 clases más lo mencionan; las que más):
 
-[SE-579](../../../classes/part-48-harness-y-agentic-engineering/se-579-herramientas-permisos-y-superficies-de-accion/README.md), [SE-207](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-207-readme-instalacion-y-primer-exito/README.md), [SE-329](../../../classes/part-27-arquitectura-de-software-y-dominio/se-329-domain-driven-design-estrategico-y-tactico/README.md), [SE-499](../../../classes/part-41-observabilidad-sre-e-incidentes/se-499-runbooks-on-call-y-escalamiento/README.md), [SE-029](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-029-terminales-shells-y-composicion-de-comandos/README.md), [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-583](../../../classes/part-48-harness-y-agentic-engineering/se-583-verificacion-gates-y-menu-unico-de-validacion/README.md), [SE-073](../../../classes/part-06-paradigmas-de-programacion/se-073-programacion-imperativa-y-estado-mutable/README.md).
+[SE-P48-C003](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c003-herramientas-permisos-y-superficies-de-accion/README.md), [SE-P17-C003](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c003-readme-instalacion-y-primer-exito/README.md), [SE-P27-C005](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c005-domain-driven-design-estrategico-y-tactico/README.md), [SE-P41-C007](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c007-runbooks-on-call-y-escalamiento/README.md), [SE-P02-C005](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c005-terminales-shells-y-composicion-de-comandos/README.md), [SE-P08-C012](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-P48-C007](../../../classes/part-48-harness-y-agentic-engineering/se-p48-c007-verificacion-gates-y-menu-unico-de-validacion/README.md), [SE-P06-C001](../../../classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [Caída global de Meta](../../../casos/fallo/meta-2021.md), [Therac-25](../../../casos/fallo/therac-25.md), [Incidente de base de datos de GitLab](../../../casos/fallo/gitlab-2017.md).
 

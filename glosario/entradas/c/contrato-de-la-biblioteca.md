@@ -6,11 +6,11 @@
 
 ## Definición
 
-El **contrato de la biblioteca** es, en el proyecto de [SE-096](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md), la API que fija **tipos, operaciones, errores, orden y complejidad esperada** de la biblioteca de estructuras y algoritmos. Es la frontera que separa lo que la biblioteca promete de la manera en que lo cumple por dentro. Todo candidato (lista, árbol, tabla hash) debe satisfacerlo, y quien consume la biblioteca solo puede apoyarse en él. En este programa «contrato» tiene el sentido de promesa verificable, la misma noción que desarrolla la entrada general sobre contratos.
+El **contrato de la biblioteca** es, en el proyecto de [SE-P07-C012](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md), la API que fija **tipos, operaciones, errores, orden y complejidad esperada** de la biblioteca de estructuras y algoritmos. Es la frontera que separa lo que la biblioteca promete de la manera en que lo cumple por dentro. Todo candidato (lista, árbol, tabla hash) debe satisfacerlo, y quien consume la biblioteca solo puede apoyarse en él. En este programa «contrato» tiene el sentido de promesa verificable, la misma noción que desarrolla la entrada general sobre contratos.
 
 ## Por qué importa
 
-Si el contrato no define un caso, cada implementación lo resuelve a su manera y nadie se entera hasta que dos de ellas difieren en producción. [SE-096](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md) da el ejemplo: dos implementaciones difieren cuando `lo > hi` porque el contrato no decía qué hacer con un rango invertido. La decisión que cambia es dónde se escribe el comportamiento en los bordes: en el contrato y en una prueba con nombre, no en la cabeza de quien implementó. Además, un contrato que expone la estructura interna impide **sustituirla** después.
+Si el contrato no define un caso, cada implementación lo resuelve a su manera y nadie se entera hasta que dos de ellas difieren en producción. [SE-P07-C012](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md) da el ejemplo: dos implementaciones difieren cuando `lo > hi` porque el contrato no decía qué hacer con un rango invertido. La decisión que cambia es dónde se escribe el comportamiento en los bordes: en el contrato y en una prueba con nombre, no en la cabeza de quien implementó. Además, un contrato que expone la estructura interna impide **sustituirla** después.
 
 ## Cómo funciona
 
@@ -26,7 +26,7 @@ Las garantías de costo se expresan **con supuestos**, no como promesa absoluta 
 
 ## Ejemplo
 
-El proyecto de [SE-096](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md) compara implementaciones sobre un corpus con casos límite y verifica cada una con un oráculo diferencial y con mutantes. Cuando dos implementaciones difieren con `lo > hi`, la corrección es decidir la regla y escribirla:
+El proyecto de [SE-P07-C012](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md) compara implementaciones sobre un corpus con casos límite y verifica cada una con un oráculo diferencial y con mutantes. Cuando dos implementaciones difieren con `lo > hi`, la corrección es decidir la regla y escribirla:
 
 ```python
 def buscar_en_rango(estructura, lo, hi):
@@ -47,7 +47,7 @@ Con esa regla, una prueba nombrada (`test_rango_invertido_vacio`) convierte el c
 
 ## Límites y cuándo no aplica
 
-La biblioteca demuestra comportamiento en el corpus y protocolo declarados, no superioridad universal ([SE-096](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md)). Un contrato escrito no garantiza que se cumpla: necesita pruebas, y las pruebas solo cubren lo que se probó. Para código interno de un solo uso, un contrato formal puede ser exceso; se justifica cuando varias implementaciones o varios consumidores dependen de él. La [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md) usará un fallo de esta biblioteca como material de diagnóstico.
+La biblioteca demuestra comportamiento en el corpus y protocolo declarados, no superioridad universal ([SE-P07-C012](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md)). Un contrato escrito no garantiza que se cumpla: necesita pruebas, y las pruebas solo cubren lo que se probó. Para código interno de un solo uso, un contrato formal puede ser exceso; se justifica cuando varias implementaciones o varios consumidores dependen de él. La [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md) usará un fallo de esta biblioteca como material de diagnóstico.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ La biblioteca demuestra comportamiento en el corpus y protocolo declarados, no s
 
 **Se define o se desarrolla en:**
 
-- [SE-096 — Proyecto: biblioteca comparada con casos límite](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C012 — Proyecto: biblioteca comparada con casos límite](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

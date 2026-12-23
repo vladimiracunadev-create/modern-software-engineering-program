@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **estructura enlazada** guarda sus elementos en **nodos** independientes que se conectan mediante referencias (punteros): cada nodo contiene un valor y una referencia al siguiente (en las listas enlazadas, también al anterior). En [SE-085](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-085-arreglos-listas-y-secuencias/README.md) se contrasta con los arreglos: los nodos enlazados **insertan localmente cuando ya se posee el nodo**, pero **localizar una posición sigue siendo lineal**. La clase añade un aviso específico de Python: la lista incorporada (`list`) **no es** una lista enlazada, sino un arreglo dinámico de referencias.
+Una **estructura enlazada** guarda sus elementos en **nodos** independientes que se conectan mediante referencias (punteros): cada nodo contiene un valor y una referencia al siguiente (en las listas enlazadas, también al anterior). En [SE-P07-C001](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c001-arreglos-listas-y-secuencias/README.md) se contrasta con los arreglos: los nodos enlazados **insertan localmente cuando ya se posee el nodo**, pero **localizar una posición sigue siendo lineal**. La clase añade un aviso específico de Python: la lista incorporada (`list`) **no es** una lista enlazada, sino un arreglo dinámico de referencias.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ La teoría enseña que insertar en una lista enlazada es `O(1)` y en un arreglo 
 
 Insertar o borrar en una lista enlazada solo reasigna referencias: si ya se tiene el nodo (o el anterior), el costo es constante. Pero para llegar a una posición hay que **recorrer** nodos uno a uno desde el inicio: `O(n)`. Así, «insertar en medio» cuesta `O(n)` en ambas estructuras si primero hay que buscar la posición; la ventaja enlazada solo existe si se conserva la referencia al nodo.
 
-Además, hay costos que la notación asintótica oculta ([SE-085](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-085-arreglos-listas-y-secuencias/README.md)):
+Además, hay costos que la notación asintótica oculta ([SE-P07-C001](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c001-arreglos-listas-y-secuencias/README.md)):
 
 - **Memoria por nodo:** cada elemento paga la cabecera del objeto y la referencia extra.
 - **Asignaciones:** crear cada nodo es una asignación aparte.
@@ -26,7 +26,7 @@ Por eso la ventaja teórica puede ser superada por el arreglo hasta en tamaños 
 
 ## Ejemplo
 
-[SE-085](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-085-arreglos-listas-y-secuencias/README.md) documenta dos errores relacionados. El primero: vaciar una cola de 80 000 elementos tarda casi un segundo porque se usa `lista.pop(0)` como operación dominante, que desplaza todos los elementos restantes en cada llamada (`O(n)`). La corrección es `deque.popleft()`, que es `O(1)`, y repetir la medición con la misma carga:
+[SE-P07-C001](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c001-arreglos-listas-y-secuencias/README.md) documenta dos errores relacionados. El primero: vaciar una cola de 80 000 elementos tarda casi un segundo porque se usa `lista.pop(0)` como operación dominante, que desplaza todos los elementos restantes en cada llamada (`O(n)`). La corrección es `deque.popleft()`, que es `O(1)`, y repetir la medición con la misma carga:
 
 ```python
 from collections import deque
@@ -58,7 +58,7 @@ Las estructuras enlazadas pueden convenir cuando se conservan referencias a nodo
 
 **Se define o se desarrolla en:**
 
-- [SE-085 — Arreglos, listas y secuencias](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-085-arreglos-listas-y-secuencias/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C001 — Arreglos, listas y secuencias](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c001-arreglos-listas-y-secuencias/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

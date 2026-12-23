@@ -6,11 +6,11 @@
 
 ## Definición
 
-**Invariantes alrededor de transiciones** es la disciplina que [SE-073](../../../classes/part-06-paradigmas-de-programacion/se-073-programacion-imperativa-y-estado-mutable/README.md) propone para programar con estado mutable: **no se trata de prohibir la mutación, sino de acotarla**. Una *transición* es un cambio de estado; una *invariante* es una condición que debe cumplirse antes y después de cada transición (por ejemplo, «la prioridad nunca es negativa» o «la autorización se preserva»). Antes de la transición se comprueban las **precondiciones**; después deben sostenerse las invariantes. Lo que no puede ocurrir es que un estado intermedio inválido sea observable.
+**Invariantes alrededor de transiciones** es la disciplina que [SE-P06-C001](../../../classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable/README.md) propone para programar con estado mutable: **no se trata de prohibir la mutación, sino de acotarla**. Una *transición* es un cambio de estado; una *invariante* es una condición que debe cumplirse antes y después de cada transición (por ejemplo, «la prioridad nunca es negativa» o «la autorización se preserva»). Antes de la transición se comprueban las **precondiciones**; después deben sostenerse las invariantes. Lo que no puede ocurrir es que un estado intermedio inválido sea observable.
 
 ## Por qué importa
 
-El estado mutable es la fuente de muchos errores porque cualquier parte del programa puede dejarlo en una condición inesperada. La respuesta no es la inmutabilidad total (a menudo impracticable) sino concentrar los cambios en puntos bien definidos y verificables. La decisión que cambia es cómo se razona sobre un programa: en lugar de seguir cada asignación, se razona por transiciones completas, cada una con su contrato. [SE-073](../../../classes/part-06-paradigmas-de-programacion/se-073-programacion-imperativa-y-estado-mutable/README.md) señala la condición: una función que **deja un estado intermedio observable rompe el razonamiento, incluso si luego intenta repararlo**.
+El estado mutable es la fuente de muchos errores porque cualquier parte del programa puede dejarlo en una condición inesperada. La respuesta no es la inmutabilidad total (a menudo impracticable) sino concentrar los cambios en puntos bien definidos y verificables. La decisión que cambia es cómo se razona sobre un programa: en lugar de seguir cada asignación, se razona por transiciones completas, cada una con su contrato. [SE-P06-C001](../../../classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable/README.md) señala la condición: una función que **deja un estado intermedio observable rompe el razonamiento, incluso si luego intenta repararlo**.
 
 ## Cómo funciona
 
@@ -47,7 +47,7 @@ Si `puntos` fuera inválido, se rechaza antes de mutar nada. Un estado intermedi
 
 ## Límites y cuándo no aplica
 
-La ejecución secuencial no explica por sí sola la concurrencia, la persistencia ni la consistencia distribuida ([SE-073](../../../classes/part-06-paradigmas-de-programacion/se-073-programacion-imperativa-y-estado-mutable/README.md)): con varios hilos, un estado intermedio observable es posible aunque cada transición parezca indivisible, y se necesitan cerrojos o estructuras inmutables. La clase siguiente reduce la superficie mutable con procedimientos de contratos estrechos. En scripts breves, formalizar precondiciones e invariantes puede ser más peso que valor.
+La ejecución secuencial no explica por sí sola la concurrencia, la persistencia ni la consistencia distribuida ([SE-P06-C001](../../../classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable/README.md)): con varios hilos, un estado intermedio observable es posible aunque cada transición parezca indivisible, y se necesitan cerrojos o estructuras inmutables. La clase siguiente reduce la superficie mutable con procedimientos de contratos estrechos. En scripts breves, formalizar precondiciones e invariantes puede ser más peso que valor.
 
 ## Relación con otros conceptos
 
@@ -59,7 +59,7 @@ La ejecución secuencial no explica por sí sola la concurrencia, la persistenci
 
 **Se define o se desarrolla en:**
 
-- [SE-073 — Programación imperativa y estado mutable](../../../classes/part-06-paradigmas-de-programacion/se-073-programacion-imperativa-y-estado-mutable/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C001 — Programación imperativa y estado mutable](../../../classes/part-06-paradigmas-de-programacion/se-p06-c001-programacion-imperativa-y-estado-mutable/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

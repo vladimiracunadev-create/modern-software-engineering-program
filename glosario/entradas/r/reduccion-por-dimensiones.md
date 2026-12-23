@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **reducción por dimensiones** es la técnica de [SE-105](../../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md) para obtener un **caso mínimo** de un fallo: se minimizan **por separado** los **datos, el código, la configuración, el tiempo y el entorno**. Cada una es una dimensión independiente sobre la que se puede quitar algo mientras se verifica que el fallo persista. El resultado es el artefacto más pequeño que aún reproduce el problema, útil para entenderlo, para comunicarlo y como base de la prueba de regresión. Se emparenta con el *delta debugging*.
+La **reducción por dimensiones** es la técnica de [SE-P08-C009](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/README.md) para obtener un **caso mínimo** de un fallo: se minimizan **por separado** los **datos, el código, la configuración, el tiempo y el entorno**. Cada una es una dimensión independiente sobre la que se puede quitar algo mientras se verifica que el fallo persista. El resultado es el artefacto más pequeño que aún reproduce el problema, útil para entenderlo, para comunicarlo y como base de la prueba de regresión. Se emparenta con el *delta debugging*.
 
 ## Por qué importa
 
-Un fallo observado en producción o en un sistema grande viene envuelto en miles de líneas, datos voluminosos y configuración heredada. Diagnosticar ahí es lento y las explicaciones se pierden entre el ruido. Un caso mínimo hace visible la causa, es fácil de compartir y de automatizar como prueba. La decisión que cambia es qué se entrega al reportar un fallo: no «falla en producción», sino «falla con este archivo de 3 líneas, esta opción y esta versión». Además, [SE-105](../../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md) señala que **el artefacto mínimo sigue explicando el dominio**: reducir no es destruir el sentido.
+Un fallo observado en producción o en un sistema grande viene envuelto en miles de líneas, datos voluminosos y configuración heredada. Diagnosticar ahí es lento y las explicaciones se pierden entre el ruido. Un caso mínimo hace visible la causa, es fácil de compartir y de automatizar como prueba. La decisión que cambia es qué se entrega al reportar un fallo: no «falla en producción», sino «falla con este archivo de 3 líneas, esta opción y esta versión». Además, [SE-P08-C009](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/README.md) señala que **el artefacto mínimo sigue explicando el dominio**: reducir no es destruir el sentido.
 
 ## Cómo funciona
 
@@ -55,7 +55,7 @@ Si tras reducir queda un puñado de filas, la causa se vuelve visible (por ejemp
 
 ## Límites y cuándo no aplica
 
-El caso mínimo aún debe poder ejecutarlo otra persona con modalidades distintas ([SE-105](../../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md)): un fallo que depende del hardware, del tráfico o de la concurrencia puede no reducirse a un archivo. Para fallos intermitentes sin forma de volverlos deterministas, la reducción no converge. Si el fallo ya es evidente y pequeño, reducir más es esfuerzo innecesario.
+El caso mínimo aún debe poder ejecutarlo otra persona con modalidades distintas ([SE-P08-C009](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/README.md)): un fallo que depende del hardware, del tráfico o de la concurrencia puede no reducirse a un archivo. Para fallos intermitentes sin forma de volverlos deterministas, la reducción no converge. Si el fallo ya es evidente y pequeño, reducir más es esfuerzo innecesario.
 
 ## Relación con otros conceptos
 
@@ -67,7 +67,7 @@ El caso mínimo aún debe poder ejecutarlo otra persona con modalidades distinta
 
 **Se define o se desarrolla en:**
 
-- [SE-105 — Reproducción de errores y reducción de casos](../../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
+- [SE-P08-C009 — Reproducción de errores y reducción de casos](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c009-reproduccion-de-errores-y-reduccion-de-casos/README.md) — [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md), Entornos, herramientas y depuración.
 
 ## Sinónimos y traducción
 

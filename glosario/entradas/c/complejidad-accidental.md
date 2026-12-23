@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **complejidad accidental** es la que introduce la solución elegida y puede reducirse con otra forma de resolver lo mismo ([SE-309](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md)). Frente a la esencial, que viene del problema, esta viene de cómo se escribió el programa. La distinción es de Brooks, que la usó para decir que las herramientas pueden atacar la primera clase de complejidad y no la segunda.
+La **complejidad accidental** es la que introduce la solución elegida y puede reducirse con otra forma de resolver lo mismo ([SE-P25-C009](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md)). Frente a la esencial, que viene del problema, esta viene de cómo se escribió el programa. La distinción es de Brooks, que la usó para decir que las herramientas pueden atacar la primera clase de complejidad y no la segunda.
 
 ## Por qué importa
 
@@ -14,13 +14,13 @@ Cuando un código es difícil, la pregunta útil es si la dificultad viene del p
 
 ## Cómo funciona
 
-[SE-309](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md) enumera sus fuentes típicas: estado mutable que hay que seguir, banderas que interactúan, anidamiento que repite casos, capas sin razón y nombres que obligan a traducir. Se reconoce con una prueba concreta: **el mismo comportamiento se puede escribir con menos partes que interactúan**. Si al simplificar el comportamiento observable es idéntico, lo eliminado era accidental.
+[SE-P25-C009](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md) enumera sus fuentes típicas: estado mutable que hay que seguir, banderas que interactúan, anidamiento que repite casos, capas sin razón y nombres que obligan a traducir. Se reconoce con una prueba concreta: **el mismo comportamiento se puede escribir con menos partes que interactúan**. Si al simplificar el comportamiento observable es idéntico, lo eliminado era accidental.
 
-Se reduce **cambiando la forma**, y siempre con una red de pruebas ([SE-307](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/README.md)) que garantice que el comportamiento no cambió. El ejemplo de la clase es una función de tarifas con cuatro zonas, tres bandas de peso y tres opciones: 96 casos. Escrita con un camino de código por caso, tiene 96 caminos; pasando los casos a una tabla y una regla común, el comportamiento es el mismo con mucho menos código que interactúa. Los 96 casos siguen existiendo (eso es complejidad esencial); lo que desaparece es la repetición.
+Se reduce **cambiando la forma**, y siempre con una red de pruebas ([SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md)) que garantice que el comportamiento no cambió. El ejemplo de la clase es una función de tarifas con cuatro zonas, tres bandas de peso y tres opciones: 96 casos. Escrita con un camino de código por caso, tiene 96 caminos; pasando los casos a una tabla y una regla común, el comportamiento es el mismo con mucho menos código que interactúa. Los 96 casos siguen existiendo (eso es complejidad esencial); lo que desaparece es la repetición.
 
 ## Ejemplo
 
-Una función de `tarifas` anidada con un `if` por cada combinación de zona, banda y opción acumula 96 ramas. Se reescribe como una tabla de tarifas base más una regla de recargos. La complejidad ciclomática baja y los 96 resultados son idénticos, comprobados con una prueba que recorre todos los casos. Es el análisis con datos sintéticos que describe [SE-309](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md).
+Una función de `tarifas` anidada con un `if` por cada combinación de zona, banda y opción acumula 96 ramas. Se reescribe como una tabla de tarifas base más una regla de recargos. La complejidad ciclomática baja y los 96 resultados son idénticos, comprobados con una prueba que recorre todos los casos. Es el análisis con datos sintéticos que describe [SE-P25-C009](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md).
 
 ## Errores y confusiones comunes
 
@@ -31,11 +31,11 @@ Una función de `tarifas` anidada con un `if` por cada combinación de zona, ban
 
 ## Límites y cuándo no aplica
 
-La frontera entre accidental y esencial no es automática: depende de qué se considere «el problema», y dos personas pueden clasificar distinto. [SE-309](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md) advierte que sus definiciones son operativas para `tarifas` y que sus análisis usan código de ejemplo con datos sintéticos; no se midió ningún proyecto real ni se validó la complejidad cognitiva con personas. Reducir la complejidad accidental tiene costo (tiempo, riesgo de regresión), y la clase siguiente pone precio a la que se decide no reducir.
+La frontera entre accidental y esencial no es automática: depende de qué se considere «el problema», y dos personas pueden clasificar distinto. [SE-P25-C009](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md) advierte que sus definiciones son operativas para `tarifas` y que sus análisis usan código de ejemplo con datos sintéticos; no se midió ningún proyecto real ni se validó la complejidad cognitiva con personas. Reducir la complejidad accidental tiene costo (tiempo, riesgo de regresión), y la clase siguiente pone precio a la que se decide no reducir.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-306](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-306-code-smells-y-diagnostico-contextual/README.md), [SE-308](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-308-diseno-para-cambio-prueba-y-operacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md), [SE-P25-C008](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c008-diseno-para-cambio-prueba-y-operacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Evidencia](../e/evidencia.md), [Cobertura por pares](./cobertura-por-pares.md), [Complejidad ciclomática](./complejidad-ciclomatica.md), [Complejidad cognitiva](./complejidad-cognitiva.md), [Complejidad esencial](./complejidad-esencial.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ La frontera entre accidental y esencial no es automática: depende de qué se co
 
 **Se define o se desarrolla en:**
 
-- [SE-309 — Complejidad accidental y esencial](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P25-C009 — Complejidad accidental y esencial](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-310](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-310-deuda-tecnica-interes-y-opciones/README.md), [SE-308](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-308-diseno-para-cambio-prueba-y-operacion/README.md).
+[SE-P25-C010](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c010-deuda-tecnica-interes-y-opciones/README.md), [SE-P25-C008](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c008-diseno-para-cambio-prueba-y-operacion/README.md).
 
 ## Sinónimos y traducción
 

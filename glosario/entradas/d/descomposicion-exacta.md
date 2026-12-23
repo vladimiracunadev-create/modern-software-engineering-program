@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **descomposición exacta** es el reparto del cambio de la métrica raíz de un árbol de métricas entre sus factores sin depender del orden de sustitución. Es el sentido de [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md). Responde a la pregunta «¿qué factor movió el resultado y cuánto?» sin los errores que aparecen al sumar porcentajes.
+La **descomposición exacta** es el reparto del cambio de la métrica raíz de un árbol de métricas entre sus factores sin depender del orden de sustitución. Es el sentido de [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md). Responde a la pregunta «¿qué factor movió el resultado y cuánto?» sin los errores que aparecen al sumar porcentajes.
 
 ## Por qué importa
 
-Cambia qué se le atribuye a cada factor. Un árbol de métricas (por ejemplo, ingresos = usuarios × conversión × valor) sirve para decidir dónde actuar, pero si el reparto del cambio es incorrecto se celebra o se corrige el factor equivocado. [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) da un caso típico: se celebra que un factor explica el 90 % del cambio porque se usó sustitución en un solo orden.
+Cambia qué se le atribuye a cada factor. Un árbol de métricas (por ejemplo, ingresos = usuarios × conversión × valor) sirve para decidir dónde actuar, pero si el reparto del cambio es incorrecto se celebra o se corrige el factor equivocado. [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) da un caso típico: se celebra que un factor explica el 90 % del cambio porque se usó sustitución en un solo orden.
 
 ## Cómo funciona
 
@@ -20,7 +20,7 @@ La descomposición logarítmica evita ambas cosas: el logaritmo del producto es 
 
 ## Ejemplo
 
-En [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md), `metric-tree.md` contiene el árbol completo con una fila por nodo (nombre, fórmula o fuente, responsable, decisión, contraria), el validador, las dieciséis mutaciones con su resultado, la tabla de descomposición y el orden de hojas. El contrato es que ningún nodo se añade sin esos cinco campos y que cada cambio de fórmula conserva la raíz exacta; otra persona puede recalcular la raíz con otros valores y ver qué cambia.
+En [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md), `metric-tree.md` contiene el árbol completo con una fila por nodo (nombre, fórmula o fuente, responsable, decisión, contraria), el validador, las dieciséis mutaciones con su resultado, la tabla de descomposición y el orden de hojas. El contrato es que ningún nodo se añade sin esos cinco campos y que cada cambio de fórmula conserva la raíz exacta; otra persona puede recalcular la raíz con otros valores y ver qué cambia.
 
 ## Errores y confusiones comunes
 
@@ -31,11 +31,11 @@ En [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/
 
 ## Límites y cuándo no aplica
 
-Solo vale para métricas que se componen multiplicativamente o de forma que permita el logaritmo; con suma de componentes basta una resta. Los resultados de [SE-143](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) vienen de datos sintéticos y de un validador evaluado con dieciséis mutaciones elegidas por el autor, por lo que su exactitud real es desconocida. Describe aritmética, no causa.
+Solo vale para métricas que se componen multiplicativamente o de forma que permita el logaritmo; con suma de componentes basta una resta. Los resultados de [SE-P11-C011](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) vienen de datos sintéticos y de un validador evaluado con dieciséis mutaciones elegidas por el autor, por lo que su exactitud real es desconocida. Describe aritmética, no causa.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-142](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-142-decisiones-reversibles-e-irreversibles/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C010](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c010-decisiones-reversibles-e-irreversibles/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Raíz](../r/raiz.md), [Sustitución](../s/sustitucion.md), [Árbol de métricas](../a/arbol-de-metricas.md), [Efecto por costo](../e/efecto-por-costo.md), [Mutación](../m/mutacion.md), [Nodo completo](../n/nodo-completo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ Solo vale para métricas que se componen multiplicativamente o de forma que perm
 
 **Se define o se desarrolla en:**
 
-- [SE-143 — Taller: diseñar un árbol de métricas](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-143-taller-disenar-un-arbol-de-metricas/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C011 — Taller: diseñar un árbol de métricas](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 ## Sinónimos y traducción
 

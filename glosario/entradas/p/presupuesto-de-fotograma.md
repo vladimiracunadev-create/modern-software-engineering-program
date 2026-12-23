@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **presupuesto de fotograma** es el tiempo disponible para preparar un fotograma, igual al periodo de refresco de la pantalla. Es el sentido de [SE-293](../../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/README.md) (gráficos, audio, XR y experiencias inmersivas). Es un caso concreto de plazo duro: la pantalla no espera, de modo que cada fotograma tiene un tiempo máximo y no un tiempo «medio».
+El **presupuesto de fotograma** es el tiempo disponible para preparar un fotograma, igual al periodo de refresco de la pantalla. Es el sentido de [SE-P24-C005](../../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/README.md) (gráficos, audio, XR y experiencias inmersivas). Es un caso concreto de plazo duro: la pantalla no espera, de modo que cada fotograma tiene un tiempo máximo y no un tiempo «medio».
 
 ## Por qué importa
 
@@ -14,14 +14,14 @@ Convierte la tasa de refresco en un plazo para el cálculo y el dibujo. En exper
 
 ## Cómo funciona
 
-[SE-293](../../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/README.md): una pantalla de 90 Hz muestra un fotograma cada 11,1 ms. La aplicación dispone de ese intervalo para entradas, actualización, dibujo y envío. Si un fotograma llega tarde:
+[SE-P24-C005](../../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/README.md): una pantalla de 90 Hz muestra un fotograma cada 11,1 ms. La aplicación dispone de ese intervalo para entradas, actualización, dibujo y envío. Si un fotograma llega tarde:
 
 - **Con sincronización vertical:** espera al siguiente refresco, así que se muestra el doble de tiempo (22,2 ms) y la tasa efectiva baja a la mitad en esos fotogramas.
 - **Sin sincronización vertical:** aparecen cortes en la imagen (*tearing*).
 
 De ahí la consecuencia estadística, igual a la de la latencia de cola: lo que importa no es el costo medio sino el **percentil alto**. Un costo medio por debajo del presupuesto puede perder una parte considerable de los fotogramas si la variabilidad es grande.
 
-El mismo razonamiento vale para el audio, con un plazo distinto (el tamaño del búfer). [SE-293](../../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/README.md) fija el audio de la sala virtual en 48 kHz con búfer de 256 muestras (5,3 ms) por defecto y 512 para equipos con más fallos, medidos por el propio cliente con un contador de subcargas; si la tasa de bloques tardíos supera el 1 % durante un minuto, sube el búfer un nivel y lo avisa.
+El mismo razonamiento vale para el audio, con un plazo distinto (el tamaño del búfer). [SE-P24-C005](../../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/README.md) fija el audio de la sala virtual en 48 kHz con búfer de 256 muestras (5,3 ms) por defecto y 512 para equipos con más fallos, medidos por el propio cliente con un contador de subcargas; si la tasa de bloques tardíos supera el 1 % durante un minuto, sube el búfer un nivel y lo avisa.
 
 ## Ejemplo
 
@@ -29,7 +29,7 @@ Ilustración numérica propia con la fórmula de la clase: a 90 Hz el presupuest
 
 ## Errores y confusiones comunes
 
-- **Chasquidos en el audio:** búfer demasiado pequeño o procesamiento que lo supera; se sube el búfer ([SE-293](../../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/README.md)).
+- **Chasquidos en el audio:** búfer demasiado pequeño o procesamiento que lo supera; se sube el búfer ([SE-P24-C005](../../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/README.md)).
 - **Optimizar el costo medio** e ignorar el percentil alto.
 - **Confundir la tasa de fotogramas por segundo con el tiempo por fotograma:** 60 fps promedio puede esconder fotogramas de 50 ms.
 - **Confundirlo con el presupuesto de recursos,** que fija límites de energía y memoria en un dispositivo.
@@ -40,7 +40,7 @@ Supone una pantalla de tasa fija; con tasas variables el plazo se mueve. No apli
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-292](../../../classes/part-24-software-especializado-y-dominios/se-292-videojuegos-loops-entidades-y-simulacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P24-C004](../../../classes/part-24-software-especializado-y-dominios/se-p24-c004-videojuegos-loops-entidades-y-simulacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Aliasing](../a/aliasing.md), [Búfer de audio](../b/bufer-de-audio.md), [Reproyección](../r/reproyeccion.md), [Subcarga](../s/subcarga.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -48,7 +48,7 @@ Supone una pantalla de tasa fija; con tasas variables el plazo se mueve. No apli
 
 **Se define o se desarrolla en:**
 
-- [SE-293 — Gráficos, audio, XR y experiencias inmersivas](../../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
+- [SE-P24-C005 — Gráficos, audio, XR y experiencias inmersivas](../../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
 
 ## Sinónimos y traducción
 

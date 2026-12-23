@@ -6,7 +6,7 @@
 
 ## Definición
 
-Los **estados** son las situaciones por las que pasa una entidad (por ejemplo, una entrega: borrador, enviada, en revisión, calificada), y los **invariantes** son las propiedades que deben cumplirse en todas ellas ([SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md)). La pareja es una herramienta de requisitos: el ciclo de vida de la entidad se modela con estados y lo que nunca debe romperse se escribe como invariante.
+Los **estados** son las situaciones por las que pasa una entidad (por ejemplo, una entrega: borrador, enviada, en revisión, calificada), y los **invariantes** son las propiedades que deben cumplirse en todas ellas ([SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md)). La pareja es una herramienta de requisitos: el ciclo de vida de la entidad se modela con estados y lo que nunca debe romperse se escribe como invariante.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Lo que siempre debe ser cierto se verifica en cada transición. Sin invariantes 
 
 ## Cómo funciona
 
-[SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) ilustra con una entrega que pasa por borrador, enviada, en revisión y calificada. Ciertas propiedades deben cumplirse **siempre**: una entrega calificada no se modifica sin reabrirse; una entrega enviada tiene fecha de envío. Un **invariante** es una regla que **no depende de la transición que ocurra**: se escribe una vez y se comprueba en cada una (en la frontera de cada operación que cambia el estado).
+[SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) ilustra con una entrega que pasa por borrador, enviada, en revisión y calificada. Ciertas propiedades deben cumplirse **siempre**: una entrega calificada no se modifica sin reabrirse; una entrega enviada tiene fecha de envío. Un **invariante** es una regla que **no depende de la transición que ocurra**: se escribe una vez y se comprueba en cada una (en la frontera de cada operación que cambia el estado).
 
 La utilidad analítica es doble. Primero, los estados delimitan qué operaciones son válidas en cada situación: «editar» no está permitido en «calificada». Segundo, **descubrir que algo debería ser un invariante** es parte del análisis de requisitos: aparece cuando alguien pregunta «¿puede pasar que…?» y la respuesta es «nunca». Escribirlo evita que cada operación tenga que recordarlo.
 
@@ -24,7 +24,7 @@ La política de entregas tardías de la plataforma se registra como regla con id
 
 ## Ejemplo
 
-Estados de una entrega: borrador → enviada → en revisión → calificada. Invariantes: (1) toda entrega enviada tiene fecha de envío; (2) una entrega calificada tiene nota entre 0 y 100; (3) una entrega calificada no se modifica sin reabrirse. La operación «editar texto» se rechaza si el estado es «calificada»; la operación «calificar» comprueba que el resultado respete (2) antes de confirmar. (Ejemplo derivado de [SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md).)
+Estados de una entrega: borrador → enviada → en revisión → calificada. Invariantes: (1) toda entrega enviada tiene fecha de envío; (2) una entrega calificada tiene nota entre 0 y 100; (3) una entrega calificada no se modifica sin reabrirse. La operación «editar texto» se rechaza si el estado es «calificada»; la operación «calificar» comprueba que el resultado respete (2) antes de confirmar. (Ejemplo derivado de [SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -39,7 +39,7 @@ El modelo de estados cubre el comportamiento modelado; si falta un estado, falta
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Propiedad](../p/propiedad.md), [Regla de negocio](../r/regla-de-negocio.md), [Requisito funcional](../r/requisito-funcional.md), [Tablas de decisión](../t/tablas-de-decision.md), [Tiempo, plazos y zonas](../t/tiempo-plazos-y-zonas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -47,7 +47,7 @@ El modelo de estados cubre el comportamiento modelado; si falta un estado, falta
 
 **Se define o se desarrolla en:**
 
-- [SE-146 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C002 — Requisitos funcionales y reglas de negocio](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 ## Sinónimos y traducción
 

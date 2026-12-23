@@ -6,17 +6,17 @@
 
 ## Definición
 
-Un **hilo** (*thread*) es una secuencia de ejecución planificable dentro de un proceso ([SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md), [SE-028](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-028-procesos-senales-servicios-y-tareas-programadas/README.md)). Los hilos de un proceso comparten memoria y recursos, pero cada uno mantiene su pila y su estado de ejecución propios. Es la unidad que el planificador del sistema reparte entre los núcleos.
+Un **hilo** (*thread*) es una secuencia de ejecución planificable dentro de un proceso ([SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md), [SE-P02-C004](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md)). Los hilos de un proceso comparten memoria y recursos, pero cada uno mantiene su pila y su estado de ejecución propios. Es la unidad que el planificador del sistema reparte entre los núcleos.
 
 ## Por qué importa
 
-Permite hacer varias cosas dentro de un mismo programa sin copiar memoria, pero introduce el problema central de la programación concurrente: varios flujos tocando los mismos datos. La idea de que «más hilos son más velocidad» es un error clásico: [SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md) recuerda que más hilos agregan *overhead* y no crean núcleos. La decisión que cambia es cuándo usar hilos, procesos o entrada/salida asíncrona.
+Permite hacer varias cosas dentro de un mismo programa sin copiar memoria, pero introduce el problema central de la programación concurrente: varios flujos tocando los mismos datos. La idea de que «más hilos son más velocidad» es un error clásico: [SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md) recuerda que más hilos agregan *overhead* y no crean núcleos. La decisión que cambia es cuándo usar hilos, procesos o entrada/salida asíncrona.
 
 ## Cómo funciona
 
-Compartir memoria reduce copia y permite trabajo concurrente, pero introduce **carreras**, dependencia del orden y necesidad de sincronización ([SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md)). Comparado con un proceso: un proceso tiene memoria virtual propia; un hilo comparte la del proceso. El sistema operativo interrumpe y cambia de hilo; cada cambio tiene costo. La causa de que muchos hilos no ayuden es que la CPU solo ejecuta tantos hilos a la vez como núcleos tiene, y el resto espera turno.
+Compartir memoria reduce copia y permite trabajo concurrente, pero introduce **carreras**, dependencia del orden y necesidad de sincronización ([SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md)). Comparado con un proceso: un proceso tiene memoria virtual propia; un hilo comparte la del proceso. El sistema operativo interrumpe y cambia de hilo; cada cambio tiene costo. La causa de que muchos hilos no ayuden es que la CPU solo ejecuta tantos hilos a la vez como núcleos tiene, y el resto espera turno.
 
-La alternativa depende de dónde está el cuello: si el programa espera entrada/salida (muchas conexiones), un servidor atiende con E/S asíncrona para evitar un hilo bloqueado por conexión; si el cuello es cálculo, se consideran procesos o trabajo vectorizado, siempre midiendo costos de coordinación ([SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md)).
+La alternativa depende de dónde está el cuello: si el programa espera entrada/salida (muchas conexiones), un servidor atiende con E/S asíncrona para evitar un hilo bloqueado por conexión; si el cuello es cálculo, se consideran procesos o trabajo vectorizado, siempre midiendo costos de coordinación ([SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md)).
 
 ## Ejemplo
 
@@ -29,11 +29,11 @@ def inc():
 hilos = [threading.Thread(target=inc) for _ in range(4)]
 ```
 
-El resultado puede ser menor que 400 000 porque las actualizaciones se pisan: es el contador compartido sin contrato que [SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md) usa para mostrar una carrera.
+El resultado puede ser menor que 400 000 porque las actualizaciones se pisan: es el contador compartido sin contrato que [SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md) usa para mostrar una carrera.
 
 ## Errores y confusiones comunes
 
-- **«Los hilos duplican la velocidad».** Causa: concurrencia igualada a paralelismo; corrección: identificar carga, núcleos y runtime ([SE-019](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md)).
+- **«Los hilos duplican la velocidad».** Causa: concurrencia igualada a paralelismo; corrección: identificar carga, núcleos y runtime ([SE-P01-C007](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md)).
 - **Compartir estado mutable sin sincronización.** Produce resultados distintos en cada ejecución.
 - **Confundir hilo con proceso.** El proceso aísla memoria; el hilo la comparte.
 
@@ -43,7 +43,7 @@ Los hilos no ayudan cuando el cuello es un solo recurso secuencial, y en algunos
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-017](../../../classes/part-01-computadores-y-representacion-de-informacion/se-017-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md), [SE-018](../../../classes/part-01-computadores-y-representacion-de-informacion/se-018-memoria-caches-almacenamiento-y-jerarquias/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P01-C005](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c005-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md), [SE-P01-C006](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c006-memoria-caches-almacenamiento-y-jerarquias/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Flujo](../f/flujo.md), [Proceso](../p/proceso.md), [Secuencia](../s/secuencia.md), [Código de salida](../c/codigo-de-salida.md), [Concurrencia](../c/concurrencia.md), [Daemon/servicio](../d/daemon-servicio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,12 +51,12 @@ Los hilos no ayudan cuando el cuello es un solo recurso secuencial, y en algunos
 
 **Se define o se desarrolla en:**
 
-- [SE-019 — Procesos, hilos, interrupciones y entrada/salida](../../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md) — [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md), Computadores y representación de información.
-- [SE-028 — Procesos, señales, servicios y tareas programadas](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-028-procesos-senales-servicios-y-tareas-programadas/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
+- [SE-P01-C007 — Procesos, hilos, interrupciones y entrada/salida](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md) — [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md), Computadores y representación de información.
+- [SE-P02-C004 — Procesos, señales, servicios y tareas programadas](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
 
 **También se usa en** (78 clases más lo mencionan; las que más):
 
-[SE-280](../../../classes/part-23-runtimes-y-plataformas-modernas/se-280-gpu-y-aceleradores-modelo-de-ejecucion/README.md), [SE-386](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-386-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-305](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-305-patrones-funcionales-reactivos-y-concurrentes/README.md), [SE-223](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-223-schedulers-workers-y-trabajos-por-lotes/README.md), [SE-385](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-385-concurrencia-paralelismo-y-asincronia/README.md), [SE-081](../../../classes/part-06-paradigmas-de-programacion/se-081-programacion-concurrente-y-actores/README.md), [SE-430](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-430-flakiness-diagnostico-y-mantenimiento/README.md), [SE-321](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-321-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md).
+[SE-P23-C004](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c004-gpu-y-aceleradores-modelo-de-ejecucion/README.md), [SE-P32-C002](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/README.md), [SE-P25-C005](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c005-patrones-funcionales-reactivos-y-concurrentes/README.md), [SE-P18-C007](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c007-schedulers-workers-y-trabajos-por-lotes/README.md), [SE-P32-C001](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md), [SE-P06-C009](../../../classes/part-06-paradigmas-de-programacion/se-p06-c009-programacion-concurrente-y-actores/README.md), [SE-P35-C010](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c010-flakiness-diagnostico-y-mantenimiento/README.md), [SE-P26-C009](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c009-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [Slack](../../../casos/exito/slack.md), [Cloudflare](../../../casos/exito/cloudflare.md), [HealthCare.gov](../../../casos/fallo/healthcare-gov.md), [Therac-25](../../../casos/fallo/therac-25.md).
 

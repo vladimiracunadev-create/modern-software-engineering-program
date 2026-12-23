@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P04-C002",
+  "mode": "class",
+  "environment": "editor, Python opcional y diagramas Mermaid",
+  "duration_hours": 4,
+  "steps": [
+    "formalize-rule",
+    "enumerate-assignments",
+    "evaluate-implication",
+    "find-counterexample",
+    "separate-validity-truth",
+    "revise-claim"
+  ],
+  "outputs": [
+    "logic-check.md",
+    "truth-table.json",
+    "counterexample.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "MIT-MATH-CS",
+    "SWEBOK-4A"
+  ]
+}

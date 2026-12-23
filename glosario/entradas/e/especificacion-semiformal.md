@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **especificación semiformal** es una descripción con estructura comprobable (una tabla de decisión, una plantilla con campos obligatorios, un diagrama con reglas de construcción) cuyo contenido sigue escrito en lenguaje natural ([SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md)). Ocupa el escalón intermedio entre la informal (prosa) y la formal (notación con semántica definida).
+Una **especificación semiformal** es una descripción con estructura comprobable (una tabla de decisión, una plantilla con campos obligatorios, un diagrama con reglas de construcción) cuyo contenido sigue escrito en lenguaje natural ([SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md)). Ocupa el escalón intermedio entre la informal (prosa) y la formal (notación con semántica definida).
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ Permite comprobar completitud sin matemática avanzada. Tablas, plantillas y dia
 
 El criterio que separa lo semiformal de lo informal es que una **regla de forma** permite comprobar algo mecánicamente. No basta con usar viñetas: una lista de viñetas sigue siendo prosa si nada obliga a que cada elemento tenga las mismas partes.
 
-[SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md) da tres formas:
+[SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) da tres formas:
 
 - una **tabla de decisión**, que enumera combinaciones de condiciones;
 - una **plantilla con campos obligatorios** («Actor / Disparador / Resultado observable / Límite»);
@@ -28,7 +28,7 @@ En la plataforma de entregas, la regla de penalización se publica en tres artef
 
 ## Ejemplo
 
-Tabla con columnas «estado de la entrega» (a tiempo, tardía), «prórroga» (sí, no) y «acción»: cuatro combinaciones; se comprueba que cada una tenga exactamente una acción. Una plantilla de requisito con campos «Actor, Disparador, Resultado observable, Límite» se valida por programa: si falta el «Límite», falla con el identificador del requisito. (Ilustración de las formas descritas por [SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md).)
+Tabla con columnas «estado de la entrega» (a tiempo, tardía), «prórroga» (sí, no) y «acción»: cuatro combinaciones; se comprueba que cada una tenga exactamente una acción. Una plantilla de requisito con campos «Actor, Disparador, Resultado observable, Límite» se valida por programa: si falta el «Límite», falla con el identificador del requisito. (Ilustración de las formas descritas por [SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -43,7 +43,7 @@ La semiformalidad comprueba estructura, no significado; una tabla completa puede
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C012](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c012-proyecto-especificacion-de-requisitos-revisable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Tablas de decisión](../t/tablas-de-decision.md), [Diagrama](../d/diagrama.md), [Estructura](./estructura.md), [Regla](../r/regla.md), [Ambigüedad](../a/ambiguedad.md), [Especificación formal](./especificacion-formal.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,7 +51,7 @@ La semiformalidad comprueba estructura, no significado; una tabla completa puede
 
 **Se define o se desarrolla en:**
 
-- [SE-157 — Especificación informal, semiformal y formal](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C001 — Especificación informal, semiformal y formal](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 ## Sinónimos y traducción
 

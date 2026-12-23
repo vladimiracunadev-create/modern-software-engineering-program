@@ -6,7 +6,7 @@
 
 ## Definición
 
-La distinción **enlace frente a evidencia** es la diferencia entre declarar que una prueba pertenece a un requisito y demostrar, con una ejecución fechada, que lo verifica ([SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md)). Un enlace es una afirmación de pertenencia; la evidencia es un resultado observado.
+La distinción **enlace frente a evidencia** es la diferencia entre declarar que una prueba pertenece a un requisito y demostrar, con una ejecución fechada, que lo verifica ([SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md)). Un enlace es una afirmación de pertenencia; la evidencia es un resultado observado.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una matriz de trazabilidad con todos los enlaces puestos puede dar una falsa sen
 
 ## Cómo funciona
 
-Según [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md), un enlace dice «esta prueba pertenece a este requisito»; **no dice que la prueba lo verifique**. Una prueba puede ejecutar el código del requisito sin comprobar su resultado (no tiene aserciones), o comprobar algo distinto de lo que el requisito pide. La **evidencia** es el resultado de ejecutar la prueba en una versión concreta, con fecha y entorno.
+Según [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md), un enlace dice «esta prueba pertenece a este requisito»; **no dice que la prueba lo verifique**. Una prueba puede ejecutar el código del requisito sin comprobar su resultado (no tiene aserciones), o comprobar algo distinto de lo que el requisito pide. La **evidencia** es el resultado de ejecutar la prueba en una versión concreta, con fecha y entorno.
 
 La trazabilidad completa conecta **tres cosas**: el enlace, la prueba y su última ejecución. Cualquiera de las tres ausente deja una brecha: sin enlace, la prueba no se sabe de qué requisito es; sin prueba, el enlace apunta a nada; sin ejecución reciente, no se sabe si sigue pasando. El mecanismo práctico de la clase es poner una **etiqueta en cada artefacto** (la prueba lleva el identificador del requisito) y un **verificador al integrar** que comprueba que los enlaces existen y que las pruebas enlazadas se ejecutan y pasan. Así el enlace deja de ser una promesa en un documento aparte (que, si nadie actualiza, hace que una auditoría tarde un día en encontrar una prueba) y se convierte en algo comprobado en cada integración.
 
@@ -22,7 +22,7 @@ Esto se conecta con la evidencia de cumplimiento: una afirmación vale lo que la
 
 ## Ejemplo
 
-El requisito REQ-12 («un PDF de 10 MB se acepta y uno de 10,1 MB se rechaza») tiene una prueba `test_limite_subida` etiquetada con `REQ-12`. Enlace: existe. Pero si la prueba solo sube el archivo y no comprueba el rechazo, el enlace no demuestra nada. Evidencia: el informe de la última ejecución en integración continua muestra que la prueba pasó sobre el commit X en la fecha Y, y una mutación que quita el rechazo hace fallar la prueba. (Ilustración del argumento de [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md).)
+El requisito REQ-12 («un PDF de 10 MB se acepta y uno de 10,1 MB se rechaza») tiene una prueba `test_limite_subida` etiquetada con `REQ-12`. Enlace: existe. Pero si la prueba solo sube el archivo y no comprueba el rechazo, el enlace no demuestra nada. Evidencia: el informe de la última ejecución en integración continua muestra que la prueba pasó sobre el commit X en la fecha Y, y una mutación que quita el rechazo hace fallar la prueba. (Ilustración del argumento de [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Exigir evidencia fechada para cada enlace tiene un costo; para requisitos de baj
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Requisito](../r/requisito.md), [Análisis de impacto](../a/analisis-de-impacto.md), [Granularidad de los enlaces](../g/granularidad-de-los-enlaces.md), [Mantenimiento y deterioro](../m/mantenimiento-y-deterioro.md), [Trazabilidad bidireccional](../t/trazabilidad-bidireccional.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Exigir evidencia fechada para cada enlace tiene un costo; para requisitos de baj
 
 **Se define o se desarrolla en:**
 
-- [SE-151 — Trazabilidad desde necesidad hasta evidencia](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C007 — Trazabilidad desde necesidad hasta evidencia](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 ## Sinónimos y traducción
 

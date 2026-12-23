@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **elicitación** es el conjunto de técnicas para hacer aparecer el conocimiento sobre lo que se necesita, incluida la parte que nadie escribe ni enuncia. Es el sentido de [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), donde es la primera de cuatro actividades de la ingeniería de requisitos: elicitación, análisis, especificación y validación. Elicitar es provocar que aparezca conocimiento que no está escrito en ningún sitio.
+La **elicitación** es el conjunto de técnicas para hacer aparecer el conocimiento sobre lo que se necesita, incluida la parte que nadie escribe ni enuncia. Es el sentido de [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), donde es la primera de cuatro actividades de la ingeniería de requisitos: elicitación, análisis, especificación y validación. Elicitar es provocar que aparezca conocimiento que no está escrito en ningún sitio.
 
 ## Por qué importa
 
-Cambia qué técnica se usa para cada tipo de conocimiento. Entrevistar no llega a lo tácito, y una especificación puede quedar «completa» y decepcionar a quienes usan el sistema porque solo se entrevistó a quien paga. [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) ilustra el límite con una simulación: hablar con todo el mundo cubre apenas el 77 % de lo necesario.
+Cambia qué técnica se usa para cada tipo de conocimiento. Entrevistar no llega a lo tácito, y una especificación puede quedar «completa» y decepcionar a quienes usan el sistema porque solo se entrevistó a quien paga. [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) ilustra el límite con una simulación: hablar con todo el mundo cubre apenas el 77 % de lo necesario.
 
 ## Cómo funciona
 
@@ -20,7 +20,7 @@ Elegir la técnica es, entonces, elegir qué clase de conocimiento se puede obte
 
 ## Ejemplo
 
-En la plataforma de entregas de [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md), entrevistar a la docente produce los requisitos que ella sabe nombrar; observar cómo corrige entregas en su jornada revela restricciones que no mencionó; analizar el reglamento académico recoge plazos ya decididos; un prototipo muestra reacciones ante el flujo. Ninguna técnica sola cubre todo.
+En la plataforma de entregas de [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md), entrevistar a la docente produce los requisitos que ella sabe nombrar; observar cómo corrige entregas en su jornada revela restricciones que no mencionó; analizar el reglamento académico recoge plazos ya decididos; un prototipo muestra reacciones ante el flujo. Ninguna técnica sola cubre todo.
 
 ## Errores y confusiones comunes
 
@@ -31,11 +31,11 @@ En la plataforma de entregas de [SE-145](../../../classes/part-12-ingenieria-de-
 
 ## Límites y cuándo no aplica
 
-La elicitación solo obtiene lo que alguien sabe, hace o decidió; no descubre lo que nadie sabe todavía, para lo cual se usan experimentos y descubrimiento de producto. El 77 % de [SE-145](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) sale de una simulación, no de un estudio de proyectos reales. Y con requisitos regulados la elicitación se apoya en documentos y no en preferencias.
+La elicitación solo obtiene lo que alguien sabe, hace o decidió; no descubre lo que nadie sabe todavía, para lo cual se usan experimentos y descubrimiento de producto. El 77 % de [SE-P12-C001](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) sale de una simulación, no de un estudio de proyectos reales. Y con requisitos regulados la elicitación se apoya en documentos y no en preferencias.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C012](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Sobre](../s/sobre.md), [Análisis](../a/analisis.md), [Conocimiento tácito y supuestos](../c/conocimiento-tacito-y-supuestos.md), [Especificación](./especificacion.md), [Validación](../v/validacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,11 +43,11 @@ La elicitación solo obtiene lo que alguien sabe, hace o decidió; no descubre l
 
 **Se define o se desarrolla en:**
 
-- [SE-145 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
+- [SE-P12-C001 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-146](../../../classes/part-12-ingenieria-de-requisitos/se-146-requisitos-funcionales-y-reglas-de-negocio/README.md), [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md).
+[SE-P12-C002](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c002-requisitos-funcionales-y-reglas-de-negocio/README.md), [SE-P11-C012](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c012-proyecto-caso-de-viabilidad-tecnico-economica/README.md).
 
 ## Sinónimos y traducción
 

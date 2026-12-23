@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Offline-first** es un estilo de diseño en el que el cliente lee y escribe en su almacenamiento local y la red solo reconcilia las copias. Es el sentido de [SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) (offline-first y resolución de conflictos). No significa «funciona sin conexión como extra»: significa que el caso sin conexión es el normal y que la conexión es una optimización.
+**Offline-first** es un estilo de diseño en el que el cliente lee y escribe en su almacenamiento local y la red solo reconcilia las copias. Es el sentido de [SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) (offline-first y resolución de conflictos). No significa «funciona sin conexión como extra»: significa que el caso sin conexión es el normal y que la conexión es una optimización.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Invierte el diseño habitual, donde la red es la fuente de verdad y la caché un
 
 ## Cómo funciona
 
-[SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md): un cliente offline-first lee y escribe en su almacenamiento local y sincroniza en segundo plano. La red solo reconcilia. Kleppmann y colaboradores, citados por la clase, describen la propuesta y sus dificultades abiertas.
+[SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md): un cliente offline-first lee y escribe en su almacenamiento local y sincroniza en segundo plano. La red solo reconcilia. Kleppmann y colaboradores, citados por la clase, describen la propuesta y sus dificultades abiertas.
 
 De eso se siguen tres decisiones:
 
@@ -26,11 +26,11 @@ La política es por tipo de dato, no global.
 
 ## Ejemplo
 
-El equipo del cliente en [SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir, y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número.
+El equipo del cliente en [SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir, y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número.
 
 ## Errores y confusiones comunes
 
-- **Un comentario añadido sin conexión desaparece:** se copió el estado de la última réplica en llegar. Corrección: fusionar operaciones y usar una estructura que conserve los añadidos ([SE-260](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md)).
+- **Un comentario añadido sin conexión desaparece:** se copió el estado de la última réplica en llegar. Corrección: fusionar operaciones y usar una estructura que conserve los añadidos ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md)).
 - **Una política única de «gana el último»** para todo.
 - **Confundirlo con una caché sin conexión,** que solo sirve lecturas viejas.
 - **Sincronizar contadores como números,** que pierde incrementos concurrentes.
@@ -41,7 +41,7 @@ No conviene cuando los datos exigen consistencia fuerte inmediata (un saldo, un 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-256](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-256-almacenamiento-local-y-sincronizacion/README.md), [SE-259](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-259-actualizaciones-tiendas-y-distribucion-empresarial/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md), [SE-P21-C007](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c007-actualizaciones-tiendas-y-distribucion-empresarial/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conflicto](../c/conflicto.md), [Idempotencia](../i/idempotencia.md), [Operaciones idempotentes](./operaciones-idempotentes.md), [Reloj lógico](../r/reloj-logico.md), [Réplica](../r/replica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ No conviene cuando los datos exigen consistencia fuerte inmediata (un saldo, un 
 
 **Se define o se desarrolla en:**
 
-- [SE-260 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-260-offline-first-y-resolucion-de-conflictos/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-259](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-259-actualizaciones-tiendas-y-distribucion-empresarial/README.md), [SE-261](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-261-rendimiento-bateria-y-recursos-limitados/README.md), [SE-256](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-256-almacenamiento-local-y-sincronizacion/README.md).
+[SE-P21-C007](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c007-actualizaciones-tiendas-y-distribucion-empresarial/README.md), [SE-P21-C009](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c009-rendimiento-bateria-y-recursos-limitados/README.md), [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md).
 
 ## Sinónimos y traducción
 

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P20-C003",
+  "title": "RPC, GraphQL y selección de interfaz",
+  "stage": "D",
+  "part": "20",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IETF-RFC-9110",
+    "OPENAPI-LATEST"
+  ],
+  "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c003-rpc-graphql-y-seleccion-de-interfaz"
+}

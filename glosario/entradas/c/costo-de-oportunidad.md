@@ -6,7 +6,7 @@
 
 ## Definición
 
-El **costo de oportunidad** es el valor de la mejor alternativa a la que se renuncia al elegir una opción ([SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md)). No aparece en ninguna factura: no es un gasto sino lo que se deja de ganar. Cada opción elegida es una opción no elegida, y su costo es lo mejor de lo descartado.
+El **costo de oportunidad** es el valor de la mejor alternativa a la que se renuncia al elegir una opción ([SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md)). No aparece en ninguna factura: no es un gasto sino lo que se deja de ganar. Cada opción elegida es una opción no elegida, y su costo es lo mejor de lo descartado.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Hace visible lo que una evaluación de costos suele ocultar. Un proyecto con val
 
 ## Cómo funciona
 
-[SE-134](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md) sitúa el concepto junto al costo de construir. Para usarlo se **nombra la alternativa descartada** y se la **estima**, aunque sea con un rango. El método es comparar: se calcula el valor de la mejor alternativa realista (otro proyecto, otra inversión, o simplemente mantener la capacidad libre) y se compara con el de la opción elegida. La diferencia es el valor neto frente a la alternativa.
+[SE-P11-C002](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md) sitúa el concepto junto al costo de construir. Para usarlo se **nombra la alternativa descartada** y se la **estima**, aunque sea con un rango. El método es comparar: se calcula el valor de la mejor alternativa realista (otro proyecto, otra inversión, o simplemente mantener la capacidad libre) y se compara con el de la opción elegida. La diferencia es el valor neto frente a la alternativa.
 
 Hay una regla de higiene importante: el costo de oportunidad solo importa para recursos **escasos**. Si el equipo tiene capacidad ociosa, hacer algo no cuesta oportunidad; si cada persona está asignada a algo de valor, cada decisión de asignar a alguien a un proyecto deja sin hacer otro. Por eso un portafolio de proyectos se evalúa como conjunto: el criterio relevante es qué hacer con una capacidad limitada.
 
@@ -37,7 +37,7 @@ Estimar la mejor alternativa es difícil y tiene incertidumbre; se hace con rang
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-133](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-133-modelos-de-negocio-y-sostenibilidad/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P11-C001](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c001-modelos-de-negocio-y-sostenibilidad/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Opción](../o/opcion.md), [Valor](../v/valor.md), [Costo de construir](./costo-de-construir.md), [Costo de operar y mantener](./costo-de-operar-y-mantener.md), [Estimación con incertidumbre](../e/estimacion-con-incertidumbre.md), [Valor presente neto](../v/valor-presente-neto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ Estimar la mejor alternativa es difícil y tiene incertidumbre; se hace con rang
 
 **Se define o se desarrolla en:**
 
-- [SE-134 — Costos de construcción, operación y oportunidad](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-134-costos-de-construccion-operacion-y-oportunidad/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
+- [SE-P11-C002 — Costos de construcción, operación y oportunidad](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c002-costos-de-construccion-operacion-y-oportunidad/README.md) — [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md), Economía, métricas y decisiones de producto.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-141](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-141-portafolio-opciones-y-secuenciacion-de-inversion/README.md), [SE-526](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-526-economia-de-reescribir-frente-a-evolucionar/README.md), [SE-537](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/README.md).
+[SE-P11-C009](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c009-portafolio-opciones-y-secuenciacion-de-inversion/README.md), [SE-P43-C010](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c010-economia-de-reescribir-frente-a-evolucionar/README.md), [SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md).
 
 ## Sinónimos y traducción
 

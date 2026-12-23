@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "SE-P05-C004",
+  "title": "Funciones, parámetros, retorno y alcance",
+  "stage": "B",
+  "part": "05",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK"
+  ],
+  "path": "classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance"
+}

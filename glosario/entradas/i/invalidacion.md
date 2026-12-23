@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **invalidación** (de la caché) es la eliminación o actualización de una entrada de la caché cuando cambia el dato de origen ([SE-356](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md)). Es la política que mantiene fresca la caché al escribir, en contraste con esperar a que las entradas expiren por su TTL.
+La **invalidación** (de la caché) es la eliminación o actualización de una entrada de la caché cuando cambia el dato de origen ([SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md)). Es la política que mantiene fresca la caché al escribir, en contraste con esperar a que las entradas expiren por su TTL.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una caché mejora la latencia y descarga al origen, pero guarda copias que puede
 
 ## Cómo funciona
 
-[SE-356](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md) explica por qué invalidar al escribir mantiene la caché fresca sin renunciar a los aciertos, y por qué es difícil por tres razones:
+[SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md) explica por qué invalidar al escribir mantiene la caché fresca sin renunciar a los aciertos, y por qué es difícil por tres razones:
 
 1. **Una escritura puede afectar a muchas claves**: un cambio en un curso afecta a las listas de todos sus estudiantes; hay que saber cuáles invalidar.
 2. **La orden de invalidación puede perderse o llegar tarde** en un sistema distribuido.
@@ -26,7 +26,7 @@ La invalidación masiva (de muchas claves a la vez) puede provocar una estampida
 
 ## Ejemplo
 
-Un curso cambia su nombre. Se invalida la entrada del curso, pero también las listas de estudiantes que lo incluyen. Un lector que había empezado a leer antes de la escritura termina después de la invalidación y rellena la caché con el nombre viejo. Si cada valor lleva versión, el relleno de la versión vieja se descarta; si además hay TTL, el daño tiene fin aunque falle algo. Ejemplo de [SE-356](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md).
+Un curso cambia su nombre. Se invalida la entrada del curso, pero también las listas de estudiantes que lo incluyen. Un lector que había empezado a leer antes de la escritura termina después de la invalidación y rellena la caché con el nombre viejo. Si cada valor lleva versión, el relleno de la versión vieja se descarta; si además hay TTL, el daño tiene fin aunque falle algo. Ejemplo de [SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md).
 
 ## Errores y confusiones comunes
 
@@ -41,7 +41,7 @@ Para datos que cambian poco, o donde un valor viejo es tolerable por minutos, un
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-355](../../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Origen](../o/origen.md), [Cache-aside](../c/cache-aside.md), [Estampida](../e/estampida.md), [Recarga única](../r/recarga-unica.md), [Vigencia de la caché](../v/vigencia-de-la-cache.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -49,11 +49,11 @@ Para datos que cambian poco, o donde un valor viejo es tolerable por minutos, un
 
 **Se define o se desarrolla en:**
 
-- [SE-356 — Cachés y consistencia entre capas](../../../classes/part-29-datos-persistencia-y-recuperacion/se-356-caches-y-consistencia-entre-capas/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P29-C008 — Cachés y consistencia entre capas](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 
 **También se usa en** (10 clases más lo mencionan; las que más):
 
-[SE-249](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-249-caching-rate-limiting-y-proteccion/README.md), [SE-527](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-527-taller-estabilizar-antes-de-modernizar/README.md), [SE-514](../../../classes/part-42-ingenieria-del-caos/se-514-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md), [SE-051](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-051-conjuntos-relaciones-funciones-y-grafos/README.md), [SE-115](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-115-plugins-extensiones-y-puntos-de-integracion/README.md), [SE-231](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-231-renderizado-cliente-servidor-estatico-e-hibrido/README.md), [SE-278](../../../classes/part-23-runtimes-y-plataformas-modernas/se-278-webassembly-en-servidor-y-borde-component-model/README.md), [SE-304](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-304-patrones-creacionales-estructurales-y-conductuales/README.md).
+[SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md), [SE-P43-C011](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c011-taller-estabilizar-antes-de-modernizar/README.md), [SE-P42-C010](../../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md), [SE-P04-C003](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c003-conjuntos-relaciones-funciones-y-grafos/README.md), [SE-P09-C007](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c007-plugins-extensiones-y-puntos-de-integracion/README.md), [SE-P19-C003](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c003-renderizado-cliente-servidor-estatico-e-hibrido/README.md), [SE-P23-C002](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c002-webassembly-en-servidor-y-borde-component-model/README.md), [SE-P25-C004](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c004-patrones-creacionales-estructurales-y-conductuales/README.md).
 
 ## Sinónimos y traducción
 

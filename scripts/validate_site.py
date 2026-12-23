@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -9,6 +10,7 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import curriculum_manifest as cm  # noqa: E402
 import program_state as ps  # noqa: E402
 from annexes_data import ANNEXES  # noqa: E402
 from cases_data import CASES  # noqa: E402
@@ -48,14 +50,19 @@ def main() -> int:
     glossary_pages = [page for page in pages if page.relative_to(SITE).parts[0] == "glosario"]
     legacy_pages = [page for page in pages if page.relative_to(SITE).parts[0] == "legacy"]
     not_found = [page for page in pages if page.relative_to(SITE).as_posix() == "404.html"]
-    pages = [page for page in pages if page not in annex_pages and page not in case_pages and page not in glossary_pages and page not in legacy_pages and page not in not_found]
+    # Páginas SE-nnn.html bajo classes/: redirecciones de ADR-009 desde los identificadores v3 ya publicados.
+    redirect_pages = [page for page in pages if re.fullmatch(r"classes/SE-\d{3}\.html", page.relative_to(SITE).as_posix())]
+    pages = [page for page in pages if page not in annex_pages and page not in case_pages and page not in glossary_pages and page not in legacy_pages and page not in not_found and page not in redirect_pages]
     expected_pages = 1 + len(ps.developed_parts()) + ps.developed_class_count()
     if len(pages) != expected_pages:
         failures.append(f"expected {expected_pages} HTML pages, found {len(pages)}")
     migration = json.loads((ROOT / "docs" / "ID-MIGRATION.json").read_text(encoding="utf-8"))
     expected_legacy = 1 + len(migration["classes"]) + sum(1 for part in migration["parts"] if part["old"] is not None)
+    v3_aliases = [a["id"] for c in cm.classes() for a in c["legacy_ids"] if a["numbering"] == "v3"]
     if len(legacy_pages) != expected_legacy:
         failures.append(f"expected {expected_legacy} pages under site/legacy, found {len(legacy_pages)}")
+    if sorted(p.stem for p in redirect_pages) != sorted(v3_aliases):
+        failures.append(f"expected one redirect page per v3 alias ({len(v3_aliases)}), found {len(redirect_pages)}")
     if len(not_found) != 1:
         failures.append("site/404.html is required to explain old identifiers and reserved URLs")
     for number in ps.planned_parts():
@@ -100,15 +107,17 @@ def main() -> int:
     expected_classes = ps.developed_class_count()
     if len(catalog.get("classes", [])) != expected_classes:
         failures.append(f"site catalog does not contain {expected_classes} developed classes")
-    for number in range(1, 181):
-        draft = (SITE / "classes" / f"SE-{number:03d}.html").read_text(encoding="utf-8")
+    phase3 = [c["id"] for n in ps.PHASE3_PARTS for c in cm.block_classes(f"{n:02d}")]
+    foundation = {c["id"] for n in range(0, 6) for c in cm.block_classes(f"{n:02d}")}
+    for code in phase3:
+        draft = (SITE / "classes" / f"{code}.html").read_text(encoding="utf-8")
         for marker in ("Problema auténtico", "Ejercicios", "Fuentes"):
             if marker not in draft:
-                failures.append(f"phase 3 page lacks published draft section: SE-{number:03d} -> {marker}")
-        if number <= 72:
+                failures.append(f"phase 3 page lacks published draft section: {code} -> {marker}")
+        if code in foundation:
             for marker in ("Antes de empezar", "lesson-progress", "lesson-context", "lesson-figure"):
                 if marker not in draft:
-                    failures.append(f"developed page lacks pedagogical presentation: SE-{number:03d} -> {marker}")
+                    failures.append(f"developed page lacks pedagogical presentation: {code} -> {marker}")
     if failures:
         print("\n".join(failures[:100]), file=sys.stderr)
         return 1

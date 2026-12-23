@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "SE-P06-C002",
+  "title": "Programación procedural y descomposición funcional",
+  "stage": "B",
+  "part": "06",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK",
+    "SWI-PROLOG",
+    "REACTIVEX",
+    "ERLANG-PROCESSES"
+  ],
+  "path": "classes/part-06-paradigmas-de-programacion/se-p06-c002-programacion-procedural-y-descomposicion-funcional"
+}

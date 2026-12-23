@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **contraejemplo mínimo** es la entrada **más pequeña** que hace fallar una regla propuesta. En [SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md), cuando se sugiere una regla local (por ejemplo, «en cada paso elijo la opción que parece mejor ahora»), no se discute su plausibilidad: se busca la entrada de menor tamaño que la rompe. Basta un caso para refutar una afirmación universal, y el más pequeño es el más útil, porque cada elemento que sobra es ruido para entender por qué falla.
+Un **contraejemplo mínimo** es la entrada **más pequeña** que hace fallar una regla propuesta. En [SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md), cuando se sugiere una regla local (por ejemplo, «en cada paso elijo la opción que parece mejor ahora»), no se discute su plausibilidad: se busca la entrada de menor tamaño que la rompe. Basta un caso para refutar una afirmación universal, y el más pequeño es el más útil, porque cada elemento que sobra es ruido para entender por qué falla.
 
 ## Por qué importa
 
@@ -26,7 +26,7 @@ La razón por la que lo mínimo importa es de diagnóstico: con tres monedas se 
 
 ## Ejemplo
 
-[SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) presenta dos fallos reales de reglas voraces. Con un sistema de monedas **no canónico**, la regla «tomar la mayor» devuelve más monedas de las necesarias. El ejemplo clásico de la literatura son monedas de 1, 3 y 4 para formar 6: la regla voraz toma 4+1+1 (tres monedas) y la mejor es 3+3 (dos). Ilustración mínima:
+[SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) presenta dos fallos reales de reglas voraces. Con un sistema de monedas **no canónico**, la regla «tomar la mayor» devuelve más monedas de las necesarias. El ejemplo clásico de la literatura son monedas de 1, 3 y 4 para formar 6: la regla voraz toma 4+1+1 (tres monedas) y la mejor es 3+3 (dos). Ilustración mínima:
 
 ```python
 def voraz(monedas, total):
@@ -49,7 +49,7 @@ El segundo caso de la clase: seleccionar actividades **por inicio** da menos act
 
 ## Límites y cuándo no aplica
 
-Buscar contraejemplos puede refutar, no demostrar: si no se encuentra ninguno en tamaños pequeños, la regla puede seguir siendo falsa en tamaños mayores, y solo una demostración (por ejemplo, un argumento de intercambio) la valida. Además, necesita una referencia correcta con la que comparar, y esa referencia (fuerza bruta, programación dinámica) debe ser manejable en tamaños pequeños. La programación dinámica, por su parte, exige un estado finito y abarcable ([SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md)).
+Buscar contraejemplos puede refutar, no demostrar: si no se encuentra ninguno en tamaños pequeños, la regla puede seguir siendo falsa en tamaños mayores, y solo una demostración (por ejemplo, un argumento de intercambio) la valida. Además, necesita una referencia correcta con la que comparar, y esa referencia (fuerza bruta, programación dinámica) debe ser manejable en tamaños pequeños. La programación dinámica, por su parte, exige un estado finito y abarcable ([SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md)).
 
 ## Relación con otros conceptos
 
@@ -61,11 +61,11 @@ Buscar contraejemplos puede refutar, no demostrar: si no se encuentra ninguno en
 
 **Se define o se desarrolla en:**
 
-- [SE-091 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C007 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-052](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-052-invariantes-precondiciones-y-poscondiciones/README.md).
+[SE-P04-C004](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c004-invariantes-precondiciones-y-poscondiciones/README.md).
 
 ## Sinónimos y traducción
 

@@ -8,34 +8,34 @@
 
 La llegada no garantiza necesariamente el orden de producción y un evento puede repetirse.
 
-Definición de trabajo de [SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md).
+Definición de trabajo de [SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md).
 
 ## Por qué importa
 
-En [SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md), el tema «Orden, duplicados e idempotencia» importa porque la llegada no garantiza necesariamente el orden de producción y un evento puede repetirse.
+En [SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md), el tema «Orden, duplicados e idempotencia» importa porque la llegada no garantiza necesariamente el orden de producción y un evento puede repetirse.
 
 ## Cómo funciona
 
-Según [SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md), en la sección «Orden, duplicados e idempotencia»:
+Según [SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md), en la sección «Orden, duplicados e idempotencia»:
 
 La llegada no garantiza necesariamente el orden de producción y un evento puede repetirse. Un manejador idempotente reconoce la identidad o hace que repetir produzca el mismo estado observable. Descartar duplicados sin ventana ni almacenamiento definido también puede perder trabajo legítimo.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md):
 
 En el motor de reglas comparado, una recomendación contiene acción, evidencia usada, versión de política y explicación. La implementación de esta clase debe conservar ese contrato aunque cambie la forma interna. El caso profesional no pregunta únicamente si devuelve una cadena: pregunta quién puede producirla, qué estado observa, cómo falla y qué rastro permite disputar una decisión incorrecta.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md)) son:
 
 - **Un temporizador se retrasa cientos de milisegundos** — causa: un manejador bloquea el hilo del bucle. Corrección: usar `await` o delegar el trabajo a un ejecutor.
 - **Un manejador no se ejecuta tras el fallo de otro** — causa: despacho síncrono que propaga la primera excepción. Corrección: aislar y registrar el error por manejador.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md)) son: Las definiciones son operativas para el motor de reglas comparado. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. La orientación a eventos organiza reacciones discretas, pero no compone necesariamente flujos largos, presión ni transformación continua. La siguiente clase modela secuencias observables.
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md)) son: Las definiciones son operativas para el motor de reglas comparado. No convierten términos con historia más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. La orientación a eventos organiza reacciones discretas, pero no compone necesariamente flujos largos, presión ni transformación continua. La siguiente clase modela secuencias observables.
 
 ## Relación con otros conceptos
 
@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **Se define o se desarrolla en:**
 
-- [SE-079 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-079-programacion-orientada-a-eventos/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C007 — Programación orientada a eventos](../../../classes/part-06-paradigmas-de-programacion/se-p06-c007-programacion-orientada-a-eventos/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

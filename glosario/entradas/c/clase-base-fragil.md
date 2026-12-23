@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **clase base frágil** es la situación en que un cambio interno de la clase base, sin cambiar su interfaz, rompe a sus subclases ([SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md)). El defecto no está en la base ni en la subclase por separado: está en que la subclase depende de un detalle de implementación que la base nunca prometió.
+La **clase base frágil** es la situación en que un cambio interno de la clase base, sin cambiar su interfaz, rompe a sus subclases ([SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md)). El defecto no está en la base ni en la subclase por separado: está en que la subclase depende de un detalle de implementación que la base nunca prometió.
 
 ## Por qué importa
 
@@ -14,13 +14,13 @@ La herencia parece gratis: se reutiliza código y se redefine solo lo distinto. 
 
 ## Cómo funciona
 
-[SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md) lo muestra con un caso clásico. Una colección implementa `agregar_todos` llamando internamente a su propio `agregar`. Una subclase que cuenta los elementos sobrescribe `agregar` y también `agregar_todos`, y suma en ambos. Con esa base, cada elemento se cuenta dos veces: una en `agregar_todos` y otra cuando este llama a `agregar`. Si la base cambia a un `extend` interno que ya no pasa por `agregar`, la subclase pasa a contar bien. Ninguna de las dos versiones de la base viola su documentación; la subclase simplemente dependía de **cómo** la base se llama a sí misma.
+[SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md) lo muestra con un caso clásico. Una colección implementa `agregar_todos` llamando internamente a su propio `agregar`. Una subclase que cuenta los elementos sobrescribe `agregar` y también `agregar_todos`, y suma en ambos. Con esa base, cada elemento se cuenta dos veces: una en `agregar_todos` y otra cuando este llama a `agregar`. Si la base cambia a un `extend` interno que ya no pasa por `agregar`, la subclase pasa a contar bien. Ninguna de las dos versiones de la base viola su documentación; la subclase simplemente dependía de **cómo** la base se llama a sí misma.
 
-La causa es que al sobrescribir, el método de la subclase se convierte en parte del flujo interno de la base: la llamada `self.agregar` despacha a la versión de la subclase. La interfaz pública no dice qué métodos se invocan entre sí, así que ese orden es un detalle invisible que sostiene el comportamiento de las subclases. La salida que enseña [SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md) es **componer y reenviar solo lo prometido**: mantener la base como atributo y delegar únicamente en su interfaz documentada.
+La causa es que al sobrescribir, el método de la subclase se convierte en parte del flujo interno de la base: la llamada `self.agregar` despacha a la versión de la subclase. La interfaz pública no dice qué métodos se invocan entre sí, así que ese orden es un detalle invisible que sostiene el comportamiento de las subclases. La salida que enseña [SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md) es **componer y reenviar solo lo prometido**: mantener la base como atributo y delegar únicamente en su interfaz documentada.
 
 ## Ejemplo
 
-Una clase `ContadorLista` hereda de la colección y cuenta en `agregar` y en `agregar_todos`. Con la base original suma el doble; tras el cambio interno de la base suma lo correcto, sin que nadie tocara la subclase. Con composición, `ContadorLista` guarda una colección interna, cuenta una sola vez en sus propios métodos y reenvía; el cambio interno de la base ya no la afecta. Es el experimento de [SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md) con clases de Python y datos sintéticos.
+Una clase `ContadorLista` hereda de la colección y cuenta en `agregar` y en `agregar_todos`. Con la base original suma el doble; tras el cambio interno de la base suma lo correcto, sin que nadie tocara la subclase. Con composición, `ContadorLista` guarda una colección interna, cuenta una sola vez en sus propios métodos y reenvía; el cambio interno de la base ya no la afecta. Es el experimento de [SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md) con clases de Python y datos sintéticos.
 
 ## Errores y confusiones comunes
 
@@ -31,11 +31,11 @@ Una clase `ContadorLista` hereda de la colección y cuenta en `agregar` y en `ag
 
 ## Límites y cuándo no aplica
 
-[SE-303](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md) aclara que sus análisis usan clases reales de Python con datos sintéticos; las colecciones, los recargos y las jerarquías aleatorias son construcciones del autor, no una medición de código real. El problema afecta sobre todo a jerarquías donde la base y las subclases evolucionan por separado; si la base es del mismo equipo, pequeña y cambia junto con sus subclases, el riesgo baja. Una base diseñada y documentada para extensión, con los puntos de enganche prometidos, deja de ser frágil en esos puntos.
+[SE-P25-C003](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md) aclara que sus análisis usan clases reales de Python con datos sintéticos; las colecciones, los recargos y las jerarquías aleatorias son construcciones del autor, no una medición de código real. El problema afecta sobre todo a jerarquías donde la base y las subclases evolucionan por separado; si la base es del mismo equipo, pequeña y cambia junto con sus subclases, el riesgo baja. Una base diseñada y documentada para extensión, con los puntos de enganche prometidos, deja de ser frágil en esos puntos.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P25-C002](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Base](../b/base.md), [Interfaz](../i/interfaz.md), [Composición](./composicion.md), [Delegación](../d/delegacion.md), [Herencia](../h/herencia.md), [Orden de resolución de métodos](../o/orden-de-resolucion-de-metodos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -43,7 +43,7 @@ Una clase `ContadorLista` hereda de la colección y cuenta en `agregar` y en `ag
 
 **Se define o se desarrolla en:**
 
-- [SE-303 — Composición, herencia y delegación](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
+- [SE-P25-C003 — Composición, herencia y delegación](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
 
 ## Sinónimos y traducción
 

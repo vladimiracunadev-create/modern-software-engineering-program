@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P22-C008",
+  "title": "Identidad de dispositivo y gestión de claves",
+  "stage": "D",
+  "part": "22",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "ISO-25010-2023",
+    "NIST-SSDF-800-218"
+  ],
+  "path": "classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves"
+}

@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **retrospectiva basada en evidencia** es, en el taller de [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), la conclusión que **relaciona claridad, pruebas, diagnóstico y costo de cambio con artefactos concretos**: cada afirmación sobre qué paradigma resultó mejor apunta a algo que se puede revisar (un *diff*, una traza, una prueba, una medición). La palabra «retrospectiva» designa el cierre reflexivo del ejercicio. Se distingue de una retrospectiva de equipo ágil en que aquí el objeto es una comparación técnica y el criterio es la evidencia, no el sentir del grupo.
+La **retrospectiva basada en evidencia** es, en el taller de [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), la conclusión que **relaciona claridad, pruebas, diagnóstico y costo de cambio con artefactos concretos**: cada afirmación sobre qué paradigma resultó mejor apunta a algo que se puede revisar (un *diff*, una traza, una prueba, una medición). La palabra «retrospectiva» designa el cierre reflexivo del ejercicio. Se distingue de una retrospectiva de equipo ágil en que aquí el objeto es una comparación técnica y el criterio es la evidencia, no el sentir del grupo.
 
 ## Por qué importa
 
-Después de implementar la misma regla en varios paradigmas, la conversación tiende a derivar a preferencias («me gustó más la versión funcional»). Las preferencias son legítimas, pero no son evidencia y no sirven para decidir qué mantener. La decisión que cambia es qué cuenta como argumento: [SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) permite registrar «me gustó más» **como preferencia, no como evidencia**, y exige que las conclusiones sobre claridad o mantenibilidad se apoyen en artefactos. Así dos personas pueden discrepar sobre gustos y aun así acordar qué mostraron los datos.
+Después de implementar la misma regla en varios paradigmas, la conversación tiende a derivar a preferencias («me gustó más la versión funcional»). Las preferencias son legítimas, pero no son evidencia y no sirven para decidir qué mantener. La decisión que cambia es qué cuenta como argumento: [SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) permite registrar «me gustó más» **como preferencia, no como evidencia**, y exige que las conclusiones sobre claridad o mantenibilidad se apoyen en artefactos. Así dos personas pueden discrepar sobre gustos y aun así acordar qué mostraron los datos.
 
 ## Cómo funciona
 
@@ -48,7 +48,7 @@ Cada línea apunta a un archivo. Dos defectos documentados en la clase refuerzan
 
 ## Límites y cuándo no aplica
 
-El taller compara un cambio y una carga pequeña, y no demuestra mantenibilidad a largo plazo ([SE-083](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Una retrospectiva basada en un solo ejercicio tiene muestra mínima; el proyecto siguiente amplía pruebas, criterios y reporte para una comparación defendible. Y las preferencias de un equipo sí importan en la práctica (nadie mantiene bien lo que detesta), así que registrarlas aparte es lo correcto, no descartarlas.
+El taller compara un cambio y una carga pequeña, y no demuestra mantenibilidad a largo plazo ([SE-P06-C011](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md)). Una retrospectiva basada en un solo ejercicio tiene muestra mínima; el proyecto siguiente amplía pruebas, criterios y reporte para una comparación defendible. Y las preferencias de un equipo sí importan en la práctica (nadie mantiene bien lo que detesta), así que registrarlas aparte es lo correcto, no descartarlas.
 
 ## Relación con otros conceptos
 
@@ -60,7 +60,7 @@ El taller compara un cambio y una carga pequeña, y no demuestra mantenibilidad 
 
 **Se define o se desarrolla en:**
 
-- [SE-083 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
+- [SE-P06-C011 — Taller: una regla de negocio en cinco paradigmas](../../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md) — [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md), Paradigmas de programación.
 
 ## Sinónimos y traducción
 

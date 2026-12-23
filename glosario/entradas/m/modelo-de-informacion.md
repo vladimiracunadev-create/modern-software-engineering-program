@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **modelo de información** es la descripción de los datos almacenados, sus claves, unicidades y restricciones ([SE-160](../../../classes/part-13-especificaciones-contratos-y-modelos/se-160-modelos-estructurales-conductuales-y-de-informacion/README.md)). Dice qué entidades existen, qué campos tiene cada una, cómo se relacionan y qué debe cumplirse siempre. No es el diseño de pantallas ni el de componentes: es la forma de lo que se guarda.
+Un **modelo de información** es la descripción de los datos almacenados, sus claves, unicidades y restricciones ([SE-P13-C004](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c004-modelos-estructurales-conductuales-y-de-informacion/README.md)). Dice qué entidades existen, qué campos tiene cada una, cómo se relacionan y qué debe cumplirse siempre. No es el diseño de pantallas ni el de componentes: es la forma de lo que se guarda.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Muestra qué se guarda y con qué restricciones, y por eso decide **dónde puede
 
 ## Cómo funciona
 
-El modelo declara qué datos se almacenan, cuáles son **claves**, qué es **único** y qué **restricciones** se cumplen. [SE-160](../../../classes/part-13-especificaciones-contratos-y-modelos/se-160-modelos-estructurales-conductuales-y-de-informacion/README.md) desarrolla la **normalización** de Codd: organizar los datos para que cada hecho se guarde en un solo lugar (el nombre de un curso no se repite en cada entrega). Su efecto es eliminar una clase de inconsistencia (dos nombres para el mismo curso, una actualización que olvida una copia); su costo es leer con uniones. Desnormalizar, es decir, duplicar a propósito para leer más rápido, es una decisión que se toma con conocimiento del riesgo y con un mecanismo que mantenga las copias coherentes.
+El modelo declara qué datos se almacenan, cuáles son **claves**, qué es **único** y qué **restricciones** se cumplen. [SE-P13-C004](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c004-modelos-estructurales-conductuales-y-de-informacion/README.md) desarrolla la **normalización** de Codd: organizar los datos para que cada hecho se guarde en un solo lugar (el nombre de un curso no se repite en cada entrega). Su efecto es eliminar una clase de inconsistencia (dos nombres para el mismo curso, una actualización que olvida una copia); su costo es leer con uniones. Desnormalizar, es decir, duplicar a propósito para leer más rápido, es una decisión que se toma con conocimiento del riesgo y con un mecanismo que mantenga las copias coherentes.
 
 En la plataforma de entregas, el modelo de entidades vive en un **archivo estructurado junto al código** (entidad, campos con tipo, referencias con cardinalidad). Se verifica de dos maneras: un comprobador de integración continua revisa la consistencia estructural (referencias a entidades existentes, claves definidas), y un segundo extrae del código las clases (con `ast`) y compara nombres y tipos con el modelo, fallando con un mensaje que dice qué cambio de qué archivo causó la divergencia. Los diagramas se generan del archivo, no se dibujan a mano.
 
@@ -22,7 +22,7 @@ La clase advierte un límite: el comprobador estructural puede dar verde con la 
 
 ## Ejemplo
 
-Entidades: `Curso(id, nombre)`, `Entrega(id, curso_id, estudiante_id, enviada_en)`. Restricciones: `Curso.id` es clave; `Entrega.curso_id` referencia a `Curso`; `(estudiante_id, curso_id, tarea_id)` es único. Si el nombre del curso se copiara en `Entrega`, un cambio de nombre exigiría actualizar miles de filas y podría dejar versiones distintas; con la clave foránea, el nombre vive en un solo lugar. (Ilustración del principio de [SE-160](../../../classes/part-13-especificaciones-contratos-y-modelos/se-160-modelos-estructurales-conductuales-y-de-informacion/README.md).)
+Entidades: `Curso(id, nombre)`, `Entrega(id, curso_id, estudiante_id, enviada_en)`. Restricciones: `Curso.id` es clave; `Entrega.curso_id` referencia a `Curso`; `(estudiante_id, curso_id, tarea_id)` es único. Si el nombre del curso se copiara en `Entrega`, un cambio de nombre exigiría actualizar miles de filas y podría dejar versiones distintas; con la clave foránea, el nombre vive en un solo lugar. (Ilustración del principio de [SE-P13-C004](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c004-modelos-estructurales-conductuales-y-de-informacion/README.md).)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ La normalización completa no siempre conviene en sistemas de lectura intensiva 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-159](../../../classes/part-13-especificaciones-contratos-y-modelos/se-159-contratos-invariantes-y-diseno-por-contrato/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P13-C003](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Restricciones](../r/restricciones.md), [Deriva](../d/deriva.md), [Modelo conductual](./modelo-conductual.md), [Modelo estructural](./modelo-estructural.md), [Normalización](../n/normalizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,11 +45,11 @@ La normalización completa no siempre conviene en sistemas de lectura intensiva 
 
 **Se define o se desarrolla en:**
 
-- [SE-160 — Modelos estructurales, conductuales y de información](../../../classes/part-13-especificaciones-contratos-y-modelos/se-160-modelos-estructurales-conductuales-y-de-informacion/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
+- [SE-P13-C004 — Modelos estructurales, conductuales y de información](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c004-modelos-estructurales-conductuales-y-de-informacion/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-157](../../../classes/part-13-especificaciones-contratos-y-modelos/se-157-especificacion-informal-semiformal-y-formal/README.md), [SE-271](../../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/README.md).
+[SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md), [SE-P22-C007](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md).
 
 ## Sinónimos y traducción
 

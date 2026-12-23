@@ -6,11 +6,11 @@
 
 ## Definición
 
-La **reconstrucción de la solución** es el paso de **recuperar qué decisiones produjeron un valor óptimo**, no solo cuánto vale ese óptimo. En [SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md), al resolver un problema con programación dinámica o con una estrategia voraz, el **valor óptimo no basta si se necesita explicar qué casos se eligieron**: un costo mínimo de 17 dice poco sin saber qué combinación lo logra. Para reconstruir, se guardan **predecesores o decisiones** durante el cálculo y se recorren al final en sentido inverso.
+La **reconstrucción de la solución** es el paso de **recuperar qué decisiones produjeron un valor óptimo**, no solo cuánto vale ese óptimo. En [SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md), al resolver un problema con programación dinámica o con una estrategia voraz, el **valor óptimo no basta si se necesita explicar qué casos se eligieron**: un costo mínimo de 17 dice poco sin saber qué combinación lo logra. Para reconstruir, se guardan **predecesores o decisiones** durante el cálculo y se recorren al final en sentido inverso.
 
 ## Por qué importa
 
-Muchas veces se pide el valor (el costo mínimo, el máximo de actividades) y después se descubre que se necesita el plan: qué actividades, qué monedas, qué casos. Calcular de nuevo para obtenerlo es caro o imposible si no se previó. Además, en un sistema que decide por personas o dinero, la explicación es un requisito: auditar una decisión exige saber qué se eligió y por qué. La decisión que cambia es qué se guarda durante el cálculo: solo el valor, o también el rastro de decisiones. [SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) añade que los **empates deben seguir una política estable** para que los resultados y la auditoría sean reproducibles.
+Muchas veces se pide el valor (el costo mínimo, el máximo de actividades) y después se descubre que se necesita el plan: qué actividades, qué monedas, qué casos. Calcular de nuevo para obtenerlo es caro o imposible si no se previó. Además, en un sistema que decide por personas o dinero, la explicación es un requisito: auditar una decisión exige saber qué se eligió y por qué. La decisión que cambia es qué se guarda durante el cálculo: solo el valor, o también el rastro de decisiones. [SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) añade que los **empates deben seguir una política estable** para que los resultados y la auditoría sean reproducibles.
 
 ## Cómo funciona
 
@@ -43,7 +43,7 @@ def cambio(monedas, total):
 cambio([1, 3, 4], 6)       # (2, [3, 3])
 ```
 
-`mejor[total]` da el valor; `eleg` permite reconstruir el plan. Con monedas no canónicas, la regla voraz habría entregado un plan peor, que es el error que [SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) documenta (más monedas de las necesarias).
+`mejor[total]` da el valor; `eleg` permite reconstruir el plan. Con monedas no canónicas, la regla voraz habría entregado un plan peor, que es el error que [SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) documenta (más monedas de las necesarias).
 
 ## Errores y confusiones comunes
 
@@ -54,7 +54,7 @@ cambio([1, 3, 4], 6)       # (2, [3, 3])
 
 ## Límites y cuándo no aplica
 
-La programación dinámica exige un estado finito y manejable ([SE-091](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md)): si la tabla no cabe en memoria, tampoco caben los predecesores. Reconstruir solo tiene sentido cuando alguien necesita el plan; si solo se pide el valor, guardar decisiones es costo sin uso. Y cuando hay muchas soluciones óptimas distintas, reconstruir una no dice nada sobre las demás; si se necesitan todas, es otro problema.
+La programación dinámica exige un estado finito y manejable ([SE-P07-C007](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md)): si la tabla no cabe en memoria, tampoco caben los predecesores. Reconstruir solo tiene sentido cuando alguien necesita el plan; si solo se pide el valor, guardar decisiones es costo sin uso. Y cuando hay muchas soluciones óptimas distintas, reconstruir una no dice nada sobre las demás; si se necesitan todas, es otro problema.
 
 ## Relación con otros conceptos
 
@@ -66,7 +66,7 @@ La programación dinámica exige un estado finito y manejable ([SE-091](../../..
 
 **Se define o se desarrolla en:**
 
-- [SE-091 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
+- [SE-P07-C007 — Algoritmos voraces y programación dinámica](../../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/README.md) — [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md), Estructuras de datos y algoritmos.
 
 ## Sinónimos y traducción
 

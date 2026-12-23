@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "class_id": "SE-P03-C011",
+  "passing_score": 12,
+  "maximum_score": 16,
+  "criteria": [
+    {
+      "id": "mechanism",
+      "max": 4,
+      "evidence": "DNS, connect, TLS policy and HTTP evidence share a bounded timeline and explicit identities"
+    },
+    {
+      "id": "diagnosis",
+      "max": 4,
+      "evidence": "temporal correlation alone cannot establish causality; a discriminating intervention is required"
+    },
+    {
+      "id": "reproducibility",
+      "max": 4,
+      "evidence": "versions, fixture, commands and raw evidence allow an independent repetition"
+    },
+    {
+      "id": "limits",
+      "max": 4,
+      "evidence": "report separates observed, inferred and unmeasured claims and names the next instrument"
+    }
+  ]
+}

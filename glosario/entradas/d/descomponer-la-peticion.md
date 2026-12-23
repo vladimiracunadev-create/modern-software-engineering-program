@@ -6,7 +6,7 @@
 
 ## Definición
 
-**Descomponer la petición** es separar una petición en quién la hace, qué intenta lograr, qué hace hoy, qué consecuencia sufre y qué solución propone ([SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). La clase la resume en tres tipos de contenido: observación, inferencia y solución. Es un paso del descubrimiento de producto, previo a agrupar por necesidad y a reformular como problema.
+**Descomponer la petición** es separar una petición en quién la hace, qué intenta lograr, qué hace hoy, qué consecuencia sufre y qué solución propone ([SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md)). La clase la resume en tres tipos de contenido: observación, inferencia y solución. Es un paso del descubrimiento de producto, previo a agrupar por necesidad y a reformular como problema.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una petición mezcla un actor, una intención, una solución y una consecuencia;
 
 ## Cómo funciona
 
-[SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) lo ilustra con «un panel para ver quién no entregó». Contiene un **actor** (el docente), una **solución** (un panel), una **información deseada** (quién no entregó) y una **intención implícita** (hacer algo con esa información). Lo que falta es lo importante: qué hace hoy el docente con esa información, qué le cuesta, qué pasa si no la tiene y qué considera éxito.
+[SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) lo ilustra con «un panel para ver quién no entregó». Contiene un **actor** (el docente), una **solución** (un panel), una **información deseada** (quién no entregó) y una **intención implícita** (hacer algo con esa información). Lo que falta es lo importante: qué hace hoy el docente con esa información, qué le cuesta, qué pasa si no la tiene y qué considera éxito.
 
 La clase aclara que descomponer **no es cuestionar a la persona**: es identificar qué partes son **observación** (tarda 40 minutos en revisar entrega por entrega), cuáles son **inferencia** (necesita un panel) y cuál es la **solución** propuesta. Las observaciones se confirman con preguntas sobre episodios pasados; las inferencias se contrastan; las soluciones se mantienen como una opción entre varias.
 
@@ -22,7 +22,7 @@ El resultado se conserva en un archivo del taller: la petición original textual
 
 ## Ejemplo
 
-Petición: «Necesito un panel para ver quién no entregó». Descomposición: actor, docente; observación, tarda 40 minutos en revisar entrega por entrega (a confirmar); inferencia, necesita ver pendientes de un vistazo; solución propuesta, panel; intención implícita, reclamar a quienes no entregaron; consecuencia si no lo tiene, entregas olvidadas. Problema reformulado: «docentes pierden 40 minutos por lote identificando entregas pendientes y reclaman tarde». Se puede confirmar con registros o entrevistas. (Caso de [SE-131](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) completado con un desarrollo ilustrativo.)
+Petición: «Necesito un panel para ver quién no entregó». Descomposición: actor, docente; observación, tarda 40 minutos en revisar entrega por entrega (a confirmar); inferencia, necesita ver pendientes de un vistazo; solución propuesta, panel; intención implícita, reclamar a quienes no entregaron; consecuencia si no lo tiene, entregas olvidadas. Problema reformulado: «docentes pierden 40 minutos por lote identificando entregas pendientes y reclaman tarde». Se puede confirmar con registros o entrevistas. (Caso de [SE-P10-C011](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) completado con un desarrollo ilustrativo.)
 
 ## Errores y confusiones comunes
 
@@ -37,7 +37,7 @@ Descomponer exige acceso a la persona para confirmar; sin él, las inferencias q
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P10-C010](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c010-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Consecuencia](../c/consecuencia.md), [Evidencia](../e/evidencia.md), [Agrupar por necesidad](../a/agrupar-por-necesidad.md), [Preguntas de investigación](../p/preguntas-de-investigacion.md), [Reformular como problema](../r/reformular-como-problema.md), [Rúbrica de investigabilidad](../r/rubrica-de-investigabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -45,7 +45,7 @@ Descomponer exige acceso a la persona para confirmar; sin él, las inferencias q
 
 **Se define o se desarrolla en:**
 
-- [SE-131 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-131-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
+- [SE-P10-C011 — Taller: convertir una petición en un problema investigable](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
 ## Sinónimos y traducción
 

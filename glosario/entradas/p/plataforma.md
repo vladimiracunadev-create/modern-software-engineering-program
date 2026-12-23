@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **plataforma** combina capacidades, políticas, interfaces y operación para que otros construyan ([SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md)). No es solo un conjunto de librerías ni una marca. En el contexto de ejecución, [SE-025](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md) la define como la combinación relevante de hardware, sistema, versión, políticas y capacidades, no solo un nombre comercial. Son dos sentidos: plataforma como **producto interno o externo** para construir encima, y plataforma como **entorno de ejecución**.
+Una **plataforma** combina capacidades, políticas, interfaces y operación para que otros construyan ([SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md)). No es solo un conjunto de librerías ni una marca. En el contexto de ejecución, [SE-P02-C001](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md) la define como la combinación relevante de hardware, sistema, versión, políticas y capacidades, no solo un nombre comercial. Son dos sentidos: plataforma como **producto interno o externo** para construir encima, y plataforma como **entorno de ejecución**.
 
 ## Por qué importa
 
@@ -14,9 +14,9 @@ Llamar «plataforma» a un conjunto de librerías sin responsables crea una expe
 
 ## Cómo funciona
 
-**Como producto** ([SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md)): propiedad (*ownership*), SLO, autenticación, cuotas y soporte forman parte de su producto, junto con las capacidades. Una plataforma tiene una política de cambios y un responsable de operarla. Si no ofrece eso, es una biblioteca.
+**Como producto** ([SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md)): propiedad (*ownership*), SLO, autenticación, cuotas y soporte forman parte de su producto, junto con las capacidades. Una plataforma tiene una política de cambios y un responsable de operarla. Si no ofrece eso, es una biblioteca.
 
-**Como entorno** ([SE-025](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md)): se registran kernel, distribución, versión y herramientas relevantes por separado. [SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md) mide que las diferencias entre plataformas importan: un intérprete limpio parte con 25 módulos en Windows y 23 en Linux, y el costo de importar `asyncio` es 9,0 veces el de `json` en Windows y 4,9 en Linux; por eso se comparan razones y no milisegundos.
+**Como entorno** ([SE-P02-C001](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md)): se registran kernel, distribución, versión y herramientas relevantes por separado. [SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md) mide que las diferencias entre plataformas importan: un intérprete limpio parte con 25 módulos en Windows y 23 en Linux, y el costo de importar `asyncio` es 9,0 veces el de `json` en Windows y 4,9 en Linux; por eso se comparan razones y no milisegundos.
 
 ## Ejemplo
 
@@ -32,17 +32,17 @@ cambios: aviso de 2 versiones menores
 
 ## Errores y confusiones comunes
 
-- **Se anuncia «plataforma» sin responsable ni SLO.** Causa: se confundió conjunto de librerías con plataforma; corrección: escribir propiedad, soporte, cuotas y política de cambios, o llamarlo biblioteca ([SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md)).
-- **«Linux» como plataforma uniforme.** Causa: se confundió kernel con distribución y espacio de usuario; corrección: registrar cada capa por separado ([SE-025](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md)).
-- **Comparar milisegundos entre plataformas.** Los tiempos absolutos varían; las razones son más estables ([SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md)).
+- **Se anuncia «plataforma» sin responsable ni SLO.** Causa: se confundió conjunto de librerías con plataforma; corrección: escribir propiedad, soporte, cuotas y política de cambios, o llamarlo biblioteca ([SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md)).
+- **«Linux» como plataforma uniforme.** Causa: se confundió kernel con distribución y espacio de usuario; corrección: registrar cada capa por separado ([SE-P02-C001](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md)).
+- **Comparar milisegundos entre plataformas.** Los tiempos absolutos varían; las razones son más estables ([SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md)).
 
 ## Límites y cuándo no aplica
 
-Las cifras de [SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md) son de un intérprete concreto en dos sistemas y no se trasladan a otros sin medir. No toda organización necesita una plataforma interna: el costo de mantenerla (soporte, SLO) solo se justifica si hay varios equipos consumidores. Y el sentido de entorno no equivale al de producto: una plataforma de ejecución no promete soporte a nadie.
+Las cifras de [SE-P09-C001](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md) son de un intérprete concreto en dos sistemas y no se trasladan a otros sin medir. No toda organización necesita una plataforma interna: el costo de mantenerla (soporte, SLO) solo se justifica si hay varios equipos consumidores. Y el sentido de entorno no equivale al de producto: una plataforma de ejecución no promete soporte a nadie.
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-024](../../../classes/part-01-computadores-y-representacion-de-informacion/se-024-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P01-C012](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Capacidad](../c/capacidad.md), [Combinación](../c/combinacion.md), [Interfaz](../i/interfaz.md), [Operación](../o/operacion.md), [ABI](../a/abi.md), [API](../a/api.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,12 +50,12 @@ Las cifras de [SE-109](../../../classes/part-09-bibliotecas-paquetes-sdk-y-autom
 
 **Se define o se desarrolla en:**
 
-- [SE-025 — Windows, Linux, macOS y sus modelos operativos](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
-- [SE-109 — Biblioteca, framework, runtime, plataforma y SDK](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-109-biblioteca-framework-runtime-plataforma-y-sdk/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P02-C001 — Windows, Linux, macOS y sus modelos operativos](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
+- [SE-P09-C001 — Biblioteca, framework, runtime, plataforma y SDK](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
 
 **También se usa en** (506 clases más lo mencionan; las que más):
 
-[SE-416](../../../classes/part-34-saas-y-plataformas-de-producto/se-416-marketplaces-y-plataformas-de-dos-lados/README.md), [SE-263](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-263-taller-adaptar-un-producto-a-dos-plataformas/README.md), [SE-406](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/README.md), [SE-489](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-489-developer-portals-y-capacidades-de-plataforma/README.md), [SE-255](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-255-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-288](../../../classes/part-23-runtimes-y-plataformas-modernas/se-288-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md), [SE-372](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-372-proyecto-plataforma-de-datos-minima-gobernada/README.md), [SE-408](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-408-proyecto-plataforma-minima-reproducible/README.md).
+[SE-P34-C008](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c008-marketplaces-y-plataformas-de-dos-lados/README.md), [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md), [SE-P33-C010](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md), [SE-P40-C009](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c009-developer-portals-y-capacidades-de-plataforma/README.md), [SE-P21-C003](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/README.md), [SE-P23-C012](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md), [SE-P30-C012](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c012-proyecto-plataforma-de-datos-minima-gobernada/README.md), [SE-P33-C012](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c012-proyecto-plataforma-minima-reproducible/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [Mercado Libre](../../../casos/exito/mercado-libre.md), [Amazon](../../../casos/exito/amazon.md).
 

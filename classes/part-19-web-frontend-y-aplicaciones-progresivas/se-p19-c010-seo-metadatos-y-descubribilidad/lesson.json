@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "SE-P19-C010",
+  "title": "SEO, metadatos y descubribilidad",
+  "stage": "D",
+  "part": "19",
+  "kind": "class",
+  "owner": "suite",
+  "estimated_hours": 4,
+  "source_ids": [
+    "W3C-WCAG",
+    "IETF-RFC-9110"
+  ],
+  "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c010-seo-metadatos-y-descubribilidad"
+}

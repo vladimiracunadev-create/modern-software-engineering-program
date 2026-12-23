@@ -42,11 +42,11 @@ ordenar iniciativas por costo de demora, comparar proyectos con valor presente a
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y todas las salidas de `scripts/experiments_part44_a.py` y `scripts/experiments_part44_b.py` fueron idénticas en ambos sistemas, cifra por cifra, sin excepciones. Hay ejecuciones de código propio sobre datos sintéticos que no son simulaciones: el analizador de expresiones de licencia de `SE-536` y la verificación estricta de pies de firma de 2 000 mensajes, el verificador de seis reglas de `SE-538` sobre cuatro entradas escritas por el autor, y el verificador de dossier de `SE-540`, que crea sus seis variantes en un directorio temporal y calcula huellas SHA-256 reales. Ninguna lectura de reloj entra en las cifras: todos los tiempos son de tiempo virtual o de recuento.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y todas las salidas de `scripts/experiments_part44_a.py` y `scripts/experiments_part44_b.py` fueron idénticas en ambos sistemas, cifra por cifra, sin excepciones. Hay ejecuciones de código propio sobre datos sintéticos que no son simulaciones: el analizador de expresiones de licencia de `SE-P44-C008` y la verificación estricta de pies de firma de 2 000 mensajes, el verificador de seis reglas de `SE-P44-C010` sobre cuatro entradas escritas por el autor, y el verificador de dossier de `SE-P44-C012`, que crea sus seis variantes en un directorio temporal y calcula huellas SHA-256 reales. Ninguna lectura de reloj entra en las cifras: todos los tiempos son de tiempo virtual o de recuento.
 
-Los experimentos son: la adopción en 2 000 redes de 30 personas según la siembra, la espera de 40 000 decisiones ante una sola persona aprobadora y las reversiones de 6 000 decisiones según las personas que las leen antes (`SE-529`); el factor de camión de 200 repositorios de 300 archivos, los equipos que cruza cada uno de 5 000 cambios y la carga de una guardia en 3 000 años (`SE-530`); la estimación de grupo en 5 000 ensayos, los campos que sobreviven a los relevos de 6 000 mensajes por celda y el pago de cuatro estrategias de reciprocidad con 5 % de malentendidos (`SE-531`); el crecimiento de 1 000 personas durante 52 semanas, los errores repetidos de 4 000 personas según el momento de la retroalimentación y el acuerdo de 300 grupos de 200 personas evaluadas (`SE-532`); el cumplimiento de la suma de medianas en 20 000 proyectos, el pronóstico de 60 elementos con 200 historiales y la cola de un servidor con 60 000 elementos por carga (`SE-533`); la cobertura de 400 carteras de 30 riesgos, el valor de la información con 200 000 simulaciones por fila y el costo de tres políticas de escalamiento en 3 000 trimestres (`SE-534`); cinco proveedores con 20 000 combinaciones de pesos, el costo a cinco años de 10 000 casos y la disponibilidad de cadenas de proveedores en 600 años (`SE-535`); sesenta dependencias, 2 000 commits y doce meses de dos flujos de suscripción (`SE-536`); 3 000 carteras de doce iniciativas, tres proyectos a cuatro tasas y el cruce entre servidores propios y nube con el equilibrio por usuario (`SE-537`); 8 000 procesos de selección, cuatro entradas de portafolio y seis mil repeticiones de dos estrategias de defensa (`SE-538`); 4 000 comparaciones por tamaño entre juicio por resultado y por proceso, 5 000 revisiones de 30 modos de fallo y 500 pronósticos por persona (`SE-539`); y seis dossiers verificados, la probabilidad de muestreo con 20 000 simulaciones por celda y 5 000 revisiones de una hora (`SE-540`).
+Los experimentos son: la adopción en 2 000 redes de 30 personas según la siembra, la espera de 40 000 decisiones ante una sola persona aprobadora y las reversiones de 6 000 decisiones según las personas que las leen antes (`SE-P44-C001`); el factor de camión de 200 repositorios de 300 archivos, los equipos que cruza cada uno de 5 000 cambios y la carga de una guardia en 3 000 años (`SE-P44-C002`); la estimación de grupo en 5 000 ensayos, los campos que sobreviven a los relevos de 6 000 mensajes por celda y el pago de cuatro estrategias de reciprocidad con 5 % de malentendidos (`SE-P44-C003`); el crecimiento de 1 000 personas durante 52 semanas, los errores repetidos de 4 000 personas según el momento de la retroalimentación y el acuerdo de 300 grupos de 200 personas evaluadas (`SE-P44-C004`); el cumplimiento de la suma de medianas en 20 000 proyectos, el pronóstico de 60 elementos con 200 historiales y la cola de un servidor con 60 000 elementos por carga (`SE-P44-C005`); la cobertura de 400 carteras de 30 riesgos, el valor de la información con 200 000 simulaciones por fila y el costo de tres políticas de escalamiento en 3 000 trimestres (`SE-P44-C006`); cinco proveedores con 20 000 combinaciones de pesos, el costo a cinco años de 10 000 casos y la disponibilidad de cadenas de proveedores en 600 años (`SE-P44-C007`); sesenta dependencias, 2 000 commits y doce meses de dos flujos de suscripción (`SE-P44-C008`); 3 000 carteras de doce iniciativas, tres proyectos a cuatro tasas y el cruce entre servidores propios y nube con el equilibrio por usuario (`SE-P44-C009`); 8 000 procesos de selección, cuatro entradas de portafolio y seis mil repeticiones de dos estrategias de defensa (`SE-P44-C010`); 4 000 comparaciones por tamaño entre juicio por resultado y por proceso, 5 000 revisiones de 30 modos de fallo y 500 pronósticos por persona (`SE-P44-C011`); y seis dossiers verificados, la probabilidad de muestreo con 20 000 simulaciones por celda y 5 000 revisiones de una hora (`SE-P44-C012`).
 
-Los parámetros (la densidad de vínculos y los umbrales, la llegada y el tiempo de revisión de las decisiones, la probabilidad de preocupaciones graves, el reparto del conocimiento, el costo de 3 días por relevo, los avisos fuera de horario, el peso de la influencia social, la pérdida por relevo, los pagos de la reciprocidad, la curva de aprendizaje, la tasa de error de un hábito, la indulgencia de las evaluadoras, la dispersión de las tareas y el factor común, el historial de entrega, las distribuciones de riesgo, el ruido del experimento, las probabilidades de error al escalar, los puntajes de los proveedores, las alzas y los sobrecostos, las disponibilidades, las expresiones de licencia, los porcentajes de tipos de commit, los parámetros del flujo de suscripción, los costos de demora, los flujos de los proyectos, las tasas, los costos de infraestructura, el halo de las entrevistas, las probabilidades de la defensa, la calidad de las decisiones, la detección de las revisoras y las confianzas) son supuestos del autor, y los resultados dependen de ellos. Que en una simulación gane una política (el escalamiento solo de lo irreversible, las entrevistas estructuradas, declarar el límite) es consecuencia de esos supuestos y de sus fuentes, no un hallazgo sobre equipos reales. En particular, en la simulación de `SE-536` el flujo de cancelación escondido obtiene más ingresos durante todo el año: la clase no afirma que los patrones oscuros no convengan, afirma que la métrica de ingresos no basta para detectar el daño.
+Los parámetros (la densidad de vínculos y los umbrales, la llegada y el tiempo de revisión de las decisiones, la probabilidad de preocupaciones graves, el reparto del conocimiento, el costo de 3 días por relevo, los avisos fuera de horario, el peso de la influencia social, la pérdida por relevo, los pagos de la reciprocidad, la curva de aprendizaje, la tasa de error de un hábito, la indulgencia de las evaluadoras, la dispersión de las tareas y el factor común, el historial de entrega, las distribuciones de riesgo, el ruido del experimento, las probabilidades de error al escalar, los puntajes de los proveedores, las alzas y los sobrecostos, las disponibilidades, las expresiones de licencia, los porcentajes de tipos de commit, los parámetros del flujo de suscripción, los costos de demora, los flujos de los proyectos, las tasas, los costos de infraestructura, el halo de las entrevistas, las probabilidades de la defensa, la calidad de las decisiones, la detección de las revisoras y las confianzas) son supuestos del autor, y los resultados dependen de ellos. Que en una simulación gane una política (el escalamiento solo de lo irreversible, las entrevistas estructuradas, declarar el límite) es consecuencia de esos supuestos y de sus fuentes, no un hallazgo sobre equipos reales. En particular, en la simulación de `SE-P44-C008` el flujo de cancelación escondido obtiene más ingresos durante todo el año: la clase no afirma que los patrones oscuros no convengan, afirma que la métrica de ingresos no basta para detectar el daño.
 
 Lo que **no se hizo**: no se estudió, entrevistó, evaluó ni acompañó a ningún equipo, persona, comité ni institución reales; no se revisó ningún repositorio, contrato, proveedor, dossier ni historial reales; no se consultó ninguna base de datos de licencias ni de proveedores; no se aplicó ninguna norma contable, laboral ni de datos personales a un caso, y nada de la parte es asesoría legal, contable ni de recursos humanos; el analizador de licencias cubre solo los identificadores de la tabla y no interpreta versiones ni efectos jurídicos; no se probó macOS ni otras versiones de Python; los metaanálisis y los estudios citados respaldan mecanismos, no las cifras de las simulaciones; y no se asegura revisión humana independiente de estas clases: sigue pendiente.
 
@@ -56,81 +56,81 @@ El equipo de plataforma educativa mantiene un caso, un conjunto de decisiones y 
 
 ### Bloque 1 — Liderar y organizar
 
-#### SE-529 — Liderazgo técnico sin autoridad formal
+#### SE-P44-C001 — Liderazgo técnico sin autoridad formal
 
 Sin poder ordenar, solo quedan el contexto, las decisiones por escrito y las coaliciones. La clase siembra una práctica en 2 000 redes de treinta personas y compara cuatro formas de empezar, mide la espera de una decisión cuando una persona aprueba todo y cuántas decisiones se revierten según cuántas personas las leyeron.
 
-El estudiante entrega una propuesta con ruta de adopción y reglas de delegación. `SE-530` pregunta cómo se organiza el equipo para que esa autoridad no dependa de una persona.
+El estudiante entrega una propuesta con ruta de adopción y reglas de delegación. `SE-P44-C002` pregunta cómo se organiza el equipo para que esa autoridad no dependa de una persona.
 
-#### SE-530 — Diseño de equipos y ownership
+#### SE-P44-C002 — Diseño de equipos y ownership
 
 La estructura decide qué cambios son baratos y qué conocimiento es frágil. La clase calcula el factor de camión de cuatro formas de repartir el conocimiento, cuenta los equipos que cruza un cambio con equipos por capa y por dominio, y mide la carga de una guardia según el tamaño de la rotación.
 
-El estudiante entrega un mapa de propiedad con segundo conocedor, un contrato de interfaz y una regla de guardia. `SE-531` pregunta cómo se conversan los desacuerdos de las fronteras.
+El estudiante entrega un mapa de propiedad con segundo conocedor, un contrato de interfaz y una regla de guardia. `SE-P44-C003` pregunta cómo se conversan los desacuerdos de las fronteras.
 
 ### Bloque 2 — Conversar y crecer
 
-#### SE-531 — Comunicación, facilitación y conflicto
+#### SE-P44-C003 — Comunicación, facilitación y conflicto
 
 Una decisión comunicada pierde campos y una reunión ancla al grupo. La clase mide el error de una estimación según el orden en que se habla, los campos de una decisión que sobreviven a los relevos en tres formatos y el pago de la reciprocidad cuando hay malentendidos.
 
-El estudiante entrega una agenda con método de decisión y un mensaje de decisión con acuse. `SE-532` aplica esa comunicación a la conversación entre quien sabe más y quien sabe menos.
+El estudiante entrega una agenda con método de decisión y un mensaje de decisión con acuse. `SE-P44-C004` aplica esa comunicación a la conversación entre quien sabe más y quien sabe menos.
 
-#### SE-532 — Mentoría, feedback y crecimiento
+#### SE-P44-C004 — Mentoría, feedback y crecimiento
 
 El crecimiento depende de la brecha de la tarea, del momento de la retroalimentación y del criterio de evaluación. La clase compara el nivel final según la dificultad asignada, los errores repetidos según cuándo llega el aviso y el acuerdo de evaluadoras con y sin rúbrica.
 
-El estudiante entrega un acuerdo de mentoría, tres retroalimentaciones fechadas y una rúbrica. `SE-533` pregunta cómo se compromete trabajo con una incertidumbre honesta.
+El estudiante entrega un acuerdo de mentoría, tres retroalimentaciones fechadas y una rúbrica. `SE-P44-C005` pregunta cómo se compromete trabajo con una incertidumbre honesta.
 
 ### Bloque 3 — Prometer y decidir
 
-#### SE-533 — Estimación organizacional y compromisos
+#### SE-P44-C005 — Estimación organizacional y compromisos
 
 Una fecha es una afirmación con una probabilidad escondida. La clase muestra por qué la suma de medianas se cumple una vez de cada cinco, pronostica sesenta elementos con el historial de entrega y mide cómo crece el ciclo con la carga.
 
-El estudiante entrega un compromiso con probabilidad y una regla de carga. `SE-534` pregunta qué riesgos asume ese compromiso y quién los acepta.
+El estudiante entrega un compromiso con probabilidad y una regla de carga. `SE-P44-C006` pregunta qué riesgos asume ese compromiso y quién los acepta.
 
-#### SE-534 — Gestión de riesgos y decisiones ejecutivas
+#### SE-P44-C006 — Gestión de riesgos y decisiones ejecutivas
 
 Una matriz agrupa lo que debería distinguirse, y escalar todo cuesta tanto como no escalar nada. La clase compara una matriz con el valor esperado, calcula el valor de la información y el costo de tres políticas de escalamiento.
 
-El estudiante entrega un registro de riesgos con valor esperado y una petición de decisión de una página. `SE-535` lleva una de esas decisiones, la compra, a su evaluación detallada.
+El estudiante entrega un registro de riesgos con valor esperado y una petición de decisión de una página. `SE-P44-C007` lleva una de esas decisiones, la compra, a su evaluación detallada.
 
 ### Bloque 4 — Comprar, cumplir y calcular
 
-#### SE-535 — Compras, proveedores y evaluación técnica
+#### SE-P44-C007 — Compras, proveedores y evaluación técnica
 
 Con pesos que son opiniones, un ganador por un cuarto de punto no es una conclusión. La clase sortea 20 000 combinaciones de pesos, calcula el costo a cinco años de comprar o construir y la disponibilidad de una cadena de proveedores.
 
-El estudiante entrega una matriz en dos capas con prueba de sensibilidad y un plan de salida. `SE-536` pregunta qué obligaciones acompañan a esa compra y al software que se produce.
+El estudiante entrega una matriz en dos capas con prueba de sensibilidad y un plan de salida. `SE-P44-C008` pregunta qué obligaciones acompañan a esa compra y al software que se produce.
 
-#### SE-536 — Propiedad intelectual, contratos y ética
+#### SE-P44-C008 — Propiedad intelectual, contratos y ética
 
 Una búsqueda de «GPL» frena lo inofensivo y deja pasar lo desconocido. La clase clasifica sesenta licencias con un analizador de expresiones, verifica 2 000 pies de firma y simula doce meses de un flujo de cancelación escondido.
 
-El estudiante entrega un inventario de licencias con política, una política de contribuciones verificable y el análisis ético de una solicitud, con la advertencia de que no es asesoría legal. `SE-537` pregunta cuánto cuesta todo esto en el ciclo de vida.
+El estudiante entrega un inventario de licencias con política, una política de contribuciones verificable y el análisis ético de una solicitud, con la advertencia de que no es asesoría legal. `SE-P44-C009` pregunta cuánto cuesta todo esto en el ciclo de vida.
 
-#### SE-537 — Economía del software y costo total
+#### SE-P44-C009 — Economía del software y costo total
 
 El orden de ejecución, la tasa de descuento y el horizonte cambian la conclusión. La clase ordena doce iniciativas por costo de demora, compara tres proyectos a cuatro tasas y calcula el cruce entre servidores propios y nube y el equilibrio por usuario.
 
-El estudiante entrega un orden de ejecución, una comparación de proyectos por valor presente y un punto de cruce. `SE-538` pregunta cómo se presenta este trabajo como trayectoria profesional.
+El estudiante entrega un orden de ejecución, una comparación de proyectos por valor presente y un punto de cruce. `SE-P44-C010` pregunta cómo se presenta este trabajo como trayectoria profesional.
 
 ### Bloque 5 — Defender e integrar
 
-#### SE-538 — Portafolio, entrevistas y defensa profesional
+#### SE-P44-C010 — Portafolio, entrevistas y defensa profesional
 
 Un portafolio se comprueba y una defensa se descubre por profundidad. La clase compara cuatro procedimientos de entrevista, verifica cuatro entradas de portafolio con seis reglas y mide la impresión de defender todo frente a declarar el límite.
 
-El estudiante entrega entradas comprobables, una autoevaluación por niveles y una defensa ensayada. `SE-539` convierte esa defensa en un ejercicio colectivo.
+El estudiante entrega entradas comprobables, una autoevaluación por niveles y una defensa ensayada. `SE-P44-C011` convierte esa defensa en un ejercicio colectivo.
 
-#### SE-539 — Taller: conducir una revisión de decisión difícil
+#### SE-P44-C011 — Taller: conducir una revisión de decisión difícil
 
 Juzgar por el resultado castiga buenas decisiones y premia la suerte. El taller compara el juicio por resultado y por proceso, la cobertura de paneles según su composición y la calibración de las probabilidades declaradas.
 
-El estudiante entrega un expediente fechado, un panel con su razón, una lista de modos de fallo, probabilidades escritas y acciones con fecha. `SE-540` reúne los artefactos de la parte.
+El estudiante entrega un expediente fechado, un panel con su razón, una lista de modos de fallo, probabilidades escritas y acciones con fecha. `SE-P44-C012` reúne los artefactos de la parte.
 
-#### SE-540 — Proyecto: dossier profesional defendible
+#### SE-P44-C012 — Proyecto: dossier profesional defendible
 
 Un dossier completo no es un dossier comprobable. El proyecto verifica seis variantes de dossier con un script, calcula la probabilidad de que una revisora encuentre una afirmación sin respaldo y mide cuántas afirmaciones se comprueban en una hora con y sin trazabilidad.
 
@@ -140,18 +140,18 @@ El estudiante entrega un dossier con siete archivos requeridos, evidencia con hu
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-529](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/) | Liderazgo técnico sin autoridad formal | Entrega una propuesta con ruta de adopción y reglas de delegación |
-| [SE-530](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-530-diseno-de-equipos-y-ownership/) | Diseño de equipos y ownership | Entrega un mapa de propiedad con segundo conocedor, un contrato de interfaz y una regla de guardia |
-| [SE-531](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-531-comunicacion-facilitacion-y-conflicto/) | Comunicación, facilitación y conflicto | Entrega una agenda con método de decisión y un mensaje de decisión con acuse |
-| [SE-532](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-532-mentoria-feedback-y-crecimiento/) | Mentoría, feedback y crecimiento | Entrega un acuerdo de mentoría, tres retroalimentaciones fechadas y una rúbrica |
-| [SE-533](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-533-estimacion-organizacional-y-compromisos/) | Estimación organizacional y compromisos | Entrega un compromiso con probabilidad y una regla de carga |
-| [SE-534](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-534-gestion-de-riesgos-y-decisiones-ejecutivas/) | Gestión de riesgos y decisiones ejecutivas | Entrega un registro de riesgos con valor esperado y una petición de decisión de una página |
-| [SE-535](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-535-compras-proveedores-y-evaluacion-tecnica/) | Compras, proveedores y evaluación técnica | Entrega una matriz en dos capas con prueba de sensibilidad y un plan de salida |
-| [SE-536](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-536-propiedad-intelectual-contratos-y-etica/) | Propiedad intelectual, contratos y ética | Entrega un inventario de licencias con política, una política de contribuciones verificable y el análisis ético de una solicitud |
-| [SE-537](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-537-economia-del-software-y-costo-total/) | Economía del software y costo total | Entrega un orden de ejecución, una comparación de proyectos por valor presente y un punto de cruce |
-| [SE-538](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-538-portafolio-entrevistas-y-defensa-profesional/) | Portafolio, entrevistas y defensa profesional | Entrega entradas comprobables, una autoevaluación por niveles y una defensa ensayada |
-| [SE-539](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-539-taller-conducir-una-revision-de-decision-dificil/) | Taller: conducir una revisión de decisión difícil | Entrega un expediente fechado, un panel con su razón, una lista de modos de fallo, probabilidades escritas y acciones con fecha |
-| [SE-540](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-540-proyecto-dossier-profesional-defendible/) | Proyecto: dossier profesional defendible | Entrega un dossier con siete archivos requeridos, evidencia con huellas, cifras etiquetadas, `LIMITES.md` y una defensa ensayada |
+| [SE-P44-C001](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c001-liderazgo-tecnico-sin-autoridad-formal/) | Liderazgo técnico sin autoridad formal | Entrega una propuesta con ruta de adopción y reglas de delegación |
+| [SE-P44-C002](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/) | Diseño de equipos y ownership | Entrega un mapa de propiedad con segundo conocedor, un contrato de interfaz y una regla de guardia |
+| [SE-P44-C003](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c003-comunicacion-facilitacion-y-conflicto/) | Comunicación, facilitación y conflicto | Entrega una agenda con método de decisión y un mensaje de decisión con acuse |
+| [SE-P44-C004](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c004-mentoria-feedback-y-crecimiento/) | Mentoría, feedback y crecimiento | Entrega un acuerdo de mentoría, tres retroalimentaciones fechadas y una rúbrica |
+| [SE-P44-C005](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c005-estimacion-organizacional-y-compromisos/) | Estimación organizacional y compromisos | Entrega un compromiso con probabilidad y una regla de carga |
+| [SE-P44-C006](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c006-gestion-de-riesgos-y-decisiones-ejecutivas/) | Gestión de riesgos y decisiones ejecutivas | Entrega un registro de riesgos con valor esperado y una petición de decisión de una página |
+| [SE-P44-C007](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c007-compras-proveedores-y-evaluacion-tecnica/) | Compras, proveedores y evaluación técnica | Entrega una matriz en dos capas con prueba de sensibilidad y un plan de salida |
+| [SE-P44-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c008-propiedad-intelectual-contratos-y-etica/) | Propiedad intelectual, contratos y ética | Entrega un inventario de licencias con política, una política de contribuciones verificable y el análisis ético de una solicitud |
+| [SE-P44-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/) | Economía del software y costo total | Entrega un orden de ejecución, una comparación de proyectos por valor presente y un punto de cruce |
+| [SE-P44-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/) | Portafolio, entrevistas y defensa profesional | Entrega entradas comprobables, una autoevaluación por niveles y una defensa ensayada |
+| [SE-P44-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c011-taller-conducir-una-revision-de-decision-dificil/) | Taller: conducir una revisión de decisión difícil | Entrega un expediente fechado, un panel con su razón, una lista de modos de fallo, probabilidades escritas y acciones con fecha |
+| [SE-P44-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c012-proyecto-dossier-profesional-defendible/) | Proyecto: dossier profesional defendible | Entrega un dossier con siete archivos requeridos, evidencia con huellas, cifras etiquetadas, `LIMITES.md` y una defensa ensayada |
 
 ## Fuentes
 

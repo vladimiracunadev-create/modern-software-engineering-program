@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **especificación semiformal** es una descripción con estructura comprobable (una tabla de decisión, una plantilla con campos obligatorios, un diagrama con reglas de construcción) cuyo contenido sigue escrito en lenguaje natural (SE-157). Ocupa el escalón intermedio entre la informal (prosa) y la formal (notación con semántica definida).
+Una **especificación semiformal** es una descripción con estructura comprobable (una tabla de decisión, una plantilla con campos obligatorios, un diagrama con reglas de construcción) cuyo contenido sigue escrito en lenguaje natural (SE-P13-C001). Ocupa el escalón intermedio entre la informal (prosa) y la formal (notación con semántica definida).
 
 ## Por qué importa
 
@@ -12,7 +12,7 @@ Permite comprobar completitud sin matemática avanzada. Tablas, plantillas y dia
 
 El criterio que separa lo semiformal de lo informal es que una **regla de forma** permite comprobar algo mecánicamente. No basta con usar viñetas: una lista de viñetas sigue siendo prosa si nada obliga a que cada elemento tenga las mismas partes.
 
-SE-157 da tres formas:
+SE-P13-C001 da tres formas:
 
 - una **tabla de decisión**, que enumera combinaciones de condiciones;
 - una **plantilla con campos obligatorios** («Actor / Disparador / Resultado observable / Límite»);
@@ -24,7 +24,7 @@ En la plataforma de entregas, la regla de penalización se publica en tres artef
 
 ## Ejemplo
 
-Tabla con columnas «estado de la entrega» (a tiempo, tardía), «prórroga» (sí, no) y «acción»: cuatro combinaciones; se comprueba que cada una tenga exactamente una acción. Una plantilla de requisito con campos «Actor, Disparador, Resultado observable, Límite» se valida por programa: si falta el «Límite», falla con el identificador del requisito. (Ilustración de las formas descritas por SE-157.)
+Tabla con columnas «estado de la entrega» (a tiempo, tardía), «prórroga» (sí, no) y «acción»: cuatro combinaciones; se comprueba que cada una tenga exactamente una acción. Una plantilla de requisito con campos «Actor, Disparador, Resultado observable, Límite» se valida por programa: si falta el «Límite», falla con el identificador del requisito. (Ilustración de las formas descritas por SE-P13-C001.)
 
 ## Errores y confusiones comunes
 

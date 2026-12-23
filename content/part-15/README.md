@@ -54,9 +54,9 @@ Al finalizar podrás defender un plan con sus rangos, sus supuestos, sus señale
 
 Las figuras y los ejemplos de esta parte usan simulaciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas, sin excepción, porque ninguno mide tiempos de ejecución ni depende de la versión de una biblioteca externa. Todo el código usa solo la biblioteca estándar.
 
-Los experimentos son: esfuerzo total de 40 piezas según el intervalo de retroalimentación, valor entregado si el proyecto se corta al azar y cruce entre un plan predictivo y ciclos cortos según la volatilidad (`SE-181`); valor no entregado según la frecuencia con que se aprende del uso, sobrecoste de las ceremonias según la duración del ciclo y conflictos de fusión según la vida de una rama (`SE-182`); espera de un urgente de dos días con tres políticas de entrada, cinco reglas para comprometer elementos en un sprint y tiempo fijo frente a alcance fijo (`SE-183`); una cola de un servidor frente a su fórmula, la ley de Little en un tablero con límite de trabajo y variabilidad y lotes frente a la aproximación de Kingman (`SE-184`); probabilidad de cumplir la suma de medianas de 30 tareas, cobertura de un intervalo del 80 % según las semanas de historia y solape entre tallas (`SE-185`); convergencia de caminos en redes de cinco capas, dependencias externas que llegan tarde y cuatro órdenes de entrega (`SE-186`); diez riesgos con y sin causa común, orden de validación de doce supuestos y un verificador de registros de decisión con 200 mutaciones (`SE-187`); comprobaciones correlacionadas de una definición de terminado, plazo según los días de refinamiento y un verificador de criterios de aceptación con casos nuevos (`SE-188`); resumen de tiempos con cola larga, una velocidad premiada que se infla y el error de un percentil según la muestra (`SE-189`); acciones terminadas según las acordadas, potencia y falsas mejoras de una prueba de rangos y cinco intervenciones sobre una cola (`SE-190`); calibración de pronósticos de fecha, margen por tarea frente a colchón compartido y sensibilidad de un plan (`SE-191`); y reglas de replanificación con sus falsas alarmas, un validador de planes con 200 mutaciones y mil proyectos con tres estrategias (`SE-192`).
+Los experimentos son: esfuerzo total de 40 piezas según el intervalo de retroalimentación, valor entregado si el proyecto se corta al azar y cruce entre un plan predictivo y ciclos cortos según la volatilidad (`SE-P15-C001`); valor no entregado según la frecuencia con que se aprende del uso, sobrecoste de las ceremonias según la duración del ciclo y conflictos de fusión según la vida de una rama (`SE-P15-C002`); espera de un urgente de dos días con tres políticas de entrada, cinco reglas para comprometer elementos en un sprint y tiempo fijo frente a alcance fijo (`SE-P15-C003`); una cola de un servidor frente a su fórmula, la ley de Little en un tablero con límite de trabajo y variabilidad y lotes frente a la aproximación de Kingman (`SE-P15-C004`); probabilidad de cumplir la suma de medianas de 30 tareas, cobertura de un intervalo del 80 % según las semanas de historia y solape entre tallas (`SE-P15-C005`); convergencia de caminos en redes de cinco capas, dependencias externas que llegan tarde y cuatro órdenes de entrega (`SE-P15-C006`); diez riesgos con y sin causa común, orden de validación de doce supuestos y un verificador de registros de decisión con 200 mutaciones (`SE-P15-C007`); comprobaciones correlacionadas de una definición de terminado, plazo según los días de refinamiento y un verificador de criterios de aceptación con casos nuevos (`SE-P15-C008`); resumen de tiempos con cola larga, una velocidad premiada que se infla y el error de un percentil según la muestra (`SE-P15-C009`); acciones terminadas según las acordadas, potencia y falsas mejoras de una prueba de rangos y cinco intervenciones sobre una cola (`SE-P15-C010`); calibración de pronósticos de fecha, margen por tarea frente a colchón compartido y sensibilidad de un plan (`SE-P15-C011`); y reglas de replanificación con sus falsas alarmas, un validador de planes con 200 mutaciones y mil proyectos con tres estrategias (`SE-P15-C012`).
 
-Los parámetros (el 25 % de malentendidos y el 15 % de piezas afectadas, el rendimiento normal de media 10 y desviación 3, los tiempos lognormales y los rendimientos gamma, las redes aleatorias de cinco capas, los diez riesgos con una causa común del 25 %, la «dificultad» de un defecto como número entre 0 y 1, la inflación de estimaciones del 4 % por sprint, la capacidad de mejora de 2 días, la regla de expansión del trabajo y la caída del rendimiento en la mitad de los proyectos) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas de los tres verificadores se ajustaron con los mismos casos que las evalúan, o con ocho casos nuevos mínimos en el de criterios de aceptación: su exactitud real es desconocida. No se usó ninguna herramienta de gestión de proyectos ni de planificación de producción, no se observó ningún equipo, no se entrevistó a nadie y no se midió ninguna retrospectiva, estimación ni métrica real. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-192` define el plan y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (el 25 % de malentendidos y el 15 % de piezas afectadas, el rendimiento normal de media 10 y desviación 3, los tiempos lognormales y los rendimientos gamma, las redes aleatorias de cinco capas, los diez riesgos con una causa común del 25 %, la «dificultad» de un defecto como número entre 0 y 1, la inflación de estimaciones del 4 % por sprint, la capacidad de mejora de 2 días, la regla de expansión del trabajo y la caída del rendimiento en la mitad de los proyectos) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas de los tres verificadores se ajustaron con los mismos casos que las evalúan, o con ocho casos nuevos mínimos en el de criterios de aceptación: su exactitud real es desconocida. No se usó ninguna herramienta de gestión de proyectos ni de planificación de producción, no se observó ningún equipo, no se entrevistó a nadie y no se midió ninguna retrospectiva, estimación ni métrica real. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P15-C012` define el plan y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -64,81 +64,81 @@ La plataforma de entregas mantiene un plan, un tablero y un registro estables mi
 
 ### Bloque 1 — Elegir el modelo y los principios
 
-#### SE-181 — Modelos predictivos, iterativos e incrementales
+#### SE-P15-C001 — Modelos predictivos, iterativos e incrementales
 
 El modelo de proceso se elige por la volatilidad de lo que se construye y por el coste de cambiar. La clase mide cómo cambia el esfuerzo total al variar el intervalo de retroalimentación, qué valor existe si el proyecto se corta y dónde se cruzan un plan predictivo y los ciclos cortos.
 
-El estudiante asigna un modelo a cada bloque del lanzamiento con su riesgo y su señal de cambio. `SE-182` pregunta qué hace que un ciclo corto sirva de algo.
+El estudiante asigna un modelo a cada bloque del lanzamiento con su riesgo y su señal de cambio. `SE-P15-C002` pregunta qué hace que un ciclo corto sirva de algo.
 
-#### SE-182 — Agile como principios y no como ceremonia
+#### SE-P15-C002 — Agile como principios y no como ceremonia
 
 Una práctica vale por la decisión que cambia. La clase mide cuánto valor se pierde por no aprender del uso real, cuánto cuestan las ceremonias según la duración del ciclo y cómo crece la probabilidad de conflicto de integración con la vida de una rama.
 
-El estudiante entrega la tabla de prácticas con su decisión y su señal. `SE-183` aplica el criterio a cuatro marcos.
+El estudiante entrega la tabla de prácticas con su decisión y su señal. `SE-P15-C003` aplica el criterio a cuatro marcos.
 
-#### SE-183 — Scrum, Kanban, XP y Shape Up
+#### SE-P15-C003 — Scrum, Kanban, XP y Shape Up
 
 Cada marco es una combinación de políticas de entrada, compromiso y recorte. La clase mide la espera de un trabajo urgente con tres políticas, la tasa de fallo de cinco reglas de compromiso y lo que ocurre cuando se fija el tiempo y se deja variar el alcance.
 
-El estudiante escribe las tres políticas de su equipo y la combinación elegida. `SE-184` explica por qué esas políticas tienen esos efectos.
+El estudiante escribe las tres políticas de su equipo y la combinación elegida. `SE-P15-C004` explica por qué esas políticas tienen esos efectos.
 
 ### Bloque 2 — Entender el flujo
 
-#### SE-184 — Lean, teoría de colas y límites de trabajo
+#### SE-P15-C004 — Lean, teoría de colas y límites de trabajo
 
 La espera crece de forma explosiva con la utilización y depende de la variabilidad y de los lotes. La clase compara una cola simulada con su fórmula, verifica la ley de Little en un tablero con límite de trabajo y mide cuánto añaden la variabilidad y los lotes con la misma carga.
 
-El estudiante entrega la medición de su flujo y un límite de trabajo justificado. `SE-185` usa esos datos como historia para estimar.
+El estudiante entrega la medición de su flujo y un límite de trabajo justificado. `SE-P15-C005` usa esos datos como historia para estimar.
 
 ### Bloque 3 — Estimar y planificar
 
-#### SE-185 — Estimación por tamaño, rango y evidencia histórica
+#### SE-P15-C005 — Estimación por tamaño, rango y evidencia histórica
 
 La suma de las estimaciones típicas no es la estimación típica del total. La clase calcula con qué frecuencia se cumple la suma de medianas, cuánto cubre realmente un intervalo del 80 % según la historia y cuánto se solapan las tallas.
 
-El estudiante comunica una estimación como rango con confianza, historia y supuestos. `SE-186` combina varias estimaciones en una red.
+El estudiante comunica una estimación como rango con confianza, historia y supuestos. `SE-P15-C006` combina varias estimaciones en una red.
 
-#### SE-186 — Planificación de entregas y gestión de dependencias
+#### SE-P15-C006 — Planificación de entregas y gestión de dependencias
 
 Con dependencias, el total se parece a un máximo. La clase mide la convergencia de caminos en redes anchas, la probabilidad de que lleguen a tiempo varias dependencias externas y el valor que entregan cuatro órdenes de trabajo.
 
-El estudiante entrega la red de la entrega con su plazo en forma de rango y sus dependencias con fecha de aviso. `SE-187` convierte esas incertidumbres en registros.
+El estudiante entrega la red de la entrega con su plazo en forma de rango y sus dependencias con fecha de aviso. `SE-P15-C007` convierte esas incertidumbres en registros.
 
 ### Bloque 4 — Gestionar la incertidumbre y la calidad del proceso
 
-#### SE-187 — Riesgos, supuestos, issues y decisiones
+#### SE-P15-C007 — Riesgos, supuestos, issues y decisiones
 
 Un plan mezcla cuatro cosas que merecen registros distintos. La clase mide qué esconde la exposición esperada cuando los riesgos comparten causa, cuánto cuesta descubrir tarde un supuesto según el orden de validación y qué ve y qué no un verificador de registros de decisión.
 
-El estudiante entrega los cuatro registros del plan con responsable y disparador. `SE-188` fija las puertas por las que pasa el trabajo.
+El estudiante entrega los cuatro registros del plan con responsable y disparador. `SE-P15-C008` fija las puertas por las que pasa el trabajo.
 
-#### SE-188 — Definition of Ready, Done y aceptación
+#### SE-P15-C008 — Definition of Ready, Done y aceptación
 
 Las puertas del proceso se justifican por los escapes que evitan y por lo que cuestan. La clase mide cuántos defectos se escapan según el número y la correlación de las comprobaciones, cuánto retrasa el refinamiento previo y qué atrapa un verificador de criterios.
 
-El estudiante entrega las definiciones por tipo de trabajo con el escape que justifica cada casilla. `SE-189` mide lo que ocurre al cruzarlas.
+El estudiante entrega las definiciones por tipo de trabajo con el escape que justifica cada casilla. `SE-P15-C009` mide lo que ocurre al cruzarlas.
 
-#### SE-189 — Métricas de flujo, calidad y resultados
+#### SE-P15-C009 — Métricas de flujo, calidad y resultados
 
 Una métrica informa una decisión o se infla. La clase compara los resúmenes de un tiempo con cola larga, simula una velocidad premiada y mide cuánto varía un percentil según el tamaño de la muestra.
 
-El estudiante entrega un tablero de cinco números con su decisión y su contrapeso. `SE-190` usa el tablero para decidir qué mejorar.
+El estudiante entrega un tablero de cinco números con su decisión y su contrapeso. `SE-P15-C010` usa el tablero para decidir qué mejorar.
 
 ### Bloque 5 — Mejorar, planificar e integrar
 
-#### SE-190 — Retrospectivas y mejora del sistema de trabajo
+#### SE-P15-C010 — Retrospectivas y mejora del sistema de trabajo
 
 La capacidad de mejora limita lo que se termina y los datos limitan lo que se concluye. La clase mide cuántas acciones se terminan según las acordadas, con qué frecuencia una prueba detecta una mejora real y declara una falsa, y qué intervenciones mueven una cola.
 
-El estudiante entrega una acción con hipótesis, señal, duración y criterio de abandono. `SE-191` integra todo en un taller.
+El estudiante entrega una acción con hipótesis, señal, duración y criterio de abandono. `SE-P15-C011` integra todo en un taller.
 
-#### SE-191 — Taller: planificar bajo incertidumbre explícita
+#### SE-P15-C011 — Taller: planificar bajo incertidumbre explícita
 
 Un pronóstico probabilístico solo vale si está calibrado. El taller comprueba la cobertura real de pronósticos de fecha, compara un margen por tarea con un colchón compartido y ordena los supuestos de un plan por sensibilidad.
 
-El estudiante entrega un plan comunicado como distribución con tres supuestos vigilados. `SE-192` lo convierte en un plan adaptativo.
+El estudiante entrega un plan comunicado como distribución con tres supuestos vigilados. `SE-P15-C012` lo convierte en un plan adaptativo.
 
-#### SE-192 — Proyecto: plan adaptativo con evidencia y guardrails
+#### SE-P15-C012 — Proyecto: plan adaptativo con evidencia y guardrails
 
 Toda regla de replanificación intercambia falsas alarmas por retraso. El proyecto mide seis reglas, valida un plan con 200 mutaciones y separa en mil proyectos el efecto de ordenar por valor del de prometer menos. La Parte 16 pasa a cómo se colabora sobre el código con Git.
 
@@ -148,22 +148,22 @@ El estudiante entrega el plan, la regla elegida con su costo, las barreras con s
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-181](../../classes/part-15-procesos-planificacion-y-estimacion/se-181-modelos-predictivos-iterativos-e-incrementales/) | Modelos predictivos, iterativos e incrementales | ¿Cada cuánto necesito saber si construyo lo correcto? | `model-log.md` con intervalo, corte y cruce |
-| [SE-182](../../classes/part-15-procesos-planificacion-y-estimacion/se-182-agile-como-principios-y-no-como-ceremonia/) | Agile como principios y no como ceremonia | ¿Qué práctica cambia una decisión y cuál es ritual? | `agile-log.md` con prácticas y ciclo |
-| [SE-183](../../classes/part-15-procesos-planificacion-y-estimacion/se-183-scrum-kanban-xp-y-shape-up/) | Scrum, Kanban, XP y Shape Up | ¿Qué política explica la espera y el fallo que observo? | `frameworks-log.md` con tres políticas |
-| [SE-184](../../classes/part-15-procesos-planificacion-y-estimacion/se-184-lean-teoria-de-colas-y-limites-de-trabajo/) | Lean, teoría de colas y límites de trabajo | ¿Qué determina cuánto espera un elemento? | `flow-log.md` con Little y límite |
-| [SE-185](../../classes/part-15-procesos-planificacion-y-estimacion/se-185-estimacion-por-tamano-rango-y-evidencia-historica/) | Estimación por tamaño, rango y evidencia | ¿Qué rango es creíble con la evidencia que tengo? | `estimation-log.md` con rango y cobertura |
-| [SE-186](../../classes/part-15-procesos-planificacion-y-estimacion/se-186-planificacion-de-entregas-y-gestion-de-dependencias/) | Planificación de entregas y dependencias | ¿Qué caminos y dependencias fijan la fecha? | `release-plan-log.md` con red y orden |
-| [SE-187](../../classes/part-15-procesos-planificacion-y-estimacion/se-187-riesgos-supuestos-issues-y-decisiones/) | Riesgos, supuestos, issues y decisiones | ¿Qué puede salir mal y quién lo mira? | `risk-log.md` con cuatro registros |
-| [SE-188](../../classes/part-15-procesos-planificacion-y-estimacion/se-188-definition-of-ready-done-y-aceptacion/) | Definition of Ready, Done y aceptación | ¿Qué riesgo evita cada puerta y qué cuesta? | `gates-log.md` con puertas por tipo |
-| [SE-189](../../classes/part-15-procesos-planificacion-y-estimacion/se-189-metricas-de-flujo-calidad-y-resultados/) | Métricas de flujo, calidad y resultados | ¿Qué decisión informa cada número? | `metrics-log.md` con tablero y contrapesos |
-| [SE-190](../../classes/part-15-procesos-planificacion-y-estimacion/se-190-retrospectivas-y-mejora-del-sistema-de-trabajo/) | Retrospectivas y mejora del sistema | ¿Qué cambio probaré y cómo sabré si funcionó? | `retro-log.md` con acción y criterio |
-| [SE-191](../../classes/part-15-procesos-planificacion-y-estimacion/se-191-taller-planificar-bajo-incertidumbre-explicita/) | Taller: planificar bajo incertidumbre | ¿Está calibrado mi pronóstico y qué supuesto vigilo? | `workshop-log.md` con calibración y sensibilidad |
-| [SE-192](../../classes/part-15-procesos-planificacion-y-estimacion/se-192-proyecto-plan-adaptativo-con-evidencia-y-guardrails/) | Proyecto: plan adaptativo con guardrails | ¿Qué regla me avisa a tiempo sin cambiar el plan por ruido? | `plan-log.md`, validador, regla y barreras |
+| [SE-P15-C001](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c001-modelos-predictivos-iterativos-e-incrementales/) | Modelos predictivos, iterativos e incrementales | ¿Cada cuánto necesito saber si construyo lo correcto? | `model-log.md` con intervalo, corte y cruce |
+| [SE-P15-C002](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c002-agile-como-principios-y-no-como-ceremonia/) | Agile como principios y no como ceremonia | ¿Qué práctica cambia una decisión y cuál es ritual? | `agile-log.md` con prácticas y ciclo |
+| [SE-P15-C003](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c003-scrum-kanban-xp-y-shape-up/) | Scrum, Kanban, XP y Shape Up | ¿Qué política explica la espera y el fallo que observo? | `frameworks-log.md` con tres políticas |
+| [SE-P15-C004](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c004-lean-teoria-de-colas-y-limites-de-trabajo/) | Lean, teoría de colas y límites de trabajo | ¿Qué determina cuánto espera un elemento? | `flow-log.md` con Little y límite |
+| [SE-P15-C005](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c005-estimacion-por-tamano-rango-y-evidencia-historica/) | Estimación por tamaño, rango y evidencia | ¿Qué rango es creíble con la evidencia que tengo? | `estimation-log.md` con rango y cobertura |
+| [SE-P15-C006](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c006-planificacion-de-entregas-y-gestion-de-dependencias/) | Planificación de entregas y dependencias | ¿Qué caminos y dependencias fijan la fecha? | `release-plan-log.md` con red y orden |
+| [SE-P15-C007](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c007-riesgos-supuestos-issues-y-decisiones/) | Riesgos, supuestos, issues y decisiones | ¿Qué puede salir mal y quién lo mira? | `risk-log.md` con cuatro registros |
+| [SE-P15-C008](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c008-definition-of-ready-done-y-aceptacion/) | Definition of Ready, Done y aceptación | ¿Qué riesgo evita cada puerta y qué cuesta? | `gates-log.md` con puertas por tipo |
+| [SE-P15-C009](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c009-metricas-de-flujo-calidad-y-resultados/) | Métricas de flujo, calidad y resultados | ¿Qué decisión informa cada número? | `metrics-log.md` con tablero y contrapesos |
+| [SE-P15-C010](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/) | Retrospectivas y mejora del sistema | ¿Qué cambio probaré y cómo sabré si funcionó? | `retro-log.md` con acción y criterio |
+| [SE-P15-C011](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/) | Taller: planificar bajo incertidumbre | ¿Está calibrado mi pronóstico y qué supuesto vigilo? | `workshop-log.md` con calibración y sensibilidad |
+| [SE-P15-C012](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c012-proyecto-plan-adaptativo-con-evidencia-y-guardrails/) | Proyecto: plan adaptativo con guardrails | ¿Qué regla me avisa a tiempo sin cambiar el plan por ruido? | `plan-log.md`, validador, regla y barreras |
 
 ## Proyecto integrador
 
-El proyecto **SE-192** entrega un plan adaptativo con objetivo, supuestos con responsable y fecha, rangos con confianza calibrados, disparadores con señal, umbral, ventana y responsable, barreras con comprobación, métricas con definición y fecha de revisión, además de la simulación que muestra el costo de la regla elegida y la separación entre ordenar por valor y prometer menos. Se acompaña de los límites declarados: qué cambios de sentido no detecta el validador y qué parte del plan no se comprobó con proyectos reales.
+El proyecto **SE-P15-C012** entrega un plan adaptativo con objetivo, supuestos con responsable y fecha, rangos con confianza calibrados, disparadores con señal, umbral, ventana y responsable, barreras con comprobación, métricas con definición y fecha de revisión, además de la simulación que muestra el costo de la regla elegida y la separación entre ordenar por valor y prometer menos. Se acompaña de los límites declarados: qué cambios de sentido no detecta el validador y qué parte del plan no se comprobó con proyectos reales.
 
 ## Criterios de salida
 

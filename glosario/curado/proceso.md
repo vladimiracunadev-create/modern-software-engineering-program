@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **proceso** es una instancia en ejecución de un programa, con espacio de direcciones propio, identificador, credenciales, descriptores o manejadores, entorno y estado planificable (`SE-019`, `SE-028`). `SE-253` lo precisa para aplicaciones móviles y de escritorio: la unidad de ejecución que el sistema operativo crea y puede terminar; contiene la memoria de la aplicación y no equivale a una ventana. Un *programa* es la descripción en un archivo; el proceso es su ejecución.
+Un **proceso** es una instancia en ejecución de un programa, con espacio de direcciones propio, identificador, credenciales, descriptores o manejadores, entorno y estado planificable (`SE-P01-C007`, `SE-P02-C004`). `SE-P21-C001` lo precisa para aplicaciones móviles y de escritorio: la unidad de ejecución que el sistema operativo crea y puede terminar; contiene la memoria de la aplicación y no equivale a una ventana. Un *programa* es la descripción en un archivo; el proceso es su ejecución.
 
 ## Por qué importa
 
@@ -10,9 +10,9 @@ Es la unidad de aislamiento y de administración del sistema operativo: se lanza
 
 ## Cómo funciona
 
-Un archivo de programa puede originar múltiples procesos. Cada uno posee espacio de direcciones virtual, identificador, recursos y estado administrado por el sistema (`SE-019`). El aislamiento limita el acceso accidental a la memoria de otro, pero no es una frontera de seguridad absoluta sin permisos y controles. Un proceso puede contener varios hilos que comparten su memoria. Termina con un código de salida que comunica el resultado al proceso padre (`SE-028`).
+Un archivo de programa puede originar múltiples procesos. Cada uno posee espacio de direcciones virtual, identificador, recursos y estado administrado por el sistema (`SE-P01-C007`). El aislamiento limita el acceso accidental a la memoria de otro, pero no es una frontera de seguridad absoluta sin permisos y controles. Un proceso puede contener varios hilos que comparten su memoria. Termina con un código de salida que comunica el resultado al proceso padre (`SE-P02-C004`).
 
-En plataformas móviles (`SE-253`), el sistema puede terminar procesos en segundo plano para recuperar memoria sin aviso. Por eso lo que importa debe guardarse en disco al pasar a segundo plano y restaurarse en el arranque.
+En plataformas móviles (`SE-P21-C001`), el sistema puede terminar procesos en segundo plano para recuperar memoria sin aviso. Por eso lo que importa debe guardarse en disco al pasar a segundo plano y restaurarse en el arranque.
 
 ## Ejemplo
 
@@ -22,13 +22,13 @@ r = subprocess.run([sys.executable, "-c", "print('hola')"], capture_output=True,
 print(r.returncode, r.stdout)   # proceso hijo con su propia memoria y su propio código de salida
 ```
 
-En `SE-253`, el texto de un borrador desaparece al volver a la aplicación porque el estado vivía solo en memoria y el sistema terminó el proceso.
+En `SE-P21-C001`, el texto de un borrador desaparece al volver a la aplicación porque el estado vivía solo en memoria y el sistema terminó el proceso.
 
 ## Errores y confusiones comunes
 
-- **Programa igual a proceso.** Causa: se confunde archivo con ejecución; corrección: distinguir descripción e instancia (`SE-019`).
-- **El texto del borrador desaparece al volver a la aplicación.** Causa: el estado vivía solo en memoria; corrección: guardar en disco al pasar a segundo plano y restaurar al arrancar (`SE-253`).
-- **Medir CPU como si fuera espera.** El tiempo de CPU aproxima el trabajo ejecutado por el proceso, no la espera externa (`SE-019`).
+- **Programa igual a proceso.** Causa: se confunde archivo con ejecución; corrección: distinguir descripción e instancia (`SE-P01-C007`).
+- **El texto del borrador desaparece al volver a la aplicación.** Causa: el estado vivía solo en memoria; corrección: guardar en disco al pasar a segundo plano y restaurar al arrancar (`SE-P21-C001`).
+- **Medir CPU como si fuera espera.** El tiempo de CPU aproxima el trabajo ejecutado por el proceso, no la espera externa (`SE-P01-C007`).
 
 ## Límites y cuándo no aplica
 

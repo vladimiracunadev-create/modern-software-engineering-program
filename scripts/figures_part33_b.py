@@ -1,4 +1,4 @@
-"""Figures for SE-403 to SE-408 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P33-C007 to SE-P33-C012 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, fmt_exact, grouped_bars, heatmap, line_chart, percentile_intervals, scatter, stacked_bars
@@ -8,7 +8,7 @@ from figures_part45_a import flow
 SINT = "Modelo sintético con semilla fija; Windows y Ubuntu (WSL2) con cifras idénticas. Los parámetros son supuestos del autor."
 
 
-# ---------------------------------------------------------------- SE-403
+# ---------------------------------------------------------------- SE-P33-C007
 def se355_radio() -> Fig:
     return scatter(
         "Un error cometido en desarrollo o preproducción (20 000 ensayos): ¿llega a producción y cuánto daña?",
@@ -47,7 +47,7 @@ def se355_toxicas() -> Fig:
                 label_w=120, width=900, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-404
+# ---------------------------------------------------------------- SE-P33-C008
 def se356_politicas() -> Fig:
     return scatter(
         "Siete días de tráfico con picos: demanda sin atender frente a instancias-hora, según la política",
@@ -90,7 +90,7 @@ def se356_compromiso() -> Fig:
                 label_w=290, width=960, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-405
+# ---------------------------------------------------------------- SE-P33-C009
 def se357_disponibilidad() -> Fig:
     return grouped_bars(
         "Minutos de caída al año al combinar dos proveedores que fallan de forma independiente",
@@ -124,7 +124,7 @@ def se357_gravedad() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-406
+# ---------------------------------------------------------------- SE-P33-C010
 def se358_camino() -> Fig:
     return percentile_intervals(
         "Crear un primer servicio listo para producción: horas hasta terminar, mediana y percentil 90 (20 000 ensayos por fila)",
@@ -161,7 +161,7 @@ def se358_verificador() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-407
+# ---------------------------------------------------------------- SE-P33-C011
 def se359_cortes() -> Fig:
     return heatmap(
         "Una creación de 12 recursos interrumpida en cada paso: restos sin rastro y conflictos al reintentar",
@@ -197,7 +197,7 @@ def se359_barrido() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-408
+# ---------------------------------------------------------------- SE-P33-C012
 def se360_hashes() -> Fig:
     return flow(
         "SHA-256 del mismo paquete de 12 archivos construido en Windows y en Ubuntu, cada vez con más normalización",
@@ -234,22 +234,22 @@ def se360_olvidados() -> Fig:
 
 
 FIGURES = {
-    "se-403-radio-de-un-error-segun-las-cuentas.svg": se355_radio,
-    "se-403-divergencia-entre-entornos.svg": se355_divergencia,
-    "se-403-combinaciones-toxicas-de-permisos.svg": se355_toxicas,
-    "se-404-politicas-de-escalado.svg": se356_politicas,
-    "se-404-latencia-segun-la-utilizacion.svg": se356_cola,
-    "se-404-nivel-de-compromiso-y-coste.svg": se356_compromiso,
-    "se-405-disponibilidad-segun-la-composicion.svg": se357_disponibilidad,
-    "se-405-interseccion-de-funciones.svg": se357_interseccion,
-    "se-405-tiempo-y-coste-de-mover-datos.svg": se357_gravedad,
-    "se-406-camino-dorado-frente-a-pasos-manuales.svg": se358_camino,
-    "se-406-cola-del-equipo-de-plataforma.svg": se358_cola,
-    "se-406-lo-que-el-verificador-ve-y-no-ve.svg": se358_verificador,
-    "se-407-cortes-y-huerfanos.svg": se359_cortes,
-    "se-407-orden-de-destruccion.svg": se359_destruccion,
-    "se-407-barrido-por-etiquetas.svg": se359_barrido,
-    "se-408-hashes-entre-sistemas.svg": se360_hashes,
-    "se-408-validador-del-paquete.svg": se360_validador,
-    "se-408-entornos-olvidados.svg": se360_olvidados,
+    "se-p33-c007-radio-de-un-error-segun-las-cuentas.svg": se355_radio,
+    "se-p33-c007-divergencia-entre-entornos.svg": se355_divergencia,
+    "se-p33-c007-combinaciones-toxicas-de-permisos.svg": se355_toxicas,
+    "se-p33-c008-politicas-de-escalado.svg": se356_politicas,
+    "se-p33-c008-latencia-segun-la-utilizacion.svg": se356_cola,
+    "se-p33-c008-nivel-de-compromiso-y-coste.svg": se356_compromiso,
+    "se-p33-c009-disponibilidad-segun-la-composicion.svg": se357_disponibilidad,
+    "se-p33-c009-interseccion-de-funciones.svg": se357_interseccion,
+    "se-p33-c009-tiempo-y-coste-de-mover-datos.svg": se357_gravedad,
+    "se-p33-c010-camino-dorado-frente-a-pasos-manuales.svg": se358_camino,
+    "se-p33-c010-cola-del-equipo-de-plataforma.svg": se358_cola,
+    "se-p33-c010-lo-que-el-verificador-ve-y-no-ve.svg": se358_verificador,
+    "se-p33-c011-cortes-y-huerfanos.svg": se359_cortes,
+    "se-p33-c011-orden-de-destruccion.svg": se359_destruccion,
+    "se-p33-c011-barrido-por-etiquetas.svg": se359_barrido,
+    "se-p33-c012-hashes-entre-sistemas.svg": se360_hashes,
+    "se-p33-c012-validador-del-paquete.svg": se360_validador,
+    "se-p33-c012-entornos-olvidados.svg": se360_olvidados,
 }

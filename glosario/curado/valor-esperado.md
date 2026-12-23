@@ -2,11 +2,11 @@
 
 ## Definición
 
-**Valor esperado** tiene dos sentidos en el programa, no relacionados entre sí. En `SE-534` (gestión de riesgos) es la suma de los resultados posibles ponderados por su probabilidad. En `SE-479` (cadena de suministro) es el dato (clave, constructor, repositorio, secuencia) que el verificador conoce *por fuera* del release que está comprobando.
+**Valor esperado** tiene dos sentidos en el programa, no relacionados entre sí. En `SE-P44-C006` (gestión de riesgos) es la suma de los resultados posibles ponderados por su probabilidad. En `SE-P39-C011` (cadena de suministro) es el dato (clave, constructor, repositorio, secuencia) que el verificador conoce *por fuera* del release que está comprobando.
 
 ## Por qué importa
 
-En riesgos, ordenar por valor esperado evita mitigar lo que no pesa: `SE-534` señala que una matriz con celdas que agrupan valores muy distintos hace elegir mal. En verificación de releases, que el valor esperado provenga de fuera es lo que da sentido a la comprobación.
+En riesgos, ordenar por valor esperado evita mitigar lo que no pesa: `SE-P44-C006` señala que una matriz con celdas que agrupan valores muy distintos hace elegir mal. En verificación de releases, que el valor esperado provenga de fuera es lo que da sentido a la comprobación.
 
 ## Cómo funciona
 
@@ -16,7 +16,7 @@ En riesgos, ordenar por valor esperado evita mitigar lo que no pesa: `SE-534` se
 
 ## Ejemplo
 
-`SE-479`: el equipo de seguridad guarda clave pública, nombre del producto, constructor y repositorio en configuración versionada obtenida del contrato, y registra la secuencia más alta aceptada para rechazar un release antiguo. `SE-534`: se generan carteras de treinta riesgos y se cuenta en cuántas el riesgo de mayor valor esperado no está entre los cinco que elige la matriz.
+`SE-P39-C011`: el equipo de seguridad guarda clave pública, nombre del producto, constructor y repositorio en configuración versionada obtenida del contrato, y registra la secuencia más alta aceptada para rechazar un release antiguo. `SE-P44-C006`: se generan carteras de treinta riesgos y se cuenta en cuántas el riesgo de mayor valor esperado no está entre los cinco que elige la matriz.
 
 ## Errores y confusiones comunes
 

@@ -1,4 +1,4 @@
-"""Figures for SE-157 to SE-162 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P13-C001 to SE-P13-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, line_chart
@@ -9,7 +9,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), salvo los tiempos indicados."
 
 
-# ---------------------------------------------------------------- SE-157
+# ---------------------------------------------------------------- SE-P13-C001
 def se157_interpretaciones() -> Fig:
     items = [
         ("1 ejemplo típico: 48 h tarde, nota 80", 8, "coral", "8 de 16"),
@@ -52,7 +52,7 @@ def se157_deteccion() -> Fig:
                 label_w=430, width=1100, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-158
+# ---------------------------------------------------------------- SE-P13-C002
 def se158_mutantes() -> Fig:
     items = [
         ("3 ejemplos de camino feliz", 3, "coral", "3 de 9"),
@@ -94,7 +94,7 @@ def se158_pares() -> Fig:
                 label_w=380, width=1040, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-159
+# ---------------------------------------------------------------- SE-P13-C003
 def se159_contratos() -> Fig:
     return grouped_bars(
         'Nueve mutantes de una clase con contratos: pruebas de ejemplo frente a contratos',
@@ -131,7 +131,7 @@ def se159_distancia() -> Fig:
                 label_w=400, width=1060, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-160
+# ---------------------------------------------------------------- SE-P13-C004
 def se160_defectos() -> Fig:
     return grouped_bars(
         'Comprobador de un modelo de ocho entidades: qué defectos ve',
@@ -162,7 +162,7 @@ def se160_normalizacion() -> Fig:
         note='La normalización elimina una clase de inconsistencia a cambio de uniones al leer. Los tamaños son de este generador sintético (SQLite 3.45.3 en Windows y 3.45.1 en Ubuntu, mismas cifras) y no se extrapolan a un sistema real.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-161
+# ---------------------------------------------------------------- SE-P13-C005
 def se161_contraejemplo() -> Fig:
     f = Fig(1000, 330, "Contraejemplo mínimo hallado por búsqueda en anchura",
             "Diagrama de una traza de cuatro pasos: pendiente, enviada, calificada, publicada y, tras apelar, enviada con la nota todavía puesta, lo que viola el invariante de que una entrega enviada no tiene nota.")
@@ -209,7 +209,7 @@ def se161_carrera() -> Fig:
                 label_w=400, width=1060, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-162
+# ---------------------------------------------------------------- SE-P13-C006
 def se162_semantica() -> Fig:
     items = [
         ("Documentos válidos según el esquema", 5000, "teal", "5 000 de 5 000"),
@@ -247,22 +247,22 @@ def se162_regex() -> Fig:
 
 
 FIGURES = {
-    "se-157-interpretaciones-que-sobreviven.svg": se157_interpretaciones,
-    "se-157-mutaciones-de-una-tabla-de-decision.svg": se157_tabla,
-    "se-157-aleatorio-frente-a-exhaustivo.svg": se157_deteccion,
-    "se-158-mutantes-segun-la-suite.svg": se158_mutantes,
-    "se-158-pasos-indefinidos-y-ambiguos.svg": se158_gherkin,
-    "se-158-producto-completo-frente-a-pares.svg": se158_pares,
-    "se-159-pruebas-de-ejemplo-frente-a-contratos.svg": se159_contratos,
-    "se-159-subtipado-conductual.svg": se159_subtipos,
-    "se-159-cuando-comprobar-el-invariante.svg": se159_distancia,
-    "se-160-defectos-que-ve-el-comprobador.svg": se160_defectos,
-    "se-160-deriva-modelo-codigo.svg": se160_deriva,
-    "se-160-normalizacion-en-sqlite.svg": se160_normalizacion,
-    "se-161-contraejemplo-minimo.svg": se161_contraejemplo,
-    "se-161-explosion-de-estados.svg": se161_explosion,
-    "se-161-actualizacion-perdida.svg": se161_carrera,
-    "se-162-esquema-valido-no-implica-correcto.svg": se162_semantica,
-    "se-162-esquema-abierto-o-cerrado.svg": se162_abierto_cerrado,
-    "se-162-expresion-regular-con-retroceso.svg": se162_regex,
+    "se-p13-c001-interpretaciones-que-sobreviven.svg": se157_interpretaciones,
+    "se-p13-c001-mutaciones-de-una-tabla-de-decision.svg": se157_tabla,
+    "se-p13-c001-aleatorio-frente-a-exhaustivo.svg": se157_deteccion,
+    "se-p13-c002-mutantes-segun-la-suite.svg": se158_mutantes,
+    "se-p13-c002-pasos-indefinidos-y-ambiguos.svg": se158_gherkin,
+    "se-p13-c002-producto-completo-frente-a-pares.svg": se158_pares,
+    "se-p13-c003-pruebas-de-ejemplo-frente-a-contratos.svg": se159_contratos,
+    "se-p13-c003-subtipado-conductual.svg": se159_subtipos,
+    "se-p13-c003-cuando-comprobar-el-invariante.svg": se159_distancia,
+    "se-p13-c004-defectos-que-ve-el-comprobador.svg": se160_defectos,
+    "se-p13-c004-deriva-modelo-codigo.svg": se160_deriva,
+    "se-p13-c004-normalizacion-en-sqlite.svg": se160_normalizacion,
+    "se-p13-c005-contraejemplo-minimo.svg": se161_contraejemplo,
+    "se-p13-c005-explosion-de-estados.svg": se161_explosion,
+    "se-p13-c005-actualizacion-perdida.svg": se161_carrera,
+    "se-p13-c006-esquema-valido-no-implica-correcto.svg": se162_semantica,
+    "se-p13-c006-esquema-abierto-o-cerrado.svg": se162_abierto_cerrado,
+    "se-p13-c006-expresion-regular-con-retroceso.svg": se162_regex,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-355 to SE-360 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P29-C007 to SE-P29-C012 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -10,7 +10,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos con semilla fija; SQLite 3.45 en Windows y Ubuntu (WSL2); cifras idénticas salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-355
+# ---------------------------------------------------------------- SE-P29-C007
 def se319_replicas() -> Fig:
     return grouped_bars(
         "Lecturas obsoletas tras una escritura propia: réplicas asíncronas y cuórum (100 000 y 60 000 pruebas)",
@@ -52,7 +52,7 @@ def se319_sesgo() -> Fig:
                 label_w=430, width=960, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-356
+# ---------------------------------------------------------------- SE-P29-C008
 def se320_politicas() -> Fig:
     return line_chart(
         "Lecturas obsoletas frente a aciertos según la política de caché (200 000 operaciones, 5 % escrituras)",
@@ -91,7 +91,7 @@ def se320_carrera() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-357
+# ---------------------------------------------------------------- SE-P29-C009
 def se321_perdida() -> Fig:
     items = [
         ("Copia diaria", 723.1, "coral", "723 min de media (máx. 1 440)"),
@@ -129,7 +129,7 @@ def se321_niveles() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-358
+# ---------------------------------------------------------------- SE-P29-C010
 def se322_restos() -> Fig:
     return grouped_bars(
         "Ocurrencias de un valor identificable en el archivo tras borrar la mitad de 2 000 filas",
@@ -164,7 +164,7 @@ def se322_unicidad() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-359
+# ---------------------------------------------------------------- SE-P29-C011
 def se323_analizador() -> Fig:
     nombres = ["Añadir columna NOT NULL sin valor por defecto", "Quitar una columna", "Renombrar una columna", "UPDATE sin WHERE",
                "Crear un índice que bloquea escrituras", "Sin plan de reversión", "Sin tiempo máximo de espera de bloqueo",
@@ -208,7 +208,7 @@ def se323_cortes() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-360
+# ---------------------------------------------------------------- SE-P29-C012
 def se324_validador() -> Fig:
     nombres = ["Campo del respaldo ausente", "Migración sin down", "RPO objetivo menor que el intervalo de copia", "Copia en el mismo volumen que los datos",
                "Prueba de restauración vencida (más de 90 días)", "Retención mayor que el plazo legal", "Responsable colectivo",
@@ -254,22 +254,22 @@ def se324_retencion() -> Fig:
 
 
 FIGURES = {
-    "se-355-lecturas-obsoletas-y-cuorum.svg": se319_replicas,
-    "se-355-claves-que-se-mueven.svg": se319_movimiento,
-    "se-355-sesgo-de-carga-por-clave.svg": se319_sesgo,
-    "se-356-politicas-de-cache.svg": se320_politicas,
-    "se-356-estampida-tras-expirar.svg": se320_estampida,
-    "se-356-carrera-de-invalidacion.svg": se320_carrera,
-    "se-357-perdida-segun-el-intervalo.svg": se321_perdida,
-    "se-357-copia-en-caliente.svg": se321_caliente,
-    "se-357-niveles-de-verificacion.svg": se321_niveles,
-    "se-358-restos-tras-borrar.svg": se322_restos,
-    "se-358-retencion-y-datos-vencidos.svg": se322_retencion,
-    "se-358-personas-unicas.svg": se322_unicidad,
-    "se-359-analizador-de-migraciones.svg": se323_analizador,
-    "se-359-ensayo-en-datos-reales.svg": se323_ensayo,
-    "se-359-cortes-durante-una-migracion.svg": se323_cortes,
-    "se-360-validador-del-paquete-de-datos.svg": se324_validador,
-    "se-360-un-mes-con-dos-incidentes.svg": se324_mes,
-    "se-360-coste-de-retener-respaldos.svg": se324_retencion,
+    "se-p29-c007-lecturas-obsoletas-y-cuorum.svg": se319_replicas,
+    "se-p29-c007-claves-que-se-mueven.svg": se319_movimiento,
+    "se-p29-c007-sesgo-de-carga-por-clave.svg": se319_sesgo,
+    "se-p29-c008-politicas-de-cache.svg": se320_politicas,
+    "se-p29-c008-estampida-tras-expirar.svg": se320_estampida,
+    "se-p29-c008-carrera-de-invalidacion.svg": se320_carrera,
+    "se-p29-c009-perdida-segun-el-intervalo.svg": se321_perdida,
+    "se-p29-c009-copia-en-caliente.svg": se321_caliente,
+    "se-p29-c009-niveles-de-verificacion.svg": se321_niveles,
+    "se-p29-c010-restos-tras-borrar.svg": se322_restos,
+    "se-p29-c010-retencion-y-datos-vencidos.svg": se322_retencion,
+    "se-p29-c010-personas-unicas.svg": se322_unicidad,
+    "se-p29-c011-analizador-de-migraciones.svg": se323_analizador,
+    "se-p29-c011-ensayo-en-datos-reales.svg": se323_ensayo,
+    "se-p29-c011-cortes-durante-una-migracion.svg": se323_cortes,
+    "se-p29-c012-validador-del-paquete-de-datos.svg": se324_validador,
+    "se-p29-c012-un-mes-con-dos-incidentes.svg": se324_mes,
+    "se-p29-c012-coste-de-retener-respaldos.svg": se324_retencion,
 }

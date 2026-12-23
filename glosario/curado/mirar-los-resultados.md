@@ -2,7 +2,7 @@
 
 ## Definición
 
-**Mirar los resultados** (en la literatura, *peeking*) es la decisión de cuándo analizar los datos de un experimento. Si se hace repetidamente y se detiene la prueba al primer resultado favorable, el error real supera al nominal (SE-127). El término alude al hábito, no a una técnica estadística.
+**Mirar los resultados** (en la literatura, *peeking*) es la decisión de cuándo analizar los datos de un experimento. Si se hace repetidamente y se detiene la prueba al primer resultado favorable, el error real supera al nominal (SE-P10-C007). El término alude al hábito, no a una técnica estadística.
 
 ## Por qué importa
 
@@ -12,7 +12,7 @@ Es una de las causas más comunes de «ganadores» que no se reproducen. Un equi
 
 Un p-valor está calibrado para un **único análisis planificado**: su garantía (probabilidad de falso positivo del 5 %, por ejemplo) vale si se calcula una vez, con tamaño fijado de antemano. Si se calcula cada día y se detiene al primer «significativo», se da al azar muchas oportunidades de cruzar el umbral, y la probabilidad de que alguna de las miradas lo cruce sea mucho mayor que 5 %. Es el mismo problema de comparaciones múltiples, repartido en el tiempo.
 
-SE-127 ofrece dos salidas: **fijar de antemano el tamaño y mirar una sola vez**, o usar **métodos secuenciales** diseñados para monitorear (con umbrales que se ajustan en cada mirada). Lo que no vale es mirar libremente y aplicar la prueba clásica. La disciplina se materializa en el plan del experimento: la hipótesis, la diferencia mínima relevante, el tamaño por rama y la potencia, el calendario de análisis (una mirada o un método secuencial declarado), la población, el criterio de asignación, el intervalo esperado y las decisiones asociadas a cada resultado posible. El plan se fecha antes de empezar y no se reescribe después de mirar los datos.
+SE-P10-C007 ofrece dos salidas: **fijar de antemano el tamaño y mirar una sola vez**, o usar **métodos secuenciales** diseñados para monitorear (con umbrales que se ajustan en cada mirada). Lo que no vale es mirar libremente y aplicar la prueba clásica. La disciplina se materializa en el plan del experimento: la hipótesis, la diferencia mínima relevante, el tamaño por rama y la potencia, el calendario de análisis (una mirada o un método secuencial declarado), la población, el criterio de asignación, el intervalo esperado y las decisiones asociadas a cada resultado posible. El plan se fecha antes de empezar y no se reescribe después de mirar los datos.
 
 ## Ejemplo
 

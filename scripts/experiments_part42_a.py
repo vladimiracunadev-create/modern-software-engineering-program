@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-507 a SE-511 (ingeniería del caos: demostrar, medir, diseñar e inyectar).
+"""Experimentos de las clases SE-P42-C003 a SE-P42-C007 (ingeniería del caos: demostrar, medir, diseñar e inyectar).
 
 Casi todo corre en tiempo virtual con ``experiments_part42_sim`` y semillas fijas: no hay reloj, red ni
 servidor reales. La excepción es ``e509_proxy_real``, que mide sockets reales en la máquina local.
@@ -39,7 +39,7 @@ SEEDS = (1, 2, 3)
 RATE = 90.0
 
 
-# ---------------------------------------------------------------- SE-507
+# ---------------------------------------------------------------- SE-P42-C003
 @cache
 def e507_declarada() -> dict:
     """Seis fallas contra cinco configuraciones que declaran resiliencia."""
@@ -76,7 +76,7 @@ def e507_serie() -> dict:
     return {"serie": out, "ventana s": 10}
 
 
-# ---------------------------------------------------------------- SE-505
+# ---------------------------------------------------------------- SE-P42-C001
 def _sli_fast(res, a: float, b: float, thr_ms: float = 120.0) -> float:
     idx = [i for i, t in enumerate(res.t0) if a <= t < b]
     if not idx:
@@ -123,7 +123,7 @@ def e505_estado_estable(reps: int = 24) -> dict:
     return {"tasa": RATE, "estado estable": stats, "reglas": rules, "sli base": base_mean, "sli con efecto": deg_mean, "ventanas": {w: len(windows[w]) for w in lengths}, "referencia": {"media": mu, "desv": sd}}
 
 
-# ---------------------------------------------------------------- SE-506
+# ---------------------------------------------------------------- SE-P42-C002
 def _ztest_p(k1: int, n1: int, k0: int, n0: int) -> float:
     if n1 == 0 or n0 == 0:
         return 1.0
@@ -191,7 +191,7 @@ def e506_radio(reps: int = 60) -> dict:
     return {"tasa": RATE, "filas": rows, "aborto": abort}
 
 
-# ---------------------------------------------------------------- SE-508
+# ---------------------------------------------------------------- SE-P42-C004
 @cache
 def e508_firmas() -> dict:
     """Qué señal mueve cada tipo de falla (huella de la falla)."""
@@ -258,7 +258,7 @@ def e508_disco(seed: int = 5082) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- SE-509 (medición real)
+# ---------------------------------------------------------------- SE-P42-C005 (medición real)
 class _Backend(BaseHTTPRequestHandler):
     def do_GET(self):  # noqa: N802
         body = b"ok"
@@ -354,7 +354,7 @@ def e509_proxy_real(n: int = 30, timeout: float = 0.3) -> dict:
 
 
 
-# ---------------------------------------------------------------- SE-510
+# ---------------------------------------------------------------- SE-P42-C006
 @cache
 def e510_replicacion(n: int = 20_000, seed: int = 512) -> dict:
     """Pérdida de escrituras confirmadas al caer el primario con replicación asíncrona, semisíncrona y síncrona."""

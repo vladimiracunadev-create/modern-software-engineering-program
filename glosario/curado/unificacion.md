@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **unificación** es el mecanismo central de la programación lógica: dados dos términos, **busca una sustitución de variables que los haga idénticos** (`SE-078`). Si existe, los términos *unifican* y la sustitución resultante liga las variables; si no, fallan. No es una asignación ni una comparación: es una **resolución simultánea de ecuaciones entre estructuras**, y por eso una misma relación puede usarse como entrada y como salida. El término pertenece a la lógica y la demostración automática; el programa lo estudia en su forma de Prolog.
+La **unificación** es el mecanismo central de la programación lógica: dados dos términos, **busca una sustitución de variables que los haga idénticos** (`SE-P06-C006`). Si existe, los términos *unifican* y la sustitución resultante liga las variables; si no, fallan. No es una asignación ni una comparación: es una **resolución simultánea de ecuaciones entre estructuras**, y por eso una misma relación puede usarse como entrada y como salida. El término pertenece a la lógica y la demostración automática; el programa lo estudia en su forma de Prolog.
 
 ## Por qué importa
 
@@ -17,11 +17,11 @@ El algoritmo compara dos términos y construye una sustitución:
 - Dos **estructuras** (`f(a, b)` y `g(c)`) unifican si tienen el mismo **funtor** y la misma **aridad** y sus argumentos unifican uno a uno, acumulando la sustitución.
 - Si algo no encaja, **falla**.
 
-Una variable lógica no se reasigna: queda **vinculada dentro de una rama de búsqueda**. Cuando la búsqueda retrocede (por un fallo), esos vínculos se deshacen y se prueba otra alternativa. Existe una sutileza, la **comprobación de ocurrencia** (*occurs check*): al unificar `X` con `f(X)`, la sustitución correcta no existe, porque `X` sería un término infinito (`f(f(f(...)))`). Muchos sistemas la omiten por defecto por costo; `SE-078` observa que el resolvedor mínimo del curso la omite, y que SWI-Prolog ofrece `unify_with_occurs_check/2` para exigirla. Qué términos se admiten depende entonces del sistema, y no conviene extrapolar desde el pseudocódigo.
+Una variable lógica no se reasigna: queda **vinculada dentro de una rama de búsqueda**. Cuando la búsqueda retrocede (por un fallo), esos vínculos se deshacen y se prueba otra alternativa. Existe una sutileza, la **comprobación de ocurrencia** (*occurs check*): al unificar `X` con `f(X)`, la sustitución correcta no existe, porque `X` sería un término infinito (`f(f(f(...)))`). Muchos sistemas la omiten por defecto por costo; `SE-P06-C006` observa que el resolvedor mínimo del curso la omite, y que SWI-Prolog ofrece `unify_with_occurs_check/2` para exigirla. Qué términos se admiten depende entonces del sistema, y no conviene extrapolar desde el pseudocódigo.
 
 ## Ejemplo
 
-`SE-078` ejecutó tres casos:
+`SE-P06-C006` ejecutó tres casos:
 
 ```text
 f(A, 2)  con  f(1, B)   -> éxito: A = 1, B = 2  (la misma relación sirve de entrada y de salida)

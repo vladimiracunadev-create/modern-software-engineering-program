@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-268: prioridades fijas frente a plazo más cercano (EDF) bajo sobrecarga.
+"""Experimento de ampliación de SE-P22-C004: prioridades fijas frente a plazo más cercano (EDF) bajo sobrecarga.
 
 Simulación discreta (una unidad de tiempo por paso), conjuntos sintéticos con semilla fija, solo biblioteca estándar.
 Uso: python scripts/experiments_part22_ext.py   (imprime una línea JSON)

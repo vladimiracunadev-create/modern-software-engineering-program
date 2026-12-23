@@ -1,4 +1,4 @@
-"""Figures for SE-523 to SE-528 (modernization of a legacy grading module: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P43-C007 to SE-P43-C012 (modernization of a legacy grading module: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
-# ---------------------------------------------------------------- SE-523
+# ---------------------------------------------------------------- SE-P43-C007
 def se439_tamano_de_lote() -> Fig:
     return line_chart(
         "Relleno de 200 000 filas con 50 escrituras por segundo concurrentes: duración del relleno frente a espera de una escritura",
@@ -22,7 +22,7 @@ def se439_tamano_de_lote() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-523
+# ---------------------------------------------------------------- SE-P43-C007
 def se439_relleno_que_pisa() -> Fig:
     return grouped_bars(
         "Relleno de 20 000 filas en lotes de 1 000 con un 2 % de filas modificadas por la aplicación entre lectura y escritura",
@@ -34,7 +34,7 @@ def se439_relleno_que_pisa() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-523
+# ---------------------------------------------------------------- SE-P43-C007
 def se439_metadatos_y_reconstruccion() -> Fig:
     return grouped_bars(
         "Costo de cambios de esquema sobre 200 000 filas en SQLite",
@@ -46,7 +46,7 @@ def se439_metadatos_y_reconstruccion() -> Fig:
         note_kind="gold", foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-524
+# ---------------------------------------------------------------- SE-P43-C008
 def se440_tres_formas_de_escribir_dos_veces() -> Fig:
     return line_chart(
         "Claves distintas entre dos almacenes tras 100 000 escrituras sobre 20 000 claves, según la tasa de fallo del segundo",
@@ -59,7 +59,7 @@ def se440_tres_formas_de_escribir_dos_veces() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-524
+# ---------------------------------------------------------------- SE-P43-C008
 def se440_costo_de_detectar() -> Fig:
     return line_chart(
         "Filas leídas hasta detectar divergencias entre 100 000 filas (media de 300 corridas)",
@@ -72,7 +72,7 @@ def se440_costo_de_detectar() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-524
+# ---------------------------------------------------------------- SE-P43-C008
 def se440_matriz_de_compatibilidad() -> Fig:
     changes = ["Añadir campo opcional", "Añadir campo obligatorio", "Quitar campo", "Renombrar campo", "Cambiar el tipo", "Ampliar valores permitidos"]
     values = [[1, 0, 1, 0], [1, 0, 1, 1], [1, 0, 1, 0], [1, 1, 1, 0], [1, 1, 1, 1], [1, 0, 0, 0]]
@@ -86,7 +86,7 @@ def se440_matriz_de_compatibilidad() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-525
+# ---------------------------------------------------------------- SE-P43-C009
 def se441_ventana_de_observacion() -> Fig:
     return grouped_bars(
         "200 consumidores (194 reales) observados con distintas ventanas: cuántos reales se declararían «sin uso»",
@@ -98,7 +98,7 @@ def se441_ventana_de_observacion() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-525
+# ---------------------------------------------------------------- SE-P43-C009
 def se441_retencion_por_reglas() -> Fig:
     return grouped_bars(
         "50 000 registros sintéticos de cuatro tipos: un corte único a cinco años frente a reglas por tipo",
@@ -110,7 +110,7 @@ def se441_retencion_por_reglas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-525
+# ---------------------------------------------------------------- SE-P43-C009
 def se441_formatos_de_archivo() -> Fig:
     return stacked_bars(
         "100 000 filas archivadas en tres formatos y leídas de vuelta: filas que vuelven idénticas",
@@ -122,7 +122,7 @@ def se441_formatos_de_archivo() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-526
+# ---------------------------------------------------------------- SE-P43-C010
 def se442_tres_opciones() -> Fig:
     return percentile_intervals(
         "Costo acumulado a diez años de tres opciones en 20 000 escenarios (múltiplos del costo anual actual)",
@@ -133,7 +133,7 @@ def se442_tres_opciones() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-526
+# ---------------------------------------------------------------- SE-P43-C010
 def se442_sensibilidad() -> Fig:
     span = {(0.9, 13.4): "12,5", (3.2, 7.5): "4,3", (3.8, 8.0): "4,2", (4.0, 7.2): "3,2", (4.4, 6.9): "2,4", (6.2, 4.6): "1,6", (5.9, 4.9): "1,0"}
     rows = [("Costo de construir (3,0 → 12,0)", 0.9, 13.4), ("Costo anual del sistema nuevo (0,4 → 0,9)", 3.2, 7.5), ("Duración en años (1,5 → 4,0)", 3.8, 8.0),
@@ -148,7 +148,7 @@ def se442_sensibilidad() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-526
+# ---------------------------------------------------------------- SE-P43-C010
 def se442_horizonte_de_equilibrio() -> Fig:
     pts = [(4, 6.7, "6,7 · gana 0 %", "t"), (6, 6.3, "6,3 · 1 %", "t"), (8, 6.0, "6,0 · 4 %", "t"), (10, 5.7, "5,7 · 10 %", "t"), (15, 4.5, "4,5 · 25 %", "t"), (20, 3.4, "3,4 · 36 %", "t")]
     return line_chart(
@@ -161,7 +161,7 @@ def se442_horizonte_de_equilibrio() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-527
+# ---------------------------------------------------------------- SE-P43-C011
 def se443_ruido_y_reintentos() -> Fig:
     return scatter(
         "5 000 commits por configuración: falsos rojos y defectos intermitentes (30 %) que salen verdes",
@@ -174,7 +174,7 @@ def se443_ruido_y_reintentos() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-527
+# ---------------------------------------------------------------- SE-P43-C011
 def se443_construccion_reproducible() -> Fig:
     rows = [
         [("Bytecode", "plain"), ("Invalidación por marca de tiempo", "plain"), ("Distintas", "coral")],
@@ -191,7 +191,7 @@ def se443_construccion_reproducible() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-527
+# ---------------------------------------------------------------- SE-P43-C011
 def se443_linea_base_con_incertidumbre() -> Fig:
     return line_chart(
         "Semiancho del intervalo del 95 % de una tasa de cambios fallidos del 15 % según los cambios observados",
@@ -203,7 +203,7 @@ def se443_linea_base_con_incertidumbre() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-528
+# ---------------------------------------------------------------- SE-P43-C012
 def se444_fases_y_divergencia() -> Fig:
     return grouped_bars(
         "Filas que difieren entre el esquema antiguo y el nuevo en cada fase de una migración de 5 000 filas",
@@ -215,7 +215,7 @@ def se444_fases_y_divergencia() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-528
+# ---------------------------------------------------------------- SE-P43-C012
 def se444_costo_de_volver() -> Fig:
     return line_chart(
         "Filas que solo existen en el esquema nuevo según los días desde que se dejó de escribir en el antiguo (60 escrituras al día)",
@@ -227,7 +227,7 @@ def se444_costo_de_volver() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-528
+# ---------------------------------------------------------------- SE-P43-C012
 def se444_reposo_antes_de_contraer() -> Fig:
     items = [('3 días', 86.7, 'coral', '86,7 %'), ('7 días', 60.1, 'coral', '60,1 %'), ('14 días', 33.2, 'gold', '33,2 %'), ('30 días', 11.4, 'gold', '11,4 %'), ('60 días', 2.9, 'teal', '2,9 %'), ('90 días', 1.1, 'teal', '1,1 %')]
     return bars('Defectos latentes que aparecen después de contraer, según el reposo (descubrimiento lognormal de mediana 9 días)',
@@ -237,22 +237,22 @@ def se444_reposo_antes_de_contraer() -> Fig:
 
 
 FIGURES = {
-    "se-523-tamano-de-lote.svg": se439_tamano_de_lote,
-    "se-523-relleno-que-pisa.svg": se439_relleno_que_pisa,
-    "se-523-metadatos-y-reconstruccion.svg": se439_metadatos_y_reconstruccion,
-    "se-524-tres-formas-de-escribir-dos-veces.svg": se440_tres_formas_de_escribir_dos_veces,
-    "se-524-costo-de-detectar.svg": se440_costo_de_detectar,
-    "se-524-matriz-de-compatibilidad.svg": se440_matriz_de_compatibilidad,
-    "se-525-ventana-de-observacion.svg": se441_ventana_de_observacion,
-    "se-525-retencion-por-reglas.svg": se441_retencion_por_reglas,
-    "se-525-formatos-de-archivo.svg": se441_formatos_de_archivo,
-    "se-526-tres-opciones.svg": se442_tres_opciones,
-    "se-526-sensibilidad.svg": se442_sensibilidad,
-    "se-526-horizonte-de-equilibrio.svg": se442_horizonte_de_equilibrio,
-    "se-527-ruido-y-reintentos.svg": se443_ruido_y_reintentos,
-    "se-527-construccion-reproducible.svg": se443_construccion_reproducible,
-    "se-527-linea-base-con-incertidumbre.svg": se443_linea_base_con_incertidumbre,
-    "se-528-fases-y-divergencia.svg": se444_fases_y_divergencia,
-    "se-528-costo-de-volver.svg": se444_costo_de_volver,
-    "se-528-reposo-antes-de-contraer.svg": se444_reposo_antes_de_contraer,
+    "se-p43-c007-tamano-de-lote.svg": se439_tamano_de_lote,
+    "se-p43-c007-relleno-que-pisa.svg": se439_relleno_que_pisa,
+    "se-p43-c007-metadatos-y-reconstruccion.svg": se439_metadatos_y_reconstruccion,
+    "se-p43-c008-tres-formas-de-escribir-dos-veces.svg": se440_tres_formas_de_escribir_dos_veces,
+    "se-p43-c008-costo-de-detectar.svg": se440_costo_de_detectar,
+    "se-p43-c008-matriz-de-compatibilidad.svg": se440_matriz_de_compatibilidad,
+    "se-p43-c009-ventana-de-observacion.svg": se441_ventana_de_observacion,
+    "se-p43-c009-retencion-por-reglas.svg": se441_retencion_por_reglas,
+    "se-p43-c009-formatos-de-archivo.svg": se441_formatos_de_archivo,
+    "se-p43-c010-tres-opciones.svg": se442_tres_opciones,
+    "se-p43-c010-sensibilidad.svg": se442_sensibilidad,
+    "se-p43-c010-horizonte-de-equilibrio.svg": se442_horizonte_de_equilibrio,
+    "se-p43-c011-ruido-y-reintentos.svg": se443_ruido_y_reintentos,
+    "se-p43-c011-construccion-reproducible.svg": se443_construccion_reproducible,
+    "se-p43-c011-linea-base-con-incertidumbre.svg": se443_linea_base_con_incertidumbre,
+    "se-p43-c012-fases-y-divergencia.svg": se444_fases_y_divergencia,
+    "se-p43-c012-costo-de-volver.svg": se444_costo_de_volver,
+    "se-p43-c012-reposo-antes-de-contraer.svg": se444_reposo_antes_de_contraer,
 }

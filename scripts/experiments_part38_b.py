@@ -1,4 +1,4 @@
-"""Experimentos de SE-463 a SE-468 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P38-C007 a SE-P38-C012 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part38_b.py   (imprime una línea JSON por experimento)
 
@@ -26,7 +26,7 @@ from urllib.parse import unquote
 sys.stdout.reconfigure(encoding="utf-8")
 
 
-# ----------------------------------------------------------------- SE-463
+# ----------------------------------------------------------------- SE-P38-C007
 def e391_kanon():
     r = random.Random(3911)
     N = 5000
@@ -96,7 +96,7 @@ def e391_pseudo():
             "enlazables_misma_clave": len(a & b_mismo), "enlazables_clave_por_proposito": len(a & b_otra), "k1_distinta_de_k2": k1 != k2}
 
 
-# ----------------------------------------------------------------- SE-464
+# ----------------------------------------------------------------- SE-P38-C008
 EXT = {"pdf": "application/pdf", "png": "image/png", "txt": "text/plain"}
 
 
@@ -233,7 +233,7 @@ def e392_redos():
     return {"filas": filas}
 
 
-# ----------------------------------------------------------------- SE-465
+# ----------------------------------------------------------------- SE-P38-C009
 AV = {"N": 0.85, "A": 0.62, "L": 0.55, "P": 0.2}
 AC = {"L": 0.77, "H": 0.44}
 UI = {"N": 0.85, "R": 0.62}
@@ -376,7 +376,7 @@ def e393_triaje():
     return {"filas": out}
 
 
-# ----------------------------------------------------------------- SE-466
+# ----------------------------------------------------------------- SE-P38-C010
 def e394_embudo():
     r = random.Random(3941)
     reqs = 40
@@ -474,7 +474,7 @@ def e394_cadena():
     return {"filas": [(t,) + ataques(t) for t in tipos]}
 
 
-# ----------------------------------------------------------------- SE-467
+# ----------------------------------------------------------------- SE-P38-C011
 def e395_ruta():
     r = random.Random(3951)
     base = "/srv/entregas"
@@ -589,7 +589,7 @@ def e395_algoritmo():
     return {"filas": [(n, verifica_vulnerable(t) is not None, verifica_corregida(t) is not None) for n, t in casos]}
 
 
-# ----------------------------------------------------------------- SE-468
+# ----------------------------------------------------------------- SE-P38-C012
 def _paquete(r, n=30):
     reqs = []
     for i in range(n):

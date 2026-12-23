@@ -1,4 +1,4 @@
-"""Figures for SE-235 to SE-240 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P19-C007 to SE-P19-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), 
 MODELO = "Modelo con supuestos del autor, semilla fija; no es una medición de un navegador ni de usuarios reales."
 
 
-# ---------------------------------------------------------------- SE-235
+# ---------------------------------------------------------------- SE-P19-C007
 def se235_compresion() -> Fig:
     return grouped_bars(
         "Bytes sobre la red de cinco activos sintéticos según el algoritmo y el nivel",
@@ -43,7 +43,7 @@ def se235_percentiles() -> Fig:
         note="El eje vertical empieza en 2000 ms. El percentil 75 verdadero es 2802. Falsamente conformes (dicen cumplir 2500 ms): 22,0 % con 30 visitas, 0,1 % con 300 y 0,0 % con 3000. Población lognormal con mediana 2000 ms y σ = 0,5: media 2266, p75 2802, p95 4552. Con 30 visitas una de cada cinco veces se concluye, erróneamente, que el presupuesto se cumple. Los valores reales de usuarios no son lognormales ni independientes.",
         note_kind="gold", foot=MODELO)
 
-# ---------------------------------------------------------------- SE-236
+# ---------------------------------------------------------------- SE-P19-C008
 def se236_escape() -> Fig:
     return grouped_bars(
         "De 16 cargas maliciosas o legítimas, cuántas se vuelven código según el contexto de salida",
@@ -79,7 +79,7 @@ def se236_samesite() -> Fig:
         note="Las dos peticiones que cambian estado (formulario y fetch POST) solo llevan la cookie con None: Lax y Strict cortan esa vía de falsificación entre sitios. De 14 peticiones CORS de ejemplo, 7 necesitan una comprobación previa. Es una tabla de la regla, no una medición de navegadores; la excepción de Lax con POST reciente de algunos navegadores no está modelada.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-237
+# ---------------------------------------------------------------- SE-P19-C009
 def se237_estrategias() -> Fig:
     return grouped_bars(
         "Estrategias de caché en 20 000 peticiones con 19,4 % del tiempo sin conexión",
@@ -111,7 +111,7 @@ def se237_sync() -> Fig:
         note="Sin clave hay 476 efectos duplicados; con clave, 0. Con la última escritura gana, en 13,3 % gana la más antigua por reloj, y la comprobación de versión exige resolver el conflicto. Los relojes de los dispositivos se desviaron hasta ±2 min (supuesto). Si la política de nota por entrega tardía usa la hora del cliente, ese desajuste decide una nota: la hora debe ser la del servidor al recibir, o una marca firmada.",
         note_kind="coral", foot=MODELO)
 
-# ---------------------------------------------------------------- SE-238
+# ---------------------------------------------------------------- SE-P19-C010
 def se238_robots() -> Fig:
     return grouped_bars(
         "Rutas en las que robotparser de Python y la regla de coincidencia más larga del RFC 9309 discrepan",
@@ -148,7 +148,7 @@ def se238_metadatos() -> Fig:
                 label_w=420, width=1000, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-239
+# ---------------------------------------------------------------- SE-P19-C011
 def se239_estados() -> Fig:
     items = [
         ("Quitar una transición deja un estado inalcanzable", 3, "coral", "3 de 18"),
@@ -183,7 +183,7 @@ def se239_a11y() -> Fig:
         note="Los tres no detectados exigen mirar la imagen, identificar el idioma del texto o entender el propósito del campo. 6 de 9 es el resultado de estas nueve reglas sobre estos nueve defectos, no una cobertura general de WCAG. Una herramienta automática real cubre más reglas y falla en otras: la revisión con teclado y lector de pantalla sigue haciendo falta.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-240
+# ---------------------------------------------------------------- SE-P19-C012
 def se240_manifiesto() -> Fig:
     return stacked_bars(
         "Validador de manifiesto: 120 mutaciones de un manifiesto de aplicación web sintético",
@@ -219,22 +219,22 @@ def se240_pares() -> Fig:
 
 
 FIGURES = {
-    "se-235-bytes-segun-algoritmo-y-activo.svg": se235_compresion,
-    "se-235-ruta-critica-de-recursos.svg": se235_cascada,
-    "se-235-percentil-75-con-pocas-visitas.svg": se235_percentiles,
-    "se-236-contexto-de-salida-y-codificacion.svg": se236_escape,
-    "se-236-hallazgos-de-politicas-csp.svg": se236_csp,
-    "se-236-samesite-y-peticiones-entre-sitios.svg": se236_samesite,
-    "se-237-estrategias-de-cache.svg": se237_estrategias,
-    "se-237-descargas-al-actualizar.svg": se237_versiones,
-    "se-237-duplicados-y-conflictos-al-sincronizar.svg": se237_sync,
-    "se-238-robots-txt-segun-el-analizador.svg": se238_robots,
-    "se-238-urls-de-navegacion-facetada.svg": se238_facetas,
-    "se-238-auditor-de-metadatos.svg": se238_metadatos,
-    "se-239-efecto-de-quitar-transiciones.svg": se239_estados,
-    "se-239-tormenta-de-reintentos.svg": se239_tormenta,
-    "se-239-defectos-de-accesibilidad-detectables.svg": se239_a11y,
-    "se-240-validador-de-manifiesto.svg": se240_manifiesto,
-    "se-240-cabeceras-de-un-servidor-local.svg": se240_cabeceras,
-    "se-240-cobertura-de-pares-y-triples.svg": se240_pares,
+    "se-p19-c007-bytes-segun-algoritmo-y-activo.svg": se235_compresion,
+    "se-p19-c007-ruta-critica-de-recursos.svg": se235_cascada,
+    "se-p19-c007-percentil-75-con-pocas-visitas.svg": se235_percentiles,
+    "se-p19-c008-contexto-de-salida-y-codificacion.svg": se236_escape,
+    "se-p19-c008-hallazgos-de-politicas-csp.svg": se236_csp,
+    "se-p19-c008-samesite-y-peticiones-entre-sitios.svg": se236_samesite,
+    "se-p19-c009-estrategias-de-cache.svg": se237_estrategias,
+    "se-p19-c009-descargas-al-actualizar.svg": se237_versiones,
+    "se-p19-c009-duplicados-y-conflictos-al-sincronizar.svg": se237_sync,
+    "se-p19-c010-robots-txt-segun-el-analizador.svg": se238_robots,
+    "se-p19-c010-urls-de-navegacion-facetada.svg": se238_facetas,
+    "se-p19-c010-auditor-de-metadatos.svg": se238_metadatos,
+    "se-p19-c011-efecto-de-quitar-transiciones.svg": se239_estados,
+    "se-p19-c011-tormenta-de-reintentos.svg": se239_tormenta,
+    "se-p19-c011-defectos-de-accesibilidad-detectables.svg": se239_a11y,
+    "se-p19-c012-validador-de-manifiesto.svg": se240_manifiesto,
+    "se-p19-c012-cabeceras-de-un-servidor-local.svg": se240_cabeceras,
+    "se-p19-c012-cobertura-de-pares-y-triples.svg": se240_pares,
 }

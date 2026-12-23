@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **elicitación** es el conjunto de técnicas para hacer aparecer el conocimiento sobre lo que se necesita, incluida la parte que nadie escribe ni enuncia. Es el sentido de `SE-145`, donde es la primera de cuatro actividades de la ingeniería de requisitos: elicitación, análisis, especificación y validación. Elicitar es provocar que aparezca conocimiento que no está escrito en ningún sitio.
+La **elicitación** es el conjunto de técnicas para hacer aparecer el conocimiento sobre lo que se necesita, incluida la parte que nadie escribe ni enuncia. Es el sentido de `SE-P12-C001`, donde es la primera de cuatro actividades de la ingeniería de requisitos: elicitación, análisis, especificación y validación. Elicitar es provocar que aparezca conocimiento que no está escrito en ningún sitio.
 
 ## Por qué importa
 
-Cambia qué técnica se usa para cada tipo de conocimiento. Entrevistar no llega a lo tácito, y una especificación puede quedar «completa» y decepcionar a quienes usan el sistema porque solo se entrevistó a quien paga. `SE-145` ilustra el límite con una simulación: hablar con todo el mundo cubre apenas el 77 % de lo necesario.
+Cambia qué técnica se usa para cada tipo de conocimiento. Entrevistar no llega a lo tácito, y una especificación puede quedar «completa» y decepcionar a quienes usan el sistema porque solo se entrevistó a quien paga. `SE-P12-C001` ilustra el límite con una simulación: hablar con todo el mundo cubre apenas el 77 % de lo necesario.
 
 ## Cómo funciona
 
@@ -16,7 +16,7 @@ Elegir la técnica es, entonces, elegir qué clase de conocimiento se puede obte
 
 ## Ejemplo
 
-En la plataforma de entregas de `SE-145`, entrevistar a la docente produce los requisitos que ella sabe nombrar; observar cómo corrige entregas en su jornada revela restricciones que no mencionó; analizar el reglamento académico recoge plazos ya decididos; un prototipo muestra reacciones ante el flujo. Ninguna técnica sola cubre todo.
+En la plataforma de entregas de `SE-P12-C001`, entrevistar a la docente produce los requisitos que ella sabe nombrar; observar cómo corrige entregas en su jornada revela restricciones que no mencionó; analizar el reglamento académico recoge plazos ya decididos; un prototipo muestra reacciones ante el flujo. Ninguna técnica sola cubre todo.
 
 ## Errores y confusiones comunes
 
@@ -27,4 +27,4 @@ En la plataforma de entregas de `SE-145`, entrevistar a la docente produce los r
 
 ## Límites y cuándo no aplica
 
-La elicitación solo obtiene lo que alguien sabe, hace o decidió; no descubre lo que nadie sabe todavía, para lo cual se usan experimentos y descubrimiento de producto. El 77 % de `SE-145` sale de una simulación, no de un estudio de proyectos reales. Y con requisitos regulados la elicitación se apoya en documentos y no en preferencias.
+La elicitación solo obtiene lo que alguien sabe, hace o decidió; no descubre lo que nadie sabe todavía, para lo cual se usan experimentos y descubrimiento de producto. El 77 % de `SE-P12-C001` sale de una simulación, no de un estudio de proyectos reales. Y con requisitos regulados la elicitación se apoya en documentos y no en preferencias.

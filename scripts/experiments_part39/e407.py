@@ -1,4 +1,4 @@
-"""SE-479: taller de verificación de la procedencia de un release; casos con manipulaciones detectables y mentiras coherentes."""
+"""SE-P39-C011: taller de verificación de la procedencia de un release; casos con manipulaciones detectables y mentiras coherentes."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import tempfile, json, sys

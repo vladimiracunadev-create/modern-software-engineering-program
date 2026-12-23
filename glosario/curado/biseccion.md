@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **bisección** es una búsqueda binaria en el historial entre un commit bueno y uno malo para localizar el cambio que introdujo un defecto (SE-194). SE-481 la generaliza: búsqueda binaria del primer cambio defectuoso dividiendo repetidamente un conjunto de cambios, algo que se aplica también a lotes de cambios integrados en una canalización. En Git la implementa `git bisect`.
+La **bisección** es una búsqueda binaria en el historial entre un commit bueno y uno malo para localizar el cambio que introdujo un defecto (SE-P16-C002). SE-P40-C001 la generaliza: búsqueda binaria del primer cambio defectuoso dividiendo repetidamente un conjunto de cambios, algo que se aplica también a lotes de cambios integrados en una canalización. En Git la implementa `git bisect`.
 
 ## Por qué importa
 
@@ -10,15 +10,15 @@ Convierte un historial en una búsqueda de coste logarítmico, siempre que cada 
 
 ## Cómo funciona
 
-Dado un commit bueno y uno malo, se prueba el del medio y se descarta la mitad según el resultado; se repite. Con N commits necesita unas log₂ N ejecuciones: 64 commits en 6 pasos y mil en 10 (SE-194). `git bisect run` automatiza el proceso con un programa que devuelve éxito o fallo, de modo que la búsqueda se hace sin intervención.
+Dado un commit bueno y uno malo, se prueba el del medio y se descarta la mitad según el resultado; se repite. Con N commits necesita unas log₂ N ejecuciones: 64 commits en 6 pasos y mil en 10 (SE-P16-C002). `git bisect run` automatiza el proceso con un programa que devuelve éxito o fallo, de modo que la búsqueda se hace sin intervención.
 
 La técnica requiere dos condiciones. Primero, un **criterio de prueba determinista**: una comprobación corta (por ejemplo, un test concreto) que distinga bueno de malo. Segundo, que **cada punto sea comprobable**: un commit que no compila no es ni bueno ni malo y se omite (código 125 en `bisect run`). Si el defecto está junto a commits omitidos, Git solo puede señalar un conjunto de candidatos. De ahí la regla de la plataforma: cada commit de una rama debe compilar, para que la bisección no deba omitir puntos.
 
-Un segundo requisito es que el commit culpable sea legible. Si mezcla varias intenciones, aunque la bisección lo señale hay que leer cientos de líneas; por eso los commits atómicos y `git add -p` para dividirlos antes de publicar. En SE-481 el mismo principio se aplica a lotes: si una canalización integra varios cambios juntos y falla, se bisecan los lotes para aislar el culpable.
+Un segundo requisito es que el commit culpable sea legible. Si mezcla varias intenciones, aunque la bisección lo señale hay que leer cientos de líneas; por eso los commits atómicos y `git add -p` para dividirlos antes de publicar. En SE-P40-C001 el mismo principio se aplica a lotes: si una canalización integra varios cambios juntos y falla, se bisecan los lotes para aislar el culpable.
 
 ## Ejemplo
 
-En la plataforma, una nota sale mal tras una semana de cambios en `penal.py`. Se marca el commit de hace una semana como bueno y la punta como mala, y se ejecuta `git bisect run pytest -q tests/test_penal.py`. Tras unas seis ejecuciones sobre 64 commits, Git señala el commit que cambió el redondeo. Como ese commit hacía una sola cosa y traía una frase de resumen y el issue, se entiende de inmediato. (Ejemplo derivado de SE-194.)
+En la plataforma, una nota sale mal tras una semana de cambios en `penal.py`. Se marca el commit de hace una semana como bueno y la punta como mala, y se ejecuta `git bisect run pytest -q tests/test_penal.py`. Tras unas seis ejecuciones sobre 64 commits, Git señala el commit que cambió el redondeo. Como ese commit hacía una sola cosa y traía una frase de resumen y el issue, se entiende de inmediato. (Ejemplo derivado de SE-P16-C002.)
 
 ## Errores y confusiones comunes
 

@@ -1,4 +1,4 @@
-"""Figures for SE-397 to SE-402 (synthetic models with fixed seeds, plus timings measured on one machine; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P33-C001 to SE-P33-C006 (synthetic models with fixed seeds, plus timings measured on one machine; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, fmt_exact, grouped_bars, heatmap, line_chart, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Modelo sintético con semilla fija; Windows y Ubuntu (WSL2) con cifras i
 MED = "Tiempos medidos en un equipo de 8 hilos lógicos con otros procesos activos; cambian de una ejecución a otra, léanse como órdenes de magnitud."
 
 
-# ---------------------------------------------------------------- SE-397
+# ---------------------------------------------------------------- SE-P33-C001
 def se349_matriz() -> Fig:
     return stacked_bars(
         "Quién responde por cada una de las 12 capas según el modelo de servicio",
@@ -44,7 +44,7 @@ def se349_superficie() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-398
+# ---------------------------------------------------------------- SE-P33-C002
 def se350_arranque() -> Fig:
     return grouped_bars(
         "Coste de arrancar una unidad de ejecución: mediana en Windows y en Ubuntu",
@@ -82,7 +82,7 @@ def se350_vecino() -> Fig:
         note_kind="coral", foot=MED)
 
 
-# ---------------------------------------------------------------- SE-399
+# ---------------------------------------------------------------- SE-P33-C003
 def se351_ubicacion() -> Fig:
     return heatmap(
         "Pods que no caben (de 150) en 19 nodos de 4 CPU y 16 GiB según la política y el orden de llegada",
@@ -119,7 +119,7 @@ def se351_sobreasignacion() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-400
+# ---------------------------------------------------------------- SE-P33-C004
 def se352_frio() -> Fig:
     shown = {96.6: "96,6", 79.1: "79,1", 46.8: "46,8", 3.0: "3,0", 83.3: "83,3", 37.0: "37,0", 5.3: "5,3", 0.05: "0,05", 37.4: "37,4",
              1.15: "1,15", 0.39: "0,39", 0.32: "0,32", 2.35: "2,35", 1.14: "1,14", 0.53: "0,53", 0.03: "0,03", 1.02: "1,02",
@@ -161,7 +161,7 @@ def se352_duplicados() -> Fig:
                 label_w=190, width=960, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-401
+# ---------------------------------------------------------------- SE-P33-C005
 def se353_saltos() -> Fig:
     return stacked_bars(
         "Una regla nueva entre las 127 posibles: ¿acerca internet a un destino sensible? (partiendo de 4 saltos)",
@@ -195,7 +195,7 @@ def se353_detector() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-402
+# ---------------------------------------------------------------- SE-P33-C006
 def se354_deriva() -> Fig:
     return line_chart(
         "Deriva sobre 100 recursos con 10 ediciones en el código: lo que el plan muestra y lo que el siguiente apply revierte",
@@ -235,22 +235,22 @@ def se354_paralelismo() -> Fig:
 
 
 FIGURES = {
-    "se-397-matriz-de-responsabilidades.svg": se349_matriz,
-    "se-397-dias-de-exposicion-por-modelo.svg": se349_exposicion,
-    "se-397-superficie-de-configuracion.svg": se349_superficie,
-    "se-398-coste-de-arrancar-una-unidad.svg": se350_arranque,
-    "se-398-instancias-por-anfitrion.svg": se350_densidad,
-    "se-398-vecino-ruidoso.svg": se350_vecino,
-    "se-399-politicas-de-ubicacion.svg": se351_ubicacion,
-    "se-399-reconciliacion-y-reinicios.svg": se351_reconciliacion,
-    "se-399-sobreasignacion-de-recursos.svg": se351_sobreasignacion,
-    "se-400-arranques-en-frio.svg": se352_frio,
-    "se-400-peso-de-las-dependencias.svg": se352_dependencias,
-    "se-400-duplicados-y-ventana-de-deduplicacion.svg": se352_duplicados,
-    "se-401-saltos-hasta-la-base-de-datos.svg": se353_saltos,
-    "se-401-permisos-concedidos-y-usados.svg": se353_permisos,
-    "se-401-detector-de-secretos.svg": se353_detector,
-    "se-402-deriva-y-refresco-del-estado.svg": se354_deriva,
-    "se-402-escrituras-simultaneas-del-estado.svg": se354_estado,
-    "se-402-paralelismo-y-camino-critico.svg": se354_paralelismo,
+    "se-p33-c001-matriz-de-responsabilidades.svg": se349_matriz,
+    "se-p33-c001-dias-de-exposicion-por-modelo.svg": se349_exposicion,
+    "se-p33-c001-superficie-de-configuracion.svg": se349_superficie,
+    "se-p33-c002-coste-de-arrancar-una-unidad.svg": se350_arranque,
+    "se-p33-c002-instancias-por-anfitrion.svg": se350_densidad,
+    "se-p33-c002-vecino-ruidoso.svg": se350_vecino,
+    "se-p33-c003-politicas-de-ubicacion.svg": se351_ubicacion,
+    "se-p33-c003-reconciliacion-y-reinicios.svg": se351_reconciliacion,
+    "se-p33-c003-sobreasignacion-de-recursos.svg": se351_sobreasignacion,
+    "se-p33-c004-arranques-en-frio.svg": se352_frio,
+    "se-p33-c004-peso-de-las-dependencias.svg": se352_dependencias,
+    "se-p33-c004-duplicados-y-ventana-de-deduplicacion.svg": se352_duplicados,
+    "se-p33-c005-saltos-hasta-la-base-de-datos.svg": se353_saltos,
+    "se-p33-c005-permisos-concedidos-y-usados.svg": se353_permisos,
+    "se-p33-c005-detector-de-secretos.svg": se353_detector,
+    "se-p33-c006-deriva-y-refresco-del-estado.svg": se354_deriva,
+    "se-p33-c006-escrituras-simultaneas-del-estado.svg": se354_estado,
+    "se-p33-c006-paralelismo-y-camino-critico.svg": se354_paralelismo,
 }

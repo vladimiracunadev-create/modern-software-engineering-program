@@ -1,4 +1,4 @@
-"""Figures for SE-391 to SE-396 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P32-C007 to SE-P32-C012 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -10,7 +10,7 @@ from figures_part07_a import bars
 SINT = "Modelos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu (WSL2) salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-391
+# ---------------------------------------------------------------- SE-P32-C007
 def se343_lideres() -> Fig:
     return grouped_bars(
         "Cinco nodos y una partición: líderes que se creen legítimos según la regla de elección",
@@ -47,7 +47,7 @@ def se343_plazos() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-392
+# ---------------------------------------------------------------- SE-P32-C008
 def se344_entrega() -> Fig:
     return stacked_bars(
         "Contar 1 000 entregas cuando el consumidor se cae el 5 % de las veces en el peor punto",
@@ -84,7 +84,7 @@ def se344_salida() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-393
+# ---------------------------------------------------------------- SE-P32-C009
 def se345_balanceo() -> Fig:
     return percentile_intervals(
         "10 servidores, 200 000 solicitudes de tamaño Pareto y 85 % de carga: tiempo hasta terminar",
@@ -118,7 +118,7 @@ def se345_reparto() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-394
+# ---------------------------------------------------------------- SE-P32-C010
 def se346_reintentos() -> Fig:
     def s(vals):
         return list(zip((0, 20, 50, 80), vals))
@@ -158,7 +158,7 @@ def se346_plan() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-395
+# ---------------------------------------------------------------- SE-P32-C011
 def se347_carrera() -> Fig:
     return timeline(
         "El calendario mínimo que reproduce la carrera del cupo: seis pasos de dos solicitudes",
@@ -191,7 +191,7 @@ def se347_repeticiones() -> Fig:
                 label_w=190, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-396
+# ---------------------------------------------------------------- SE-P32-C012
 def se348_escalera() -> Fig:
     return stacked_bars(
         "La base de entregas cae 60 s de 300 (50 lecturas y 10 escrituras por segundo): qué ve cada solicitud afectada",
@@ -229,22 +229,22 @@ def se348_paquete() -> Fig:
 
 
 FIGURES = {
-    "se-391-lideres-que-se-creen-legitimos.svg": se343_lideres,
-    "se-391-testigo-de-cerco.svg": se343_cerco,
-    "se-391-plazos-de-eleccion.svg": se343_plazos,
-    "se-392-orden-de-aplicar-y-confirmar.svg": se344_entrega,
-    "se-392-retencion-de-claves.svg": se344_retencion,
-    "se-392-salida-por-anexo-o-por-clave.svg": se344_salida,
-    "se-393-balanceo-y-cola-pesada.svg": se345_balanceo,
-    "se-393-conmutacion-y-perdida.svg": se345_conmutacion,
-    "se-393-hash-o-rango.svg": se345_reparto,
-    "se-394-reintentos-e-interruptor.svg": se346_reintentos,
-    "se-394-planificador-y-fallo-raro.svg": se346_planificador,
-    "se-394-linter-de-planes-de-caos.svg": se346_plan,
-    "se-395-carrera-y-calendario-minimo.svg": se347_carrera,
-    "se-395-fallo-parcial-del-flujo.svg": se347_parcial,
-    "se-395-repeticiones-para-ver-un-fallo.svg": se347_repeticiones,
-    "se-396-escalera-de-degradacion.svg": se348_escalera,
-    "se-396-sobrecarga-y-prioridad.svg": se348_sobrecarga,
-    "se-396-validador-del-paquete.svg": se348_paquete,
+    "se-p32-c007-lideres-que-se-creen-legitimos.svg": se343_lideres,
+    "se-p32-c007-testigo-de-cerco.svg": se343_cerco,
+    "se-p32-c007-plazos-de-eleccion.svg": se343_plazos,
+    "se-p32-c008-orden-de-aplicar-y-confirmar.svg": se344_entrega,
+    "se-p32-c008-retencion-de-claves.svg": se344_retencion,
+    "se-p32-c008-salida-por-anexo-o-por-clave.svg": se344_salida,
+    "se-p32-c009-balanceo-y-cola-pesada.svg": se345_balanceo,
+    "se-p32-c009-conmutacion-y-perdida.svg": se345_conmutacion,
+    "se-p32-c009-hash-o-rango.svg": se345_reparto,
+    "se-p32-c010-reintentos-e-interruptor.svg": se346_reintentos,
+    "se-p32-c010-planificador-y-fallo-raro.svg": se346_planificador,
+    "se-p32-c010-linter-de-planes-de-caos.svg": se346_plan,
+    "se-p32-c011-carrera-y-calendario-minimo.svg": se347_carrera,
+    "se-p32-c011-fallo-parcial-del-flujo.svg": se347_parcial,
+    "se-p32-c011-repeticiones-para-ver-un-fallo.svg": se347_repeticiones,
+    "se-p32-c012-escalera-de-degradacion.svg": se348_escalera,
+    "se-p32-c012-sobrecarga-y-prioridad.svg": se348_sobrecarga,
+    "se-p32-c012-validador-del-paquete.svg": se348_paquete,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-049 to SE-060 (values computed or measured with CPython 3.12.9 on Windows 11)."""
+"""Figures for SE-P04-C001 to SE-P04-C012 (values computed or measured with CPython 3.12.9 on Windows 11)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows, steps_row
@@ -8,7 +8,7 @@ from figure_kit import Fig, grouped_bars, line_chart, stacked_bars
 CALC = "Resultados calculados con Python 3.12.9; las mediciones de tiempo dependen del equipo."
 
 
-# ---------------------------------------------------------------- SE-049
+# ---------------------------------------------------------------- SE-P04-C001
 def se049_arbol() -> Fig:
     f = Fig(960, 450, "Descomposición del incidente en decisión, hipótesis, pruebas y restricciones",
             "Árbol del modelo del laboratorio: la decisión es elegir la próxima prueba segura; las hipótesis son dns, tls y http; las pruebas son resolve, handshake, request y production-capture "
@@ -53,7 +53,7 @@ def se049_abstraccion() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-050
+# ---------------------------------------------------------------- SE-P04-C002
 def se050_implicacion() -> Fig:
     rows = [
         [("p falso", "plain"), ("q falso", "plain"), ("p → q verdadero", "teal")],
@@ -93,7 +93,7 @@ def se050_cuantificadores() -> Fig:
         note_kind="coral", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-051
+# ---------------------------------------------------------------- SE-P04-C003
 def se051_dependencias() -> Fig:
     f = Fig(940, 400, "Dependencias como grafo: orden topológico y ciclo",
             "Un grafo de dependencias app depende de lib y util, lib depende de util tiene el orden topológico util, lib, app; con un ciclo a, b, c, a, graphlib lanza CycleError y señala el ciclo.")
@@ -127,7 +127,7 @@ def se051_cierre() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-052
+# ---------------------------------------------------------------- SE-P04-C004
 def se052_assert() -> Fig:
     f = Fig(940, 400, "Una aserción no es un control de entrada",
             "Ejecutando python con la opción -O, la sentencia assert False se ignora y el programa continúa e imprime «las aserciones se ignoraron». Un contrato que debe cumplirse siempre se valida con excepciones, no con assert.")
@@ -163,7 +163,7 @@ def se052_contrato() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-053
+# ---------------------------------------------------------------- SE-P04-C005
 def se053_limite() -> Fig:
     return grouped_bars(
         "La recursión tiene profundidad finita: límite del intérprete y profundidad alcanzada",
@@ -198,7 +198,7 @@ def se053_induccion() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-054
+# ---------------------------------------------------------------- SE-P04-C006
 def se054_euclides() -> Fig:
     return grouped_bars(
         "Pasos del algoritmo de Euclides en un caso común y en el peor caso",
@@ -233,7 +233,7 @@ def se054_oraculo() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-055
+# ---------------------------------------------------------------- SE-P04-C007
 def se055_doblar() -> Fig:
     ns = [2000, 4000, 8000]
     return line_chart(
@@ -270,7 +270,7 @@ def se055_capacidad() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-056
+# ---------------------------------------------------------------- SE-P04-C008
 def se056_monedas() -> Fig:
     return grouped_bars(
         "Monedas para devolver 6 con monedas de 1, 3 y 4: algoritmo codicioso y óptimo",
@@ -304,7 +304,7 @@ def se056_fuerza() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-057
+# ---------------------------------------------------------------- SE-P04-C009
 def se057_pedido() -> Fig:
     f = Fig(960, 430, "Máquina de estados de un pedido",
             "Seis estados (nuevo, pagado, enviado, entregado, cancelado, devuelto) y cinco eventos definen 30 pares estado-evento, de los cuales 6 son transiciones legales y 24 son ilegales y deben rechazarse.")
@@ -353,7 +353,7 @@ def se057_alcanzables() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-058
+# ---------------------------------------------------------------- SE-P04-C010
 def se058_biseccion() -> Fig:
     return grouped_bars(
         "Pruebas necesarias para localizar un cambio defectuoso por bisección",
@@ -387,7 +387,7 @@ def se058_confianza() -> Fig:
         note_kind="coral", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-059
+# ---------------------------------------------------------------- SE-P04-C011
 def se059_contradiccion() -> Fig:
     return grouped_bars(
         "Requisitos que cumple cada configuración: ninguna cumple los tres",
@@ -424,7 +424,7 @@ def se059_preguntas() -> Fig:
         note_kind="gold", foot=CALC)
 
 
-# ---------------------------------------------------------------- SE-060
+# ---------------------------------------------------------------- SE-P04-C012
 def se060_pruebas() -> Fig:
     return grouped_bars(
         "Las trece pruebas del laboratorio repartidas por el contrato que protegen",
@@ -462,40 +462,40 @@ def se060_limites() -> Fig:
 
 
 FIGURES = {
-    "se-049-arbol-de-decision.svg": se049_arbol,
-    "se-049-matriz-de-resultados.svg": se049_matriz,
-    "se-049-abstraccion-y-limites.svg": se049_abstraccion,
-    "se-050-implicacion-y-recipro.svg": se050_implicacion,
-    "se-050-filas-y-modelos.svg": se050_filas,
-    "se-050-cuantificadores-finitos.svg": se050_cuantificadores,
-    "se-051-dependencias-y-ciclo.svg": se051_dependencias,
-    "se-051-recorrido-con-ciclo.svg": se051_recorrido,
-    "se-051-cierre-transitivo.svg": se051_cierre,
-    "se-052-assert-y-optimizacion.svg": se052_assert,
-    "se-052-busqueda-binaria-exhaustiva.svg": se052_busqueda,
-    "se-052-contratos-del-laboratorio.svg": se052_contrato,
-    "se-053-limite-de-recursion.svg": se053_limite,
-    "se-053-fibonacci-llamadas.svg": se053_fibonacci,
-    "se-053-induccion-comprobada.svg": se053_induccion,
-    "se-054-euclides-y-medida.svg": se054_euclides,
-    "se-054-collatz.svg": se054_collatz,
-    "se-054-oraculo-y-demostracion.svg": se054_oraculo,
-    "se-055-duplicar-n.svg": se055_doblar,
-    "se-055-teoria-y-medicion.svg": se055_conteo,
-    "se-055-capacidad-de-lista.svg": se055_capacidad,
-    "se-056-monedas-codicioso.svg": se056_monedas,
-    "se-056-vecino-mas-cercano.svg": se056_tsp,
-    "se-056-fuerza-bruta.svg": se056_fuerza,
-    "se-057-maquina-de-pedido.svg": se057_pedido,
-    "se-057-producto-de-maquinas.svg": se057_producto,
-    "se-057-alcanzables-e-invariantes.svg": se057_alcanzables,
-    "se-058-biseccion.svg": se058_biseccion,
-    "se-058-pruebas-intermitentes.svg": se058_intermitentes,
-    "se-058-falsa-confianza.svg": se058_confianza,
-    "se-059-requisitos-contradictorios.svg": se059_contradiccion,
-    "se-059-relajar-un-requisito.svg": se059_relajar,
-    "se-059-registro-de-la-decision.svg": se059_preguntas,
-    "se-060-trece-pruebas.svg": se060_pruebas,
-    "se-060-resolucion-paso-a-paso.svg": se060_resolucion,
-    "se-060-limites-de-la-evidencia.svg": se060_limites,
+    "se-p04-c001-arbol-de-decision.svg": se049_arbol,
+    "se-p04-c001-matriz-de-resultados.svg": se049_matriz,
+    "se-p04-c001-abstraccion-y-limites.svg": se049_abstraccion,
+    "se-p04-c002-implicacion-y-recipro.svg": se050_implicacion,
+    "se-p04-c002-filas-y-modelos.svg": se050_filas,
+    "se-p04-c002-cuantificadores-finitos.svg": se050_cuantificadores,
+    "se-p04-c003-dependencias-y-ciclo.svg": se051_dependencias,
+    "se-p04-c003-recorrido-con-ciclo.svg": se051_recorrido,
+    "se-p04-c003-cierre-transitivo.svg": se051_cierre,
+    "se-p04-c004-assert-y-optimizacion.svg": se052_assert,
+    "se-p04-c004-busqueda-binaria-exhaustiva.svg": se052_busqueda,
+    "se-p04-c004-contratos-del-laboratorio.svg": se052_contrato,
+    "se-p04-c005-limite-de-recursion.svg": se053_limite,
+    "se-p04-c005-fibonacci-llamadas.svg": se053_fibonacci,
+    "se-p04-c005-induccion-comprobada.svg": se053_induccion,
+    "se-p04-c006-euclides-y-medida.svg": se054_euclides,
+    "se-p04-c006-collatz.svg": se054_collatz,
+    "se-p04-c006-oraculo-y-demostracion.svg": se054_oraculo,
+    "se-p04-c007-duplicar-n.svg": se055_doblar,
+    "se-p04-c007-teoria-y-medicion.svg": se055_conteo,
+    "se-p04-c007-capacidad-de-lista.svg": se055_capacidad,
+    "se-p04-c008-monedas-codicioso.svg": se056_monedas,
+    "se-p04-c008-vecino-mas-cercano.svg": se056_tsp,
+    "se-p04-c008-fuerza-bruta.svg": se056_fuerza,
+    "se-p04-c009-maquina-de-pedido.svg": se057_pedido,
+    "se-p04-c009-producto-de-maquinas.svg": se057_producto,
+    "se-p04-c009-alcanzables-e-invariantes.svg": se057_alcanzables,
+    "se-p04-c010-biseccion.svg": se058_biseccion,
+    "se-p04-c010-pruebas-intermitentes.svg": se058_intermitentes,
+    "se-p04-c010-falsa-confianza.svg": se058_confianza,
+    "se-p04-c011-requisitos-contradictorios.svg": se059_contradiccion,
+    "se-p04-c011-relajar-un-requisito.svg": se059_relajar,
+    "se-p04-c011-registro-de-la-decision.svg": se059_preguntas,
+    "se-p04-c012-trece-pruebas.svg": se060_pruebas,
+    "se-p04-c012-resolucion-paso-a-paso.svg": se060_resolucion,
+    "se-p04-c012-limites-de-la-evidencia.svg": se060_limites,
 }

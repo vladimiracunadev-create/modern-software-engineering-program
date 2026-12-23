@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **metadata de proyecto** es el conjunto de datos declarativos que describen un paquete y permiten construirlo e instalarlo: **nombre, versión, versión mínima del *runtime*, dependencias, licencia, autores y *entry points*** (puntos de entrada que el paquete declara, como comandos o plugins). En Python, esta metadata se declara en la tabla `[project]` de `pyproject.toml` y se publica con el paquete; las especificaciones de la Python Packaging Authority definen sus campos. `SE-112` la presenta como la parte del paquete que no es código pero que decide cómo se comporta al distribuirse.
+La **metadata de proyecto** es el conjunto de datos declarativos que describen un paquete y permiten construirlo e instalarlo: **nombre, versión, versión mínima del *runtime*, dependencias, licencia, autores y *entry points*** (puntos de entrada que el paquete declara, como comandos o plugins). En Python, esta metadata se declara en la tabla `[project]` de `pyproject.toml` y se publica con el paquete; las especificaciones de la Python Packaging Authority definen sus campos. `SE-P09-C004` la presenta como la parte del paquete que no es código pero que decide cómo se comporta al distribuirse.
 
 ## Por qué importa
 
@@ -17,7 +17,7 @@ El constructor lee la metadata y genera los archivos de distribución con ella. 
 - ***Entry points*:** declaran qué comandos o extensiones expone el paquete, y son la base del descubrimiento de plugins.
 - **Licencia y autores:** metadatos legales y de procedencia.
 
-`SE-112` advierte que **la metadata incoherente con el código o con la etiqueta produce releases ambiguos**: nadie sabe qué versión es realmente la publicada. Por eso se fija una sola fuente (por ejemplo, la etiqueta de Git, de la que el constructor deriva la versión) y se verifica que las demás coincidan.
+`SE-P09-C004` advierte que **la metadata incoherente con el código o con la etiqueta produce releases ambiguos**: nadie sabe qué versión es realmente la publicada. Por eso se fija una sola fuente (por ejemplo, la etiqueta de Git, de la que el constructor deriva la versión) y se verifica que las demás coincidan.
 
 ## Ejemplo
 
@@ -35,7 +35,7 @@ license = {text = "MIT"}
 engineering = "engineering_sdk.cli:main"
 ```
 
-Si una prueba compara la versión del paquete instalado con la de la etiqueta publicada y falla cuando difieren, se evita publicar una versión ambigua. `SE-112` documenta dos fallos del empaquetado: `FileNotFoundError` solo tras instalar porque el archivo de datos no está declarado en `package-data` (se declara y se compara el contenido de la rueda con una lista esperada), e `import json` que devuelve un objeto raro porque un `json.py` local tapa la biblioteca estándar (se renombra y se verifica con `-I` o `-P`).
+Si una prueba compara la versión del paquete instalado con la de la etiqueta publicada y falla cuando difieren, se evita publicar una versión ambigua. `SE-P09-C004` documenta dos fallos del empaquetado: `FileNotFoundError` solo tras instalar porque el archivo de datos no está declarado en `package-data` (se declara y se compara el contenido de la rueda con una lista esperada), e `import json` que devuelve un objeto raro porque un `json.py` local tapa la biblioteca estándar (se renombra y se verifica con `-I` o `-P`).
 
 ## Errores y confusiones comunes
 
@@ -46,4 +46,4 @@ Si una prueba compara la versión del paquete instalado con la de la etiqueta pu
 
 ## Límites y cuándo no aplica
 
-Un paquete instalado todavía necesita una interfaz operable y estable (`SE-112`): la metadata describe, no garantiza comportamiento. No sustituye una política de versionado ni la verificación de procedencia. Y para un script de un solo archivo que no se distribuye como paquete, declarar metadata completa no aporta.
+Un paquete instalado todavía necesita una interfaz operable y estable (`SE-P09-C004`): la metadata describe, no garantiza comportamiento. No sustituye una política de versionado ni la verificación de procedencia. Y para un script de un solo archivo que no se distribuye como paquete, declarar metadata completa no aporta.

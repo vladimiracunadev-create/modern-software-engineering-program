@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-589 a SE-594 (Parte 49): patrones agénticos y sistemas con LLM.
+"""Experimentos de las clases SE-P49-C001 a SE-P49-C006 (Parte 49): patrones agénticos y sistemas con LLM.
 
 Uso: python scripts/experiments_part49_a.py [505|506|507|508|509|510]
 
@@ -22,7 +22,7 @@ from experiments_part49_lab import Meter, approx_tokens, mean, num, pct, quantil
 ROOT = Path(__file__).resolve().parents[1]
 
 
-# ====================================================================== SE-589
+# ====================================================================== SE-P49-C001
 def exp505(n: int = 2000, seed: int = 42, p_wrong: float = 0.08, p_fatal: float = 0.01, max_steps: int = 10) -> dict:
     """Workflow fijo frente a agente en tres clases de solicitud de Avisos; modelo sintético con semilla."""
     r = rng(seed)
@@ -79,14 +79,14 @@ def exp505(n: int = 2000, seed: int = 42, p_wrong: float = 0.08, p_fatal: float 
     tok_h = sum(share * (mean(out[k]["ag_tok"]) if k == "incidencia" else mean(out[k]["wf_tok"])) for k, share, _ in kinds)
     tok_ag = sum(share * mean(out[k]["ag_tok"]) for k, share, _ in kinds)
     tok_wf = sum(share * mean(out[k]["wf_tok"]) for k, share, _ in kinds)
-    print("SE-589 — workflow fijo frente a agente (modelo sintético, semilla", seed, ")")
+    print("SE-P49-C001 — workflow fijo frente a agente (modelo sintético, semilla", seed, ")")
     table([["tipo", "peso", "llamadas wf", "éxito wf", "llamadas agente", "p95 agente", "éxito agente", "tokens agente / wf"]] + rows)
     print("  éxito global: workflow", pct(total_wf_ok), "| agente", pct(total_ag_ok), "| híbrido", pct(total_h_ok))
     print("  tokens medios por solicitud: workflow", round(tok_wf), "| agente", round(tok_ag), "| híbrido", round(tok_h))
     return {"rows": rows, "ok": (total_wf_ok, total_ag_ok, total_h_ok), "tok": (tok_wf, tok_ag, tok_h)}
 
 
-# ====================================================================== SE-590
+# ====================================================================== SE-P49-C002
 INTENTS = {
     "plazo": ["cuándo vence la entrega de {c}", "fecha límite del curso {c}", "hasta qué día puedo entregar {c}", "plazo de entrega {c}"],
     "silencio": ["silencia los avisos de {c}", "no quiero recordatorios de {c}", "pausa las notificaciones de {c}", "apaga los avisos {c}"],
@@ -182,7 +182,7 @@ def exp506() -> dict:
             break
         gated_ok += ok
     out["chain"] = (plain, gated_ok / trials, extra / trials)
-    print("SE-590 (a) cadena de 3 pasos, éxito por paso 0,95: sin puerta", pct(plain), "| con puerta y un reintento", pct(gated_ok / trials), "| reintentos por ejecución", num(extra / trials, 3))
+    print("SE-P49-C002 (a) cadena de 3 pasos, éxito por paso 0,95: sin puerta", pct(plain), "| con puerta y un reintento", pct(gated_ok / trials), "| reintentos por ejecución", num(extra / trials, 3))
     # (b) enrutamiento: palabras clave frente a centroide de trigramas, con y sin ruido, y delegación a persona
     train = []
     for intent, plantillas in INTENTS.items():
@@ -200,7 +200,7 @@ def exp506() -> dict:
         sel_acc = mean([lab == y for lab, y in kept]) if kept else 0.0
         rows.append((noise, kw_ok / len(test), kw_unk / len(test), ce_ok / len(test), len(kept) / len(test), sel_acc))
     out["routing"] = rows
-    print("SE-590 (b) enrutamiento sobre 2000 solicitudes (intención correcta)")
+    print("SE-P49-C002 (b) enrutamiento sobre 2000 solicitudes (intención correcta)")
     table([["ruido", "palabras clave", "sin ruta (pal. clave)", "centroide", "cobertura umbral 0,35", "acierto con umbral"]] +
           [[pct(a, 0), pct(b), pct(c), pct(d), pct(e), pct(f)] for a, b, c, d, e, f in rows])
     # (c) paralelización con hilos reales: 8 subtareas independientes de 50 ms de espera
@@ -220,7 +220,7 @@ def exp506() -> dict:
         list(ex.map(work, range(8)))
     par2 = time.perf_counter() - t0
     out["parallel"] = (seq, par, par2)
-    print("SE-590 (c) 8 subtareas de 50 ms: secuencial", num(seq * 1000, 0), "ms | 8 hilos", num(par * 1000, 0), "ms | 2 hilos", num(par2 * 1000, 0), "ms (reloj real, varía)")
+    print("SE-P49-C002 (c) 8 subtareas de 50 ms: secuencial", num(seq * 1000, 0), "ms | 8 hilos", num(par * 1000, 0), "ms | 2 hilos", num(par2 * 1000, 0), "ms (reloj real, varía)")
     # (d) votación: 5 muestras con acierto 0,80; independientes frente a correlacionadas
     r = rng(5)
     ind = corr = 0
@@ -235,11 +235,11 @@ def exp506() -> dict:
             c = sum(r.random() < 0.8 for _ in range(5))
         corr += c >= 3
     out["vote"] = (ind / trials, corr / trials)
-    print("SE-590 (d) votación de 5 con acierto 0,80 por muestra: independientes", pct(ind / trials), "| correlacionadas", pct(corr / trials))
+    print("SE-P49-C002 (d) votación de 5 con acierto 0,80 por muestra: independientes", pct(ind / trials), "| correlacionadas", pct(corr / trials))
     return out
 
 
-# ====================================================================== SE-591
+# ====================================================================== SE-P49-C003
 def exp507(seed: int = 3) -> dict:
     r = rng(seed)
     results = []
@@ -259,7 +259,7 @@ def exp507(seed: int = 3) -> dict:
             spans_dyn.append(max(dyn))
             solos.append(sum(sizes))
         results.append((label, mean(solos), mean(spans_static), mean(spans_dyn)))
-    print("SE-591 (a) tiempo de reloj en unidades de trabajo (3 trabajadores; el orquestador suma 2 llamadas de coordinación)")
+    print("SE-P49-C003 (a) tiempo de reloj en unidades de trabajo (3 trabajadores; el orquestador suma 2 llamadas de coordinación)")
     table([["carga", "un solo agente", "reparto fijo", "orquestador (LPT)"]] + [[a, num(b), num(c), num(d)] for a, b, c, d in results])
     # (b) evaluador-optimizador sobre un aviso con cuatro restricciones verificables
     def check(text: str, course: str, due: str) -> set[str]:
@@ -313,12 +313,12 @@ def exp507(seed: int = 3) -> dict:
         for it in (0, 1, 2, 3):
             ok_rate, c = run(ev, it)
             rows.append((ev, it, ok_rate, c))
-    print("SE-591 (b) aviso con 4 restricciones: éxito verificado y generaciones por aviso")
+    print("SE-P49-C003 (b) aviso con 4 restricciones: éxito verificado y generaciones por aviso")
     table([["evaluador", "iteraciones", "pasa el verificador", "generaciones medias"]] + [[a, b, pct(c), num(d, 2)] for a, b, c, d in rows])
     return {"load": results, "ev": rows}
 
 
-# ====================================================================== SE-592
+# ====================================================================== SE-P49-C004
 def exp508(episodes: int = 3000, seed: int = 8, eps: float = 0.05) -> dict:
     """Entorno real: avisar a los pendientes de un curso; algunos contactos faltan o el estudiante se cambió de curso."""
     out = []
@@ -349,13 +349,13 @@ def exp508(episodes: int = 3000, seed: int = 8, eps: float = 0.05) -> dict:
                 stats["plan+reflexion"]["calls"] += 1
                 stats["plan+reflexion"]["ok"] += 1
         out.append((q, {k: (v["ok"] / episodes, v["calls"] / episodes) for k, v in stats.items()}))
-    print("SE-592 estrategias en un entorno con sorpresas (semilla", seed, ")")
+    print("SE-P49-C004 estrategias en un entorno con sorpresas (semilla", seed, ")")
     table([["tasa de sorpresas", "ReAct", "plan", "plan + replanificación", "plan + reflexión"]] +
           [[pct(q, 0)] + [f"{pct(v[k][0])} / {num(v[k][1])} llamadas" for k in ("react", "plan", "plan+replan", "plan+reflexion")] for q, v in out])
     return {"rows": out}
 
 
-# ====================================================================== SE-593
+# ====================================================================== SE-P49-C005
 def exp509(seed: int = 21) -> dict:
     r = rng(seed)
     results = {k: [] for k in ("contexto completo", "ventana deslizante", "resumen con pérdidas", "almacén sin versión", "almacén versionado")}
@@ -414,12 +414,12 @@ def exp509(seed: int = 21) -> dict:
         toks["almacén versionado"].append(80)
         for k in results:
             results[k].append(per[k] / max(1, len(asked)))
-    print("SE-593 fracción de hechos vigentes recuperados al final de 80 turnos (300 conversaciones)")
+    print("SE-P49-C005 fracción de hechos vigentes recuperados al final de 80 turnos (300 conversaciones)")
     table([["estrategia", "aciertos", "tokens de memoria al preguntar"]] + [[k, pct(mean(results[k])), round(mean(toks[k]))] for k in results])
     return {"acc": {k: mean(v) for k, v in results.items()}, "tok": {k: mean(v) for k, v in toks.items()}}
 
 
-# ====================================================================== SE-594
+# ====================================================================== SE-P49-C006
 def _chunks():
     docs = []
     for part in ("part-47", "part-45"):
@@ -532,7 +532,7 @@ def exp510(n_queries: int = 120, seed: int = 10) -> dict:
             rr["hash"].append(rank_of(s2, gold))
             rr["híbrido RRF"].append(rank_of(rrf(s1, s2), gold))
         res[label] = {k: (mean([x == 1 for x in v]), mean([x <= 5 for x in v]), mean([1 / x for x in v])) for k, v in rr.items()}
-    print("SE-594 corpus:", len(chunks), "fragmentos de las Partes 47 y 45;", n_queries, "consultas sintéticas")
+    print("SE-P49-C006 corpus:", len(chunks), "fragmentos de las Partes 47 y 45;", n_queries, "consultas sintéticas")
     for label, d in res.items():
         print("  consultas", label)
         table([["recuperador", "acierto@1", "acierto@5", "MRR"]] + [[k, pct(a), pct(b), num(c, 3)] for k, (a, b, c) in d.items()])

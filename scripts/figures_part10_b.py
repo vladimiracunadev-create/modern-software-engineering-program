@@ -1,4 +1,4 @@
-"""Figures for SE-127 to SE-132 (synthetic data, fixed seeds; timings from CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
+"""Figures for SE-P10-C007 to SE-P10-C012 (synthetic data, fixed seeds; timings from CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, stacked_bars
@@ -8,7 +8,7 @@ from figures_part10_a import SINT, intervals
 MEDIDO = "Tiempos medidos con CPython 3.12.9 en Windows 11 y 3.12.3 en Ubuntu (WSL2); dependen del equipo y se leen como razones."
 
 
-# ---------------------------------------------------------------- SE-127
+# ---------------------------------------------------------------- SE-P10-C007
 def se127_muestra() -> Fig:
     return grouped_bars(
         "Personas por brazo para detectar una diferencia con 80 % de potencia y 5 % de error",
@@ -37,7 +37,7 @@ def se127_wilson() -> Fig:
                      note="Con 20 personas un 10 % observado es compatible con casi cualquier valor entre 3 % y 30 %: sirve para descubrir problemas, no para estimar demanda. El ancho se reduce con la raíz de n, no con n.", label_w=240)
 
 
-# ---------------------------------------------------------------- SE-128
+# ---------------------------------------------------------------- SE-P10-C008
 def se128_rice() -> Fig:
     return grouped_bars(
         "RICE de doce ítems con ±40 % de incertidumbre en alcance, impacto y confianza (+60 % en esfuerzo)",
@@ -69,7 +69,7 @@ def se128_informacion() -> Fig:
         note="Parámetros: probabilidad de éxito 35 %, ganancia 100, coste de construir 40. Una prueba barata y fiable convierte una apuesta negativa en positiva; una prueba cara o poco fiable destruye el valor. Con coste 15 y precisión 0,70 la prueba ya es peor que construir sin aprender. Aprender también cuesta.",
         note_kind="teal", foot="Cálculo exacto; los números son un modelo ilustrativo.")
 
-# ---------------------------------------------------------------- SE-129
+# ---------------------------------------------------------------- SE-P10-C009
 def se129_unicidad() -> Fig:
     items = [("Región", 0.0, "teal", "0,0 %"), ("+ edad", 1.0, "teal", "1,0 %"), ("+ rol", 19.4, "gold", "19,4 %"),
              ("+ dispositivo", 51.4, "coral", "51,4 %"), ("+ idioma", 64.2, "coral", "64,2 % únicas"),
@@ -99,7 +99,7 @@ def se129_detector() -> Fig:
         note="Aciertos 3, falso positivo 1, omisiones 3 y rechazos correctos 5 (TP 3, FP 1, FN 3, TN 5; las celdas resaltadas son los errores). Una revisión automática reduce el esfuerzo pero no sustituye la minimización ni la revisión humana: los identificadores indirectos y los textos libres escapan al patrón.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-130
+# ---------------------------------------------------------------- SE-P10-C010
 def se130_regla() -> Fig:
     return grouped_bars(
         "Regla de abandono definida de antemano frente a consumir todo el presupuesto",
@@ -132,7 +132,7 @@ def se130_criterios() -> Fig:
         note="3 de 3 aceptados correctamente y 5 de 5 rechazados. Un criterio medible tiene número, comparador, ventana de tiempo y responsable; «Si no funciona, lo dejamos» no tiene ninguno. La regla se escribió viendo estos ocho; un criterio bien formado puede ser absurdo («menos de 2 de 1 000 en 10 años») y la regla no lo notaría. Medible no es lo mismo que razonable.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-131
+# ---------------------------------------------------------------- SE-P10-C011
 def se131_preguntas() -> Fig:
     return grouped_bars(
         "Clasificar preguntas de entrevista (guiada / pasado / otra) con reglas léxicas",
@@ -162,7 +162,7 @@ def se131_peticiones() -> Fig:
                 label_w=280, width=1000, note_kind="gold", foot="Peticiones sintéticas agrupadas a mano; el cálculo de razón y entropía es determinista.")
 
 
-# ---------------------------------------------------------------- SE-132
+# ---------------------------------------------------------------- SE-P10-C012
 def se132_mutaciones() -> Fig:
     return stacked_bars(
         "Validador de brief: 10 de 12 mutaciones detectadas",
@@ -193,22 +193,22 @@ def se132_decision() -> Fig:
 
 
 FIGURES = {
-    "se-127-personas-por-brazo.svg": se127_muestra,
-    "se-127-mirar-resultados-varias-veces.svg": se127_miradas,
-    "se-127-intervalo-de-wilson-puerta-falsa.svg": se127_wilson,
-    "se-128-rice-bajo-incertidumbre.svg": se128_rice,
-    "se-128-coste-del-retraso-y-orden.svg": se128_retraso,
-    "se-128-valor-de-aprender-antes.svg": se128_informacion,
-    "se-129-unicidad-por-atributos.svg": se129_unicidad,
-    "se-129-hash-sin-clave-frente-a-hmac.svg": se129_hash,
-    "se-129-detector-de-datos-personales.svg": se129_detector,
-    "se-130-regla-de-abandono.svg": se130_regla,
-    "se-130-zona-gris-y-tamano-de-muestra.svg": se130_zona_gris,
-    "se-130-criterios-medibles.svg": se130_criterios,
-    "se-131-preguntas-de-entrevista-reglas.svg": se131_preguntas,
-    "se-131-rubrica-de-investigabilidad.svg": se131_rubrica,
-    "se-131-peticiones-y-necesidades.svg": se131_peticiones,
-    "se-132-mutaciones-del-brief.svg": se132_mutaciones,
-    "se-132-ponderacion-de-evidencia.svg": se132_pesos,
-    "se-132-decision-con-rangos-solapados.svg": se132_decision,
+    "se-p10-c007-personas-por-brazo.svg": se127_muestra,
+    "se-p10-c007-mirar-resultados-varias-veces.svg": se127_miradas,
+    "se-p10-c007-intervalo-de-wilson-puerta-falsa.svg": se127_wilson,
+    "se-p10-c008-rice-bajo-incertidumbre.svg": se128_rice,
+    "se-p10-c008-coste-del-retraso-y-orden.svg": se128_retraso,
+    "se-p10-c008-valor-de-aprender-antes.svg": se128_informacion,
+    "se-p10-c009-unicidad-por-atributos.svg": se129_unicidad,
+    "se-p10-c009-hash-sin-clave-frente-a-hmac.svg": se129_hash,
+    "se-p10-c009-detector-de-datos-personales.svg": se129_detector,
+    "se-p10-c010-regla-de-abandono.svg": se130_regla,
+    "se-p10-c010-zona-gris-y-tamano-de-muestra.svg": se130_zona_gris,
+    "se-p10-c010-criterios-medibles.svg": se130_criterios,
+    "se-p10-c011-preguntas-de-entrevista-reglas.svg": se131_preguntas,
+    "se-p10-c011-rubrica-de-investigabilidad.svg": se131_rubrica,
+    "se-p10-c011-peticiones-y-necesidades.svg": se131_peticiones,
+    "se-p10-c012-mutaciones-del-brief.svg": se132_mutaciones,
+    "se-p10-c012-ponderacion-de-evidencia.svg": se132_pesos,
+    "se-p10-c012-decision-con-rangos-solapados.svg": se132_decision,
 }

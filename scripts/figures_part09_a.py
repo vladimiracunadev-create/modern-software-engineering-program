@@ -1,4 +1,4 @@
-"""Figures for SE-109 to SE-114 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 under WSL2 where noted)."""
+"""Figures for SE-P09-C001 to SE-P09-C006 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 under WSL2 where noted)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _kit_finish, _kit_start, _wrap, grouped_bars, heatmap, scatter, stacked_bars, timeline
@@ -43,7 +43,7 @@ def bars(title: str, desc: str, items, scale: float, note: str = "", label_w: fl
     return f
 
 
-# ---------------------------------------------------------------- SE-109
+# ---------------------------------------------------------------- SE-P09-C001
 def se109_pila() -> Fig:
     f = Fig(940, 420, "Quién llama a quién: biblioteca frente a framework",
             "Dos pilas de llamadas medidas con traceback.extract_stack. En la biblioteca la pila es módulo, main_library, lib_func, user_cb: el consumidor llama a la biblioteca y esta le devuelve el control. En el framework la pila es módulo, main_fw, run, handler: el consumidor entrega el control a run, que decide cuántas veces y en qué orden llama a sus handlers.")
@@ -67,7 +67,7 @@ def se109_pila() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-110
+# ---------------------------------------------------------------- SE-P09-C002
 
 
 
@@ -89,28 +89,28 @@ def se110_contrato() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-111
+# ---------------------------------------------------------------- SE-P09-C003
 
 
 
 
 
 
-# ---------------------------------------------------------------- SE-112
+# ---------------------------------------------------------------- SE-P09-C004
 
 
 
 
 
 
-# ---------------------------------------------------------------- SE-113
+# ---------------------------------------------------------------- SE-P09-C005
 
 
 
 
 
 
-# ---------------------------------------------------------------- SE-114
+# ---------------------------------------------------------------- SE-P09-C006
 
 
 
@@ -124,7 +124,7 @@ def se114_perdida() -> Fig:
                 items, 0.9, "Leer, sumar y escribir no es atómico: los dos procesos leen el mismo valor y uno pisa al otro (actualización perdida). El bloqueo con O_EXCL lo evita, pero en Windows crear el archivo de bloqueo mientras otro lo borra lanzó PermissionError y mató a un proceso: hay que tratarlo como «ocupado». Con bloqueo, 600 incrementos tardaron 1,4–1,7 s en Windows y 0,4 s en Linux.", label_w=330, width=1000, note_kind="coral")
 
 
-# ---------------------------------------------------------------- SE-109
+# ---------------------------------------------------------------- SE-P09-C001
 def se109_importar() -> Fig:
     win = [("json", 24, 33.6, "l"), ("argparse", 29, 36.6, "t"), ("logging", 42, 53.5, "t"), ("unittest", 67, 265.6, "l"), ("http.server", 91, 263.7, "r"), ("asyncio", 126, 303.3, "t")]
     lin = [("json", 24, 18.8, "l"), ("argparse", 28, 22.6, "b"), ("logging", 41, 31.1, "b"), ("unittest", 65, 54.4, "b"), ("http.server", 90, 68.9, "r"), ("asyncio", 111, 92.8, "b")]
@@ -141,7 +141,7 @@ def se109_timeout() -> Fig:
                         note="El valor por defecto de la biblioteca estándar es «esperar sin límite» (socket.getdefaulttimeout() es None). Un SDK que envuelve la llamada sin exponer timeout hereda ese peor caso: con un servidor que nunca contestara, la espera no terminaría (no se midió; se deduce del valor None). El SDK debe fijar un timeout razonable y dejar que el consumidor lo cambie.", note_kind="coral", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-110
+# ---------------------------------------------------------------- SE-P09-C002
 def se110_versiones() -> Fig:
     f, y = sketch("Cómo ordena packaging las versiones: PEP 440 de menor a mayor",
                   "Diagrama del orden de PEP 440 medido con packaging 26.2: 1.0.0a2 es menor que 1.0.0a10, que es menor que 1.0.0rc1, que es menor que 1.0.0, igual a 1.0; por encima de 1.0.0 quedan 1.0.0+build5 y 1.0.post1. Aparte, 1.0.0-alpha.beta es inválida y 1.0.0-01 se lee como post-release.")
@@ -181,7 +181,7 @@ def se110_firmas() -> Fig:
                    note="Dos de los ocho cambios (reordenar y cambiar el valor por defecto) no producen ningún error y cambian el resultado de f(1, 2) (celdas con contorno): son los que una revisión de firmas no detecta y una prueba de contrato sí. También hacer b solo por nombre rompe f(1, 2) y f(1, 2, timeout=3), y hacer a solo posicional rompe la llamada con a=1.", note_kind="coral", foot="Medido con CPython 3.12.9; «ok» = la llamada funciona; contorno = funciona pero devuelve otro valor.")
 
 
-# ---------------------------------------------------------------- SE-111
+# ---------------------------------------------------------------- SE-P09-C003
 def se111_resolutor() -> Fig:
     f, y = sketch("Resolver dependencias es buscar, y a veces no hay solución",
                   "Diagrama del conflicto de un índice de cuatro paquetes: app depende de libA y libB; libA 2.0 exige core de versión 2 o mayor y libB exige core menor que 2, de modo que la versión más nueva de cada uno no es una solución. Con retroceso el resolutor evalúa 15 candidatos y llega a app 1.0, libA 1.0, libB 2.0 y core 1.0; un índice sin combinación válida termina sin solución y graphlib ordena core, libA, libB, app o detecta el ciclo app, core, libA, app.")
@@ -235,7 +235,7 @@ def se111_hashes() -> Fig:
     return done(f, y + 232, "El hash vincula la instalación a unos bytes concretos, no a un nombre y una versión. No prueba que esos bytes sean seguros: solo que son los mismos que alguien revisó. La reproducibilidad no está en la orden sino en el archivo de fijación. Resultados idénticos en Windows y Linux.", "gold", MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-112
+# ---------------------------------------------------------------- SE-P09-C004
 def se112_instalado() -> Fig:
     f, y = sketch("Funciona en el repositorio, falla instalado: el archivo de datos que no viajó",
                   "Diagrama de dos ruedas del mismo código: sin package-data la rueda pesa 1353 bytes en Windows y 1351 en Linux y no contiene data/rules.json, de modo que load_rules funciona desde el árbol de fuentes pero lanza FileNotFoundError una vez instalada; con package-data la rueda pesa 1536 y 1533 bytes, incluye el archivo y funciona en los dos lugares.")
@@ -291,7 +291,7 @@ def se112_etiquetas() -> Fig:
     return done(f, y + 344, "Una rueda py3-none-any sirve en las dos plataformas; una rueda con extensión compilada necesita una etiqueta de la lista. Linux acepta tantas etiquetas porque cuenta cada versión de la biblioteca C compatible (manylinux_2_39 hacia abajo). Una rueda con etiqueta win_amd64 no se instala en Linux ni a la inversa.", "teal", MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-113
+# ---------------------------------------------------------------- SE-P09-C005
 def se113_salida() -> Fig:
     f, y = sketch("Códigos de salida: seis coinciden y tres dependen del sistema",
                   "Diagrama de nueve escenarios de salida de un programa en Python observados con subprocess: terminar sin error, sys.exit(3), sys.exit con texto, una excepción, opción desconocida y --help dan el mismo código en Windows y Linux; Ctrl+C da 3221225786 en Windows y menos 2 en Linux, sys.exit(256) da 256 y 0, y sys.exit(-1) da 4294967295 y 255, porque Windows conserva 32 bits sin signo y Linux solo el byte bajo.")
@@ -340,7 +340,7 @@ def se113_tuberias() -> Fig:
     return done(f, y + 344, "Una CLI que escribe a una tubería debe fijar la codificación (reconfigure(encoding='utf-8')), los saltos de línea si compara archivos, y tratar el cierre de la tubería como terminación normal.", "coral", MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-114
+# ---------------------------------------------------------------- SE-P09-C006
 def se114_idempotencia() -> Fig:
     return grouped_bars("Repetir una tarea tres veces: el estado crece o se queda quieto", "Barras agrupadas con el estado tras cada una de tres ejecuciones, dividido por el estado de la primera: añadir una línea al archivo (9, 18 y 27 bytes) e incrementar un contador (1, 2 y 3) crecen 1, 2 y 3 veces; asegurar la línea (9 bytes) y fijar un valor (1) se quedan en 1 en las tres. Son las tareas idempotentes frente a las que cambian el estado en cada ejecución.",
                         ["Añadir una línea (9, 18, 27 B)", "Asegurar la línea (9, 9, 9 B)", "Incrementar un contador (1, 2, 3)", "Fijar un valor = 1 (1, 1, 1)"],
@@ -371,22 +371,22 @@ def se114_atomica() -> Fig:
 
 
 FIGURES = {
-    "se-109-quien-llama-a-quien.svg": se109_pila,
-    "se-109-costo-de-importar.svg": se109_importar,
-    "se-109-sdk-y-timeout.svg": se109_timeout,
-    "se-110-versiones-pep440-y-semver.svg": se110_versiones,
-    "se-110-cambios-de-firma.svg": se110_firmas,
-    "se-110-misma-firma-otro-contrato.svg": se110_contrato,
-    "se-111-resolutor-con-retroceso.svg": se111_resolutor,
-    "se-111-pip-resuelve.svg": se111_pip,
-    "se-111-hashes-y-fijacion.svg": se111_hashes,
-    "se-112-funciona-en-el-repo-falla-instalado.svg": se112_instalado,
-    "se-112-sombras-en-sys-path.svg": se112_sombras,
-    "se-112-etiquetas-de-rueda.svg": se112_etiquetas,
-    "se-113-codigos-de-salida.svg": se113_salida,
-    "se-113-precedencia-de-configuracion.svg": se113_precedencia,
-    "se-113-tuberias-y-codificacion.svg": se113_tuberias,
-    "se-114-idempotencia-de-tareas.svg": se114_idempotencia,
-    "se-114-escritura-atomica.svg": se114_atomica,
-    "se-114-actualizacion-perdida.svg": se114_perdida,
+    "se-p09-c001-quien-llama-a-quien.svg": se109_pila,
+    "se-p09-c001-costo-de-importar.svg": se109_importar,
+    "se-p09-c001-sdk-y-timeout.svg": se109_timeout,
+    "se-p09-c002-versiones-pep440-y-semver.svg": se110_versiones,
+    "se-p09-c002-cambios-de-firma.svg": se110_firmas,
+    "se-p09-c002-misma-firma-otro-contrato.svg": se110_contrato,
+    "se-p09-c003-resolutor-con-retroceso.svg": se111_resolutor,
+    "se-p09-c003-pip-resuelve.svg": se111_pip,
+    "se-p09-c003-hashes-y-fijacion.svg": se111_hashes,
+    "se-p09-c004-funciona-en-el-repo-falla-instalado.svg": se112_instalado,
+    "se-p09-c004-sombras-en-sys-path.svg": se112_sombras,
+    "se-p09-c004-etiquetas-de-rueda.svg": se112_etiquetas,
+    "se-p09-c005-codigos-de-salida.svg": se113_salida,
+    "se-p09-c005-precedencia-de-configuracion.svg": se113_precedencia,
+    "se-p09-c005-tuberias-y-codificacion.svg": se113_tuberias,
+    "se-p09-c006-idempotencia-de-tareas.svg": se114_idempotencia,
+    "se-p09-c006-escritura-atomica.svg": se114_atomica,
+    "se-p09-c006-actualizacion-perdida.svg": se114_perdida,
 }

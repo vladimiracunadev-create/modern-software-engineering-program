@@ -1,4 +1,4 @@
-"""Figures for SE-577 to SE-582 (harness and agentic engineering: a stdlib mini-harness with a scripted policy, real files and Git repositories in temporary directories; Windows 11, CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P48-C001 to SE-P48-C006 (harness and agentic engineering: a stdlib mini-harness with a scripted policy, real files and Git repositories in temporary directories; Windows 11, CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9; ninguna ci
 SIM = "Simulación con semilla fija (parámetros del autor) ejecutada en Windows 11 con CPython 3.12.9; no mide ningún modelo real."
 
 
-# ---------------------------------------------------------------- SE-577
+# ---------------------------------------------------------------- SE-P48-C001
 def se493_ablacion() -> Fig:
     return stacked_bars(
         "Quitar un componente del harness cambia el fallo: siete configuraciones sobre seis tareas",
@@ -41,7 +41,7 @@ def se493_resueltas() -> Fig:
                 note_kind='gold', foot=EJEC, label_w=330)
 
 
-# ---------------------------------------------------------------- SE-578
+# ---------------------------------------------------------------- SE-P48-C002
 def se494_casos() -> Fig:
     from figure_kit import grouped_bars as gb
     return gb(
@@ -70,7 +70,7 @@ def se494_resultados() -> Fig:
                 note_kind='coral', foot=EJEC, label_w=330)
 
 
-# ---------------------------------------------------------------- SE-579
+# ---------------------------------------------------------------- SE-P48-C003
 def se495_comandos() -> Fig:
     return grouped_bars(
         "Treinta comandos frente a dos políticas: prefijos permitidos y análisis del comando",
@@ -99,7 +99,7 @@ def se495_capas() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=80)
 
 
-# ---------------------------------------------------------------- SE-580
+# ---------------------------------------------------------------- SE-P48-C004
 def se496_estrategias() -> Fig:
     sizes = [6000, 12000, 24000, 48000]
     return line_chart(
@@ -129,7 +129,7 @@ def se496_doce_mil() -> Fig:
                 note_kind='coral', foot=EJEC, label_w=330)
 
 
-# ---------------------------------------------------------------- SE-581
+# ---------------------------------------------------------------- SE-P48-C005
 def se497_reglas() -> Fig:
     return scatter(
         "Cinco reglas de parada sobre 4 000 tareas sintéticas: resueltas frente a costo",
@@ -159,7 +159,7 @@ def se497_bucle() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=76)
 
 
-# ---------------------------------------------------------------- SE-582
+# ---------------------------------------------------------------- SE-P48-C006
 def se498_proteccion() -> Fig:
     return grouped_bars(
         "Cinco acciones destructivas contra 15 archivos: qué sobrevive y qué se recupera",
@@ -188,22 +188,22 @@ def se498_intactos() -> Fig:
 
 
 FIGURES = {
-    "se-577-ablacion-del-harness.svg": se493_ablacion,
-    "se-577-anatomia-del-harness.svg": se493_anatomia,
-    "se-577-tareas-resueltas.svg": se493_resueltas,
-    "se-578-casos-del-comprobador.svg": se494_casos,
-    "se-578-donde-aplicar-una-regla.svg": se494_donde_aplicar,
-    "se-578-resultados-del-comprobador.svg": se494_resultados,
-    "se-579-comandos-y-politicas.svg": se495_comandos,
-    "se-579-inseguros-permitidos.svg": se495_inseguros,
-    "se-579-capas-de-permiso.svg": se495_capas,
-    "se-580-estrategias-de-contexto.svg": se496_estrategias,
-    "se-580-ciclo-con-relevo.svg": se496_ciclo,
-    "se-580-hechos-con-doce-mil.svg": se496_doce_mil,
-    "se-581-reglas-de-parada.svg": se497_reglas,
-    "se-581-iteraciones-inviables.svg": se497_inviables,
-    "se-581-bucle-con-salidas.svg": se497_bucle,
-    "se-582-proteccion-y-recuperacion.svg": se498_proteccion,
-    "se-582-capas-de-control-de-dano.svg": se498_capas,
-    "se-582-archivos-intactos.svg": se498_intactos,
+    "se-p48-c001-ablacion-del-harness.svg": se493_ablacion,
+    "se-p48-c001-anatomia-del-harness.svg": se493_anatomia,
+    "se-p48-c001-tareas-resueltas.svg": se493_resueltas,
+    "se-p48-c002-casos-del-comprobador.svg": se494_casos,
+    "se-p48-c002-donde-aplicar-una-regla.svg": se494_donde_aplicar,
+    "se-p48-c002-resultados-del-comprobador.svg": se494_resultados,
+    "se-p48-c003-comandos-y-politicas.svg": se495_comandos,
+    "se-p48-c003-inseguros-permitidos.svg": se495_inseguros,
+    "se-p48-c003-capas-de-permiso.svg": se495_capas,
+    "se-p48-c004-estrategias-de-contexto.svg": se496_estrategias,
+    "se-p48-c004-ciclo-con-relevo.svg": se496_ciclo,
+    "se-p48-c004-hechos-con-doce-mil.svg": se496_doce_mil,
+    "se-p48-c005-reglas-de-parada.svg": se497_reglas,
+    "se-p48-c005-iteraciones-inviables.svg": se497_inviables,
+    "se-p48-c005-bucle-con-salidas.svg": se497_bucle,
+    "se-p48-c006-proteccion-y-recuperacion.svg": se498_proteccion,
+    "se-p48-c006-capas-de-control-de-dano.svg": se498_capas,
+    "se-p48-c006-archivos-intactos.svg": se498_intactos,
 }

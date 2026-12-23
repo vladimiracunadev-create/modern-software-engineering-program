@@ -2,11 +2,11 @@
 
 ## Definición
 
-El programa usa **etiqueta** con dos sentidos distintos. En la cadena de entrega (`SE-470`), una etiqueta es un nombre legible que apunta a una huella y que normalmente se puede reasignar (por ejemplo, `api:1.4.0`). En aprendizaje automático (`SE-602`), la etiqueta es el valor que el modelo debe predecir, con su fuente, su ventana y su retraso. Esta entrada desarrolla ambos y avisa de que no son lo mismo.
+El programa usa **etiqueta** con dos sentidos distintos. En la cadena de entrega (`SE-P39-C002`), una etiqueta es un nombre legible que apunta a una huella y que normalmente se puede reasignar (por ejemplo, `api:1.4.0`). En aprendizaje automático (`SE-P50-C002`), la etiqueta es el valor que el modelo debe predecir, con su fuente, su ventana y su retraso. Esta entrada desarrolla ambos y avisa de que no son lo mismo.
 
 ## Por qué importa
 
-En entrega, confundir etiqueta con huella permite que «la misma versión» sea contenido distinto en dos momentos. En aprendizaje automático, una etiqueta sin su retraso invita a calcular métricas sobre decisiones que todavía no tienen respuesta y a presentarlas como resultados (`SE-602`).
+En entrega, confundir etiqueta con huella permite que «la misma versión» sea contenido distinto en dos momentos. En aprendizaje automático, una etiqueta sin su retraso invita a calcular métricas sobre decisiones que todavía no tienen respuesta y a presentarlas como resultados (`SE-P50-C002`).
 
 ## Cómo funciona
 
@@ -16,11 +16,11 @@ En entrega, confundir etiqueta con huella permite que «la misma versión» sea 
 
 ## Ejemplo
 
-`SE-470`: el repositorio de la API de entregas acepta etiquetas de versión una sola vez; integración y preproducción prueban contra la huella, y el despliegue recibe la huella y la configuración por separado.
+`SE-P39-C002`: el repositorio de la API de entregas acepta etiquetas de versión una sola vez; integración y preproducción prueban contra la huella, y el despliegue recibe la huella y la configuración por separado.
 
 ## Errores y confusiones comunes
 
-- **Un defecto aparece solo en producción.** Se reconstruyó o se movió una etiqueta; corrección (`SE-470`): desplegar por huella y promover sin reconstruir.
+- **Un defecto aparece solo en producción.** Se reconstruyó o se movió una etiqueta; corrección (`SE-P39-C002`): desplegar por huella y promover sin reconstruir.
 - **Métricas sobre etiquetas que aún no existen.** Se ignora el retraso de la etiqueta.
 
 ## Límites y cuándo no aplica

@@ -2,15 +2,15 @@
 
 ## Definición
 
-Un **proxy** es un sustituto con la misma interfaz que controla el acceso al objeto real (`SE-315`). Es uno de los patrones estructurales: el cliente cree hablar con el objeto verdadero, pero el proxy decide si, cuándo y cómo el acceso llega. En `SE-280` aparece otra acepción, la de un **proxy de medición**: una medida sobre un sustituto accesible que muestra la forma de un efecto sin su magnitud. Esta entrada trata el patrón.
+Un **proxy** es un sustituto con la misma interfaz que controla el acceso al objeto real (`SE-P26-C003`). Es uno de los patrones estructurales: el cliente cree hablar con el objeto verdadero, pero el proxy decide si, cuándo y cómo el acceso llega. En `SE-P23-C004` aparece otra acepción, la de un **proxy de medición**: una medida sobre un sustituto accesible que muestra la forma de un efecto sin su magnitud. Esta entrada trata el patrón.
 
 ## Por qué importa
 
-Permite añadir control (carga diferida, permisos, acceso remoto) sin cambiar a los clientes. Y obliga a distinguirlo de patrones vecinos con los que comparte estructura. `SE-315` insiste en que la estructura es la misma para varios y lo que los separa es la intención; confundirla produce una prueba equivocada.
+Permite añadir control (carga diferida, permisos, acceso remoto) sin cambiar a los clientes. Y obliga a distinguirlo de patrones vecinos con los que comparte estructura. `SE-P26-C003` insiste en que la estructura es la misma para varios y lo que los separa es la intención; confundirla produce una prueba equivocada.
 
 ## Cómo funciona
 
-Los cinco patrones de `SE-315` comparten una estructura: un objeto que **contiene o envuelve** a otro. La intención diferencia:
+Los cinco patrones de `SE-P26-C003` comparten una estructura: un objeto que **contiene o envuelve** a otro. La intención diferencia:
 
 - **Adapter:** cambia la interfaz a la que el cliente espera.
 - **Facade:** ofrece una interfaz simple a un subsistema.
@@ -35,10 +35,10 @@ Un proxy de permisos haría lo análogo comprobando la identidad antes de delega
 
 ## Errores y confusiones comunes
 
-- **Confundir proxy con Decorator.** La estructura es igual; lo que cambia es la intención (`SE-315`).
+- **Confundir proxy con Decorator.** La estructura es igual; lo que cambia es la intención (`SE-P26-C003`).
 - **Proxy que cambia el resultado.** Si altera lo que devuelve, ya no es transparente para el cliente.
-- **Confundirlo con un servidor proxy de red.** Comparte el nombre y la idea de intermediario, pero `SE-315` trata el patrón de objetos.
+- **Confundirlo con un servidor proxy de red.** Comparte el nombre y la idea de intermediario, pero `SE-P26-C003` trata el patrón de objetos.
 
 ## Límites y cuándo no aplica
 
-El proxy es adecuado cuando la construcción es cara y el uso es raro; si casi todos los objetos se usan, solo suma una indirección (`SE-315`). Un proxy remoto oculta la red, pero no sus fallos: latencia y errores parciales siguen existiendo y el cliente debe contemplarlos. Y el proxy de medición de `SE-280` es otra cosa: un indicador accesible que sustituye a uno inaccesible.
+El proxy es adecuado cuando la construcción es cara y el uso es raro; si casi todos los objetos se usan, solo suma una indirección (`SE-P26-C003`). Un proxy remoto oculta la red, pero no sus fallos: latencia y errores parciales siguen existiendo y el cliente debe contemplarlos. Y el proxy de medición de `SE-P23-C004` es otra cosa: un indicador accesible que sustituye a uno inaccesible.

@@ -1,4 +1,4 @@
-"""Figures for SE-493 to SE-498 (synthetic data, fixed seeds, virtual time; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P41-C001 to SE-P41-C006 (synthetic data, fixed seeds, virtual time; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from experiments_part41_a import (
@@ -24,7 +24,7 @@ def p(x: float, d: int = 1) -> str:
     return n(100 * x, d) + " %"
 
 
-# ---------------------------------------------------------------- SE-493
+# ---------------------------------------------------------------- SE-P41-C001
 def se421_localizar() -> Fig:
     r = e421_atribucion()
     h, total = r["aciertos"], r["incidentes"]
@@ -64,7 +64,7 @@ def se421_preguntas() -> Fig:
         note="Las 60 preguntas son combinaciones de 1 a 3 de las 8 dimensiones del servicio (endpoint, estado, región, curso, cliente, versión, dispositivo, plan); las dimensiones previstas son endpoint, estado y región. Los eventos conservan el detalle a cambio de volumen y de privacidad: cada campo extra es un dato que alguien puede leer.", note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-494
+# ---------------------------------------------------------------- SE-P41-C002
 def se422_formato() -> Fig:
     r = e422_formato()
     words = ["v1: «Entrega 123 aceptada para curso 45 en 83 ms»", "v2: «Entrega aceptada: id=123 curso=45 duración=83ms»", "v3: «[api] entrega id=123 (curso 45) OK tiempo=83 milisegundos»", "v4: «Submission 123 accepted for course 45 in 83 ms»"]
@@ -101,7 +101,7 @@ def se422_politicas() -> Fig:
         note="La redacción por patrones solo protege los formatos que alguien previó: cada variante escrita por una persona (mayúsculas, espacios, un «arroba» escrito) es un dato personal que llega al almacén. Los 200 000 registros y las variantes son sintéticos; el 2 % de errores es un supuesto del autor.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-495
+# ---------------------------------------------------------------- SE-P41-C003
 def se423_cardinalidad() -> Fig:
     steps = [("endpoint × estado × región (5 × 3 × 3)", 45), ("+ curso (30)", 1350), ("+ cliente (40)", 54000), ("+ identificador de persona (20 000)", 1080000000)]
     per = 429
@@ -144,7 +144,7 @@ def se423_histogramas() -> Fig:
         note="La interpolación lineal dentro de una cubeta supone datos repartidos de forma uniforme y el error nunca es menor que el ancho de la cubeta donde cae el percentil. Cubetas pensadas para otro rango (hasta 10 s) estiman el p99 con un 28 % de error. Elegir cubetas es elegir el error permitido antes de ver el incidente.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-496
+# ---------------------------------------------------------------- SE-P41-C004
 def se424_contexto() -> Fig:
     r = e424_contexto()
     return grouped_bars(
@@ -181,7 +181,7 @@ def se424_muestreo() -> Fig:
         note="El muestreo por cola decide con la traza entera, así que exige que todos los spans de una traza lleguen al mismo recolector (enrutado por hash del identificador) y memoria para retenerlos mientras se decide. Las proporciones de 1 % de errores y 2 % de lentas son supuestos del autor.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-497
+# ---------------------------------------------------------------- SE-P41-C005
 def se425_trafico() -> Fig:
     r = e425_trafico()
     esc = r["escenarios"]
@@ -217,7 +217,7 @@ def se425_composicion() -> Fig:
         note="Un SLO de 99,9 % con tres o más dependencias del mismo nivel ya es optimista, y un SLA más holgado que el SLO deja margen para el contrato y no para la ingeniería. Dos incidentes de 20 minutos agotan el mes entero. 20 000 meses simulados; 1,2 incidentes por mes y la forma lognormal son supuestos del autor.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-498
+# ---------------------------------------------------------------- SE-P41-C006
 def se426_reglas() -> Fig:
     r = e426_reglas()
     reglas = r["reglas"]
@@ -257,22 +257,22 @@ def se426_ventanas() -> Fig:
 
 
 FIGURES = {
-    "se-493-localizar-la-lentitud.svg": se421_localizar,
-    "se-493-falla-de-un-solo-cliente.svg": se421_cliente,
-    "se-493-preguntas-sin-respuesta.svg": se421_preguntas,
-    "se-494-cuatro-versiones-del-registro.svg": se422_formato,
-    "se-494-propagacion-y-lineas-huerfanas.svg": se422_correlacion,
-    "se-494-volumen-muestreo-y-redaccion.svg": se422_politicas,
-    "se-495-explosion-de-series.svg": se423_cardinalidad,
-    "se-495-contadores-y-picos.svg": se423_contadores,
-    "se-495-percentiles-con-histogramas.svg": se423_histogramas,
-    "se-496-donde-se-rompe-el-contexto.svg": se424_contexto,
-    "se-496-ruta-critica.svg": se424_critica,
-    "se-496-muestreo-de-trazas.svg": se424_muestreo,
-    "se-497-peticiones-o-minutos.svg": se425_trafico,
-    "se-497-donde-se-mide.svg": se425_donde,
-    "se-497-composicion-y-meses.svg": se425_composicion,
-    "se-498-seis-reglas-de-alerta.svg": se426_reglas,
-    "se-498-fatiga-y-agrupacion.svg": se426_ruido,
-    "se-498-ventanas-de-alerta.svg": se426_ventanas,
+    "se-p41-c001-localizar-la-lentitud.svg": se421_localizar,
+    "se-p41-c001-falla-de-un-solo-cliente.svg": se421_cliente,
+    "se-p41-c001-preguntas-sin-respuesta.svg": se421_preguntas,
+    "se-p41-c002-cuatro-versiones-del-registro.svg": se422_formato,
+    "se-p41-c002-propagacion-y-lineas-huerfanas.svg": se422_correlacion,
+    "se-p41-c002-volumen-muestreo-y-redaccion.svg": se422_politicas,
+    "se-p41-c003-explosion-de-series.svg": se423_cardinalidad,
+    "se-p41-c003-contadores-y-picos.svg": se423_contadores,
+    "se-p41-c003-percentiles-con-histogramas.svg": se423_histogramas,
+    "se-p41-c004-donde-se-rompe-el-contexto.svg": se424_contexto,
+    "se-p41-c004-ruta-critica.svg": se424_critica,
+    "se-p41-c004-muestreo-de-trazas.svg": se424_muestreo,
+    "se-p41-c005-peticiones-o-minutos.svg": se425_trafico,
+    "se-p41-c005-donde-se-mide.svg": se425_donde,
+    "se-p41-c005-composicion-y-meses.svg": se425_composicion,
+    "se-p41-c006-seis-reglas-de-alerta.svg": se426_reglas,
+    "se-p41-c006-fatiga-y-agrupacion.svg": se426_ruido,
+    "se-p41-c006-ventanas-de-alerta.svg": se426_ventanas,
 }

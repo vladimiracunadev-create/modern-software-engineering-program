@@ -1,4 +1,4 @@
-"""Experimentos de ampliación de SE-391 y SE-393 (modelos sintéticos con semilla fija, solo biblioteca estándar).
+"""Experimentos de ampliación de SE-P32-C007 y SE-P32-C009 (modelos sintéticos con semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part32_ext.py   (imprime una línea JSON por experimento)
 

@@ -2,7 +2,7 @@
 
 ## Definición
 
-**Offline-first** es un estilo de diseño en el que el cliente lee y escribe en su almacenamiento local y la red solo reconcilia las copias. Es el sentido de `SE-260` (offline-first y resolución de conflictos). No significa «funciona sin conexión como extra»: significa que el caso sin conexión es el normal y que la conexión es una optimización.
+**Offline-first** es un estilo de diseño en el que el cliente lee y escribe en su almacenamiento local y la red solo reconcilia las copias. Es el sentido de `SE-P21-C008` (offline-first y resolución de conflictos). No significa «funciona sin conexión como extra»: significa que el caso sin conexión es el normal y que la conexión es una optimización.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Invierte el diseño habitual, donde la red es la fuente de verdad y la caché un
 
 ## Cómo funciona
 
-`SE-260`: un cliente offline-first lee y escribe en su almacenamiento local y sincroniza en segundo plano. La red solo reconcilia. Kleppmann y colaboradores, citados por la clase, describen la propuesta y sus dificultades abiertas.
+`SE-P21-C008`: un cliente offline-first lee y escribe en su almacenamiento local y sincroniza en segundo plano. La red solo reconcilia. Kleppmann y colaboradores, citados por la clase, describen la propuesta y sus dificultades abiertas.
 
 De eso se siguen tres decisiones:
 
@@ -22,11 +22,11 @@ La política es por tipo de dato, no global.
 
 ## Ejemplo
 
-El equipo del cliente en `SE-260` documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir, y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número.
+El equipo del cliente en `SE-P21-C008` documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir, y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número.
 
 ## Errores y confusiones comunes
 
-- **Un comentario añadido sin conexión desaparece:** se copió el estado de la última réplica en llegar. Corrección: fusionar operaciones y usar una estructura que conserve los añadidos (`SE-260`).
+- **Un comentario añadido sin conexión desaparece:** se copió el estado de la última réplica en llegar. Corrección: fusionar operaciones y usar una estructura que conserve los añadidos (`SE-P21-C008`).
 - **Una política única de «gana el último»** para todo.
 - **Confundirlo con una caché sin conexión,** que solo sirve lecturas viejas.
 - **Sincronizar contadores como números,** que pierde incrementos concurrentes.

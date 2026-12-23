@@ -1,4 +1,4 @@
-"""SE-471: dependencias directas y transitivas. Parte real (entorno Python instalado) y parte sintética con semilla."""
+"""SE-P39-C003: dependencias directas y transitivas. Parte real (entorno Python instalado) y parte sintética con semilla."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import random, re, collections, importlib.metadata as md, sys, statistics

@@ -1,4 +1,4 @@
-"""Figures for SE-601 to SE-606 (ML in production: runs of numpy and scikit-learn code over the synthetic Avisos-ML case, seed 46; Windows CPython 3.12.9, numpy 2.4.4, scikit-learn 1.8.0; no language model was invoked, no GPU was used)."""
+"""Figures for SE-P50-C001 to SE-P50-C006 (ML in production: runs of numpy and scikit-learn code over the synthetic Avisos-ML case, seed 46; Windows CPython 3.12.9, numpy 2.4.4, scikit-learn 1.8.0; no language model was invoked, no GPU was used)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, percentile_intervals
@@ -13,7 +13,7 @@ def signed(before: float, after: float) -> str:
     return f"{after - before:+.3f}".replace(".", ",")
 
 
-# ---------------------------------------------------------------- SE-601
+# ---------------------------------------------------------------- SE-P50-C001
 def se553_fallas() -> Fig:
     return dumbbell(
         "Un mismo modelo ante cuatro fallas en servicio: AUC fuera de línea y con cada falla",
@@ -46,7 +46,7 @@ def se553_ciclo_fallas() -> Fig:
         note_kind="gold", box_h=104, gap=24, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-602
+# ---------------------------------------------------------------- SE-P50-C002
 def se554_fuga() -> Fig:
     return dumbbell(
         "Una característica construida con la etiqueta: AUC fuera de línea y en servicio",
@@ -79,7 +79,7 @@ def se554_paridad() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-603
+# ---------------------------------------------------------------- SE-P50-C003
 def se555_dispersion() -> Fig:
     return grouped_bars(
         "Con 500 filas de entrenamiento, cuánto varía el AUC por azar frente a la diferencia entre dos configuraciones",
@@ -112,7 +112,7 @@ def se555_registro() -> Fig:
         note_kind="gold", box_h=104, gap=36, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-604
+# ---------------------------------------------------------------- SE-P50-C004
 def se556_prevalencia() -> Fig:
     return grouped_bars(
         "Con una prevalencia del 2,8 %: el modelo frente a un clasificador que siempre dice que no",
@@ -145,7 +145,7 @@ def se556_intervalos() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-605
+# ---------------------------------------------------------------- SE-P50-C005
 def se557_curva_datos() -> Fig:
     xs = [50, 200, 1000, 5000, 20000]
     return line_chart(
@@ -180,7 +180,7 @@ def se557_computo() -> Fig:
         note_kind="gold", foot="Aritmética con supuestos declarados; no es una medición.")
 
 
-# ---------------------------------------------------------------- SE-606
+# ---------------------------------------------------------------- SE-P50-C006
 def se558_costo_lote() -> Fig:
     pts = [(1, 43.5), (2, 68.2), (4, 31.45), (8, 21.15), (16, 12.16), (32, 9.75), (64, 5.17), (128, 3.83), (256, 2.89), (512, 2.47), (1024, 8.32)]
     return line_chart(
@@ -215,22 +215,22 @@ def se558_sobrecarga() -> Fig:
 
 
 FIGURES = {
-    "se-601-fallas.svg": se553_fallas,
-    "se-601-realimentacion.svg": se553_realimentacion,
-    "se-601-ciclo-fallas.svg": se553_ciclo_fallas,
-    "se-602-fuga.svg": se554_fuga,
-    "se-602-ruido-etiquetas.svg": se554_ruido,
-    "se-602-paridad.svg": se554_paridad,
-    "se-603-dispersion.svg": se555_dispersion,
-    "se-603-optimismo.svg": se555_optimismo,
-    "se-603-registro.svg": se555_registro,
-    "se-604-prevalencia.svg": se556_prevalencia,
-    "se-604-umbral-costo.svg": se556_umbral,
-    "se-604-intervalos.svg": se556_intervalos,
-    "se-605-curva-datos.svg": se557_curva_datos,
-    "se-605-parametros.svg": se557_parametros,
-    "se-605-computo.svg": se557_computo,
-    "se-606-costo-lote.svg": se558_costo_lote,
-    "se-606-lote-dinamico.svg": se558_lote_dinamico,
-    "se-606-sobrecarga.svg": se558_sobrecarga,
+    "se-p50-c001-fallas.svg": se553_fallas,
+    "se-p50-c001-realimentacion.svg": se553_realimentacion,
+    "se-p50-c001-ciclo-fallas.svg": se553_ciclo_fallas,
+    "se-p50-c002-fuga.svg": se554_fuga,
+    "se-p50-c002-ruido-etiquetas.svg": se554_ruido,
+    "se-p50-c002-paridad.svg": se554_paridad,
+    "se-p50-c003-dispersion.svg": se555_dispersion,
+    "se-p50-c003-optimismo.svg": se555_optimismo,
+    "se-p50-c003-registro.svg": se555_registro,
+    "se-p50-c004-prevalencia.svg": se556_prevalencia,
+    "se-p50-c004-umbral-costo.svg": se556_umbral,
+    "se-p50-c004-intervalos.svg": se556_intervalos,
+    "se-p50-c005-curva-datos.svg": se557_curva_datos,
+    "se-p50-c005-parametros.svg": se557_parametros,
+    "se-p50-c005-computo.svg": se557_computo,
+    "se-p50-c006-costo-lote.svg": se558_costo_lote,
+    "se-p50-c006-lote-dinamico.svg": se558_lote_dinamico,
+    "se-p50-c006-sobrecarga.svg": se558_sobrecarga,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-541 to SE-546 (development methodologies: runs of real CPython code over the Avisos core with 20 hand-written mutants; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
+"""Figures for SE-P45-C001 to SE-P45-C006 (development methodologies: runs of real CPython code over the Avisos core with 20 hand-written mutants; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _wrap, grouped_bars, heatmap, line_chart, stacked_bars
@@ -98,7 +98,7 @@ def bars(title: str, desc: str, items: list[tuple[str, float, str, str]], scale:
     return f
 
 
-# ---------------------------------------------------------------- SE-541
+# ---------------------------------------------------------------- SE-P45-C001
 def se481_oraculos_y_mutantes() -> Fig:
     return grouped_bars(
         "Cinco oráculos sobre 18 mutantes no equivalentes del núcleo de Avisos: cuántos mata cada uno",
@@ -128,7 +128,7 @@ def se481_union_de_oraculos() -> Fig:
                 note_kind='gold', foot=LAB)
 
 
-# ---------------------------------------------------------------- SE-542
+# ---------------------------------------------------------------- SE-P45-C002
 def se482_cuaderno_del_ciclo() -> Fig:
     return line_chart(
         "Ocho pasos rojo-verde sobre el núcleo de Avisos: mutantes muertos tras cada prueba",
@@ -158,7 +158,7 @@ def se482_sobrevivientes() -> Fig:
         note='Los sobrevivientes señalan qué ejemplo falta; no sustituyen el criterio de quien diseña las pruebas. Matar los 18 no demuestra que el código sea correcto: demuestra que estas 18 variantes se distinguen del original con estas pruebas.', note_kind='coral', foot=LAB)
 
 
-# ---------------------------------------------------------------- SE-543
+# ---------------------------------------------------------------- SE-P45-C003
 def se483_refactores_y_defectos() -> Fig:
     return heatmap(
         "Dos estilos de prueba ante cuatro refactores y un cambio de contrato del mismo servicio",
@@ -194,7 +194,7 @@ def se483_cuando_usar_cada_uno() -> Fig:
         note='La tabla es una guía de criterio, no un resultado medido: lo medido está en la primera figura. Muchos equipos usan los dos estilos según el colaborador.', note_kind='teal', foot='')
 
 
-# ---------------------------------------------------------------- SE-544
+# ---------------------------------------------------------------- SE-P45-C004
 def se484_escenarios_y_contribucion() -> Fig:
     return grouped_bars(
         "Nueve escenarios en lenguaje de negocio ejecutados contra 18 mutantes: cuántos mata cada uno y cuántos solo él",
@@ -227,7 +227,7 @@ def se484_entonces_vaciado() -> Fig:
         note='Tres escenarios pueden perder su «Entonces» sin que ninguna comprobación se resienta: quedan cubiertos por otros o no afirman lo que dicen. Es una señal para revisar el texto, no una prueba de que sobren.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-545
+# ---------------------------------------------------------------- SE-P45-C005
 def se485_conjuntos_de_ejemplos() -> Fig:
     return grouped_bars(
         "Cuatro conjuntos de ejemplos de aceptación y los mutantes que matan de 18",
@@ -258,7 +258,7 @@ def se485_dimensiones_cubiertas() -> Fig:
         note='La columna de la derecha explica el único mutante que sobrevive al conjunto más grande: ningún ejemplo distingue silenciar a una persona de silenciar un curso. Elegir ejemplos es decidir qué dimensiones se comprueban.', note_kind='gold', foot='')
 
 
-# ---------------------------------------------------------------- SE-546
+# ---------------------------------------------------------------- SE-P45-C006
 def se486_polisemia_de_entrega() -> Fig:
     return grouped_bars(
         "Cuatro mil doscientas cuarenta y nueve frases con «entrega» en las Partes 00–22, 24–25, 27, 29, 31–33, 35–36, 38–41, 43–44 y 46–47 clasificadas por sentido",
@@ -296,22 +296,22 @@ def se486_con_y_sin_traduccion() -> Fig:
 
 
 FIGURES = {
-    "se-541-oraculos-y-mutantes.svg": se481_oraculos_y_mutantes,
-    "se-541-preguntas-y-metodologias.svg": se481_preguntas_y_metodologias,
-    "se-541-union-de-oraculos.svg": se481_union_de_oraculos,
-    "se-542-cuaderno-del-ciclo.svg": se482_cuaderno_del_ciclo,
-    "se-542-ciclo-rojo-verde.svg": se482_ciclo_rojo_verde,
-    "se-542-sobrevivientes.svg": se482_sobrevivientes,
-    "se-543-refactores-y-defectos.svg": se483_refactores_y_defectos,
-    "se-543-dos-estilos.svg": se483_dos_estilos,
-    "se-543-cuando-usar-cada-uno.svg": se483_cuando_usar_cada_uno,
-    "se-544-escenarios-y-contribucion.svg": se484_escenarios_y_contribucion,
-    "se-544-de-la-conversacion-al-paso.svg": se484_de_la_conversacion_al_paso,
-    "se-544-entonces-vaciado.svg": se484_entonces_vaciado,
-    "se-545-conjuntos-de-ejemplos.svg": se485_conjuntos_de_ejemplos,
-    "se-545-ciclo-de-aceptacion.svg": se485_ciclo_de_aceptacion,
-    "se-545-dimensiones-cubiertas.svg": se485_dimensiones_cubiertas,
-    "se-546-polisemia-de-entrega.svg": se486_polisemia_de_entrega,
-    "se-546-contextos-y-traduccion.svg": se486_contextos_y_traduccion,
-    "se-546-con-y-sin-traduccion.svg": se486_con_y_sin_traduccion,
+    "se-p45-c001-oraculos-y-mutantes.svg": se481_oraculos_y_mutantes,
+    "se-p45-c001-preguntas-y-metodologias.svg": se481_preguntas_y_metodologias,
+    "se-p45-c001-union-de-oraculos.svg": se481_union_de_oraculos,
+    "se-p45-c002-cuaderno-del-ciclo.svg": se482_cuaderno_del_ciclo,
+    "se-p45-c002-ciclo-rojo-verde.svg": se482_ciclo_rojo_verde,
+    "se-p45-c002-sobrevivientes.svg": se482_sobrevivientes,
+    "se-p45-c003-refactores-y-defectos.svg": se483_refactores_y_defectos,
+    "se-p45-c003-dos-estilos.svg": se483_dos_estilos,
+    "se-p45-c003-cuando-usar-cada-uno.svg": se483_cuando_usar_cada_uno,
+    "se-p45-c004-escenarios-y-contribucion.svg": se484_escenarios_y_contribucion,
+    "se-p45-c004-de-la-conversacion-al-paso.svg": se484_de_la_conversacion_al_paso,
+    "se-p45-c004-entonces-vaciado.svg": se484_entonces_vaciado,
+    "se-p45-c005-conjuntos-de-ejemplos.svg": se485_conjuntos_de_ejemplos,
+    "se-p45-c005-ciclo-de-aceptacion.svg": se485_ciclo_de_aceptacion,
+    "se-p45-c005-dimensiones-cubiertas.svg": se485_dimensiones_cubiertas,
+    "se-p45-c006-polisemia-de-entrega.svg": se486_polisemia_de_entrega,
+    "se-p45-c006-contextos-y-traduccion.svg": se486_contextos_y_traduccion,
+    "se-p45-c006-con-y-sin-traduccion.svg": se486_con_y_sin_traduccion,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-121 to SE-126 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P10-C001 to SE-P10-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _wrap, grouped_bars, heatmap, line_chart, percentile_intervals
@@ -38,7 +38,7 @@ def intervals(title: str, desc: str, items, axis_max: float, unit: str, note: st
     return f
 
 
-# ---------------------------------------------------------------- SE-121
+# ---------------------------------------------------------------- SE-P10-C001
 def se121_frases() -> Fig:
     items = [
         ("«no encuentro dónde entregar»", 188, "teal", "188"),
@@ -75,7 +75,7 @@ def se121_linter() -> Fig:
         note="Las expresiones regulares se escribieron mirando los ocho primeros enunciados, por eso aciertan 8/8. Con un actor que no figuraba en la lista («vendedoras») la regla rechaza un buen enunciado (celda resaltada: debía aceptar). Un linter detecta síntomas de enunciado vago; no demuestra que el problema sea real.",
         note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-122
+# ---------------------------------------------------------------- SE-P10-C002
 def se122_promedio() -> Fig:
     items = [("1 dimensión", 22.54, "teal", "22,5 %"), ("2 dimensiones", 4.5, "teal", "4,5 %"), ("3 dimensiones", 0.96, "gold", "0,96 %"),
              ("5 dimensiones", 0.05, "coral", "0,05 % (2 personas de 4 063)"), ("8 dimensiones", 0.0, "coral", "0 de 4 063")]
@@ -106,7 +106,7 @@ def se122_trabajos() -> Fig:
         note="Con 0,20 los tamaños son 4 + 2 + 1 + 1 + 1 (agrupa «enviar/subir/entregar la tarea» y separa «saber si llegó»); con 0,34 y 0,50 son nueve grupos de uno: la similitud léxica no ve que «entregar» y «enviar» son lo mismo. Agrupar trabajos es una decisión de investigación, no un cálculo.",
         note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-123
+# ---------------------------------------------------------------- SE-P10-C003
 def se123_saturacion() -> Fig:
     return line_chart(
         "Probabilidad de oír un tema al menos una vez según cuántas entrevistas se hagan",
@@ -140,7 +140,7 @@ def se123_trazabilidad() -> Fig:
         note="Veredictos: A1 sostenida; A2 débil (un solo participante); A3 débil (la cita de P5 no existe en las transcripciones); A4 débil (la cita de P3 no coincide). El script comprueba que cada cita aparezca literalmente y que haya dos participantes distintos; no comprueba que la cita signifique lo que la afirmación dice: eso exige leer.",
         note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-124
+# ---------------------------------------------------------------- SE-P10-C004
 def se124_tornado() -> Fig:
     items = [("Interés (5 %–30 %)", 0.607, "coral", "0,61 pp · razón 6,0"),
              ("Activación (10 %–50 %)", 0.567, "coral", "0,57 pp · razón 5,0"),
@@ -173,7 +173,7 @@ def se124_multiples() -> Fig:
                 label_w=230, width=1000, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-125
+# ---------------------------------------------------------------- SE-P10-C005
 def se125_estabilidad() -> Fig:
     items = [("n = 10 personas", 51.2, "coral", "51,2 %"), ("n = 30", 75.8, "gold", "75,8 %"), ("n = 100", 96.2, "teal", "96,2 %"), ("n = 300", 100.0, "teal", "100 %")]
     return bars("Con qué frecuencia una encuesta recupera los tres resultados más desatendidos",
@@ -200,7 +200,7 @@ def se125_adopcion() -> Fig:
                 label_w=290, width=1000, note_kind="gold", foot="Simulación con semilla fija; los parámetros son supuestos, no datos de mercado.")
 
 
-# ---------------------------------------------------------------- SE-126
+# ---------------------------------------------------------------- SE-P10-C006
 def se126_estabilidad() -> Fig:
     return grouped_bars(
         "Estabilidad de k-means entre dos semillas: datos con tres grupos reales frente a ruido uniforme",
@@ -231,22 +231,22 @@ def se126_cobertura() -> Fig:
         note_kind="teal", foot=SINT)
 
 FIGURES = {
-    "se-121-frases-frente-a-causas.svg": se121_frases,
-    "se-121-oportunidad-un-numero-o-un-rango.svg": se121_oportunidad,
-    "se-121-linter-de-enunciados.svg": se121_linter,
-    "se-122-el-usuario-promedio.svg": se122_promedio,
-    "se-122-paradoja-de-simpson-por-contexto.svg": se122_simpson,
-    "se-122-agrupar-trabajos-segun-umbral.svg": se122_trabajos,
-    "se-123-cuantas-entrevistas-para-ver-un-tema.svg": se123_saturacion,
-    "se-123-acuerdo-bruto-frente-a-kappa.svg": se123_kappa,
-    "se-123-trazabilidad-cita-afirmacion.svg": se123_trazabilidad,
-    "se-124-sensibilidad-de-supuestos.svg": se124_tornado,
-    "se-124-posterior-frente-a-umbral.svg": se124_posterior,
-    "se-124-hipotesis-multiples.svg": se124_multiples,
-    "se-125-estabilidad-del-ranking.svg": se125_estabilidad,
-    "se-125-semanas-para-detectar.svg": se125_deteccion,
-    "se-125-adopcion-segun-multiplo-de-valor.svg": se125_adopcion,
-    "se-126-estabilidad-de-segmentos.svg": se126_estabilidad,
-    "se-126-dos-estimaciones-de-mercado.svg": se126_mercado,
-    "se-126-cobertura-de-alternativas.svg": se126_cobertura,
+    "se-p10-c001-frases-frente-a-causas.svg": se121_frases,
+    "se-p10-c001-oportunidad-un-numero-o-un-rango.svg": se121_oportunidad,
+    "se-p10-c001-linter-de-enunciados.svg": se121_linter,
+    "se-p10-c002-el-usuario-promedio.svg": se122_promedio,
+    "se-p10-c002-paradoja-de-simpson-por-contexto.svg": se122_simpson,
+    "se-p10-c002-agrupar-trabajos-segun-umbral.svg": se122_trabajos,
+    "se-p10-c003-cuantas-entrevistas-para-ver-un-tema.svg": se123_saturacion,
+    "se-p10-c003-acuerdo-bruto-frente-a-kappa.svg": se123_kappa,
+    "se-p10-c003-trazabilidad-cita-afirmacion.svg": se123_trazabilidad,
+    "se-p10-c004-sensibilidad-de-supuestos.svg": se124_tornado,
+    "se-p10-c004-posterior-frente-a-umbral.svg": se124_posterior,
+    "se-p10-c004-hipotesis-multiples.svg": se124_multiples,
+    "se-p10-c005-estabilidad-del-ranking.svg": se125_estabilidad,
+    "se-p10-c005-semanas-para-detectar.svg": se125_deteccion,
+    "se-p10-c005-adopcion-segun-multiplo-de-valor.svg": se125_adopcion,
+    "se-p10-c006-estabilidad-de-segmentos.svg": se126_estabilidad,
+    "se-p10-c006-dos-estimaciones-de-mercado.svg": se126_mercado,
+    "se-p10-c006-cobertura-de-alternativas.svg": se126_cobertura,
 }

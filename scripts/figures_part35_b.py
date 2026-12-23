@@ -1,4 +1,4 @@
-"""Figures for SE-427 to SE-432 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P35-C007 to SE-P35-C012 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _kit_finish, _kit_start, fmt_es, grouped_bars, line_chart, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos y modelos del autor con semilla fija; Windows (CPython 3.12.9) y Ubuntu (WSL2, 3.12.3) con cifras idénticas salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-427
+# ---------------------------------------------------------------- SE-P35-C007
 def se367_fidelidad() -> Fig:
     return stacked_bars(
         "Fidelidad de dos dobles de un repositorio medida con las mismas 8 comprobaciones de contrato",
@@ -51,7 +51,7 @@ def se367_entorno() -> Fig:
                        "teal", SINT)
 
 
-# ---------------------------------------------------------------- SE-428
+# ---------------------------------------------------------------- SE-P35-C008
 def se368_fixtures() -> Fig:
     return grouped_bars(
         "Doce pruebas en 500 órdenes aleatorios según cómo se prepara la base",
@@ -91,7 +91,7 @@ def se368_fuentes() -> Fig:
                 label_w=400, width=980, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-429
+# ---------------------------------------------------------------- SE-P35-C009
 def se369_curva() -> Fig:
     ns = [30, 60, 120, 240, 480]
     return line_chart(
@@ -130,7 +130,7 @@ def se369_sondas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-430
+# ---------------------------------------------------------------- SE-P35-C010
 def se370_suite() -> Fig:
     ns = [50, 200, 1000, 5000]
 
@@ -171,7 +171,7 @@ def se370_diagnostico() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-431
+# ---------------------------------------------------------------- SE-P35-C011
 def se371_matriz() -> Fig:
     pruebas = ["t01 resultado completo", "t02 solo ejecuta", "t03 «no es None»", "t04 compara algo consigo mismo", "t05 rechaza 7,1", "t06 texto exacto del error",
                "t07 orden de las claves", "t08 bordes de la nota", "t09 línea con 3 campos", "t10 id y estado inválidos", "t11 promedio simple",
@@ -212,7 +212,7 @@ def se371_validador() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-432
+# ---------------------------------------------------------------- SE-P35-C012
 def se372_trimestre() -> Fig:
     return grouped_bars(
         "2 000 trimestres simulados con 40 horas de pruebas y 240 cambios por trimestre",
@@ -259,22 +259,22 @@ def se372_validador() -> Fig:
 
 
 FIGURES = {
-    "se-427-fidelidad-de-los-dobles.svg": se367_fidelidad,
-    "se-427-pruebas-acopladas-a-la-interaccion.svg": se367_interaccion,
-    "se-427-diferencias-de-entorno.svg": se367_entorno,
-    "se-428-fixtures-y-orden-de-ejecucion.svg": se368_fixtures,
-    "se-428-datos-aleatorios-con-semilla.svg": se368_semilla,
-    "se-428-fuentes-de-no-determinismo.svg": se368_fuentes,
-    "se-429-defectos-hallados-por-exploracion.svg": se369_curva,
-    "se-429-accesibilidad-que-una-regla-decide.svg": se369_accesibilidad,
-    "se-429-sondas-de-entrada.svg": se369_sondas,
-    "se-430-suite-limpia-segun-su-tamano.svg": se370_suite,
-    "se-430-carrera-enumerada-y-real.svg": se370_carrera,
-    "se-430-clasificar-la-causa.svg": se370_diagnostico,
-    "se-431-poder-de-deteccion-de-catorce-pruebas.svg": se371_matriz,
-    "se-431-conjunto-minimo-e-indicadores.svg": se371_minimo,
-    "se-431-validador-de-evidencia.svg": se371_validador,
-    "se-432-un-trimestre-simulado.svg": se372_trimestre,
-    "se-432-reasignar-tras-un-incidente.svg": se372_incidente,
-    "se-432-validador-de-la-estrategia.svg": se372_validador,
+    "se-p35-c007-fidelidad-de-los-dobles.svg": se367_fidelidad,
+    "se-p35-c007-pruebas-acopladas-a-la-interaccion.svg": se367_interaccion,
+    "se-p35-c007-diferencias-de-entorno.svg": se367_entorno,
+    "se-p35-c008-fixtures-y-orden-de-ejecucion.svg": se368_fixtures,
+    "se-p35-c008-datos-aleatorios-con-semilla.svg": se368_semilla,
+    "se-p35-c008-fuentes-de-no-determinismo.svg": se368_fuentes,
+    "se-p35-c009-defectos-hallados-por-exploracion.svg": se369_curva,
+    "se-p35-c009-accesibilidad-que-una-regla-decide.svg": se369_accesibilidad,
+    "se-p35-c009-sondas-de-entrada.svg": se369_sondas,
+    "se-p35-c010-suite-limpia-segun-su-tamano.svg": se370_suite,
+    "se-p35-c010-carrera-enumerada-y-real.svg": se370_carrera,
+    "se-p35-c010-clasificar-la-causa.svg": se370_diagnostico,
+    "se-p35-c011-poder-de-deteccion-de-catorce-pruebas.svg": se371_matriz,
+    "se-p35-c011-conjunto-minimo-e-indicadores.svg": se371_minimo,
+    "se-p35-c011-validador-de-evidencia.svg": se371_validador,
+    "se-p35-c012-un-trimestre-simulado.svg": se372_trimestre,
+    "se-p35-c012-reasignar-tras-un-incidente.svg": se372_incidente,
+    "se-p35-c012-validador-de-la-estrategia.svg": se372_validador,
 }

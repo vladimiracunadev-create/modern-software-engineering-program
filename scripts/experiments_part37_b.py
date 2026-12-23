@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-451 a SE-456 (Parte 37): tiempo real, verificación y aseguramiento.
+"""Experimentos de las clases SE-P37-C007 a SE-P37-C012 (Parte 37): tiempo real, verificación y aseguramiento.
 
 Uso: python scripts/experiments_part37_b.py [571|572|573|574|575|576]
 
@@ -24,7 +24,7 @@ from pathlib import Path
 from experiments_part37_lab import fmt, sci, table
 
 
-# ====================================================================== SE-451
+# ====================================================================== SE-P37-C007
 class Task:
     def __init__(self, name, prio, period, wcet, offset=0, cs=None):
         self.name, self.prio, self.period, self.wcet, self.offset, self.cs = name, prio, period, wcet, offset, cs  # cs=(inicio, fin) dentro de la ejecución
@@ -120,7 +120,7 @@ def steps_sort(a):
 
 
 def e571():
-    print("SE-451 — tiempo real: inversión de prioridad, análisis de respuesta y WCET (simulador de ticks de 1 ms)")
+    print("SE-P37-C007 — tiempo real: inversión de prioridad, análisis de respuesta y WCET (simulador de ticks de 1 ms)")
     tasks = [Task("H", 3, 40, 10, offset=8, cs=(2, 7)), Task("M", 2, 70, 30, offset=7), Task("L", 1, 200, 30, offset=0, cs=(5, 20))]
     for proto in ("none", "inherit", "ceiling"):
         misses, resp, blk = simulate(tasks, 400, proto)
@@ -148,7 +148,7 @@ def e571():
     print(f"  la marca de agua medida queda {fmt(100 * (worst - maxr) / worst, 1)} % por debajo del peor caso; el análisis de caminos lo encuentra, la medición no garantiza hacerlo")
 
 
-# ====================================================================== SE-452
+# ====================================================================== SE-P37-C008
 CHECKS = {
     "R1 sin recursión": lambda t: [f.name for f in ast.walk(t) if isinstance(f, ast.FunctionDef) and any(isinstance(c, ast.Call) and getattr(c.func, "id", None) == f.name for c in ast.walk(f))],
     "R2 bucles con cota": lambda t: [n.lineno for n in ast.walk(t) if isinstance(n, ast.While) and isinstance(n.test, ast.Constant) and n.test.value is True],
@@ -213,7 +213,7 @@ def avg_ok(a, b):
 
 
 def e572():
-    print("SE-452 — codificación segura: reglas comprobables por máquina (estilo de las diez reglas de la NASA/JPL, sobre Python)")
+    print("SE-P37-C008 — codificación segura: reglas comprobables por máquina (estilo de las diez reglas de la NASA/JPL, sobre Python)")
     for name, src in (("malo", MALO), ("bueno", BUENO)):
         tree = ast.parse(src)
         res = {k: len(f(tree)) for k, f in CHECKS.items()}
@@ -235,7 +235,7 @@ def e572():
     print("  las reglas de MISRA C y de SEI CERT C se aplican a C; aquí se muestra la clase de defecto con aritmética emulada y no se ejecuta C")
 
 
-# ====================================================================== SE-453
+# ====================================================================== SE-P37-C009
 def explore(init, succ, invariant, deadlock_ok=lambda s: False, limit=2_000_000):
     seen = {init: None}
     q = deque([init])
@@ -355,7 +355,7 @@ def count_states(n):
 
 
 def e573():
-    print("SE-453 — verificación formal: un verificador propio de estados explícitos (sin TLA+, SPARK ni Alloy ejecutados)")
+    print("SE-P37-C009 — verificación formal: un verificador propio de estados explícitos (sin TLA+, SPARK ni Alloy ejecutados)")
     for kind in ("comprobar y luego marcar", "solo bandera", "Peterson con pasos invertidos", "Peterson"):
         init, succ, inv = lock_protocol(kind)
         seen, viol, dead = explore(init, succ, inv)
@@ -380,7 +380,7 @@ def e573():
         print(f"    {n} procesos: {count_states(n)} estados")
 
 
-# ====================================================================== SE-454
+# ====================================================================== SE-P37-C010
 CONDS = ["alta", "puerta", "habil", "manual"]
 
 
@@ -441,7 +441,7 @@ def sim_plant(delay, rng, scenarios=300):
 
 
 def e574():
-    print("SE-454 — verificación y cobertura: MC/DC sobre una decisión de cuatro condiciones, mutantes, SIL y HIL")
+    print("SE-P37-C010 — verificación y cobertura: MC/DC sobre una decisión de cuatro condiciones, mutantes, SIL y HIL")
     vectors, pairs = mcdc_pairs()
     print(f"  decisión: (alta o puerta) y habil y no manual; {len(vectors)} vectores posibles; pares de independencia por condición: " + ", ".join(f"{CONDS[i]} {len(p)}" for i, p in pairs.items()))
     sets = []
@@ -472,7 +472,7 @@ def e574():
         print(f"    retardo {d}: {sim_plant(d, random.Random(47))} escenarios con violación")
 
 
-# ====================================================================== SE-455
+# ====================================================================== SE-P37-C011
 def therac_race(rng, treatments, edit_prob, window, variant):
     """Modelo del autor: el operador corrige datos con probabilidad edit_prob; la edición cae en un instante
     uniforme de 0 a 20 s tras marcar entrada completa; el ajuste de imanes dura `window` s."""
@@ -499,7 +499,7 @@ def therac_race(rng, treatments, edit_prob, window, variant):
 
 
 def e575():
-    print("SE-455 — análisis de un fallo real frente a las ideas de las normas: modelos del autor sobre el caso Therac-25")
+    print("SE-P37-C011 — análisis de un fallo real frente a las ideas de las normas: modelos del autor sobre el caso Therac-25")
     rng = random.Random(47)
     n = 100000
     print(f"  condición de carrera ({n} tratamientos por celda; edición con probabilidad 0,15; ajuste de 8 s; semilla 47):")
@@ -526,7 +526,7 @@ def e575():
     print("  análisis de carga: con 300 pasadas por puesta a punto y una pulsación en instante uniforme, la probabilidad de coincidir con la pasada 256 es", fmt(100 / 300, 2), "% por puesta a punto (supuesto del autor: el dato real no se publica)")
 
 
-# ====================================================================== SE-456
+# ====================================================================== SE-P37-C012
 def build_package(root, req_text_change=False):
     reqs = {
         "REQ-01": "El calentador se desconecta si la temperatura medida supera el límite.",
@@ -578,7 +578,7 @@ def check_package(root, manifest=None):
 
 
 def e576():
-    print("SE-456 — paquete de aseguramiento del Horno de curado: comprobaciones automáticas de completitud y de evidencia obsoleta")
+    print("SE-P37-C012 — paquete de aseguramiento del Horno de curado: comprobaciones automáticas de completitud y de evidencia obsoleta")
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
         build_package(root)

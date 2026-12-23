@@ -1,4 +1,4 @@
-"""Figures for SE-463 to SE-468 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P38-C007 to SE-P38-C012 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -10,7 +10,7 @@ REAL = "Lectura de reloj de un equipo Windows 11 (CPython 3.12.9); en otro equip
 SONDA = "Sonda real en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); lo que difiere entre sistemas es el resultado que se mide."
 
 
-# ---------------------------------------------------------------- SE-463
+# ---------------------------------------------------------------- SE-P38-C007
 def se391_unicidad() -> Fig:
     return grouped_bars("5 000 estudiantes sintéticos: cuántos son únicos según cuánto se generalizan cuatro atributos",
                         "Barras agrupadas con el porcentaje de registros únicos y en grupos de menos de cinco según la generalización: con año, comuna, curso y género exactos 88,2 y 100,0 por ciento; con año en tramos de 3 y comuna a región 44,5 y 90,6; con tramos de cinco años, región y sin curso 0,0 y 0,9; con macrozona y sin curso ni género 0,0 y 0,0.",
@@ -42,7 +42,7 @@ def se391_seudonimos() -> Fig:
                       note="Un hash sin clave de un dato adivinable es una forma de publicarlo. La seudonimización con clave sigue siendo dato personal para quien tiene la clave. Las listas de correos y los porcentajes son del autor; no se usó ningún dato de personas reales.",
                       note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-464
+# ---------------------------------------------------------------- SE-P38-C008
 def se392_mutantes() -> Fig:
     items = [
         ("Solo ejemplos válidos (5 pruebas)", 0, "coral", "0 de 12"),
@@ -75,7 +75,7 @@ def se392_regex() -> Fig:
                       note="Dos caracteres más multiplican el tiempo por cuatro (factores entre filas: 4,5; 3,5; 4,3; 3,8; 4,1): extrapolado, 30 caracteres ocupan un hilo cerca de un minuto y 40, unas 17 horas. El defecto está en la expresión, no en el dato; recortar la longitud a 20 es una mitigación que se rompe si el límite cambia. Lectura de reloj: en otro equipo cambian los milisegundos y se conserva el crecimiento.",
                       note_kind="coral", foot=REAL)
 
-# ---------------------------------------------------------------- SE-465
+# ---------------------------------------------------------------- SE-P38-C009
 def se393_cvss() -> Fig:
     return percentile_intervals("Tres analistas puntúan con CVSS v3.1 el mismo hallazgo: puntajes y banda según su lectura del vector",
                                 "Rangos de tres puntajes CVSS v3.1 por hallazgo con las bandas de gravedad: la lectura de notas ajenas va de 4,3 a 7,5, el cambio de nota de 5,3 a 6,5, el XSS almacenado de 4,6 a 6,1, la inyección SQL de 7,1 a 9,8, el secreto en un registro de 2,3 a 5,5 y la denegación por expresión regular de 3,7 a 7,5.",
@@ -104,7 +104,7 @@ def se393_triaje() -> Fig:
                       note="Pasar de una a dos personas recorta la espera a la mitad; la tercera casi no cambia nada porque los informes del viernes por la tarde esperan al lunes. Una política de «acuse en 72 horas» pide dos personas o un acuse automático. Las llegadas (6 por semana) y los tiempos son del autor.",
                       note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-466
+# ---------------------------------------------------------------- SE-P38-C010
 def se394_embudo() -> Fig:
     items = [
         ("Requisitos aplicables", 40, "plain", "40"),
@@ -138,7 +138,7 @@ def se394_cadena() -> Fig:
                         note="La cadena detecta lo que rompe un eslabón y no lo que lo reconstruye bien: quien puede escribir puede recalcular. Hace falta un ancla fuera del alcance del atacante (un tercero, un sellado de tiempo, un registro de transparencia). El ancla debe publicarse antes del ataque; un ancla posterior no detecta nada.",
                         note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-467
+# ---------------------------------------------------------------- SE-P38-C011
 def se395_rutas() -> Fig:
     return grouped_bars("5 000 cargas al azar (puntos, barras, %2e, %2f): cuántas salen de la raíz según el control",
                         "Barras agrupadas con las cargas de 5 000 que salen de la raíz según el control: quitar una vez la secuencia punto punto barra deja salir 2072 con rutas POSIX y 2154 con rutas de Windows, quitarla en bucle 1106 y 1181, y decodificar, resolver y comprobar el prefijo 0 y 0.",
@@ -169,7 +169,7 @@ def se395_limitador() -> Fig:
                       note="En ambos casos el control confía en un dato que controla el atacante: la cabecera y el encabezado del token. Con el control reparado solo cambia quién decide (la conexión, el servidor). Detrás de un proxy la reparación exige configurar qué proxies son de confianza.",
                       note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-468
+# ---------------------------------------------------------------- SE-P38-C012
 def se396_validador() -> Fig:
     items = [
         ("Solo presencia de la evidencia", 15, "coral", "15 de 210"),
@@ -203,22 +203,22 @@ def se396_operadores() -> Fig:
                    note_kind="gold", foot=SINT)
 
 FIGURES = {
-    "se-463-unicidad-y-generalizacion.svg": se391_unicidad,
-    "se-463-ruido-y-presupuesto.svg": se391_ruido,
-    "se-463-seudonimos-y-enlace.svg": se391_seudonimos,
-    "se-464-mutantes-del-validador.svg": se392_mutantes,
-    "se-464-reglas-de-seguridad.svg": se392_reglas,
-    "se-464-regex-catastrofica.svg": se392_regex,
-    "se-465-puntajes-cvss.svg": se393_cvss,
-    "se-465-prioridad-por-explotacion.svg": se393_prioridad,
-    "se-465-triaje-de-informes.svg": se393_triaje,
-    "se-466-embudo-de-cobertura.svg": se394_embudo,
-    "se-466-muestreo-de-auditoria.svg": se394_muestreo,
-    "se-466-registro-con-cadena.svg": se394_cadena,
-    "se-467-filtro-de-rutas.svg": se395_rutas,
-    "se-467-defensa-csrf.svg": se395_csrf,
-    "se-467-limitador-y-token.svg": se395_limitador,
-    "se-468-validador-de-paquete.svg": se396_validador,
-    "se-468-huella-entre-sistemas.svg": se396_portabilidad,
-    "se-468-mutaciones-por-operador.svg": se396_operadores,
+    "se-p38-c007-unicidad-y-generalizacion.svg": se391_unicidad,
+    "se-p38-c007-ruido-y-presupuesto.svg": se391_ruido,
+    "se-p38-c007-seudonimos-y-enlace.svg": se391_seudonimos,
+    "se-p38-c008-mutantes-del-validador.svg": se392_mutantes,
+    "se-p38-c008-reglas-de-seguridad.svg": se392_reglas,
+    "se-p38-c008-regex-catastrofica.svg": se392_regex,
+    "se-p38-c009-puntajes-cvss.svg": se393_cvss,
+    "se-p38-c009-prioridad-por-explotacion.svg": se393_prioridad,
+    "se-p38-c009-triaje-de-informes.svg": se393_triaje,
+    "se-p38-c010-embudo-de-cobertura.svg": se394_embudo,
+    "se-p38-c010-muestreo-de-auditoria.svg": se394_muestreo,
+    "se-p38-c010-registro-con-cadena.svg": se394_cadena,
+    "se-p38-c011-filtro-de-rutas.svg": se395_rutas,
+    "se-p38-c011-defensa-csrf.svg": se395_csrf,
+    "se-p38-c011-limitador-y-token.svg": se395_limitador,
+    "se-p38-c012-validador-de-paquete.svg": se396_validador,
+    "se-p38-c012-huella-entre-sistemas.svg": se396_portabilidad,
+    "se-p38-c012-mutaciones-por-operador.svg": se396_operadores,
 }

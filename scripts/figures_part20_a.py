@@ -1,4 +1,4 @@
-"""Figures for SE-241 to SE-246 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
+"""Figures for SE-P20-C001 to SE-P20-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, line_chart, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), salvo los tiempos y los recuentos de hilos indicados."
 
 
-# ---------------------------------------------------------------- SE-241
+# ---------------------------------------------------------------- SE-P20-C001
 def se241_cadena() -> Fig:
     items = [
         ("Síncrona, correo sano", 12.47, "coral", "12,47 %"),
@@ -45,7 +45,7 @@ def se241_servidor() -> Fig:
                 label_w=380, width=1000, note_kind="gold", foot="Servidor HTTP de la biblioteca estándar, 127.0.0.1, medido; los tiempos dependen del equipo.")
 
 
-# ---------------------------------------------------------------- SE-242
+# ---------------------------------------------------------------- SE-P20-C002
 def se242_prefetcher() -> Fig:
     items = [("GET /entregas/{id}/borrar (efecto en un GET)", 200, "coral", "200 de 200 borradas"),
              ("DELETE /entregas/{id}", 0, "teal", "0 borradas")]
@@ -75,7 +75,7 @@ def se242_paginacion() -> Fig:
         note="Las inserciones empujan las filas hacia abajo y el offset las vuelve a entregar. Keyset elimina las repetidas, pero no permite saltar a la página 40 y exige un orden total (marca de tiempo más identificador). Si se borran filas, el offset en cambio omite filas; aquí no se simuló el borrado.", note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-243
+# ---------------------------------------------------------------- SE-P20-C003
 def se243_bytes() -> Fig:
     items = [("REST con recursos completos (2 viajes)", 20991, "coral", "20 991 B"),
              ("REST con campos seleccionados (2 viajes)", 1272, "gold", "1 272 B"),
@@ -109,7 +109,7 @@ def se243_profundidad() -> Fig:
         note="Se acotan el coste y no solo la forma: un límite de 10 000 nodos acepta hasta profundidad 3 y uno de 1 000 solo hasta 2. La distribución de consultas legítimas es una suposición del autor (exponencial, media 1,2 niveles), no una medición de clientes reales.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-244
+# ---------------------------------------------------------------- SE-P20-C004
 def se244_validadores() -> Fig:
     return stacked_bars(
         "14 cargas JSON límite: errores de un validador con isinstance y de uno estricto",
@@ -141,7 +141,7 @@ def se244_reintentos() -> Fig:
                 label_w=300, width=1100, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-245
+# ---------------------------------------------------------------- SE-P20-C005
 def se245_ataques() -> Fig:
     return stacked_bars(
         "Ocho ataques a un token firmado: verificador ingenuo y verificador estricto",
@@ -174,7 +174,7 @@ def se245_politica() -> Fig:
                 label_w=440, width=1040, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-246
+# ---------------------------------------------------------------- SE-P20-C006
 def se246_duplicados() -> Fig:
     items = [("Sin clave · respuesta perdida 1 %", 0.82, "coral", "0,82 %"),
              ("Sin clave · 5 %", 5.30, "coral", "5,30 %"),
@@ -206,22 +206,22 @@ def se246_ventana() -> Fig:
 
 
 FIGURES = {
-    "se-241-cadena-sincrona-frente-a-diferida.svg": se241_cadena,
-    "se-241-caidas-en-el-alta-de-una-entrega.svg": se241_caidas,
-    "se-241-servidor-de-un-hilo-frente-a-hilos.svg": se241_servidor,
-    "se-242-recorrido-de-enlaces-sobre-un-get-con-efecto.svg": se242_prefetcher,
-    "se-242-actualizacion-perdida-e-if-match.svg": se242_if_match,
-    "se-242-paginacion-offset-frente-a-keyset.svg": se242_paginacion,
-    "se-243-bytes-por-pantalla.svg": se243_bytes,
-    "se-243-consultas-n-mas-1.svg": se243_n_mas_1,
-    "se-243-profundidad-y-coste-de-consultas.svg": se243_profundidad,
-    "se-244-validador-ingenuo-frente-a-estricto.svg": se244_validadores,
-    "se-244-deriva-entre-contrato-y-respuesta.svg": se244_deriva,
-    "se-244-reintentos-segun-el-tipo-de-error.svg": se244_reintentos,
-    "se-245-ocho-ataques-a-un-token.svg": se245_ataques,
-    "se-245-identificadores-y-comprobacion-de-dueno.svg": se245_ids,
-    "se-245-cobertura-de-la-politica.svg": se245_politica,
-    "se-246-duplicados-tras-perder-la-respuesta.svg": se246_duplicados,
-    "se-246-tormenta-de-reintentos.svg": se246_tormenta,
-    "se-246-ventana-de-la-clave.svg": se246_ventana,
+    "se-p20-c001-cadena-sincrona-frente-a-diferida.svg": se241_cadena,
+    "se-p20-c001-caidas-en-el-alta-de-una-entrega.svg": se241_caidas,
+    "se-p20-c001-servidor-de-un-hilo-frente-a-hilos.svg": se241_servidor,
+    "se-p20-c002-recorrido-de-enlaces-sobre-un-get-con-efecto.svg": se242_prefetcher,
+    "se-p20-c002-actualizacion-perdida-e-if-match.svg": se242_if_match,
+    "se-p20-c002-paginacion-offset-frente-a-keyset.svg": se242_paginacion,
+    "se-p20-c003-bytes-por-pantalla.svg": se243_bytes,
+    "se-p20-c003-consultas-n-mas-1.svg": se243_n_mas_1,
+    "se-p20-c003-profundidad-y-coste-de-consultas.svg": se243_profundidad,
+    "se-p20-c004-validador-ingenuo-frente-a-estricto.svg": se244_validadores,
+    "se-p20-c004-deriva-entre-contrato-y-respuesta.svg": se244_deriva,
+    "se-p20-c004-reintentos-segun-el-tipo-de-error.svg": se244_reintentos,
+    "se-p20-c005-ocho-ataques-a-un-token.svg": se245_ataques,
+    "se-p20-c005-identificadores-y-comprobacion-de-dueno.svg": se245_ids,
+    "se-p20-c005-cobertura-de-la-politica.svg": se245_politica,
+    "se-p20-c006-duplicados-tras-perder-la-respuesta.svg": se246_duplicados,
+    "se-p20-c006-tormenta-de-reintentos.svg": se246_tormenta,
+    "se-p20-c006-ventana-de-la-clave.svg": se246_ventana,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-349 to SE-354 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P29-C001 to SE-P29-C006 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -12,7 +12,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos con semilla fija; SQLite 3.45 en Windows y Ubuntu (WSL2); cifras idénticas salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-349
+# ---------------------------------------------------------------- SE-P29-C001
 def se313_anomalias() -> Fig:
     return stacked_bars(
         "Renombrar el curso 7 con un lote que se corta tras 100 filas: cuántas filas guardan cada nombre",
@@ -47,7 +47,7 @@ def se313_comas() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-350
+# ---------------------------------------------------------------- SE-P29-C002
 def se314_lecturas() -> Fig:
     return grouped_bars(
         "Registros que toca cada operación con filas relacionadas y con documentos embebidos",
@@ -83,7 +83,7 @@ def se314_grafo() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-351
+# ---------------------------------------------------------------- SE-P29-C003
 def se315_perdida() -> Fig:
     return stacked_bars(
         "Valor final de un contador que suben tres clientes (valor correcto: 3)",
@@ -120,7 +120,7 @@ def se315_sesgo() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-352
+# ---------------------------------------------------------------- SE-P29-C004
 def se316_capas() -> Fig:
     return heatmap(
         "Filas inválidas que llegan a la base según la capa que las rechaza (200 intentos por defecto)",
@@ -158,7 +158,7 @@ def se316_borrado() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-353
+# ---------------------------------------------------------------- SE-P29-C005
 def se317_pasos() -> Fig:
     def factor(a: float, b: float) -> str:
         q = a / b
@@ -201,7 +201,7 @@ def se317_escritura() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-354
+# ---------------------------------------------------------------- SE-P29-C006
 def se318_compat() -> Fig:
     return timeline(
         "Qué versión de la aplicación funciona con cada estado del esquema",
@@ -243,22 +243,22 @@ def se318_reversion() -> Fig:
 
 
 FIGURES = {
-    "se-349-anomalias-de-una-tabla-plana.svg": se313_anomalias,
-    "se-349-tipo-de-clave-y-tamano.svg": se313_clave,
-    "se-349-lista-separada-por-comas.svg": se313_comas,
-    "se-350-documento-o-relacional.svg": se314_lecturas,
-    "se-350-busqueda-por-clave-o-atributo.svg": se314_busqueda,
-    "se-350-prerrequisitos-con-recursion.svg": se314_grafo,
-    "se-351-actualizacion-perdida.svg": se315_perdida,
-    "se-351-corte-en-cada-paso.svg": se315_cortes,
-    "se-351-sesgo-de-escritura.svg": se315_sesgo,
-    "se-352-defectos-que-persisten-por-capa.svg": se316_capas,
-    "se-352-comprobar-y-luego-insertar.svg": se316_carrera,
-    "se-352-claves-foraneas-y-borrado.svg": se316_borrado,
-    "se-353-pasos-con-indice-y-sin-indice.svg": se317_pasos,
-    "se-353-orden-de-columnas-del-indice.svg": se317_orden,
-    "se-353-coste-de-escribir-con-indices.svg": se317_escritura,
-    "se-354-compatibilidad-entre-versiones.svg": se318_compat,
-    "se-354-lotes-y-bloqueo.svg": se318_lotes,
-    "se-354-deshacer-una-migracion.svg": se318_reversion,
+    "se-p29-c001-anomalias-de-una-tabla-plana.svg": se313_anomalias,
+    "se-p29-c001-tipo-de-clave-y-tamano.svg": se313_clave,
+    "se-p29-c001-lista-separada-por-comas.svg": se313_comas,
+    "se-p29-c002-documento-o-relacional.svg": se314_lecturas,
+    "se-p29-c002-busqueda-por-clave-o-atributo.svg": se314_busqueda,
+    "se-p29-c002-prerrequisitos-con-recursion.svg": se314_grafo,
+    "se-p29-c003-actualizacion-perdida.svg": se315_perdida,
+    "se-p29-c003-corte-en-cada-paso.svg": se315_cortes,
+    "se-p29-c003-sesgo-de-escritura.svg": se315_sesgo,
+    "se-p29-c004-defectos-que-persisten-por-capa.svg": se316_capas,
+    "se-p29-c004-comprobar-y-luego-insertar.svg": se316_carrera,
+    "se-p29-c004-claves-foraneas-y-borrado.svg": se316_borrado,
+    "se-p29-c005-pasos-con-indice-y-sin-indice.svg": se317_pasos,
+    "se-p29-c005-orden-de-columnas-del-indice.svg": se317_orden,
+    "se-p29-c005-coste-de-escribir-con-indices.svg": se317_escritura,
+    "se-p29-c006-compatibilidad-entre-versiones.svg": se318_compat,
+    "se-p29-c006-lotes-y-bloqueo.svg": se318_lotes,
+    "se-p29-c006-deshacer-una-migracion.svg": se318_reversion,
 }

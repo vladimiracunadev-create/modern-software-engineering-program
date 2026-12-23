@@ -2,11 +2,11 @@
 
 ## Definición
 
-Un **contrato multicapa** es, en el proyecto de `SE-120`, la publicación conjunta de varias superficies públicas de un mismo producto, con **versiones y errores alineados**: la **API de Python**, la **CLI** y el **protocolo de plugin**. Cada capa tiene sus propios consumidores y su propia compatibilidad, pero se gobiernan con un único documento que enumera lo público. El término lo introduce el programa para este proyecto; no es un nombre estándar.
+Un **contrato multicapa** es, en el proyecto de `SE-P09-C012`, la publicación conjunta de varias superficies públicas de un mismo producto, con **versiones y errores alineados**: la **API de Python**, la **CLI** y el **protocolo de plugin**. Cada capa tiene sus propios consumidores y su propia compatibilidad, pero se gobiernan con un único documento que enumera lo público. El término lo introduce el programa para este proyecto; no es un nombre estándar.
 
 ## Por qué importa
 
-Un producto reutilizable rara vez tiene una sola puerta. Quien programa usa la API; quien automatiza usa la CLI; quien extiende usa el protocolo de plugins. Cada puerta tiene dependientes distintos, y romper una sin avisar rompe a un grupo que quizá no lee las notas de las otras. La decisión que cambia es **cuándo se clasifica un cambio**: `SE-120` pide que un documento enumere la superficie pública *antes*, para que el equipo no clasifique los cambios *después* de haber roto algo, cuando la clasificación se vuelve una justificación.
+Un producto reutilizable rara vez tiene una sola puerta. Quien programa usa la API; quien automatiza usa la CLI; quien extiende usa el protocolo de plugins. Cada puerta tiene dependientes distintos, y romper una sin avisar rompe a un grupo que quizá no lee las notas de las otras. La decisión que cambia es **cuándo se clasifica un cambio**: `SE-P09-C012` pide que un documento enumere la superficie pública *antes*, para que el equipo no clasifique los cambios *después* de haber roto algo, cuando la clasificación se vuelve una justificación.
 
 ## Cómo funciona
 
@@ -20,7 +20,7 @@ La causa de que el documento sea necesario es la asimetría: es fácil romper un
 
 ## Ejemplo
 
-En el producto SDK+CLI de `SE-120`, la API Python expone `choose_next`, la CLI invoca lo mismo con códigos de salida definidos, y el plugin se registra con un protocolo versionado. Un cambio «interno» que rompe a un consumidor sin que ninguna prueba falle tiene como causa que la promesa no estaba escrita como prueba de contrato; la corrección es escribir la prueba desde el consumidor. Un esquema del documento (ilustración):
+En el producto SDK+CLI de `SE-P09-C012`, la API Python expone `choose_next`, la CLI invoca lo mismo con códigos de salida definidos, y el plugin se registra con un protocolo versionado. Un cambio «interno» que rompe a un consumidor sin que ninguna prueba falle tiene como causa que la promesa no estaba escrita como prueba de contrato; la corrección es escribir la prueba desde el consumidor. Un esquema del documento (ilustración):
 
 ```text
 Capa      Superficie pública                 Compatibilidad
@@ -38,4 +38,4 @@ Plugin    protocolo v2 (registro, hooks)     versión de protocolo propia
 
 ## Límites y cuándo no aplica
 
-El proyecto acredita un release candidato dentro de su matriz, no disponibilidad, seguridad ni soporte productivo (`SE-120`). Un contrato multicapa tiene un costo de mantenimiento real: más documentos, más pruebas, más decisiones de versión. Si el producto tiene una sola capa o un único consumidor controlado, el esfuerzo no compensa; basta una API pública bien definida.
+El proyecto acredita un release candidato dentro de su matriz, no disponibilidad, seguridad ni soporte productivo (`SE-P09-C012`). Un contrato multicapa tiene un costo de mantenimiento real: más documentos, más pruebas, más decisiones de versión. Si el producto tiene una sola capa o un único consumidor controlado, el esfuerzo no compensa; basta una API pública bien definida.

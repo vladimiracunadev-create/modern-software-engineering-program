@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **punto ciego** es una familia de cambios que ninguna regla detecta (`SE-372`). `SE-541` la precisa para pruebas: una clase de defecto que un oráculo no puede ver. Dos mecanismos de comprobación que miran lo mismo desde el mismo ángulo comparten el punto ciego.
+Un **punto ciego** es una familia de cambios que ninguna regla detecta (`SE-P30-C012`). `SE-P45-C001` la precisa para pruebas: una clase de defecto que un oráculo no puede ver. Dos mecanismos de comprobación que miran lo mismo desde el mismo ángulo comparten el punto ciego.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un conjunto de comprobaciones verde no dice que todo esté bien, sino que lo que
 
 ## Cómo funciona
 
-`SE-541` observa que cada oráculo mira una parte del comportamiento:
+`SE-P45-C001` observa que cada oráculo mira una parte del comportamiento:
 
 - Las **pruebas de ejemplo** miran los casos que alguien imaginó.
 - El **contrato** mira propiedades generales, no valores concretos.
@@ -19,11 +19,11 @@ Un conjunto de comprobaciones verde no dice que todo esté bien, sino que lo que
 
 El punto ciego aparece donde ninguno mira. En el laboratorio de la clase, las ocho pruebas y los escenarios dejan vivo el mismo mutante, uno que avisa en el instante exacto del vencimiento, porque ninguno prueba esa hora exacta. Ese cambio no lo ve ningún oráculo, aunque cada uno sea razonable por separado.
 
-La consecuencia, según la clase, es que la pregunta «¿cuál oráculo basta?» no tiene respuesta única, porque mezcla preguntas distintas. Ninguna técnica mata todos los mutantes por sí sola, salvo el modelo de referencia, que comparte los malentendidos de la especificación. Lo defendible es una combinación con puntos ciegos distintos. `SE-372` lo aplica a datos: familias de cambios que ninguna regla de calidad detecta.
+La consecuencia, según la clase, es que la pregunta «¿cuál oráculo basta?» no tiene respuesta única, porque mezcla preguntas distintas. Ninguna técnica mata todos los mutantes por sí sola, salvo el modelo de referencia, que comparte los malentendidos de la especificación. Lo defendible es una combinación con puntos ciegos distintos. `SE-P30-C012` lo aplica a datos: familias de cambios que ninguna regla de calidad detecta.
 
 ## Ejemplo
 
-Un recordatorio debe avisar antes del vencimiento. Un mutante cambia la comparación para avisar también en el instante exacto. Las pruebas de ejemplo no usan esa hora; el contrato no la fija; los escenarios eligen horas distintas. Solo un caso de borde en el instante exacto lo detectaría. Esa hora es el punto ciego de todo el conjunto. Es el caso del laboratorio de `SE-541`.
+Un recordatorio debe avisar antes del vencimiento. Un mutante cambia la comparación para avisar también en el instante exacto. Las pruebas de ejemplo no usan esa hora; el contrato no la fija; los escenarios eligen horas distintas. Solo un caso de borde en el instante exacto lo detectaría. Esa hora es el punto ciego de todo el conjunto. Es el caso del laboratorio de `SE-P45-C001`.
 
 ## Errores y confusiones comunes
 

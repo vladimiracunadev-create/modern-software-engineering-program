@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-512 a SE-516 (caos en CI/CD, datos y ML, escala, seguridad, ética e integración).
+"""Experimentos de las clases SE-P42-C008 a SE-P42-C012 (caos en CI/CD, datos y ML, escala, seguridad, ética e integración).
 
 Tiempo virtual y semillas fijas, como en ``experiments_part42_a``; no hay reloj, red ni servicio reales.
 Ejecutar ``python scripts/experiments_part42_b.py`` imprime los resultados como JSON.
@@ -17,7 +17,7 @@ from functools import cache
 from experiments_part42_a import CONFIGS, RATE
 from experiments_part42_sim import Fault, Policy, pct, simulate, summarize
 
-# ---------------------------------------------------------------- SE-512
+# ---------------------------------------------------------------- SE-P42-C008
 BASE = CONFIGS["E"][1]
 REGRESSIONS = {
     "R1 se quita la espera corta (5 s)": replace(BASE, timeout_ms=5000),
@@ -78,7 +78,7 @@ def e512_ci(seeds: int = 8) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- SE-515
+# ---------------------------------------------------------------- SE-P42-C011
 @cache
 def e515_region(seeds: int = 2) -> dict:
     """Evacuar una región: la carga que absorben las regiones restantes frente a su holgura."""
@@ -111,7 +111,7 @@ def e515_concentracion() -> dict:
     return {"filas": rows, "latencia añadida ms": 300}
 
 
-# ---------------------------------------------------------------- SE-514
+# ---------------------------------------------------------------- SE-P42-C010
 @cache
 def e514_evidencia(seed: int = 514, trials: int = 20_000) -> dict:
     """Cuántos ensayos hacen falta para sostener que un control funciona al menos 95 % de las veces."""
@@ -161,7 +161,7 @@ def e514_revocacion(seed: int = 5142, clients: int = 2000) -> dict:
     return {"clientes": clients, "ttl": out}
 
 
-# ---------------------------------------------------------------- SE-513
+# ---------------------------------------------------------------- SE-P42-C009
 @cache
 def e513_presupuesto(months: int = 4000, seed: int = 515) -> dict:
     """Presupuesto de error de un mes con incidentes y experimentos según tres políticas de calendario."""
@@ -234,7 +234,7 @@ def e513_equidad(seed: int = 5152, tenants: int = 40, experiments: int = 24) -> 
     }
 
 
-# ---------------------------------------------------------------- SE-516
+# ---------------------------------------------------------------- SE-P42-C012
 SPEC_FIELDS = ["id", "hipótesis", "estado_estable", "radio", "aborto", "reversión", "responsable", "ventana", "observabilidad", "aprobación", "comunicación", "evidencia"]
 
 
@@ -322,7 +322,7 @@ def e516_integrado() -> dict:
     return {"resultados": results, "huella": hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]}
 
 
-# ---------------------------------------------------------------- SE-511
+# ---------------------------------------------------------------- SE-P42-C007
 @cache
 def e511_programa(seed: int = 510, runs: int = 300) -> dict:
     """Tres programas de práctica durante dos años con defectos que entran con cada cambio."""

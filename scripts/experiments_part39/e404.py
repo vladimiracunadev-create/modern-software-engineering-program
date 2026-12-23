@@ -1,4 +1,4 @@
-"""SE-476: canary, blue-green y rollback (simulación con semilla, tiempo virtual). 400 peticiones/s, error base 0,5 %."""
+"""SE-P39-C008: canary, blue-green y rollback (simulación con semilla, tiempo virtual). 400 peticiones/s, error base 0,5 %."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import random, math, statistics

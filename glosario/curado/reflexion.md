@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **reflexión** (Shinn et al.) es un texto de retroalimentación sobre un intento fallido que se usa en el siguiente (`SE-592`).
+La **reflexión** (Shinn et al.) es un texto de retroalimentación sobre un intento fallido que se usa en el siguiente (`SE-P49-C004`).
 
 ## Por qué importa
 

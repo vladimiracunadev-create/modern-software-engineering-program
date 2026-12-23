@@ -1,4 +1,4 @@
-"""Figures for SE-042 to SE-048 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P03-C006 to SE-P03-C012 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, line_chart, percentile_intervals
@@ -6,7 +6,7 @@ from figure_flows import mapa
 from figures_part03_a import _note
 
 
-# ---------------------------------------------------------------- SE-042
+# ---------------------------------------------------------------- SE-P03-C006
 def se042_cabeceras() -> Fig:
     return mapa("Cabeceras reales de https://example.com",
                 "Seis cabeceras observadas, cada una con su valor y lo que comunica: Content-Type text/html; charset=utf-8, Server cloudflare, Last-Modified del 13 de noviembre de 2026, Age 3521 segundos, alt-svc que anuncia h3, y la ausencia de ETag.",
@@ -45,7 +45,7 @@ def se042_compresion() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-043
+# ---------------------------------------------------------------- SE-P03-C007
 def se043_certificado() -> Fig:
     f = Fig(960, 370, "Lo que muestra una conexión TLS real a example.com",
             "Cadena de confianza observada en una conexión a example.com: un certificado hoja (CN example.com, nombres alternativos example.com y *.example.com, válido del 26 de septiembre al 25 de diciembre de 2026, 90 días) firmado por dos intermedios y una raíz de SSL.com, "
@@ -95,7 +95,7 @@ def se043_almacen() -> Fig:
                 left_w=260, mid_w=330, row_h=76, size=12, heads=("Observación", "Resultado", "Lectura"))
 
 
-# ---------------------------------------------------------------- SE-044
+# ---------------------------------------------------------------- SE-P03-C008
 def se044_proxy() -> Fig:
     f = Fig(960, 460, "Quién puede afirmar la IP del cliente: origen directo frente a proxy",
             "Dos caminos de una misma petición con un X-Forwarded-For falso 203.0.113.99: enviada directamente al origen, este la acepta tal cual; enviada a través del proxy, el proxy sustituye la cabecera por la IP real 127.0.0.1, "
@@ -151,7 +151,7 @@ def se044_cdn() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-045
+# ---------------------------------------------------------------- SE-P03-C009
 def se045_reutilizar() -> Fig:
     return grouped_bars("Reutilizar la conexión: cuánto ahorra y cuándo no",
                         "Barras horizontales en escala logarítmica con mediciones en loopback: en Windows abrir una conexión por petición tardó 1,396 ms y reutilizarla 0,366 ms (3,8 veces menos); en Linux la reutilización tardó 44,12 ms con dos escrituras por respuesta y 0,31 ms con una sola.",
@@ -189,7 +189,7 @@ def se045_ciclo() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-046
+# ---------------------------------------------------------------- SE-P03-C010
 def se046_variacion() -> Fig:
     runs = [(0.009233, 0.140613, 0.285776, 0.429907, 0.430245), (0.008483, 0.167068, 0.310527, 0.479185, 0.479520),
             (0.008808, 0.144154, 0.286818, 0.434600, 0.434950), (0.008812, 0.139805, 0.288849, 0.425489, 0.425846),
@@ -229,7 +229,7 @@ def se046_puntos() -> Fig:
                 left_w=270, mid_w=270, row_h=70, size=12, heads=("Punto de observación", "Qué ve", "Qué no ve"))
 
 
-# ---------------------------------------------------------------- SE-047
+# ---------------------------------------------------------------- SE-P03-C011
 def se047_suite() -> Fig:
     return mapa("Los siete escenarios del laboratorio y su primera divergencia",
                 "Siete escenarios de la suite real, cada uno con la primera fase en que se aparta del caso sano y su resultado: healthy es ok; dns_failure falla en dns (name_not_found); connection_refused en connect (refused); tls_name_mismatch en tls (name_mismatch); latency_timeout en http_wait (deadline_exceeded); "
@@ -255,7 +255,7 @@ def se047_correlacion() -> Fig:
         f.box(x, 72, 222, 100, text, kind, 12)
         if i < 3:
             f.arrow([(x + 222, 42), (x + 236, 42)])
-    f.box(14, 196, 930, 70, "El identificador se genera en el borde, se propaga por cada salto y se registra en cada capa. Sin él, unir eventos depende de la hora, que no basta (SE-033).", "grey", 13)
+    f.box(14, 196, 930, 70, "El identificador se genera en el borde, se propaga por cada salto y se registra en cada capa. Sin él, unir eventos depende de la hora, que no basta (SE-P02-C009).", "grey", 13)
     f.box(14, 280, 930, 70, "Cada evento declara fase, resultado, desplazamiento y evidencia; la «primera divergencia» respecto del caso sano delimita la hipótesis.", "gold", 13)
     f.box(14, 362, 930, 56, "El laboratorio redacta cabeceras sensibles y no guarda cuerpos: la correlación no exige datos personales.", "plain", 13)
     return f
@@ -271,7 +271,7 @@ def se047_pruebas() -> Fig:
                              "Pasar en dos plataformas no prueba el comportamiento en una red real: el laboratorio lo declara como límite.")
 
 
-# ---------------------------------------------------------------- SE-048
+# ---------------------------------------------------------------- SE-P03-C012
 def se048_backoff() -> Fig:
     return percentile_intervals("Reintento con retroceso exponencial y jitter contra un servicio que falla dos veces",
                                 "Dos rangos de espera aleatoria con jitter completo en una prueba local: el servidor responde 503 dos veces y luego 200; tras el primer intento la espera es aleatoria entre 0 y 0,05 s y tras el segundo entre 0 y 0,10 s; el cliente terminó en 99,7 ms en Windows y 70,7 ms en Linux.",
@@ -302,25 +302,25 @@ def se048_degradacion() -> Fig:
 
 
 FIGURES = {
-    "se-042-cabeceras-reales.svg": se042_cabeceras,
-    "se-042-metodos-y-estados.svg": se042_metodos,
-    "se-042-compresion-y-validacion.svg": se042_compresion,
-    "se-043-certificado-observado.svg": se043_certificado,
-    "se-043-veredictos-locales.svg": se043_veredictos,
-    "se-043-almacen-de-confianza.svg": se043_almacen,
-    "se-044-proxy-y-cabeceras.svg": se044_proxy,
-    "se-044-balanceo-y-failover.svg": se044_balanceo,
-    "se-044-cdn-observable-y-oculto.svg": se044_cdn,
-    "se-045-reutilizar-conexion.svg": se045_reutilizar,
-    "se-045-contrapresion.svg": se045_contrapresion,
-    "se-045-ciclo-de-vida-del-socket.svg": se045_ciclo,
-    "se-046-variacion-por-fase.svg": se046_variacion,
-    "se-046-rtt-y-perdida.svg": se046_rtt,
-    "se-046-puntos-de-observacion.svg": se046_puntos,
-    "se-047-suite-del-laboratorio.svg": se047_suite,
-    "se-047-correlacion.svg": se047_correlacion,
-    "se-047-pruebas-en-dos-plataformas.svg": se047_pruebas,
-    "se-048-reintento-con-backoff.svg": se048_backoff,
-    "se-048-presupuesto-de-tiempo.svg": se048_presupuesto,
-    "se-048-matriz-de-degradacion.svg": se048_degradacion,
+    "se-p03-c006-cabeceras-reales.svg": se042_cabeceras,
+    "se-p03-c006-metodos-y-estados.svg": se042_metodos,
+    "se-p03-c006-compresion-y-validacion.svg": se042_compresion,
+    "se-p03-c007-certificado-observado.svg": se043_certificado,
+    "se-p03-c007-veredictos-locales.svg": se043_veredictos,
+    "se-p03-c007-almacen-de-confianza.svg": se043_almacen,
+    "se-p03-c008-proxy-y-cabeceras.svg": se044_proxy,
+    "se-p03-c008-balanceo-y-failover.svg": se044_balanceo,
+    "se-p03-c008-cdn-observable-y-oculto.svg": se044_cdn,
+    "se-p03-c009-reutilizar-conexion.svg": se045_reutilizar,
+    "se-p03-c009-contrapresion.svg": se045_contrapresion,
+    "se-p03-c009-ciclo-de-vida-del-socket.svg": se045_ciclo,
+    "se-p03-c010-variacion-por-fase.svg": se046_variacion,
+    "se-p03-c010-rtt-y-perdida.svg": se046_rtt,
+    "se-p03-c010-puntos-de-observacion.svg": se046_puntos,
+    "se-p03-c011-suite-del-laboratorio.svg": se047_suite,
+    "se-p03-c011-correlacion.svg": se047_correlacion,
+    "se-p03-c011-pruebas-en-dos-plataformas.svg": se047_pruebas,
+    "se-p03-c012-reintento-con-backoff.svg": se048_backoff,
+    "se-p03-c012-presupuesto-de-tiempo.svg": se048_presupuesto,
+    "se-p03-c012-matriz-de-degradacion.svg": se048_degradacion,
 }

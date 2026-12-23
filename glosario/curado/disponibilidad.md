@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **disponibilidad** es la fracción del tiempo en que un sistema cumple su función; para un componente es MTBF / (MTBF + MTTR), con MTBF el tiempo medio entre fallos y MTTR el tiempo medio de reparación (`SE-440`).
+La **disponibilidad** es la fracción del tiempo en que un sistema cumple su función; para un componente es MTBF / (MTBF + MTTR), con MTBF el tiempo medio entre fallos y MTTR el tiempo medio de reparación (`SE-P36-C008`).
 
 ## Por qué importa
 
-`SE-440` existe para distinguir tres promesas que se confunden bajo la palabra «fiable»: que el servicio responda (disponibilidad), que los datos no se pierdan (durabilidad) y que, si algo se rompe, se vuelva a un estado conocido en un tiempo y con una pérdida acotados (recuperación). Mezclarlas lleva a medir una y prometer otra.
+`SE-P36-C008` existe para distinguir tres promesas que se confunden bajo la palabra «fiable»: que el servicio responda (disponibilidad), que los datos no se pierdan (durabilidad) y que, si algo se rompe, se vuelva a un estado conocido en un tiempo y con una pérdida acotados (recuperación). Mezclarlas lleva a medir una y prometer otra.
 
 ## Cómo funciona
 

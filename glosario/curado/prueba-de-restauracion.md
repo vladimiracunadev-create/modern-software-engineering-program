@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **prueba de restauración** es el ejercicio que restaura una copia en un entorno aislado y verifica su contenido y su tiempo (`SE-357`). Es la única prueba de la hipótesis de que se puede volver: una copia que nunca se restauró es una suposición.
+La **prueba de restauración** es el ejercicio que restaura una copia en un entorno aislado y verifica su contenido y su tiempo (`SE-P29-C009`). Es la única prueba de la hipótesis de que se puede volver: una copia que nunca se restauró es una suposición.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Hacer copias de seguridad es fácil; recuperar es lo que cuenta. Las copias pued
 
 ## Cómo funciona
 
-`SE-357` define el procedimiento: restaurar una copia reciente en un entorno aislado, ejecutar la verificación, medir el tiempo y registrar quién lo hizo y qué falló. Dos reglas de frecuencia:
+`SE-P29-C009` define el procedimiento: restaurar una copia reciente en un entorno aislado, ejecutar la verificación, medir el tiempo y registrar quién lo hizo y qué falló. Dos reglas de frecuencia:
 
 - **Periódica**: una copia no ensayada en el último trimestre se considera **no verificada**.
 - **Tras cada cambio** que afecte al respaldo: una migración, un cambio de proveedor.
@@ -21,7 +21,7 @@ También hay que ensayar el **caso inverso**: qué pasa cuando la última copia 
 
 ## Ejemplo
 
-Cada trimestre, el equipo restaura la copia más reciente en un entorno aislado, ejecuta consultas de verificación de negocio (totales, conteos, relaciones), mide cuánto tarda y anota quién lo hizo y qué falló. En una prueba descubren que el procedimiento depende de una clave que solo conocía una persona. Lo corrigen antes de necesitarlo. Ilustración del procedimiento de `SE-357`.
+Cada trimestre, el equipo restaura la copia más reciente en un entorno aislado, ejecuta consultas de verificación de negocio (totales, conteos, relaciones), mide cuánto tarda y anota quién lo hizo y qué falló. En una prueba descubren que el procedimiento depende de una clave que solo conocía una persona. Lo corrigen antes de necesitarlo. Ilustración del procedimiento de `SE-P29-C009`.
 
 ## Errores y confusiones comunes
 
@@ -32,4 +32,4 @@ Cada trimestre, el equipo restaura la copia más reciente en un entorno aislado,
 
 ## Límites y cuándo no aplica
 
-`SE-357` aclara que sus experimentos usan bases pequeñas de SQLite y datos sintéticos; no se midió el tiempo de restauración con volumen real ni se probó cifrado, almacenamiento remoto, otro motor o datos de producción. Una restauración probada en un entorno aislado no garantiza el tiempo en una emergencia real (con otro volumen, otra red y menos calma). Y verifica un momento: la copia de hoy, no las futuras.
+`SE-P29-C009` aclara que sus experimentos usan bases pequeñas de SQLite y datos sintéticos; no se midió el tiempo de restauración con volumen real ni se probó cifrado, almacenamiento remoto, otro motor o datos de producción. Una restauración probada en un entorno aislado no garantiza el tiempo en una emergencia real (con otro volumen, otra red y menos calma). Y verifica un momento: la copia de hoy, no las futuras.

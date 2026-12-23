@@ -1,4 +1,4 @@
-"""Experimentos sintéticos de las clases SE-535 a SE-540 (compras, licencias, economía, entrevistas, revisión de decisiones y dossier).
+"""Experimentos sintéticos de las clases SE-P44-C007 a SE-P44-C012 (compras, licencias, economía, entrevistas, revisión de decisiones y dossier).
 
 Todo usa la biblioteca estándar y semillas fijas. Los proveedores, las licencias de las dependencias, los commits, los
 proyectos y los dossiers son construcciones del autor. Ningún experimento consulta datos de una organización real.
@@ -33,7 +33,7 @@ def poisson(rng: random.Random, lam: float) -> int:
         k += 1
 
 
-# ---------------------------------------------------------------- SE-535
+# ---------------------------------------------------------------- SE-P44-C007
 CRITERIOS = ["funcionalidad", "seguridad", "costo", "integración", "soporte", "salida"]
 PROVEEDORES = {"A": [9, 6, 4, 8, 7, 3], "B": [7, 8, 6, 6, 8, 6], "C": [6, 7, 9, 5, 5, 8], "D": [8, 5, 7, 9, 6, 4], "E": [5, 9, 5, 4, 9, 7]}
 PESOS_BASE = [0.25, 0.20, 0.15, 0.15, 0.15, 0.10]
@@ -118,7 +118,7 @@ def e451_disponibilidad() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-536
+# ---------------------------------------------------------------- SE-P44-C008
 NIVEL = {"MIT": 0, "Apache-2.0": 0, "BSD-3-Clause": 0, "ISC": 0, "MPL-2.0": 1, "LGPL-3.0-only": 1, "GPL-2.0-only": 2, "GPL-3.0-only": 2, "AGPL-3.0-only": 2}
 EXCEPCION = {"Classpath-exception-2.0"}
 
@@ -263,7 +263,7 @@ def e452_patron_oscuro() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-537
+# ---------------------------------------------------------------- SE-P44-C009
 def e453_costo_de_demora() -> dict:
     """Doce elementos con costo de demora semanal y duración: cuatro órdenes de ejecución (3 000 carteras)."""
     rng = random.Random(4530)
@@ -347,7 +347,7 @@ def e453_capex_opex() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-538
+# ---------------------------------------------------------------- SE-P44-C010
 def e454_entrevistas() -> dict:
     """Contratar 1 de 10 candidatos: rasgos ajenos a la habilidad (halo) y ruido, con y sin estructura."""
     resultado = {}
@@ -420,7 +420,7 @@ def e454_defensa() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-539
+# ---------------------------------------------------------------- SE-P44-C011
 def e455_resultado_vs_proceso() -> dict:
     """Juzgar a quien decide por los resultados frente a juzgarlo por la calidad del proceso."""
     resultado = {}
@@ -483,7 +483,7 @@ def e455_calibracion() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-540
+# ---------------------------------------------------------------- SE-P44-C012
 REQUERIDOS = ["README.md", "decision.md", "riesgos.md", "costos.md", "feedback.md", "LIMITES.md", "claims.csv"]
 
 

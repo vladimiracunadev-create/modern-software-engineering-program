@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **modelo de información** es la descripción de los datos almacenados, sus claves, unicidades y restricciones (SE-160). Dice qué entidades existen, qué campos tiene cada una, cómo se relacionan y qué debe cumplirse siempre. No es el diseño de pantallas ni el de componentes: es la forma de lo que se guarda.
+Un **modelo de información** es la descripción de los datos almacenados, sus claves, unicidades y restricciones (SE-P13-C004). Dice qué entidades existen, qué campos tiene cada una, cómo se relacionan y qué debe cumplirse siempre. No es el diseño de pantallas ni el de componentes: es la forma de lo que se guarda.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Muestra qué se guarda y con qué restricciones, y por eso decide **dónde puede
 
 ## Cómo funciona
 
-El modelo declara qué datos se almacenan, cuáles son **claves**, qué es **único** y qué **restricciones** se cumplen. SE-160 desarrolla la **normalización** de Codd: organizar los datos para que cada hecho se guarde en un solo lugar (el nombre de un curso no se repite en cada entrega). Su efecto es eliminar una clase de inconsistencia (dos nombres para el mismo curso, una actualización que olvida una copia); su costo es leer con uniones. Desnormalizar, es decir, duplicar a propósito para leer más rápido, es una decisión que se toma con conocimiento del riesgo y con un mecanismo que mantenga las copias coherentes.
+El modelo declara qué datos se almacenan, cuáles son **claves**, qué es **único** y qué **restricciones** se cumplen. SE-P13-C004 desarrolla la **normalización** de Codd: organizar los datos para que cada hecho se guarde en un solo lugar (el nombre de un curso no se repite en cada entrega). Su efecto es eliminar una clase de inconsistencia (dos nombres para el mismo curso, una actualización que olvida una copia); su costo es leer con uniones. Desnormalizar, es decir, duplicar a propósito para leer más rápido, es una decisión que se toma con conocimiento del riesgo y con un mecanismo que mantenga las copias coherentes.
 
 En la plataforma de entregas, el modelo de entidades vive en un **archivo estructurado junto al código** (entidad, campos con tipo, referencias con cardinalidad). Se verifica de dos maneras: un comprobador de integración continua revisa la consistencia estructural (referencias a entidades existentes, claves definidas), y un segundo extrae del código las clases (con `ast`) y compara nombres y tipos con el modelo, fallando con un mensaje que dice qué cambio de qué archivo causó la divergencia. Los diagramas se generan del archivo, no se dibujan a mano.
 
@@ -18,7 +18,7 @@ La clase advierte un límite: el comprobador estructural puede dar verde con la 
 
 ## Ejemplo
 
-Entidades: `Curso(id, nombre)`, `Entrega(id, curso_id, estudiante_id, enviada_en)`. Restricciones: `Curso.id` es clave; `Entrega.curso_id` referencia a `Curso`; `(estudiante_id, curso_id, tarea_id)` es único. Si el nombre del curso se copiara en `Entrega`, un cambio de nombre exigiría actualizar miles de filas y podría dejar versiones distintas; con la clave foránea, el nombre vive en un solo lugar. (Ilustración del principio de SE-160.)
+Entidades: `Curso(id, nombre)`, `Entrega(id, curso_id, estudiante_id, enviada_en)`. Restricciones: `Curso.id` es clave; `Entrega.curso_id` referencia a `Curso`; `(estudiante_id, curso_id, tarea_id)` es único. Si el nombre del curso se copiara en `Entrega`, un cambio de nombre exigiría actualizar miles de filas y podría dejar versiones distintas; con la clave foránea, el nombre vive en un solo lugar. (Ilustración del principio de SE-P13-C004.)
 
 ## Errores y confusiones comunes
 

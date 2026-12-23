@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **clave sustituta** es un identificador generado por el modelo, distinto de la clave de negocio, que identifica una fila de forma estable y no tiene significado de negocio (`SE-349`, `SE-363`). Puede ser un entero secuencial, un identificador aleatorio o un hash. Se contrapone a la clave **natural**, que sale de los datos del dominio.
+Una **clave sustituta** es un identificador generado por el modelo, distinto de la clave de negocio, que identifica una fila de forma estable y no tiene significado de negocio (`SE-P29-C001`, `SE-P30-C003`). Puede ser un entero secuencial, un identificador aleatorio o un hash. Se contrapone a la clave **natural**, que sale de los datos del dominio.
 
 ## Por qué importa
 
@@ -10,9 +10,9 @@ Toda fila necesita algo que la identifique y no cambie. El correo de un estudian
 
 ## Cómo funciona
 
-`SE-349` explica por qué funciona: la clave sustituta no significa nada, y por eso no tiene motivo para cambiar. El dato natural puede modificarse sin tocar las referencias. El costo es doble: oculta duplicados si no se añade además una **restricción de unicidad** sobre el dato natural, y su elección entre entero y UUID, que parece estética, tiene costos medibles de espacio, de orden de inserción y de exposición (un entero secuencial revela cuántas entregas hay).
+`SE-P29-C001` explica por qué funciona: la clave sustituta no significa nada, y por eso no tiene motivo para cambiar. El dato natural puede modificarse sin tocar las referencias. El costo es doble: oculta duplicados si no se añade además una **restricción de unicidad** sobre el dato natural, y su elección entre entero y UUID, que parece estética, tiene costos medibles de espacio, de orden de inserción y de exposición (un entero secuencial revela cuántas entregas hay).
 
-`SE-363` lleva la idea a la ingeniería de datos. La clave de negocio del sistema operacional puede cambiar, repetirse entre sistemas o reutilizarse. Una clave sustituta aísla las tablas analíticas de esos cambios y permite **varias versiones de la misma entidad**, una por fila de la dimensión con historia. Ese aislamiento tiene un costo operativo: cada carga debe resolver de clave de negocio a clave sustituta, y los hechos sin dimensión (huérfanos) necesitan una fila especial «desconocido» para no desaparecer en una unión interna.
+`SE-P30-C003` lleva la idea a la ingeniería de datos. La clave de negocio del sistema operacional puede cambiar, repetirse entre sistemas o reutilizarse. Una clave sustituta aísla las tablas analíticas de esos cambios y permite **varias versiones de la misma entidad**, una por fila de la dimensión con historia. Ese aislamiento tiene un costo operativo: cada carga debe resolver de clave de negocio a clave sustituta, y los hechos sin dimensión (huérfanos) necesitan una fila especial «desconocido» para no desaparecer en una unión interna.
 
 ## Ejemplo
 

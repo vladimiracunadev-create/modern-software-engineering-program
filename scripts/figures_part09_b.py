@@ -1,18 +1,18 @@
-"""Figures for SE-115 to SE-120 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 under WSL2 where noted)."""
+"""Figures for SE-P09-C007 to SE-P09-C012 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 under WSL2 where noted)."""
 from __future__ import annotations
 
 from figure_kit import Fig, fmt_es, grouped_bars, heatmap, stacked_bars
 from figures_part09_a import MEDIDO, bars, bx, done, sketch
 
 
-# ---------------------------------------------------------------- SE-115
+# ---------------------------------------------------------------- SE-P09-C007
 
 
 
 
 
 
-# ---------------------------------------------------------------- SE-116
+# ---------------------------------------------------------------- SE-P09-C008
 
 
 def se116_dinamismo() -> Fig:
@@ -24,7 +24,7 @@ def se116_dinamismo() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-117
+# ---------------------------------------------------------------- SE-P09-C009
 def se117_metadatos() -> Fig:
     items = [("License-Expression (SPDX)", 111, "teal", "111 (31,3 %)"), ("License: texto corto", 175, "gold", "175 (49,3 %)"), ("Solo clasificador", 34, "gold", "34 (9,6 %)"),
              ("License: texto largo", 33, "coral", "33 (9,3 %)"), ("Sin dato de licencia", 2, "coral", "2 (0,6 %)")]
@@ -36,7 +36,7 @@ def se117_metadatos() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-118
+# ---------------------------------------------------------------- SE-P09-C010
 def se118_primer_exito() -> Fig:
     items = [("Windows: crear el entorno virtual", 11.5, "coral", "11,5 s"), ("Windows: instalar la rueda (sin red)", 3.3, "gold", "3,3 s"), ("Windows: primera llamada", 0.08, "teal", "0,08 s"),
              ("Linux: crear el entorno virtual", 4.8, "coral", "4,8 s"), ("Linux: instalar la rueda (sin red)", 0.7, "gold", "0,7 s"), ("Linux: primera llamada", 0.02, "teal", "0,02 s")]
@@ -48,7 +48,7 @@ def se118_primer_exito() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-119
+# ---------------------------------------------------------------- SE-P09-C011
 
 
 def se119_cobertura() -> Fig:
@@ -60,14 +60,14 @@ def se119_cobertura() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-120
+# ---------------------------------------------------------------- SE-P09-C012
 
 
 
 
 
 
-# ---------------------------------------------------------------- SE-115
+# ---------------------------------------------------------------- SE-P09-C007
 def se115_descubrir() -> Fig:
     return grouped_bars("Descubrir plugins cuesta poco; cargarlos todos puede costar mucho", "Barras horizontales con el tiempo de descubrir y de cargar 0, 10 y 50 plugins ligeros y 50 que importan siete módulos: descubrir ronda 102 a 125 ms en Windows y 5,9 a 10,9 ms en Linux casi sin depender del número de plugins; cargar los 50 ligeros cuesta 27,9 y 4,6 ms y cargar los 50 pesados cuesta 277,4 y 51,0 ms.",
                         ["0 plugins", "10 plugins ligeros", "50 plugins ligeros", "50 plugins que importan 7 módulos"],
@@ -121,7 +121,7 @@ def se115_orden() -> Fig:
     return done(f, y + 290, "Si el resultado depende del orden, el anfitrión debe ordenar explícitamente (por prioridad y nombre) y rechazar plugins cuya versión mayor de API no conozca.", "gold", "Medido con CPython 3.12.9 y 3.12.3; plugins creados como distribuciones sintéticas en un directorio temporal.")
 
 
-# ---------------------------------------------------------------- SE-116
+# ---------------------------------------------------------------- SE-P09-C008
 def se116_determinista() -> Fig:
     f, y = sketch("Generación determinista: qué cambia el SHA-256 de la salida y qué no",
                   "Diagrama de cuatro variaciones de un generador de clases frente al SHA-256 de la salida: generar dos veces con el mismo esquema y cambiar el orden de las claves dan el mismo SHA-256 (729294cd8c…), idéntico en Windows y Linux; añadir una marca de tiempo da uno distinto cada vez y editar a mano la clase generada da uno distinto del regenerado, y regenerar y comparar detecta la deriva. ast.parse valida la sintaxis sin ejecutar: 43 nodos.")
@@ -167,7 +167,7 @@ def se116_inyeccion() -> Fig:
     return done(f, top + 96, "Se analizó con ast sin ejecutar nada. Escapar con repr (o serializar con json.dumps) y validar nombres antes de interpolarlos convierte el problema en una propiedad comprobable.", "coral", "Medido con CPython 3.12.9 sobre una cadena sintética inocua; idéntico en Linux.")
 
 
-# ---------------------------------------------------------------- SE-117
+# ---------------------------------------------------------------- SE-P09-C009
 def se117_expresiones() -> Fig:
     f, y = sketch("Expresiones de licencia SPDX: la gramática y dónde falla cada rechazo",
                   "Diagrama de la gramática que aplica un validador mínimo: operandos que son identificadores conocidos o LicenseRef, un sufijo opcional más o WITH, operadores AND y OR y paréntesis balanceados. Las seis expresiones válidas son MIT, MIT OR Apache-2.0, GPL-2.0-only WITH Classpath-exception-2.0, MIT AND (BSD-3-Clause OR Apache-2.0), Apache-2.0+ y LicenseRef-propietaria; las seis inválidas fallan cada una en una regla: barra, identificador desconocido, ambigüedad, operando ausente, paréntesis sin cerrar y espacio.")
@@ -196,7 +196,7 @@ def se117_cobertura() -> Fig:
                         note="La licencia está declarada por la raíz (LICENSE, LICENSE-CONTENT.md, NOTICE, THIRD_PARTY_NOTICES.md, ASSET_LICENSES.md, DATA_LICENSES.md), no archivo por archivo. REUSE pide una declaración inequívoca por archivo, por cabecera o por archivo de mapeo; esa propiedad no se cumple hoy y no se ejecutó la herramienta reuse, solo se buscó la cadena y los directorios. Conteo del árbol de trabajo al medir (3 194 archivos versionados).", note_kind="coral", foot="Medido con git ls-files en Windows; los conteos crecen con cada commit.")
 
 
-# ---------------------------------------------------------------- SE-118
+# ---------------------------------------------------------------- SE-P09-C010
 def se118_errores() -> Fig:
     return stacked_bars("Calidad del error: líneas de traceback y si dicen cómo arreglarlo", "Barras horizontales con las líneas de traceback de cuatro errores, en coral los que no dicen cómo arreglarlo y en verde azulado los que sí: un KeyError crudo da 8 líneas sin acción posible; una excepción propia con causa y solución da 8 líneas con la solución; una pila de tres funciones sin envolver da 20 líneas y el mismo KeyError; la misma pila envuelta con raise from None vuelve a 8 líneas con causa y solución.",
                         ["KeyError crudo", "Excepción propia con causa y arreglo", "Pila de 3 funciones sin envolver", "La misma pila con raise … from None"],
@@ -224,7 +224,7 @@ def se118_obsolescencia() -> Fig:
     return done(f, y + 336, "Con stacklevel=2 el aviso apunta al código del consumidor, no al interior del SDK. Un aviso que nadie ve no cumple la función de avisar: el SDK debe documentar el plazo y la alternativa y verificar con -W error en su propia integración continua. Idéntico en Windows y Linux.", "gold", MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-119
+# ---------------------------------------------------------------- SE-P09-C011
 def se119_matriz() -> Fig:
     rows = ["D1: faltan los datos en package-data", "D2: entry point con el nombre mal escrito", "D3: falta py.typed", "D4: dependencia usada pero no declarada", "D5: requires-python mayor que el intérprete", "D6: la carpeta tests/ entra en la rueda", "D7: __version__ distinto de la versión del paquete"]
     cols = ["Árbol: Windows", "Árbol: Linux", "Rueda: Windows", "Rueda: Linux", "Humo: Windows", "Humo: Linux"]
@@ -242,7 +242,7 @@ def se119_contenido() -> Fig:
                         note="El tamaño es una señal barata: un cambio inesperado entre dos construcciones obliga a mirar qué entró o salió. Base: 9 entradas, incluida RECORD. D1 pierde data/rules.json (y py.typed en Linux); D3 pierde py.typed solo en Linux; D6 añade tests/__init__.py y test_capkit.py. Se compara el listado de la rueda (zipfile.namelist) con una lista esperada y se falla si difiere.", note_kind="gold", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-120
+# ---------------------------------------------------------------- SE-P09-C012
 def se120_detectores() -> Fig:
     f, y = sketch("Doce cambios a un SDK: qué ve la comparación de API y qué ven las pruebas de contrato",
                   "Diagrama de conjuntos de doce mutantes: la comparación de superficie de API y las pruebas de contrato ven cinco a la vez (M2, M6, M9, M10 y M12); solo la comparación ve M3, M7 y el control M1; solo las pruebas ven M4 y M8; M5 solo lo ve una prueba con fixtures frescas y M11, un cambio de texto de error, no lo ve ninguno.")
@@ -298,22 +298,22 @@ def se120_reproducible() -> Fig:
 
 
 FIGURES = {
-    "se-115-descubrir-y-cargar.svg": se115_descubrir,
-    "se-115-aislamiento-de-fallos.svg": se115_aislamiento,
-    "se-115-orden-y-version-de-api.svg": se115_orden,
-    "se-116-generacion-determinista.svg": se116_determinista,
-    "se-116-costo-del-dinamismo.svg": se116_dinamismo,
-    "se-116-inyeccion-en-plantillas.svg": se116_inyeccion,
-    "se-117-metadatos-de-licencia.svg": se117_metadatos,
-    "se-117-expresiones-spdx.svg": se117_expresiones,
-    "se-117-cobertura-de-licencia-del-repo.svg": se117_cobertura,
-    "se-118-tiempo-hasta-el-primer-exito.svg": se118_primer_exito,
-    "se-118-calidad-del-error.svg": se118_errores,
-    "se-118-avisos-de-obsolescencia.svg": se118_obsolescencia,
-    "se-119-matriz-de-defectos.svg": se119_matriz,
-    "se-119-cobertura-por-capa.svg": se119_cobertura,
-    "se-119-contenido-de-la-rueda.svg": se119_contenido,
-    "se-120-detectores-de-incompatibilidad.svg": se120_detectores,
-    "se-120-salida-golden.svg": se120_golden,
-    "se-120-compilaciones-reproducibles.svg": se120_reproducible,
+    "se-p09-c007-descubrir-y-cargar.svg": se115_descubrir,
+    "se-p09-c007-aislamiento-de-fallos.svg": se115_aislamiento,
+    "se-p09-c007-orden-y-version-de-api.svg": se115_orden,
+    "se-p09-c008-generacion-determinista.svg": se116_determinista,
+    "se-p09-c008-costo-del-dinamismo.svg": se116_dinamismo,
+    "se-p09-c008-inyeccion-en-plantillas.svg": se116_inyeccion,
+    "se-p09-c009-metadatos-de-licencia.svg": se117_metadatos,
+    "se-p09-c009-expresiones-spdx.svg": se117_expresiones,
+    "se-p09-c009-cobertura-de-licencia-del-repo.svg": se117_cobertura,
+    "se-p09-c010-tiempo-hasta-el-primer-exito.svg": se118_primer_exito,
+    "se-p09-c010-calidad-del-error.svg": se118_errores,
+    "se-p09-c010-avisos-de-obsolescencia.svg": se118_obsolescencia,
+    "se-p09-c011-matriz-de-defectos.svg": se119_matriz,
+    "se-p09-c011-cobertura-por-capa.svg": se119_cobertura,
+    "se-p09-c011-contenido-de-la-rueda.svg": se119_contenido,
+    "se-p09-c012-detectores-de-incompatibilidad.svg": se120_detectores,
+    "se-p09-c012-salida-golden.svg": se120_golden,
+    "se-p09-c012-compilaciones-reproducibles.svg": se120_reproducible,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **webhook** es una petición HTTP `POST` que un sistema (el proveedor) dirige a una dirección de otro (el receptor) para avisarle de un evento, con un cuerpo que describe lo ocurrido (`SE-379`). `SE-412` lo usa en el contexto de pagos: el mensaje que el procesador envía al producto para notificar un evento.
+Un **webhook** es una petición HTTP `POST` que un sistema (el proveedor) dirige a una dirección de otro (el receptor) para avisarle de un evento, con un cuerpo que describe lo ocurrido (`SE-P31-C007`). `SE-P34-C004` lo usa en el contexto de pagos: el mensaje que el procesador envía al producto para notificar un evento.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ En lugar de preguntar periódicamente al proveedor si algo cambió, el receptor 
 
 ## Cómo funciona
 
-`SE-379` describe cuatro partes del contrato implícito:
+`SE-P31-C007` describe cuatro partes del contrato implícito:
 
 1. El receptor debe **responder rápido** con un código de éxito: el proveedor considera fallida cualquier respuesta lenta o de error, y reintenta.
 2. **No se garantiza orden** entre eventos.
@@ -23,7 +23,7 @@ Como no hay garantía de recibirlos todos, el webhook se combina con una **recon
 
 ## Ejemplo
 
-Un procesador de pagos envía un webhook «pago confirmado». El manejador verifica la firma HMAC, guarda el evento en una cola y devuelve 200 en milisegundos. Un trabajador lo procesa de forma idempotente, de modo que si el evento llega dos veces no se activa la suscripción dos veces. Cada hora, un trabajo lista los pagos recientes del proveedor y procesa los que faltaron. Mecanismo de `SE-379`.
+Un procesador de pagos envía un webhook «pago confirmado». El manejador verifica la firma HMAC, guarda el evento en una cola y devuelve 200 en milisegundos. Un trabajador lo procesa de forma idempotente, de modo que si el evento llega dos veces no se activa la suscripción dos veces. Cada hora, un trabajo lista los pagos recientes del proveedor y procesa los que faltaron. Mecanismo de `SE-P31-C007`.
 
 ## Errores y confusiones comunes
 

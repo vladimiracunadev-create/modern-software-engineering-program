@@ -2,7 +2,7 @@
 
 ## Definición
 
-En infraestructura como código, un **reemplazo** es una acción que destruye un recurso y lo vuelve a crear porque una propiedad no se puede cambiar en sitio (`SE-486`).
+En infraestructura como código, un **reemplazo** es una acción que destruye un recurso y lo vuelve a crear porque una propiedad no se puede cambiar en sitio (`SE-P40-C006`).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ La herramienta compara el **estado deseado** que declara el código con el **est
 
 ## Ejemplo
 
-Cambiar el nombre de una base de datos o su motor puede exigir reemplazo. `SE-486` documenta el caso de «se destruyó una base de datos con un cambio menor»: el reemplazo no fue revisado.
+Cambiar el nombre de una base de datos o su motor puede exigir reemplazo. `SE-P40-C006` documenta el caso de «se destruyó una base de datos con un cambio menor»: el reemplazo no fue revisado.
 
 ## Errores y confusiones comunes
 

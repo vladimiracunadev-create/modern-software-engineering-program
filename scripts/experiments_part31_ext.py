@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-378: controles de calidad de un lote y linaje a nivel de tabla o de columna.
+"""Experimento de ampliación de SE-P31-C006: controles de calidad de un lote y linaje a nivel de tabla o de columna.
 
 Datos sintéticos, semilla fija, solo biblioteca estándar.
 Uso: python scripts/experiments_part31_ext.py   (imprime una línea JSON)

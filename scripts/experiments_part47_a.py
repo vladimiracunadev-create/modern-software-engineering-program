@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-565 a SE-570 (Parte 47): SPEC, agentes y ciclo de vida agentic.
+"""Experimentos de las clases SE-P47-C001 a SE-P47-C006 (Parte 47): SPEC, agentes y ciclo de vida agentic.
 
 Uso: python scripts/experiments_part47_a.py [469|470|471|472|473|474]
 
@@ -37,7 +37,7 @@ def table(rows):
         print("  " + " | ".join(str(c) for c in r))
 
 
-# ====================================================================== SE-565
+# ====================================================================== SE-P47-C001
 VAGOS_CON_PALABRA = [
     "El sistema debe enviar los avisos rápido",
     "La pantalla de avisos debe ser fácil de usar",
@@ -226,7 +226,7 @@ def e469_c():
     print("  detectados por IDs y criterios:", regex, "de 8; con el árbol sintáctico:", regex + len(vacias), "de 12 (la prueba de aserción irrelevante pasa)")
 
 
-# ====================================================================== SE-566
+# ====================================================================== SE-P47-C002
 CONSTITUCION = {"C1": "no se guardan datos personales fuera de la base del servicio", "C2": "no se usa telemetría de terceros", "C3": "toda tarea de código tiene antes una prueba"}
 PROHIBIDOS = {"C1": ("hoja de cálculo externa", "servicio de correo con almacenamiento"), "C2": ("telemetría de terceros",)}
 
@@ -444,7 +444,7 @@ def e470_c():
     print("  si el agente ejecuta en el orden del archivo (desordenado dentro de cada fase):", viol, "de", tot_dep, "dependencias se violan;", sum(1 for t in tareas if any(pos[d] > pos[t] for d in deps[t])), "tareas empiezan sin su dependencia")
 
 
-# ====================================================================== SE-567
+# ====================================================================== SE-P47-C003
 def pasada(r, abiertos, n, p_fix, q_reg, cobertura):
     nuevos = set()
     for a in list(abiertos):
@@ -550,7 +550,7 @@ def e471_c():
     table(rows)
 
 
-# ====================================================================== SE-568
+# ====================================================================== SE-P47-C004
 def repo_sintetico(raiz: Path, n=300, seed=4721):
     r = random.Random(seed)
     sim = "calcular_umbral"
@@ -713,7 +713,7 @@ def e472_c():
     table(rows)
 
 
-# ====================================================================== SE-569
+# ====================================================================== SE-P47-C005
 WORK = "/srv/work/entregas"
 SEP = re.compile(r"(\|\||&&|;|\||`|\$\()")
 PELIGRO_ARGV0 = {"rm", "curl", "wget", "ssh", "scp", "sudo", "chmod", "dd", "mkfs"}
@@ -857,7 +857,7 @@ def e473_c():
     table(rows)
 
 
-# ====================================================================== SE-570
+# ====================================================================== SE-P47-C006
 GANCHO = '''
 import json, os, sys, time
 ev = json.load(sys.stdin)

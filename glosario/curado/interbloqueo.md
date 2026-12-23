@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **interbloqueo** (*deadlock*) es la situación en que un grupo de tareas espera cada una un recurso que retiene otra del grupo, de modo que ninguna puede avanzar (`SE-386`). Detiene al grupo entero sin producir un error: el sistema simplemente deja de responder.
+Un **interbloqueo** (*deadlock*) es la situación en que un grupo de tareas espera cada una un recurso que retiene otra del grupo, de modo que ninguna puede avanzar (`SE-P32-C002`). Detiene al grupo entero sin producir un error: el sistema simplemente deja de responder.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Es uno de los fallos de concurrencia más difíciles de diagnosticar, porque no 
 
 ## Cómo funciona
 
-`SE-386` recoge el resultado de Coffman y colaboradores: un interbloqueo requiere cuatro condiciones a la vez:
+`SE-P32-C002` recoge el resultado de Coffman y colaboradores: un interbloqueo requiere cuatro condiciones a la vez:
 
 1. **Exclusión mutua**: el recurso no se comparte.
 2. **Retención y espera**: se retiene un recurso mientras se pide otro.
@@ -23,7 +23,7 @@ La clase aclara un error de método: un tiempo límite al adquirir **no previene
 
 ## Ejemplo
 
-Dos transferencias entre cuentas A y B: una toma el cerrojo de A y pide el de B; la otra toma el de B y pide el de A. Quedan esperándose para siempre. Con un orden global (siempre primero la cuenta de menor identificador), ambas piden primero A y luego B, y una espera a la otra pero termina. Ejemplo ilustrativo del mecanismo de `SE-386`.
+Dos transferencias entre cuentas A y B: una toma el cerrojo de A y pide el de B; la otra toma el de B y pide el de A. Quedan esperándose para siempre. Con un orden global (siempre primero la cuenta de menor identificador), ambas piden primero A y luego B, y una espera a la otra pero termina. Ejemplo ilustrativo del mecanismo de `SE-P32-C002`.
 
 ## Errores y confusiones comunes
 

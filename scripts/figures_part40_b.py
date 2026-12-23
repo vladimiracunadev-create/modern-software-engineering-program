@@ -1,4 +1,4 @@
-"""Figures for SE-487 to SE-492 (synthetic data, fixed seeds, virtual time; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
+"""Figures for SE-P40-C007 to SE-P40-C012 (synthetic data, fixed seeds, virtual time; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
 from __future__ import annotations
 
 from experiments_part40_b import (e415_bucle, e415_pelea, e415_poda, e416_previews, e416_reidentificacion, e416_uniones, e417_adopcion,
@@ -9,7 +9,7 @@ from figures_part07_a import bars
 from figures_part40_a import SINT, n, pc
 
 
-# ---------------------------------------------------------------- SE-487
+# ---------------------------------------------------------------- SE-P40-C007
 def se415_bucle() -> Fig:
     d = e415_bucle()
     ks = ("cada 30 s", "cada 3 min", "cada 15 min", "cada hora")
@@ -47,7 +47,7 @@ def se415_poda() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-488
+# ---------------------------------------------------------------- SE-P40-C008
 def se416_reident() -> Fig:
     d = e416_reidentificacion()
     grupos = ", ".join(f"{k}: {v[3]}" for k, v in d.items())
@@ -88,7 +88,7 @@ def se416_previews() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-489
+# ---------------------------------------------------------------- SE-P40-C009
 def se417_adopcion() -> Fig:
     d = e417_adopcion()
     covs = (3, 4, 6)
@@ -127,11 +127,11 @@ def se417_cola() -> Fig:
          ("Espera p90", [(x, v[2], f"{n(v[2], 1)} h", "t") for x, v in zip(xs, d.values())], "coral")],
         x_label="Demanda (solicitudes por hora)", y_label="Horas de espera", x_ticks=[(x, n(x, 2)) for x in xs], y_ticks=[0, 5, 10, 15, 20],
         point_labels="none", decimals=1, plot_h=300,
-        note="Utilización de las dos personas: 30 %, 60 % y 83 %. La espera no crece proporcionalmente: al subir la demanda 2,75 veces (de 0,2 a 0,55), la espera media se multiplica por 22. Es la misma curva de saturación de la cola de SE-436 aplicada a un equipo humano. El autoservicio saca el tiempo de espera de la cola, a cambio de construir y mantener la automatización. Servicio exponencial de 3 h: supuesto.",
+        note="Utilización de las dos personas: 30 %, 60 % y 83 %. La espera no crece proporcionalmente: al subir la demanda 2,75 veces (de 0,2 a 0,55), la espera media se multiplica por 22. Es la misma curva de saturación de la cola de SE-P36-C004 aplicada a un equipo humano. El autoservicio saca el tiempo de espera de la cola, a cambio de construir y mantener la automatización. Servicio exponencial de 3 h: supuesto.",
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-490
+# ---------------------------------------------------------------- SE-P40-C010
 def se418_definiciones() -> Fig:
     d = e418_definiciones()
     f, p, fl, rs = d["frecuencia"], d["plazo"], d["fallos"], d["restauracion"]
@@ -172,7 +172,7 @@ def se418_ruido() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-491
+# ---------------------------------------------------------------- SE-P40-C011
 def se419_pasos() -> Fig:
     d = e419_endurecer()
     cats = [("0. " if i == 0 else f"{i}. ") + name for i, (name, c, _) in enumerate(d["pasos"])]
@@ -217,7 +217,7 @@ def se419_permisos() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-492
+# ---------------------------------------------------------------- SE-P40-C012
 def se420_rollback() -> Fig:
     d = e420_rollback()
     ks = ("renombrar de golpe", "expandir sin doble escritura", "expandir con doble escritura", "contraer antes de tiempo")
@@ -269,22 +269,22 @@ def se420_paquete() -> Fig:
 
 
 FIGURES = {
-    "se-487-intervalo-de-reconciliacion.svg": se415_bucle,
-    "se-487-controladores-que-se-disputan.svg": se415_pelea,
-    "se-487-poda-y-recursos-con-estado.svg": se415_poda,
-    "se-488-reidentificacion-sin-nombre.svg": se416_reident,
-    "se-488-uniones-y-distribucion-enmascaradas.svg": se416_uniones,
-    "se-488-costo-de-entornos-de-vista-previa.svg": se416_previews,
-    "se-489-adopcion-del-camino-dorado.svg": se417_adopcion,
-    "se-489-catalogo-completo-o-actual.svg": se417_catalogo,
-    "se-489-espera-del-aprovisionamiento-por-ticket.svg": se417_cola,
-    "se-490-un-registro-cuatro-definiciones.svg": se418_definiciones,
-    "se-490-cuando-la-metrica-es-la-meta.svg": se418_gaming,
-    "se-490-ruido-de-la-tasa-de-fallos.svg": se418_ruido,
-    "se-491-hallazgos-tras-cada-cambio.svg": se419_pasos,
-    "se-491-inyeccion-en-el-script.svg": se419_inyeccion,
-    "se-491-permisos-y-fijacion-por-huella.svg": se419_permisos,
-    "se-492-retroceso-tras-migrar-el-esquema.svg": se420_rollback,
-    "se-492-quitar-una-compuerta.svg": se420_ablacion,
-    "se-492-validador-del-paquete-de-evidencia.svg": se420_paquete,
+    "se-p40-c007-intervalo-de-reconciliacion.svg": se415_bucle,
+    "se-p40-c007-controladores-que-se-disputan.svg": se415_pelea,
+    "se-p40-c007-poda-y-recursos-con-estado.svg": se415_poda,
+    "se-p40-c008-reidentificacion-sin-nombre.svg": se416_reident,
+    "se-p40-c008-uniones-y-distribucion-enmascaradas.svg": se416_uniones,
+    "se-p40-c008-costo-de-entornos-de-vista-previa.svg": se416_previews,
+    "se-p40-c009-adopcion-del-camino-dorado.svg": se417_adopcion,
+    "se-p40-c009-catalogo-completo-o-actual.svg": se417_catalogo,
+    "se-p40-c009-espera-del-aprovisionamiento-por-ticket.svg": se417_cola,
+    "se-p40-c010-un-registro-cuatro-definiciones.svg": se418_definiciones,
+    "se-p40-c010-cuando-la-metrica-es-la-meta.svg": se418_gaming,
+    "se-p40-c010-ruido-de-la-tasa-de-fallos.svg": se418_ruido,
+    "se-p40-c011-hallazgos-tras-cada-cambio.svg": se419_pasos,
+    "se-p40-c011-inyeccion-en-el-script.svg": se419_inyeccion,
+    "se-p40-c011-permisos-y-fijacion-por-huella.svg": se419_permisos,
+    "se-p40-c012-retroceso-tras-migrar-el-esquema.svg": se420_rollback,
+    "se-p40-c012-quitar-una-compuerta.svg": se420_ablacion,
+    "se-p40-c012-validador-del-paquete-de-evidencia.svg": se420_paquete,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-313 to SE-318 (design and enterprise patterns: runs of real CPython code with ast analysis, a seeded simulation and an in-memory sqlite3 database; Windows CPython 3.12; no language model was invoked)."""
+"""Figures for SE-P26-C001 to SE-P26-C006 (design and enterprise patterns: runs of real CPython code with ast analysis, a seeded simulation and an in-memory sqlite3 database; Windows CPython 3.12; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, scatter, stacked_bars
@@ -10,7 +10,7 @@ EJEC = "Código ejecutado de verdad (CPython 3.12, Windows 11); los recuentos so
 SIM = "Simulación con semilla fija sobre código ejecutado de verdad (CPython 3.12); las magnitudes son de este modelo, no de un sistema real."
 
 
-# ---------------------------------------------------------------- SE-313
+# ---------------------------------------------------------------- SE-P26-C001
 def se517_costo_del_patron() -> Fig:
     v = [2, 4, 8, 12]
     return line_chart(
@@ -44,7 +44,7 @@ def se517_vocabulario_y_riesgo() -> Fig:
         note='La tabla resume el argumento de la clase; la evidencia medida está en la figura anterior y en las siguientes clases de la parte.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-314
+# ---------------------------------------------------------------- SE-P26-C002
 def se518_singleton_y_orden() -> Fig:
     return bars('Cuatro pruebas en las 24 ordenaciones posibles: el Singleton con estado hace que el orden importe',
                 'Gráfico de barras con las 24 ordenaciones posibles de cuatro pruebas: con un Singleton de configuración mutable fallan 18 ordenaciones y con la misma lógica y la configuración inyectada fallan 0.',
@@ -75,7 +75,7 @@ def se518_cuatro_creacionales() -> Fig:
         note='En Python, argumentos con nombre y dataclasses sustituyen buena parte del Builder; el mecanismo del patrón sigue siendo útil en lenguajes sin ellos.', note_kind='teal', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-315
+# ---------------------------------------------------------------- SE-P26-C003
 def se519_orden_de_decoradores() -> Fig:
     return scatter(
         'Dos órdenes de los mismos decoradores, 3000 peticiones con latencias lognormales',
@@ -107,7 +107,7 @@ def se519_envoltura() -> Fig:
                 note_kind='gold', box_h=70, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-316
+# ---------------------------------------------------------------- SE-P26-C004
 def se520_banderas_y_estados() -> Fig:
     return bars('Diez mil secuencias de seis eventos: estados imposibles con banderas y con máquina de estados',
                 'Gráfico de barras con el porcentaje de secuencias de seis eventos aleatorios que terminan en una combinación imposible de banderas, 69,7 por ciento con cuatro banderas booleanas y 0 por ciento con una máquina de estados que rechaza las transiciones ilegales.',
@@ -138,7 +138,7 @@ def se520_cinco_conductuales() -> Fig:
                 note_kind='teal', box_h=76, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-317
+# ---------------------------------------------------------------- SE-P26-C005
 def se521_un_cambio_dos_disenos() -> Fig:
     return grouped_bars(
         'El mismo cambio de regla, un descuento del 10 % hecho en un solo lugar, en dos diseños',
@@ -168,7 +168,7 @@ def se521_cohesion_y_acoplamiento() -> Fig:
         note='Pares de métodos que no comparten atributos es una aproximación a la falta de cohesión (LCOM). Es una señal, no una sentencia: dos métodos pueden estar cohesionados por el dominio sin tocar el mismo atributo.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-318
+# ---------------------------------------------------------------- SE-P26-C006
 def se522_consultas() -> Fig:
     return bars('Listar 200 entregas con el nombre de su curso: consultas ejecutadas',
                 'Gráfico de barras con el número de consultas a la base de datos al listar 200 entregas con el nombre de su curso: 201 con una consulta por entrega, el problema de las N más una consultas, y 1 con una sola consulta de lectura que une las dos tablas.',
@@ -201,22 +201,22 @@ def se522_tres_formas() -> Fig:
 
 
 FIGURES = {
-    "se-313-costo-del-patron.svg": se517_costo_del_patron,
-    "se-313-cuando-usar.svg": se517_cuando_usar,
-    "se-313-vocabulario-y-riesgo.svg": se517_vocabulario_y_riesgo,
-    "se-314-singleton-y-orden.svg": se518_singleton_y_orden,
-    "se-314-prototype-copia.svg": se518_prototype_copia,
-    "se-314-cuatro-creacionales.svg": se518_cuatro_creacionales,
-    "se-315-orden-de-decoradores.svg": se519_orden_de_decoradores,
-    "se-315-cinco-estructurales.svg": se519_cinco_estructurales,
-    "se-315-envoltura.svg": se519_envoltura,
-    "se-316-banderas-y-estados.svg": se520_banderas_y_estados,
-    "se-316-observer-y-comando.svg": se520_observer_y_comando,
-    "se-316-cinco-conductuales.svg": se520_cinco_conductuales,
-    "se-317-un-cambio-dos-disenos.svg": se521_un_cambio_dos_disenos,
-    "se-317-nueve-grasp.svg": se521_nueve_grasp,
-    "se-317-cohesion-y-acoplamiento.svg": se521_cohesion_y_acoplamiento,
-    "se-318-consultas.svg": se522_consultas,
-    "se-318-unidad-de-trabajo.svg": se522_unidad_de_trabajo,
-    "se-318-tres-formas.svg": se522_tres_formas,
+    "se-p26-c001-costo-del-patron.svg": se517_costo_del_patron,
+    "se-p26-c001-cuando-usar.svg": se517_cuando_usar,
+    "se-p26-c001-vocabulario-y-riesgo.svg": se517_vocabulario_y_riesgo,
+    "se-p26-c002-singleton-y-orden.svg": se518_singleton_y_orden,
+    "se-p26-c002-prototype-copia.svg": se518_prototype_copia,
+    "se-p26-c002-cuatro-creacionales.svg": se518_cuatro_creacionales,
+    "se-p26-c003-orden-de-decoradores.svg": se519_orden_de_decoradores,
+    "se-p26-c003-cinco-estructurales.svg": se519_cinco_estructurales,
+    "se-p26-c003-envoltura.svg": se519_envoltura,
+    "se-p26-c004-banderas-y-estados.svg": se520_banderas_y_estados,
+    "se-p26-c004-observer-y-comando.svg": se520_observer_y_comando,
+    "se-p26-c004-cinco-conductuales.svg": se520_cinco_conductuales,
+    "se-p26-c005-un-cambio-dos-disenos.svg": se521_un_cambio_dos_disenos,
+    "se-p26-c005-nueve-grasp.svg": se521_nueve_grasp,
+    "se-p26-c005-cohesion-y-acoplamiento.svg": se521_cohesion_y_acoplamiento,
+    "se-p26-c006-consultas.svg": se522_consultas,
+    "se-p26-c006-unidad-de-trabajo.svg": se522_unidad_de_trabajo,
+    "se-p26-c006-tres-formas.svg": se522_tres_formas,
 }

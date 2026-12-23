@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **frontera entre capas** es el punto donde el código compartido se comunica con el de una plataforma, y donde cada cruce serializa, copia y cambia de contexto. Es el sentido de `SE-255` (nativo, híbrido, web wrapper y cross-platform). No es la frontera arquitectónica genérica entre módulos, sino la costura concreta entre, por ejemplo, la capa de lógica multiplataforma y las interfaces nativas del sistema.
+La **frontera entre capas** es el punto donde el código compartido se comunica con el de una plataforma, y donde cada cruce serializa, copia y cambia de contexto. Es el sentido de `SE-P21-C003` (nativo, híbrido, web wrapper y cross-platform). No es la frontera arquitectónica genérica entre módulos, sino la costura concreta entre, por ejemplo, la capa de lógica multiplataforma y las interfaces nativas del sistema.
 
 ## Por qué importa
 
@@ -16,16 +16,16 @@ Los enfoques con capa compartida y capa de plataforma tienen esta frontera. Cada
 2. **Copia** los bytes entre espacios de memoria o entornos.
 3. **Cambia de contexto** de ejecución (otro hilo, otro motor, otro runtime).
 
-El costo por cruce es en gran medida fijo, de modo que cuando se cruza mucho y con mensajes pequeños, el costo domina. La regla práctica de `SE-255` es agrupar el trabajo en el lado donde ocurre y cruzar con mensajes gruesos y poco frecuentes, y *medir en el marco concreto antes de confiar en la regla*. Por eso la clase pide un prototipo de la frontera más sensible, es decir, la que cruza más veces por segundo.
+El costo por cruce es en gran medida fijo, de modo que cuando se cruza mucho y con mensajes pequeños, el costo domina. La regla práctica de `SE-P21-C003` es agrupar el trabajo en el lado donde ocurre y cruzar con mensajes gruesos y poco frecuentes, y *medir en el marco concreto antes de confiar en la regla*. Por eso la clase pide un prototipo de la frontera más sensible, es decir, la que cruza más veces por segundo.
 
 ## Ejemplo
 
-El equipo del cliente de entregas documenta (`SE-255`) un prototipo de la frontera más sensible con su medición. Ilustración propia: dibujar una lista animada elemento a elemento, enviando cada posición del desplazamiento por la frontera, produce miles de cruces por segundo; calcular la animación completa en el lado de la plataforma y enviar solo el estado final produce uno.
+El equipo del cliente de entregas documenta (`SE-P21-C003`) un prototipo de la frontera más sensible con su medición. Ilustración propia: dibujar una lista animada elemento a elemento, enviando cada posición del desplazamiento por la frontera, produce miles de cruces por segundo; calcular la animación completa en el lado de la plataforma y enviar solo el estado final produce uno.
 
 ## Errores y confusiones comunes
 
 - **Cruzar la frontera en un bucle,** un elemento por mensaje.
-- **Aceptar la tabla de decisión que elige la opción del autor:** los pesos se escogieron conociendo el ganador deseado; la corrección es fijar pesos antes de puntuar y mostrar sensibilidad (`SE-255`).
+- **Aceptar la tabla de decisión que elige la opción del autor:** los pesos se escogieron conociendo el ganador deseado; la corrección es fijar pesos antes de puntuar y mostrar sensibilidad (`SE-P21-C003`).
 - **Suponer que el costo es el mismo en todo marco:** depende de cada uno, por eso se mide.
 - **Confundirla con el costo de red,** que es otra frontera con otras propiedades.
 

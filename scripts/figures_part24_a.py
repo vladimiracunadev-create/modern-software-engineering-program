@@ -1,4 +1,4 @@
-"""Figures for SE-289 to SE-292 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P24-C001 to SE-P24-C004 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, line_chart
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-289
+# ---------------------------------------------------------------- SE-P24-C001
 def se277_orden() -> Fig:
     return grouped_bars(
         "Sumar 20 000 números de magnitudes muy distintas: el orden cambia el resultado",
@@ -43,7 +43,7 @@ def se277_caos() -> Fig:
         note='Cada mil millonésima de diferencia compra apenas unos 14 pasos: la divergencia crece de forma exponencial, así que mejorar la precisión de la máquina retrasa el desacuerdo pero no lo elimina. Si el modelo es caótico, reproducir bit a bit una trayectoria larga en otra plataforma no es un objetivo realista; hay que reproducir estadísticos.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-290
+# ---------------------------------------------------------------- SE-P24-C002
 def se278_reintentos() -> Fig:
     return grouped_bars(
         "Cargar 10 000 filas en lotes de 100 con fallos a mitad de lote y reintentos",
@@ -80,7 +80,7 @@ def se278_sesgo() -> Fig:
         note='El reparto por clave es equilibrado solo si las claves lo son: una sola partición con 3,4 veces la media fija el tiempo total del trabajo. Salar la clave reparte la carga a cambio de un paso más para recombinar los resultados parciales. Las claves y los exponentes son sintéticos.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-291
+# ---------------------------------------------------------------- SE-P24-C003
 def se279_fuga() -> Fig:
     return dumbbell(
         "Exactitud de un umbral sobre una variable con y sin fuga de la etiqueta (4 000 casos por conjunto)",
@@ -114,7 +114,7 @@ def se279_deriva() -> Fig:
         note='Con ventanas pequeñas el índice se infla por azar: a 0,3 desviaciones la alarma de n = 100 suena 37 veces de 100 y la de n ≥ 500 ninguna, porque el valor real del índice (alrededor de 0,09) queda bajo el umbral. El umbral de 0,2 es una convención, no una ley; 200 ventanas por celda.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-292
+# ---------------------------------------------------------------- SE-P24-C004
 def se280_determinismo() -> Fig:
     return grouped_bars(
         "Posición de un resorte amortiguado a los 10 s según la política de paso de tiempo",
@@ -149,16 +149,16 @@ def se280_espiral() -> Fig:
 
 
 FIGURES = {
-    "se-289-orden-de-la-suma.svg": se277_orden,
-    "se-289-semillas-y-repeticiones.svg": se277_semillas,
-    "se-289-horizonte-del-caos.svg": se277_caos,
-    "se-290-reintentos-y-duplicados.svg": se278_reintentos,
-    "se-290-eventos-tardios.svg": se278_tardios,
-    "se-290-asimetria-de-claves.svg": se278_sesgo,
-    "se-291-fuga-de-la-etiqueta.svg": se279_fuga,
-    "se-291-prevalencia-y-avisos.svg": se279_prevalencia,
-    "se-291-alarmas-de-deriva.svg": se279_deriva,
-    "se-292-paso-de-tiempo-fijo.svg": se280_determinismo,
-    "se-292-atravesar-la-pared.svg": se280_tunel,
-    "se-292-espiral-de-la-muerte.svg": se280_espiral,
+    "se-p24-c001-orden-de-la-suma.svg": se277_orden,
+    "se-p24-c001-semillas-y-repeticiones.svg": se277_semillas,
+    "se-p24-c001-horizonte-del-caos.svg": se277_caos,
+    "se-p24-c002-reintentos-y-duplicados.svg": se278_reintentos,
+    "se-p24-c002-eventos-tardios.svg": se278_tardios,
+    "se-p24-c002-asimetria-de-claves.svg": se278_sesgo,
+    "se-p24-c003-fuga-de-la-etiqueta.svg": se279_fuga,
+    "se-p24-c003-prevalencia-y-avisos.svg": se279_prevalencia,
+    "se-p24-c003-alarmas-de-deriva.svg": se279_deriva,
+    "se-p24-c004-paso-de-tiempo-fijo.svg": se280_determinismo,
+    "se-p24-c004-atravesar-la-pared.svg": se280_tunel,
+    "se-p24-c004-espiral-de-la-muerte.svg": se280_espiral,
 }

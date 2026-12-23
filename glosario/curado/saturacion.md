@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **saturación** es el estado en que la utilización se acerca a 1 y la cola crece sin que aumente el trabajo útil (`SE-436`).
+La **saturación** es el estado en que la utilización se acerca a 1 y la cola crece sin que aumente el trabajo útil (`SE-P36-C004`).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Cuando la tasa de llegada se acerca a la capacidad, cualquier ráfaga forma cola
 
 ## Ejemplo
 
-Un servicio con utilización del 70 % responde con holgura; a 95 % la cola ya es larga con ráfagas ordinarias. (Ilustración cualitativa; los experimentos de `SE-436` son sobre la API de entregas.)
+Un servicio con utilización del 70 % responde con holgura; a 95 % la cola ya es larga con ráfagas ordinarias. (Ilustración cualitativa; los experimentos de `SE-P36-C004` son sobre la API de entregas.)
 
 ## Errores y confusiones comunes
 

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **monolito modular** es un monolito (una sola unidad de despliegue) con fronteras entre módulos que se verifican, de modo que cada módulo expone una API pública y oculta sus detalles (`SE-327`). Es la alternativa intermedia entre un monolito sin estructura interna y una arquitectura de servicios distribuidos.
+Un **monolito modular** es un monolito (una sola unidad de despliegue) con fronteras entre módulos que se verifican, de modo que cada módulo expone una API pública y oculta sus detalles (`SE-P27-C003`). Es la alternativa intermedia entre un monolito sin estructura interna y una arquitectura de servicios distribuidos.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ La elección suele plantearse como monolito contra microservicios. El monolito m
 
 ## Cómo funciona
 
-`SE-327` define tres rasgos:
+`SE-P27-C003` define tres rasgos:
 
 1. **Una única unidad de despliegue**: sigue siendo un solo proceso.
 2. **Fronteras impuestas entre módulos**: cada módulo expone una API pública y oculta sus detalles.
@@ -22,7 +22,7 @@ La clase conecta los síntomas con la causa. Un cambio pequeño que exige probar
 
 ## Ejemplo
 
-Una plataforma organiza el código en módulos de Entregas, Calificaciones y Avisos, cada uno con un paquete público y un interior prohibido para los demás. Una regla en la integración continua falla si Avisos importa algo interno de Calificaciones. Meses después, Avisos requiere escalar aparte: su frontera ya está definida y se extrae a un servicio sin reescribir. Ejemplo ilustrativo de `SE-327`.
+Una plataforma organiza el código en módulos de Entregas, Calificaciones y Avisos, cada uno con un paquete público y un interior prohibido para los demás. Una regla en la integración continua falla si Avisos importa algo interno de Calificaciones. Meses después, Avisos requiere escalar aparte: su frontera ya está definida y se extrae a un servicio sin reescribir. Ejemplo ilustrativo de `SE-P27-C003`.
 
 ## Errores y confusiones comunes
 

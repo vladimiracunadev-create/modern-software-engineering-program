@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **segmento inicial** es el grupo concreto al que se dirige primero la propuesta, elegido por necesidad insatisfecha, alcance y facilidad para aprender de él (SE-126). También se le llama a veces nicho de entrada o cabeza de playa.
+El **segmento inicial** es el grupo concreto al que se dirige primero la propuesta, elegido por necesidad insatisfecha, alcance y facilidad para aprender de él (SE-P10-C006). También se le llama a veces nicho de entrada o cabeza de playa.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Empezar por un segmento pequeño y bien servido permite aprender; empezar por to
 
 ## Cómo funciona
 
-SE-126 aclara que elegir un segmento inicial **no significa renunciar a los demás**, sino **ordenar el aprendizaje**. Los criterios de elección son cuatro:
+SE-P10-C006 aclara que elegir un segmento inicial **no significa renunciar a los demás**, sino **ordenar el aprendizaje**. Los criterios de elección son cuatro:
 
 - **cuán insatisfecha está su necesidad** (cuanto más, más valor tendrá la mejora);
 - **cuántas personas son**, con un rango honesto (no una cifra única);
@@ -23,7 +23,7 @@ La elección se apoya en el mapa de segmentos de la plataforma, que conserva por
 
 ## Ejemplo
 
-Tres segmentos candidatos: docentes que corrigen en el móvil entre clases, docentes de cursos de 200 estudiantes y secretaría que exporta actas. Se elige el primero porque su necesidad está muy insatisfecha (revisan entrega por entrega), el equipo accede a ellos por un canal real (dos departamentos con los que ya trabaja) y se parecen lo bastante para que una vista compacta los sirva. Evidencia para cambiar: si en tres semanas menos de la mitad usa la vista, se prueba el segundo. (Ilustración construida con los criterios de SE-126.)
+Tres segmentos candidatos: docentes que corrigen en el móvil entre clases, docentes de cursos de 200 estudiantes y secretaría que exporta actas. Se elige el primero porque su necesidad está muy insatisfecha (revisan entrega por entrega), el equipo accede a ellos por un canal real (dos departamentos con los que ya trabaja) y se parecen lo bastante para que una vista compacta los sirva. Evidencia para cambiar: si en tres semanas menos de la mitad usa la vista, se prueba el segundo. (Ilustración construida con los criterios de SE-P10-C006.)
 
 ## Errores y confusiones comunes
 

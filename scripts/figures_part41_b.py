@@ -1,4 +1,4 @@
-"""Figures for SE-499 to SE-504 (synthetic data, fixed seeds, virtual time; real probes of SQLite copies and platform on Windows CPython 3.12.9 and Ubuntu/WSL2 3.12.3)."""
+"""Figures for SE-P41-C007 to SE-P41-C012 (synthetic data, fixed seeds, virtual time; real probes of SQLite copies and platform on Windows CPython 3.12.9 and Ubuntu/WSL2 3.12.3)."""
 from __future__ import annotations
 
 from experiments_part41_b import (
@@ -12,7 +12,7 @@ SINT = "Datos sintéticos con semilla fija y tiempo virtual; Windows y Ubuntu (W
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
 
-# ---------------------------------------------------------------- SE-499
+# ---------------------------------------------------------------- SE-P41-C007
 def se427_guardia() -> Fig:
     r = e427_guardia()
     f = r["filas"]
@@ -49,7 +49,7 @@ def se427_linter() -> Fig:
         note=f"Detecta {r['detectadas']} de {r['total']} ({p(r['detectadas'] / r['total'], 0)}): todo lo que ve es forma y ninguna de las 96 que se escapan la viola. Un runbook bien formado y erróneo es peor que uno ausente porque se ejecuta con confianza; solo un ejercicio real lo descubre. Las ocho bases y los operadores son construcciones del autor.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-500
+# ---------------------------------------------------------------- SE-P41-C008
 def se428_cronologia() -> Fig:
     r = e428_cronologia()
     t = r["medias por tramo"]
@@ -89,7 +89,7 @@ def se428_severidad() -> Fig:
         note="La severidad que se declara en minutos de tensión depende de cómo se perciba el impacto: el ruido de percepción (0,9, 0,35 y 0,15 en escala logarítmica) es un supuesto del autor. Lo que importa es la dirección: un criterio medible convierte una opinión en una decisión que otra persona reproduce.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-501
+# ---------------------------------------------------------------- SE-P41-C009
 def se429_recurrencia() -> Fig:
     r = e429_recurrencia()
     f = r["filas"]
@@ -126,7 +126,7 @@ def se429_linter() -> Fig:
         note=f"Detecta {r['detectadas']} de {r['total']} ({p(r['detectadas'] / r['total'], 0)}). Un documento que pasa el verificador puede culpar sin nombrar a nadie («como siempre, el turno de noche…») y proponer acciones que nadie podrá comprobar. Medir la forma de un postmortem es medir su limpieza, no su calidad.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-502
+# ---------------------------------------------------------------- SE-P41-C010
 def se430_rpo() -> Fig:
     r = e430_rpo()
     f = r["filas"]
@@ -160,7 +160,7 @@ def se430_dependencias() -> Fig:
         note="El RTO de 125 minutos de una tabla de dependencias incompleta es una promesa vacía: el ejercicio encontró un ciclo y añadió 5 minutos a la ruta crítica. Los 12 componentes, sus duraciones y sus dependencias son un ejemplo del autor, no una medición de ningún sistema.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-503
+# ---------------------------------------------------------------- SE-P41-C011
 def se431_ambiguedad() -> Fig:
     r = e431_ambiguedad()
     f = r["filas"]
@@ -197,7 +197,7 @@ def se431_perdida() -> Fig:
         note="Se conserva más de 92 % de las líneas y la tasa de error se ve a la mitad: la pérdida depende de aquello que se mide. La telemetría falla justo cuando el sistema falla, y la ausencia de errores en los registros no prueba que no los haya habido. Los porcentajes de pérdida son supuestos del autor.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-504
+# ---------------------------------------------------------------- SE-P41-C012
 def se432_validador() -> Fig:
     r = e432_validador()
     f = r["filas"]
@@ -233,22 +233,22 @@ def se432_cadena() -> Fig:
 
 
 FIGURES = {
-    "se-499-carga-de-la-guardia.svg": se427_guardia,
-    "se-499-escalamiento-y-causa-compartida.svg": se427_escalamiento,
-    "se-499-verificador-de-runbooks.svg": se427_linter,
-    "se-500-de-que-se-compone-el-tiempo.svg": se428_cronologia,
-    "se-500-cadencia-de-actualizaciones.svg": se428_actualizaciones,
-    "se-500-acuerdo-sobre-la-severidad.svg": se428_severidad,
-    "se-501-cumplimiento-y-recurrencia.svg": se429_recurrencia,
-    "se-501-cinco-porques-sobre-un-grafo.svg": se429_cadena,
-    "se-501-verificador-de-postmortems.svg": se429_linter,
-    "se-502-datos-perdidos-y-rpo.svg": se430_rpo,
-    "se-502-copias-danadas.svg": se430_copias,
-    "se-502-orden-de-restauracion.svg": se430_dependencias,
-    "se-503-fallas-indistinguibles.svg": se431_ambiguedad,
-    "se-503-elegir-la-siguiente-observacion.svg": se431_estrategias,
-    "se-503-telemetria-que-se-pierde.svg": se431_perdida,
-    "se-504-verificador-de-paquetes.svg": se432_validador,
-    "se-504-reproducibilidad-entre-sistemas.svg": se432_reproducibilidad,
-    "se-504-cadena-de-respuesta.svg": se432_cadena,
+    "se-p41-c007-carga-de-la-guardia.svg": se427_guardia,
+    "se-p41-c007-escalamiento-y-causa-compartida.svg": se427_escalamiento,
+    "se-p41-c007-verificador-de-runbooks.svg": se427_linter,
+    "se-p41-c008-de-que-se-compone-el-tiempo.svg": se428_cronologia,
+    "se-p41-c008-cadencia-de-actualizaciones.svg": se428_actualizaciones,
+    "se-p41-c008-acuerdo-sobre-la-severidad.svg": se428_severidad,
+    "se-p41-c009-cumplimiento-y-recurrencia.svg": se429_recurrencia,
+    "se-p41-c009-cinco-porques-sobre-un-grafo.svg": se429_cadena,
+    "se-p41-c009-verificador-de-postmortems.svg": se429_linter,
+    "se-p41-c010-datos-perdidos-y-rpo.svg": se430_rpo,
+    "se-p41-c010-copias-danadas.svg": se430_copias,
+    "se-p41-c010-orden-de-restauracion.svg": se430_dependencias,
+    "se-p41-c011-fallas-indistinguibles.svg": se431_ambiguedad,
+    "se-p41-c011-elegir-la-siguiente-observacion.svg": se431_estrategias,
+    "se-p41-c011-telemetria-que-se-pierde.svg": se431_perdida,
+    "se-p41-c012-verificador-de-paquetes.svg": se432_validador,
+    "se-p41-c012-reproducibilidad-entre-sistemas.svg": se432_reproducibilidad,
+    "se-p41-c012-cadena-de-respuesta.svg": se432_cadena,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-415 to SE-420 (pricing, marketplaces, payments, e-commerce, SLA and the integrating workshop; sqlite3, threads and simulations with fixed seed 34 on Windows 11, CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P34-C007 to SE-P34-C012 (pricing, marketplaces, payments, e-commerce, SLA and the integrating workshop; sqlite3, threads and simulations with fixed seed 34 on Windows 11, CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 import random
@@ -20,7 +20,7 @@ def _poblacion(n: int = 1000) -> list[tuple[int, float]]:
     return out
 
 
-# ---------------------------------------------------------------- SE-415
+# ---------------------------------------------------------------- SE-P34-C007
 def se415_tres_disenos() -> Fig:
     return grouped_bars(
         "Ingreso mensual de 1000 clientes simulados con tres diseños de precio, cada uno con sus mejores parámetros",
@@ -56,7 +56,7 @@ def se415_quien_choca_con_el_limite() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-416
+# ---------------------------------------------------------------- SE-P34-C008
 def se416_liquidez() -> Fig:
     pts = [(5, 18.4), (20, 57.0), (80, 95.6), (320, 100.0)]
     return line_chart(
@@ -96,7 +96,7 @@ def se416_flujo_del_dinero() -> Fig:
         note_kind="teal", box_h=96, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-417
+# ---------------------------------------------------------------- SE-P34-C009
 def se417_doble_cobro() -> Fig:
     return grouped_bars(
         "Cobros reales ante el mismo número de intentos: sin clave de idempotencia y con ella",
@@ -129,7 +129,7 @@ def se417_brecha_de_conciliacion() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-418
+# ---------------------------------------------------------------- SE-P34-C010
 def se418_sobreventa() -> Fig:
     return grouped_bars(
         "Pedidos aceptados cuando 40 compradores piden a la vez una de las 10 unidades disponibles",
@@ -164,7 +164,7 @@ def se418_tiempo_de_reserva() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-419
+# ---------------------------------------------------------------- SE-P34-C011
 def se419_minutos_permitidos() -> Fig:
     return grouped_bars(
         "Minutos de caída que permite un objetivo de disponibilidad en un mes de 30 días",
@@ -200,7 +200,7 @@ def se419_respuesta_por_nivel() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-420
+# ---------------------------------------------------------------- SE-P34-C012
 def se420_arquitectura_minima() -> Fig:
     return flow(
         "El producto integrador mínimo: cinco piezas y la invariante que cuida cada una",
@@ -239,22 +239,22 @@ def se420_plan_de_trabajo() -> Fig:
 
 
 FIGURES = {
-    "se-415-tres-disenos.svg": se415_tres_disenos,
-    "se-415-curva-de-precio.svg": se415_curva_de_precio,
-    "se-415-quien-choca-con-el-limite.svg": se415_quien_choca_con_el_limite,
-    "se-416-liquidez.svg": se416_liquidez,
-    "se-416-reparto-de-la-venta.svg": se416_reparto_de_la_venta,
-    "se-416-flujo-del-dinero.svg": se416_flujo_del_dinero,
-    "se-417-doble-cobro.svg": se417_doble_cobro,
-    "se-417-reintento-con-clave.svg": se417_reintento_con_clave,
-    "se-417-brecha-de-conciliacion.svg": se417_brecha_de_conciliacion,
-    "se-418-sobreventa.svg": se418_sobreventa,
-    "se-418-estados-del-pedido.svg": se418_estados_del_pedido,
-    "se-418-tiempo-de-reserva.svg": se418_tiempo_de_reserva,
-    "se-419-minutos-permitidos.svg": se419_minutos_permitidos,
-    "se-419-presupuesto-de-errores.svg": se419_presupuesto_de_errores,
-    "se-419-respuesta-por-nivel.svg": se419_respuesta_por_nivel,
-    "se-420-arquitectura-minima.svg": se420_arquitectura_minima,
-    "se-420-defectos-y-pruebas.svg": se420_defectos_y_pruebas,
-    "se-420-plan-de-trabajo.svg": se420_plan_de_trabajo,
+    "se-p34-c007-tres-disenos.svg": se415_tres_disenos,
+    "se-p34-c007-curva-de-precio.svg": se415_curva_de_precio,
+    "se-p34-c007-quien-choca-con-el-limite.svg": se415_quien_choca_con_el_limite,
+    "se-p34-c008-liquidez.svg": se416_liquidez,
+    "se-p34-c008-reparto-de-la-venta.svg": se416_reparto_de_la_venta,
+    "se-p34-c008-flujo-del-dinero.svg": se416_flujo_del_dinero,
+    "se-p34-c009-doble-cobro.svg": se417_doble_cobro,
+    "se-p34-c009-reintento-con-clave.svg": se417_reintento_con_clave,
+    "se-p34-c009-brecha-de-conciliacion.svg": se417_brecha_de_conciliacion,
+    "se-p34-c010-sobreventa.svg": se418_sobreventa,
+    "se-p34-c010-estados-del-pedido.svg": se418_estados_del_pedido,
+    "se-p34-c010-tiempo-de-reserva.svg": se418_tiempo_de_reserva,
+    "se-p34-c011-minutos-permitidos.svg": se419_minutos_permitidos,
+    "se-p34-c011-presupuesto-de-errores.svg": se419_presupuesto_de_errores,
+    "se-p34-c011-respuesta-por-nivel.svg": se419_respuesta_por_nivel,
+    "se-p34-c012-arquitectura-minima.svg": se420_arquitectura_minima,
+    "se-p34-c012-defectos-y-pruebas.svg": se420_defectos_y_pruebas,
+    "se-p34-c012-plan-de-trabajo.svg": se420_plan_de_trabajo,
 }

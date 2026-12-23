@@ -1,4 +1,4 @@
-"""Figures for SE-385 to SE-390 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P32-C001 to SE-P32-C006 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -11,7 +11,7 @@ from figures_part07_a import bars
 SINT = "Modelos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu (WSL2) salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-385
+# ---------------------------------------------------------------- SE-P32-C001
 def se337_modelos() -> Fig:
     return grouped_bars(
         "Tiempo total de 200 solicitudes según el modelo de ejecución y la proporción de espera",
@@ -49,7 +49,7 @@ def se337_amdahl() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-386
+# ---------------------------------------------------------------- SE-P32-C002
 def se338_contador() -> Fig:
     return stacked_bars(
         "Dos hilos suben un contador dos veces cada uno: valor final en todas las intercalaciones (correcto: 4)",
@@ -83,7 +83,7 @@ def se338_granularidad() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-387
+# ---------------------------------------------------------------- SE-P32-C003
 def se339_orden() -> Fig:
     title = "Un buzón conserva el orden de cada emisor, no el orden entre emisores: dos de los 90 órdenes posibles"
     desc = ("Diagrama con dos de los 90 órdenes globales que pueden salir del buzón cuando tres emisores envían dos mensajes cada uno: en ambos, el primer mensaje de cada emisor sale antes que su segundo, pero los emisores se intercalan de forma distinta. "
@@ -133,7 +133,7 @@ def se339_estructura() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-388
+# ---------------------------------------------------------------- SE-P32-C004
 def se340_lamport() -> Fig:
     return stacked_bars(
         "Los 44 850 pares de eventos de 3 nodos: qué relación ve cada reloj",
@@ -167,7 +167,7 @@ def se340_reloj() -> Fig:
         note_kind="teal", foot="Resolución medida con time.get_clock_info; el ajuste de reloj es una simulación con semilla 3403.")
 
 
-# ---------------------------------------------------------------- SE-389
+# ---------------------------------------------------------------- SE-P32-C005
 def se341_agotado() -> Fig:
     return stacked_bars(
         "Cuando el cliente se rinde, ¿se ejecutó la operación? (100 000 solicitudes, tres perfiles de red)",
@@ -200,7 +200,7 @@ def se341_detector() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-390
+# ---------------------------------------------------------------- SE-P32-C006
 def se342_cp_ap() -> Fig:
     return grouped_bars(
         "Una réplica de tres aislada durante 300 de 1 000 operaciones: qué cuesta rechazar y qué cuesta aceptar",
@@ -236,22 +236,22 @@ def se342_reparacion() -> Fig:
 
 
 FIGURES = {
-    "se-385-concurrente-o-paralelo.svg": se337_modelos,
-    "se-385-bucle-que-no-cede.svg": se337_bucle,
-    "se-385-ley-de-amdahl.svg": se337_amdahl,
-    "se-386-intercalaciones-del-contador.svg": se338_contador,
-    "se-386-interbloqueo-por-orden.svg": se338_interbloqueo,
-    "se-386-granularidad-del-cerrojo.svg": se338_granularidad,
-    "se-387-orden-por-emisor.svg": se339_orden,
-    "se-387-contrapresion-del-buzon.svg": se339_contrapresion,
-    "se-387-dueno-de-una-tarea.svg": se339_estructura,
-    "se-388-lamport-y-vectores.svg": se340_lamport,
-    "se-388-desfase-y-ultimo-escritor.svg": se340_desfase,
-    "se-388-reloj-de-pared-y-monotonico.svg": se340_reloj,
-    "se-389-que-significa-un-tiempo-agotado.svg": se341_agotado,
-    "se-389-amplificacion-de-reintentos.svg": se341_reintentos,
-    "se-389-detector-de-fallos.svg": se341_detector,
-    "se-390-rechazar-o-aceptar.svg": se342_cp_ap,
-    "se-390-cuorum-de-lectura-y-escritura.svg": se342_cuorum,
-    "se-390-reparar-lo-divergente.svg": se342_reparacion,
+    "se-p32-c001-concurrente-o-paralelo.svg": se337_modelos,
+    "se-p32-c001-bucle-que-no-cede.svg": se337_bucle,
+    "se-p32-c001-ley-de-amdahl.svg": se337_amdahl,
+    "se-p32-c002-intercalaciones-del-contador.svg": se338_contador,
+    "se-p32-c002-interbloqueo-por-orden.svg": se338_interbloqueo,
+    "se-p32-c002-granularidad-del-cerrojo.svg": se338_granularidad,
+    "se-p32-c003-orden-por-emisor.svg": se339_orden,
+    "se-p32-c003-contrapresion-del-buzon.svg": se339_contrapresion,
+    "se-p32-c003-dueno-de-una-tarea.svg": se339_estructura,
+    "se-p32-c004-lamport-y-vectores.svg": se340_lamport,
+    "se-p32-c004-desfase-y-ultimo-escritor.svg": se340_desfase,
+    "se-p32-c004-reloj-de-pared-y-monotonico.svg": se340_reloj,
+    "se-p32-c005-que-significa-un-tiempo-agotado.svg": se341_agotado,
+    "se-p32-c005-amplificacion-de-reintentos.svg": se341_reintentos,
+    "se-p32-c005-detector-de-fallos.svg": se341_detector,
+    "se-p32-c006-rechazar-o-aceptar.svg": se342_cp_ap,
+    "se-p32-c006-cuorum-de-lectura-y-escritura.svg": se342_cuorum,
+    "se-p32-c006-reparar-lo-divergente.svg": se342_reparacion,
 }

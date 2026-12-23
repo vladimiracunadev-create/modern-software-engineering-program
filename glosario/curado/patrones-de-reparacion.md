@@ -2,7 +2,7 @@
 
 ## Definición
 
-Los **patrones de reparación** son movimientos repetibles para volver verificable una frase de un requisito: cuantificar, acotar, condicionar y separar (SE-155). Se aplican a requisitos con defectos de ambigüedad, vaguedad o compromiso múltiple.
+Los **patrones de reparación** son movimientos repetibles para volver verificable una frase de un requisito: cuantificar, acotar, condicionar y separar (SE-P12-C011). Se aplican a requisitos con defectos de ambigüedad, vaguedad o compromiso múltiple.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Ofrecen movimientos repetibles para convertir adjetivos en criterios. «Rápido�
 
 ## Cómo funciona
 
-SE-155 describe **cuatro movimientos recurrentes**:
+SE-P12-C011 describe **cuatro movimientos recurrentes**:
 
 - **Cuantificar**: sustituir un adjetivo por un número con unidad («rápido» por «p95 ≤ 1.500 ms»).
 - **Acotar**: decir bajo qué carga o entorno («con 200 usuarios concurrentes»).
@@ -23,7 +23,7 @@ La reparación se acompaña de un **procedimiento de verificación** que dice c�
 
 ## Ejemplo
 
-Requisito original: «La subida de archivos debe ser rápida y segura». Separar: dos requisitos. Cuantificar y acotar el primero: «con conexión de 10 Mbit/s, un PDF de 10 MB se sube en menos de 12 s en el 95 % de los intentos». Condicionar el segundo: «cuando el archivo tiene una extensión no permitida, el sistema lo rechaza con un mensaje que indica las extensiones aceptadas». Cada uno se puede probar. (Reparación ilustrativa con los movimientos de SE-155.)
+Requisito original: «La subida de archivos debe ser rápida y segura». Separar: dos requisitos. Cuantificar y acotar el primero: «con conexión de 10 Mbit/s, un PDF de 10 MB se sube en menos de 12 s en el 95 % de los intentos». Condicionar el segundo: «cuando el archivo tiene una extensión no permitida, el sistema lo rechaza con un mensaje que indica las extensiones aceptadas». Cada uno se puede probar. (Reparación ilustrativa con los movimientos de SE-P12-C011.)
 
 ## Errores y confusiones comunes
 

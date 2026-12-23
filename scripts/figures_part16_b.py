@@ -1,4 +1,4 @@
-"""Figures for SE-199 to SE-204 (Git real en repositorios temporales o datos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu salvo los tiempos)."""
+"""Figures for SE-P16-C007 to SE-P16-C012 (Git real en repositorios temporales o datos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu salvo los tiempos)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ GIT = "Git real en repositorios temporales con identidad y fechas fijas; salidas
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2). Los parámetros son supuestos del autor."
 
 
-# ---------------------------------------------------------------- SE-199
+# ---------------------------------------------------------------- SE-P16-C007
 def se199_codeowners() -> Fig:
     return grouped_bars(
         "Un CODEOWNERS sintético de 24 reglas evaluado sobre 600 rutas",
@@ -48,7 +48,7 @@ def se199_blame() -> Fig:
         note_kind="teal", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-200
+# ---------------------------------------------------------------- SE-P16-C008
 def se200_concentracion() -> Fig:
     return line_chart(
         "Archivos que solo tocó la persona más activa según la concentración de commits (30 contribuyentes, 400 commits)",
@@ -84,7 +84,7 @@ def se200_fork() -> Fig:
                 label_w=360, width=1000, note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-201
+# ---------------------------------------------------------------- SE-P16-C009
 def se201_expresiones() -> Fig:
     return grouped_bars(
         "Política de licencias sobre 300 expresiones: decisiones erróneas de la comparación literal y avisos del analizador (el analizador no se equivoca sin avisar en ninguna)",
@@ -122,7 +122,7 @@ def se201_huella() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-202
+# ---------------------------------------------------------------- SE-P16-C010
 def se202_firmas() -> Fig:
     return stacked_bars(
         "Verificar commits firmados con SSH: resultado de git verify-commit",
@@ -161,7 +161,7 @@ def se202_politicas() -> Fig:
                 label_w=340, width=1000, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-203
+# ---------------------------------------------------------------- SE-P16-C011
 def se203_estrategia() -> Fig:
     items = [
         ("Resolver siempre con «ours»", 3, "gold", "3 de 6"),
@@ -200,7 +200,7 @@ def se203_marcas() -> Fig:
         note_kind="teal", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-204
+# ---------------------------------------------------------------- SE-P16-C012
 def se204_matriz() -> Fig:
     defects = ["Contribución correcta", "Mensaje sin tipo", "Un commit gigante que mezcla", "Commit intermedio roto", "Prueba que falla en la punta",
                "Archivo nuevo sin cabecera SPDX", "Descripción sin issue", "Secreto sintético en el diff", "Commits sin firmar", "Sin Signed-off-by",
@@ -245,22 +245,22 @@ def se204_equivalentes() -> Fig:
 
 
 FIGURES = {
-    "se-199-codeowners-sobre-600-rutas.svg": se199_codeowners,
-    "se-199-mensajes-que-rechaza-el-validador.svg": se199_mensajes,
-    "se-199-blame-tras-un-reformateo.svg": se199_blame,
-    "se-200-concentracion-de-commits.svg": se200_concentracion,
-    "se-200-reglas-de-decision.svg": se200_decision,
-    "se-200-fork-desfasado.svg": se200_fork,
-    "se-201-expresiones-de-licencia.svg": se201_expresiones,
-    "se-201-licencias-transitivas.svg": se201_transitivas,
-    "se-201-huella-del-texto-de-licencia.svg": se201_huella,
-    "se-202-firmas-que-verifican.svg": se202_firmas,
-    "se-202-reescribir-la-cadena.svg": se202_cadena,
-    "se-202-politicas-de-proteccion.svg": se202_politicas,
-    "se-203-estrategia-de-resolucion.svg": se203_estrategia,
-    "se-203-rescatar-una-fusion-mala.svg": se203_rescate,
-    "se-203-marcas-de-conflicto.svg": se203_marcas,
-    "se-204-matriz-de-comprobaciones.svg": se204_matriz,
-    "se-204-comprobaciones-por-defecto.svg": se204_solapes,
-    "se-204-dos-defectos-con-pruebas-verdes.svg": se204_equivalentes,
+    "se-p16-c007-codeowners-sobre-600-rutas.svg": se199_codeowners,
+    "se-p16-c007-mensajes-que-rechaza-el-validador.svg": se199_mensajes,
+    "se-p16-c007-blame-tras-un-reformateo.svg": se199_blame,
+    "se-p16-c008-concentracion-de-commits.svg": se200_concentracion,
+    "se-p16-c008-reglas-de-decision.svg": se200_decision,
+    "se-p16-c008-fork-desfasado.svg": se200_fork,
+    "se-p16-c009-expresiones-de-licencia.svg": se201_expresiones,
+    "se-p16-c009-licencias-transitivas.svg": se201_transitivas,
+    "se-p16-c009-huella-del-texto-de-licencia.svg": se201_huella,
+    "se-p16-c010-firmas-que-verifican.svg": se202_firmas,
+    "se-p16-c010-reescribir-la-cadena.svg": se202_cadena,
+    "se-p16-c010-politicas-de-proteccion.svg": se202_politicas,
+    "se-p16-c011-estrategia-de-resolucion.svg": se203_estrategia,
+    "se-p16-c011-rescatar-una-fusion-mala.svg": se203_rescate,
+    "se-p16-c011-marcas-de-conflicto.svg": se203_marcas,
+    "se-p16-c012-matriz-de-comprobaciones.svg": se204_matriz,
+    "se-p16-c012-comprobaciones-por-defecto.svg": se204_solapes,
+    "se-p16-c012-dos-defectos-con-pruebas-verdes.svg": se204_equivalentes,
 }

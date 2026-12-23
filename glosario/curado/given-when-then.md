@@ -2,7 +2,7 @@
 
 ## Definición
 
-**Given-When-Then** (Dado–Cuando–Entonces) es una forma de escribir un ejemplo como contexto, acción y resultado observable (SE-149, SE-158). Es la estructura de los escenarios del lenguaje Gherkin y de la especificación por ejemplos.
+**Given-When-Then** (Dado–Cuando–Entonces) es una forma de escribir un ejemplo como contexto, acción y resultado observable (SE-P12-C005, SE-P13-C002). Es la estructura de los escenarios del lenguaje Gherkin y de la especificación por ejemplos.
 
 ## Por qué importa
 
@@ -16,9 +16,9 @@ La forma separa tres partes:
 - **Cuando** (la acción): lo que ocurre, «intenta entregarlo».
 - **Entonces** (el resultado observable): lo que debe observarse, «ve el mensaje del límite y la entrega no se guarda».
 
-SE-158 subraya que la utilidad **no es sintáctica**: obliga a separar lo que ya era verdad de lo que ocurre y de lo que debe observarse. Un escenario con dos acciones o con una verificación en el contexto suele indicar que son dos escenarios. Los pasos se redactan en el **lenguaje del dominio** («la entrega llega 30 horas tarde»), no en el de la interfaz.
+SE-P13-C002 subraya que la utilidad **no es sintáctica**: obliga a separar lo que ya era verdad de lo que ocurre y de lo que debe observarse. Un escenario con dos acciones o con una verificación en el contexto suele indicar que son dos escenarios. Los pasos se redactan en el **lenguaje del dominio** («la entrega llega 30 horas tarde»), no en el de la interfaz.
 
-Gherkin lo hace ejecutable: cada paso se vincula con código que prepara el contexto, ejecuta la acción y comprueba el resultado. Su riesgo, dice SE-149, es la **verbosidad**: escenarios que describen la interfaz clic por clic en lugar del comportamiento se rompen con cada cambio visual y nadie los mantiene. La corrección es escribir el comportamiento de negocio y dejar el detalle de interfaz para la implementación de los pasos.
+Gherkin lo hace ejecutable: cada paso se vincula con código que prepara el contexto, ejecuta la acción y comprueba el resultado. Su riesgo, dice SE-P12-C005, es la **verbosidad**: escenarios que describen la interfaz clic por clic en lugar del comportamiento se rompen con cada cambio visual y nadie los mantiene. La corrección es escribir el comportamiento de negocio y dejar el detalle de interfaz para la implementación de los pasos.
 
 Los escenarios sirven de criterios de aceptación y de fuente de casos de prueba. Los que se eligen deben incluir los **valores de frontera** (10 MB y 10,1 MB), no solo el camino típico.
 
@@ -33,7 +33,7 @@ Escenario: Archivo por encima del límite
   Y la entrega no se guarda
 ```
 
-Un escenario gemelo con un archivo de exactamente 10 MB y resultado «la entrega se guarda» fija la frontera. (Escenario ilustrativo basado en el ejemplo de SE-149.)
+Un escenario gemelo con un archivo de exactamente 10 MB y resultado «la entrega se guarda» fija la frontera. (Escenario ilustrativo basado en el ejemplo de SE-P12-C005.)
 
 ## Errores y confusiones comunes
 

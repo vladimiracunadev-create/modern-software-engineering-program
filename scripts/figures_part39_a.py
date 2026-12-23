@@ -1,4 +1,4 @@
-"""Figures for SE-469 to SE-474 (synthetic data with fixed seeds, real file/hash/openssl probes; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P39-C001 to SE-P39-C006 (synthetic data with fixed seeds, real file/hash/openssl probes; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -10,7 +10,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); lo que difiere entre sistemas se indica en la figura."
 
 
-# ---------------------------------------------------------------- SE-469
+# ---------------------------------------------------------------- SE-P39-C001
 def se397_fuentes() -> Fig:
     return grouped_bars(
         'Veinte builds del mismo árbol en entornos distintos: hashes distintos según la fuente de variación que se deja sin normalizar',
@@ -44,7 +44,7 @@ def se397_localizar() -> Fig:
         note='Un build hermético declara todas sus entradas y no lee otras; un build reproducible produce los mismos bytes con las mismas entradas. Lo primero es una condición de diseño que se puede comprobar bloqueando el acceso; lo segundo, un resultado que se comprueba reconstruyendo. Ninguno prueba que el contenido sea benigno.', note_kind='gold', foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-470
+# ---------------------------------------------------------------- SE-P39-C002
 def se398_promocion() -> Fig:
     return grouped_bars(
         'Reconstruir para cada entorno o promover el mismo artefacto: 2 000 lanzamientos por celda',
@@ -81,7 +81,7 @@ def se398_retencion() -> Fig:
                 label_w=220, width=900, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-471
+# ---------------------------------------------------------------- SE-P39-C003
 def se399_real() -> Fig:
     return grouped_bars(
         'Dependencias reales de dos entornos de Python: la clausura transitiva depende del entorno, no del proyecto',
@@ -111,7 +111,7 @@ def se399_parche() -> Fig:
         note='Los tiempos son un modelo exponencial con medias fijadas por el autor, no una medición de equipos reales. Lo que muestra es la forma: vendorizar mueve la responsabilidad del parche a quien copió y alarga la cola cuando nadie la ejerce.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-472
+# ---------------------------------------------------------------- SE-P39-C004
 def se400_validador() -> Fig:
     return grouped_bars(
         'Un validador de forma de SBOM frente a 240 mutaciones (12 operadores sobre 20 SBOM de 30 componentes)',
@@ -146,7 +146,7 @@ def se400_procedencia() -> Fig:
         note='Es un análisis lógico de qué campo contradice qué ataque, no una medición. Una procedencia dice quién construyó qué a partir de qué; no dice que la fuente fuese benigna ni que el constructor fuera honesto.', note_kind='coral', foot="Análisis del autor, sin datos medidos.")
 
 
-# ---------------------------------------------------------------- SE-473
+# ---------------------------------------------------------------- SE-P39-C005
 def se401_matriz() -> Fig:
     r = [[1, 1, 1, 1, 1, 1], [0, 1, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 1, 1], [0, 0, 0, 0, 1, 1], [1, 1, 1, 1, 1, 1], [0, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0]]
     return heatmap(
@@ -184,7 +184,7 @@ def se401_confianza() -> Fig:
         note='Cada estrategia añade una confianza y cierra un ataque: se trata de mover la confianza a un lugar más pequeño y más fácil de proteger, no de eliminarla. La clave fijada es una raíz de confianza que hay que distribuir, rotar y proteger.', note_kind='gold', foot="Análisis del autor a partir de la matriz medida.")
 
 
-# ---------------------------------------------------------------- SE-474
+# ---------------------------------------------------------------- SE-P39-C006
 def se402_comparador() -> Fig:
     return heatmap(
         'Un comparador de firmas públicas con ast frente a doce de los catorce tipos de cambio de la API de entregas',
@@ -223,22 +223,22 @@ def se402_tipos() -> Fig:
 
 
 FIGURES = {
-    "se-469-fuentes-de-variacion.svg": se397_fuentes,
-    "se-469-dos-sistemas-un-hash.svg": se397_sistemas,
-    "se-469-localizar-la-diferencia.svg": se397_localizar,
-    "se-470-reconstruir-o-promover.svg": se398_promocion,
-    "se-470-etiquetas-mutables.svg": se398_etiquetas,
-    "se-470-retencion-y-retroceso.svg": se398_retencion,
-    "se-471-dependencias-reales.svg": se399_real,
-    "se-471-deriva-de-resolucion.svg": se399_resolucion,
-    "se-471-latencia-de-parche.svg": se399_parche,
-    "se-472-validador-de-sbom.svg": se400_validador,
-    "se-472-completitud-del-inventario.svg": se400_completitud,
-    "se-472-ataques-y-procedencia.svg": se400_procedencia,
-    "se-473-matriz-de-ataques.svg": se401_matriz,
-    "se-473-costo-de-verificar.svg": se401_costes,
-    "se-473-que-confia-cada-estrategia.svg": se401_confianza,
-    "se-474-comparador-de-firmas.svg": se402_comparador,
-    "se-474-etiquetado-de-versiones.svg": se402_etiquetado,
-    "se-474-lo-que-ve-una-herramienta.svg": se402_tipos,
+    "se-p39-c001-fuentes-de-variacion.svg": se397_fuentes,
+    "se-p39-c001-dos-sistemas-un-hash.svg": se397_sistemas,
+    "se-p39-c001-localizar-la-diferencia.svg": se397_localizar,
+    "se-p39-c002-reconstruir-o-promover.svg": se398_promocion,
+    "se-p39-c002-etiquetas-mutables.svg": se398_etiquetas,
+    "se-p39-c002-retencion-y-retroceso.svg": se398_retencion,
+    "se-p39-c003-dependencias-reales.svg": se399_real,
+    "se-p39-c003-deriva-de-resolucion.svg": se399_resolucion,
+    "se-p39-c003-latencia-de-parche.svg": se399_parche,
+    "se-p39-c004-validador-de-sbom.svg": se400_validador,
+    "se-p39-c004-completitud-del-inventario.svg": se400_completitud,
+    "se-p39-c004-ataques-y-procedencia.svg": se400_procedencia,
+    "se-p39-c005-matriz-de-ataques.svg": se401_matriz,
+    "se-p39-c005-costo-de-verificar.svg": se401_costes,
+    "se-p39-c005-que-confia-cada-estrategia.svg": se401_confianza,
+    "se-p39-c006-comparador-de-firmas.svg": se402_comparador,
+    "se-p39-c006-etiquetado-de-versiones.svg": se402_etiquetado,
+    "se-p39-c006-lo-que-ve-una-herramienta.svg": se402_tipos,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **modelo incremental** organiza el trabajo en partes utilizables que se liberan en un orden elegido por valor y riesgo (SE-181). Un incremento es una parte que se puede usar, no una capa técnica sin valor propio. Se distingue del modelo iterativo: el incremental se centra en entregar el producto por partes; el iterativo, en repetir ciclos para revisar la dirección.
+El **modelo incremental** organiza el trabajo en partes utilizables que se liberan en un orden elegido por valor y riesgo (SE-P15-C001). Un incremento es una parte que se puede usar, no una capa técnica sin valor propio. Se distingue del modelo iterativo: el incremental se centra en entregar el producto por partes; el iterativo, en repetir ciclos para revisar la dirección.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Protege lo entregado si el proyecto se interrumpe. Un recorte presupuestario, un
 
 ## Cómo funciona
 
-SE-181 plantea que construir incrementalmente significa ordenar el trabajo de modo que **cada entrega sea utilizable** y que **las primeras aporten la mayor parte del valor**. Para ello se elige el orden por valor y riesgo: las piezas más valiosas o más inciertas van primero.
+SE-P15-C001 plantea que construir incrementalmente significa ordenar el trabajo de modo que **cada entrega sea utilizable** y que **las primeras aporten la mayor parte del valor**. Para ello se elige el orden por valor y riesgo: las piezas más valiosas o más inciertas van primero.
 
 La condición de calidad es que el incremento sea **utilizable**. Un incremento «la base de datos» o «la capa de servicios» no lo es: nadie puede usarlo. Un incremento correcto atraviesa las capas necesarias (corte vertical) y permite que una persona haga algo útil. La clase señala el fallo típico: un proyecto «ágil» que no libera nada utilizable hasta el último mes porque se iteró sin entregar incrementos; la corrección es definir qué puede usar una persona al final de cada ciclo y liberarlo.
 
@@ -18,7 +18,7 @@ En la práctica, el modelo incremental se combina con los otros. En la plataform
 
 ## Ejemplo
 
-Un proyecto de plataforma de entregas con tres incrementos: (1) subir un PDF y ver confirmación; (2) calificación por el docente; (3) prórrogas y notificaciones. Si el presupuesto se corta tras el segundo, las estudiantes ya entregan y los docentes ya califican; con una liberación única, nada funcionaría. (Ilustración del argumento de SE-181.)
+Un proyecto de plataforma de entregas con tres incrementos: (1) subir un PDF y ver confirmación; (2) calificación por el docente; (3) prórrogas y notificaciones. Si el presupuesto se corta tras el segundo, las estudiantes ya entregan y los docentes ya califican; con una liberación única, nada funcionaría. (Ilustración del argumento de SE-P15-C001.)
 
 ## Errores y confusiones comunes
 
@@ -29,4 +29,4 @@ Un proyecto de plataforma de entregas con tres incrementos: (1) subir un PDF y v
 
 ## Límites y cuándo no aplica
 
-Algunos productos no admiten entrega parcial utilizable (un dispositivo médico, un sistema que solo vale completo). La integración de muchos incrementos puede acumular deuda si no se cuida la arquitectura. Los números de SE-181 provienen de un modelo con supuestos del autor.
+Algunos productos no admiten entrega parcial utilizable (un dispositivo médico, un sistema que solo vale completo). La integración de muchos incrementos puede acumular deuda si no se cuida la arquitectura. Los números de SE-P15-C001 provienen de un modelo con supuestos del autor.

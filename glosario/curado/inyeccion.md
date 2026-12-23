@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **inyección** es una vulnerabilidad en la que datos controlados por quien ataca se interpretan como instrucciones por un intérprete que los recibe junto con ellas (`SE-460`). Los ejemplos clásicos son SQL, órdenes del sistema y plantillas.
+La **inyección** es una vulnerabilidad en la que datos controlados por quien ataca se interpretan como instrucciones por un intérprete que los recibe junto con ellas (`SE-P38-C004`). Los ejemplos clásicos son SQL, órdenes del sistema y plantillas.
 
 ## Por qué importa
 
@@ -23,7 +23,7 @@ cur.execute("SELECT * FROM notas WHERE id = ?", (entrada,))
 
 ## Errores y confusiones comunes
 
-- **Se escapan comillas y una consulta numérica sigue vulnerable.** La defensa de literal no sirve para un número; usar parámetros enlazados para todos los valores (`SE-460`).
+- **Se escapan comillas y una consulta numérica sigue vulnerable.** La defensa de literal no sirve para un número; usar parámetros enlazados para todos los valores (`SE-P38-C004`).
 - **Una lista de palabras no detiene `' OR 1=1 --`.** La carga no contiene ninguna palabra de la lista; separar canales.
 
 ## Límites y cuándo no aplica

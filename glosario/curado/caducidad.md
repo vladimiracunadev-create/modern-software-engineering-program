@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **caducidad** es el momento a partir del cual un registro deja de valer o se borra. En `SE-593` se aplica a la memoria de un agente; en `SE-432`, a las exclusiones de una estrategia de pruebas.
+La **caducidad** es el momento a partir del cual un registro deja de valer o se borra. En `SE-P49-C005` se aplica a la memoria de un agente; en `SE-P35-C012`, a las exclusiones de una estrategia de pruebas.
 
 ## Por qué importa
 
-Lo que se guarda para siempre se vuelve obsoleto y, si son datos personales, un riesgo. Una memoria con datos personales necesita caducidad, borrado a petición y control de quién escribe (`SE-593`). Es una decisión que ninguna otra estrategia de memoria ofrece: **olvidar a propósito**.
+Lo que se guarda para siempre se vuelve obsoleto y, si son datos personales, un riesgo. Una memoria con datos personales necesita caducidad, borrado a petición y control de quién escribe (`SE-P49-C005`). Es una decisión que ninguna otra estrategia de memoria ofrece: **olvidar a propósito**.
 
 ## Cómo funciona
 
@@ -14,7 +14,7 @@ Cada tipo de hecho persistente tiene clave, esquema, caducidad y quién puede es
 
 ## Ejemplo
 
-`SE-593`: el equipo de *Avisos* define cuatro tipos de hecho persistente (silencios por curso, preferencias de canal, excepciones de plazo y contactos alternativos); un silencio caduca el día indicado.
+`SE-P49-C005`: el equipo de *Avisos* define cuatro tipos de hecho persistente (silencios por curso, preferencias de canal, excepciones de plazo y contactos alternativos); un silencio caduca el día indicado.
 
 ## Errores y confusiones comunes
 

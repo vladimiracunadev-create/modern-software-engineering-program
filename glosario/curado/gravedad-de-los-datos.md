@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **gravedad de los datos** es la tendencia de las aplicaciones a ubicarse donde están los datos, por el costo y el tiempo de moverlos (`SE-405`). Mover código es barato; mover datos no. Cuanto más pesan los datos, más condicionan dónde vive todo lo demás.
+La **gravedad de los datos** es la tendencia de las aplicaciones a ubicarse donde están los datos, por el costo y el tiempo de moverlos (`SE-P33-C009`). Mover código es barato; mover datos no. Cuanto más pesan los datos, más condicionan dónde vive todo lo demás.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Las decisiones de proveedor, de nube o de regiones se toman a menudo pensando en
 
 ## Cómo funciona
 
-`SE-405` identifica tres componentes del costo de mover datos:
+`SE-P33-C009` identifica tres componentes del costo de mover datos:
 
 - **Tiempo**: tarda según el tamaño y el ancho de banda.
 - **Dinero**: cuesta según la tarifa de salida del proveedor.
@@ -22,7 +22,7 @@ La respuesta que enseña la clase es de diseño: formatos abiertos y exportacion
 
 ## Ejemplo
 
-Una plataforma guarda el histórico de entregas en un servicio de un proveedor. Al querer ejecutar un análisis en otro proveedor, calcula el tiempo de transferencia según el ancho de banda y la tarifa de salida, y comprueba que la copia tarda días y cuesta más que el cómputo del análisis. Una exportación periódica en formato abierto habría permitido hacerlo con menos fricción. Razonamiento ilustrativo según `SE-405`, con cifras de proveedores ficticios.
+Una plataforma guarda el histórico de entregas en un servicio de un proveedor. Al querer ejecutar un análisis en otro proveedor, calcula el tiempo de transferencia según el ancho de banda y la tarifa de salida, y comprueba que la copia tarda días y cuesta más que el cómputo del análisis. Una exportación periódica en formato abierto habría permitido hacerlo con menos fricción. Razonamiento ilustrativo según `SE-P33-C009`, con cifras de proveedores ficticios.
 
 ## Errores y confusiones comunes
 
@@ -33,4 +33,4 @@ Una plataforma guarda el histórico de entregas en un servicio de un proveedor. 
 
 ## Límites y cuándo no aplica
 
-`SE-405` indica que sus proveedores son ficticios y que la disponibilidad, la independencia de fallos y el precio de salida son supuestos del autor; no hay medición de enlaces reales. Con volúmenes pequeños, mover los datos es barato y la gravedad es despreciable. Y la gravedad es una tendencia, no una ley: se puede reducir con replicación, formatos abiertos y arquitecturas pensadas para ejecutar cerca de los datos.
+`SE-P33-C009` indica que sus proveedores son ficticios y que la disponibilidad, la independencia de fallos y el precio de salida son supuestos del autor; no hay medición de enlaces reales. Con volúmenes pequeños, mover los datos es barato y la gravedad es despreciable. Y la gravedad es una tendencia, no una ley: se puede reducir con replicación, formatos abiertos y arquitecturas pensadas para ejecutar cerca de los datos.

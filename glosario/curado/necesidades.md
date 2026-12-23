@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **necesidad** es el resultado que una persona busca, expresado desde su perspectiva y sin nombrar la solución («necesito… para…») (SE-121). Se distingue del requisito, que es una decisión del equipo sobre cómo satisfacerla.
+Una **necesidad** es el resultado que una persona busca, expresado desde su perspectiva y sin nombrar la solución («necesito… para…») (SE-P10-C001). Se distingue del requisito, que es una decisión del equipo sobre cómo satisfacerla.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una necesidad bien formulada no menciona la solución y deja abiertas varias res
 
 ## Cómo funciona
 
-SE-121 cita el Service Manual del gobierno británico, que propone redactar las necesidades como «**necesito / quiero / espero… para…**», con palabras que la persona reconocería, basadas en evidencia y centradas en su problema, no en una solución. Su ejemplo es útil: la necesidad es un **recordatorio**, no un correo ni una carta; el correo y la carta son soluciones posibles.
+SE-P10-C001 cita el Service Manual del gobierno británico, que propone redactar las necesidades como «**necesito / quiero / espero… para…**», con palabras que la persona reconocería, basadas en evidencia y centradas en su problema, no en una solución. Su ejemplo es útil: la necesidad es un **recordatorio**, no un correo ni una carta; el correo y la carta son soluciones posibles.
 
 En la plataforma de entregas: «necesito saber que mi entrega llegó para no repetirla». Admite una confirmación en pantalla, un correo, un recibo descargable o un indicador de estado. Cada una es un requisito posible; la necesidad es una sola. La formulación tiene dos partes: **lo que la persona necesita** (saber que llegó) y **para qué** (no repetirla); el «para qué» es lo que permite juzgar si una solución sirve.
 
@@ -18,7 +18,7 @@ La clase conecta con el resto del descubrimiento: las peticiones se descomponen 
 
 ## Ejemplo
 
-Petición: «un correo de confirmación al entregar». Necesidad: «necesito saber que mi entrega llegó para no repetirla». Opciones: confirmación en pantalla con hora, correo, recibo con identificador, estado visible en la lista. Si se descubre que la mayoría entrega desde el móvil con conexión inestable y no revisa el correo, la confirmación en pantalla con recibo guardado sirve mejor que el correo. (Ilustración del enfoque de SE-121.)
+Petición: «un correo de confirmación al entregar». Necesidad: «necesito saber que mi entrega llegó para no repetirla». Opciones: confirmación en pantalla con hora, correo, recibo con identificador, estado visible en la lista. Si se descubre que la mayoría entrega desde el móvil con conexión inestable y no revisa el correo, la confirmación en pantalla con recibo guardado sirve mejor que el correo. (Ilustración del enfoque de SE-P10-C001.)
 
 ## Errores y confusiones comunes
 

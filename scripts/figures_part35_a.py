@@ -1,4 +1,4 @@
-"""Figures for SE-421 to SE-426 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P35-C001 to SE-P35-C006 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _kit_finish, _kit_start, grouped_bars, heatmap, line_chart, percentile_intervals
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos y modelos del autor con semilla fija; Windows (CPython 3.12.9) y Ubuntu (WSL2, 3.12.3) con cifras idénticas."
 
 
-# ---------------------------------------------------------------- SE-421
+# ---------------------------------------------------------------- SE-P35-C001
 def se361_presupuesto() -> Fig:
     items = [
         ("Sin pruebas", 100.0, "coral", "100 % (16,00)"),
@@ -56,7 +56,7 @@ def se361_niveles() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-422
+# ---------------------------------------------------------------- SE-P35-C002
 def se362_costuras() -> Fig:
     f, y = _kit_start("Las dependencias ocultas de cerrar_y_avisar antes y después de separar cálculo, hora y efectos",
                       "Diagrama de dos mitades: antes, la función cerrar_y_avisar llama directamente a la base, al reloj y al servidor de correo reales; después, calcular_nota y horas_tarde son funciones puras y cerrar recibe la hora, el guardado y el aviso como argumentos.",
@@ -106,7 +106,7 @@ def se362_reloj() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-423
+# ---------------------------------------------------------------- SE-P35-C003
 def se363_matriz() -> Fig:
     return grouped_bars(
         "Cuántos de los seis cambios que rompen al panel detecta cada prueba (de ocho cambios del proveedor)",
@@ -142,7 +142,7 @@ def se363_localizacion() -> Fig:
                 label_w=380, width=1000, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-424
+# ---------------------------------------------------------------- SE-P35-C004
 def se364_pasos() -> Fig:
     pasos = [3, 8, 15, 30]
     datos = [("0,1 % por paso", [99.7, 99.3, 98.4, 97.0], "teal"), ("0,5 % por paso", [98.5, 96.1, 92.5, 85.7], "navy"),
@@ -182,7 +182,7 @@ def se364_instantanea() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-425
+# ---------------------------------------------------------------- SE-P35-C005
 def se365_hasta_el_fallo() -> Fig:
     return grouped_bars(
         "Cuatro versiones defectuosas de «repartir n entregas entre k correctores»: cuántas semillas detectan el defecto",
@@ -222,7 +222,7 @@ def se365_modelo() -> Fig:
                 label_w=280, width=940, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-426
+# ---------------------------------------------------------------- SE-P35-C006
 def se366_puntuacion() -> Fig:
     return grouped_bars(
         "Cobertura de líneas y puntuación de mutación de cuatro baterías sobre el mismo módulo (18 mutantes)",
@@ -273,22 +273,22 @@ def se366_supervivientes() -> Fig:
 
 
 FIGURES = {
-    "se-421-presupuesto-de-pruebas-por-estrategia.svg": se361_presupuesto,
-    "se-421-sensibilidad-a-las-estimaciones.svg": se361_sensibilidad,
-    "se-421-niveles-de-prueba-y-clases-de-fallo.svg": se361_niveles,
-    "se-422-dependencias-ocultas-de-una-funcion.svg": se362_costuras,
-    "se-422-cobertura-y-mutantes-muertos.svg": se362_mutantes,
-    "se-422-reloj-real-frente-a-reloj-inyectado.svg": se362_reloj,
-    "se-423-cambios-del-proveedor-y-pruebas.svg": se363_matriz,
-    "se-423-contratos-por-consumidor.svg": se363_dirigidos,
-    "se-423-localizar-un-defecto-de-interfaz.svg": se363_localizacion,
-    "se-424-inestabilidad-por-pasos.svg": se364_pasos,
-    "se-424-recorridos-criticos-elegidos.svg": se364_cobertura,
-    "se-424-instantanea-o-aserciones.svg": se364_instantanea,
-    "se-425-casos-hasta-el-primer-fallo.svg": se365_hasta_el_fallo,
-    "se-425-reduccion-de-contraejemplos.svg": se365_reduccion,
-    "se-425-secuencias-contra-un-modelo.svg": se365_modelo,
-    "se-426-cobertura-frente-a-mutacion.svg": se366_puntuacion,
-    "se-426-fuzzing-de-un-analizador.svg": se366_fuzzing,
-    "se-426-mutantes-que-sobreviven.svg": se366_supervivientes,
+    "se-p35-c001-presupuesto-de-pruebas-por-estrategia.svg": se361_presupuesto,
+    "se-p35-c001-sensibilidad-a-las-estimaciones.svg": se361_sensibilidad,
+    "se-p35-c001-niveles-de-prueba-y-clases-de-fallo.svg": se361_niveles,
+    "se-p35-c002-dependencias-ocultas-de-una-funcion.svg": se362_costuras,
+    "se-p35-c002-cobertura-y-mutantes-muertos.svg": se362_mutantes,
+    "se-p35-c002-reloj-real-frente-a-reloj-inyectado.svg": se362_reloj,
+    "se-p35-c003-cambios-del-proveedor-y-pruebas.svg": se363_matriz,
+    "se-p35-c003-contratos-por-consumidor.svg": se363_dirigidos,
+    "se-p35-c003-localizar-un-defecto-de-interfaz.svg": se363_localizacion,
+    "se-p35-c004-inestabilidad-por-pasos.svg": se364_pasos,
+    "se-p35-c004-recorridos-criticos-elegidos.svg": se364_cobertura,
+    "se-p35-c004-instantanea-o-aserciones.svg": se364_instantanea,
+    "se-p35-c005-casos-hasta-el-primer-fallo.svg": se365_hasta_el_fallo,
+    "se-p35-c005-reduccion-de-contraejemplos.svg": se365_reduccion,
+    "se-p35-c005-secuencias-contra-un-modelo.svg": se365_modelo,
+    "se-p35-c006-cobertura-frente-a-mutacion.svg": se366_puntuacion,
+    "se-p35-c006-fuzzing-de-un-analizador.svg": se366_fuzzing,
+    "se-p35-c006-mutantes-que-sobreviven.svg": se366_supervivientes,
 }

@@ -2,11 +2,11 @@
 
 ## Definición
 
-Una **prueba unitaria** es la comprobación de una unidad pequeña cuyo resultado no depende de recursos que la prueba no controla (`SE-422`). Llama a la unidad (una función o una clase pequeña) con una entrada conocida y afirma algo sobre el resultado o el efecto visible.
+Una **prueba unitaria** es la comprobación de una unidad pequeña cuyo resultado no depende de recursos que la prueba no controla (`SE-P35-C002`). Llama a la unidad (una función o una clase pequeña) con una entrada conocida y afirma algo sobre el resultado o el efecto visible.
 
 ## Por qué importa
 
-Es la prueba más barata y rápida, y la base de la pirámide, pero solo vale por lo que *protege*. `SE-422` lo dice así: ejecutar una línea no es comprobarla; una prueba sin aserciones, o con una aserción que no puede fallar, «cubre» código sin protegerlo.
+Es la prueba más barata y rápida, y la base de la pirámide, pero solo vale por lo que *protege*. `SE-P35-C002` lo dice así: ejecutar una línea no es comprobarla; una prueba sin aserciones, o con una aserción que no puede fallar, «cubre» código sin protegerlo.
 
 ## Cómo funciona
 
@@ -24,7 +24,7 @@ Los valores 4,0 y 3,9 están en la frontera; una prueba con solo 6,0 no detectar
 
 ## Errores y confusiones comunes
 
-- **La cobertura es 100 % y un cambio de operador no rompe ninguna prueba.** Casos típicos sin valores de frontera; tabla de fronteras y medida con mutantes (`SE-422`).
+- **La cobertura es 100 % y un cambio de operador no rompe ninguna prueba.** Casos típicos sin valores de frontera; tabla de fronteras y medida con mutantes (`SE-P35-C002`).
 - **Una prueba falla de vez en cuando sin cambios en el código.** Depende del reloj, del azar o del orden; inyectar la hora y la semilla.
 
 ## Límites y cuándo no aplica

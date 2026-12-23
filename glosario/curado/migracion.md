@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **migración** es un cambio versionado del esquema o de los datos que se aplica en orden y deja registro de que se aplicó. Es el sentido principal de la clase `SE-558` (generación de pruebas, documentación y migraciones). `SE-254` lo usa en aplicaciones: la transformación explícita de un estado guardado por una versión anterior a la forma que espera la versión actual. El común es que algo guardado con una forma antigua debe pasar a una nueva sin perderse.
+Una **migración** es un cambio versionado del esquema o de los datos que se aplica en orden y deja registro de que se aplicó. Es el sentido principal de la clase `SE-P46-C006` (generación de pruebas, documentación y migraciones). `SE-P21-C002` lo usa en aplicaciones: la transformación explícita de un estado guardado por una versión anterior a la forma que espera la versión actual. El común es que algo guardado con una forma antigua debe pasar a una nueva sin perderse.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una conversión sin error no es una conversión correcta. El riesgo está en los
 
 ## Cómo funciona
 
-`SE-558` describe el mecanismo del fallo silencioso: SQLite convierte con `CAST` el prefijo numérico de un texto y devuelve cero si no hay ninguno, sin error ni aviso; otros motores lanzan error o devuelven nulos, y cada uno tiene sus reglas. Un script generado sin conocer los valores reales convierte «NP», cadenas vacías o «5,5,0» en ceros o en números parciales plausibles, y el recuento de filas coincide: las comprobaciones habituales no lo ven.
+`SE-P46-C006` describe el mecanismo del fallo silencioso: SQLite convierte con `CAST` el prefijo numérico de un texto y devuelve cero si no hay ninguno, sin error ni aviso; otros motores lanzan error o devuelven nulos, y cada uno tiene sus reglas. Un script generado sin conocer los valores reales convierte «NP», cadenas vacías o «5,5,0» en ceros o en números parciales plausibles, y el recuento de filas coincide: las comprobaciones habituales no lo ven.
 
 De ahí un procedimiento defendible:
 
@@ -19,7 +19,7 @@ De ahí un procedimiento defendible:
 3. **Aplicar en orden**, con registro de versión aplicada.
 4. **Verificar** contra reglas del dominio, no solo recuentos.
 
-En `SE-254`, al reanudar una aplicación, el estado guardado por una versión anterior pasa por una migración explícita antes de usarse.
+En `SE-P21-C002`, al reanudar una aplicación, el estado guardado por una versión anterior pasa por una migración explícita antes de usarse.
 
 ## Ejemplo
 
@@ -28,7 +28,7 @@ Ilustración propia basada en el riesgo de la clase: una columna de notas en tex
 ## Errores y confusiones comunes
 
 - **Confiar en que el recuento de filas valida la migración.**
-- **Aplicar un script generado sin revisar los valores reales** (`SE-558`).
+- **Aplicar un script generado sin revisar los valores reales** (`SE-P46-C006`).
 - **Migrar sin versión registrada,** de modo que no se sabe qué se aplicó.
 - **Confundirla con una reescritura o con el cambio de plataforma.**
 

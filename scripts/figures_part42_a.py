@@ -1,4 +1,4 @@
-"""Figures for SE-507 to SE-511 (chaos engineering; simulated time with fixed seeds, plus one local measurement)."""
+"""Figures for SE-P42-C003 to SE-P42-C007 (chaos engineering; simulated time with fixed seeds, plus one local measurement)."""
 from __future__ import annotations
 
 from experiments_part42_a import (
@@ -42,7 +42,7 @@ CFG_LABEL = {
 }
 
 
-# ---------------------------------------------------------------- SE-507
+# ---------------------------------------------------------------- SE-P42-C003
 def se507_matriz() -> Fig:
     r = e507_declarada()
     faults = r["fallas"]
@@ -83,7 +83,7 @@ def se507_amplificacion() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-505
+# ---------------------------------------------------------------- SE-P42-C001
 def se505_ruido() -> Fig:
     r = e505_estado_estable()
     ws = list(r["estado estable"])
@@ -123,7 +123,7 @@ def se505_potencia() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-506
+# ---------------------------------------------------------------- SE-P42-C002
 def se506_detectar() -> Fig:
     r = e506_radio()
     rows = r["filas"]
@@ -166,7 +166,7 @@ def se506_aborto() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-508
+# ---------------------------------------------------------------- SE-P42-C004
 def se508_firmas() -> Fig:
     r = e508_firmas()
     base = r["base"]
@@ -227,7 +227,7 @@ def se508_disco() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-509
+# ---------------------------------------------------------------- SE-P42-C005
 def se509_latencia() -> Fig:
     r = MEDIDO_509
     names = list(r["filas"])
@@ -280,7 +280,7 @@ def se509_capas() -> Fig:
 
 
 
-# ---------------------------------------------------------------- SE-510
+# ---------------------------------------------------------------- SE-P42-C006
 def se510_replicacion() -> Fig:
     r = e510_replicacion()
     names = list(r["pérdida"])
@@ -321,22 +321,22 @@ def se510_modelo() -> Fig:
 
 
 FIGURES = {
-    "se-505-ruido-segun-la-ventana.svg": se505_ruido,
-    "se-505-refutaciones-falsas.svg": se505_falsas,
-    "se-505-detectar-un-efecto-pequeno.svg": se505_potencia,
-    "se-506-detectar-con-un-radio-pequeno.svg": se506_detectar,
-    "se-506-dano-segun-el-radio.svg": se506_dano,
-    "se-506-condiciones-de-aborto.svg": se506_aborto,
-    "se-507-cinco-clientes-seis-fallas.svg": se507_matriz,
-    "se-507-fallo-que-no-se-recupera.svg": se507_recuperacion,
-    "se-507-intentos-por-peticion.svg": se507_amplificacion,
-    "se-508-huella-de-cada-falla.svg": se508_firmas,
-    "se-508-desfase-de-reloj.svg": se508_reloj,
-    "se-508-disco-detenido.svg": se508_disco,
-    "se-509-latencia-medida-con-el-proxy.svg": se509_latencia,
-    "se-509-donde-se-inyecta-la-falla.svg": se509_donde,
-    "se-509-capas-de-las-herramientas.svg": se509_capas,
-    "se-510-escrituras-perdidas-al-conmutar.svg": se510_replicacion,
-    "se-510-lecturas-obsoletas.svg": se510_lecturas,
-    "se-510-modelo-con-caracteristicas-degradadas.svg": se510_modelo,
+    "se-p42-c001-ruido-segun-la-ventana.svg": se505_ruido,
+    "se-p42-c001-refutaciones-falsas.svg": se505_falsas,
+    "se-p42-c001-detectar-un-efecto-pequeno.svg": se505_potencia,
+    "se-p42-c002-detectar-con-un-radio-pequeno.svg": se506_detectar,
+    "se-p42-c002-dano-segun-el-radio.svg": se506_dano,
+    "se-p42-c002-condiciones-de-aborto.svg": se506_aborto,
+    "se-p42-c003-cinco-clientes-seis-fallas.svg": se507_matriz,
+    "se-p42-c003-fallo-que-no-se-recupera.svg": se507_recuperacion,
+    "se-p42-c003-intentos-por-peticion.svg": se507_amplificacion,
+    "se-p42-c004-huella-de-cada-falla.svg": se508_firmas,
+    "se-p42-c004-desfase-de-reloj.svg": se508_reloj,
+    "se-p42-c004-disco-detenido.svg": se508_disco,
+    "se-p42-c005-latencia-medida-con-el-proxy.svg": se509_latencia,
+    "se-p42-c005-donde-se-inyecta-la-falla.svg": se509_donde,
+    "se-p42-c005-capas-de-las-herramientas.svg": se509_capas,
+    "se-p42-c006-escrituras-perdidas-al-conmutar.svg": se510_replicacion,
+    "se-p42-c006-lecturas-obsoletas.svg": se510_lecturas,
+    "se-p42-c006-modelo-con-caracteristicas-degradadas.svg": se510_modelo,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **timeout** (tiempo límite) es el tiempo máximo que un cliente espera una respuesta antes de rendirse (`SE-438`, `SE-320`). Todo llamado por red debería tener uno: sin él, una dependencia colgada puede retener recursos del llamador indefinidamente.
+Un **timeout** (tiempo límite) es el tiempo máximo que un cliente espera una respuesta antes de rendirse (`SE-P36-C006`, `SE-P26-C008`). Todo llamado por red debería tener uno: sin él, una dependencia colgada puede retener recursos del llamador indefinidamente.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ El timeout decide cuánto trabajo desperdicia el sistema y cuánto tarda en libe
 
 ## Cómo funciona
 
-`SE-438` señala que no existe un valor correcto en abstracto. Hay dos fallos opuestos:
+`SE-P36-C006` señala que no existe un valor correcto en abstracto. Hay dos fallos opuestos:
 
 - **Demasiado corto** (por debajo de la cola normal de la latencia): los clientes se rinden ante respuestas que iban a llegar y el servidor hace el trabajo de todas formas. Es trabajo desperdiciado y, si además se reintenta, carga extra.
 - **Demasiado largo**: los clientes retienen un trabajador, una conexión y memoria mientras esperan una respuesta que quizá no llegue; una dependencia colgada agota los recursos del llamador.
@@ -21,7 +21,7 @@ La clase añade un problema adicional: el timeout del cliente **no cancela el tr
 
 ## Ejemplo
 
-El servicio de correos de confirmación responde normalmente en 80 ms y su p99,9 sano es de 400 ms. Se fija un timeout de 1 s, ajustado al plazo total de la petición. Si el correo se retrasa, el cliente se rinde y degrada («te enviaremos la confirmación»), sin retener un hilo durante 30 s. Ejercicio de transferencia de `SE-438`.
+El servicio de correos de confirmación responde normalmente en 80 ms y su p99,9 sano es de 400 ms. Se fija un timeout de 1 s, ajustado al plazo total de la petición. Si el correo se retrasa, el cliente se rinde y degrada («te enviaremos la confirmación»), sin retener un hilo durante 30 s. Ejercicio de transferencia de `SE-P36-C006`.
 
 ## Errores y confusiones comunes
 

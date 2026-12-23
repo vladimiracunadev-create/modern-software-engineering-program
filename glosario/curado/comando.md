@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **comando** es un mensaje que expresa una intención dirigida a un destinatario esperado y que puede ser rechazada (`SE-374`). Se nombra en imperativo («califica esta entrega») y se contrapone al evento, que describe un hecho ya ocurrido.
+Un **comando** es un mensaje que expresa una intención dirigida a un destinatario esperado y que puede ser rechazada (`SE-P31-C002`). Se nombra en imperativo («califica esta entrega») y se contrapone al evento, que describe un hecho ya ocurrido.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Distinguir comando de evento decide quién conoce a quién y qué ocurre si nadi
 
 ## Cómo funciona
 
-Tres rasgos lo definen en `SE-374`:
+Tres rasgos lo definen en `SE-P31-C002`:
 
 1. **Destinatario esperado**: está dirigido a quien debe ejecutarlo. Un comando sin manejador es un error que debe ser visible, no un mensaje que se pierde en silencio.
 2. **Imperativo**: nombra lo que se quiere que ocurra, no lo que ocurrió.
@@ -20,11 +20,11 @@ La diferencia con el evento es de cardinalidad y de acoplamiento: un comando esp
 
 ## Ejemplo
 
-`CalificarEntrega(entrega_id=17, nota=8)` va a un manejador concreto. Este puede rechazarlo si la entrega no existe o si el plazo venció, y responde aceptado o rechazado. En cambio `EntregaCalificada` es un evento: se publica después de que ocurrió y lo pueden leer cero, uno o varios servicios (aviso por correo, estadísticas) sin que el emisor lo sepa. Ejemplo ilustrativo siguiendo la distinción de `SE-374`.
+`CalificarEntrega(entrega_id=17, nota=8)` va a un manejador concreto. Este puede rechazarlo si la entrega no existe o si el plazo venció, y responde aceptado o rechazado. En cambio `EntregaCalificada` es un evento: se publica después de que ocurrió y lo pueden leer cero, uno o varios servicios (aviso por correo, estadísticas) sin que el emisor lo sepa. Ejemplo ilustrativo siguiendo la distinción de `SE-P31-C002`.
 
 ## Errores y confusiones comunes
 
-- **Una acción se ejecuta varias veces**: un comando se difundió a varios oyentes; se corrige con un destinatario por comando y rechazo si no hay uno (`SE-374`).
+- **Una acción se ejecuta varias veces**: un comando se difundió a varios oyentes; se corrige con un destinatario por comando y rechazo si no hay uno (`SE-P31-C002`).
 - **Nombrarlo en pasado**: un comando en pasado se lee como evento y oculta quién debe actuar.
 - **Ignorar el rechazo**: asumir que fue aceptado sin confirmar.
 - **Enviar un evento esperando que alguien lo ejecute**: el evento no garantiza ningún destinatario.

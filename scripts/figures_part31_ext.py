@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-378: qué control de calidad detecta cada defecto de un lote (datos sintéticos, semilla fija)."""
+"""Figura de ampliación de SE-P31-C006: qué control de calidad detecta cada defecto de un lote (datos sintéticos, semilla fija)."""
 from __future__ import annotations
 
 from figure_kit import Fig, heatmap
@@ -22,4 +22,4 @@ def se330_controles() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-378-cobertura-de-controles-de-calidad.svg": se330_controles}
+FIGURES = {"se-p31-c006-cobertura-de-controles-de-calidad.svg": se330_controles}

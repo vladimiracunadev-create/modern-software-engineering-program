@@ -1,4 +1,4 @@
-"""Figures for SE-481 to SE-486 (synthetic data, fixed seeds, virtual time; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
+"""Figures for SE-P40-C001 to SE-P40-C006 (synthetic data, fixed seeds, virtual time; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu/WSL2)."""
 from __future__ import annotations
 
 from experiments_part40_a import (e409_cola, e409_lotes, e409_ramas, e410_cache, e410_dag, e410_matriz, e411_orden, e411_politicas,
@@ -20,7 +20,7 @@ def pc(x: float, d: int = 1) -> str:
     return n(x * 100, d) + " %"
 
 
-# ---------------------------------------------------------------- SE-481
+# ---------------------------------------------------------------- SE-P40-C001
 def se409_ramas() -> Fig:
     d = e409_ramas()
     cats = [f"{n(k, 1) if k < 1 else int(k)} día{'s' if k != 1 else ''}" for k in d]
@@ -59,7 +59,7 @@ def se409_cola() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-482
+# ---------------------------------------------------------------- SE-P40-C002
 def se410_dag() -> Fig:
     d = e410_dag()
     items = []
@@ -99,7 +99,7 @@ def se410_cache() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-483
+# ---------------------------------------------------------------- SE-P40-C003
 def se411_orden() -> Fig:
     d = e411_orden()
     items = [
@@ -147,7 +147,7 @@ def se411_reintentos() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-484
+# ---------------------------------------------------------------- SE-P40-C004
 def se412_tokens() -> Fig:
     d = e412_tokens()
     order = ["solo firma", "firma + vigencia", "+ emisor y audiencia", "+ sujeto con prefijo «repo:org»", "+ sujeto exacto y vida corta"]
@@ -186,7 +186,7 @@ def se412_escaner() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-485
+# ---------------------------------------------------------------- SE-P40-C005
 def se413_despliegue() -> Fig:
     d = e413_despliegue()
     det = "; ".join(f"{k}: {n(v[2], 1)} min y {pc(v[4], 1)} de retrocesos falsos" for k, v in d.items())
@@ -227,7 +227,7 @@ def se413_banderas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-486
+# ---------------------------------------------------------------- SE-P40-C006
 def se414_plan() -> Fig:
     d = e414_plan()
     return grouped_bars(
@@ -267,22 +267,22 @@ def se414_deriva() -> Fig:
 
 
 FIGURES = {
-    "se-481-vida-de-la-rama-y-conflictos.svg": se409_ramas,
-    "se-481-lotes-y-aislamiento-de-fallos.svg": se409_lotes,
-    "se-481-troncal-rota-sin-cola.svg": se409_cola,
-    "se-482-ruta-critica-y-ejecutores.svg": se410_dag,
-    "se-482-matriz-y-cobertura-de-defectos.svg": se410_matriz,
-    "se-482-claves-de-cache.svg": se410_cache,
-    "se-483-orden-de-las-etapas.svg": se411_orden,
-    "se-483-reglas-sobre-workflows.svg": se411_politicas,
-    "se-483-reintentos-y-defectos-intermitentes.svg": se411_reintentos,
-    "se-484-validacion-de-tokens-por-niveles.svg": se412_tokens,
-    "se-484-ventana-de-exposicion.svg": se412_ventana,
-    "se-484-detectores-de-secretos.svg": se412_escaner,
-    "se-485-estrategias-de-despliegue.svg": se413_despliegue,
-    "se-485-potencia-del-canario.svg": se413_potencia,
-    "se-485-banderas-y-combinaciones.svg": se413_banderas,
-    "se-486-orden-de-aplicacion.svg": se414_plan,
-    "se-486-estado-sin-bloqueo.svg": se414_estado,
-    "se-486-deriva-y-frecuencia-de-plan.svg": se414_deriva,
+    "se-p40-c001-vida-de-la-rama-y-conflictos.svg": se409_ramas,
+    "se-p40-c001-lotes-y-aislamiento-de-fallos.svg": se409_lotes,
+    "se-p40-c001-troncal-rota-sin-cola.svg": se409_cola,
+    "se-p40-c002-ruta-critica-y-ejecutores.svg": se410_dag,
+    "se-p40-c002-matriz-y-cobertura-de-defectos.svg": se410_matriz,
+    "se-p40-c002-claves-de-cache.svg": se410_cache,
+    "se-p40-c003-orden-de-las-etapas.svg": se411_orden,
+    "se-p40-c003-reglas-sobre-workflows.svg": se411_politicas,
+    "se-p40-c003-reintentos-y-defectos-intermitentes.svg": se411_reintentos,
+    "se-p40-c004-validacion-de-tokens-por-niveles.svg": se412_tokens,
+    "se-p40-c004-ventana-de-exposicion.svg": se412_ventana,
+    "se-p40-c004-detectores-de-secretos.svg": se412_escaner,
+    "se-p40-c005-estrategias-de-despliegue.svg": se413_despliegue,
+    "se-p40-c005-potencia-del-canario.svg": se413_potencia,
+    "se-p40-c005-banderas-y-combinaciones.svg": se413_banderas,
+    "se-p40-c006-orden-de-aplicacion.svg": se414_plan,
+    "se-p40-c006-estado-sin-bloqueo.svg": se414_estado,
+    "se-p40-c006-deriva-y-frecuencia-de-plan.svg": se414_deriva,
 }

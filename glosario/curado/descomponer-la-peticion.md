@@ -2,7 +2,7 @@
 
 ## Definición
 
-**Descomponer la petición** es separar una petición en quién la hace, qué intenta lograr, qué hace hoy, qué consecuencia sufre y qué solución propone (SE-131). La clase la resume en tres tipos de contenido: observación, inferencia y solución. Es un paso del descubrimiento de producto, previo a agrupar por necesidad y a reformular como problema.
+**Descomponer la petición** es separar una petición en quién la hace, qué intenta lograr, qué hace hoy, qué consecuencia sufre y qué solución propone (SE-P10-C011). La clase la resume en tres tipos de contenido: observación, inferencia y solución. Es un paso del descubrimiento de producto, previo a agrupar por necesidad y a reformular como problema.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una petición mezcla un actor, una intención, una solución y una consecuencia;
 
 ## Cómo funciona
 
-SE-131 lo ilustra con «un panel para ver quién no entregó». Contiene un **actor** (el docente), una **solución** (un panel), una **información deseada** (quién no entregó) y una **intención implícita** (hacer algo con esa información). Lo que falta es lo importante: qué hace hoy el docente con esa información, qué le cuesta, qué pasa si no la tiene y qué considera éxito.
+SE-P10-C011 lo ilustra con «un panel para ver quién no entregó». Contiene un **actor** (el docente), una **solución** (un panel), una **información deseada** (quién no entregó) y una **intención implícita** (hacer algo con esa información). Lo que falta es lo importante: qué hace hoy el docente con esa información, qué le cuesta, qué pasa si no la tiene y qué considera éxito.
 
 La clase aclara que descomponer **no es cuestionar a la persona**: es identificar qué partes son **observación** (tarda 40 minutos en revisar entrega por entrega), cuáles son **inferencia** (necesita un panel) y cuál es la **solución** propuesta. Las observaciones se confirman con preguntas sobre episodios pasados; las inferencias se contrastan; las soluciones se mantienen como una opción entre varias.
 
@@ -18,7 +18,7 @@ El resultado se conserva en un archivo del taller: la petición original textual
 
 ## Ejemplo
 
-Petición: «Necesito un panel para ver quién no entregó». Descomposición: actor, docente; observación, tarda 40 minutos en revisar entrega por entrega (a confirmar); inferencia, necesita ver pendientes de un vistazo; solución propuesta, panel; intención implícita, reclamar a quienes no entregaron; consecuencia si no lo tiene, entregas olvidadas. Problema reformulado: «docentes pierden 40 minutos por lote identificando entregas pendientes y reclaman tarde». Se puede confirmar con registros o entrevistas. (Caso de SE-131 completado con un desarrollo ilustrativo.)
+Petición: «Necesito un panel para ver quién no entregó». Descomposición: actor, docente; observación, tarda 40 minutos en revisar entrega por entrega (a confirmar); inferencia, necesita ver pendientes de un vistazo; solución propuesta, panel; intención implícita, reclamar a quienes no entregaron; consecuencia si no lo tiene, entregas olvidadas. Problema reformulado: «docentes pierden 40 minutos por lote identificando entregas pendientes y reclaman tarde». Se puede confirmar con registros o entrevistas. (Caso de SE-P10-C011 completado con un desarrollo ilustrativo.)
 
 ## Errores y confusiones comunes
 

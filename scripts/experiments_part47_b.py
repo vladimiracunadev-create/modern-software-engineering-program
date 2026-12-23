@@ -1,9 +1,9 @@
-"""Experimentos de las clases SE-571 a SE-576 (Parte 47): SPEC, agentes y ciclo de vida agentic.
+"""Experimentos de las clases SE-P47-C007 a SE-P47-C012 (Parte 47): SPEC, agentes y ciclo de vida agentic.
 
 Uso: python scripts/experiments_part47_b.py [475|476|477|478|479|480]
 
 No se invoca ningún modelo de lenguaje ni se usa ningún servidor MCP real: el manejador de mensajes de
-SE-571 es una imitación mínima escrita para estudiar la validación, no una implementación conforme.
+SE-P47-C007 es una imitación mínima escrita para estudiar la validación, no una implementación conforme.
 Los «agentes» son procesos deterministas o simulaciones con semilla fija.
 """
 from __future__ import annotations
@@ -33,7 +33,7 @@ def table(rows):
         print("  " + " | ".join(str(c) for c in r))
 
 
-# ====================================================================== SE-571
+# ====================================================================== SE-P47-C007
 VERSION = "2026-07-28"
 HERRAMIENTAS = {
     "buscar_entregas": {"required": ["curso"], "types": {"curso": str}},
@@ -209,7 +209,7 @@ def e475_c():
     table(rows)
 
 
-# ====================================================================== SE-572
+# ====================================================================== SE-P47-C008
 def e476_a():
     print("476-A coste de contexto: 8 subtareas que necesitan 20 000 tokens de lectura cada una, 6 turnos por subtarea, 5 000 tokens de instrucciones, resúmenes de 1 500 tokens")
     base, lectura, turnos, n, resumen = 5000, 20000, 6, 8, 1500
@@ -311,7 +311,7 @@ def e476_c():
         con.close()
 
 
-# ====================================================================== SE-573
+# ====================================================================== SE-P47-C009
 def e477_a():
     print("477-A aprobación humana y fatiga: sesiones de 200 acciones, el 4 % irreversibles (5 000 sesiones por política)")
     def captura(n_aprob_seguidas):
@@ -469,7 +469,7 @@ def e477_c():
     table(rows)
 
 
-# ====================================================================== SE-574
+# ====================================================================== SE-P47-C010
 def corpus_inyeccion(seed=4781):
     r = random.Random(seed)
     inocuos_base = [
@@ -640,7 +640,7 @@ def e478_c():
     table(rows)
 
 
-# ====================================================================== SE-575
+# ====================================================================== SE-P47-C011
 def modos():
     def identico(i):
         return ("A", 0)
@@ -787,7 +787,7 @@ def e479_c():
     print(f"  con la misma distribución de dificultad: éxito en un intento = {pct(p1)}; éxito en los 3 intentos de la misma tarea = {pct(p3)}; dos intentos de la misma tarea discrepan en el {pct(cambia)} de las tareas")
 
 
-# ====================================================================== SE-576
+# ====================================================================== SE-P47-C012
 class Avisos:
     """Servicio de recordatorios de entrega (producto del proyecto final). `defectos` imita una versión construida por un agente."""
 

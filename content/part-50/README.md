@@ -8,7 +8,7 @@ La Parte 30 trató la plataforma de datos como disciplina propia. Esta parte tom
 
 ## Antes del recorrido clase por clase
 
-Esta parte no enseña a entrenar el mejor modelo ni defiende una plataforma. Enseña a leer un sistema de aprendizaje automático como un **sistema que se degrada**, y a convertir cada riesgo en una medida: un experimento con semilla, una comprobación que puede fallar, un umbral con un motivo escrito. La primera clase fija el mapa del ciclo de vida con cuatro fallas medidas sobre el mismo modelo y el bucle de realimentación (`SE-601`). Las siguientes miden los eslabones de entrada: los datos, las etiquetas y la fuga de información (`SE-602`) y el entrenamiento que se repite y se compara contra su propio ruido (`SE-603`). Después se evalúa con la pregunta correcta (`SE-604`), se adapta un modelo base con pocos datos y se calcula el costo (`SE-605`) y se mide cuánto cuesta servirlo con lotes y bajo sobrecarga (`SE-606`). El despliegue seguro combina sombra, canary y rollback (`SE-607`) y el monitoreo decide cuándo la deriva importa y cuándo reentrenar (`SE-608`). Siguen la seguridad y la robustez (`SE-609`) y el gobierno de la IA con la regulación (`SE-610`). La parte termina con un taller que degrada y recupera el modelo (`SE-611`) y un proyecto con una puerta de liberación que se ejecuta (`SE-612`).
+Esta parte no enseña a entrenar el mejor modelo ni defiende una plataforma. Enseña a leer un sistema de aprendizaje automático como un **sistema que se degrada**, y a convertir cada riesgo en una medida: un experimento con semilla, una comprobación que puede fallar, un umbral con un motivo escrito. La primera clase fija el mapa del ciclo de vida con cuatro fallas medidas sobre el mismo modelo y el bucle de realimentación (`SE-P50-C001`). Las siguientes miden los eslabones de entrada: los datos, las etiquetas y la fuga de información (`SE-P50-C002`) y el entrenamiento que se repite y se compara contra su propio ruido (`SE-P50-C003`). Después se evalúa con la pregunta correcta (`SE-P50-C004`), se adapta un modelo base con pocos datos y se calcula el costo (`SE-P50-C005`) y se mide cuánto cuesta servirlo con lotes y bajo sobrecarga (`SE-P50-C006`). El despliegue seguro combina sombra, canary y rollback (`SE-P50-C007`) y el monitoreo decide cuándo la deriva importa y cuándo reentrenar (`SE-P50-C008`). Siguen la seguridad y la robustez (`SE-P50-C009`) y el gobierno de la IA con la regulación (`SE-P50-C010`). La parte termina con un taller que degrada y recupera el modelo (`SE-P50-C011`) y un proyecto con una puerta de liberación que se ejecuta (`SE-P50-C012`).
 
 ```mermaid
 flowchart LR
@@ -40,14 +40,14 @@ Podrás medir la evasión, la puerta trasera, la copia de un modelo y la inferen
 
 ## Prerrequisitos enlazados
 
-- [Parte 24 — Software especializado y dominios](../../classes/part-24-software-especializado-y-dominios/): el aprendizaje automático como componente de producto (`SE-291`) y la ingeniería de datos (`SE-290`).
-- [Parte 35 — Estrategia y técnicas de prueba](../../classes/part-35-estrategia-y-tecnicas-de-prueba/): pruebas por riesgo (`SE-421`), datos deterministas (`SE-428`) y mutación y generación de casos (`SE-426`).
-- [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): atributos medibles (`SE-433`), latencia y saturación (`SE-436`), tiempos de espera y reintentos (`SE-438`) y degradación (`SE-439`).
-- [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): modelos de amenaza (`SE-457`), validación de entrada (`SE-460`), privacidad por diseño (`SE-463`) y cumplimiento y evidencia (`SE-466`).
-- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): SLO y alertas (`SE-497`, `SE-498`), runbooks (`SE-499`), incidentes y postmortems (`SE-500`, `SE-501`).
-- [Parte 46 — Desarrollo de software asistido por IA](../../classes/part-46-desarrollo-de-software-asistido-por-ia/): capacidades y límites de los modelos generativos (`SE-553`) y evaluaciones de exactitud, utilidad, costo y latencia (`SE-561`).
-- [Parte 49 — Patrones agénticos y sistemas con LLM](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/): evaluaciones y LLMOps (`SE-597`) y costo, latencia y seguridad de sistemas con LLM (`SE-598`).
-- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): el contrato de un producto de datos (`SE-343`) y el caso conductor *Avisos*.
+- [Parte 24 — Software especializado y dominios](../../classes/part-24-software-especializado-y-dominios/): el aprendizaje automático como componente de producto (`SE-P24-C003`) y la ingeniería de datos (`SE-P24-C002`).
+- [Parte 35 — Estrategia y técnicas de prueba](../../classes/part-35-estrategia-y-tecnicas-de-prueba/): pruebas por riesgo (`SE-P35-C001`), datos deterministas (`SE-P35-C008`) y mutación y generación de casos (`SE-P35-C006`).
+- [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): atributos medibles (`SE-P36-C001`), latencia y saturación (`SE-P36-C004`), tiempos de espera y reintentos (`SE-P36-C006`) y degradación (`SE-P36-C007`).
+- [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): modelos de amenaza (`SE-P38-C001`), validación de entrada (`SE-P38-C004`), privacidad por diseño (`SE-P38-C007`) y cumplimiento y evidencia (`SE-P38-C010`).
+- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): SLO y alertas (`SE-P41-C005`, `SE-P41-C006`), runbooks (`SE-P41-C007`), incidentes y postmortems (`SE-P41-C008`, `SE-P41-C009`).
+- [Parte 46 — Desarrollo de software asistido por IA](../../classes/part-46-desarrollo-de-software-asistido-por-ia/): capacidades y límites de los modelos generativos (`SE-P46-C001`) y evaluaciones de exactitud, utilidad, costo y latencia (`SE-P46-C009`).
+- [Parte 49 — Patrones agénticos y sistemas con LLM](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/): evaluaciones y LLMOps (`SE-P49-C009`) y costo, latencia y seguridad de sistemas con LLM (`SE-P49-C010`).
+- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): el contrato de un producto de datos (`SE-P28-C007`) y el caso conductor *Avisos*.
 - Python 3.11+ y terminal, con numpy 2.4.4 y scikit-learn 1.8.0 (`scripts/requirements-part46.txt`); los experimentos no necesitan GPU y escriben solo en directorios temporales.
 
 ## Bloques y progresión
@@ -61,13 +61,13 @@ Podrás medir la evasión, la puerta trasera, la copia de un modelo y la inferen
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9, numpy 2.4.4 y scikit-learn 1.8.0 en Windows 11; los recuentos y las métricas con semilla fija 46 se repiten idénticos en las mismas versiones y los tiempos de reloj varían entre equipos. **No se invocó ningún modelo de lenguaje, no se usó ninguna GPU, no se ejecutó ninguna herramienta de terceros (MLflow, Feast, Triton, KServe, Evidently, bibliotecas de equidad o de ataque) y no se evaluó ningún sistema real.** Lo que se ejecutó es código propio de la parte con numpy y scikit-learn. La parte se ejecutó solo en Windows; no se repitió en Linux.
 
-Los experimentos son: un boosting de gradiente con cuatro fallas inyectadas en servicio, una regla de base y un bucle de realimentación con un efecto supuesto del recordatorio (`SE-601`); una característica construida con la etiqueta, un barrido de ruido de etiquetas del 0 al 40 %, una unión puntual sobre 5 000 eventos y dos definiciones de una característica (`SE-602`); 40 semillas y 40 muestras de 500 filas, 60 comparaciones pareadas de dos configuraciones, un optimismo de selección con 40 repeticiones por cada uno de cuatro números de candidatos y un registro de corrida con huellas (`SE-603`); una prevalencia baja contra un clasificador trivial, un umbral por costo, la calibración con y sin recalibración isotónica, dos grupos con una brecha de prevalencia, intervalos con bootstrap de 200 repeticiones y una validación aleatoria frente a una temporal (`SE-604`); un modelo base, tres estrategias a cinco tamaños de datos, el olvido, el conteo de parámetros de una adaptación de rango bajo y la aritmética de cómputo con la regla de seis operaciones por parámetro y por token (`SE-605`); una red de tres capas medida para lotes de 1 a 1 024, un lote dinámico simulado con 40 000 llegadas de Poisson con tres cargas, tres precisiones de pesos y la carga de un bosque serializado (`SE-606`).
+Los experimentos son: un boosting de gradiente con cuatro fallas inyectadas en servicio, una regla de base y un bucle de realimentación con un efecto supuesto del recordatorio (`SE-P50-C001`); una característica construida con la etiqueta, un barrido de ruido de etiquetas del 0 al 40 %, una unión puntual sobre 5 000 eventos y dos definiciones de una característica (`SE-P50-C002`); 40 semillas y 40 muestras de 500 filas, 60 comparaciones pareadas de dos configuraciones, un optimismo de selección con 40 repeticiones por cada uno de cuatro números de candidatos y un registro de corrida con huellas (`SE-P50-C003`); una prevalencia baja contra un clasificador trivial, un umbral por costo, la calibración con y sin recalibración isotónica, dos grupos con una brecha de prevalencia, intervalos con bootstrap de 200 repeticiones y una validación aleatoria frente a una temporal (`SE-P50-C004`); un modelo base, tres estrategias a cinco tamaños de datos, el olvido, el conteo de parámetros de una adaptación de rango bajo y la aritmética de cómputo con la regla de seis operaciones por parámetro y por token (`SE-P50-C005`); una red de tres capas medida para lotes de 1 a 1 024, un lote dinámico simulado con 40 000 llegadas de Poisson con tres cargas, tres precisiones de pesos y la carga de un bosque serializado (`SE-P50-C006`).
 
-Siguen un candidato con una anomalía de etiquetado sembrada en un segmento, su ejecución en sombra, la potencia de un canary con 400 repeticiones por celda, una exposición estimada y un rollback por puntero con huellas (`SE-607`); el PSI y la prueba KS con 300 ventanas por celda, una deriva de concepto y cuatro políticas de reentrenamiento durante 44 semanas (`SE-608`); una evasión lineal exacta y de caja negra, una puerta trasera con cinco fracciones de envenenamiento, la copia de un modelo con cuatro presupuestos de consultas, la inferencia de pertenencia contra dos bosques y una validación de entrada (`SE-609`); un triaje con reglas sobre ocho usos inventados, una lista de verificación de 20 elementos en cuatro estados, dos políticas de umbral por grupo y un registro encadenado de 5 000 decisiones (`SE-610`); catorce días simulados con cuatro fallas inyectadas, cuatro monitores y tres mitigaciones (`SE-611`); y un paquete de un proyecto en directorios temporales con once comprobaciones sobre archivos reales y cuatro variantes (`SE-612`).
+Siguen un candidato con una anomalía de etiquetado sembrada en un segmento, su ejecución en sombra, la potencia de un canary con 400 repeticiones por celda, una exposición estimada y un rollback por puntero con huellas (`SE-P50-C007`); el PSI y la prueba KS con 300 ventanas por celda, una deriva de concepto y cuatro políticas de reentrenamiento durante 44 semanas (`SE-P50-C008`); una evasión lineal exacta y de caja negra, una puerta trasera con cinco fracciones de envenenamiento, la copia de un modelo con cuatro presupuestos de consultas, la inferencia de pertenencia contra dos bosques y una validación de entrada (`SE-P50-C009`); un triaje con reglas sobre ocho usos inventados, una lista de verificación de 20 elementos en cuatro estados, dos políticas de umbral por grupo y un registro encadenado de 5 000 decisiones (`SE-P50-C010`); catorce días simulados con cuatro fallas inyectadas, cuatro monitores y tres mitigaciones (`SE-P50-C011`); y un paquete de un proyecto en directorios temporales con once comprobaciones sobre archivos reales y cuatro variantes (`SE-P50-C012`).
 
-Los parámetros (las seis características y su generador, las magnitudes de las fallas y de las derivas, el efecto del recordatorio, los candidatos, los costos de cada error, el grupo y su brecha, la anomalía de etiquetado, las llegadas y el tiempo de servicio interpolado, los umbrales de los monitores, las reglas del triaje, la lista de verificación y los umbrales de la puerta) son construcciones del autor. Ninguna cifra es una medición de un sistema de producción: los tiempos son de una CPU de escritorio compartida y varían, y las simulaciones son modelos con supuestos declarados. El precio por hora de `SE-606`, el rendimiento sostenido de 10¹⁴ operaciones por segundo de `SE-605` y las 3 horas de decisión de `SE-611` son supuestos, no hechos.
+Los parámetros (las seis características y su generador, las magnitudes de las fallas y de las derivas, el efecto del recordatorio, los candidatos, los costos de cada error, el grupo y su brecha, la anomalía de etiquetado, las llegadas y el tiempo de servicio interpolado, los umbrales de los monitores, las reglas del triaje, la lista de verificación y los umbrales de la puerta) son construcciones del autor. Ninguna cifra es una medición de un sistema de producción: los tiempos son de una CPU de escritorio compartida y varían, y las simulaciones son modelos con supuestos declarados. El precio por hora de `SE-P50-C006`, el rendimiento sostenido de 10¹⁴ operaciones por segundo de `SE-P50-C005` y las 3 horas de decisión de `SE-P50-C011` son supuestos, no hechos.
 
-Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano ni costo económico de una organización; no se evaluó ninguna plataforma de MLOps, de almacén de características, de servicio de modelos, de monitoreo ni de gobierno; no se entrenó ni se ajustó ningún modelo de lenguaje; no se comprobó que ninguna práctica mejore un sistema real más allá de los mecanismos ejecutados; y las referencias a normas son descripciones por fuente oficial. El triaje de riesgo, la lista de verificación y el expediente de gobierno de `SE-610` no son una clasificación jurídica ni una evaluación de conformidad con el reglamento europeo, con ISO/IEC 42001 o con el marco del NIST. No se reproduce texto protegido de ninguna norma. Una revisión editorial y jurídica humana independiente de la parte sigue pendiente.
+Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano ni costo económico de una organización; no se evaluó ninguna plataforma de MLOps, de almacén de características, de servicio de modelos, de monitoreo ni de gobierno; no se entrenó ni se ajustó ningún modelo de lenguaje; no se comprobó que ninguna práctica mejore un sistema real más allá de los mecanismos ejecutados; y las referencias a normas son descripciones por fuente oficial. El triaje de riesgo, la lista de verificación y el expediente de gobierno de `SE-P50-C010` no son una clasificación jurídica ni una evaluación de conformidad con el reglamento europeo, con ISO/IEC 42001 o con el marco del NIST. No se reproduce texto protegido de ninguna norma. Una revisión editorial y jurídica humana independiente de la parte sigue pendiente.
 
 ## Guía razonada clase por clase
 
@@ -75,79 +75,79 @@ Lo que **no se hizo**: no se midió ningún equipo, esfuerzo humano ni costo eco
 
 ### Bloque 1 — El sistema y sus entradas
 
-#### SE-601 — Ciclo de vida de ML y por qué falla en producción
+#### SE-P50-C001 — Ciclo de vida de ML y por qué falla en producción
 
 Un sistema de aprendizaje automático falla casi siempre fuera del modelo. La clase mapea diez eslabones, mide cuatro fallas con el mismo modelo (una unidad distinta, una deriva de covariables, una deriva de concepto y un historial que llega en cero), compara con una regla de base y muestra cómo las decisiones del modelo contaminan las etiquetas con que se reentrena.
 
-El estudiante entrega el mapa de diez eslabones de un sistema suyo con dueño, modo de fallo y señal, y el diseño de un grupo de control. `SE-602` abre el primer eslabón.
+El estudiante entrega el mapa de diez eslabones de un sistema suyo con dueño, modo de fallo y señal, y el diseño de un grupo de control. `SE-P50-C002` abre el primer eslabón.
 
-#### SE-602 — Datos de entrenamiento, etiquetas y feature stores
+#### SE-P50-C002 — Datos de entrenamiento, etiquetas y feature stores
 
 Los datos son un producto con defectos propios. La clase mide una característica construida con la etiqueta (la mejor puntuación fuera de línea, la peor en servicio), el límite que fija el ruido de las etiquetas, una unión puntual en el tiempo frente a una ingenua y la divergencia entre dos implementaciones de la misma característica.
 
-El estudiante entrega el contrato de datos de un modelo con la etiqueta y su retraso, la disponibilidad de cada característica y una prueba de paridad. `SE-603` toma esos datos y entrena.
+El estudiante entrega el contrato de datos de un modelo con la etiqueta y su retraso, la disponibilidad de cada característica y una prueba de paridad. `SE-P50-C003` toma esos datos y entrena.
 
-#### SE-603 — Experimentos y entrenamiento reproducible
+#### SE-P50-C003 — Experimentos y entrenamiento reproducible
 
 Una mejora que cabe en el ruido no es una mejora. La clase fija una corrida con huellas, mide la dispersión por semilla y por muestra con 500 filas, cuenta cuántas veces gana una configuración que en promedio es peor y estima el optimismo de elegir el mejor entre muchos con una validación pequeña.
 
-El estudiante entrega el registro de una corrida y la regla con que declara que una configuración supera a otra. `SE-604` evalúa el modelo elegido.
+El estudiante entrega el registro de una corrida y la regla con que declara que una configuración supera a otra. `SE-P50-C004` evalúa el modelo elegido.
 
 ### Bloque 2 — Evaluar, adaptar y servir
 
-#### SE-604 — Evaluación, sesgos y validación de modelos
+#### SE-P50-C004 — Evaluación, sesgos y validación de modelos
 
 La métrica sigue a la decisión. La clase muestra la exactitud que engaña con una prevalencia del 2,8 %, deriva el umbral que minimiza el costo, mide la calibración, desglosa las tasas por grupo, explica por qué las definiciones de equidad compiten y da el ancho del intervalo según el tamaño de la evaluación.
 
-El estudiante entrega el informe de evaluación con costo, umbral, calibración, tasas por grupo e intervalo. `SE-605` adapta el modelo a una población nueva.
+El estudiante entrega el informe de evaluación con costo, umbral, calibración, tasas por grupo e intervalo. `SE-P50-C005` adapta el modelo a una población nueva.
 
-#### SE-605 — Ajuste fino, adaptación y costo
+#### SE-P50-C005 — Ajuste fino, adaptación y costo
 
 Adaptar un modelo no es gratis ni siempre mejor. La clase compara no adaptar, ajustar un modelo base y entrenar desde cero con 50 a 20 000 filas, mide el olvido en la población original, cuenta los parámetros de una adaptación de rango bajo y calcula el cómputo de entrenamiento con una regla publicada y supuestos explícitos.
 
-El estudiante entrega la decisión de adaptación con la línea base, la curva de datos, el olvido y el costo. `SE-606` sirve el modelo elegido.
+El estudiante entrega la decisión de adaptación con la línea base, la curva de datos, el olvido y el costo. `SE-P50-C006` sirve el modelo elegido.
 
-#### SE-606 — Servir modelos: latencia, lotes y GPU
+#### SE-P50-C006 — Servir modelos: latencia, lotes y GPU
 
 Un servicio de modelos se dimensiona con mediciones. La clase mide el costo por petición contra el tamaño del lote, simula un lote dinámico con carga normal y con sobrecarga, mide la cuantización y la carga de un modelo, y calcula el costo por millón de predicciones con una fórmula y un precio supuesto.
 
-El estudiante entrega el plan de servicio con la curva de lote, la espera máxima, la política de sobrecarga y el costo. `SE-607` cambia el modelo sin parar el servicio.
+El estudiante entrega el plan de servicio con la curva de lote, la espera máxima, la política de sobrecarga y el costo. `SE-P50-C007` cambia el modelo sin parar el servicio.
 
 ### Bloque 3 — Operar y defender
 
-#### SE-607 — Despliegue seguro de modelos: shadow, canary y rollback
+#### SE-P50-C007 — Despliegue seguro de modelos: shadow, canary y rollback
 
 El promedio aprueba lo que un segmento sufre. La clase despliega un candidato que mejora el error global y rompe un segmento, lo ve en sombra sin etiquetas, calcula la potencia de un canary según fracción y días, estima las decisiones erróneas expuestas por cada estrategia y mide un rollback que restaura las predicciones exactas.
 
-El estudiante entrega el plan de despliegue con segmentos, guardas, potencia, rollback ensayado y criterios de parada. `SE-608` vigila el modelo desplegado.
+El estudiante entrega el plan de despliegue con segmentos, guardas, potencia, rollback ensayado y criterios de parada. `SE-P50-C008` vigila el modelo desplegado.
 
-#### SE-608 — Monitoreo, deriva y reentrenamiento
+#### SE-P50-C008 — Monitoreo, deriva y reentrenamiento
 
 Vigilar las entradas no es vigilar la calidad. La clase mide falsas alarmas y sensibilidad del PSI según la ventana, demuestra que una deriva de concepto no se ve en las entradas y compara cuatro políticas de reentrenamiento durante 44 semanas de deriva.
 
-El estudiante entrega el plan de monitoreo con las tres capas de señales, la política de reentrenamiento y la prueba de cada alerta. `SE-609` trata la deriva deliberada.
+El estudiante entrega el plan de monitoreo con las tres capas de señales, la política de reentrenamiento y la prueba de cada alerta. `SE-P50-C009` trata la deriva deliberada.
 
-#### SE-609 — Seguridad y robustez de sistemas de ML
+#### SE-P50-C009 — Seguridad y robustez de sistemas de ML
 
 Un modelo preciso no es robusto ni un modelo cerrado es seguro. La clase mide la evasión de un modelo lineal y de uno de caja negra, la puerta trasera implantada con pocas filas, la copia de un modelo preguntando y la señal de pertenencia de un modelo que memoriza, y prueba una validación de entrada.
 
-El estudiante entrega el modelo de amenazas con las cinco amenazas medidas, las defensas y la prueba negativa de cada una. `SE-610` reúne la evidencia bajo marcos de gobierno.
+El estudiante entrega el modelo de amenazas con las cinco amenazas medidas, las defensas y la prueba negativa de cada una. `SE-P50-C010` reúne la evidencia bajo marcos de gobierno.
 
-#### SE-610 — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF
+#### SE-P50-C010 — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF
 
 El nivel de obligación depende del uso y la evidencia se construye desde el diseño. La clase aplica un triaje provisional con reglas a ocho usos, mide la completitud de la documentación por área, compara las tasas por grupo con dos políticas de umbral y construye un registro encadenado que delata la alteración, sin sustituir una revisión jurídica.
 
-El estudiante entrega un expediente de gobierno provisional con inventario, triaje, tabla de evidencia con brechas y registro verificable. `SE-611` somete el sistema a un ensayo.
+El estudiante entrega un expediente de gobierno provisional con inventario, triaje, tabla de evidencia con brechas y registro verificable. `SE-P50-C011` somete el sistema a un ensayo.
 
 ### Bloque 4 — Ensayar y entregar
 
-#### SE-611 — Taller: degradar y recuperar un modelo
+#### SE-P50-C011 — Taller: degradar y recuperar un modelo
 
 Un monitor que nunca se ha disparado es una hipótesis. El taller inyecta cuatro fallas en 14 días simulados, mide cuándo alerta cada uno de cuatro monitores, calcula las decisiones expuestas hasta mitigar y compara tres respuestas a la falla de unidad, con un resultado incómodo: caer a la regla fue peor que el modelo degradado.
 
-El estudiante entrega la matriz falla por monitor, la medida de cada mitigación, el runbook y un postmortem con acciones. `SE-612` convierte todo en una puerta.
+El estudiante entrega la matriz falla por monitor, la medida de cada mitigación, el runbook y un postmortem con acciones. `SE-P50-C012` convierte todo en una puerta.
 
-#### SE-612 — Proyecto: sistema de ML operable con evidencia
+#### SE-P50-C012 — Proyecto: sistema de ML operable con evidencia
 
 Operable significa comprobable. El proyecto reúne manifiesto, ficha, runbook, canary, modelo anterior y monitor en un paquete con una puerta de once comprobaciones que lee archivos reales, y la prueba con tres variantes defectuosas que debe bloquear con el motivo exacto.
 
@@ -157,18 +157,18 @@ El estudiante entrega su paquete con la puerta, las variantes y la lista de lo q
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-601](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-601-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/) | Ciclo de vida de ML y por qué falla en producción | Entrega el mapa de diez eslabones de un sistema suyo con dueño, modo de fallo y señal, y el diseño de un grupo de control |
-| [SE-602](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-602-datos-de-entrenamiento-etiquetas-y-feature-stores/) | Datos de entrenamiento, etiquetas y feature stores | Entrega el contrato de datos de un modelo con la etiqueta y su retraso, la disponibilidad de cada característica y una prueba de paridad |
-| [SE-603](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-603-experimentos-y-entrenamiento-reproducible/) | Experimentos y entrenamiento reproducible | Entrega el registro de una corrida y la regla con que declara que una configuración supera a otra |
-| [SE-604](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-604-evaluacion-sesgos-y-validacion-de-modelos/) | Evaluación, sesgos y validación de modelos | Entrega el informe de evaluación con costo, umbral, calibración, tasas por grupo e intervalo |
-| [SE-605](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-605-ajuste-fino-adaptacion-y-costo/) | Ajuste fino, adaptación y costo | Entrega la decisión de adaptación con la línea base, la curva de datos, el olvido y el costo |
-| [SE-606](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-606-servir-modelos-latencia-lotes-y-gpu/) | Servir modelos: latencia, lotes y GPU | Entrega el plan de servicio con la curva de lote, la espera máxima, la política de sobrecarga y el costo |
-| [SE-607](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-607-despliegue-seguro-de-modelos-shadow-canary-y-rollback/) | Despliegue seguro de modelos: shadow, canary y rollback | Entrega el plan de despliegue con segmentos, guardas, potencia, rollback ensayado y criterios de parada |
-| [SE-608](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-608-monitoreo-deriva-y-reentrenamiento/) | Monitoreo, deriva y reentrenamiento | Entrega el plan de monitoreo con las tres capas de señales, la política de reentrenamiento y la prueba de cada alerta |
-| [SE-609](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-609-seguridad-y-robustez-de-sistemas-de-ml/) | Seguridad y robustez de sistemas de ML | Entrega el modelo de amenazas con las cinco amenazas medidas, las defensas y la prueba negativa de cada una |
-| [SE-610](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/) | Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF | Entrega un expediente de gobierno provisional con inventario, triaje, tabla de evidencia con brechas y registro verificable |
-| [SE-611](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/) | Taller: degradar y recuperar un modelo | Entrega la matriz falla por monitor, la medida de cada mitigación, el runbook y un postmortem con acciones |
-| [SE-612](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-612-proyecto-sistema-de-ml-operable-con-evidencia/) | Proyecto: sistema de ML operable con evidencia | Entrega su paquete con la puerta, las variantes y la lista de lo que la puerta no ve |
+| [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/) | Ciclo de vida de ML y por qué falla en producción | Entrega el mapa de diez eslabones de un sistema suyo con dueño, modo de fallo y señal, y el diseño de un grupo de control |
+| [SE-P50-C002](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c002-datos-de-entrenamiento-etiquetas-y-feature-stores/) | Datos de entrenamiento, etiquetas y feature stores | Entrega el contrato de datos de un modelo con la etiqueta y su retraso, la disponibilidad de cada característica y una prueba de paridad |
+| [SE-P50-C003](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c003-experimentos-y-entrenamiento-reproducible/) | Experimentos y entrenamiento reproducible | Entrega el registro de una corrida y la regla con que declara que una configuración supera a otra |
+| [SE-P50-C004](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c004-evaluacion-sesgos-y-validacion-de-modelos/) | Evaluación, sesgos y validación de modelos | Entrega el informe de evaluación con costo, umbral, calibración, tasas por grupo e intervalo |
+| [SE-P50-C005](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c005-ajuste-fino-adaptacion-y-costo/) | Ajuste fino, adaptación y costo | Entrega la decisión de adaptación con la línea base, la curva de datos, el olvido y el costo |
+| [SE-P50-C006](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c006-servir-modelos-latencia-lotes-y-gpu/) | Servir modelos: latencia, lotes y GPU | Entrega el plan de servicio con la curva de lote, la espera máxima, la política de sobrecarga y el costo |
+| [SE-P50-C007](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c007-despliegue-seguro-de-modelos-shadow-canary-y-rollback/) | Despliegue seguro de modelos: shadow, canary y rollback | Entrega el plan de despliegue con segmentos, guardas, potencia, rollback ensayado y criterios de parada |
+| [SE-P50-C008](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c008-monitoreo-deriva-y-reentrenamiento/) | Monitoreo, deriva y reentrenamiento | Entrega el plan de monitoreo con las tres capas de señales, la política de reentrenamiento y la prueba de cada alerta |
+| [SE-P50-C009](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c009-seguridad-y-robustez-de-sistemas-de-ml/) | Seguridad y robustez de sistemas de ML | Entrega el modelo de amenazas con las cinco amenazas medidas, las defensas y la prueba negativa de cada una |
+| [SE-P50-C010](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/) | Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF | Entrega un expediente de gobierno provisional con inventario, triaje, tabla de evidencia con brechas y registro verificable |
+| [SE-P50-C011](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/) | Taller: degradar y recuperar un modelo | Entrega la matriz falla por monitor, la medida de cada mitigación, el runbook y un postmortem con acciones |
+| [SE-P50-C012](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c012-proyecto-sistema-de-ml-operable-con-evidencia/) | Proyecto: sistema de ML operable con evidencia | Entrega su paquete con la puerta, las variantes y la lista de lo que la puerta no ve |
 
 ## Fuentes
 
@@ -189,7 +189,7 @@ Las fuentes se vinculan también dentro de cada clase. Definen vocabulario y des
 - cada clase conecta mecanismo, medida y límite en una conclusión revisable;
 - cada medida puede reproducirse desde un checkout limpio con las mismas semillas y versiones fijadas, salvo las lecturas de reloj, que declaran por qué no;
 - ninguna afirmación sobre una organización, una herramienta de terceros, una plataforma o el efecto real de una práctica se apoya en una simulación o en un modelo de juguete;
-- ninguna comprobación de la puerta de `SE-612` lee un indicador declarado: cada una abre un archivo y calcula, y se prueba con una variante defectuosa;
+- ninguna comprobación de la puerta de `SE-P50-C012` lee un indicador declarado: cada una abre un archivo y calcula, y se prueba con una variante defectuosa;
 - el material de gobierno se declara provisional y no sustituye una revisión jurídica.
 
 [Volver al índice de clases](../../classes/README.md)

@@ -30,13 +30,13 @@ El diagrama se lee de izquierda a derecha y no es un proceso obligatorio. El ret
 
 ## Resultados acumulativos
 
-Podrás escribir un estado estable como una salida medible con su ventana y su banda, medir el ruido de un indicador sano según la ventana, calcular cuántas ventanas sanas refuta cada una de tres reglas, estimar la potencia de ver un efecto de 0,6 puntos y escribir una hipótesis con regla de refutación (`SE-505`); calcular el costo de un experimento en peticiones dañadas, estimar el radio mínimo que detecta un efecto con grupo de control, comparar cuatro condiciones de aborto ante una falla que empeora y escribir la especificación de un experimento con reversión probada (`SE-506`); comparar cinco configuraciones de un cliente (espera de 5 s, reintentos sin pausa, espera corta con reintentos con azar y dos cortacircuitos) frente a seis fallas de red, latencia y dependencias, reconocer un fallo metaestable que persiste 60 s tras terminar la falla, medir los intentos por petición que amplifican la carga y detectar cuándo un cortacircuitos sensible convierte 30 % de errores en 13 % de calidad completa (`SE-507`);
+Podrás escribir un estado estable como una salida medible con su ventana y su banda, medir el ruido de un indicador sano según la ventana, calcular cuántas ventanas sanas refuta cada una de tres reglas, estimar la potencia de ver un efecto de 0,6 puntos y escribir una hipótesis con regla de refutación (`SE-P42-C001`); calcular el costo de un experimento en peticiones dañadas, estimar el radio mínimo que detecta un efecto con grupo de control, comparar cuatro condiciones de aborto ante una falla que empeora y escribir la especificación de un experimento con reversión probada (`SE-P42-C002`); comparar cinco configuraciones de un cliente (espera de 5 s, reintentos sin pausa, espera corta con reintentos con azar y dos cortacircuitos) frente a seis fallas de red, latencia y dependencias, reconocer un fallo metaestable que persiste 60 s tras terminar la falla, medir los intentos por petición que amplifican la carga y detectar cuándo un cortacircuitos sensible convierte 30 % de errores en 13 % de calidad completa (`SE-P42-C003`);
 
-clasificar fallas por mecanismo (red, recursos, dependencias, reloj, discos y procesos), leer la huella de seis fallas en cuatro señales y encontrar las indistinguibles, calcular los tokens rechazados por un desfase de reloj según la tolerancia y comparar el registro síncrono y el asíncrono ante una parada de disco (`SE-508`); medir con sockets reales qué ve un cliente de 300 ms ante 50, 200 y 400 ms de latencia, un reinicio y un silencio, clasificar herramientas por la capa en que actúan (conexión, orquestador de Kubernetes, servicio de nube, instancia) y separar lo medido de lo documentado (`SE-509`); calcular las escrituras confirmadas perdidas al conmutar con replicación asíncrona, las lecturas obsoletas según el retraso de la réplica y la exactitud de un modelo con características ausentes, obsoletas o sustituidas por una regla de reserva (`SE-510`);
+clasificar fallas por mecanismo (red, recursos, dependencias, reloj, discos y procesos), leer la huella de seis fallas en cuatro señales y encontrar las indistinguibles, calcular los tokens rechazados por un desfase de reloj según la tolerancia y comparar el registro síncrono y el asíncrono ante una parada de disco (`SE-P42-C004`); medir con sockets reales qué ve un cliente de 300 ms ante 50, 200 y 400 ms de latencia, un reinicio y un silencio, clasificar herramientas por la capa en que actúan (conexión, orquestador de Kubernetes, servicio de nube, instancia) y separar lo medido de lo documentado (`SE-P42-C005`); calcular las escrituras confirmadas perdidas al conmutar con replicación asíncrona, las lecturas obsoletas según el retraso de la réplica y la exactitud de un modelo con características ausentes, obsoletas o sustituidas por una regla de reserva (`SE-P42-C006`);
 
-diseñar un día de práctica con roles, reglas y aborto, clasificar los defectos que encuentra y comparar cuatro programas de práctica por defectos latentes y por la edad con que salen a la luz (`SE-511`); detectar siete cambios de configuración con una lectura estática y con una suite de cuatro escenarios deterministas, medir las falsas alarmas, reconocer las regresiones tapadas por otra protección y situar el experimento continuo en producción (`SE-512`); calcular el costo de un programa de experimentos contra un presupuesto de error, medir quién carga con el daño al elegir por petición o por cliente y escribir una compuerta de decisión y una política de permisos (`SE-513`); calcular cuántos ensayos sostienen una tasa de fallas, clasificar controles de seguridad con distintos números de ensayos y medir la exposición tras revocar una credencial según la vigencia de una caché (`SE-514`);
+diseñar un día de práctica con roles, reglas y aborto, clasificar los defectos que encuentra y comparar cuatro programas de práctica por defectos latentes y por la edad con que salen a la luz (`SE-P42-C007`); detectar siete cambios de configuración con una lectura estática y con una suite de cuatro escenarios deterministas, medir las falsas alarmas, reconocer las regresiones tapadas por otra protección y situar el experimento continuo en producción (`SE-P42-C008`); calcular el costo de un programa de experimentos contra un presupuesto de error, medir quién carga con el daño al elegir por petición o por cliente y escribir una compuerta de decisión y una política de permisos (`SE-P42-C009`); calcular cuántos ensayos sostienen una tasa de fallas, clasificar controles de seguridad con distintos números de ensayos y medir la exposición tras revocar una credencial según la vigencia de una caché (`SE-P42-C010`);
 
-calcular la carga de las regiones que sobreviven a una evacuación, encontrar el umbral de saturación entre un experimento difuso y uno concentrado y ejecutar un experimento acotado con control, aborto y las ocho precondiciones de un primer experimento en producción (`SE-515`); y validar especificaciones de experimento frente a 360 mutaciones, ejecutar un ciclo con grupo de control y huella reproducible y entregar un programa con catálogo, especificaciones, política, validador, resultados, remediación y límites (`SE-516`).
+calcular la carga de las regiones que sobreviven a una evacuación, encontrar el umbral de saturación entre un experimento difuso y uno concentrado y ejecutar un experimento acotado con control, aborto y las ocho precondiciones de un primer experimento en producción (`SE-P42-C011`); y validar especificaciones de experimento frente a 360 mutaciones, ejecutar un ciclo con grupo de control y huella reproducible y entregar un programa con catálogo, especificaciones, política, validador, resultados, remediación y límites (`SE-P42-C012`).
 
 Al finalizar podrás defender un programa de experimentos de caos con sus hipótesis, su estado estable, su radio y su aborto, su catálogo de fallas, su día de práctica, su etapa de pipeline, sus experimentos de datos, su gobernanza, sus criterios de evidencia, un validador, una huella reproducible, un plan de remediación y una lista de lo que ningún validador ve, y podrás indicar qué parte de tu conclusión es observación, cuál es inferencia y cuál es suposición.
 
@@ -48,7 +48,7 @@ Al finalizar podrás defender un programa de experimentos de caos con sus hipót
 - [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): percentiles, colas, reintentos, cortacircuitos, bulkheads y recuperación.
 - [Parte 40 — CI/CD, IaC y platform engineering](../../classes/part-40-ci-cd-iac-y-platform-engineering/): camino a producción, gates y credenciales efímeras.
 - [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): señales, objetivos, alertas, incidentes y continuidad.
-- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar y datos sintéticos, salvo la medición de sockets locales de `SE-509`, que es una lectura real del equipo.
+- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar y datos sintéticos, salvo la medición de sockets locales de `SE-P42-C005`, que es una lectura real del equipo.
 
 ## Bloques y progresión
 
@@ -60,9 +60,9 @@ Al finalizar podrás defender un programa de experimentos de caos con sus hipót
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y casi todos los experimentos corren en **tiempo virtual** sobre un simulador de eventos discretos de un cliente con espera, reintentos y cortacircuitos frente a una dependencia con hilos y cola: no hay reloj, red ni servidor reales, y las salidas de esos experimentos fueron idénticas en ambos sistemas, cifra por cifra. Hay una excepción intencional: la **medición de sockets locales** de `SE-509` (un proxy propio de unas 80 líneas, un servidor HTTP local y un cliente con espera de 300 ms, con 30 peticiones secuenciales por escenario) usa relojes y conexiones reales; sus conteos de éxitos se repiten y sus milisegundos varían unos puntos entre ejecuciones y sistemas, y por eso la figura usa los valores medidos el 23 de noviembre de 2026 en Windows 11 y los declara como tales.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y casi todos los experimentos corren en **tiempo virtual** sobre un simulador de eventos discretos de un cliente con espera, reintentos y cortacircuitos frente a una dependencia con hilos y cola: no hay reloj, red ni servidor reales, y las salidas de esos experimentos fueron idénticas en ambos sistemas, cifra por cifra. Hay una excepción intencional: la **medición de sockets locales** de `SE-P42-C005` (un proxy propio de unas 80 líneas, un servidor HTTP local y un cliente con espera de 300 ms, con 30 peticiones secuenciales por escenario) usa relojes y conexiones reales; sus conteos de éxitos se repiten y sus milisegundos varían unos puntos entre ejecuciones y sistemas, y por eso la figura usa los valores medidos el 23 de noviembre de 2026 en Windows 11 y los declara como tales.
 
-Los experimentos son: el ruido de un indicador sano con 24 ejecuciones de 240 s, la tasa de refutaciones falsas de tres reglas y la potencia frente a un efecto de 4 ms (`SE-505`); la detección y el daño para siete radios con 60 repeticiones y cuatro condiciones de aborto ante una falla que empeora (`SE-506`); cinco configuraciones del cliente frente a seis fallas con tres semillas, la serie temporal de un fallo metaestable y los intentos por petición (`SE-507`); la huella de seis fallas en cuatro señales, 100 000 tokens por celda para tres tolerancias y seis desfases, y una parada de disco con registro síncrono y tres búferes (`SE-508`); la medición de sockets locales (`SE-509`); 20 000 conmutaciones por perfil de retraso, la probabilidad de lecturas obsoletas y un modelo logístico con 4 000 peticiones de prueba y tres políticas (`SE-510`); cuatro programas de práctica con 300 simulaciones de 24 meses cada uno (`SE-511`); siete cambios de configuración frente a cuatro escenarios con ocho semillas, las reglas estáticas y las falsas alarmas (`SE-512`); 4 000 meses con tres políticas y 40 clientes con 24 experimentos (`SE-513`); la probabilidad de pasar ensayos, la regla de tres con 20 000 controles, 30 controles con cuatro números de ensayos y la exposición de 2 000 clientes tras una revocación (`SE-514`); 16 combinaciones de regiones y utilizaciones y nueve fracciones de peticiones lentas para tres clientes (`SE-515`); y un validador frente a 360 mutaciones de diez tipos con cuatro experimentos y su huella (`SE-516`).
+Los experimentos son: el ruido de un indicador sano con 24 ejecuciones de 240 s, la tasa de refutaciones falsas de tres reglas y la potencia frente a un efecto de 4 ms (`SE-P42-C001`); la detección y el daño para siete radios con 60 repeticiones y cuatro condiciones de aborto ante una falla que empeora (`SE-P42-C002`); cinco configuraciones del cliente frente a seis fallas con tres semillas, la serie temporal de un fallo metaestable y los intentos por petición (`SE-P42-C003`); la huella de seis fallas en cuatro señales, 100 000 tokens por celda para tres tolerancias y seis desfases, y una parada de disco con registro síncrono y tres búferes (`SE-P42-C004`); la medición de sockets locales (`SE-P42-C005`); 20 000 conmutaciones por perfil de retraso, la probabilidad de lecturas obsoletas y un modelo logístico con 4 000 peticiones de prueba y tres políticas (`SE-P42-C006`); cuatro programas de práctica con 300 simulaciones de 24 meses cada uno (`SE-P42-C007`); siete cambios de configuración frente a cuatro escenarios con ocho semillas, las reglas estáticas y las falsas alarmas (`SE-P42-C008`); 4 000 meses con tres políticas y 40 clientes con 24 experimentos (`SE-P42-C009`); la probabilidad de pasar ensayos, la regla de tres con 20 000 controles, 30 controles con cuatro números de ensayos y la exposición de 2 000 clientes tras una revocación (`SE-P42-C010`); 16 combinaciones de regiones y utilizaciones y nueve fracciones de peticiones lentas para tres clientes (`SE-P42-C011`); y un validador frente a 360 mutaciones de diez tipos con cuatro experimentos y su huella (`SE-P42-C012`).
 
 Los parámetros (los 90 peticiones por segundo, la dependencia de 8 hilos con 40 ms de servicio y su cola de 1,5 s, las cinco configuraciones y sus umbrales, las seis fallas y sus intensidades, el 0,4 % de errores de fondo y la cola larga del indicador, el 5 % de errores y la sorpresa a los 60 s del experimento, los umbrales de 1 %, 50 % y 300 peticiones de aborto, los tokens de 300 s, el búfer y la parada de 2 s, los defectos de tres técnicas y tres humanas con 6 % de salida mensual y 70 % y 80 % de hallazgo, las siete regresiones y las reglas estáticas, los 200 escrituras por segundo y los retrasos con picos, el modelo de seis características, la capacidad de 200 peticiones por segundo por región, los 30 controles con eficacias de 99,9, 97 y 80 %, los 2 000 clientes con vigencias de caché, los 1,2 incidentes por mes y los 40 clientes con cuota 1/k y las diez mutaciones de la especificación) son **supuestos del autor**, no mediciones. Cada clase los lista y dice qué cambiaría si fueran otros.
 
@@ -74,81 +74,81 @@ El cliente de la API de entregas mantiene una configuración, un catálogo de fa
 
 ### Bloque 1 — Definir y acotar
 
-#### SE-505 — Principios de la ingeniería del caos: estado estable e hipótesis
+#### SE-P42-C001 — Principios de la ingeniería del caos: estado estable e hipótesis
 
 Una resiliencia declarada no es una resiliencia demostrada, y para demostrarla hay que decidir contra qué se compara. La clase mide la dispersión de un indicador sano según la ventana, cuenta cuántas ventanas sanas refuta cada regla (54 % la que no tiene banda) y estima qué efecto puede ver una ventana de dos minutos.
 
-El estudiante entrega una hipótesis con métrica, ventana, banda y regla de refutación. `SE-506` decide cuánta gente puede pagar el experimento.
+El estudiante entrega una hipótesis con métrica, ventana, banda y regla de refutación. `SE-P42-C002` decide cuánta gente puede pagar el experimento.
 
-#### SE-506 — Diseñar experimentos de fallo: alcance y radio de impacto
+#### SE-P42-C002 — Diseñar experimentos de fallo: alcance y radio de impacto
 
 El daño y la detección crecen distinto con el radio. La clase calcula el costo en peticiones dañadas, mide la detección con grupo de control (72 % con 0,5 % del tráfico, 100 % desde 2 %) y compara cuatro condiciones de aborto ante una falla que empeora.
 
-El estudiante entrega la especificación de un experimento con aborto y reversión. `SE-507` inyecta las primeras fallas.
+El estudiante entrega la especificación de un experimento con aborto y reversión. `SE-P42-C003` inyecta las primeras fallas.
 
 ### Bloque 2 — Inyectar
 
-#### SE-507 — Inyección de fallos de red, latencia y dependencias
+#### SE-P42-C003 — Inyección de fallos de red, latencia y dependencias
 
 Una arquitectura con tiempos de espera, reintentos y cortacircuitos no es una arquitectura probada. La clase somete cinco configuraciones a seis fallas, mide los intentos por petición que amplifican la carga y muestra un fallo metaestable que sigue 60 s después de terminar la falla y un cortacircuitos sensible que baja la calidad completa a 13 % con 30 % de errores.
 
-El estudiante entrega una tabla «mecanismo declarado → falla → resultado esperado». `SE-508` completa el catálogo.
+El estudiante entrega una tabla «mecanismo declarado → falla → resultado esperado». `SE-P42-C004` completa el catálogo.
 
-#### SE-508 — Fallos de recursos e infraestructura: CPU, memoria, disco y nodos
+#### SE-P42-C004 — Fallos de recursos e infraestructura: CPU, memoria, disco y nodos
 
 Red, recursos, dependencias, reloj, discos y procesos no producen lo mismo. La clase lee la huella de seis fallas en cuatro señales, calcula los rechazos por desfase de reloj y compara el registro síncrono y asíncrono ante una parada de disco.
 
-El estudiante entrega un catálogo de fallas por mecanismo con su señal. `SE-509` elige con qué se inyectan.
+El estudiante entrega un catálogo de fallas por mecanismo con su señal. `SE-P42-C005` elige con qué se inyectan.
 
-#### SE-509 — Caos en Kubernetes y en plataformas cloud
+#### SE-P42-C005 — Caos en Kubernetes y en plataformas cloud
 
 La herramienta se elige por la capa en que actúa y por sus controles. La clase mide con sockets reales un proxy que añade latencia, reinicia o calla, y compara Toxiproxy, Chaos Mesh, LitmusChaos, AWS Fault Injection Service, Azure Chaos Studio y las herramientas históricas de Netflix a partir de su documentación.
 
-El estudiante entrega una tabla falla → capa → herramienta → control de seguridad. `SE-510` lleva el método a los datos.
+El estudiante entrega una tabla falla → capa → herramienta → control de seguridad. `SE-P42-C006` lleva el método a los datos.
 
-#### SE-510 — Fallos de datos y de estado: réplicas, particiones y corrupción
+#### SE-P42-C006 — Fallos de datos y de estado: réplicas, particiones y corrupción
 
 En los datos, la falla más dañina no hace ruido. La clase calcula las escrituras confirmadas perdidas al conmutar, las lecturas obsoletas según el retraso y la degradación de un modelo con características ausentes, obsoletas o sustituidas por una regla.
 
-El estudiante entrega un catálogo de fallas de datos con señales de integridad. `SE-511` ejercita la respuesta con personas.
+El estudiante entrega un catálogo de fallas de datos con señales de integridad. `SE-P42-C007` ejercita la respuesta con personas.
 
 ### Bloque 3 — Practicar y automatizar
 
-#### SE-511 — Game days y ejercicios de respuesta a incidentes
+#### SE-P42-C007 — Game days y ejercicios de respuesta a incidentes
 
 Los defectos de personas y procedimientos solo los ve un ejercicio con personas. La clase diseña un día de práctica con roles, reglas y aborto, y compara cuatro programas por defectos latentes (12,6 sin práctica, 1,1 con un día por trimestre).
 
-El estudiante entrega el plan de un día de práctica y un calendario. `SE-512` automatiza lo técnico.
+El estudiante entrega el plan de un día de práctica y un calendario. `SE-P42-C008` automatiza lo técnico.
 
-#### SE-512 — Caos continuo: automatización en CI/CD y en producción
+#### SE-P42-C008 — Caos continuo: automatización en CI/CD y en producción
 
 Una protección que se retira sin que ninguna prueba falle no estaba protegida. La clase mide qué regresiones de siete cambios detectan una lectura estática (5 de 6) y una suite de escenarios (3 de 6), las falsas alarmas y las regresiones tapadas, y sitúa los experimentos continuos en producción.
 
-El estudiante entrega una etapa de resiliencia del pipeline con la lista de lo que no ve. `SE-513` gobierna la práctica.
+El estudiante entrega una etapa de resiliencia del pipeline con la lista de lo que no ve. `SE-P42-C009` gobierna la práctica.
 
 ### Bloque 4 — Gobernar y aprender
 
-#### SE-513 — Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar
+#### SE-P42-C009 — Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar
 
 Los experimentos se pagan con el presupuesto de las personas usuarias. La clase mide el efecto de un calendario fijo (38,6 % de meses incumplidos frente a 16,2 %), quién carga con el daño al elegir por petición o por cliente, y propone una compuerta de decisión y una política de permisos.
 
-El estudiante entrega una política y una compuerta. `SE-514` mide qué se aprende de un experimento.
+El estudiante entrega una política y una compuerta. `SE-P42-C010` mide qué se aprende de un experimento.
 
-#### SE-514 — Aprender de los experimentos: hallazgos, métricas y mejora
+#### SE-P42-C010 — Aprender de los experimentos: hallazgos, métricas y mejora
 
 Un control declarado no es un control comprobado, y un experimento solo enseña lo que sus ensayos sostienen. La clase calcula cuántos ensayos hacen falta para sostener una tasa de fallas, clasifica controles con distinto número de ensayos y mide la exposición tras una revocación según la caché.
 
-El estudiante entrega criterios de aceptación con ensayos y tolerancia. `SE-515` los aplica en un taller.
+El estudiante entrega criterios de aceptación con ensayos y tolerancia. `SE-P42-C011` los aplica en un taller.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-515 — Taller: ejecutar un experimento de caos acotado con criterio de aborto
+#### SE-P42-C011 — Taller: ejecutar un experimento de caos acotado con criterio de aborto
 
 La producción cambia lo que se aprende y lo que se arriesga. El taller calcula la carga tras evacuar una región, muestra el umbral que solo cruza un experimento concentrado, ejecuta la comparación con un control y separa lo documentado del caso de Netflix de lo que no debe generalizarse.
 
-El estudiante entrega un experimento acotado con precondiciones, aborto y evidencia. `SE-516` lo integra.
+El estudiante entrega un experimento acotado con precondiciones, aborto y evidencia. `SE-P42-C012` lo integra.
 
-#### SE-516 — Proyecto: programa de caos de un servicio con evidencia y remediación
+#### SE-P42-C012 — Proyecto: programa de caos de un servicio con evidencia y remediación
 
 Un programa es un sistema con dueños, calendario, presupuesto y registro. La clase mide qué detecta un validador de especificaciones frente a 360 mutaciones (252) y qué ninguno ve, ejecuta el ciclo con control y huella y entrega un paquete reproducible con su plan de remediación.
 
@@ -158,15 +158,15 @@ El estudiante entrega el paquete con catálogo, especificaciones, política, val
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-505](../../classes/part-42-ingenieria-del-caos/se-505-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/) | Principios de la ingeniería del caos: estado estable e hipótesis | Entrega una hipótesis con métrica, ventana, banda y regla de refutación |
-| [SE-506](../../classes/part-42-ingenieria-del-caos/se-506-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/) | Diseñar experimentos de fallo: alcance y radio de impacto | Entrega la especificación de un experimento con radio, aborto y reversión |
-| [SE-507](../../classes/part-42-ingenieria-del-caos/se-507-inyeccion-de-fallos-de-red-latencia-y-dependencias/) | Inyección de fallos de red, latencia y dependencias | Entrega una tabla mecanismo declarado → falla → resultado esperado |
-| [SE-508](../../classes/part-42-ingenieria-del-caos/se-508-fallos-de-recursos-e-infraestructura-cpu-memoria-disco-y-nodos/) | Fallos de recursos e infraestructura: CPU, memoria, disco y nodos | Entrega un catálogo de fallas por mecanismo con su señal |
-| [SE-509](../../classes/part-42-ingenieria-del-caos/se-509-caos-en-kubernetes-y-en-plataformas-cloud/) | Caos en Kubernetes y en plataformas cloud | Entrega una tabla falla → capa → herramienta → control de seguridad |
-| [SE-510](../../classes/part-42-ingenieria-del-caos/se-510-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/) | Fallos de datos y de estado: réplicas, particiones y corrupción | Entrega un catálogo de fallas de datos con señales de integridad |
-| [SE-511](../../classes/part-42-ingenieria-del-caos/se-511-game-days-y-ejercicios-de-respuesta-a-incidentes/) | Game days y ejercicios de respuesta a incidentes | Entrega el plan de un día de práctica y un calendario |
-| [SE-512](../../classes/part-42-ingenieria-del-caos/se-512-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/) | Caos continuo: automatización en CI/CD y en producción | Entrega una etapa de resiliencia del pipeline con la lista de lo que no ve |
-| [SE-513](../../classes/part-42-ingenieria-del-caos/se-513-seguridad-y-gobernanza-de-los-experimentos-abortar-autorizar-y-registrar/) | Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar | Entrega una política de presupuesto, selección y permisos con una compuerta de decisión |
-| [SE-514](../../classes/part-42-ingenieria-del-caos/se-514-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/) | Aprender de los experimentos: hallazgos, métricas y mejora | Entrega criterios de aceptación con ensayos, tolerancia y evidencia |
-| [SE-515](../../classes/part-42-ingenieria-del-caos/se-515-taller-ejecutar-un-experimento-de-caos-acotado-con-criterio-de-aborto/) | Taller: ejecutar un experimento de caos acotado con criterio de aborto | Entrega un experimento acotado con precondiciones, aborto y evidencia |
-| [SE-516](../../classes/part-42-ingenieria-del-caos/se-516-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/) | Proyecto: programa de caos de un servicio con evidencia y remediación | Entrega un programa con validador, huella, remediación e informe de límites |
+| [SE-P42-C001](../../classes/part-42-ingenieria-del-caos/se-p42-c001-principios-de-la-ingenieria-del-caos-estado-estable-e-hipotesis/) | Principios de la ingeniería del caos: estado estable e hipótesis | Entrega una hipótesis con métrica, ventana, banda y regla de refutación |
+| [SE-P42-C002](../../classes/part-42-ingenieria-del-caos/se-p42-c002-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/) | Diseñar experimentos de fallo: alcance y radio de impacto | Entrega la especificación de un experimento con radio, aborto y reversión |
+| [SE-P42-C003](../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/) | Inyección de fallos de red, latencia y dependencias | Entrega una tabla mecanismo declarado → falla → resultado esperado |
+| [SE-P42-C004](../../classes/part-42-ingenieria-del-caos/se-p42-c004-fallos-de-recursos-e-infraestructura-cpu-memoria-disco-y-nodos/) | Fallos de recursos e infraestructura: CPU, memoria, disco y nodos | Entrega un catálogo de fallas por mecanismo con su señal |
+| [SE-P42-C005](../../classes/part-42-ingenieria-del-caos/se-p42-c005-caos-en-kubernetes-y-en-plataformas-cloud/) | Caos en Kubernetes y en plataformas cloud | Entrega una tabla falla → capa → herramienta → control de seguridad |
+| [SE-P42-C006](../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/) | Fallos de datos y de estado: réplicas, particiones y corrupción | Entrega un catálogo de fallas de datos con señales de integridad |
+| [SE-P42-C007](../../classes/part-42-ingenieria-del-caos/se-p42-c007-game-days-y-ejercicios-de-respuesta-a-incidentes/) | Game days y ejercicios de respuesta a incidentes | Entrega el plan de un día de práctica y un calendario |
+| [SE-P42-C008](../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/) | Caos continuo: automatización en CI/CD y en producción | Entrega una etapa de resiliencia del pipeline con la lista de lo que no ve |
+| [SE-P42-C009](../../classes/part-42-ingenieria-del-caos/se-p42-c009-seguridad-y-gobernanza-de-los-experimentos-abortar-autorizar-y-registrar/) | Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar | Entrega una política de presupuesto, selección y permisos con una compuerta de decisión |
+| [SE-P42-C010](../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/) | Aprender de los experimentos: hallazgos, métricas y mejora | Entrega criterios de aceptación con ensayos, tolerancia y evidencia |
+| [SE-P42-C011](../../classes/part-42-ingenieria-del-caos/se-p42-c011-taller-ejecutar-un-experimento-de-caos-acotado-con-criterio-de-aborto/) | Taller: ejecutar un experimento de caos acotado con criterio de aborto | Entrega un experimento acotado con precondiciones, aborto y evidencia |
+| [SE-P42-C012](../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/) | Proyecto: programa de caos de un servicio con evidencia y remediación | Entrega un programa con validador, huella, remediación e informe de límites |

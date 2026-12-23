@@ -1,4 +1,4 @@
-"""Figures for SE-163 to SE-168 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a hash is shown)."""
+"""Figures for SE-P13-C007 to SE-P13-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a hash is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, line_chart
@@ -9,7 +9,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), salvo lo indicado."
 
 
-# ---------------------------------------------------------------- SE-163
+# ---------------------------------------------------------------- SE-P13-C007
 def se163_linter() -> Fig:
     return grouped_bars(
         'Linter de un documento OpenAPI mínimo: 240 mutaciones',
@@ -18,7 +18,7 @@ def se163_linter() -> Fig:
          "Parámetro de ruta no marcado como requerido", "Operación sin respuestas", "Cambiar el código de éxito de 201 a 200", "Descripción que miente («devuelve una lista»)"],
         [("Inyectados", [28, 31, 25, 32, 30, 27, 29, 38], "grey"), ("Detectados", [28, 31, 25, 32, 30, 27, 0, 0], "teal")],
         unit="Mutaciones", horizontal=True, label_w=290, ticks=[0, 10, 20, 30, 40],
-        note='Un documento puede ser sintácticamente impecable y describir otra cosa. El linter protege la forma del contrato; que el servicio responda lo que el documento promete lo comprueba una prueba contractual (SE-166).', note_kind='coral', foot=SINT)
+        note='Un documento puede ser sintácticamente impecable y describir otra cosa. El linter protege la forma del contrato; que el servicio responda lo que el documento promete lo comprueba una prueba contractual (SE-P13-C010).', note_kind='coral', foot=SINT)
 
 
 def se163_coste() -> Fig:
@@ -45,7 +45,7 @@ def se163_eventos() -> Fig:
                 label_w=420, width=1080, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-164
+# ---------------------------------------------------------------- SE-P13-C008
 def se164_matriz() -> Fig:
     return heatmap(
         'Documentos legibles de 2 000 tras cada cambio de esquema',
@@ -86,7 +86,7 @@ def se164_ventana() -> Fig:
                 label_w=300, width=1100, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-165
+# ---------------------------------------------------------------- SE-P13-C009
 def se165_deriva() -> Fig:
     items = [
         ("Comprobar en cada commit", 1.0, "teal", "1,0 commits"),
@@ -121,7 +121,7 @@ def se165_huella() -> Fig:
                 label_w=420, width=1100, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-166
+# ---------------------------------------------------------------- SE-P13-C010
 def se166_matriz() -> Fig:
     return grouped_bars(
         'Ocho cambios del proveedor y cinco consumidores con contratos propios',
@@ -157,7 +157,7 @@ def se166_doble() -> Fig:
                 label_w=420, width=1000, note_kind="gold", foot="Tiempos medidos en un equipo (127.0.0.1); varían entre ejecuciones. El resultado de pasar o fallar es idéntico en ambos sistemas.")
 
 
-# ---------------------------------------------------------------- SE-167
+# ---------------------------------------------------------------- SE-P13-C011
 def se167_clausulas() -> Fig:
     return heatmap(
         'Linter de cláusulas de contrato con seis cláusulas que no vio al escribirse',
@@ -195,7 +195,7 @@ def se167_contrato() -> Fig:
         note='El revisor garantiza que el contrato sea coherente consigo mismo. Un contrato más permisivo, un mensaje que miente o un invariante con el sentido contrario pasan: esa revisión es de una persona con el dominio.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-168
+# ---------------------------------------------------------------- SE-P13-C012
 def se168_trazabilidad() -> Fig:
     return grouped_bars(
         'Validador de un paquete trazable de 41 artefactos: 240 mutaciones',
@@ -235,22 +235,22 @@ def se168_huella() -> Fig:
 
 
 FIGURES = {
-    "se-163-linter-de-un-documento-openapi.svg": se163_linter,
-    "se-163-bytes-y-resolvedores.svg": se163_coste,
-    "se-163-eventos-duplicados-y-reordenados.svg": se163_eventos,
-    "se-164-cambios-de-esquema-y-lectura.svg": se164_matriz,
-    "se-164-consumidores-estrictos.svg": se164_estrictos,
-    "se-164-ventana-de-deprecacion.svg": se164_ventana,
-    "se-165-duracion-de-la-deriva.svg": se165_deriva,
-    "se-165-regeneracion-y-ediciones-manuales.svg": se165_regeneracion,
-    "se-165-generador-determinista.svg": se165_huella,
-    "se-166-contratos-de-consumidor.svg": se166_matriz,
-    "se-166-reduccion-de-contraejemplos.svg": se166_reduccion,
-    "se-166-doble-de-prueba-frente-a-proveedor-real.svg": se166_doble,
-    "se-167-linter-de-clausulas.svg": se167_clausulas,
-    "se-167-rondas-de-contraejemplos.svg": se167_rondas,
-    "se-167-revisor-del-contrato.svg": se167_contrato,
-    "se-168-validador-de-trazabilidad.svg": se168_trazabilidad,
-    "se-168-alcance-de-un-cambio.svg": se168_impacto,
-    "se-168-huella-del-paquete.svg": se168_huella,
+    "se-p13-c007-linter-de-un-documento-openapi.svg": se163_linter,
+    "se-p13-c007-bytes-y-resolvedores.svg": se163_coste,
+    "se-p13-c007-eventos-duplicados-y-reordenados.svg": se163_eventos,
+    "se-p13-c008-cambios-de-esquema-y-lectura.svg": se164_matriz,
+    "se-p13-c008-consumidores-estrictos.svg": se164_estrictos,
+    "se-p13-c008-ventana-de-deprecacion.svg": se164_ventana,
+    "se-p13-c009-duracion-de-la-deriva.svg": se165_deriva,
+    "se-p13-c009-regeneracion-y-ediciones-manuales.svg": se165_regeneracion,
+    "se-p13-c009-generador-determinista.svg": se165_huella,
+    "se-p13-c010-contratos-de-consumidor.svg": se166_matriz,
+    "se-p13-c010-reduccion-de-contraejemplos.svg": se166_reduccion,
+    "se-p13-c010-doble-de-prueba-frente-a-proveedor-real.svg": se166_doble,
+    "se-p13-c011-linter-de-clausulas.svg": se167_clausulas,
+    "se-p13-c011-rondas-de-contraejemplos.svg": se167_rondas,
+    "se-p13-c011-revisor-del-contrato.svg": se167_contrato,
+    "se-p13-c012-validador-de-trazabilidad.svg": se168_trazabilidad,
+    "se-p13-c012-alcance-de-un-cambio.svg": se168_impacto,
+    "se-p13-c012-huella-del-paquete.svg": se168_huella,
 }

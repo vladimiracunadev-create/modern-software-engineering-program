@@ -58,11 +58,11 @@ calcular el contexto con y sin subagentes y la retención de hechos de los resú
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. **No se invocó ningún modelo de lenguaje, no se ejecutó ninguna herramienta de agentes de terceros y no se contactó con ningún servidor MCP**: los «agentes» son máquinas de estados deterministas o simulaciones con semilla fija, y el manejador de mensajes de `SE-571` es una imitación mínima, no una implementación conforme. Los datos son **sintéticos** y las salidas de los experimentos fueron idénticas en ambos sistemas, cifra por cifra, salvo la lectura de reloj del arranque de un proceso (`SE-570`), que cambia de equipo en equipo y solo se interpreta como orden de magnitud. Las **ejecuciones reales** de código —el revisor de requisitos y la comprobación con árbol sintáctico, el analizador de artefactos, las pruebas contra variantes, la lectura de un repositorio de 300 módulos, el motor de permisos, el gancho como proceso, el confinamiento de rutas, la validación de mensajes y las huellas, los protocolos de escritura sobre SQLite, el diario de deshacer, los filtros y la cadena de huellas, la reanudación sobre SQLite y el servicio con su copia de seguridad— dieron los mismos recuentos y veredictos en los dos sistemas.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. **No se invocó ningún modelo de lenguaje, no se ejecutó ninguna herramienta de agentes de terceros y no se contactó con ningún servidor MCP**: los «agentes» son máquinas de estados deterministas o simulaciones con semilla fija, y el manejador de mensajes de `SE-P47-C007` es una imitación mínima, no una implementación conforme. Los datos son **sintéticos** y las salidas de los experimentos fueron idénticas en ambos sistemas, cifra por cifra, salvo la lectura de reloj del arranque de un proceso (`SE-P47-C006`), que cambia de equipo en equipo y solo se interpreta como orden de magnitud. Las **ejecuciones reales** de código —el revisor de requisitos y la comprobación con árbol sintáctico, el analizador de artefactos, las pruebas contra variantes, la lectura de un repositorio de 300 módulos, el motor de permisos, el gancho como proceso, el confinamiento de rutas, la validación de mensajes y las huellas, los protocolos de escritura sobre SQLite, el diario de deshacer, los filtros y la cadena de huellas, la reanudación sobre SQLite y el servicio con su copia de seguridad— dieron los mismos recuentos y veredictos en los dos sistemas.
 
-Los experimentos son: 125 frases de requisitos con cuatro detectores, ocho decisiones abiertas con 864 comportamientos posibles y una especificación de 25 entradas con 12 defectos (`SE-565`); 18 hallazgos de un analizador sobre tres artefactos, cinco preguntas para catorce ambigüedades en 2 000 especificaciones y 40 tareas con 53 dependencias (`SE-566`); un bucle de corrección con cuatro tasas de regresión, un verificador con cuatro coberturas y tres conjuntos de criterios contra diez variantes (`SE-567`); cinco estrategias de lectura de un repositorio de 300 módulos, cuatro políticas de verificación frente a cinco errores y el valor de evaluar una idea con cinco proporciones (`SE-568`); cuatro políticas de permisos sobre 30 órdenes, el radio de daño en 5 000 sesiones y 500 equipos con 24 semanas de reglas acumuladas (`SE-569`); 58 eventos contra un gancho real, 40 habilidades con 100 peticiones y 22 intentos de escape de rutas (`SE-570`); 100 mensajes con tres niveles de validación, 20 herramientas con huellas y una caché con cinco tiempos de vida (`SE-571`);
+Los experimentos son: 125 frases de requisitos con cuatro detectores, ocho decisiones abiertas con 864 comportamientos posibles y una especificación de 25 entradas con 12 defectos (`SE-P47-C001`); 18 hallazgos de un analizador sobre tres artefactos, cinco preguntas para catorce ambigüedades en 2 000 especificaciones y 40 tareas con 53 dependencias (`SE-P47-C002`); un bucle de corrección con cuatro tasas de regresión, un verificador con cuatro coberturas y tres conjuntos de criterios contra diez variantes (`SE-P47-C003`); cinco estrategias de lectura de un repositorio de 300 módulos, cuatro políticas de verificación frente a cinco errores y el valor de evaluar una idea con cinco proporciones (`SE-P47-C004`); cuatro políticas de permisos sobre 30 órdenes, el radio de daño en 5 000 sesiones y 500 equipos con 24 semanas de reglas acumuladas (`SE-P47-C005`); 58 eventos contra un gancho real, 40 habilidades con 100 peticiones y 22 intentos de escape de rutas (`SE-P47-C006`); 100 mensajes con tres niveles de validación, 20 herramientas con huellas y una caché con cinco tiempos de vida (`SE-P47-C007`);
 
-el contexto con ocho subagentes, la colisión de edición con cinco tamaños de grupo y tres protocolos de escritura sobre SQLite (`SE-572`); cuatro políticas de aprobación en 5 000 sesiones, 60 acciones sobre 40 archivos con un diario y un flujo de cinco pasos con compensaciones (`SE-573`); cuatro filtros sobre 200 documentos, 12 tareas con las tres capacidades y 500 eventos de auditoría con cinco manipulaciones (`SE-574`); cuatro reglas de parada sobre cinco comportamientos, 500 caídas por variante y dos agentes que difieren en seis puntos con cinco tamaños de conjunto (`SE-575`); y un servicio de diez requisitos con seis defectos, 400 restauraciones por frecuencia de copia y una matriz de evidencia (`SE-576`).
+el contexto con ocho subagentes, la colisión de edición con cinco tamaños de grupo y tres protocolos de escritura sobre SQLite (`SE-P47-C008`); cuatro políticas de aprobación en 5 000 sesiones, 60 acciones sobre 40 archivos con un diario y un flujo de cinco pasos con compensaciones (`SE-P47-C009`); cuatro filtros sobre 200 documentos, 12 tareas con las tres capacidades y 500 eventos de auditoría con cinco manipulaciones (`SE-P47-C010`); cuatro reglas de parada sobre cinco comportamientos, 500 caídas por variante y dos agentes que difieren en seis puntos con cinco tamaños de conjunto (`SE-P47-C011`); y un servicio de diez requisitos con seis defectos, 400 restauraciones por frecuencia de copia y una matriz de evidencia (`SE-P47-C012`).
 
 Los parámetros (las frases y los defectos inyectados, el número de lecturas por ambigüedad, los impactos y las duraciones, las tasas de corrección y regresión, el repositorio sintético, las treinta órdenes, la probabilidad de desvío del 5 %, la función de atención del 0,95 menos 0,012, el 4 % de acciones irreversibles, el 8 % de fallo por intento, los 200 documentos, la dificultad beta de las tareas, las copias cada 24, 6 y 1 hora) son supuestos del autor, y los resultados dependen de ellos. Que un conjunto de criterios detecte diez de diez variantes, o que los filtros lleguen al 100 % sobre las cinco formas de esconder una orden, es una consecuencia de haber escrito los casos sabiendo qué buscan, no un hallazgo sobre agentes reales.
 
@@ -74,79 +74,79 @@ El servicio *Avisos* mantiene un contrato y un paquete estables mientras cambian
 
 ### Bloque 1 — Especificar, planificar y converger
 
-#### SE-565 — De la intención a la especificación durable
+#### SE-P47-C001 — De la intención a la especificación durable
 
 Una ambigüedad es una decisión delegada. La clase compara cuatro detectores de vaguedad sobre 125 frases, cuenta los 864 comportamientos que admite una especificación con ocho decisiones abiertas y comprueba con código la trazabilidad entre 24 requisitos y 24 pruebas con doce defectos inyectados.
 
-El estudiante entrega la especificación mínima de *Avisos* con identificadores, criterios, no-objetivos y registro de decisiones. `SE-566` la encadena con constitución, plan y tareas.
+El estudiante entrega la especificación mínima de *Avisos* con identificadores, criterios, no-objetivos y registro de decisiones. `SE-P47-C002` la encadena con constitución, plan y tareas.
 
-#### SE-566 — Constitución, specify, clarify, plan y tasks
+#### SE-P47-C002 — Constitución, specify, clarify, plan y tasks
 
 Los artefactos se contradicen entre sí más a menudo de lo que cada uno se contradice a sí mismo. La clase ejecuta un analizador sobre tres artefactos, reparte cinco preguntas de clarificación entre catorce ambigüedades con cuatro estrategias y planifica cuarenta tareas con dependencias.
 
-El estudiante entrega la cadena de artefactos con su análisis. `SE-567` mide cuándo la implementación converge.
+El estudiante entrega la cadena de artefactos con su análisis. `SE-P47-C003` mide cuándo la implementación converge.
 
-#### SE-567 — Implementación, análisis y convergencia contra SPEC
+#### SE-P47-C003 — Implementación, análisis y convergencia contra SPEC
 
 «Terminé» no es una medida. La clase simula el bucle implementar-converger con cuatro tasas de regresión, mide cuántas declaraciones de éxito esconden criterios abiertos según la cobertura del verificador y ejecuta la especificación como pruebas contra diez variantes defectuosas.
 
-El estudiante entrega los criterios ejecutables, las condiciones de parada y la medida de su capacidad de detección. `SE-568` aplica el recorrido a cuatro situaciones.
+El estudiante entrega los criterios ejecutables, las condiciones de parada y la medida de su capacidad de detección. `SE-P47-C004` aplica el recorrido a cuatro situaciones.
 
-#### SE-568 — Greenfield, brownfield, bug fixing e idea assessment
+#### SE-P47-C004 — Greenfield, brownfield, bug fixing e idea assessment
 
 El proceso se elige por la situación. La clase mide cinco estrategias de lectura de un repositorio ajeno, comprueba qué políticas de verificación aceptan un arreglo del síntoma y calcula cuándo compensa evaluar una idea antes de construirla.
 
-El estudiante entrega la clasificación de sus peticiones, un diagnóstico con casos vecinos y una decisión de evaluar o no. `SE-569` fija con qué autoridad trabaja el agente.
+El estudiante entrega la clasificación de sus peticiones, un diagnóstico con casos vecinos y una decisión de evaluar o no. `SE-P47-C005` fija con qué autoridad trabaja el agente.
 
 ### Bloque 2 — Acotar la autoridad y el conocimiento del agente
 
-#### SE-569 — Agentes, herramientas, permisos y límites de autoridad
+#### SE-P47-C005 — Agentes, herramientas, permisos y límites de autoridad
 
 Una regla de permisos es un programa pequeño con fallos propios. La clase prueba cuatro políticas sobre treinta órdenes, calcula el radio de daño en 5 000 sesiones y simula la acumulación de reglas «permitir siempre».
 
-El estudiante entrega el inventario de autoridad, una política con batería de órdenes y un calendario de revisión. `SE-570` añade controles y entornos aislados.
+El estudiante entrega el inventario de autoridad, una política con batería de órdenes y un calendario de revisión. `SE-P47-C006` añade controles y entornos aislados.
 
-#### SE-570 — Skills, plugins, hooks y entornos aislados
+#### SE-P47-C006 — Skills, plugins, hooks y entornos aislados
 
 Un control cuyo modo de fallo nadie decidió tiene el que le toca. La clase ejecuta un gancho como proceso real sobre 58 eventos, mide el costo de contexto de 40 habilidades y prueba cuatro comprobaciones de confinamiento de rutas.
 
-El estudiante entrega ganchos con modo de fallo probado, habilidades con descripciones probadas y un confinamiento con batería. `SE-571` examina las herramientas de terceros.
+El estudiante entrega ganchos con modo de fallo probado, habilidades con descripciones probadas y un confinamiento con batería. `SE-P47-C007` examina las herramientas de terceros.
 
-#### SE-571 — MCP, recursos, prompts, tools y confianza
+#### SE-P47-C007 — MCP, recursos, prompts, tools y confianza
 
 El protocolo da forma a la conversación; no da confianza a quien conversa. La clase valida 100 mensajes con tres niveles, analiza un catálogo de 20 herramientas con instrucciones escondidas y fija huellas, y mide el efecto del tiempo de vida de una caché.
 
-El estudiante entrega la política de confianza por servidor, las huellas y la comprobación de coherencia. `SE-572` reparte el trabajo entre agentes.
+El estudiante entrega la política de confianza por servidor, las huellas y la comprobación de coherencia. `SE-P47-C008` reparte el trabajo entre agentes.
 
 ### Bloque 3 — Coordinar, supervisar y proteger
 
-#### SE-572 — Delegación, subagentes y sistemas multiagente
+#### SE-P47-C008 — Delegación, subagentes y sistemas multiagente
 
 Delegar compra contexto limpio y paga con lectura repetida, información perdida y conflictos. La clase calcula el contexto con subagentes y la retención de hechos, mide colisiones de edición y compara tres protocolos de escritura sobre SQLite.
 
-El estudiante entrega la descomposición con contratos, zonas y protocolo de escritura. `SE-573` diseña la intervención humana.
+El estudiante entrega la descomposición con contratos, zonas y protocolo de escritura. `SE-P47-C009` diseña la intervención humana.
 
-#### SE-573 — Human-in-the-loop, aprobación y acciones reversibles
+#### SE-P47-C009 — Human-in-the-loop, aprobación y acciones reversibles
 
 Cada pregunta innecesaria resta atención a la necesaria. La clase compara cuatro políticas de aprobación, deshace sesenta acciones sobre archivos con un diario y simula las compensaciones de un flujo de cinco pasos.
 
-El estudiante entrega la clasificación por reversibilidad, la política de aprobación y un diario probado. `SE-574` supone que alguien intentará engañar al agente.
+El estudiante entrega la clasificación por reversibilidad, la política de aprobación y un diario probado. `SE-P47-C010` supone que alguien intentará engañar al agente.
 
-#### SE-574 — Seguridad agentic, prompt injection y auditoría
+#### SE-P47-C010 — Seguridad agentic, prompt injection y auditoría
 
 Un filtro de frases no es una defensa; la arquitectura sí. La clase mide cuatro filtros sobre 200 documentos, cuenta las tareas que reúnen las tres capacidades y comprueba qué manipulaciones de un registro detectan tres esquemas.
 
-El estudiante entrega el modelo de amenazas, la política que rompe una capacidad y un registro con referencia externa. `SE-575` los ensaya juntos.
+El estudiante entrega el modelo de amenazas, la política que rompe una capacidad y un registro con referencia externa. `SE-P47-C011` los ensaya juntos.
 
 ### Bloque 4 — Aplicar e integrar
 
-#### SE-575 — Taller: detener, recuperar y evaluar un agente
+#### SE-P47-C011 — Taller: detener, recuperar y evaluar un agente
 
 Un agente que no se puede parar, reanudar ni evaluar solo tiene la palabra de quien lo construyó. El taller compara cuatro reglas de parada sobre cinco comportamientos, reanuda sin duplicar tras 500 caídas y calcula cuántas tareas hacen falta para distinguir dos agentes.
 
-El estudiante entrega las reglas de parada, el plan de recuperación y el protocolo de evaluación. `SE-576` los integra.
+El estudiante entrega las reglas de parada, el plan de recuperación y el protocolo de evaluación. `SE-P47-C012` los integra.
 
-#### SE-576 — Proyecto final: producto operable construido desde SPEC
+#### SE-P47-C012 — Proyecto final: producto operable construido desde SPEC
 
 La evidencia de que un producto cumple no la produce quien lo construyó. El proyecto ejecuta un servicio de diez requisitos con seis defectos inyectados frente a tres vías de verificación, mide el costo de restaurar copias y arma la matriz de evidencia.
 
@@ -156,18 +156,18 @@ El estudiante entrega el paquete `avisos-paquete/` con especificación, plan, ta
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-565](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/) | De la intención a la especificación durable | Entrega la especificación mínima de *Avisos* con identificadores, criterios, no-objetivos y registro de decisiones |
-| [SE-566](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/) | Constitución, specify, clarify, plan y tasks | Entrega la cadena de artefactos con su análisis |
-| [SE-567](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-567-implementacion-analisis-y-convergencia-contra-spec/) | Implementación, análisis y convergencia contra SPEC | Entrega los criterios ejecutables, las condiciones de parada y la medida de su capacidad de detección |
-| [SE-568](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-568-greenfield-brownfield-bug-fixing-e-idea-assessment/) | Greenfield, brownfield, bug fixing e idea assessment | Entrega la clasificación de sus peticiones, un diagnóstico con casos vecinos y una decisión de evaluar o no |
-| [SE-569](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-569-agentes-herramientas-permisos-y-limites-de-autoridad/) | Agentes, herramientas, permisos y límites de autoridad | Entrega el inventario de autoridad, una política con batería de órdenes y un calendario de revisión |
-| [SE-570](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/) | Skills, plugins, hooks y entornos aislados | Entrega ganchos con modo de fallo probado, habilidades con descripciones probadas y un confinamiento con batería |
-| [SE-571](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-571-mcp-recursos-prompts-tools-y-confianza/) | MCP, recursos, prompts, tools y confianza | Entrega la política de confianza por servidor, las huellas y la comprobación de coherencia |
-| [SE-572](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-572-delegacion-subagentes-y-sistemas-multiagente/) | Delegación, subagentes y sistemas multiagente | Entrega la descomposición con contratos, zonas y protocolo de escritura |
-| [SE-573](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-573-human-in-the-loop-aprobacion-y-acciones-reversibles/) | Human-in-the-loop, aprobación y acciones reversibles | Entrega la clasificación por reversibilidad, la política de aprobación y un diario probado |
-| [SE-574](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-574-seguridad-agentic-prompt-injection-y-auditoria/) | Seguridad agentic, prompt injection y auditoría | Entrega el modelo de amenazas, la política que rompe una capacidad y un registro con referencia externa |
-| [SE-575](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-575-taller-detener-recuperar-y-evaluar-un-agente/) | Taller: detener, recuperar y evaluar un agente | Entrega las reglas de parada, el plan de recuperación y el protocolo de evaluación |
-| [SE-576](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-576-proyecto-final-producto-operable-construido-desde-spec/) | Proyecto final: producto operable construido desde SPEC | Entrega el paquete `avisos-paquete/` con especificación, plan, tareas, código, pruebas por requisito, variantes defectuosas, políticas del agente, registro y `LIMITES.md` |
+| [SE-P47-C001](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c001-de-la-intencion-a-la-especificacion-durable/) | De la intención a la especificación durable | Entrega la especificación mínima de *Avisos* con identificadores, criterios, no-objetivos y registro de decisiones |
+| [SE-P47-C002](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/) | Constitución, specify, clarify, plan y tasks | Entrega la cadena de artefactos con su análisis |
+| [SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/) | Implementación, análisis y convergencia contra SPEC | Entrega los criterios ejecutables, las condiciones de parada y la medida de su capacidad de detección |
+| [SE-P47-C004](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c004-greenfield-brownfield-bug-fixing-e-idea-assessment/) | Greenfield, brownfield, bug fixing e idea assessment | Entrega la clasificación de sus peticiones, un diagnóstico con casos vecinos y una decisión de evaluar o no |
+| [SE-P47-C005](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c005-agentes-herramientas-permisos-y-limites-de-autoridad/) | Agentes, herramientas, permisos y límites de autoridad | Entrega el inventario de autoridad, una política con batería de órdenes y un calendario de revisión |
+| [SE-P47-C006](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/) | Skills, plugins, hooks y entornos aislados | Entrega ganchos con modo de fallo probado, habilidades con descripciones probadas y un confinamiento con batería |
+| [SE-P47-C007](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c007-mcp-recursos-prompts-tools-y-confianza/) | MCP, recursos, prompts, tools y confianza | Entrega la política de confianza por servidor, las huellas y la comprobación de coherencia |
+| [SE-P47-C008](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c008-delegacion-subagentes-y-sistemas-multiagente/) | Delegación, subagentes y sistemas multiagente | Entrega la descomposición con contratos, zonas y protocolo de escritura |
+| [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/) | Human-in-the-loop, aprobación y acciones reversibles | Entrega la clasificación por reversibilidad, la política de aprobación y un diario probado |
+| [SE-P47-C010](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c010-seguridad-agentic-prompt-injection-y-auditoria/) | Seguridad agentic, prompt injection y auditoría | Entrega el modelo de amenazas, la política que rompe una capacidad y un registro con referencia externa |
+| [SE-P47-C011](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/) | Taller: detener, recuperar y evaluar un agente | Entrega las reglas de parada, el plan de recuperación y el protocolo de evaluación |
+| [SE-P47-C012](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/) | Proyecto final: producto operable construido desde SPEC | Entrega el paquete `avisos-paquete/` con especificación, plan, tareas, código, pruebas por requisito, variantes defectuosas, políticas del agente, registro y `LIMITES.md` |
 
 ## Fuentes
 

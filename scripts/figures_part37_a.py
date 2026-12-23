@@ -1,4 +1,4 @@
-"""Figures for SE-445 to SE-450 (critical systems and safety standards: runs of real CPython code and seeded models over the Horno de curado case; Windows CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P37-C001 to SE-P37-C006 (critical systems and safety standards: runs of real CPython code and seeded models over the Horno de curado case; Windows CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, stacked_bars
@@ -13,7 +13,7 @@ def _sci(v: float) -> str:
     return f"{v:.2e}".replace(".", ",")
 
 
-# ---------------------------------------------------------------- SE-445
+# ---------------------------------------------------------------- SE-P37-C001
 def se565_causa_comun() -> Fig:
     return grouped_bars(
         "Probabilidad del evento tope de un árbol de fallos del Horno de curado, sin y con una causa común",
@@ -49,7 +49,7 @@ def se565_sin_fallo() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-446
+# ---------------------------------------------------------------- SE-P37-C002
 def se566_arquitecturas() -> Fig:
     return grouped_bars(
         "Probabilidad media de fallo bajo demanda de tres arquitecturas según el intervalo entre pruebas",
@@ -85,7 +85,7 @@ def se566_prueba_imperfecta() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-447
+# ---------------------------------------------------------------- SE-P37-C003
 def se567_metrica() -> Fig:
     return grouped_bars(
         "Métrica de fallo único de dos diseños del Horno de curado frente a tres valores de referencia no verificados",
@@ -115,7 +115,7 @@ def se567_diagnostico() -> Fig:
                 note_kind="teal", box_h=112, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-448
+# ---------------------------------------------------------------- SE-P37-C004
 def se568_cobertura_acumulada() -> Fig:
     ks = [("R1", 6), ("R2", 6), ("R3", 8), ("R4", 9), ("R0", 10), ("R5", 11)]
     return line_chart(
@@ -147,7 +147,7 @@ def se568_tras_r5() -> Fig:
         note_kind="teal", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-449
+# ---------------------------------------------------------------- SE-P37-C005
 def se569_clases() -> Fig:
     return stacked_bars(
         "Doce módulos de un software de bomba de infusión: clases de seguridad con y sin segregación documentada",
@@ -178,7 +178,7 @@ def se569_ciclo() -> Fig:
                 note_kind="teal", box_h=118, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-450
+# ---------------------------------------------------------------- SE-P37-C006
 def se570_apoyo() -> Fig:
     return grouped_bars(
         "Cuatro afirmaciones de un argumento de seguridad: evidencias que respaldan a cada una",
@@ -209,22 +209,22 @@ def se570_estructura() -> Fig:
 
 
 FIGURES = {
-    "se-445-causa-comun.svg": se565_causa_comun,
-    "se-445-rpn-contra-gravedad.svg": se565_rpn_contra_gravedad,
-    "se-445-sin-fallo.svg": se565_sin_fallo,
-    "se-446-arquitecturas.svg": se566_arquitecturas,
-    "se-446-beta.svg": se566_beta,
-    "se-446-prueba-imperfecta.svg": se566_prueba_imperfecta,
-    "se-447-metrica.svg": se567_metrica,
-    "se-447-cobertura-medida.svg": se567_cobertura_medida,
-    "se-447-diagnostico.svg": se567_diagnostico,
-    "se-448-cobertura-acumulada.svg": se568_cobertura_acumulada,
-    "se-448-causas.svg": se568_causas,
-    "se-448-tras-r5.svg": se568_tras_r5,
-    "se-449-clases.svg": se569_clases,
-    "se-449-topes.svg": se569_topes,
-    "se-449-ciclo.svg": se569_ciclo,
-    "se-450-apoyo.svg": se570_apoyo,
-    "se-450-trazabilidad.svg": se570_trazabilidad,
-    "se-450-estructura.svg": se570_estructura,
+    "se-p37-c001-causa-comun.svg": se565_causa_comun,
+    "se-p37-c001-rpn-contra-gravedad.svg": se565_rpn_contra_gravedad,
+    "se-p37-c001-sin-fallo.svg": se565_sin_fallo,
+    "se-p37-c002-arquitecturas.svg": se566_arquitecturas,
+    "se-p37-c002-beta.svg": se566_beta,
+    "se-p37-c002-prueba-imperfecta.svg": se566_prueba_imperfecta,
+    "se-p37-c003-metrica.svg": se567_metrica,
+    "se-p37-c003-cobertura-medida.svg": se567_cobertura_medida,
+    "se-p37-c003-diagnostico.svg": se567_diagnostico,
+    "se-p37-c004-cobertura-acumulada.svg": se568_cobertura_acumulada,
+    "se-p37-c004-causas.svg": se568_causas,
+    "se-p37-c004-tras-r5.svg": se568_tras_r5,
+    "se-p37-c005-clases.svg": se569_clases,
+    "se-p37-c005-topes.svg": se569_topes,
+    "se-p37-c005-ciclo.svg": se569_ciclo,
+    "se-p37-c006-apoyo.svg": se570_apoyo,
+    "se-p37-c006-trazabilidad.svg": se570_trazabilidad,
+    "se-p37-c006-estructura.svg": se570_estructura,
 }

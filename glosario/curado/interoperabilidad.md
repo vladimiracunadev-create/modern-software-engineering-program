@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **interoperabilidad** es la capacidad de que dos sistemas intercambien datos con el mismo significado (`SE-441`).
+La **interoperabilidad** es la capacidad de que dos sistemas intercambien datos con el mismo significado (`SE-P36-C009`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un formato estándar fija la sintaxis pero deja libres cosas que importan. Compa
 
 ## Cómo funciona
 
-`SE-441` da ejemplos: JSON dice que un número es una secuencia de dígitos, y cada implementación decide su rango y precisión; un identificador de 64 bits que un lector convierte a decimal de doble precisión pierde los dígitos bajos si supera 2⁵³. El texto tiene el mismo problema con las formas de normalización (la «é» puede ser un solo carácter o una «e» más un acento combinante), la codificación por defecto y el fin de línea. La defensa es hacer explícito lo que el estándar deja implícito: codificación, normalización, rango numérico.
+`SE-P36-C009` da ejemplos: JSON dice que un número es una secuencia de dígitos, y cada implementación decide su rango y precisión; un identificador de 64 bits que un lector convierte a decimal de doble precisión pierde los dígitos bajos si supera 2⁵³. El texto tiene el mismo problema con las formas de normalización (la «é» puede ser un solo carácter o una «e» más un acento combinante), la codificación por defecto y el fin de línea. La defensa es hacer explícito lo que el estándar deja implícito: codificación, normalización, rango numérico.
 
 ## Ejemplo
 

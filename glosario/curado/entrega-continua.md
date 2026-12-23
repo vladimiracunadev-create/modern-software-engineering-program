@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **entrega continua** (*continuous delivery*) es la capacidad de que todo cambio verificado pueda desplegarse a producción en cualquier momento, por decisión humana (`SE-485`).
+La **entrega continua** (*continuous delivery*) es la capacidad de que todo cambio verificado pueda desplegarse a producción en cualquier momento, por decisión humana (`SE-P40-C005`).
 
 ## Por qué importa
 
-Se confunde con dos cosas cercanas, y la confusión lleva a prometer lo que el proceso no hace. `SE-485` separa tres decisiones: **entregar** (dejar cada cambio listo para producción), **desplegar** y **exponer** (quién usa la versión nueva y cuándo).
+Se confunde con dos cosas cercanas, y la confusión lleva a prometer lo que el proceso no hace. `SE-P40-C005` separa tres decisiones: **entregar** (dejar cada cambio listo para producción), **desplegar** y **exponer** (quién usa la versión nueva y cuándo).
 
 ## Cómo funciona
 
@@ -18,7 +18,7 @@ Un equipo despliega cada cambio verificado a producción detrás de una bandera 
 
 ## Errores y confusiones comunes
 
-- **El canario dice «sin errores» y producción falla.** Tráfico insuficiente para ver el cambio; calcular la potencia y exigir un tráfico mínimo (`SE-485`).
+- **El canario dice «sin errores» y producción falla.** Tráfico insuficiente para ver el cambio; calcular la potencia y exigir un tráfico mínimo (`SE-P40-C005`).
 - **Se retiran versiones buenas.** Umbral laxo o tasa base inestable; calcular la tasa de falsas alarmas y usar ventanas comparables.
 
 ## Límites y cuándo no aplica

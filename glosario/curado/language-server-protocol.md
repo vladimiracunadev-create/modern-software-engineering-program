@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **Language Server Protocol** (LSP, protocolo de servidor de lenguaje) es, según `SE-097`, un protocolo que **estandariza los mensajes JSON-RPC entre un cliente (el editor) y un servidor de lenguaje** para funciones como completado, ir a la definición, buscar referencias y diagnósticos. Lo define y mantiene Microsoft como especificación abierta. El editor habla con el servidor mediante mensajes de solicitud y respuesta; el servidor entiende el lenguaje de programación y el editor lo presenta. Es un protocolo de comunicación, no un servidor concreto ni un análisis de código.
+El **Language Server Protocol** (LSP, protocolo de servidor de lenguaje) es, según `SE-P08-C001`, un protocolo que **estandariza los mensajes JSON-RPC entre un cliente (el editor) y un servidor de lenguaje** para funciones como completado, ir a la definición, buscar referencias y diagnósticos. Lo define y mantiene Microsoft como especificación abierta. El editor habla con el servidor mediante mensajes de solicitud y respuesta; el servidor entiende el lenguaje de programación y el editor lo presenta. Es un protocolo de comunicación, no un servidor concreto ni un análisis de código.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ La comunicación es un diálogo con tres fases:
 2. **Sincronización de documentos:** el cliente notifica que se abrió o cambió un documento, con un **número de versión**, para que el servidor analice el mismo texto que el usuario ve. Si las versiones se desincronizan, los resultados se refieren a un texto distinto.
 3. **Solicitudes y notificaciones:** el cliente pide, por ejemplo, completado en una posición; el servidor responde. El servidor también envía diagnósticos por su cuenta.
 
-`SE-097` precisa un límite: el protocolo **no garantiza la calidad del análisis**. Define cómo se piden y se entregan los resultados, no que sean buenos; un servidor puede responder rápido y mal. Dos síntomas documentados: «el editor no completa» porque se asumió que el servidor ofrecía completado (se revisan las capacidades declaradas en `initialize`) y el editor y la integración continua discrepan por versiones o configuración distintas (se fijan versión y configuración en el repositorio).
+`SE-P08-C001` precisa un límite: el protocolo **no garantiza la calidad del análisis**. Define cómo se piden y se entregan los resultados, no que sean buenos; un servidor puede responder rápido y mal. Dos síntomas documentados: «el editor no completa» porque se asumió que el servidor ofrecía completado (se revisan las capacidades declaradas en `initialize`) y el editor y la integración continua discrepan por versiones o configuración distintas (se fijan versión y configuración en el repositorio).
 
 ## Ejemplo
 
@@ -39,4 +39,4 @@ Y la respuesta lista los candidatos. Si el servidor no declaró la capacidad de 
 
 ## Límites y cuándo no aplica
 
-Un diagnóstico estático no muestra necesariamente el estado que llevó al fallo (`SE-097`): LSP ofrece análisis sin ejecutar, no depuración. El protocolo cubre funciones de edición de lenguaje, no construcción ni ejecución del proyecto. Para tareas no ligadas a un lenguaje o editores muy simples, la integración puede no compensar el costo de configurarla.
+Un diagnóstico estático no muestra necesariamente el estado que llevó al fallo (`SE-P08-C001`): LSP ofrece análisis sin ejecutar, no depuración. El protocolo cubre funciones de edición de lenguaje, no construcción ni ejecución del proyecto. Para tareas no ligadas a un lenguaje o editores muy simples, la integración puede no compensar el costo de configurarla.

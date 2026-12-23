@@ -1,4 +1,4 @@
-"""Figures for SE-003 and SE-004."""
+"""Figures for SE-P00-C003 and SE-P00-C004."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -163,10 +163,10 @@ def se004_reparacion() -> Fig:
 
 
 FIGURES = {
-    "se-003-ciclo-de-vida-con-bucles.svg": se003_ciclo,
-    "se-003-significados-de-terminado.svg": se003_terminado,
-    "se-003-matriz-de-autoridad.svg": se003_autoridad,
-    "se-004-promedio-vs-distribucion.svg": se004_promedio,
-    "se-004-deliberacion.svg": se004_deliberacion,
-    "se-004-reparacion.svg": se004_reparacion,
+    "se-p00-c003-ciclo-de-vida-con-bucles.svg": se003_ciclo,
+    "se-p00-c003-significados-de-terminado.svg": se003_terminado,
+    "se-p00-c003-matriz-de-autoridad.svg": se003_autoridad,
+    "se-p00-c004-promedio-vs-distribucion.svg": se004_promedio,
+    "se-p00-c004-deliberacion.svg": se004_deliberacion,
+    "se-p00-c004-reparacion.svg": se004_reparacion,
 }

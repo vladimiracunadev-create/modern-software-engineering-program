@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **restricción** es una decisión ya tomada o una condición externa que descarta alternativas sin discutirlas, con una fuente y un coste de levantarla (`SE-325`). `SE-147` la precisa: una condición impuesta fuera del equipo que limita el diseño y no se negocia como requisito. `SE-008` la sitúa dentro del alcance: una obligación legal, un límite físico, una fecha externa o una compatibilidad contractual.
+Una **restricción** es una decisión ya tomada o una condición externa que descarta alternativas sin discutirlas, con una fuente y un coste de levantarla (`SE-P27-C001`). `SE-P12-C003` la precisa: una condición impuesta fuera del equipo que limita el diseño y no se negocia como requisito. `SE-P00-C008` la sitúa dentro del alcance: una obligación legal, un límite físico, una fecha externa o una compatibilidad contractual.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Es lo primero que se aplica al decidir: reduce el espacio de alternativas antes 
 
 ## Cómo funciona
 
-`SE-325` da ejemplos: «se despliega en la infraestructura de la universidad», «los datos de estudiantes no salen del país», «el equipo domina Python». Se distinguen de los requisitos porque su tratamiento es distinto (`SE-147`): un requisito se prioriza y se negocia; una restricción se cumple, y su origen es una decisión externa que hay que registrar. La regla práctica de `SE-325`: anotar **quién** impuso la restricción, **desde cuándo** y **qué costaría levantarla**. Sin esa información es una opinión.
+`SE-P27-C001` da ejemplos: «se despliega en la infraestructura de la universidad», «los datos de estudiantes no salen del país», «el equipo domina Python». Se distinguen de los requisitos porque su tratamiento es distinto (`SE-P12-C003`): un requisito se prioriza y se negocia; una restricción se cumple, y su origen es una decisión externa que hay que registrar. La regla práctica de `SE-P27-C001`: anotar **quién** impuso la restricción, **desde cuándo** y **qué costaría levantarla**. Sin esa información es una opinión.
 
 En el proceso de decisión, se aplican primero las restricciones y la dominancia (una alternativa peor en todo que otra), y se pondera solo lo que queda; ponderar sin descartar compara alternativas que una restricción ya excluía.
 
@@ -24,9 +24,9 @@ efecto: descarta el proveedor X (única región fuera del país)
 
 ## Errores y confusiones comunes
 
-- **Una restricción desaparece a mitad del proyecto.** Causa: era una preferencia sin dueño; corrección: registrar fuente, fecha y coste de levantarla (`SE-325`).
-- **Se pondera sin descartar.** Causa: se comparan alternativas que una restricción ya excluía; corrección: aplicar primero restricciones y dominancia (`SE-325`).
-- **Se discute como un requisito más.** Causa: no se identificó su origen externo; corrección: registrar origen, fecha y quién puede cambiarla (`SE-147`).
+- **Una restricción desaparece a mitad del proyecto.** Causa: era una preferencia sin dueño; corrección: registrar fuente, fecha y coste de levantarla (`SE-P27-C001`).
+- **Se pondera sin descartar.** Causa: se comparan alternativas que una restricción ya excluía; corrección: aplicar primero restricciones y dominancia (`SE-P27-C001`).
+- **Se discute como un requisito más.** Causa: no se identificó su origen externo; corrección: registrar origen, fecha y quién puede cambiarla (`SE-P12-C003`).
 
 ## Límites y cuándo no aplica
 

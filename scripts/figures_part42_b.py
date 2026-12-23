@@ -1,4 +1,4 @@
-"""Figures for SE-512 to SE-516 (chaos in CI/CD, data and ML, scale, security, ethics and integration; simulated time with fixed seeds)."""
+"""Figures for SE-P42-C008 to SE-P42-C012 (chaos in CI/CD, data and ML, scale, security, ethics and integration; simulated time with fixed seeds)."""
 from __future__ import annotations
 
 from experiments_part42_b import (
@@ -18,7 +18,7 @@ def p(x: float, d: int = 1) -> str:
     return n(100 * x, d) + " %"
 
 
-# ---------------------------------------------------------------- SE-512
+# ---------------------------------------------------------------- SE-P42-C008
 def se512_regresiones() -> Fig:
     r = e512_ci()
     regs = list(r["regresiones"])
@@ -74,7 +74,7 @@ def se512_pipeline() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-515
+# ---------------------------------------------------------------- SE-P42-C011
 def se515_region() -> Fig:
     r = e515_region()["celdas"]
     regions = [2, 3, 4, 6]
@@ -127,7 +127,7 @@ def se515_control() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-514
+# ---------------------------------------------------------------- SE-P42-C010
 def se514_ensayos() -> Fig:
     r = e514_evidencia()["tabla"]
     ns = [5, 20, 59, 200, 1000]
@@ -168,7 +168,7 @@ def se514_revocacion() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-513
+# ---------------------------------------------------------------- SE-P42-C009
 def se513_presupuesto() -> Fig:
     r = e513_presupuesto()
     names = list(r["politicas"])
@@ -219,7 +219,7 @@ def se513_compuerta() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-516
+# ---------------------------------------------------------------- SE-P42-C012
 def se516_validador() -> Fig:
     r = e516_validador()["detectadas"]
     names = list(r)
@@ -269,7 +269,7 @@ def se516_ciclo() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-511
+# ---------------------------------------------------------------- SE-P42-C007
 def se511_programas() -> Fig:
     r = e511_programa()["programas"]
     names = list(r)
@@ -310,22 +310,22 @@ def se511_estructura() -> Fig:
 
 
 FIGURES = {
-    "se-511-programas-de-practica.svg": se511_programas,
-    "se-511-edad-de-los-defectos.svg": se511_edad,
-    "se-511-estructura-de-un-dia-de-practica.svg": se511_estructura,
-    "se-512-regresiones-que-ve-cada-escenario.svg": se512_regresiones,
-    "se-512-defensas-frente-a-regresiones.svg": se512_cobertura,
-    "se-512-caos-en-el-camino-a-produccion.svg": se512_pipeline,
-    "se-513-presupuesto-y-experimentos.svg": se513_presupuesto,
-    "se-513-quien-carga-con-el-dano.svg": se513_equidad,
-    "se-513-compuerta-de-decision.svg": se513_compuerta,
-    "se-514-probabilidad-de-pasar-los-ensayos.svg": se514_ensayos,
-    "se-514-controles-clasificados.svg": se514_clasificacion,
-    "se-514-revocacion-y-cache.svg": se514_revocacion,
-    "se-515-evacuar-una-region.svg": se515_region,
-    "se-515-difuso-frente-a-concentrado.svg": se515_concentracion,
-    "se-515-control-y-experimento-en-produccion.svg": se515_control,
-    "se-516-validador-de-especificaciones.svg": se516_validador,
-    "se-516-resultados-del-programa.svg": se516_resultados,
-    "se-516-ciclo-del-programa.svg": se516_ciclo,
+    "se-p42-c007-programas-de-practica.svg": se511_programas,
+    "se-p42-c007-edad-de-los-defectos.svg": se511_edad,
+    "se-p42-c007-estructura-de-un-dia-de-practica.svg": se511_estructura,
+    "se-p42-c008-regresiones-que-ve-cada-escenario.svg": se512_regresiones,
+    "se-p42-c008-defensas-frente-a-regresiones.svg": se512_cobertura,
+    "se-p42-c008-caos-en-el-camino-a-produccion.svg": se512_pipeline,
+    "se-p42-c009-presupuesto-y-experimentos.svg": se513_presupuesto,
+    "se-p42-c009-quien-carga-con-el-dano.svg": se513_equidad,
+    "se-p42-c009-compuerta-de-decision.svg": se513_compuerta,
+    "se-p42-c010-probabilidad-de-pasar-los-ensayos.svg": se514_ensayos,
+    "se-p42-c010-controles-clasificados.svg": se514_clasificacion,
+    "se-p42-c010-revocacion-y-cache.svg": se514_revocacion,
+    "se-p42-c011-evacuar-una-region.svg": se515_region,
+    "se-p42-c011-difuso-frente-a-concentrado.svg": se515_concentracion,
+    "se-p42-c011-control-y-experimento-en-produccion.svg": se515_control,
+    "se-p42-c012-validador-de-especificaciones.svg": se516_validador,
+    "se-p42-c012-resultados-del-programa.svg": se516_resultados,
+    "se-p42-c012-ciclo-del-programa.svg": se516_ciclo,
 }

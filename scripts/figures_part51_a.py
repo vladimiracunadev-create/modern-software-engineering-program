@@ -1,4 +1,4 @@
-"""Figuras de SE-613 a SE-618 (Parte 51: arquitectura empresarial, parte 1).
+"""Figuras de SE-P51-C001 a SE-P51-C006 (Parte 51: arquitectura empresarial, parte 1).
 
 Los datos salen de ejecutar `experiments_part51_a.py` sobre el caso ficticio de la Municipalidad de Valle Claro
 (semilla 51, solo biblioteca estándar). Los puntajes y las cifras de entrada son supuestos del autor.
@@ -19,7 +19,7 @@ def pct(v: float) -> str:
     return f"{v:.0f}".replace(".", ",") + " %"
 
 
-# ---------------------------------------------------------------- SE-613
+# ---------------------------------------------------------------- SE-P51-C001
 def se613_solapes() -> Fig:
     roles = A.ROLES
     values = []
@@ -77,7 +77,7 @@ def se613_carga() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-614
+# ---------------------------------------------------------------- SE-P51-C002
 def _prior():
     apps = {a[0]: a for a in L.APPLICATIONS}
     cov = L.coverage()
@@ -137,7 +137,7 @@ def se614_cadena() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-615
+# ---------------------------------------------------------------- SE-P51-C003
 def se615_adm() -> Fig:
     f = Fig(1000, 600, "El ciclo del método de desarrollo de la arquitectura (ADM) de TOGAF",
             "Ciclo de nueve fases alrededor de la gestión de requisitos: preliminar, visión, negocio, sistemas de información, tecnología, oportunidades, migración, gobierno de la implementación y gestión del cambio; la vuelta a una fase anterior es una iteración válida.")
@@ -201,7 +201,7 @@ def se615_bloques() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-616
+# ---------------------------------------------------------------- SE-P51-C004
 def se616_cobertura() -> Fig:
     concerns = sorted({c for v in A.STAKEHOLDERS.values() for c in v})
     vps = list(A.VIEWPOINTS)
@@ -252,7 +252,7 @@ def se616_vistas() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-617
+# ---------------------------------------------------------------- SE-P51-C005
 def se617_niveles() -> Fig:
     good, _ = A.c4_models()
     cnt = {}
@@ -313,7 +313,7 @@ def se617_contenedores() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-618
+# ---------------------------------------------------------------- SE-P51-C006
 def se618_proceso() -> Fig:
     f = Fig(1000, 520, "Proceso de permiso de edificación en notación BPMN simplificada",
             "Proceso con recepción, revisión de admisibilidad, una compuerta que devuelve el expediente incompleto al solicitante, revisión técnica con un ciclo de observaciones y un temporizador de 15 días que cierra por inactividad, pago de derechos y emisión.")
@@ -383,10 +383,10 @@ def se618_dmn() -> Fig:
 
 
 FIGURES = {
-    "se-613-solapes.svg": se613_solapes, "se-613-capas.svg": se613_capas, "se-613-carga.svg": se613_carga,
-    "se-614-prioridad.svg": se614_prioridad, "se-614-estado.svg": se614_estado, "se-614-cadena.svg": se614_cadena,
-    "se-615-adm.svg": se615_adm, "se-615-bitacoras.svg": se615_bitacoras, "se-615-bloques.svg": se615_bloques,
-    "se-616-cobertura.svg": se616_cobertura, "se-616-utilidad.svg": se616_utilidad, "se-616-vistas.svg": se616_vistas,
-    "se-617-niveles.svg": se617_niveles, "se-617-reglas.svg": se617_reglas, "se-617-contenedores.svg": se617_contenedores,
-    "se-618-proceso.svg": se618_proceso, "se-618-tiempos.svg": se618_tiempos, "se-618-dmn.svg": se618_dmn,
+    "se-p51-c001-solapes.svg": se613_solapes, "se-p51-c001-capas.svg": se613_capas, "se-p51-c001-carga.svg": se613_carga,
+    "se-p51-c002-prioridad.svg": se614_prioridad, "se-p51-c002-estado.svg": se614_estado, "se-p51-c002-cadena.svg": se614_cadena,
+    "se-p51-c003-adm.svg": se615_adm, "se-p51-c003-bitacoras.svg": se615_bitacoras, "se-p51-c003-bloques.svg": se615_bloques,
+    "se-p51-c004-cobertura.svg": se616_cobertura, "se-p51-c004-utilidad.svg": se616_utilidad, "se-p51-c004-vistas.svg": se616_vistas,
+    "se-p51-c005-niveles.svg": se617_niveles, "se-p51-c005-reglas.svg": se617_reglas, "se-p51-c005-contenedores.svg": se617_contenedores,
+    "se-p51-c006-proceso.svg": se618_proceso, "se-p51-c006-tiempos.svg": se618_tiempos, "se-p51-c006-dmn.svg": se618_dmn,
 }

@@ -1,8 +1,8 @@
-"""Experimentos sintéticos y sondas reales de las clases SE-499 a SE-504 (guardias, incidentes, recuperación).
+"""Experimentos sintéticos y sondas reales de las clases SE-P41-C007 a SE-P41-C012 (guardias, incidentes, recuperación).
 
 Biblioteca estándar, semillas fijas y tiempo virtual. Los incidentes, las personas y los sistemas son
-construcciones del autor. La única medición real es la de SE-502 (copias de SQLite en un directorio
-temporal) y las sondas de plataforma de SE-504. ``python scripts/experiments_part41_b.py`` imprime JSON.
+construcciones del autor. La única medición real es la de SE-P41-C010 (copias de SQLite en un directorio
+temporal) y las sondas de plataforma de SE-P41-C012. ``python scripts/experiments_part41_b.py`` imprime JSON.
 """
 from __future__ import annotations
 
@@ -37,7 +37,7 @@ def poisson(rng: random.Random, lam: float) -> int:
         k += 1
 
 
-# ---------------------------------------------------------------- SE-499
+# ---------------------------------------------------------------- SE-P41-C007
 @cache
 def e427_guardia(seed: int = 427) -> dict:
     rng = random.Random(seed)
@@ -193,7 +193,7 @@ def e427_linter(seed: int = 4272, per_operator: int = 24) -> dict:
     return {"bases con problemas": base_problems, "filas": rows, "total": total, "detectadas": caught}
 
 
-# ---------------------------------------------------------------- SE-500
+# ---------------------------------------------------------------- SE-P41-C008
 @cache
 def e428_cronologia(seed: int = 428, incidents: int = 2000) -> dict:
     rng = random.Random(seed)
@@ -266,7 +266,7 @@ def e428_severidad(seed: int = 4282, incidents: int = 400) -> dict:
     return {"filas": rows}
 
 
-# ---------------------------------------------------------------- SE-501
+# ---------------------------------------------------------------- SE-P41-C009
 @cache
 def e429_recurrencia(seed: int = 429, trials: int = 300) -> dict:
     rng = random.Random(seed)
@@ -409,7 +409,7 @@ def e429_linter(seed: int = 4292, per: int = 20) -> dict:
     return {"base con problemas": bool(validate_postmortem(_postmortem(0))), "filas": rows, "detectadas": caught, "total": total}
 
 
-# ---------------------------------------------------------------- SE-502
+# ---------------------------------------------------------------- SE-P41-C010
 @cache
 def e430_rpo(seed: int = 430, failures: int = 20000) -> dict:
     rng = random.Random(seed)
@@ -543,7 +543,7 @@ def e430_dependencias() -> dict:
     return {"filas": rows, "componentes": len(DR_GRAPH)}
 
 
-# ---------------------------------------------------------------- SE-503
+# ---------------------------------------------------------------- SE-P41-C011
 FAULTS = ["certificado vencido", "base saturada", "cola atrasada", "despliegue defectuoso", "caché fría", "DNS inestable", "disco lleno", "dependencia externa caída", "fuga de memoria", "límite de cuota"]
 SIGNALS = ["errores 5xx", "latencia p99", "conexiones a la base", "profundidad de la cola", "reinicios de contenedores", "fallos de resolución", "uso de disco", "errores de TLS", "tasa de aciertos de caché", "memoria del proceso", "errores 429", "versión desplegada"]
 MATRIX = [
@@ -624,7 +624,7 @@ def e431_perdida(seed: int = 4312) -> dict:
     return {"filas": rows}
 
 
-# ---------------------------------------------------------------- SE-504
+# ---------------------------------------------------------------- SE-P41-C012
 def _package(rng: random.Random) -> dict:
     return {
         "servicios": ["entregas-api", "trabajadores"],

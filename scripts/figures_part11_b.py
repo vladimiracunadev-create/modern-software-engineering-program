@@ -1,4 +1,4 @@
-"""Figures for SE-139 to SE-144 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P11-C007 to SE-P11-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, percentile_intervals, stacked_bars
@@ -6,7 +6,7 @@ from figures_part07_a import bars
 from figures_part10_a import SINT
 
 
-# ---------------------------------------------------------------- SE-139
+# ---------------------------------------------------------------- SE-P11-C007
 def se139_guardrail() -> Fig:
     return line_chart(
         "Optimizar solo la métrica norte frente a optimizarla con guarda de quejas",
@@ -39,7 +39,7 @@ def se139_descomposicion() -> Fig:
         note="Total: 22 568 a 26 220. La descomposición logarítmica suma 100 % sin depender del orden; la sustitución secuencial da rangos. Con 3 % de error en cada lectura, el factor principal cambia en 8,5 % de los casos: es robusto aquí, pero no en cambios pequeños.", note_kind="gold", foot="Cálculo determinista y simulación de ruido con semilla fija.")
 
 
-# ---------------------------------------------------------------- SE-140
+# ---------------------------------------------------------------- SE-P11-C008
 def se140_volumen() -> Fig:
     items = [("100 000 resultados al mes", 32.0, "coral", "32,0"), ("500 000", 8.0, "gold", "8,0"),
              ("1 000 000", 5.0, "teal", "5,0"), ("5 000 000", 2.6, "teal", "2,6")]
@@ -72,7 +72,7 @@ def se140_compromiso() -> Fig:
         note="Precio a demanda 1,0 y comprometido 0,65 por unidad pagado siempre (utilización de equilibrio 65 %). Comprometer cerca de la demanda esperada ahorra 25 %; comprometer de más sube el costo medio, y una caída persistente anula el ahorro. Es un modelo con trayectoria aleatoria simple; no representa a ningún proveedor.", note_kind="gold", foot="10 000 trayectorias con semilla fija; precios ficticios.")
 
 
-# ---------------------------------------------------------------- SE-141
+# ---------------------------------------------------------------- SE-P11-C009
 def se141_cartera() -> Fig:
     return percentile_intervals(
         "Retorno neto de la cartera óptima en 400 sorteos de retornos",
@@ -102,7 +102,7 @@ def se141_secuencia() -> Fig:
         note="El voraz empieza por E y F (valor por mes alto) y retrasa A, B y D, que desbloquean la iniciativa más valiosa. Elegir por valor propio ignora lo que una iniciativa habilita; con pocas dependencias el error es pequeño, y con muchas puede ser mayor. Tasa de descuento 1 % al mes.", note_kind="gold", foot="Enumeración exhaustiva con valores ficticios.")
 
 
-# ---------------------------------------------------------------- SE-142
+# ---------------------------------------------------------------- SE-P11-C010
 def se142_umbral() -> Fig:
     return line_chart(
         "Cuándo conviene probar con vuelta atrás en lugar de comprometerse",
@@ -134,7 +134,7 @@ def se142_progresivo() -> Fig:
         note="Etapas de 1, 5, 25 y 100 %; se detecta al reunir al menos 10 reportes, y 15 % de las personas afectadas reporta. Cuanto más raro es el defecto, más tarde se ve y más importa la última etapa; con 0,05 % se esperan unos 4 reportes en la etapa de 25 % y el umbral de 10 no se alcanza hasta el 100 % (cuenta esperada, no simulada).", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-143
+# ---------------------------------------------------------------- SE-P11-C011
 def se143_validador() -> Fig:
     return stacked_bars(
         "Validador del árbol de métricas: 12 de 16 mutaciones detectadas",
@@ -165,7 +165,7 @@ def se143_hoja() -> Fig:
                 label_w=300, width=940, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-144
+# ---------------------------------------------------------------- SE-P11-C012
 def se144_tornado() -> Fig:
     items = [("Alumnos por centro", 1367, "coral", "1 367"), ("Precio por alumno", 966, "coral", "966"),
              ("Centros nuevos por mes", 519, "gold", "519"), ("Costo de servir por alumno", 401, "gold", "401"),
@@ -198,22 +198,22 @@ def se144_validador() -> Fig:
 
 
 FIGURES = {
-    "se-139-norte-con-y-sin-guarda.svg": se139_guardrail,
-    "se-139-alarmas-falsas-con-varias-guardas.svg": se139_alarmas,
-    "se-139-descomposicion-de-la-metrica-norte.svg": se139_descomposicion,
-    "se-140-costo-por-resultado-y-volumen.svg": se140_volumen,
-    "se-140-reparto-del-costo-compartido.svg": se140_reparto,
-    "se-140-compromiso-de-capacidad.svg": se140_compromiso,
-    "se-141-cartera-y-arrepentimiento.svg": se141_cartera,
-    "se-141-valor-del-piloto.svg": se141_piloto,
-    "se-141-secuencias-con-dependencias.svg": se141_secuencia,
-    "se-142-umbral-de-reversibilidad.svg": se142_umbral,
-    "se-142-ida-y-vuelta-en-migraciones.svg": se142_migraciones,
-    "se-142-despliegue-progresivo.svg": se142_progresivo,
-    "se-143-validador-del-arbol-de-metricas.svg": se143_validador,
-    "se-143-suma-de-porcentajes-frente-a-exacto.svg": se143_aditiva,
-    "se-143-que-hoja-mover-primero.svg": se143_hoja,
-    "se-144-oscilacion-del-vpn-por-supuesto.svg": se144_tornado,
-    "se-144-compuerta-de-abandono.svg": se144_compuerta,
-    "se-144-validador-del-caso.svg": se144_validador,
+    "se-p11-c007-norte-con-y-sin-guarda.svg": se139_guardrail,
+    "se-p11-c007-alarmas-falsas-con-varias-guardas.svg": se139_alarmas,
+    "se-p11-c007-descomposicion-de-la-metrica-norte.svg": se139_descomposicion,
+    "se-p11-c008-costo-por-resultado-y-volumen.svg": se140_volumen,
+    "se-p11-c008-reparto-del-costo-compartido.svg": se140_reparto,
+    "se-p11-c008-compromiso-de-capacidad.svg": se140_compromiso,
+    "se-p11-c009-cartera-y-arrepentimiento.svg": se141_cartera,
+    "se-p11-c009-valor-del-piloto.svg": se141_piloto,
+    "se-p11-c009-secuencias-con-dependencias.svg": se141_secuencia,
+    "se-p11-c010-umbral-de-reversibilidad.svg": se142_umbral,
+    "se-p11-c010-ida-y-vuelta-en-migraciones.svg": se142_migraciones,
+    "se-p11-c010-despliegue-progresivo.svg": se142_progresivo,
+    "se-p11-c011-validador-del-arbol-de-metricas.svg": se143_validador,
+    "se-p11-c011-suma-de-porcentajes-frente-a-exacto.svg": se143_aditiva,
+    "se-p11-c011-que-hoja-mover-primero.svg": se143_hoja,
+    "se-p11-c012-oscilacion-del-vpn-por-supuesto.svg": se144_tornado,
+    "se-p11-c012-compuerta-de-abandono.svg": se144_compuerta,
+    "se-p11-c012-validador-del-caso.svg": se144_validador,
 }

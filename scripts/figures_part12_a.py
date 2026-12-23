@@ -1,4 +1,4 @@
-"""Figures for SE-145 to SE-150 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3 unless a timing is shown)."""
+"""Figures for SE-P12-C001 to SE-P12-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3 unless a timing is shown)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -9,7 +9,7 @@ from figures_part10_a import SINT, intervals
 MEDIDO = "Tiempos medidos con CPython 3.12.9 en Windows 11 y 3.12.3 en Ubuntu (WSL2); dependen del equipo y se leen como razones."
 
 
-# ---------------------------------------------------------------- SE-145
+# ---------------------------------------------------------------- SE-P12-C001
 def se145_cobertura() -> Fig:
     items = []
     for k, solo, mixto in ((1, 17.7, 32.1), (2, 32.9, 47.1), (4, 55.2, 68.5), (8, 77.2, 90.3)):
@@ -45,7 +45,7 @@ def se145_conflictos() -> Fig:
                       note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-146
+# ---------------------------------------------------------------- SE-P12-C002
 def se146_tabla() -> Fig:
     return case_cards("Tabla de decisión de la penalización por entrega tardía: 24 combinaciones, 4 defectuosas",
                       "Cinco de las 24 combinaciones de estado, prórroga, reentrega y adaptación como tarjetas: dos no tienen regla aplicable y dos activan a la vez R2 y R5 con resultados distintos; las otras 20 combinaciones se resuelven con una sola regla, como la primera.",
@@ -77,7 +77,7 @@ def se146_mutantes() -> Fig:
                 label_w=330, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-147
+# ---------------------------------------------------------------- SE-P12-C003
 def se147_percentil() -> Fig:
     items = [("Mediana (p50)", 406, "teal", "406 ms"), ("Media", 535, "teal", "535 ms"), ("Percentil 95", 1023, "gold", "1 023 ms"),
              ("Percentil 99", 4490, "coral", "4 490 ms"), ("Máximo observado", 7576, "coral", "7 576 ms")]
@@ -106,7 +106,7 @@ def se147_pbkdf2() -> Fig:
                 label_w=250, width=940, note_kind="coral", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-148
+# ---------------------------------------------------------------- SE-P12-C004
 def se148_caminos() -> Fig:
     return grouped_bars("Escenarios de un caso de uso de entrega: de 1 flujo a 16 caminos con 7 alternativas",
                         "Barras agrupadas con los caminos completos del caso de uso entregar una tarea al añadir cuatro puntos de decisión con siete alternativas: 1, 3, 7, 15 y 16 caminos, con 0, 2, 2, 2 y 1 alternativas añadidas en cada paso.",
@@ -136,7 +136,7 @@ def se148_actores() -> Fig:
                 label_w=370, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-149
+# ---------------------------------------------------------------- SE-P12-C005
 def se149_mutantes() -> Fig:
     items = [("1 ejemplo feliz", 0, "coral", "0 de 10"), ("4 clases de equivalencia", 4, "gold", "4 de 10"),
              ("13 casos con fronteras", 10, "teal", "10 de 10"), ("240 casos del dominio", 10, "teal", "10 de 10")]
@@ -166,7 +166,7 @@ def se149_redondeo() -> Fig:
                     note_kind="coral", foot="Calculado con round y decimal.ROUND_HALF_UP; idéntico en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-150
+# ---------------------------------------------------------------- SE-P12-C006
 def se150_dependencias() -> Fig:
     return case_cards("Los k primeros por valor/costo no forman un conjunto entregable",
                       "Cuatro conjuntos de los k primeros por valor sobre costo en diez requisitos con dependencias, todos no entregables porque violan dependencias; entre 3 628 800 ordenaciones solo 1000 respetan el grafo y el óptimo con presupuesto 12 entrega valor 27 mientras el voraz promete 33.",
@@ -199,22 +199,22 @@ def se150_mayoria() -> Fig:
 
 
 FIGURES = {
-    "se-145-cobertura-de-elicitacion.svg": se145_cobertura,
-    "se-145-revision-independiente-o-desigual.svg": se145_revision,
-    "se-145-restricciones-en-conflicto.svg": se145_conflictos,
-    "se-146-tabla-de-decision-con-huecos.svg": se146_tabla,
-    "se-146-medianoche-que-no-existe.svg": se146_medianoche,
-    "se-146-mutantes-ejemplos-o-fronteras.svg": se146_mutantes,
-    "se-147-media-frente-a-percentil.svg": se147_percentil,
-    "se-147-disponibilidad-y-ventana.svg": se147_disponibilidad,
-    "se-147-costo-de-pbkdf2.svg": se147_pbkdf2,
-    "se-148-caminos-de-un-caso-de-uso.svg": se148_caminos,
-    "se-148-valor-por-iteracion.svg": se148_valor,
-    "se-148-actores-sin-historia.svg": se148_actores,
-    "se-149-mutantes-segun-la-suite.svg": se149_mutantes,
-    "se-149-pairwise-frente-a-completo.svg": se149_pairwise,
-    "se-149-redondeo-mitad-arriba.svg": se149_redondeo,
-    "se-150-dependencias-y-top-k.svg": se150_dependencias,
-    "se-150-inflacion-de-must.svg": se150_must,
-    "se-150-ciclos-de-mayoria.svg": se150_mayoria,
+    "se-p12-c001-cobertura-de-elicitacion.svg": se145_cobertura,
+    "se-p12-c001-revision-independiente-o-desigual.svg": se145_revision,
+    "se-p12-c001-restricciones-en-conflicto.svg": se145_conflictos,
+    "se-p12-c002-tabla-de-decision-con-huecos.svg": se146_tabla,
+    "se-p12-c002-medianoche-que-no-existe.svg": se146_medianoche,
+    "se-p12-c002-mutantes-ejemplos-o-fronteras.svg": se146_mutantes,
+    "se-p12-c003-media-frente-a-percentil.svg": se147_percentil,
+    "se-p12-c003-disponibilidad-y-ventana.svg": se147_disponibilidad,
+    "se-p12-c003-costo-de-pbkdf2.svg": se147_pbkdf2,
+    "se-p12-c004-caminos-de-un-caso-de-uso.svg": se148_caminos,
+    "se-p12-c004-valor-por-iteracion.svg": se148_valor,
+    "se-p12-c004-actores-sin-historia.svg": se148_actores,
+    "se-p12-c005-mutantes-segun-la-suite.svg": se149_mutantes,
+    "se-p12-c005-pairwise-frente-a-completo.svg": se149_pairwise,
+    "se-p12-c005-redondeo-mitad-arriba.svg": se149_redondeo,
+    "se-p12-c006-dependencias-y-top-k.svg": se150_dependencias,
+    "se-p12-c006-inflacion-de-must.svg": se150_must,
+    "se-p12-c006-ciclos-de-mayoria.svg": se150_mayoria,
 }

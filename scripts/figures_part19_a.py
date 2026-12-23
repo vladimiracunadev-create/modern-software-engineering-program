@@ -1,4 +1,4 @@
-"""Figures for SE-229 to SE-234 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 / Node 24 and Ubuntu CPython 3.12.3 / Node 20 unless a time is shown)."""
+"""Figures for SE-P19-C001 to SE-P19-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 / Node 24 and Ubuntu CPython 3.12.3 / Node 20 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), 
 MODELO = "Modelo con supuestos del autor, semilla fija; no es una medición de un navegador ni de usuarios reales."
 
 
-# ---------------------------------------------------------------- SE-229
+# ---------------------------------------------------------------- SE-P19-C001
 def se229_linter() -> Fig:
     return stacked_bars(
         "Linter semántico frente a validar solo que el HTML esté bien formado",
@@ -43,7 +43,7 @@ def se229_especificidad() -> Fig:
         note="Reglas que superan 4 clases al escalar: 0, 18 y 315. La calculadora de especificidad usada acertó los 11 ejemplos de la especificación de Selectores (incluidos :where, que suma 0, y :is, que suma su argumento más específico). La simulación supone que la mitad de las nuevas reglas llegan antes que la que deben vencer; el valor exacto depende de ese supuesto.",
         note_kind="gold", foot=MODELO)
 
-# ---------------------------------------------------------------- SE-230
+# ---------------------------------------------------------------- SE-P19-C002
 def se230_bucle() -> Fig:
     items = [
         ("Modelo de dos colas, Node 24 (Windows)", 300, "teal", "300 de 300"),
@@ -82,7 +82,7 @@ def se230_ritmo() -> Fig:
                 label_w=300, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-231
+# ---------------------------------------------------------------- SE-P19-C003
 def se231_modelo() -> Fig:
     return grouped_bars(
         "Tiempo hasta el primer contenido útil: cliente, servidor y estático (modelo con bytes reales)",
@@ -118,7 +118,7 @@ def se231_isr() -> Fig:
         note="Antigüedad media del cambio que ve la visita: 0,03, 0,34, 2,15 y 9,88 horas. Simulación de 2000 h con cambios de Poisson (0,2 por hora) y visitas de Poisson (30 por hora); regenerar al pedir tras caducar. Regenerar más a menudo cuesta compilaciones: este experimento no mide ese coste, solo la obsolescencia.",
         note_kind="gold", foot=MODELO)
 
-# ---------------------------------------------------------------- SE-232
+# ---------------------------------------------------------------- SE-P19-C004
 def se232_claves() -> Fig:
     return grouped_bars(
         "Reconciliar una lista de 1000 elementos: clave por posición frente a clave por identidad",
@@ -153,7 +153,7 @@ def se232_carreras() -> Fig:
                 label_w=470, width=1060, note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-233
+# ---------------------------------------------------------------- SE-P19-C005
 def se233_correo() -> Fig:
     return grouped_bars(
         "Seis validadores de correo frente a un corpus de 64 direcciones etiquetadas por el autor",
@@ -189,7 +189,7 @@ def se233_mientras_escribe() -> Fig:
                 label_w=420, width=1000, note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-234
+# ---------------------------------------------------------------- SE-P19-C006
 def se234_urls() -> Fig:
     items = [
         ("URLs distintas sin normalizar", 2400, "coral", "2400"),
@@ -228,22 +228,22 @@ def se234_estado() -> Fig:
 
 
 FIGURES = {
-    "se-229-linter-semantico-frente-a-sintaxis.svg": se229_linter,
-    "se-229-contraste-wcag-en-5000-pares.svg": se229_contraste,
-    "se-229-guerra-de-especificidad.svg": se229_especificidad,
-    "se-230-orden-del-bucle-de-eventos.svg": se230_bucle,
-    "se-230-delegacion-de-eventos.svg": se230_delegacion,
-    "se-230-debounce-y-throttle.svg": se230_ritmo,
-    "se-231-primer-contenido-segun-estrategia.svg": se231_modelo,
-    "se-231-desajuste-de-hidratacion.svg": se231_hidratacion,
-    "se-231-contenido-viejo-segun-caducidad.svg": se231_isr,
-    "se-232-reconciliar-listas-con-clave.svg": se232_claves,
-    "se-232-estado-duplicado-frente-a-derivado.svg": se232_derivado,
-    "se-232-respuestas-fuera-de-orden.svg": se232_carreras,
-    "se-233-validadores-de-correo.svg": se233_correo,
-    "se-233-nombres-y-normalizacion-unicode.svg": se233_unicode,
-    "se-233-errores-mientras-se-escribe.svg": se233_mientras_escribe,
-    "se-234-variantes-de-una-misma-url.svg": se234_urls,
-    "se-234-resolver-rutas-y-ambiguedad.svg": se234_rutas,
-    "se-234-estado-en-la-url.svg": se234_estado,
+    "se-p19-c001-linter-semantico-frente-a-sintaxis.svg": se229_linter,
+    "se-p19-c001-contraste-wcag-en-5000-pares.svg": se229_contraste,
+    "se-p19-c001-guerra-de-especificidad.svg": se229_especificidad,
+    "se-p19-c002-orden-del-bucle-de-eventos.svg": se230_bucle,
+    "se-p19-c002-delegacion-de-eventos.svg": se230_delegacion,
+    "se-p19-c002-debounce-y-throttle.svg": se230_ritmo,
+    "se-p19-c003-primer-contenido-segun-estrategia.svg": se231_modelo,
+    "se-p19-c003-desajuste-de-hidratacion.svg": se231_hidratacion,
+    "se-p19-c003-contenido-viejo-segun-caducidad.svg": se231_isr,
+    "se-p19-c004-reconciliar-listas-con-clave.svg": se232_claves,
+    "se-p19-c004-estado-duplicado-frente-a-derivado.svg": se232_derivado,
+    "se-p19-c004-respuestas-fuera-de-orden.svg": se232_carreras,
+    "se-p19-c005-validadores-de-correo.svg": se233_correo,
+    "se-p19-c005-nombres-y-normalizacion-unicode.svg": se233_unicode,
+    "se-p19-c005-errores-mientras-se-escribe.svg": se233_mientras_escribe,
+    "se-p19-c006-variantes-de-una-misma-url.svg": se234_urls,
+    "se-p19-c006-resolver-rutas-y-ambiguedad.svg": se234_rutas,
+    "se-p19-c006-estado-en-la-url.svg": se234_estado,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-367 to SE-372 (data engineering: runs of real CPython and SQLite code and seeded models over the Avisos case; Windows CPython 3.12.9, SQLite 3.45.3; no language model was invoked)."""
+"""Figures for SE-P30-C007 to SE-P30-C012 (data engineering: runs of real CPython and SQLite code and seeded models over the Avisos case; Windows CPython 3.12.9, SQLite 3.45.3; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, timeline
@@ -8,7 +8,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9 y SQLite 3.
 MODELO = "Modelo con parámetros del autor y semilla fija 45; muestra un mecanismo, no mide un sistema real."
 
 
-# ---------------------------------------------------------------- SE-367
+# ---------------------------------------------------------------- SE-P30-C007
 def se547_impacto() -> Fig:
     cats = ["orders.order_id", "orders.customer_id", "orders.amount", "orders.status", "orders.day", "orders.note", "customers.customer_id", "customers.city", "customers.segment"]
     return grouped_bars(
@@ -43,7 +43,7 @@ def se547_limites() -> Fig:
         note_kind="gold", foot=EJEC, left_w=280, mid_w=240)
 
 
-# ---------------------------------------------------------------- SE-368
+# ---------------------------------------------------------------- SE-P30-C008
 def se548_tamanos() -> Fig:
     return grouped_bars(
         "Tamaño de los mismos 200 000 pedidos en cuatro formatos de archivo",
@@ -76,7 +76,7 @@ def se548_manifiesto() -> Fig:
         note_kind="teal", box_h=96, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-369
+# ---------------------------------------------------------------- SE-P30-C009
 def se549_clasificacion() -> Fig:
     return grouped_bars(
         "Filas con un correo o un teléfono dentro de cada columna, sobre una muestra de 500 filas",
@@ -110,7 +110,7 @@ def se549_borrado() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-370
+# ---------------------------------------------------------------- SE-P30-C010
 def se550_consulta() -> Fig:
     return grouped_bars(
         "Costo mensual de una consulta de 10 días ejecutada 100 veces al día, sobre una tabla escalada a 1 TB",
@@ -145,7 +145,7 @@ def se550_ruta_critica() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-371
+# ---------------------------------------------------------------- SE-P30-C011
 def se551_matriz() -> Fig:
     cols = ["Filas contra origen", "Importe contra origen", "Unicidad", "Frescura", "Repetir ejecución", "Frontera de día", "Esquema de entrada", "Importe medio en banda"]
     rows = ["D1 carga por append", "D2 día en UTC", "D3 unión sin fecha", "D4 tardíos descartados", "D5 unión interna y nulos", "D6 coma flotante", "D7 columna renombrada", "D8 archivo truncado"]
@@ -182,7 +182,7 @@ def se551_metodo() -> Fig:
         note_kind="teal", box_h=96, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-372
+# ---------------------------------------------------------------- SE-P30-C012
 def se552_arquitectura() -> Fig:
     return flow(
         "Plataforma mínima gobernada de Avisos: tres capas, un registro de metadatos y un control que decide si se publica",
@@ -217,22 +217,22 @@ def se552_cobertura() -> Fig:
 
 
 FIGURES = {
-    "se-367-impacto.svg": se547_impacto,
-    "se-367-cadena.svg": se547_cadena,
-    "se-367-limites.svg": se547_limites,
-    "se-368-tamanos.svg": se548_tamanos,
-    "se-368-bytes-leidos.svg": se548_bytes_leidos,
-    "se-368-manifiesto.svg": se548_manifiesto,
-    "se-369-clasificacion.svg": se549_clasificacion,
-    "se-369-k-anonimato.svg": se549_k_anonimato,
-    "se-369-borrado.svg": se549_borrado,
-    "se-370-consulta.svg": se550_consulta,
-    "se-370-refresco.svg": se550_refresco,
-    "se-370-ruta-critica.svg": se550_ruta_critica,
-    "se-371-matriz.svg": se551_matriz,
-    "se-371-arreglar-uno-a-uno.svg": se551_arreglar_uno_a_uno,
-    "se-371-metodo.svg": se551_metodo,
-    "se-372-arquitectura.svg": se552_arquitectura,
-    "se-372-mutaciones.svg": se552_mutaciones,
-    "se-372-cobertura.svg": se552_cobertura,
+    "se-p30-c007-impacto.svg": se547_impacto,
+    "se-p30-c007-cadena.svg": se547_cadena,
+    "se-p30-c007-limites.svg": se547_limites,
+    "se-p30-c008-tamanos.svg": se548_tamanos,
+    "se-p30-c008-bytes-leidos.svg": se548_bytes_leidos,
+    "se-p30-c008-manifiesto.svg": se548_manifiesto,
+    "se-p30-c009-clasificacion.svg": se549_clasificacion,
+    "se-p30-c009-k-anonimato.svg": se549_k_anonimato,
+    "se-p30-c009-borrado.svg": se549_borrado,
+    "se-p30-c010-consulta.svg": se550_consulta,
+    "se-p30-c010-refresco.svg": se550_refresco,
+    "se-p30-c010-ruta-critica.svg": se550_ruta_critica,
+    "se-p30-c011-matriz.svg": se551_matriz,
+    "se-p30-c011-arreglar-uno-a-uno.svg": se551_arreglar_uno_a_uno,
+    "se-p30-c011-metodo.svg": se551_metodo,
+    "se-p30-c012-arquitectura.svg": se552_arquitectura,
+    "se-p30-c012-mutaciones.svg": se552_mutaciones,
+    "se-p30-c012-cobertura.svg": se552_cobertura,
 }

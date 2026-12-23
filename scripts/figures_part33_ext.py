@@ -1,4 +1,4 @@
-"""Figuras de ampliación de SE-401 (movimiento lateral con confianza cero) y SE-404 (intensidad de carbono de una tarea)."""
+"""Figuras de ampliación de SE-P33-C005 (movimiento lateral con confianza cero) y SE-P33-C008 (intensidad de carbono de una tarea)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -29,5 +29,5 @@ def se356_sci() -> Fig:
         note_kind="gold", foot=MED)
 
 
-FIGURES = {"se-401-movimiento-lateral-y-confianza-cero.svg": se353_movimiento_lateral,
-           "se-404-emisiones-por-tarea-sci.svg": se356_sci}
+FIGURES = {"se-p33-c005-movimiento-lateral-y-confianza-cero.svg": se353_movimiento_lateral,
+           "se-p33-c008-emisiones-por-tarea-sci.svg": se356_sci}

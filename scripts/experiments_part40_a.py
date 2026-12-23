@@ -1,4 +1,4 @@
-"""Experimentos de SE-481 a SE-486 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P40-C001 a SE-P40-C006 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part40_a.py   (imprime una línea JSON por experimento)
 
@@ -16,7 +16,7 @@ import sys
 from functools import lru_cache
 
 
-# ------------------------------------------------------------------ SE-481
+# ------------------------------------------------------------------ SE-P40-C001
 @lru_cache(None)
 def e409_ramas() -> dict:
     """Conflictos de integración según la vida de la rama (8 personas, 400 archivos, puntos calientes)."""
@@ -101,7 +101,7 @@ def e409_cola() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-482
+# ------------------------------------------------------------------ SE-P40-C002
 JOBS = {
     "preparar": (1.0, []),
     "lint": (2.0, ["preparar"]),
@@ -263,7 +263,7 @@ def e410_cache() -> dict:
     return {k: (v["hit"] / builds, v["parcial"] / builds, v["seg"] / builds, v["obsoleto"] / builds) for k, v in stats.items()} | {"_lock_cambios": lock}
 
 
-# ------------------------------------------------------------------ SE-483
+# ------------------------------------------------------------------ SE-P40-C003
 STAGES = {  # nombre: (minutos, probabilidad de que un build rojo se deba a este defecto)
     "lint": (0.3, 0.22),
     "tipos": (1.0, 0.14),
@@ -443,7 +443,7 @@ def e411_reintentos() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-484
+# ------------------------------------------------------------------ SE-P40-C004
 import base64
 import hmac
 
@@ -642,7 +642,7 @@ def e412_escaner() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-485
+# ------------------------------------------------------------------ SE-P40-C005
 def _poisson(r, mean):
     if mean <= 0:
         return 0
@@ -752,7 +752,7 @@ def e413_banderas() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-486
+# ------------------------------------------------------------------ SE-P40-C006
 def _random_graph(r, n=12):
     names = [f"r{i}" for i in range(n)]
     g = {}

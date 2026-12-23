@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **comprobación automática** es una verificación ejecutada por una máquina antes o durante la revisión humana (SE-196). Incluye compilación, pruebas, análisis estático, formato, licencias y búsqueda de secretos. Se distingue de la revisión humana, que juzga el sentido del cambio.
+Una **comprobación automática** es una verificación ejecutada por una máquina antes o durante la revisión humana (SE-P16-C004). Incluye compilación, pruebas, análisis estático, formato, licencias y búsqueda de secretos. Se distingue de la revisión humana, que juzga el sentido del cambio.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Libera a la persona de lo que una máquina comprueba y deja para ella el sentido
 
 ## Cómo funciona
 
-El flujo de integración continua ejecuta las comprobaciones sobre cada cambio y devuelve un resultado objetivo. SE-196 las ubica antes de la asignación de revisora: formato, pruebas, análisis estático y búsqueda de secretos. Si alguna falla, el autor corrige sin consumir tiempo ajeno.
+El flujo de integración continua ejecuta las comprobaciones sobre cada cambio y devuelve un resultado objetivo. SE-P16-C004 las ubica antes de la asignación de revisora: formato, pruebas, análisis estático y búsqueda de secretos. Si alguna falla, el autor corrige sin consumir tiempo ajeno.
 
 Su virtud es la repetibilidad: la máquina aplica la misma regla a todos los cambios, sin cansarse ni preferencias. Su límite es el que la clase destaca: **detecta forma y no intención**. Una comprobación puede asegurar que el código compila, que el formato es el acordado o que no hay secretos, pero no sabe si la regla de negocio está bien, si faltan casos o si la prueba verifica algo. Por eso no sustituye la lectura de los archivos de mayor riesgo.
 
@@ -20,7 +20,7 @@ En la plataforma de entregas, el CODEOWNERS añade como revisor obligatorio al e
 
 ## Ejemplo
 
-Un PR cambia la fórmula de penalización. Las comprobaciones automáticas pasan: compila, las pruebas existentes pasan, el análisis estático no encuentra alertas y no hay secretos. Pero la regla de negocio nueva redondea mal en el empate y ninguna prueba cubre ese caso: lo detecta la revisora al leer el cambio, no la máquina. (Ilustración del límite que enseña SE-196.)
+Un PR cambia la fórmula de penalización. Las comprobaciones automáticas pasan: compila, las pruebas existentes pasan, el análisis estático no encuentra alertas y no hay secretos. Pero la regla de negocio nueva redondea mal en el empate y ninguna prueba cubre ese caso: lo detecta la revisora al leer el cambio, no la máquina. (Ilustración del límite que enseña SE-P16-C004.)
 
 ## Errores y confusiones comunes
 

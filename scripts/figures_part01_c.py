@@ -1,10 +1,10 @@
-"""Figures for SE-019 and SE-020."""
+"""Figures for SE-P01-C007 and SE-P01-C008."""
 from __future__ import annotations
 
 from figure_kit import Fig
 
 
-# ---------------------------------------------------------------- SE-019
+# ---------------------------------------------------------------- SE-P01-C007
 def se019_estados() -> Fig:
     f = Fig(940, 430, "Estados de un hilo y las transiciones que los provocan",
             "Diagrama de estados: nuevo pasa a listo; listo y ejecutando se alternan por asignación de CPU y expropiación; "
@@ -77,7 +77,7 @@ def se019_medicion() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-020
+# ---------------------------------------------------------------- SE-P01-C008
 def se020_etapas() -> Fig:
     f = Fig(960, 470, "Las etapas reales para la línea total = price * 3 + tax en CPython 3.12",
             "Cuatro representaciones de la misma línea: tokens, árbol sintáctico, bytecode y ejecución. Cada una responde una pregunta distinta.")
@@ -162,11 +162,11 @@ def se020_estrategias() -> Fig:
 
 
 FIGURES = {
-    "se-019-estados-de-un-hilo.svg": se019_estados,
-    "se-019-ruta-de-una-lectura.svg": se019_lectura,
-    "se-019-hilos-y-procesos-medidos.svg": se019_medicion,
-    "se-020-etapas-con-ejemplo.svg": se020_etapas,
-    "se-020-errores-por-etapa.svg": se020_errores,
-    "se-020-compilar-frente-a-cargar.svg": se020_compilar_vs_cargar,
-    "se-020-estrategias-de-traduccion.svg": se020_estrategias,
+    "se-p01-c007-estados-de-un-hilo.svg": se019_estados,
+    "se-p01-c007-ruta-de-una-lectura.svg": se019_lectura,
+    "se-p01-c007-hilos-y-procesos-medidos.svg": se019_medicion,
+    "se-p01-c008-etapas-con-ejemplo.svg": se020_etapas,
+    "se-p01-c008-errores-por-etapa.svg": se020_errores,
+    "se-p01-c008-compilar-frente-a-cargar.svg": se020_compilar_vs_cargar,
+    "se-p01-c008-estrategias-de-traduccion.svg": se020_estrategias,
 }

@@ -1,4 +1,4 @@
-"""SE-478: riesgos de CI. Escáner de reglas sobre los workflows reales del repositorio y frente a mutaciones (semilla fija)."""
+"""SE-P39-C010: riesgos de CI. Escáner de reglas sobre los workflows reales del repositorio y frente a mutaciones (semilla fija)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import re, os, random, sys, glob, hashlib

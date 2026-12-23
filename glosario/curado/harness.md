@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **harness** (arnés) es todo lo que rodea al modelo en un agente: instrucciones, contexto, herramientas, permisos, bucle, parada, verificación y registro. Es la definición de `SE-577`, que cita la formulación de Böckeler: un agente es el modelo más todo lo que lo rodea.
+El **harness** (arnés) es todo lo que rodea al modelo en un agente: instrucciones, contexto, herramientas, permisos, bucle, parada, verificación y registro. Es la definición de `SE-P48-C001`, que cita la formulación de Böckeler: un agente es el modelo más todo lo que lo rodea.
 
 ## Por qué importa
 
@@ -10,11 +10,11 @@ El comportamiento observado depende del arnés tanto como del modelo. Cuando un 
 
 ## Cómo funciona
 
-`SE-577` acota la definición amplia al caso de los agentes de código: parte del arnés viene incorporada en el producto (el mensaje de sistema, la recuperación de código) y la persona construye un arnés *exterior* con lo que el producto ofrece: instrucciones del repositorio, ganchos, permisos y compuertas de verificación. El arnés decide qué acciones se traducen en efectos, cuándo se detiene el agente y qué se verifica.
+`SE-P48-C001` acota la definición amplia al caso de los agentes de código: parte del arnés viene incorporada en el producto (el mensaje de sistema, la recuperación de código) y la persona construye un arnés *exterior* con lo que el producto ofrece: instrucciones del repositorio, ganchos, permisos y compuertas de verificación. El arnés decide qué acciones se traducen en efectos, cuándo se detiene el agente y qué se verifica.
 
 ## Ejemplo
 
-En `SE-577`, un asistente de código da por terminados tres cambios con pruebas en rojo. Las trazas muestran que no ejecutó pruebas porque una reorganización había movido la línea de verificación a un archivo que el producto ya no cargaba. Se corrige en el arnés y se añade una compuerta, sin tocar el modelo.
+En `SE-P48-C001`, un asistente de código da por terminados tres cambios con pruebas en rojo. Las trazas muestran que no ejecutó pruebas porque una reorganización había movido la línea de verificación a un archivo que el producto ya no cargaba. Se corrige en el arnés y se añade una compuerta, sin tocar el modelo.
 
 ## Errores y confusiones comunes
 

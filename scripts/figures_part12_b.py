@@ -1,4 +1,4 @@
-"""Figures for SE-151 to SE-156 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3 unless a timing is shown)."""
+"""Figures for SE-P12-C007 to SE-P12-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3 unless a timing is shown)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 from figures_part10_a import SINT, intervals
 
 
-# ---------------------------------------------------------------- SE-151
+# ---------------------------------------------------------------- SE-P12-C007
 def se151_densidad() -> Fig:
     return grouped_bars("Matriz de trazabilidad sintética (40 requisitos, 60 pruebas, 30 módulos): densidad de enlaces e impacto",
                         "Barras agrupadas con tres densidades de enlaces entre requisitos, pruebas y módulos: al pasar de 123 a 382 enlaces los requisitos sin prueba bajan de 11 a 0 y las pruebas sin requisito de 27 a 0, pero el impacto medio de un cambio sube de 2,8 a 17,1 elementos y el máximo de 9 a 31.",
@@ -42,7 +42,7 @@ def se151_derivada() -> Fig:
                    note_kind="gold", foot="Medido con sys.settrace en CPython 3.12.9 (Windows) y 3.12.3 (Ubuntu); solo cuenta llamadas a funciones del módulo bajo prueba.")
 
 
-# ---------------------------------------------------------------- SE-152
+# ---------------------------------------------------------------- SE-P12-C008
 def se152_retencion() -> Fig:
     items = [("«>=» en vez de «>»", 10, "gold", "10 borrados de más"), ("Ignora la retención de 730 días", 1473, "coral", "1 473 de más"), ("Ignora la retención legal", 39, "coral", "39 de más"),
              ("«12 meses» como 360 días", 83, "gold", "83 de más"), ("Desfase de un día por zona horaria", 14, "gold", "14 retenidos de más")]
@@ -74,7 +74,7 @@ def se152_cadena() -> Fig:
                       note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-153
+# ---------------------------------------------------------------- SE-P12-C009
 def se153_alcance() -> Fig:
     xs = [18, 38, 76]
     return line_chart("Alcance transitivo de un cambio en 30 requisitos sintéticos según la densidad de dependencias",
@@ -106,7 +106,7 @@ def se153_comite() -> Fig:
                         note_kind="gold", foot="Llegadas de Poisson sintéticas con semilla 1530; la tasa de 6 por semana es un supuesto del autor.")
 
 
-# ---------------------------------------------------------------- SE-154
+# ---------------------------------------------------------------- SE-P12-C010
 def se154_lecturas() -> Fig:
     items = [("3 operandos (A y B o C)", 2, "teal", "2 lecturas"), ("4 operandos", 5, "teal", "5"), ("5 operandos", 14, "gold", "14"), ("6 operandos", 42, "coral", "42"), ("7 operandos", 132, "coral", "132")]
     return bars("Lecturas posibles de una frase con y/o sin paréntesis (números de Catalan)",
@@ -136,7 +136,7 @@ def se154_celdas() -> Fig:
                 label_w=330, width=960, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-155
+# ---------------------------------------------------------------- SE-P12-C011
 def se155_puntaje() -> Fig:
     return stacked_bars("Regla léxica de verificabilidad (4 señales, umbral 3) frente a 26 enunciados",
                         "Barras horizontales apiladas con los enunciados bien y mal clasificados por una regla que puntúa cantidad con unidad, condición, estadístico o cota y respuesta observable: 10 de 10 enunciados vagos, 8 de 10 reparados y 6 de 6 nuevos.",
@@ -166,7 +166,7 @@ def se155_ceros() -> Fig:
                         note_kind="coral", foot="Cálculo exacto y simulación con semilla 155; idéntico en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-156
+# ---------------------------------------------------------------- SE-P12-C012
 def se156_mutaciones() -> Fig:
     return stacked_bars("Validador de una especificación sintética con 16 defectos inyectados: 11 de 16 detectados",
                         "Barras horizontales apiladas con los defectos detectados y no detectados por un validador de especificaciones: las estructurales se detectan 8 de 8, las de completitud 3 de 3, el vocabulario flexionado 0 de 1 y las semánticas (umbral absurdo, contradicción, criterio ajeno y ambigüedad) 0 de 4.",
@@ -196,22 +196,22 @@ def se156_captura() -> Fig:
 
 
 FIGURES = {
-    "se-151-densidad-de-enlaces-e-impacto.svg": se151_densidad,
-    "se-151-deterioro-de-enlaces-manuales.svg": se151_deterioro,
-    "se-151-trazabilidad-derivada-por-ejecucion.svg": se151_derivada,
-    "se-152-errores-de-purga-por-retencion.svg": se152_retencion,
-    "se-152-stride-por-elemento.svg": se152_stride,
-    "se-152-cadena-de-hash-y-ancla-externa.svg": se152_cadena,
-    "se-153-alcance-de-un-cambio.svg": se153_alcance,
-    "se-153-hash-crudo-o-normalizado.svg": se153_hash,
-    "se-153-cadencia-del-comite-de-cambios.svg": se153_comite,
-    "se-154-lecturas-de-una-frase.svg": se154_lecturas,
-    "se-154-conflictos-minimos.svg": se154_conflictos,
-    "se-154-celdas-sin-definir.svg": se154_celdas,
-    "se-155-regla-de-verificabilidad.svg": se155_puntaje,
-    "se-155-latencia-en-bucle-local.svg": se155_latencia,
-    "se-155-pruebas-sin-fallos.svg": se155_ceros,
-    "se-156-validador-de-especificacion.svg": se156_mutaciones,
-    "se-156-camino-critico.svg": se156_camino,
-    "se-156-captura-recaptura.svg": se156_captura,
+    "se-p12-c007-densidad-de-enlaces-e-impacto.svg": se151_densidad,
+    "se-p12-c007-deterioro-de-enlaces-manuales.svg": se151_deterioro,
+    "se-p12-c007-trazabilidad-derivada-por-ejecucion.svg": se151_derivada,
+    "se-p12-c008-errores-de-purga-por-retencion.svg": se152_retencion,
+    "se-p12-c008-stride-por-elemento.svg": se152_stride,
+    "se-p12-c008-cadena-de-hash-y-ancla-externa.svg": se152_cadena,
+    "se-p12-c009-alcance-de-un-cambio.svg": se153_alcance,
+    "se-p12-c009-hash-crudo-o-normalizado.svg": se153_hash,
+    "se-p12-c009-cadencia-del-comite-de-cambios.svg": se153_comite,
+    "se-p12-c010-lecturas-de-una-frase.svg": se154_lecturas,
+    "se-p12-c010-conflictos-minimos.svg": se154_conflictos,
+    "se-p12-c010-celdas-sin-definir.svg": se154_celdas,
+    "se-p12-c011-regla-de-verificabilidad.svg": se155_puntaje,
+    "se-p12-c011-latencia-en-bucle-local.svg": se155_latencia,
+    "se-p12-c011-pruebas-sin-fallos.svg": se155_ceros,
+    "se-p12-c012-validador-de-especificacion.svg": se156_mutaciones,
+    "se-p12-c012-camino-critico.svg": se156_camino,
+    "se-p12-c012-captura-recaptura.svg": se156_captura,
 }

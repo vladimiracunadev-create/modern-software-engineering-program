@@ -1,4 +1,4 @@
-"""Figures for SE-067 to SE-072 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P05-C007 to SE-P05-C012 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -11,7 +11,7 @@ def _fig(h: int, title: str, desc: str) -> Fig:
     return Fig(W, h, title, desc)
 
 
-# ---------------------------------------------------------------- SE-067
+# ---------------------------------------------------------------- SE-P05-C007
 def se067_texto_bytes() -> Fig:
     f = _fig(500, "Un mismo texto de nueve caracteres en cuatro codificaciones",
              "El texto 'señal-ñ-✓' tiene 9 caracteres y ocupa 13 bytes en UTF-8 y 20 en UTF-16; latin-1 y cp1252 no pueden codificar la marca de verificación y fallan en la posición 8. "
@@ -67,7 +67,7 @@ def se067_json() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-068
+# ---------------------------------------------------------------- SE-P05-C008
 def se068_grafo() -> Fig:
     f = _fig(480, "Dependencias de importación del paquete diagnostic_cli (leídas con ast)",
              "El análisis con ast muestra que domain.py no importa ningún módulo local; engine.py y parsing.py importan solo domain; cli.py importa engine y parsing; "
@@ -115,7 +115,7 @@ def se068_importtime() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-069
+# ---------------------------------------------------------------- SE-P05-C009
 def se069_mapa() -> Fig:
     f = _fig(560, "Las 15 pruebas del laboratorio y el contrato que protege cada una",
              "La suite del laboratorio ejecuta 15 pruebas: 14 aprobadas y una omitida por falta de rustc. Tarda 0.047 segundos de pruebas y 0.42 s de reloj en Windows, 0.263 y 1.03 s en Linux. "
@@ -175,7 +175,7 @@ def se069_cierre() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-070
+# ---------------------------------------------------------------- SE-P05-C010
 def se070_metricas() -> Fig:
     f = _fig(520, "Métricas leídas con ast sobre el paquete del laboratorio",
              "El paquete tiene 379 líneas y 19 funciones, todas con retorno anotado y ninguna con docstring; la media es 11.0 líneas por función. "
@@ -219,11 +219,11 @@ def se070_refactor() -> Fig:
     ]
     y = table(f, ["Medida", "Antes", "Después"], rows, 10, 14, [300, 300, 340], size=13)
     y = note(f, y + 4, "El refactor conserva el comportamiento observable: mismos códigos de error, mismo orden de comprobaciones. La complejidad total no desaparece (16 + 12 = 28 frente a 26): se reparte en dos unidades que se leen y se prueban por separado.", "gold")
-    y = note(f, y, "La red de seguridad es tan buena como las pruebas: con la suite original, un cambio que alterara la frontera del presupuesto habría pasado inadvertido (figura 2 de SE-069).", "coral", 12)
+    y = note(f, y, "La red de seguridad es tan buena como las pruebas: con la suite original, un cambio que alterara la frontera del presupuesto habría pasado inadvertido (figura 2 de SE-P05-C009).", "coral", 12)
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-071
+# ---------------------------------------------------------------- SE-P05-C011
 def se071_semantica() -> Fig:
     f = _fig(560, "Misma expresión, distinta semántica: lo medido en Python y lo documentado en Rust",
              "Python midió -7 // 2 = -4, -7 % 2 = 1, enteros de precisión arbitraria (2**63 existe), len('señal✓') = 6 y round(0.5), round(1.5), round(2.5) = 0, 2, 2. "
@@ -273,7 +273,7 @@ def se071_matriz() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-072
+# ---------------------------------------------------------------- SE-P05-C012
 def se072_salidas() -> Fig:
     f = _fig(700, "Catorce invocaciones de la CLI y su contrato de salida (idéntico en Windows y Linux)",
              "Se invocó python -m diagnostic_cli con catorce entradas: la ruta feliz y el archivo vacío terminan con 0; la falta de argumentos con 2; JSON roto, NaN, presupuesto true y JSONL roto con 3; "
@@ -303,7 +303,7 @@ def se072_limites() -> Fig:
         ["1.2 millones de líneas en blanco (≈ 1.2 MB)", "3", "input_too_large, línea 1000001", "el contador de bytes incluye líneas vacías"],
         ["especificación JSON con 1.1 MB de espacios", "3", "input_too_large (por tamaño del archivo)", "se comprueba stat().st_size antes de leer"],
         ["40 000 líneas válidas repetidas (≈ 1.4 MB)", "4", "duplicate_observation (resolve)", "el dominio rechaza antes que el límite de bytes"],
-        ["mutar MAX_INPUT_BYTES a 10 MB", "(suite en verde)", "sobrevive hasta añadir una prueba", "ver SE-069: la regla no tenía prueba"],
+        ["mutar MAX_INPUT_BYTES a 10 MB", "(suite en verde)", "sobrevive hasta añadir una prueba", "ver SE-P05-C009: la regla no tenía prueba"],
     ]
     y = table(f, ["Entrada", "Código", "Resultado", "Lectura"], rows, 10, 14, [300, 90, 270, 280], size=13)
     y = note(f, y + 4, "Un límite que ninguna prueba cruza es una afirmación sin evidencia. Medir también el tiempo: 1.2 MB de líneas en blanco se rechazaron en unos 424 ms de reloj total en Windows, arranque del intérprete incluido.", "gold")
@@ -326,22 +326,22 @@ def se072_arranque() -> Fig:
 
 
 FIGURES = {
-    "se-067-texto-y-bytes.svg": se067_texto_bytes,
-    "se-067-valores-por-plataforma.svg": se067_plataformas,
-    "se-067-json-no-es-el-modelo.svg": se067_json,
-    "se-068-grafo-de-importaciones.svg": se068_grafo,
-    "se-068-ciclos-cache-y-sombras.svg": se068_ciclos,
-    "se-068-costo-de-importar.svg": se068_importtime,
-    "se-069-mapa-de-pruebas.svg": se069_mapa,
-    "se-069-mutantes.svg": se069_mutantes,
-    "se-069-pruebas-que-cierran-huecos.svg": se069_cierre,
-    "se-070-metricas-del-paquete.svg": se070_metricas,
-    "se-070-nombre-o-indice.svg": se070_nombres,
-    "se-070-refactor-protegido.svg": se070_refactor,
-    "se-071-semantica-por-lenguaje.svg": se071_semantica,
-    "se-071-contrato-comun.svg": se071_contrato,
-    "se-071-matriz-de-transferencia.svg": se071_matriz,
-    "se-072-contrato-de-salida.svg": se072_salidas,
-    "se-072-limites-de-entrada.svg": se072_limites,
-    "se-072-arranque-y-entrega.svg": se072_arranque,
+    "se-p05-c007-texto-y-bytes.svg": se067_texto_bytes,
+    "se-p05-c007-valores-por-plataforma.svg": se067_plataformas,
+    "se-p05-c007-json-no-es-el-modelo.svg": se067_json,
+    "se-p05-c008-grafo-de-importaciones.svg": se068_grafo,
+    "se-p05-c008-ciclos-cache-y-sombras.svg": se068_ciclos,
+    "se-p05-c008-costo-de-importar.svg": se068_importtime,
+    "se-p05-c009-mapa-de-pruebas.svg": se069_mapa,
+    "se-p05-c009-mutantes.svg": se069_mutantes,
+    "se-p05-c009-pruebas-que-cierran-huecos.svg": se069_cierre,
+    "se-p05-c010-metricas-del-paquete.svg": se070_metricas,
+    "se-p05-c010-nombre-o-indice.svg": se070_nombres,
+    "se-p05-c010-refactor-protegido.svg": se070_refactor,
+    "se-p05-c011-semantica-por-lenguaje.svg": se071_semantica,
+    "se-p05-c011-contrato-comun.svg": se071_contrato,
+    "se-p05-c011-matriz-de-transferencia.svg": se071_matriz,
+    "se-p05-c012-contrato-de-salida.svg": se072_salidas,
+    "se-p05-c012-limites-de-entrada.svg": se072_limites,
+    "se-p05-c012-arranque-y-entrega.svg": se072_arranque,
 }

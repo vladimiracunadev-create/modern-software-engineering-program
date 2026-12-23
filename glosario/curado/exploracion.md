@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **exploración** (pruebas exploratorias) es la actividad simultánea de aprendizaje, diseño y ejecución de pruebas con una misión (`SE-429`).
+La **exploración** (pruebas exploratorias) es la actividad simultánea de aprendizaje, diseño y ejecución de pruebas con una misión (`SE-P35-C009`).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Una sesión de exploración es un bloque de tiempo acotado (por ejemplo, 60 a 90
 
 ## Ejemplo
 
-`SE-429`: un guion aleatorio de 60 acciones no halla ninguno de los 12 defectos y el equipo concluye que la aplicación «está bien»; ejecutar 480 acciones o dirigirse con sondas cambia la conclusión. La falta de hallazgos no prueba ausencia de defectos.
+`SE-P35-C009`: un guion aleatorio de 60 acciones no halla ninguno de los 12 defectos y el equipo concluye que la aplicación «está bien»; ejecutar 480 acciones o dirigirse con sondas cambia la conclusión. La falta de hallazgos no prueba ausencia de defectos.
 
 ## Errores y confusiones comunes
 

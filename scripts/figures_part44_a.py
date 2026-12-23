@@ -1,4 +1,4 @@
-"""Figuras de SE-529 a SE-534: datos sintéticos con semilla fija y ejecuciones de código propio sobre datos sintéticos (CPython 3.12.9 en Windows 11, repetido con 3.12.3 en Ubuntu bajo WSL2)."""
+"""Figuras de SE-P44-C001 a SE-P44-C006: datos sintéticos con semilla fija y ejecuciones de código propio sobre datos sintéticos (CPython 3.12.9 en Windows 11, repetido con 3.12.3 en Ubuntu bajo WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig, fmt_es, grouped_bars, line_chart, percentile_intervals, scatter
@@ -7,7 +7,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 
 
-# ---------------------------------------------------------------- SE-529
+# ---------------------------------------------------------------- SE-P44-C001
 def se445_redes_y_siembra() -> Fig:
     return grouped_bars('Qué siembra produce adopción',
                         'Barras agrupadas con 2 000 redes sintéticas de 30 personas y cuatro siembras de una práctica: con solo un anuncio general la adopción es nula en el 100 por ciento de las redes, con dos personas al azar la mediana es 93,3 por ciento y 63,2 por ciento de las redes pasan del 80 por ciento, con dos muy conectadas 96,7 y 95,7 por ciento, y con dos poco conectadas 6,7 y 11,4 por ciento.',
@@ -17,7 +17,7 @@ def se445_redes_y_siembra() -> Fig:
                         note='Cada grupo es una forma de empezar; la barra verde azulada dice cuánto del equipo termina usando la práctica y las otras dos cuántas redes llegan lejos o se quedan inmóviles. La diferencia entre las dos últimas es la lección: son dos personas en ambos casos, y el resultado va de casi todo a casi nada según dónde están.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-529
+# ---------------------------------------------------------------- SE-P44-C001
 def se445_cuello_de_aprobacion() -> Fig:
     return grouped_bars('Cuánto espera una decisión',
                         'Barras agrupadas con la espera de una decisión según cuántas aprueba una sola persona: con 5 por día y utilización de 87,5 por ciento la espera media es 9,4 horas y el percentil 90 22,8; con 2 por día y 35 por ciento 0,8 y 2,7; con 1 por día y 17,5 por ciento 0,3 y 0,9.',
@@ -27,7 +27,7 @@ def se445_cuello_de_aprobacion() -> Fig:
                         note='La utilización pasa de 17,5 % a 87,5 % y la espera media se multiplica por más de treinta, no por cinco: la espera no es proporcional a la carga. El percentil 90 muestra que una decisión de cada diez espera casi tres jornadas.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-529
+# ---------------------------------------------------------------- SE-P44-C001
 def se445_consulta_previa() -> Fig:
     return grouped_bars('Cuántas decisiones se revierten',
                         'Barras con 6 000 decisiones sintéticas: sin consulta previa por escrito se revierte el 29,9 por ciento y cuesta 4,49 días de trabajo por decisión; con 2 personas que leen 21,7 por ciento y 4,75 días, con 4 personas 13,9 por ciento y 4,09 días y con 8 personas 5,9 por ciento y 3,89 días.',
@@ -37,7 +37,7 @@ def se445_consulta_previa() -> Fig:
                         note='Entre paréntesis, los días de trabajo por decisión (consulta más reversión). Las reversiones bajan con cada persona que lee, pero el costo total no baja de inmediato: consultar a dos personas cuesta más días que no consultar a nadie, porque el beneficio no compensa aún el costo fijo de preparar y esperar. El balance mejora con cuatro y con ocho.',
                         note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-530
+# ---------------------------------------------------------------- SE-P44-C002
 def se446_factor_de_camion() -> Fig:
     return grouped_bars('Cuántas personas deben irse',
                         'Barras con 200 repositorios sintéticos de 300 archivos y 8 personas: con un autor por archivo y reparto concentrado la salida de la persona más cargada deja sin conocedor al 37 por ciento de los archivos, con reparto uniforme 15,4 por ciento, con dos conocedores por archivo y con dos conocedores y rotación 0 por ciento; el factor de camión mediano sube de 2 a 4, 5,5 y 6.',
@@ -47,7 +47,7 @@ def se446_factor_de_camion() -> Fig:
                         note='Cada fila es una política de reparto; el factor de camión, entre paréntesis, dice cuántas personas habría que perder para dejar sin conocedor a la mitad del código, y la barra cuánto se pierde si se va solo la persona que más sabe. La diferencia entre un autor concentrado y dos conocedores por archivo es lo que compra la revisión por un segundo conocedor.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-530
+# ---------------------------------------------------------------- SE-P44-C002
 def se446_fronteras_y_relevos() -> Fig:
     return grouped_bars('Cuántos equipos cruza un cambio',
                         'Barras con 5 000 cambios sintéticos sobre cuatro dominios y tres capas: con equipos por capa el plazo estimado es de 5,9 días, un cambio cruza 2,31 equipos y el 81 por ciento requiere relevo; con equipos por dominio el plazo es de 2,6 días, cruza 1,21 y el 21,1 por ciento requiere relevo.',
@@ -57,7 +57,7 @@ def se446_fronteras_y_relevos() -> Fig:
                         note='Cada barra es una forma de cortar el mismo trabajo; el plazo baja a menos de la mitad porque los relevos desaparecen, no porque se trabaje más rápido.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-530
+# ---------------------------------------------------------------- SE-P44-C002
 def se446_carga_de_guardia() -> Fig:
     ps = [3, 4, 6, 8]
     avisos = ['27,0', '19,5', '13,5', '10,5']
@@ -70,7 +70,7 @@ def se446_carga_de_guardia() -> Fig:
                       note='El número de avisos por persona baja en proporción al tamaño de la rotación, pero las semanas malas (tres o más avisos) bajan más despacio: aunque la media baje, siempre habrá semanas duras.',
                       note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-531
+# ---------------------------------------------------------------- SE-P44-C003
 def se447_estimar_en_grupo() -> Fig:
     return grouped_bars('Cuánto distorsiona hablar en orden',
                         'Barras con 5 000 ensayos sintéticos de una estimación de grupo de siete personas sobre una cantidad real de 100 días: si escriben solas y luego se muestran el error mediano es 8,4 por ciento y el 22,9 por ciento de los ensayos supera el 15; si hablan en orden sin sesgo 9,8 y 30,7; y si abre una persona sénior con un valor 30 por ciento mayor 16 y 52,8.',
@@ -80,7 +80,7 @@ def se447_estimar_en_grupo() -> Fig:
                         note='La primera categoría es la referencia: el promedio de estimaciones independientes. Hablar en orden ya la empeora, y un sesgo del primero la duplica; más de la mitad de las sesiones de la última yerra por más del 15 %.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-531
+# ---------------------------------------------------------------- SE-P44-C003
 def se447_campos_que_se_pierden() -> Fig:
     rs = [1, 2, 4]
     return line_chart('Cuántos campos sobreviven a los relevos',
@@ -91,7 +91,7 @@ def se447_campos_que_se_pierden() -> Fig:
                       note='Tras cuatro relevos el motivo se conserva en el 17,6 % de los mensajes orales, el 40,8 % de los correos libres y el 84,6 % de las plantillas con acuse. Incluso con la plantilla, solo el 58,3 % del mensaje llega completo; el oral prácticamente no sobrevive. El motivo, que explica cómo adaptar la decisión, cae más rápido que el resto en los formatos libres.',
                       note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-531
+# ---------------------------------------------------------------- SE-P44-C003
 def se447_conflicto_con_ruido() -> Fig:
     return grouped_bars('Qué estrategia aguanta un malentendido',
                         'Barras agrupadas con partidas sintéticas de 200 rondas con 5 por ciento de malentendidos: contra sí misma el ojo por ojo obtiene 2,29 puntos por ronda, el generoso 2,85, el que siempre coopera 2,95 y el que siempre ataca 1,15, y en promedio contra las cuatro estrategias 2,31, 2,34, 2,21 y 2,39.',
@@ -101,7 +101,7 @@ def se447_conflicto_con_ruido() -> Fig:
                         note='Contra una igual, un malentendido hace caer el ojo por ojo estricto de 3 a 2,29 porque las represalias se alternan; la versión generosa lo recupera hasta 2,85. La barra dorada muestra el límite: contra una mezcla que incluye a quien siempre ataca, esa estrategia obtiene el promedio más alto y quien siempre coopera, el más bajo.',
                         note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-532
+# ---------------------------------------------------------------- SE-P44-C004
 def se448_tareas_que_estiran() -> Fig:
     return scatter('Qué tareas hacen crecer',
                    'Puntos con el nivel final mediano y las semanas de fracaso al año de 1 000 personas simuladas durante 52 semanas con nivel inicial 3: tareas fáciles 3,07 y 0,3, calibradas 8,87 y 6,2, muy difíciles 3,04 y 37,9 y de dificultad al azar 4,8 y 14; solo las calibradas hacen crecer.',
@@ -111,7 +111,7 @@ def se448_tareas_que_estiran() -> Fig:
                    note='Las tareas fáciles y las muy difíciles dejan casi igual el nivel final (de 3 a 3,07 y 3,04), por razones opuestas: una no enseña y la otra fracasa casi todas las semanas. Las calibradas aceptan semanas de fracaso (6 de 52) como costo del aprendizaje.',
                    note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-532
+# ---------------------------------------------------------------- SE-P44-C004
 def se448_cuando_llega_el_aviso() -> Fig:
     return grouped_bars('Cuánto cuesta esperar la retroalimentación',
                         'Barras con los errores repetidos en 12 semanas de 4 000 personas simuladas con un hábito erróneo en el 30 por ciento de cinco cambios semanales: 3,4 con retroalimentación en el mismo cambio, 4,3 a los 2 días, 4,7 en la revisión semanal y 14,3 en la evaluación trimestral a los 60 días.',
@@ -121,7 +121,7 @@ def se448_cuando_llega_el_aviso() -> Fig:
                         note='Pasar de la retroalimentación inmediata a la semanal añade poco (de 3,4 a 4,7); pasar a la trimestral la cuadruplica. El costo no es lineal en el retraso: se pierde el aprendizaje de varias semanas de trabajo.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-532
+# ---------------------------------------------------------------- SE-P44-C004
 def se448_ruido_de_evaluacion() -> Fig:
     return grouped_bars('Cuánto ruido hay en una evaluación',
                         'Barras con 300 grupos simulados de 200 personas evaluadas por una o tres evaluadoras: una evaluadora sin rúbrica promueve al 58,7 por ciento del 20 por ciento mejor, con una correlación de 0,73 con el desempeño verdadero; tres sin rúbrica 74,1 y 0,89; tres con rúbrica calibrada 85,9 y 0,97.',
@@ -131,7 +131,7 @@ def se448_ruido_de_evaluacion() -> Fig:
                         note='Entre paréntesis, la correlación con el desempeño verdadero. Con una sola evaluadora y sin rúbrica, cuatro de cada diez personas que merecían promoción no la reciben aunque el desempeño exista y se mide con ruido. Añadir evaluadoras ayuda y la rúbrica calibrada ayuda más.',
                         note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-533
+# ---------------------------------------------------------------- SE-P44-C005
 def se449_suma_de_medianas() -> Fig:
     return grouped_bars('Por qué la suma de medianas no se cumple',
                         'Barras agrupadas con 20 000 proyectos simulados de doce tareas con mediana de cinco días y suma de medianas de 60 días: con tareas independientes los percentiles 50, 85 y 95 son 70,5, 85,7 y 96,4 días y la probabilidad de terminar en 60 es 19,3 por ciento; con un factor común de dificultad 68,9, 93,4 y 111,7 días y 31,9 por ciento.',
@@ -141,7 +141,7 @@ def se449_suma_de_medianas() -> Fig:
                         note='La línea discontinua es la suma de medianas, 60 días. La suma de medianas se cumple una de cada cinco veces con tareas independientes y una de cada tres con un factor común. El factor común no desplaza la mediana, ensancha la cola: el percentil 95 pasa de 96 a 112 días.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-533
+# ---------------------------------------------------------------- SE-P44-C005
 def se449_pronostico_por_flujo() -> Fig:
     return percentile_intervals('Cuántas semanas necesita un backlog de 60 elementos',
                                 'Rangos del percentil 85 del pronóstico de 60 elementos según las semanas de historial: con 6 semanas la mediana es 15 y el rango de 12 a 21, con 12 de 13 a 20, con 24 de 13 a 18 y con 48 de 14 a 17; la media del historial de 20 semanas da 13 semanas con 70,6 por ciento de probabilidad.',
@@ -150,7 +150,7 @@ def se449_pronostico_por_flujo() -> Fig:
                                 note='Con un historial de 20 semanas y entrega media de 4,95 la fecha de la media es 60 / 4,95 = 13 semanas, con 70,6 % de probabilidad de cumplirla; la simulación da p50 13, p85 14 y p95 16 semanas. El percentil 85 añade una semana. Cada fila usa 200 repeticiones: con seis semanas de historial, el mismo pronóstico oscila entre doce y veintiuna semanas según qué seis semanas se tuvieron.',
                                 note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-533
+# ---------------------------------------------------------------- SE-P44-C005
 def se449_ciclo_y_carga() -> Fig:
     cs = [50, 70, 85, 95]
     return line_chart('Qué ocurre cuando el equipo está lleno',
@@ -161,7 +161,7 @@ def se449_ciclo_y_carga() -> Fig:
                       note='Pasar de 70 % a 95 % de carga multiplica el ciclo por más de cinco; el percentil 90 de un equipo al 95 % es de 42 veces el trabajo del elemento. La simulación coincide con la fórmula teórica salvo al 95 %, donde 60 000 elementos no bastan para promediar la cola.',
                       note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-534
+# ---------------------------------------------------------------- SE-P44-C006
 def se450_matriz_y_valor_esperado() -> Fig:
     return grouped_bars('Qué fracción del riesgo cubren los cinco primeros',
                         'Barras con 400 carteras sintéticas de 30 riesgos de los que se eligen cinco para mitigar: ordenar por valor esperado cubre el 72,2 por ciento de la pérdida esperada, una matriz de cinco por cinco cubre el 65,8 por ciento y deja fuera el mayor riesgo en el 8,5 por ciento de las carteras, y elegir al azar cubre el 16,6 por ciento.',
@@ -171,7 +171,7 @@ def se450_matriz_y_valor_esperado() -> Fig:
                         note='La matriz es mucho mejor que el azar y algo peor que el valor esperado: pierde 6,4 puntos de cobertura. En una de cada doce carteras deja fuera el riesgo más caro.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-534
+# ---------------------------------------------------------------- SE-P44-C006
 def se450_valor_de_la_informacion() -> Fig:
     return grouped_bars('Cuánto vale saber antes de decidir',
                         'Barras agrupadas con el valor de la información en una inversión de valor neto incierto con desviación 100 y un experimento con ruido de 40: con valor esperado a priori de menos 20 la información perfecta vale 30,6 y el experimento 27,8, con valor esperado cero 39,8 y 36,9, y con más 20 vale 30,6 y 27,7.',
@@ -181,7 +181,7 @@ def se450_valor_de_la_informacion() -> Fig:
                         note='El valor analítico de la información perfecta es 30,7, 39,9 y 30,7. La información vale más cuando la decisión está en el límite (valor esperado cero: 39,8) y menos cuando se inclina hacia un lado. El experimento ruidoso captura entre el 90 y el 93 % de ese valor, así que cualquier experimento que cueste menos de 27 es rentable en el caso central, y uno que cueste 40 nunca lo es.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-534
+# ---------------------------------------------------------------- SE-P44-C006
 def se450_escalar_lo_que_corresponde() -> Fig:
     return grouped_bars('Cuánto cuesta decidir a qué nivel',
                         'Barras agrupadas con el costo trimestral de 200 decisiones durante 3 000 trimestres con 30 por ciento irreversibles: escalar todo cuesta 407 de mediana y 487 en el percentil 90, escalar solo lo irreversible 301,5 y 382, y no escalar nada 369,5 y 463,5.',
@@ -192,22 +192,22 @@ def se450_escalar_lo_que_corresponde() -> Fig:
                         note_kind='teal', foot=SINT)
 
 FIGURES = {
-    "se-529-redes-y-siembra.svg": se445_redes_y_siembra,
-    "se-529-cuello-de-aprobacion.svg": se445_cuello_de_aprobacion,
-    "se-529-consulta-previa.svg": se445_consulta_previa,
-    "se-530-factor-de-camion.svg": se446_factor_de_camion,
-    "se-530-fronteras-y-relevos.svg": se446_fronteras_y_relevos,
-    "se-530-carga-de-guardia.svg": se446_carga_de_guardia,
-    "se-531-estimar-en-grupo.svg": se447_estimar_en_grupo,
-    "se-531-campos-que-se-pierden.svg": se447_campos_que_se_pierden,
-    "se-531-conflicto-con-ruido.svg": se447_conflicto_con_ruido,
-    "se-532-tareas-que-estiran.svg": se448_tareas_que_estiran,
-    "se-532-cuando-llega-el-aviso.svg": se448_cuando_llega_el_aviso,
-    "se-532-ruido-de-evaluacion.svg": se448_ruido_de_evaluacion,
-    "se-533-suma-de-medianas.svg": se449_suma_de_medianas,
-    "se-533-pronostico-por-flujo.svg": se449_pronostico_por_flujo,
-    "se-533-ciclo-y-carga.svg": se449_ciclo_y_carga,
-    "se-534-matriz-y-valor-esperado.svg": se450_matriz_y_valor_esperado,
-    "se-534-valor-de-la-informacion.svg": se450_valor_de_la_informacion,
-    "se-534-escalar-lo-que-corresponde.svg": se450_escalar_lo_que_corresponde,
+    "se-p44-c001-redes-y-siembra.svg": se445_redes_y_siembra,
+    "se-p44-c001-cuello-de-aprobacion.svg": se445_cuello_de_aprobacion,
+    "se-p44-c001-consulta-previa.svg": se445_consulta_previa,
+    "se-p44-c002-factor-de-camion.svg": se446_factor_de_camion,
+    "se-p44-c002-fronteras-y-relevos.svg": se446_fronteras_y_relevos,
+    "se-p44-c002-carga-de-guardia.svg": se446_carga_de_guardia,
+    "se-p44-c003-estimar-en-grupo.svg": se447_estimar_en_grupo,
+    "se-p44-c003-campos-que-se-pierden.svg": se447_campos_que_se_pierden,
+    "se-p44-c003-conflicto-con-ruido.svg": se447_conflicto_con_ruido,
+    "se-p44-c004-tareas-que-estiran.svg": se448_tareas_que_estiran,
+    "se-p44-c004-cuando-llega-el-aviso.svg": se448_cuando_llega_el_aviso,
+    "se-p44-c004-ruido-de-evaluacion.svg": se448_ruido_de_evaluacion,
+    "se-p44-c005-suma-de-medianas.svg": se449_suma_de_medianas,
+    "se-p44-c005-pronostico-por-flujo.svg": se449_pronostico_por_flujo,
+    "se-p44-c005-ciclo-y-carga.svg": se449_ciclo_y_carga,
+    "se-p44-c006-matriz-y-valor-esperado.svg": se450_matriz_y_valor_esperado,
+    "se-p44-c006-valor-de-la-informacion.svg": se450_valor_de_la_informacion,
+    "se-p44-c006-escalar-lo-que-corresponde.svg": se450_escalar_lo_que_corresponde,
 }

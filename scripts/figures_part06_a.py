@@ -1,4 +1,4 @@
-"""Figures for SE-073 to SE-078 (CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P06-C001 to SE-P06-C006 (CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -12,7 +12,7 @@ def _note(f: Fig, y: float, text: str = OBS) -> None:
     f.text(f.width / 2, y, text, 12, "middle", 400, "#5c1f14")
 
 
-# ---------------------------------------------------------------- SE-073
+# ---------------------------------------------------------------- SE-P06-C001
 def se073_alias() -> Fig:
     return grouped_bars(
         "Costo de aislar estado: copia superficial frente a copia profunda de un diccionario de mil claves con listas",
@@ -59,7 +59,7 @@ def se073_sorpresas() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-074
+# ---------------------------------------------------------------- SE-P06-C002
 def se074_llamar() -> Fig:
     f = Fig(940, 350, "Costo de extraer una función: el mismo bucle en línea y llamando a una función",
             "Barras por iteración: en Windows el bucle en línea tarda unos 105 ns y con una llamada a función unos 161 ns; en Linux unos 96 ns y 134 ns. "
@@ -102,7 +102,7 @@ def se074_efectos() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-075
+# ---------------------------------------------------------------- SE-P06-C003
 def se075_slots() -> Fig:
     f = Fig(940, 340, "Memoria por objeto: instancia con diccionario frente a __slots__",
             "Barras con 100000 objetos de tres atributos: unos 96 bytes por objeto con diccionario de atributos y unos 64 bytes con __slots__, es decir 9378 KiB frente a 6250 KiB, igual en Windows y en Linux.")
@@ -163,7 +163,7 @@ def se075_despacho() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-076
+# ---------------------------------------------------------------- SE-P06-C004
 def se076_comprension() -> Fig:
     f = Fig(940, 400, "Filtrar cien mil números de tres maneras",
             "Barras en nanosegundos por elemento: la comprensión de listas tarda 93 ns en Windows y 56 ns en Linux, el bucle con append 98 y 72, y map con filter y lambdas 219 y 227, "
@@ -202,7 +202,7 @@ def se076_cierres() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-077
+# ---------------------------------------------------------------- SE-P06-C005
 def se077_indice() -> Fig:
     f = Fig(940, 400, "Una consulta declarativa y el plan que elige el motor",
             "Barras en milisegundos para contar observaciones con latencia mayor que 800 y autorizadas en 200000 filas: sin índice el plan es SCAN y tarda unos 31 ms en Windows; "
@@ -239,7 +239,7 @@ def se077_tabla() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-078
+# ---------------------------------------------------------------- SE-P06-C006
 def se078_orden() -> Fig:
     f = Fig(940, 380, "El orden de las metas no cambia la respuesta pero sí el trabajo",
             "Con 300 hechos padre(pN, pN+1) y tres metas encadenadas, el orden que empieza por la meta con la constante final llega a la misma respuesta p297 con 903 inferencias, "
@@ -284,22 +284,22 @@ def se078_ciclo() -> Fig:
 
 
 FIGURES = {
-    "se-073-alias-y-copia.svg": se073_alias,
-    "se-073-retorno-temprano.svg": se073_retorno,
-    "se-073-sorpresas-de-estado.svg": se073_sorpresas,
-    "se-074-costo-de-llamar.svg": se074_llamar,
-    "se-074-limite-de-recursion.svg": se074_recursion,
-    "se-074-efectos-ocultos.svg": se074_efectos,
-    "se-075-memoria-slots.svg": se075_slots,
-    "se-075-herencia-y-encapsulacion.svg": se075_mro,
-    "se-075-despacho-polimorfico.svg": se075_despacho,
-    "se-076-formas-de-filtrar.svg": se076_comprension,
-    "se-076-costo-de-copiar.svg": se076_copiar,
-    "se-076-cierres-y-composicion.svg": se076_cierres,
-    "se-077-plan-de-consulta.svg": se077_indice,
-    "se-077-conflictos-de-reglas.svg": se077_conflictos,
-    "se-077-tres-codificaciones.svg": se077_tabla,
-    "se-078-orden-de-metas.svg": se078_orden,
-    "se-078-unificacion.svg": se078_unificacion,
-    "se-078-ciclo-y-visitados.svg": se078_ciclo,
+    "se-p06-c001-alias-y-copia.svg": se073_alias,
+    "se-p06-c001-retorno-temprano.svg": se073_retorno,
+    "se-p06-c001-sorpresas-de-estado.svg": se073_sorpresas,
+    "se-p06-c002-costo-de-llamar.svg": se074_llamar,
+    "se-p06-c002-limite-de-recursion.svg": se074_recursion,
+    "se-p06-c002-efectos-ocultos.svg": se074_efectos,
+    "se-p06-c003-memoria-slots.svg": se075_slots,
+    "se-p06-c003-herencia-y-encapsulacion.svg": se075_mro,
+    "se-p06-c003-despacho-polimorfico.svg": se075_despacho,
+    "se-p06-c004-formas-de-filtrar.svg": se076_comprension,
+    "se-p06-c004-costo-de-copiar.svg": se076_copiar,
+    "se-p06-c004-cierres-y-composicion.svg": se076_cierres,
+    "se-p06-c005-plan-de-consulta.svg": se077_indice,
+    "se-p06-c005-conflictos-de-reglas.svg": se077_conflictos,
+    "se-p06-c005-tres-codificaciones.svg": se077_tabla,
+    "se-p06-c006-orden-de-metas.svg": se078_orden,
+    "se-p06-c006-unificacion.svg": se078_unificacion,
+    "se-p06-c006-ciclo-y-visitados.svg": se078_ciclo,
 }

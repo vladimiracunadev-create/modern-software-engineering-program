@@ -1,4 +1,4 @@
-"""Figures for SE-175 to SE-180 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P14-C007 to SE-P14-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -6,7 +6,7 @@ from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_interv
 from figures_part14_a import SINT, auto_bars
 
 
-# ---------------------------------------------------------------- SE-175
+# ---------------------------------------------------------------- SE-P14-C007
 def se175_daltonismo() -> Fig:
     return heatmap(
         "Distancia de color entre dos estados con visión normal y tres simulaciones de daltonismo",
@@ -42,7 +42,7 @@ def se175_inversion() -> Fig:
                      label_w=420, width=1040, headroom=200)
 
 
-# ---------------------------------------------------------------- SE-176
+# ---------------------------------------------------------------- SE-P14-C008
 def se176_rejilla() -> Fig:
     items = [
         ("Dos puntos de corte: tarjetas de menos de 280 px", 212, "coral", "212 de 10 000"),
@@ -77,7 +77,7 @@ def se176_imagenes() -> Fig:
         note="Tiempos: 4,2 s con la imagen única en los cuatro y 1,2 s con cuatro anchos en los teléfonos (−75 %); la tableta y el portátil no ganan nada. Peso estimado como píxeles × 0,5625 × 0,25 bytes por píxel (supuesto del autor) y tiempo como bytes ÷ ancho de banda + 0,15 s de latencia. La compresión real depende del contenido y del formato; el ahorro de un teléfono se debe a que una imagen más pequeña basta y no a una mejor compresión.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-177
+# ---------------------------------------------------------------- SE-P14-C009
 def se177_plurales() -> Fig:
     items = [
         ("Inglés, español", 2, "teal", "2 formas (one, other)"),
@@ -110,7 +110,7 @@ def se177_ambiguedad() -> Fig:
         note="Lectura A de «1.234»: 1,234 (inglés de EE. UU.); lectura B: 1 234 (español de Chile). Para «0,5» A ignora la coma y lee 5. Diferencias de mil o de diez veces. En las fechas de 2026 escritas como DD/MM o MM/DD, 132 de 365 son ambiguas (36,2 %): día entre 1 y 12 y distinto del mes. Guardar fechas como ISO 8601 y presentar el mes con su nombre elimina la ambigüedad.",
         note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-178
+# ---------------------------------------------------------------- SE-P14-C010
 def se178_cinco() -> Fig:
     items = [
         ("5 participantes: fórmula con p medio", 76.6, "gold", "76,6 %"),
@@ -155,7 +155,7 @@ def se178_potencia() -> Fig:
                      label_w=410, width=1090, headroom=260)
 
 
-# ---------------------------------------------------------------- SE-179
+# ---------------------------------------------------------------- SE-P14-C011
 def se179_antes_despues() -> Fig:
     return grouped_bars(
         "Auditoría de un formulario de entrega antes y después de reparar",
@@ -188,7 +188,7 @@ def se179_regresion() -> Fig:
         note="Una prueba de regresión automática protege lo que sus reglas ven: 8 de 13. Lo demás exige una lista manual con responsable y fecha. La suite de regresión no sustituye la reevaluación con personas cuando el flujo cambia.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-180
+# ---------------------------------------------------------------- SE-P14-C012
 def se180_barrera() -> Fig:
     items = [
         ("Barrera que afecta al 10 %, 5 participantes", 41.0, "coral", "41,0 %"),
@@ -229,22 +229,22 @@ def se180_kappa() -> Fig:
 
 
 FIGURES = {
-    "se-175-pares-bajo-daltonismo.svg": se175_daltonismo,
-    "se-175-reflujo-con-zoom.svg": se175_reflujo,
-    "se-175-inversion-ingenua.svg": se175_inversion,
-    "se-176-anchos-de-pantalla.svg": se176_rejilla,
-    "se-176-matriz-de-preferencias.svg": se176_preferencias,
-    "se-176-peso-de-imagen.svg": se176_imagenes,
-    "se-177-categorias-de-plural.svg": se177_plurales,
-    "se-177-unicode-y-longitudes.svg": se177_unicode,
-    "se-177-numeros-y-fechas-ambiguos.svg": se177_ambiguedad,
-    "se-178-cinco-participantes.svg": se178_cinco,
-    "se-178-intervalos-con-pocas-personas.svg": se178_intervalos,
-    "se-178-potencia-de-la-comparacion.svg": se178_potencia,
-    "se-179-antes-y-despues-del-flujo.svg": se179_antes_despues,
-    "se-179-orden-de-reparacion.svg": se179_orden,
-    "se-179-mutaciones-que-el-auditor-no-ve.svg": se179_regresion,
-    "se-180-probabilidad-de-ver-la-barrera.svg": se180_barrera,
-    "se-180-modalidades-sin-representar.svg": se180_modalidades,
-    "se-180-acuerdo-sin-azar.svg": se180_kappa,
+    "se-p14-c007-pares-bajo-daltonismo.svg": se175_daltonismo,
+    "se-p14-c007-reflujo-con-zoom.svg": se175_reflujo,
+    "se-p14-c007-inversion-ingenua.svg": se175_inversion,
+    "se-p14-c008-anchos-de-pantalla.svg": se176_rejilla,
+    "se-p14-c008-matriz-de-preferencias.svg": se176_preferencias,
+    "se-p14-c008-peso-de-imagen.svg": se176_imagenes,
+    "se-p14-c009-categorias-de-plural.svg": se177_plurales,
+    "se-p14-c009-unicode-y-longitudes.svg": se177_unicode,
+    "se-p14-c009-numeros-y-fechas-ambiguos.svg": se177_ambiguedad,
+    "se-p14-c010-cinco-participantes.svg": se178_cinco,
+    "se-p14-c010-intervalos-con-pocas-personas.svg": se178_intervalos,
+    "se-p14-c010-potencia-de-la-comparacion.svg": se178_potencia,
+    "se-p14-c011-antes-y-despues-del-flujo.svg": se179_antes_despues,
+    "se-p14-c011-orden-de-reparacion.svg": se179_orden,
+    "se-p14-c011-mutaciones-que-el-auditor-no-ve.svg": se179_regresion,
+    "se-p14-c012-probabilidad-de-ver-la-barrera.svg": se180_barrera,
+    "se-p14-c012-modalidades-sin-representar.svg": se180_modalidades,
+    "se-p14-c012-acuerdo-sin-azar.svg": se180_kappa,
 }

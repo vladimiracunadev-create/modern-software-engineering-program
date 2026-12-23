@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-541 a SE-546 (Parte 45): metodologías de desarrollo.
+"""Experimentos de las clases SE-P45-C001 a SE-P45-C006 (Parte 45): metodologías de desarrollo.
 
 Uso: python scripts/experiments_part45_a.py [481|482|483|484|485|486]
 
@@ -30,9 +30,9 @@ REAL = [m for m in L.MUTANTS if not m[4]]
 REAL_IDS = [m[0] for m in REAL]
 
 
-# ====================================================================== SE-541
+# ====================================================================== SE-P45-C001
 def e481():
-    print("SE-541 — mapa de metodologías: qué mutantes mata cada tipo de oráculo")
+    print("SE-P45-C001 — mapa de metodologías: qué mutantes mata cada tipo de oráculo")
     matrix, base = L.kill_matrix()
     labels = list(L.ORACLES)
     print("  todos los oráculos pasan con el original:", all(base.values()))
@@ -60,7 +60,7 @@ def e481():
         print(f"    {label}: {[k for k in REAL_IDS if not matrix[k][label]]}")
 
 
-# ====================================================================== SE-542
+# ====================================================================== SE-P45-C002
 V0 = "def due_reminders(deliveries, now, silenced, sent):\n    return []\n"
 V1 = '''def due_reminders(deliveries, now, silenced, sent):
     out = []
@@ -101,7 +101,7 @@ VERSIONS = [V0, V1, V2, V3, V4, V5, V6, V7]
 
 
 def e482():
-    print("SE-542 — ciclo rojo-verde-refactor sobre ocho pruebas")
+    print("SE-P45-C002 — ciclo rojo-verde-refactor sobre ocho pruebas")
     tests = L.TDD_TESTS
     fns = [L.load(v) if "OFFSETS" in v else None for v in VERSIONS]
     # las versiones sin OFFSETS no lo necesitan
@@ -157,7 +157,7 @@ def e482():
     print(f"    mutantes muertos: {killed} de {len(REAL_IDS)}")
 
 
-# ====================================================================== SE-543
+# ====================================================================== SE-P45-C003
 class FakeRepo:
     def __init__(self, deliveries):
         self.deliveries = deliveries
@@ -438,7 +438,7 @@ def mockist_suite(cls):
 
 
 def e483():
-    print("SE-543 — escuelas clásica y de Londres frente a refactores y defectos")
+    print("SE-P45-C003 — escuelas clásica y de Londres frente a refactores y defectos")
     for name, suite in (("clásica", classical_suite), ("Londres", mockist_suite)):
         print(f"  {name}: pasa con la versión base:", suite(ReminderService))
     rows = [["Cambio", "Tipo", "Clásica", "Londres"]]
@@ -461,7 +461,7 @@ def e483():
     print("  defectos detectados:", caught, "de", len(DEFECTS))
 
 
-# ====================================================================== SE-544
+# ====================================================================== SE-P45-C004
 FEATURE = """
 Escenario: avisa a las 72 horas
   Dado una entrega que vence en la hora 100
@@ -574,7 +574,7 @@ def feature_oracle(fn, scenarios=None, drop=None):
 
 
 def e484():
-    print("SE-544 — escenarios Gherkin ejecutados contra los mutantes")
+    print("SE-P45-C004 — escenarios Gherkin ejecutados contra los mutantes")
     scenarios = parse_feature(FEATURE)
     steps = [(k, t) for s in scenarios for k, t in s["steps"]]
     patterns = {bind(t)[0] for _, t in steps}
@@ -610,7 +610,7 @@ def e484():
         print(f"    {s['name']}: {k} de {len(REAL_IDS)} (pierde {full - k})")
 
 
-# ====================================================================== SE-545
+# ====================================================================== SE-P45-C005
 def classes_of_remaining():
     return [100, 73, 72, 71, 25, 24, 23, 2, 1, 0.5, 0, -1]
 
@@ -632,7 +632,7 @@ def make_example(remaining, submitted=False, silenced=False, sent=()):
 
 
 def e485():
-    print("SE-545 — ejemplos de aceptación: típicos, de frontera, combinatorios y al azar")
+    print("SE-P45-C005 — ejemplos de aceptación: típicos, de frontera, combinatorios y al azar")
     versions = L.all_versions()
     typical = [make_example(r) for r in (100, 48, 10)] + [make_example(10, submitted=True), make_example(10, silenced=True)]
     boundary = [make_example(r) for r in classes_of_remaining()]
@@ -661,7 +661,7 @@ def e485():
     print("  nota: los resultados esperados salen de un modelo escrito aparte; un ejemplo real los redacta una persona.")
 
 
-# ====================================================================== SE-546
+# ====================================================================== SE-P45-C006
 ROOT = Path(__file__).resolve().parents[1]
 SENSES = {
     "tarea o trabajo de una persona estudiante": re.compile(r"estudiant|docente|curso|vencimiento|vence|entregada|aviso", re.I),
@@ -675,7 +675,7 @@ CORPUS_PARTS = frozenset([*range(0, 23), 24, 25, 27, 29, 31, 32, 33, 35, 36, 38,
 
 
 def e486():
-    print("SE-546 — polisemia de «entrega» en el corpus del programa y traducción entre contextos")
+    print("SE-P45-C006 — polisemia de «entrega» en el corpus del programa y traducción entre contextos")
     pattern = re.compile(r"[^.\n]*\bentreg\w+[^.\n]*", re.I)
     counts = {k: 0 for k in SENSES}
     unclassified = 0

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Los **requisitos de datos** son las condiciones sobre qué datos se guardan, por cuánto tiempo, quién accede, cómo se borran y qué excepciones existen (SE-152). Forman parte de los requisitos de un sistema y suelen venir de obligaciones externas (privacidad, retención legal).
+Los **requisitos de datos** son las condiciones sobre qué datos se guardan, por cuánto tiempo, quién accede, cómo se borran y qué excepciones existen (SE-P12-C008). Forman parte de los requisitos de un sistema y suelen venir de obligaciones externas (privacidad, retención legal).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Fijan qué se conserva, cuánto y con qué excepciones. Una regla de retención 
 
 ## Cómo funciona
 
-SE-152 propone que, para cada categoría de datos, un requisito completo responda:
+SE-P12-C008 propone que, para cada categoría de datos, un requisito completo responda:
 
 - **qué se guarda**;
 - **con qué finalidad**;
@@ -26,7 +26,7 @@ La prueba del requisito incluye **frontera** (un registro de 365 días y uno de 
 
 ## Ejemplo
 
-Categoría «borradores de entrega». Se guarda: texto y archivos adjuntos; finalidad: permitir recuperar el trabajo; plazo: 90 días desde la última edición; acceso: la estudiante y soporte con registro; borrado: tarea diaria que elimina contenido y conserva solo el identificador; excepción: marca de retención por reclamo abierto; evidencia: recuento diario de registros borrados. (Requisito ilustrativo con las preguntas de SE-152.)
+Categoría «borradores de entrega». Se guarda: texto y archivos adjuntos; finalidad: permitir recuperar el trabajo; plazo: 90 días desde la última edición; acceso: la estudiante y soporte con registro; borrado: tarea diaria que elimina contenido y conserva solo el identificador; excepción: marca de retención por reclamo abierto; evidencia: recuento diario de registros borrados. (Requisito ilustrativo con las preguntas de SE-P12-C008.)
 
 ## Errores y confusiones comunes
 

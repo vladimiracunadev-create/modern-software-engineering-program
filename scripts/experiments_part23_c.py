@@ -1,4 +1,4 @@
-"""Experimentos de la Parte 23, bloque C: el taller (SE-287) y el proyecto (SE-288).
+"""Experimentos de la Parte 23, bloque C: el taller (SE-P23-C011) y el proyecto (SE-P23-C012).
 
 Uso: python scripts/experiments_part23_c.py [taller|proyecto]
 

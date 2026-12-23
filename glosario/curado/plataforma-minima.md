@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **plataforma mínima** es el conjunto acotado de capacidades que una plataforma ofrece y puede sostener con evidencia comprobable (`SE-408`). No es una plataforma pequeña: es la que ofrece solo lo que puede respaldar.
+Una **plataforma mínima** es el conjunto acotado de capacidades que una plataforma ofrece y puede sostener con evidencia comprobable (`SE-P33-C012`). No es una plataforma pequeña: es la que ofrece solo lo que puede respaldar.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una plataforma interna se mide por lo que los equipos pueden usar con confianza,
 
 ## Cómo funciona
 
-`SE-408` ilustra con la plataforma de entregas, que ofrece cuatro capacidades, cada una atada a las clases que la construyen:
+`SE-P33-C012` ilustra con la plataforma de entregas, que ofrece cuatro capacidades, cada una atada a las clases que la construyen:
 
 1. Un **entorno aislado y con identidad mínima**.
 2. Su **descripción declarativa**, con estado y política de cambios.
@@ -23,7 +23,7 @@ La causa de la regla es la confianza. Quien consume la plataforma toma decisione
 
 ## Ejemplo
 
-El equipo quiere anunciar «backups automáticos» como capacidad. No hay prueba de restauración reciente. Según el criterio de la clase, la capacidad no se ofrece hasta tener el artefacto (una restauración probada, con fecha y revisor). Mientras tanto el catálogo muestra cuatro capacidades respaldadas, no cinco con una sin respaldo. Aplicación del criterio de `SE-408`.
+El equipo quiere anunciar «backups automáticos» como capacidad. No hay prueba de restauración reciente. Según el criterio de la clase, la capacidad no se ofrece hasta tener el artefacto (una restauración probada, con fecha y revisor). Mientras tanto el catálogo muestra cuatro capacidades respaldadas, no cinco con una sin respaldo. Aplicación del criterio de `SE-P33-C012`.
 
 ## Errores y confusiones comunes
 

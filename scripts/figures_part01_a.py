@@ -1,4 +1,4 @@
-"""Figures for SE-013 to SE-016."""
+"""Figures for SE-P01-C001 to SE-P01-C004."""
 from __future__ import annotations
 
 import math
@@ -6,7 +6,7 @@ import math
 from figure_kit import Fig
 
 
-# ---------------------------------------------------------------- SE-013
+# ---------------------------------------------------------------- SE-P01-C001
 def se013_ventanas() -> Fig:
     f = Fig(960, 470, "Qué ve cada herramienta y qué no revela, capa por capa",
             "Cinco capas, de código Python a microarquitectura. Para cada una: el contrato en su frontera, la "
@@ -86,7 +86,7 @@ def se013_jerarquia() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-014
+# ---------------------------------------------------------------- SE-P01-C002
 def se014_posicional() -> Fig:
     f = Fig(940, 460, "Un mismo patrón de bits, tres lecturas",
             "Arriba, el valor posicional de 1011 en binario: 8+0+2+1 = 11 = 0xB. Abajo, el patrón 01000001 leído como "
@@ -162,7 +162,7 @@ def se014_endianess() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-015
+# ---------------------------------------------------------------- SE-P01-C003
 def se015_capas() -> Fig:
     f = Fig(940, 430, "De carácter a bytes: puntos de código y dos codificaciones",
             "Tabla con cuatro caracteres (A, í, € y el emoji de cara sonriente): su punto de código Unicode, sus bytes "
@@ -247,7 +247,7 @@ def se015_longitudes() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-016
+# ---------------------------------------------------------------- SE-P01-C004
 def se016_ieee() -> Fig:
     f = Fig(960, 400, "Los 64 bits de 0,1 en IEEE 754 de doble precisión",
             "Un double se reparte en 1 bit de signo, 11 de exponente y 52 de fracción. El valor 0,1 se guarda como "
@@ -317,16 +317,16 @@ def se016_decision() -> Fig:
 
 
 FIGURES = {
-    "se-013-ventanas-de-observacion.svg": se013_ventanas,
-    "se-013-pared-frente-a-cpu.svg": se013_pared_cpu,
-    "se-013-latencias-por-capa.svg": se013_jerarquia,
-    "se-014-valor-posicional.svg": se014_posicional,
-    "se-014-anillo-complemento-a-dos.svg": se014_anillo,
-    "se-014-endianess.svg": se014_endianess,
-    "se-015-punto-y-bytes.svg": se015_capas,
-    "se-015-anatomia-del-mojibake.svg": se015_mojibake,
-    "se-015-contar-texto.svg": se015_longitudes,
-    "se-016-formato-ieee754.svg": se016_ieee,
-    "se-016-error-acumulado.svg": se016_error,
-    "se-016-decision-de-tipo.svg": se016_decision,
+    "se-p01-c001-ventanas-de-observacion.svg": se013_ventanas,
+    "se-p01-c001-pared-frente-a-cpu.svg": se013_pared_cpu,
+    "se-p01-c001-latencias-por-capa.svg": se013_jerarquia,
+    "se-p01-c002-valor-posicional.svg": se014_posicional,
+    "se-p01-c002-anillo-complemento-a-dos.svg": se014_anillo,
+    "se-p01-c002-endianess.svg": se014_endianess,
+    "se-p01-c003-punto-y-bytes.svg": se015_capas,
+    "se-p01-c003-anatomia-del-mojibake.svg": se015_mojibake,
+    "se-p01-c003-contar-texto.svg": se015_longitudes,
+    "se-p01-c004-formato-ieee754.svg": se016_ieee,
+    "se-p01-c004-error-acumulado.svg": se016_error,
+    "se-p01-c004-decision-de-tipo.svg": se016_decision,
 }

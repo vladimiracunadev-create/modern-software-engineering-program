@@ -1,4 +1,4 @@
-"""Figures for SE-259 to SE-264 (synthetic models with fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P21-C007 to SE-P21-C012 (synthetic models with fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ SINT = "Modelo sintético con semilla fija; salidas idénticas en Windows y Ubun
 TIEMPO = "Tiempos medidos en un equipo (Windows 11, CPython 3.12.9); en Ubuntu (WSL2) la forma se repite con otras cifras."
 
 
-# ---------------------------------------------------------------- SE-259
+# ---------------------------------------------------------------- SE-P21-C007
 def se259_adopcion() -> Fig:
     days = [1, 7, 14, 30]
     ticks = [(d, str(d)) for d in days]
@@ -54,7 +54,7 @@ def se259_bloques() -> Fig:
                 label_w=440, width=1160, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-260
+# ---------------------------------------------------------------- SE-P21-C008
 def se260_conjuntos() -> Fig:
     items = [
         ("Conjunto con marcas únicas (alta gana)", 0.78, "gold", "0,78 de 8"),
@@ -95,7 +95,7 @@ def se260_relojes() -> Fig:
                 label_w=300, width=900, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-261
+# ---------------------------------------------------------------- SE-P21-C009
 def se261_lista() -> Fig:
     return grouped_bars(
         "Construir las etiquetas de toda la lista o solo las 20 visibles",
@@ -136,7 +136,7 @@ def se261_cache() -> Fig:
                 label_w=420, width=1180, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-262
+# ---------------------------------------------------------------- SE-P21-C010
 def se262_integridad() -> Fig:
     rows = [
         [("CRC-32", "plain"), ("32 768 de 32 768 volteos detectados", "teal"), ("Sí: lo recalcula cualquiera", "coral"), ("Detecta corrupción, no manipulación", "gold")],
@@ -178,7 +178,7 @@ def se262_secretos() -> Fig:
         note_kind="coral", foot="Secreto ficticio de ejemplo; sin valor real. Resultados idénticos en Windows y Ubuntu (WSL2).")
 
 
-# ---------------------------------------------------------------- SE-263
+# ---------------------------------------------------------------- SE-P21-C011
 def se263_sistemas() -> Fig:
     rows = [
         ["Separador de ruta", "\\", "/"],
@@ -226,7 +226,7 @@ def se263_adaptador() -> Fig:
         note_kind="gold", foot="Mutaciones escritas por el autor; resultados idénticos en Windows y Ubuntu (WSL2).")
 
 
-# ---------------------------------------------------------------- SE-264
+# ---------------------------------------------------------------- SE-P21-C012
 def se264_canal() -> Fig:
     items = [
         ("Sin reintento ni identificador (40 envíos)", 0, "coral", "0 % correctos"),
@@ -263,22 +263,22 @@ def se264_paquete() -> Fig:
 
 
 FIGURES = {
-    "se-259-adopcion-segun-el-canal.svg": se259_adopcion,
-    "se-259-clientes-viejos-al-retirar-un-campo.svg": se259_retirar_campo,
-    "se-259-descarga-completa-o-por-bloques.svg": se259_bloques,
-    "se-260-conjuntos-replicados-frente-a-la-intencion.svg": se260_conjuntos,
-    "se-260-duplicados-e-identificadores.svg": se260_duplicados,
-    "se-260-relojes-de-pared-desfasados.svg": se260_relojes,
-    "se-261-lista-completa-o-ventana.svg": se261_lista,
-    "se-261-sondeo-empuje-y-lotes.svg": se261_sondeo,
-    "se-261-tamano-de-cache-y-aciertos.svg": se261_cache,
-    "se-262-quien-puede-recalcular-la-comprobacion.svg": se262_integridad,
-    "se-262-confinamiento-de-rutas.svg": se262_rutas,
-    "se-262-secretos-en-el-paquete-del-cliente.svg": se262_secretos,
-    "se-263-diferencias-medidas-entre-windows-y-ubuntu.svg": se263_sistemas,
-    "se-263-coste-de-adaptacion-con-incertidumbre.svg": se263_esfuerzo,
-    "se-263-mutantes-de-un-adaptador.svg": se263_adaptador,
-    "se-264-canal-con-fallos-y-estado-final.svg": se264_canal,
-    "se-264-clave-de-idempotencia-con-servidor-real.svg": se264_servidor,
-    "se-264-mutaciones-del-paquete.svg": se264_paquete,
+    "se-p21-c007-adopcion-segun-el-canal.svg": se259_adopcion,
+    "se-p21-c007-clientes-viejos-al-retirar-un-campo.svg": se259_retirar_campo,
+    "se-p21-c007-descarga-completa-o-por-bloques.svg": se259_bloques,
+    "se-p21-c008-conjuntos-replicados-frente-a-la-intencion.svg": se260_conjuntos,
+    "se-p21-c008-duplicados-e-identificadores.svg": se260_duplicados,
+    "se-p21-c008-relojes-de-pared-desfasados.svg": se260_relojes,
+    "se-p21-c009-lista-completa-o-ventana.svg": se261_lista,
+    "se-p21-c009-sondeo-empuje-y-lotes.svg": se261_sondeo,
+    "se-p21-c009-tamano-de-cache-y-aciertos.svg": se261_cache,
+    "se-p21-c010-quien-puede-recalcular-la-comprobacion.svg": se262_integridad,
+    "se-p21-c010-confinamiento-de-rutas.svg": se262_rutas,
+    "se-p21-c010-secretos-en-el-paquete-del-cliente.svg": se262_secretos,
+    "se-p21-c011-diferencias-medidas-entre-windows-y-ubuntu.svg": se263_sistemas,
+    "se-p21-c011-coste-de-adaptacion-con-incertidumbre.svg": se263_esfuerzo,
+    "se-p21-c011-mutantes-de-un-adaptador.svg": se263_adaptador,
+    "se-p21-c012-canal-con-fallos-y-estado-final.svg": se264_canal,
+    "se-p21-c012-clave-de-idempotencia-con-servidor-real.svg": se264_servidor,
+    "se-p21-c012-mutaciones-del-paquete.svg": se264_paquete,
 }

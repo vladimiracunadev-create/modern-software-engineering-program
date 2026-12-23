@@ -1,4 +1,4 @@
-"""SE-470: promoción por huella frente a reconstrucción; etiquetas mutables; retención y retroceso (simulación con semilla)."""
+"""SE-P39-C002: promoción por huella frente a reconstrucción; etiquetas mutables; retención y retroceso (simulación con semilla)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import random, hashlib

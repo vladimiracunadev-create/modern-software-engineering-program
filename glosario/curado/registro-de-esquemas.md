@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **registro de esquemas** es un servicio que guarda las versiones de cada esquema y verifica su compatibilidad antes de aceptar una nueva (`SE-380`). Convierte una regla de compatibilidad que vivía en un documento en una comprobación automática.
+Un **registro de esquemas** es un servicio que guarda las versiones de cada esquema y verifica su compatibilidad antes de aceptar una nueva (`SE-P31-C008`). Convierte una regla de compatibilidad que vivía en un documento en una comprobación automática.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ En un sistema de mensajes, productores y consumidores evolucionan por separado. 
 
 ## Cómo funciona
 
-`SE-380` describe el mecanismo en tres piezas:
+`SE-P31-C008` describe el mecanismo en tres piezas:
 
 1. **Versiones**: el registro guarda cada versión de cada esquema.
 2. **Modo de compatibilidad configurado por tema**: hacia atrás (los lectores nuevos leen datos viejos), hacia adelante (los lectores viejos leen datos nuevos) o ambos.
@@ -22,7 +22,7 @@ La clase es explícita con su alcance. El registro **solo conoce la forma**, no 
 
 ## Ejemplo
 
-El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El registro, configurado en compatibilidad hacia atrás, rechaza la versión porque los lectores nuevos no podrían leer los datos viejos que tienen ese campo. El productor lo hace opcional primero, espera la migración y luego lo retira en una fase posterior. Razonamiento de `SE-380`.
+El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El registro, configurado en compatibilidad hacia atrás, rechaza la versión porque los lectores nuevos no podrían leer los datos viejos que tienen ese campo. El productor lo hace opcional primero, espera la migración y luego lo retira en una fase posterior. Razonamiento de `SE-P31-C008`.
 
 ## Errores y confusiones comunes
 
@@ -33,4 +33,4 @@ El productor quiere eliminar un campo obligatorio del esquema de `entrega`. El r
 
 ## Límites y cuándo no aplica
 
-`SE-380` precisa que no usó Avro, Protocol Buffers, JSON Schema ni un registro real: los esquemas, los lectores, el despliegue en cinco pasos del 20 % y el 6 % de valores nuevos son construcciones del autor, y los resultados no se extrapolan a ningún formato ni producto. Para un sistema con un solo productor y un solo consumidor que se despliegan juntos, el registro añade infraestructura que puede no compensar.
+`SE-P31-C008` precisa que no usó Avro, Protocol Buffers, JSON Schema ni un registro real: los esquemas, los lectores, el despliegue en cinco pasos del 20 % y el 6 % de valores nuevos son construcciones del autor, y los resultados no se extrapolan a ningún formato ni producto. Para un sistema con un solo productor y un solo consumidor que se despliegan juntos, el registro añade infraestructura que puede no compensar.

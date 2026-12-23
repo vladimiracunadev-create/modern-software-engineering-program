@@ -1,4 +1,4 @@
-"""Figures for SE-307 to SE-312 (code analysis and synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P25-C007 to SE-P25-C012 (code analysis and synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Medición sobre código de ejemplo y simulación con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-307
+# ---------------------------------------------------------------- SE-P25-C007
 def se295_mutacion() -> Fig:
     items = [
         ("5 ejemplos", 63.2, "coral", "12 de 19 (63,2 %)"),
@@ -45,7 +45,7 @@ def se295_paso() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-308
+# ---------------------------------------------------------------- SE-P25-C008
 def se296_modulos() -> Fig:
     return grouped_bars(
         "Módulos que hay que editar al cambiar una decisión de diseño",
@@ -82,7 +82,7 @@ def se296_registros() -> Fig:
                 label_w=410, width=1000, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-309
+# ---------------------------------------------------------------- SE-P25-C009
 def se297_forma() -> Fig:
     return dumbbell(
         "La misma regla de tarifa en una tabla con tres reglas y en condicionales anidados",
@@ -120,7 +120,7 @@ def se297_cognitiva() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-310
+# ---------------------------------------------------------------- SE-P25-C010
 def se298_politicas() -> Fig:
     ticks = [(0.002, "0,002"), (0.006, "0,006"), (0.012, "0,012"), (0.020, "0,020")]
     return line_chart(
@@ -162,7 +162,7 @@ def se298_calientes() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-311
+# ---------------------------------------------------------------- SE-P25-C011
 def se299_pasos() -> Fig:
     return grouped_bars(
         "Entradas del maestro dorado (3000) cuyo resultado cambia en cada paso del refactor",
@@ -201,7 +201,7 @@ def se299_arcos() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-312
+# ---------------------------------------------------------------- SE-P25-C012
 def se300_firma() -> Fig:
     return stacked_bars(
         "Consumidores rotos por cada uno de doce cambios de una función pública, y si la firma lo ve",
@@ -241,22 +241,22 @@ def se300_contratos() -> Fig:
 
 
 FIGURES = {
-    "se-307-puntuacion-de-mutacion.svg": se295_mutacion,
-    "se-307-cobertura-frente-a-mutacion.svg": se295_cobertura,
-    "se-307-tamano-del-paso.svg": se295_paso,
-    "se-308-modulos-tocados-por-cambio.svg": se296_modulos,
-    "se-308-reloj-real-e-inyectado.svg": se296_reloj,
-    "se-308-correlacion-de-registros.svg": se296_registros,
-    "se-309-la-misma-regla-en-dos-formas.svg": se297_forma,
-    "se-309-cobertura-por-pares.svg": se297_pares,
-    "se-309-ciclomatica-y-cognitiva.svg": se297_cognitiva,
-    "se-310-politicas-de-pago-e-interes.svg": se298_politicas,
-    "se-310-refactorizar-ahora-o-despues.svg": se298_opcion,
-    "se-310-puntos-calientes.svg": se298_calientes,
-    "se-311-maestro-dorado-por-pasos.svg": se299_pasos,
-    "se-311-entradas-que-matan-mutantes.svg": se299_mutantes,
-    "se-311-cobertura-segun-entradas.svg": se299_arcos,
-    "se-312-firma-frente-a-comportamiento.svg": se300_firma,
-    "se-312-ventana-de-deprecacion.svg": se300_deprecacion,
-    "se-312-contratos-de-consumidor.svg": se300_contratos,
+    "se-p25-c007-puntuacion-de-mutacion.svg": se295_mutacion,
+    "se-p25-c007-cobertura-frente-a-mutacion.svg": se295_cobertura,
+    "se-p25-c007-tamano-del-paso.svg": se295_paso,
+    "se-p25-c008-modulos-tocados-por-cambio.svg": se296_modulos,
+    "se-p25-c008-reloj-real-e-inyectado.svg": se296_reloj,
+    "se-p25-c008-correlacion-de-registros.svg": se296_registros,
+    "se-p25-c009-la-misma-regla-en-dos-formas.svg": se297_forma,
+    "se-p25-c009-cobertura-por-pares.svg": se297_pares,
+    "se-p25-c009-ciclomatica-y-cognitiva.svg": se297_cognitiva,
+    "se-p25-c010-politicas-de-pago-e-interes.svg": se298_politicas,
+    "se-p25-c010-refactorizar-ahora-o-despues.svg": se298_opcion,
+    "se-p25-c010-puntos-calientes.svg": se298_calientes,
+    "se-p25-c011-maestro-dorado-por-pasos.svg": se299_pasos,
+    "se-p25-c011-entradas-que-matan-mutantes.svg": se299_mutantes,
+    "se-p25-c011-cobertura-segun-entradas.svg": se299_arcos,
+    "se-p25-c012-firma-frente-a-comportamiento.svg": se300_firma,
+    "se-p25-c012-ventana-de-deprecacion.svg": se300_deprecacion,
+    "se-p25-c012-contratos-de-consumidor.svg": se300_contratos,
 }

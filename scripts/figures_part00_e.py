@@ -1,4 +1,4 @@
-"""Figures for SE-009 and SE-010."""
+"""Figures for SE-P00-C009 and SE-P00-C010."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -154,10 +154,10 @@ def se010_vigencia() -> Fig:
 
 
 FIGURES = {
-    "se-009-escalas-de-impacto.svg": se009_escalas,
-    "se-009-efecto-rebote.svg": se009_rebote,
-    "se-009-barrera-alternativa-senal.svg": se009_barreras,
-    "se-010-cadena-de-trazabilidad.svg": se010_cadena,
-    "se-010-tipos-de-fuente.svg": se010_tipos,
-    "se-010-cadena-de-sustitucion.svg": se010_vigencia,
+    "se-p00-c009-escalas-de-impacto.svg": se009_escalas,
+    "se-p00-c009-efecto-rebote.svg": se009_rebote,
+    "se-p00-c009-barrera-alternativa-senal.svg": se009_barreras,
+    "se-p00-c010-cadena-de-trazabilidad.svg": se010_cadena,
+    "se-p00-c010-tipos-de-fuente.svg": se010_tipos,
+    "se-p00-c010-cadena-de-sustitucion.svg": se010_vigencia,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-331 to SE-336 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P27-C007 to SE-P27-C012 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, line_chart, scatter, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-331
+# ---------------------------------------------------------------- SE-P27-C007
 def se307_frio() -> Fig:
     return grouped_bars(
         "Arranques en frío con picos de entrega según las instancias mantenidas (una hora de tráfico, escala logarítmica)",
@@ -43,7 +43,7 @@ def se307_rumor() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-332
+# ---------------------------------------------------------------- SE-P27-C008
 def se308_deteccion() -> Fig:
     items = [("Se revisa en cada commit", 1.00, "teal", "1,00 (p95: 1)"), ("Cada 20 commits", 1.30, "teal", "1,30 (p95: 2)"),
              ("Cada 100 commits", 2.50, "gold", "2,50 (p95: 5)"), ("Solo al final (400 commits)", 7.05, "coral", "7,05 (p95: 14)")]
@@ -77,7 +77,7 @@ def se308_tendencia() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-333
+# ---------------------------------------------------------------- SE-P27-C009
 def se309_pesos() -> Fig:
     return grouped_bars(
         "Quién gana la matriz de decisión cuando cambian los pesos o los puntajes",
@@ -113,7 +113,7 @@ def se309_espera() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-334
+# ---------------------------------------------------------------- SE-P27-C010
 def se310_reparto() -> Fig:
     return grouped_bars(
         "Reparto de 24 módulos entre 4 equipos: dependencias y cambios que cruzan equipos (32 dependencias)",
@@ -152,7 +152,7 @@ def se310_colas() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-335
+# ---------------------------------------------------------------- SE-P27-C011
 def se311_revision() -> Fig:
     return stacked_bars(
         "Revisión ejecutable de la arquitectura en servicios contra 12 escenarios (supuestos del autor)",
@@ -187,7 +187,7 @@ def se311_sensibilidad() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-336
+# ---------------------------------------------------------------- SE-P27-C012
 def se312_validador() -> Fig:
     return stacked_bars(
         "Validador del dossier de arquitectura frente a 200 mutaciones (150 detectadas)",
@@ -223,22 +223,22 @@ def se312_impacto() -> Fig:
 
 
 FIGURES = {
-    "se-331-arranques-en-frio.svg": se307_frio,
-    "se-331-equilibrio-de-costo.svg": se307_costo,
-    "se-331-difusion-por-rumor.svg": se307_rumor,
-    "se-332-cuando-se-detecta-una-violacion.svg": se308_deteccion,
-    "se-332-falsas-alarmas-y-regresiones.svg": se308_ruido,
-    "se-332-umbral-trinquete-y-tendencia.svg": se308_tendencia,
-    "se-333-ganador-segun-pesos.svg": se309_pesos,
-    "se-333-comprobador-de-adr.svg": se309_adr,
-    "se-333-cuanto-esperar.svg": se309_espera,
-    "se-334-reparto-de-modulos.svg": se310_reparto,
-    "se-334-modulos-huerfanos.svg": se310_huerfanos,
-    "se-334-entrega-con-colas.svg": se310_colas,
-    "se-335-revision-ejecutable.svg": se311_revision,
-    "se-335-cobertura-de-revisores.svg": se311_revisores,
-    "se-335-sensibilidad-de-parametros.svg": se311_sensibilidad,
-    "se-336-validador-del-dossier.svg": se312_validador,
-    "se-336-un-mes-de-cuatro-arquitecturas.svg": se312_mes,
-    "se-336-impacto-de-revertir-una-decision.svg": se312_impacto,
+    "se-p27-c007-arranques-en-frio.svg": se307_frio,
+    "se-p27-c007-equilibrio-de-costo.svg": se307_costo,
+    "se-p27-c007-difusion-por-rumor.svg": se307_rumor,
+    "se-p27-c008-cuando-se-detecta-una-violacion.svg": se308_deteccion,
+    "se-p27-c008-falsas-alarmas-y-regresiones.svg": se308_ruido,
+    "se-p27-c008-umbral-trinquete-y-tendencia.svg": se308_tendencia,
+    "se-p27-c009-ganador-segun-pesos.svg": se309_pesos,
+    "se-p27-c009-comprobador-de-adr.svg": se309_adr,
+    "se-p27-c009-cuanto-esperar.svg": se309_espera,
+    "se-p27-c010-reparto-de-modulos.svg": se310_reparto,
+    "se-p27-c010-modulos-huerfanos.svg": se310_huerfanos,
+    "se-p27-c010-entrega-con-colas.svg": se310_colas,
+    "se-p27-c011-revision-ejecutable.svg": se311_revision,
+    "se-p27-c011-cobertura-de-revisores.svg": se311_revisores,
+    "se-p27-c011-sensibilidad-de-parametros.svg": se311_sensibilidad,
+    "se-p27-c012-validador-del-dossier.svg": se312_validador,
+    "se-p27-c012-un-mes-de-cuatro-arquitecturas.svg": se312_mes,
+    "se-p27-c012-impacto-de-revertir-una-decision.svg": se312_impacto,
 }

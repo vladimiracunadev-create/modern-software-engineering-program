@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **prueba de carga** aplica la carga esperada (o la prevista para un evento) durante el tiempo suficiente para que el sistema alcance su régimen estable, y comprueba que el escenario de calidad se cumple (`SE-435`).
+Una **prueba de carga** aplica la carga esperada (o la prevista para un evento) durante el tiempo suficiente para que el sistema alcance su régimen estable, y comprueba que el escenario de calidad se cumple (`SE-P36-C003`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Responde «¿cumple en el uso esperado?», pero no responde «¿qué pasa en un 
 
 ## Cómo funciona
 
-En el simulador de `SE-435`, cuatro servidores con 50 ms de servicio medio tienen una capacidad nominal de 80 solicitudes por segundo. A 60 solicitudes por segundo la utilización es del 75 %, y con llegadas aleatorias eso ya produce colas pasajeras: mediana de 57 ms, p95 de 202 ms y p99 de 285 ms. Por eso se miden percentiles y no solo la media. Otras pruebas responden otras preguntas: la de **pico** el comportamiento ante una ráfaga; la de **resistencia** (*soak*) el desgaste en el tiempo.
+En el simulador de `SE-P36-C003`, cuatro servidores con 50 ms de servicio medio tienen una capacidad nominal de 80 solicitudes por segundo. A 60 solicitudes por segundo la utilización es del 75 %, y con llegadas aleatorias eso ya produce colas pasajeras: mediana de 57 ms, p95 de 202 ms y p99 de 285 ms. Por eso se miden percentiles y no solo la media. Otras pruebas responden otras preguntas: la de **pico** el comportamiento ante una ráfaga; la de **resistencia** (*soak*) el desgaste en el tiempo.
 
 ## Ejemplo
 

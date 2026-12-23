@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **explosión de estados** es el crecimiento del número de estados globales de un sistema con el número de componentes concurrentes (SE-161). SE-453 la precisa como el crecimiento exponencial del espacio de estados con el tamaño del modelo. Es el principal obstáculo práctico de la verificación de modelos.
+La **explosión de estados** es el crecimiento del número de estados globales de un sistema con el número de componentes concurrentes (SE-P13-C005). SE-P37-C009 la precisa como el crecimiento exponencial del espacio de estados con el tamaño del modelo. Es el principal obstáculo práctico de la verificación de modelos.
 
 ## Por qué importa
 
@@ -10,9 +10,9 @@ El costo de verificar crece con el espacio de estados, y este crece de forma exp
 
 ## Cómo funciona
 
-Cada componente concurrente añade su propio estado, y los estados globales son el **producto** de los locales. SE-161 ejemplifica con N estudiantes que envían a la vez, con tres estados locales cada uno: el espacio tiene 3ᴺ combinaciones. SE-453 lo mide en un laboratorio: n procesos independientes de cuatro pasos tienen 4ⁿ estados: **16 con 2, 1.024 con 5 y 16.384 con 7**. Cada proceso añadido multiplica por cuatro.
+Cada componente concurrente añade su propio estado, y los estados globales son el **producto** de los locales. SE-P13-C005 ejemplifica con N estudiantes que envían a la vez, con tres estados locales cada uno: el espacio tiene 3ᴺ combinaciones. SE-P37-C009 lo mide en un laboratorio: n procesos independientes de cuatro pasos tienen 4ⁿ estados: **16 con 2, 1.024 con 5 y 16.384 con 7**. Cada proceso añadido multiplica por cuatro.
 
-Tres defensas, según SE-161:
+Tres defensas, según SE-P13-C005:
 
 - **Abstraer**: modelar solo lo que importa para la propiedad, descartando detalles irrelevantes.
 - **Acotar**: probar con N pequeño (dos o tres procesos), con la hipótesis de que un defecto de coordinación suele manifestarse con pocos participantes.
@@ -22,7 +22,7 @@ La razón de que funcione es que la propiedad suele depender de una estructura p
 
 ## Ejemplo
 
-Tres estudiantes que envían entregas en paralelo, cada uno con estados «sin enviar», «enviando» y «enviado»: 3³ = 27 estados globales. Con diez estudiantes, 3¹⁰ = 59.049. Con simetría (los estudiantes son intercambiables), basta contar cuántos hay en cada estado: la combinación (2 sin enviar, 1 enviando, 0 enviado) representa a todas las asignaciones equivalentes, y el espacio se reduce a unas decenas de configuraciones. (Cálculo propio para ilustrar la defensa de SE-161.)
+Tres estudiantes que envían entregas en paralelo, cada uno con estados «sin enviar», «enviando» y «enviado»: 3³ = 27 estados globales. Con diez estudiantes, 3¹⁰ = 59.049. Con simetría (los estudiantes son intercambiables), basta contar cuántos hay en cada estado: la combinación (2 sin enviar, 1 enviando, 0 enviado) representa a todas las asignaciones equivalentes, y el espacio se reduce a unas decenas de configuraciones. (Cálculo propio para ilustrar la defensa de SE-P13-C005.)
 
 ## Errores y confusiones comunes
 

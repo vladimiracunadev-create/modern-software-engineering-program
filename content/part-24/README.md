@@ -53,11 +53,11 @@ Al finalizar podrás defender un diseño de dominio con su afirmación refutable
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan simulaciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas, salvo el orden de listado de los riesgos con la misma frecuencia en `SE-299` (el orden de un conjunto de cadenas no está definido) y la codificación de los acentos en la consola de Windows, sin diferencias en ninguna cifra. Ninguno mide tiempos de ejecución. Todo el código usa solo la biblioteca estándar.
+Las figuras y los ejemplos de esta parte usan simulaciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas, salvo el orden de listado de los riesgos con la misma frecuencia en `SE-P24-C011` (el orden de un conjunto de cadenas no está definido) y la codificación de los acentos en la consola de Windows, sin diferencias en ninguna cifra. Ninguno mide tiempos de ejecución. Todo el código usa solo la biblioteca estándar.
 
-Los experimentos son: el orden de la suma de veinte mil números, la dispersión de una estimación de π con doscientas semillas y el horizonte de divergencia de un mapa logístico (`SE-289`); una carga con reintentos que añade o escribe por clave, los eventos tardíos según la tolerancia de una ventana y la carga de la partición más cargada con y sin sal (`SE-290`); una variable que contiene la etiqueta, el valor predictivo según la prevalencia y las alarmas de un índice de deriva (`SE-291`); un resorte con paso variable y fijo, la colisión discreta y la barrida contra una pared fina y un bucle con y sin tope de pasos (`SE-292`); la latencia y las subcargas de un búfer de audio, el pliegue de tonos muestreados y los fotogramas fuera del presupuesto de una pantalla de 90 Hz (`SE-293`); seis comprobaciones del dinero con coma flotante, cinco defectos en un libro mayor y los cobros duplicados con y sin clave (`SE-294`); la unicidad de cinco mil registros por nivel de generalización, la fusión de fichas por umbral y los avisos de una alarma (`SE-295`); los intentos de una prueba de trabajo con SHA-256, la probabilidad de rehacer la cadena y una reentrada en un contrato de juguete (`SE-296`); el error de la distancia plana, un año de reloj con cambio de hora y los candidatos de un índice de rejilla (`SE-297`); las pruebas aleatorias frente a las de pares, los duplicados según la memoria de identificadores y los flujos sin responsable (`SE-298`); la estabilidad de un ranking, el acuerdo entre evaluadores y la cobertura de controles (`SE-299`); y un validador de dosier con ocho mutaciones, la sensibilidad de una decisión y las huellas de un paquete (`SE-300`).
+Los experimentos son: el orden de la suma de veinte mil números, la dispersión de una estimación de π con doscientas semillas y el horizonte de divergencia de un mapa logístico (`SE-P24-C001`); una carga con reintentos que añade o escribe por clave, los eventos tardíos según la tolerancia de una ventana y la carga de la partición más cargada con y sin sal (`SE-P24-C002`); una variable que contiene la etiqueta, el valor predictivo según la prevalencia y las alarmas de un índice de deriva (`SE-P24-C003`); un resorte con paso variable y fijo, la colisión discreta y la barrida contra una pared fina y un bucle con y sin tope de pasos (`SE-P24-C004`); la latencia y las subcargas de un búfer de audio, el pliegue de tonos muestreados y los fotogramas fuera del presupuesto de una pantalla de 90 Hz (`SE-P24-C005`); seis comprobaciones del dinero con coma flotante, cinco defectos en un libro mayor y los cobros duplicados con y sin clave (`SE-P24-C006`); la unicidad de cinco mil registros por nivel de generalización, la fusión de fichas por umbral y los avisos de una alarma (`SE-P24-C007`); los intentos de una prueba de trabajo con SHA-256, la probabilidad de rehacer la cadena y una reentrada en un contrato de juguete (`SE-P24-C008`); el error de la distancia plana, un año de reloj con cambio de hora y los candidatos de un índice de rejilla (`SE-P24-C009`); las pruebas aleatorias frente a las de pares, los duplicados según la memoria de identificadores y los flujos sin responsable (`SE-P24-C010`); la estabilidad de un ranking, el acuerdo entre evaluadores y la cobertura de controles (`SE-P24-C011`); y un validador de dosier con ocho mutaciones, la sensibilidad de una decisión y las huellas de un paquete (`SE-P24-C012`).
 
-Los parámetros (las magnitudes de 10⁻⁶ a 10⁸, el mapa logístico de r = 3,9, los fallos a mitad de lote, el retraso lognormal de mediana 5 s, la distribución de Zipf, la copia de la etiqueta correcta el 90 % de las veces, la sensibilidad de 0,90 y la especificidad de 0,95, el resorte de rigidez 40, la pared de 0,2 unidades, los costes de actualización con picos del 2 %, el coste de audio con picos lognormales, el coste de dibujo con σ = 0,25, el IVA del 19 %, el libro de tres cuentas, la población de cinco mil registros, los nombres de doce por doce combinaciones, los pacientes con deterioros del 2 %, los 12 a 16 bits de dificultad, la fracción de poder del atacante, la zona con dos cambios al año, los veinte mil puntos de la rejilla, las diez bifurcaciones, el 5 % de re-entregas con mediana de 30 s, el 15 % anual de salida de responsables, las puntuaciones de 1 a 5 de los diez dominios, los ocho controles, los rangos del modelo de coste y las ocho mutaciones del dosier) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las puntuaciones de riesgo de `SE-299` son un juicio ilustrativo, y los acuerdos entre evaluadores son ruido gaussiano simulado, no mediciones de personas. El validador de `SE-300` se escribió con las reglas que se le ocurrieron al autor: su alcance real es desconocido. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún código científico real, motor de procesamiento, biblioteca de aprendizaje automático, motor de juego, tarjeta gráfica, casco, procesador de pagos, banco, dato clínico, red de cadena de bloques ni base de datos de zonas horarias o espacial; no se midió confort ni percepción, no se evaluó ninguna norma y no se auditó ningún sistema. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-300` define el dosier y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (las magnitudes de 10⁻⁶ a 10⁸, el mapa logístico de r = 3,9, los fallos a mitad de lote, el retraso lognormal de mediana 5 s, la distribución de Zipf, la copia de la etiqueta correcta el 90 % de las veces, la sensibilidad de 0,90 y la especificidad de 0,95, el resorte de rigidez 40, la pared de 0,2 unidades, los costes de actualización con picos del 2 %, el coste de audio con picos lognormales, el coste de dibujo con σ = 0,25, el IVA del 19 %, el libro de tres cuentas, la población de cinco mil registros, los nombres de doce por doce combinaciones, los pacientes con deterioros del 2 %, los 12 a 16 bits de dificultad, la fracción de poder del atacante, la zona con dos cambios al año, los veinte mil puntos de la rejilla, las diez bifurcaciones, el 5 % de re-entregas con mediana de 30 s, el 15 % anual de salida de responsables, las puntuaciones de 1 a 5 de los diez dominios, los ocho controles, los rangos del modelo de coste y las ocho mutaciones del dosier) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las puntuaciones de riesgo de `SE-P24-C011` son un juicio ilustrativo, y los acuerdos entre evaluadores son ruido gaussiano simulado, no mediciones de personas. El validador de `SE-P24-C012` se escribió con las reglas que se le ocurrieron al autor: su alcance real es desconocido. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún código científico real, motor de procesamiento, biblioteca de aprendizaje automático, motor de juego, tarjeta gráfica, casco, procesador de pagos, banco, dato clínico, red de cadena de bloques ni base de datos de zonas horarias o espacial; no se midió confort ni percepción, no se evaluó ninguna norma y no se auditó ningún sistema. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P24-C012` define el dosier y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -65,81 +65,81 @@ La plataforma educativa ficticia mantiene un mismo caso mientras cambia el domin
 
 ### Bloque 1 — Ciencia, datos y aprendizaje
 
-#### SE-289 — Software científico y reproducibilidad
+#### SE-P24-C001 — Software científico y reproducibilidad
 
 Repetir, reproducir y replicar son promesas distintas con fallos distintos. La clase mide cuántos totales produce la suma de los mismos datos en otro orden, cuánto varía una estimación con la semilla y cuántos pasos tarda un sistema caótico en separarse de una copia casi idéntica.
 
-El estudiante entrega una declaración de reproducibilidad con versiones, semillas, tolerancia y límites. `SE-290` mueve esos datos por una cadena de procesamiento.
+El estudiante entrega una declaración de reproducibilidad con versiones, semillas, tolerancia y límites. `SE-P24-C002` mueve esos datos por una cadena de procesamiento.
 
-#### SE-290 — Ingeniería de datos y procesamiento analítico
+#### SE-P24-C002 — Ingeniería de datos y procesamiento analítico
 
 Una cadena de datos es correcta cuando repetir una etapa no cambia el estado. La clase compara una carga que añade con una que escribe por clave tras fallos a mitad de lote, mide qué eventos tardíos pierde cada tolerancia y calcula el desequilibrio que una clave popular causa entre particiones.
 
-El estudiante entrega la cadena con escritura idempotente, ventana y reparto medido. `SE-291` usa esas tablas como entrada de un modelo.
+El estudiante entrega la cadena con escritura idempotente, ventana y reparto medido. `SE-P24-C003` usa esas tablas como entrada de un modelo.
 
-#### SE-291 — Machine learning como componente de producto
+#### SE-P24-C003 — Machine learning como componente de producto
 
 Una métrica solo vale si la prueba imita el uso. La clase mide cuánto infla la exactitud una variable que contiene la respuesta, cuántos avisos son falsos según la prevalencia y con qué frecuencia suena una alarma de deriva sin cambio real.
 
-El estudiante entrega el aviso con línea base, revisión de variables, métricas con prevalencia y plan de respaldo. `SE-292` pasa a un dominio donde el tiempo es lo que debe ser correcto.
+El estudiante entrega el aviso con línea base, revisión de variables, métricas con prevalencia y plan de respaldo. `SE-P24-C004` pasa a un dominio donde el tiempo es lo que debe ser correcto.
 
 ### Bloque 2 — Tiempo real para las personas
 
-#### SE-292 — Videojuegos, loops, entidades y simulación
+#### SE-P24-C004 — Videojuegos, loops, entidades y simulación
 
 El paso de tiempo decide si una partida se puede repetir y si lo rápido atraviesa lo fino. La clase cuenta los finales distintos de una simulación con paso variable y fijo, mide a qué velocidad una colisión discreta pierde una pared y compara un bucle con y sin tope de pasos cuando actualizar cuesta más que el paso.
 
-El estudiante entrega un laboratorio con paso fijo, colisión barrida y tope de pasos. `SE-293` baja el presupuesto a milisegundos de audio y de imagen.
+El estudiante entrega un laboratorio con paso fijo, colisión barrida y tope de pasos. `SE-P24-C005` baja el presupuesto a milisegundos de audio y de imagen.
 
-#### SE-293 — Gráficos, audio, XR y experiencias inmersivas
+#### SE-P24-C005 — Gráficos, audio, XR y experiencias inmersivas
 
 Lo que una persona ve y oye es una señal muestreada con un plazo. La clase mide la compensación entre la latencia de un búfer de audio y sus subcargas, comprueba el pliegue de un tono sobre la mitad de la tasa de muestreo y cuenta los fotogramas fuera del presupuesto de una pantalla de 90 Hz.
 
-El estudiante entrega la sala virtual con búfer adaptable, filtro previo, vigilancia del percentil alto y alternativas sensoriales. `SE-294` entra en un dominio donde el error se cobra.
+El estudiante entrega la sala virtual con búfer adaptable, filtro previo, vigilancia del percentil alto y alternativas sensoriales. `SE-P24-C006` entra en un dominio donde el error se cobra.
 
 ### Bloque 3 — Dominios donde el error se paga
 
-#### SE-294 — Fintech, contabilidad e invariantes monetarias
+#### SE-P24-C006 — Fintech, contabilidad e invariantes monetarias
 
 El dinero exige enteros, una regla de redondeo escrita y comprobaciones con oráculo. La clase hace seis comprobaciones con coma flotante, inyecta cinco defectos en un libro mayor y mide los cobros duplicados con y sin clave de idempotencia.
 
-El estudiante entrega el cobro con importes enteros, libro de doble entrada y clave de idempotencia. `SE-295` pasa a datos todavía más delicados.
+El estudiante entrega el cobro con importes enteros, libro de doble entrada y clave de idempotencia. `SE-P24-C007` pasa a datos todavía más delicados.
 
-#### SE-295 — Salud, datos sensibles y sistemas regulados
+#### SE-P24-C007 — Salud, datos sensibles y sistemas regulados
 
 Quitar el nombre no anonimiza, un umbral único fusiona historias y un exceso de avisos es un riesgo. La clase mide la unicidad de cinco mil registros por generalización, las fusiones correctas y erróneas por umbral y los avisos por deterioro de una alarma.
 
-El estudiante entrega el módulo con tres almacenes, conjunto generalizado, fusión en tres zonas y alarma con persistencia. `SE-296` sustituye la institución por un protocolo.
+El estudiante entrega el módulo con tres almacenes, conjunto generalizado, fusión en tres zonas y alarma con persistencia. `SE-P24-C008` sustituye la institución por un protocolo.
 
-#### SE-296 — Blockchain, consenso y contratos inteligentes
+#### SE-P24-C008 — Blockchain, consenso y contratos inteligentes
 
 Una cadena hace detectable una alteración, no verdadero un dato. La clase cuenta los intentos de una prueba de trabajo, compara la probabilidad de rehacer la cadena por simulación y por fórmula y reproduce una reentrada en un contrato de juguete.
 
-El estudiante entrega una decisión justificada entre firma, registro auditable y cadena. `SE-297` pasa al espacio y al tiempo.
+El estudiante entrega una decisión justificada entre firma, registro auditable y cadena. `SE-P24-C009` pasa al espacio y al tiempo.
 
 ### Bloque 4 — Espacio, tiempo y automatización
 
-#### SE-297 — Sistemas geoespaciales y temporales
+#### SE-P24-C009 — Sistemas geoespaciales y temporales
 
 Una coordenada y una hora son datos con convención. La clase mide el error de tratar grados como un plano, cuenta las horas repetidas e inexistentes de un año con cambio de hora y los candidatos que examina un índice de rejilla según el tamaño de celda.
 
-El estudiante entrega el mapa con haversine y prefiltro, y el calendario con instante UTC, zona y hora local. `SE-298` pasa a la automatización visual.
+El estudiante entrega el mapa con haversine y prefiltro, y el calendario con instante UTC, zona y hora local. `SE-P24-C010` pasa a la automatización visual.
 
-#### SE-298 — Low-code, no-code y automatización visual
+#### SE-P24-C010 — Low-code, no-code y automatización visual
 
 Quitar el código no quita las decisiones. La clase compara pruebas aleatorias con pruebas de pares en un flujo de diez bifurcaciones, mide los duplicados que pasan una memoria corta de identificadores y cuántas automatizaciones quedan sin responsable.
 
-El estudiante entrega la automatización con pruebas de pares, receptor idempotente, responsables y registro. `SE-299` pone los dominios uno al lado de otro.
+El estudiante entrega la automatización con pruebas de pares, receptor idempotente, responsables y registro. `SE-P24-C011` pone los dominios uno al lado de otro.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-299 — Taller: comparar riesgos entre dominios
+#### SE-P24-C011 — Taller: comparar riesgos entre dominios
 
 Un ranking de riesgos sin su estabilidad es una opinión con números. El taller mide cuánto resiste el orden de diez dominios a otros pesos, cuánto discrepan dos evaluadores simulados y qué riesgos cubre una lista corta de controles.
 
-El estudiante entrega la matriz con anclas, justificaciones, estabilidad, acuerdo, cobertura y la lista de lo que no se compara. `SE-300` aplica el método a un dominio.
+El estudiante entrega la matriz con anclas, justificaciones, estabilidad, acuerdo, cobertura y la lista de lo que no se compara. `SE-P24-C012` aplica el método a un dominio.
 
-#### SE-300 — Proyecto: diseño profundo de un dominio elegido
+#### SE-P24-C012 — Proyecto: diseño profundo de un dominio elegido
 
 Un dosier completo no es un dosier correcto. El proyecto valida un dosier con ocho mutaciones, mide qué supuestos cambian el signo de una decisión de construir o comprar y compara una huella de bytes con una canónica. La Parte 25 vuelve al diseño del código.
 
@@ -149,22 +149,22 @@ El estudiante entrega el dosier, el validador, la sensibilidad, el manifiesto y 
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-289](../../classes/part-24-software-especializado-y-dominios/se-289-software-cientifico-y-reproducibilidad/) | Software científico y reproducibilidad | ¿Qué debo conservar para repetir mi cálculo y qué variar para saber qué vale? | `science-log.md` con orden, semillas y horizonte |
-| [SE-290](../../classes/part-24-software-especializado-y-dominios/se-290-ingenieria-de-datos-y-procesamiento-analitico/) | Ingeniería de datos y procesamiento analítico | ¿Qué garantiza la cadena si una etapa falla o un evento llega tarde? | `data-log.md` con idempotencia, ventana y reparto |
-| [SE-291](../../classes/part-24-software-especializado-y-dominios/se-291-machine-learning-como-componente-de-producto/) | Machine learning como componente de producto | ¿Qué dice la métrica y qué hace el producto si el modelo se equivoca? | `ml-log.md` con fuga, prevalencia y deriva |
-| [SE-292](../../classes/part-24-software-especializado-y-dominios/se-292-videojuegos-loops-entidades-y-simulacion/) | Videojuegos, loops, entidades y simulación | ¿Qué garantiza el bucle cuando cambia el tiempo entre fotogramas? | `game-log.md` con paso, colisión y tope de pasos |
-| [SE-293](../../classes/part-24-software-especializado-y-dominios/se-293-graficos-audio-xr-y-experiencias-inmersivas/) | Gráficos, audio, XR y experiencias inmersivas | ¿Qué límite de información y qué plazo impone el dispositivo? | `media-log.md` con búfer, pliegue y fotogramas |
-| [SE-294](../../classes/part-24-software-especializado-y-dominios/se-294-fintech-contabilidad-e-invariantes-monetarias/) | Fintech, contabilidad e invariantes monetarias | ¿Qué defecto pasaría sin que ninguna invariante lo notara? | `money-log.md` con redondeo, oráculo y clave |
-| [SE-295](../../classes/part-24-software-especializado-y-dominios/se-295-salud-datos-sensibles-y-sistemas-regulados/) | Salud, datos sensibles y sistemas regulados | ¿Quién puede reidentificar, mezclar o ignorar un dato de salud? | `health-log.md` con unicidad, fusión y alarma |
-| [SE-296](../../classes/part-24-software-especializado-y-dominios/se-296-blockchain-consenso-y-contratos-inteligentes/) | Blockchain, consenso y contratos inteligentes | ¿Qué garantiza el protocolo y qué depende del código y del atacante? | `chain-log.md` con trabajo, confirmaciones y reentrada |
-| [SE-297](../../classes/part-24-software-especializado-y-dominios/se-297-sistemas-geoespaciales-y-temporales/) | Sistemas geoespaciales y temporales | ¿Qué convención de espacio o de tiempo asume este dato? | `geo-log.md` con distancia, reloj e índice |
-| [SE-298](../../classes/part-24-software-especializado-y-dominios/se-298-low-code-no-code-y-automatizacion-visual/) | Low-code, no-code y automatización visual | ¿Qué decide este flujo y quién responde por él? | `flow-log.md` con pares, duplicados y propiedad |
-| [SE-299](../../classes/part-24-software-especializado-y-dominios/se-299-taller-comparar-riesgos-entre-dominios/) | Taller: comparar riesgos entre dominios | ¿Cuánto resiste el orden de riesgos a otros pesos y evaluadores? | `risk-compare-log.md` con estabilidad, acuerdo y cobertura |
-| [SE-300](../../classes/part-24-software-especializado-y-dominios/se-300-proyecto-diseno-profundo-de-un-dominio-elegido/) | Proyecto: diseño profundo de un dominio elegido | ¿Qué puede refutar otra persona sin preguntarme nada? | `domain-package-log.md`, dosier, validador y manifiesto |
+| [SE-P24-C001](../../classes/part-24-software-especializado-y-dominios/se-p24-c001-software-cientifico-y-reproducibilidad/) | Software científico y reproducibilidad | ¿Qué debo conservar para repetir mi cálculo y qué variar para saber qué vale? | `science-log.md` con orden, semillas y horizonte |
+| [SE-P24-C002](../../classes/part-24-software-especializado-y-dominios/se-p24-c002-ingenieria-de-datos-y-procesamiento-analitico/) | Ingeniería de datos y procesamiento analítico | ¿Qué garantiza la cadena si una etapa falla o un evento llega tarde? | `data-log.md` con idempotencia, ventana y reparto |
+| [SE-P24-C003](../../classes/part-24-software-especializado-y-dominios/se-p24-c003-machine-learning-como-componente-de-producto/) | Machine learning como componente de producto | ¿Qué dice la métrica y qué hace el producto si el modelo se equivoca? | `ml-log.md` con fuga, prevalencia y deriva |
+| [SE-P24-C004](../../classes/part-24-software-especializado-y-dominios/se-p24-c004-videojuegos-loops-entidades-y-simulacion/) | Videojuegos, loops, entidades y simulación | ¿Qué garantiza el bucle cuando cambia el tiempo entre fotogramas? | `game-log.md` con paso, colisión y tope de pasos |
+| [SE-P24-C005](../../classes/part-24-software-especializado-y-dominios/se-p24-c005-graficos-audio-xr-y-experiencias-inmersivas/) | Gráficos, audio, XR y experiencias inmersivas | ¿Qué límite de información y qué plazo impone el dispositivo? | `media-log.md` con búfer, pliegue y fotogramas |
+| [SE-P24-C006](../../classes/part-24-software-especializado-y-dominios/se-p24-c006-fintech-contabilidad-e-invariantes-monetarias/) | Fintech, contabilidad e invariantes monetarias | ¿Qué defecto pasaría sin que ninguna invariante lo notara? | `money-log.md` con redondeo, oráculo y clave |
+| [SE-P24-C007](../../classes/part-24-software-especializado-y-dominios/se-p24-c007-salud-datos-sensibles-y-sistemas-regulados/) | Salud, datos sensibles y sistemas regulados | ¿Quién puede reidentificar, mezclar o ignorar un dato de salud? | `health-log.md` con unicidad, fusión y alarma |
+| [SE-P24-C008](../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/) | Blockchain, consenso y contratos inteligentes | ¿Qué garantiza el protocolo y qué depende del código y del atacante? | `chain-log.md` con trabajo, confirmaciones y reentrada |
+| [SE-P24-C009](../../classes/part-24-software-especializado-y-dominios/se-p24-c009-sistemas-geoespaciales-y-temporales/) | Sistemas geoespaciales y temporales | ¿Qué convención de espacio o de tiempo asume este dato? | `geo-log.md` con distancia, reloj e índice |
+| [SE-P24-C010](../../classes/part-24-software-especializado-y-dominios/se-p24-c010-low-code-no-code-y-automatizacion-visual/) | Low-code, no-code y automatización visual | ¿Qué decide este flujo y quién responde por él? | `flow-log.md` con pares, duplicados y propiedad |
+| [SE-P24-C011](../../classes/part-24-software-especializado-y-dominios/se-p24-c011-taller-comparar-riesgos-entre-dominios/) | Taller: comparar riesgos entre dominios | ¿Cuánto resiste el orden de riesgos a otros pesos y evaluadores? | `risk-compare-log.md` con estabilidad, acuerdo y cobertura |
+| [SE-P24-C012](../../classes/part-24-software-especializado-y-dominios/se-p24-c012-proyecto-diseno-profundo-de-un-dominio-elegido/) | Proyecto: diseño profundo de un dominio elegido | ¿Qué puede refutar otra persona sin preguntarme nada? | `domain-package-log.md`, dosier, validador y manifiesto |
 
 ## Proyecto integrador
 
-El proyecto **SE-300** entrega un dosier de dominio con diez secciones (dominio, afirmación, invariantes, datos, experimentos, riesgos, límites, fuentes, decisiones y revisión), un validador de forma con sus mutaciones, un análisis de sensibilidad de la decisión, un manifiesto con huellas canónicas y la lista de afirmaciones que el validador no ve, firmada por quien revisó el contenido. Se acompaña de los límites declarados: qué parte del dosier no se comprobó con datos reales, con un proveedor real ni con una persona experta en el dominio.
+El proyecto **SE-P24-C012** entrega un dosier de dominio con diez secciones (dominio, afirmación, invariantes, datos, experimentos, riesgos, límites, fuentes, decisiones y revisión), un validador de forma con sus mutaciones, un análisis de sensibilidad de la decisión, un manifiesto con huellas canónicas y la lista de afirmaciones que el validador no ve, firmada por quien revisó el contenido. Se acompaña de los límites declarados: qué parte del dosier no se comprobó con datos reales, con un proveedor real ni con una persona experta en el dominio.
 
 ## Criterios de salida
 

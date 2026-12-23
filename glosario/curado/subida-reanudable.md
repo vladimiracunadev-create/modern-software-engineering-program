@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **subida reanudable** (*resumable upload*) es un protocolo que permite continuar una subida interrumpida desde el último desplazamiento confirmado. Es el sentido de `SE-248` (archivos, streaming y cargas extensas). No es una subida «más rápida»: es una subida que sobrevive a cortes sin repetir lo ya recibido.
+Una **subida reanudable** (*resumable upload*) es un protocolo que permite continuar una subida interrumpida desde el último desplazamiento confirmado. Es el sentido de `SE-P20-C008` (archivos, streaming y cargas extensas). No es una subida «más rápida»: es una subida que sobrevive a cortes sin repetir lo ya recibido.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Con caídas frecuentes (redes móviles, archivos grandes), reiniciar multiplica 
 
 ## Cómo funciona
 
-`SE-248`: si la conexión cae al 80 %, reiniciar descarta 80 MiB ya enviados. En una subida reanudable:
+`SE-P20-C008`: si la conexión cae al 80 %, reiniciar descarta 80 MiB ya enviados. En una subida reanudable:
 
 1. El cliente **divide el archivo en trozos.**
 2. El servidor **recuerda cuántos bytes recibió** (el desplazamiento confirmado).
@@ -26,7 +26,7 @@ Ilustración numérica propia con la cifra de la clase: un archivo de 100 MiB, c
 
 ## Errores y confusiones comunes
 
-- **El servidor se queda sin memoria con pocas subidas:** lee el cuerpo completo. Corrección: procesar por trozos y limitar subidas simultáneas (`SE-248`).
+- **El servidor se queda sin memoria con pocas subidas:** lee el cuerpo completo. Corrección: procesar por trozos y limitar subidas simultáneas (`SE-P20-C008`).
 - **Una caída obliga a empezar de cero:** falta el protocolo de reanudación.
 - **No verificar la integridad del archivo ensamblado.**
 - **Dejar sesiones de subida abiertas indefinidamente,** que consumen almacenamiento.

@@ -1,4 +1,4 @@
-"""Figures for SE-007 and SE-008."""
+"""Figures for SE-P00-C007 and SE-P00-C008."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -155,10 +155,10 @@ def se008_riesgo() -> Fig:
 
 
 FIGURES = {
-    "se-007-cadena-de-calidad.svg": se007_cadena,
-    "se-007-escenario-de-calidad.svg": se007_escenario,
-    "se-007-medida-como-objetivo.svg": se007_goodhart,
-    "se-008-embudo-de-decision.svg": se008_embudo,
-    "se-008-tabla-de-tradeoffs.svg": se008_tradeoff,
-    "se-008-anatomia-de-un-riesgo.svg": se008_riesgo,
+    "se-p00-c007-cadena-de-calidad.svg": se007_cadena,
+    "se-p00-c007-escenario-de-calidad.svg": se007_escenario,
+    "se-p00-c007-medida-como-objetivo.svg": se007_goodhart,
+    "se-p00-c008-embudo-de-decision.svg": se008_embudo,
+    "se-p00-c008-tabla-de-tradeoffs.svg": se008_tradeoff,
+    "se-p00-c008-anatomia-de-un-riesgo.svg": se008_riesgo,
 }

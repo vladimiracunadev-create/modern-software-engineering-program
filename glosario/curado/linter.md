@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **linter** es una herramienta de análisis estático que **detecta patrones sospechosos, usos riesgosos de una API o incumplimientos de convenciones** en el código fuente, sin ejecutarlo. En `SE-100` se distingue de otras herramientas: el compilador (verifica la sintaxis y traduce), el formateador (solo cambia la presentación) y el **verificador de tipos**. El linter aplica reglas sobre la **forma** del código, por ejemplo importaciones sin usar o nombres no definidos; el verificador de tipos razona sobre los tipos declarados y detecta usos incompatibles. Cubren defectos distintos y se complementan.
+Un **linter** es una herramienta de análisis estático que **detecta patrones sospechosos, usos riesgosos de una API o incumplimientos de convenciones** en el código fuente, sin ejecutarlo. En `SE-P08-C004` se distingue de otras herramientas: el compilador (verifica la sintaxis y traduce), el formateador (solo cambia la presentación) y el **verificador de tipos**. El linter aplica reglas sobre la **forma** del código, por ejemplo importaciones sin usar o nombres no definidos; el verificador de tipos razona sobre los tipos declarados y detecta usos incompatibles. Cubren defectos distintos y se complementan.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un linter encuentra defectos baratos antes de ejecutar nada: una variable que nu
 
 ## Cómo funciona
 
-El linter analiza el código a un árbol sintáctico y recorre ese árbol comprobando cada **regla**. Cada regla tiene tres rasgos que `SE-100` pide tener presentes:
+El linter analiza el código a un árbol sintáctico y recorre ese árbol comprobando cada **regla**. Cada regla tiene tres rasgos que `SE-P08-C004` pide tener presentes:
 
 - **Intención:** qué defecto o convención protege («no dejar variables sin usar»).
 - **Severidad:** si es un error que bloquea o una advertencia.
@@ -34,7 +34,7 @@ La salida del linter apunta a la línea y a la regla. Si en un caso concreto una
 import modulo_con_registro  # noqa: F401  (registra plugins al importarse)
 ```
 
-`SE-100` documenta un caso inverso: el linter pasa pero hay un defecto conocido porque la regla no está activa; la corrección es revisar el conjunto de reglas y activar la relevante.
+`SE-P08-C004` documenta un caso inverso: el linter pasa pero hay un defecto conocido porque la regla no está activa; la corrección es revisar el conjunto de reglas y activar la relevante.
 
 ## Errores y confusiones comunes
 
@@ -45,4 +45,4 @@ import modulo_con_registro  # noqa: F401  (registra plugins al importarse)
 
 ## Límites y cuándo no aplica
 
-La señal estática no sustituye la experimentación y puede ser ruidosa durante la exploración (`SE-100`): en un cuaderno de pruebas, las reglas de estilo estorban. Un linter no detecta errores de lógica ni de comportamiento en tiempo de ejecución; solo patrones reconocibles. Y un conjunto muy grande de reglas puede abrumar; es preferible un conjunto pequeño que se respete a uno exhaustivo que se ignore.
+La señal estática no sustituye la experimentación y puede ser ruidosa durante la exploración (`SE-P08-C004`): en un cuaderno de pruebas, las reglas de estilo estorban. Un linter no detecta errores de lógica ni de comportamiento en tiempo de ejecución; solo patrones reconocibles. Y un conjunto muy grande de reglas puede abrumar; es preferible un conjunto pequeño que se respete a uno exhaustivo que se ignore.

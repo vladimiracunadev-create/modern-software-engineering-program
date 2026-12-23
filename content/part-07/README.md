@@ -59,7 +59,7 @@ mochila y subsecuencia común con programación dinámica; n reinas, suma de sub
 persistente; pendientes log-log, ruido y sobrecosto de `cProfile` y `tracemalloc`; matrices de compromisos por carga, y un oráculo diferencial con seis defectos inyectados.
 Los experimentos son scripts autónomos que no tocan datos reales. Los tiempos son de un equipo y se leen como razones: una misma medición dio una pendiente de 1,21 en una pasada y de
 1,02 en otra, y esa variación se declara en la clase. No se midió otro intérprete, otro hardware ni cargas reales. Esta parte no tiene laboratorio propio en `labs/`; el proyecto
-integrador SE-096 define el contrato y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+integrador SE-P07-C012 define el contrato y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -70,7 +70,7 @@ carga.
 
 ### Bloque 1 — Elegir colecciones por sus operaciones
 
-#### SE-085 — Arreglos, listas y secuencias
+#### SE-P07-C001 — Arreglos, listas y secuencias
 
 Una secuencia promete orden e iteración, pero su representación decide costo de acceso,
 inserción y localidad. La clase compara almacenamiento contiguo, arreglo dinámico y
@@ -78,10 +78,10 @@ nodos enlazados sin atribuir a la interfaz propiedades de una implementación co
 
 El estudiante caracteriza el flujo de casos de la biblioteca de estructuras y algoritmos, predice operaciones dominantes y
 mide recorridos e inserciones con tamaños crecientes. La evidencia incluye un escenario
-donde cada alternativa pierde. `SE-086` añade políticas de extracción —LIFO, FIFO y
+donde cada alternativa pierde. `SE-P07-C002` añade políticas de extracción —LIFO, FIFO y
 prioridad— que convierten orden en comportamiento del sistema.
 
-#### SE-086 — Pilas, colas, deques y prioridades
+#### SE-P07-C002 — Pilas, colas, deques y prioridades
 
 Pila, cola y deque restringen qué extremo se consulta; un heap garantiza acceso al
 elemento prioritario, no orden total. La clase relaciona estas propiedades con undo,
@@ -90,10 +90,10 @@ evitar resultados dependientes de detalles internos.
 
 La biblioteca de estructuras y algoritmos encola casos, actualiza prioridad y reproduce starvation. El estudiante registra
 invariante, costo y política de equidad. Para encontrar un caso por identidad sin
-recorrer toda la cola, `SE-087` introduce mapas, conjuntos y el contrato de igualdad y
+recorrer toda la cola, `SE-P07-C003` introduce mapas, conjuntos y el contrato de igualdad y
 hash.
 
-#### SE-087 — Tablas hash, mapas y conjuntos
+#### SE-P07-C003 — Tablas hash, mapas y conjuntos
 
 Una tabla hash traduce clave a ubicación esperada, pero necesita igualdad coherente,
 hash estable y estrategia de colisión. La clase diferencia mapa de conjunto y explica
@@ -102,11 +102,11 @@ clave.
 
 El estudiante indexa casos de la biblioteca de estructuras y algoritmos y prueba duplicados, colisiones controladas y claves
 ausentes. La evidencia separa pertenencia de orden. Cuando la consulta depende de
-prefijos o jerarquías, `SE-088` usa árboles y tries con invariantes más fuertes.
+prefijos o jerarquías, `SE-P07-C004` usa árboles y tries con invariantes más fuertes.
 
 ### Bloque 2 — Representar jerarquías, relaciones y consultas
 
-#### SE-088 — Árboles, tries y estructuras jerárquicas
+#### SE-P07-C004 — Árboles, tries y estructuras jerárquicas
 
 Un árbol expresa una jerarquía; un árbol de búsqueda añade orden y un trie comparte
 prefijos. La clase explica raíz, subárbol, balance, rotaciones y recorridos, y muestra
@@ -114,9 +114,9 @@ cómo una inserción adversarial degrada un BST no balanceado hasta comportarse 
 
 La biblioteca de estructuras y algoritmos organiza categorías y comandos por prefijo. El estudiante verifica invariante,
 serializa sin perder estructura y compara profundidad. Dependencias con múltiples rutas
-y ciclos ya no caben en una jerarquía; `SE-089` generaliza el modelo a grafos.
+y ciclos ya no caben en una jerarquía; `SE-P07-C005` generaliza el modelo a grafos.
 
-#### SE-089 — Grafos y recorridos
+#### SE-P07-C005 — Grafos y recorridos
 
 Un grafo representa relaciones arbitrarias mediante vértices y aristas; la elección
 entre lista y matriz de adyacencia depende de densidad y consultas. La clase compara BFS
@@ -124,10 +124,10 @@ y DFS, mantiene visitados y reconstruye causa del camino, no solo alcance.
 
 La biblioteca de estructuras y algoritmos modela propagación entre servicios y busca la primera dependencia alcanzable. El
 estudiante prueba ciclos, componentes y rutas inexistentes, registrando distancia y
-predecesor. `SE-090` estudia cuándo ordenar, buscar o seleccionar evita trabajo y qué
+predecesor. `SE-P07-C006` estudia cuándo ordenar, buscar o seleccionar evita trabajo y qué
 precondición exige cada algoritmo.
 
-#### SE-090 — Búsqueda, ordenamiento y selección
+#### SE-P07-C006 — Búsqueda, ordenamiento y selección
 
 Búsqueda binaria requiere orden compatible; ordenar cuesta y puede no justificarse para
 una única consulta. La clase distingue estabilidad, clave, comparación total, selección
@@ -136,12 +136,12 @@ rompen garantías.
 
 El estudiante compara consultas de la biblioteca de estructuras y algoritmos bajo distintas frecuencias y prueba empates.
 Entrega una decisión que incluye costo de preparar y mantener el orden. Cuando la
-solución depende de una secuencia de elecciones y no solo de ordenar datos, `SE-091`
+solución depende de una secuencia de elecciones y no solo de ordenar datos, `SE-P07-C007`
 contrasta voracidad y programación dinámica.
 
 ### Bloque 3 — Diseñar estrategias y estructuras especializadas
 
-#### SE-091 — Algoritmos voraces y programación dinámica
+#### SE-P07-C007 — Algoritmos voraces y programación dinámica
 
 Una estrategia voraz toma la mejor opción local y solo es correcta cuando una propiedad
 lo justifica. La programación dinámica conserva resultados de subproblemas superpuestos
@@ -149,10 +149,10 @@ y necesita estado suficiente. La clase exige argumento o contraejemplo, no confi
 que un ejemplo pequeño funcionó.
 
 La biblioteca de estructuras y algoritmos asigna un presupuesto de pruebas. El estudiante construye un caso donde la elección
-local falla, formula recurrencia y compara memoria. `SE-092` estudia problemas donde hay
+local falla, formula recurrencia y compara memoria. `SE-P07-C008` estudia problemas donde hay
 que explorar alternativas o dividir instancias independientes.
 
-#### SE-092 — Backtracking, divide y vencerás
+#### SE-P07-C008 — Backtracking, divide y vencerás
 
 Backtracking explora un árbol de decisiones y poda solo cuando puede demostrar que una
 rama no sirve; divide y vencerás resuelve subproblemas independientes y combina. La
@@ -161,10 +161,10 @@ presupuesto.
 
 El estudiante programa una selección restringida en la biblioteca de estructuras y algoritmos, ordena decisiones para podar
 y registra soluciones incompletas al agotar tiempo. Después contrasta con una
-descomposición independiente. `SE-093` amplía el repertorio con índices probabilísticos
+descomposición independiente. `SE-P07-C009` amplía el repertorio con índices probabilísticos
 y estructuras que conservan versiones.
 
-#### SE-093 — Índices, probabilísticas y estructuras persistentes
+#### SE-P07-C009 — Índices, probabilísticas y estructuras persistentes
 
 Un índice acelera una consulta a cambio de espacio y mantenimiento; un Bloom filter
 acepta falsos positivos controlados, no falsos negativos bajo su contrato; una
@@ -173,12 +173,12 @@ garantía se intercambia en cada caso.
 
 La biblioteca de estructuras y algoritmos usa un filtro para evitar búsquedas costosas y snapshots para comparar decisiones.
 El estudiante mide tasa observada, prueba borrado o reconstrucción y calcula memoria.
-Estas estructuras prometen costos que `SE-094` debe comprobar con un experimento y un
+Estas estructuras prometen costos que `SE-P07-C010` debe comprobar con un experimento y un
 perfil representativos.
 
 ### Bloque 4 — Medir, decidir y entregar
 
-#### SE-094 — Complejidad empírica, benchmarks y perfiles
+#### SE-P07-C010 — Complejidad empírica, benchmarks y perfiles
 
 Un benchmark responde a una carga, entorno y protocolo; un profiler atribuye tiempo o
 memoria dentro de esa ejecución. La clase controla calentamiento, generación de datos,
@@ -187,9 +187,9 @@ universal desde pocos puntos.
 
 El estudiante contrasta predicciones de la biblioteca de estructuras y algoritmos con curvas y perfiles, busca el cuello de
 botella y registra versiones. El informe incluye una medición que no permite decidir.
-`SE-095` usa toda esa evidencia para escoger por carga y no por familiaridad.
+`SE-P07-C011` usa toda esa evidencia para escoger por carga y no por familiaridad.
 
-#### SE-095 — Taller: elegir por carga y no por costumbre
+#### SE-P07-C011 — Taller: elegir por carga y no por costumbre
 
 El taller entrega dos cargas con proporciones distintas de inserción, actualización,
 consulta, `top-k` y recorrido. La misma estructura no tiene que ganar ambas. El
@@ -197,10 +197,10 @@ estudiante define antes criterios de corrección y presupuesto, propone alternat
 predice el cruce.
 
 La revisión exige invariantes, pruebas de límites, benchmark y condición de reversión.
-Una recomendación sin explicar la operación sacrificada no se acepta. `SE-096` empaqueta
+Una recomendación sin explicar la operación sacrificada no se acepta. `SE-P07-C012` empaqueta
 las alternativas y su evidencia como biblioteca comparable por otra persona.
 
-#### SE-096 — Proyecto: biblioteca comparada con casos límite
+#### SE-P07-C012 — Proyecto: biblioteca comparada con casos límite
 
 El proyecto entrega implementaciones intercambiables de operaciones de la biblioteca de estructuras y algoritmos, una API
 común, propiedades, corpus de cargas y mediciones reproducibles. No busca demostrar que
@@ -216,22 +216,22 @@ la Parte 8 investigará con el entorno reproducible de diagnóstico.
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-085](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-085-arreglos-listas-y-secuencias/) | Arreglos, listas y secuencias | ¿Qué cambia al elegir almacenamiento contiguo, secuencia dinámica o nodos enlazados? | Perfil de operaciones y comparación de secuencias |
-| [SE-086](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-086-pilas-colas-deques-y-prioridades/) | Pilas, colas, deques y prioridades | ¿Cómo cambia el comportamiento cuando la estructura impone LIFO, FIFO o prioridad? | Cola priorizada con desempate y caso de starvation |
-| [SE-087](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-087-tablas-hash-mapas-y-conjuntos/) | Tablas hash, mapas y conjuntos | ¿Qué exige una búsqueda por clave para seguir siendo correcta y predecible? | Índice por clave con colisiones y duplicados probados |
-| [SE-088](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-088-arboles-tries-y-estructuras-jerarquicas/) | Árboles, tries y estructuras jerárquicas | ¿Qué invariante convierte una jerarquía en una estructura buscable? | Árbol/trie validado, recorrido y caso degenerado |
-| [SE-089](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-089-grafos-y-recorridos/) | Grafos y recorridos | ¿Cómo explorar relaciones arbitrarias sin perder visitados, distancia ni causa del camino? | Grafo de dependencias con ruta y predecesores |
-| [SE-090](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/) | Búsqueda, ordenamiento y selección | ¿Qué precondición permite buscar, ordenar o seleccionar con una garantía concreta? | Comparación de búsqueda, orden estable y top-k |
-| [SE-091](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-091-algoritmos-voraces-y-programacion-dinamica/) | Algoritmos voraces y programación dinámica | ¿Cuándo una elección local es segura y cuándo debe conservarse historia de subproblemas? | Contraejemplo voraz y recurrencia verificada |
-| [SE-092](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-092-backtracking-divide-y-venceras/) | Backtracking, divide y vencerás | ¿Cómo explorar alternativas sin confundir búsqueda exhaustiva, poda y descomposición independiente? | Árbol de búsqueda, poda y presupuesto explícitos |
-| [SE-093](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-093-indices-probabilisticas-y-estructuras-persistentes/) | Índices, probabilísticas y estructuras persistentes | ¿Qué garantía se intercambia al usar un índice especializado, probabilidad o versiones persistentes? | Filtro medido y snapshots con memoria declarada |
-| [SE-094](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-094-complejidad-empirica-benchmarks-y-perfiles/) | Complejidad empírica, benchmarks y perfiles | ¿Cómo medir costo sin convertir ruido, calentamiento o una carga irreal en conclusión? | Protocolo, curvas, variación y perfil atribuible |
-| [SE-095](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-095-taller-elegir-por-carga-y-no-por-costumbre/) | Taller: elegir por carga y no por costumbre | ¿Cómo elegir una estructura por perfil de operaciones en lugar de preferencia personal? | Matriz de decisión para dos cargas rivales |
-| [SE-096](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-096-proyecto-biblioteca-comparada-con-casos-limite/) | Proyecto: biblioteca comparada con casos límite | ¿Cómo entregar una biblioteca comparada cuya corrección y rendimiento puedan discutirse con evidencia? | Biblioteca, propiedades, corpus y reporte comparado |
+| [SE-P07-C001](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c001-arreglos-listas-y-secuencias/) | Arreglos, listas y secuencias | ¿Qué cambia al elegir almacenamiento contiguo, secuencia dinámica o nodos enlazados? | Perfil de operaciones y comparación de secuencias |
+| [SE-P07-C002](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c002-pilas-colas-deques-y-prioridades/) | Pilas, colas, deques y prioridades | ¿Cómo cambia el comportamiento cuando la estructura impone LIFO, FIFO o prioridad? | Cola priorizada con desempate y caso de starvation |
+| [SE-P07-C003](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c003-tablas-hash-mapas-y-conjuntos/) | Tablas hash, mapas y conjuntos | ¿Qué exige una búsqueda por clave para seguir siendo correcta y predecible? | Índice por clave con colisiones y duplicados probados |
+| [SE-P07-C004](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c004-arboles-tries-y-estructuras-jerarquicas/) | Árboles, tries y estructuras jerárquicas | ¿Qué invariante convierte una jerarquía en una estructura buscable? | Árbol/trie validado, recorrido y caso degenerado |
+| [SE-P07-C005](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c005-grafos-y-recorridos/) | Grafos y recorridos | ¿Cómo explorar relaciones arbitrarias sin perder visitados, distancia ni causa del camino? | Grafo de dependencias con ruta y predecesores |
+| [SE-P07-C006](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/) | Búsqueda, ordenamiento y selección | ¿Qué precondición permite buscar, ordenar o seleccionar con una garantía concreta? | Comparación de búsqueda, orden estable y top-k |
+| [SE-P07-C007](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c007-algoritmos-voraces-y-programacion-dinamica/) | Algoritmos voraces y programación dinámica | ¿Cuándo una elección local es segura y cuándo debe conservarse historia de subproblemas? | Contraejemplo voraz y recurrencia verificada |
+| [SE-P07-C008](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/) | Backtracking, divide y vencerás | ¿Cómo explorar alternativas sin confundir búsqueda exhaustiva, poda y descomposición independiente? | Árbol de búsqueda, poda y presupuesto explícitos |
+| [SE-P07-C009](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/) | Índices, probabilísticas y estructuras persistentes | ¿Qué garantía se intercambia al usar un índice especializado, probabilidad o versiones persistentes? | Filtro medido y snapshots con memoria declarada |
+| [SE-P07-C010](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/) | Complejidad empírica, benchmarks y perfiles | ¿Cómo medir costo sin convertir ruido, calentamiento o una carga irreal en conclusión? | Protocolo, curvas, variación y perfil atribuible |
+| [SE-P07-C011](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/) | Taller: elegir por carga y no por costumbre | ¿Cómo elegir una estructura por perfil de operaciones en lugar de preferencia personal? | Matriz de decisión para dos cargas rivales |
+| [SE-P07-C012](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c012-proyecto-biblioteca-comparada-con-casos-limite/) | Proyecto: biblioteca comparada con casos límite | ¿Cómo entregar una biblioteca comparada cuya corrección y rendimiento puedan discutirse con evidencia? | Biblioteca, propiedades, corpus y reporte comparado |
 
 ## Proyecto integrador
 
-El proyecto **SE-096** entrega una biblioteca con API común, al menos dos estructuras o
+El proyecto **SE-P07-C012** entrega una biblioteca con API común, al menos dos estructuras o
 algoritmos intercambiables, pruebas de propiedades, casos límite, cargas versionadas,
 benchmarks y perfiles reproducibles. El informe recomienda una alternativa para dos
 perfiles de operaciones distintos y declara el punto en que la decisión debe revisarse.

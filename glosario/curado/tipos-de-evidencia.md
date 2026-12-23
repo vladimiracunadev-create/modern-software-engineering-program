@@ -2,7 +2,7 @@
 
 ## Definición
 
-Los **tipos de evidencia** son una clasificación de la evidencia según su origen (dijo, hizo, comprometió, registro), con una ponderación explícita y revisable (SE-132). Se usan al escribir un brief de producto para declarar cuánto pesa cada tipo de respaldo.
+Los **tipos de evidencia** son una clasificación de la evidencia según su origen (dijo, hizo, comprometió, registro), con una ponderación explícita y revisable (SE-P10-C012). Se usan al escribir un brief de producto para declarar cuánto pesa cada tipo de respaldo.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Lo que alguien hizo o comprometió pesa distinto de lo que dijo, y el brief debe
 
 ## Cómo funciona
 
-SE-132 ordena los tipos por fiabilidad:
+SE-P10-C012 ordena los tipos por fiabilidad:
 
 - **Dijo**: lo que una persona afirma. Es el tipo **más barato y el menos fiable**.
 - **Hizo**: lo que la persona hace (por ejemplo, copia su texto a un documento aparte para no perderlo). Es más fiable, porque es comportamiento observado.
@@ -23,7 +23,7 @@ El mecanismo se conecta con la evidencia trazable: cada afirmación del brief de
 
 ## Ejemplo
 
-Afirmación: «los docentes necesitan ver quién no entregó». Evidencia: cinco docentes lo dijeron (dijo); dos copian a mano la lista de entregas a una hoja (hizo); una docente pidió acceso anticipado y reservó una hora para probarlo (comprometió); 42 tickets mensuales piden la lista (registro). La opinión de cinco pesa menos que el compromiso de una; el brief declara los pesos y muestra qué pasa si cambian. (Ilustración de la clasificación de SE-132.)
+Afirmación: «los docentes necesitan ver quién no entregó». Evidencia: cinco docentes lo dijeron (dijo); dos copian a mano la lista de entregas a una hoja (hizo); una docente pidió acceso anticipado y reservó una hora para probarlo (comprometió); 42 tickets mensuales piden la lista (registro). La opinión de cinco pesa menos que el compromiso de una; el brief declara los pesos y muestra qué pasa si cambian. (Ilustración de la clasificación de SE-P10-C012.)
 
 ## Errores y confusiones comunes
 

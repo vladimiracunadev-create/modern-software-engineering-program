@@ -1,4 +1,4 @@
-"""Experimentos de SE-559 a SE-564 (desarrollo asistido por IA).
+"""Experimentos de SE-P46-C007 a SE-P46-C012 (desarrollo asistido por IA).
 
 Ningún experimento llama a un modelo real: los «modelos» y «revisores» son procesos sintéticos con
 parámetros declarados y semilla fija, o código estándar que se ejecuta de verdad (ast, hashlib,
@@ -25,7 +25,7 @@ def pct(x: float, digits: int = 1) -> float:
     return round(100 * x, digits)
 
 
-# ------------------------------------------------------------------ SE-559
+# ------------------------------------------------------------------ SE-P46-C007
 def e463_umbral() -> dict:
     """Un revisor automático puntúa 400 cambios (80 con defecto real); umbral frente a precisión y revisiones inútiles."""
     rng = random.Random(463)
@@ -130,7 +130,7 @@ def e463_explicacion() -> dict:
             "coinciden_con_el_codigo": comentario_ok}
 
 
-# ------------------------------------------------------------------ SE-560
+# ------------------------------------------------------------------ SE-P46-C008
 def e464_ambiguedad() -> dict:
     """Espacio de interpretaciones de «calcula la nota final»: cada restricción elimina combinaciones."""
     dims = {
@@ -202,7 +202,7 @@ def e464_reglas() -> dict:
     return {"filas": filas, "claves": len(claves)}
 
 
-# ------------------------------------------------------------------ SE-561
+# ------------------------------------------------------------------ SE-P46-C009
 def wilson(aciertos: int, n: int, z: float = 1.96) -> tuple:
     p = aciertos / n
     den = 1 + z * z / n
@@ -265,7 +265,7 @@ def e465_juez() -> dict:
             "gana_la_mas_larga": pct(largas_gana / n)}
 
 
-# ------------------------------------------------------------------ SE-562
+# ------------------------------------------------------------------ SE-P46-C010
 def _entropia(s: str) -> float:
     c = Counter(s)
     return -sum(v / len(s) * math.log2(v / len(s)) for v in c.values())
@@ -415,7 +415,7 @@ def media_ponderada(notas, coef):
     return {"filas": filas}
 
 
-# ------------------------------------------------------------------ SE-563
+# ------------------------------------------------------------------ SE-P46-C011
 def e467_flujos() -> dict:
     """200 tareas sintéticas en tres flujos; mediana de horas, defectos que escapan, intervalo por bootstrap."""
     rng = random.Random(467)
@@ -481,7 +481,7 @@ def e467_diseno() -> dict:
     return {"filas": filas}
 
 
-# ------------------------------------------------------------------ SE-564
+# ------------------------------------------------------------------ SE-P46-C012
 def _enlaza(anterior: str, entrada: dict) -> str:
     cuerpo = json.dumps(entrada, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256((anterior + cuerpo).encode("utf-8")).hexdigest()

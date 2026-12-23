@@ -1,4 +1,4 @@
-"""Figures for SE-265 to SE-270 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P22-C001 to SE-P22-C006 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import (AXIS, FILL, INK, Fig, _kit_finish, _kit_start, _row_labels, fmt_es, grouped_bars, heatmap,
@@ -8,7 +8,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-265
+# ---------------------------------------------------------------- SE-P22-C001
 def se265_latencia() -> Fig:
     return grouped_bars(
         "Latencia de un botón según la arquitectura del firmware (escala logarítmica)",
@@ -44,7 +44,7 @@ def se265_antirrebote() -> Fig:
                 label_w=420, width=900, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-266
+# ---------------------------------------------------------------- SE-P22-C002
 def se266_bus() -> Fig:
     ticks = [(1, "1"), (2, "2"), (6, "6"), (16, "16"), (64, "64")]
     return line_chart(
@@ -87,7 +87,7 @@ def se266_adc() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-267
+# ---------------------------------------------------------------- SE-P22-C003
 def se267_bateria() -> Fig:
     xs = [2, 5, 20, 100]
     return line_chart(
@@ -125,7 +125,7 @@ def se267_filtro() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-268
+# ---------------------------------------------------------------- SE-P22-C004
 def se268_rm() -> Fig:
     xs = [0.7, 0.8, 0.9, 0.95]
 
@@ -173,7 +173,7 @@ def se268_inversion() -> Fig:
                 label_w=430, width=960, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-269
+# ---------------------------------------------------------------- SE-P22-C005
 def se269_perdida() -> Fig:
     title = "Posiciones de la interrupción que pierden un incremento en una vuelta de diez instrucciones"
     desc = ("Diagrama de las diez posiciones en que una interrupción puede caer en una vuelta del bucle (load, add, store y siete instrucciones más): sin protección, las posiciones 1 y 2, antes de add y antes de store, pierden el incremento de la rutina, el 9,9 por ciento en 300 corridas; "
@@ -233,7 +233,7 @@ def se269_buffer() -> Fig:
                 label_w=300, width=900, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-270
+# ---------------------------------------------------------------- SE-P22-C006
 def se270_qos() -> Fig:
     return grouped_bars(
         "Garantías de entrega sobre un enlace con pérdida (20 000 mensajes, hasta 5 envíos)",
@@ -273,22 +273,22 @@ def se270_tormenta() -> Fig:
 
 
 FIGURES = {
-    "se-265-latencia-segun-la-arquitectura.svg": se265_latencia,
-    "se-265-acumulador-de-16-bits.svg": se265_acumulador,
-    "se-265-mutantes-de-un-antirrebote.svg": se265_antirrebote,
-    "se-266-eficiencia-de-un-bus.svg": se266_bus,
-    "se-266-errores-no-detectados.svg": se266_codigos,
-    "se-266-sobremuestreo-de-un-adc.svg": se266_adc,
-    "se-267-vida-de-una-pila.svg": se267_bateria,
-    "se-267-desgaste-de-la-flash.svg": se267_flash,
-    "se-267-filtro-con-enteros.svg": se267_filtro,
-    "se-268-planificabilidad-rate-monotonic.svg": se268_rm,
-    "se-268-plazos-incumplidos.svg": se268_plazos,
-    "se-268-inversion-de-prioridad.svg": se268_inversion,
-    "se-269-incrementos-perdidos.svg": se269_perdida,
-    "se-269-lectura-rota-de-16-bits.svg": se269_lectura,
-    "se-269-buffer-circular.svg": se269_buffer,
-    "se-270-garantias-de-entrega.svg": se270_qos,
-    "se-270-cola-de-almacenar-y-reenviar.svg": se270_cola,
-    "se-270-tormenta-de-reconexion.svg": se270_tormenta,
+    "se-p22-c001-latencia-segun-la-arquitectura.svg": se265_latencia,
+    "se-p22-c001-acumulador-de-16-bits.svg": se265_acumulador,
+    "se-p22-c001-mutantes-de-un-antirrebote.svg": se265_antirrebote,
+    "se-p22-c002-eficiencia-de-un-bus.svg": se266_bus,
+    "se-p22-c002-errores-no-detectados.svg": se266_codigos,
+    "se-p22-c002-sobremuestreo-de-un-adc.svg": se266_adc,
+    "se-p22-c003-vida-de-una-pila.svg": se267_bateria,
+    "se-p22-c003-desgaste-de-la-flash.svg": se267_flash,
+    "se-p22-c003-filtro-con-enteros.svg": se267_filtro,
+    "se-p22-c004-planificabilidad-rate-monotonic.svg": se268_rm,
+    "se-p22-c004-plazos-incumplidos.svg": se268_plazos,
+    "se-p22-c004-inversion-de-prioridad.svg": se268_inversion,
+    "se-p22-c005-incrementos-perdidos.svg": se269_perdida,
+    "se-p22-c005-lectura-rota-de-16-bits.svg": se269_lectura,
+    "se-p22-c005-buffer-circular.svg": se269_buffer,
+    "se-p22-c006-garantias-de-entrega.svg": se270_qos,
+    "se-p22-c006-cola-de-almacenar-y-reenviar.svg": se270_cola,
+    "se-p22-c006-tormenta-de-reconexion.svg": se270_tormenta,
 }

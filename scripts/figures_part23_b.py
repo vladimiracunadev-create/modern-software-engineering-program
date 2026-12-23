@@ -1,4 +1,4 @@
-"""Figures for SE-283 to SE-288 (secure hardware logic, quantum simulation, post-quantum cryptography, zero trust, a hostile-behaviour workshop and an isolated-execution platform: code run on Windows 11 with CPython 3.12.9, NumPy 2.5.5, wasmtime 50.0.1, kyber-py 1.2.0 and dilithium-py 1.5.1; no language model was invoked)."""
+"""Figures for SE-P23-C007 to SE-P23-C012 (secure hardware logic, quantum simulation, post-quantum cryptography, zero trust, a hostile-behaviour workshop and an isolated-execution platform: code run on Windows 11 with CPython 3.12.9, NumPy 2.5.5, wasmtime 50.0.1, kyber-py 1.2.0 and dilithium-py 1.5.1; no language model was invoked)."""
 from __future__ import annotations
 
 import math
@@ -13,7 +13,7 @@ SIMULADO = "Simulación clásica con NumPy: no hubo acceso a ningún ordenador c
 SIN_TEE = "Lógica de medición y cita con SHA-256 y HMAC de la biblioteca estándar: no se ejecutó ningún entorno de ejecución confiable ni TPM."
 
 
-# ---------------------------------------------------------------- SE-283
+# ---------------------------------------------------------------- SE-P23-C007
 def se583_cita_y_desafio() -> Fig:
     return heatmap(
         "Qué acepta el verificador: tres escenarios de cita con y sin desafío fresco",
@@ -47,7 +47,7 @@ def se583_decisiones_del_verificador() -> Fig:
         note_kind="teal", box_h=118, foot="Diagrama conceptual basado en RFC 9334; no es una medición.")
 
 
-# ---------------------------------------------------------------- SE-284
+# ---------------------------------------------------------------- SE-P23-C008
 def se584_costo_de_simular() -> Fig:
     nq = [10, 14, 18, 20, 22, 24]
     return line_chart(
@@ -88,7 +88,7 @@ def se584_ruido_ghz() -> Fig:
         note_kind="gold", foot=SIMULADO)
 
 
-# ---------------------------------------------------------------- SE-285
+# ---------------------------------------------------------------- SE-P23-C009
 def se585_tamanos() -> Fig:
     return grouped_bars(
         "Tamaño en bytes de claves públicas y de firmas o textos cifrados en algoritmos clásicos y poscuánticos",
@@ -121,7 +121,7 @@ def se585_mosca() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-286
+# ---------------------------------------------------------------- SE-P23-C010
 def se586_casos_del_token() -> Fig:
     return heatmap(
         "Cuatro casos de un token presentado al servicio de calificaciones y las tres comprobaciones que se aplican en orden",
@@ -156,7 +156,7 @@ def se586_ventana_de_uso_indebido() -> Fig:
         note_kind="coral", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-287
+# ---------------------------------------------------------------- SE-P23-C011
 def se587_matriz_de_contencion() -> Fig:
     return heatmap(
         "Seis comportamientos hostiles contra tres formas de ejecutar código ajeno: qué contuvo cada una",
@@ -193,7 +193,7 @@ def se587_decision() -> Fig:
         note_kind="gold", box_h=104, foot="Diagrama de decisión del taller; no es una medición.")
 
 
-# ---------------------------------------------------------------- SE-288
+# ---------------------------------------------------------------- SE-P23-C012
 def se588_registro() -> Fig:
     return grouped_bars(
         "Entradas del registro de evidencia de la ejecución de referencia, por tipo de evento",
@@ -230,22 +230,22 @@ def se588_amenazas() -> Fig:
 
 
 FIGURES = {
-    "se-283-cita-y-desafio.svg": se583_cita_y_desafio,
-    "se-283-que-detecta.svg": se583_que_detecta,
-    "se-283-decisiones-del-verificador.svg": se583_decisiones_del_verificador,
-    "se-284-costo-de-simular.svg": se584_costo_de_simular,
-    "se-284-grover.svg": se584_grover,
-    "se-284-ruido-ghz.svg": se584_ruido_ghz,
-    "se-285-tamanos.svg": se585_tamanos,
-    "se-285-reutilizar-la-clave.svg": se585_reutilizar_la_clave,
-    "se-285-mosca.svg": se585_mosca,
-    "se-286-casos-del-token.svg": se586_casos_del_token,
-    "se-286-radio-de-dano.svg": se586_radio_de_dano,
-    "se-286-ventana-de-uso-indebido.svg": se586_ventana_de_uso_indebido,
-    "se-287-matriz-de-contencion.svg": se587_matriz_de_contencion,
-    "se-287-cortar-un-bucle.svg": se587_cortar_un_bucle,
-    "se-287-decision.svg": se587_decision,
-    "se-288-registro.svg": se588_registro,
-    "se-288-latencia.svg": se588_latencia,
-    "se-288-amenazas.svg": se588_amenazas,
+    "se-p23-c007-cita-y-desafio.svg": se583_cita_y_desafio,
+    "se-p23-c007-que-detecta.svg": se583_que_detecta,
+    "se-p23-c007-decisiones-del-verificador.svg": se583_decisiones_del_verificador,
+    "se-p23-c008-costo-de-simular.svg": se584_costo_de_simular,
+    "se-p23-c008-grover.svg": se584_grover,
+    "se-p23-c008-ruido-ghz.svg": se584_ruido_ghz,
+    "se-p23-c009-tamanos.svg": se585_tamanos,
+    "se-p23-c009-reutilizar-la-clave.svg": se585_reutilizar_la_clave,
+    "se-p23-c009-mosca.svg": se585_mosca,
+    "se-p23-c010-casos-del-token.svg": se586_casos_del_token,
+    "se-p23-c010-radio-de-dano.svg": se586_radio_de_dano,
+    "se-p23-c010-ventana-de-uso-indebido.svg": se586_ventana_de_uso_indebido,
+    "se-p23-c011-matriz-de-contencion.svg": se587_matriz_de_contencion,
+    "se-p23-c011-cortar-un-bucle.svg": se587_cortar_un_bucle,
+    "se-p23-c011-decision.svg": se587_decision,
+    "se-p23-c012-registro.svg": se588_registro,
+    "se-p23-c012-latencia.svg": se588_latencia,
+    "se-p23-c012-amenazas.svg": se588_amenazas,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **raíz de confianza** (*root of trust*) es la clave o el dato que el verificador da por bueno sin comprobarlo. Es el sentido de `SE-473` (firmas, checksums y verificación); `SE-283` (hardware seguro: TEE y atestación) lo aplica al hardware: el componente del que se parte sin verificación adicional. Toda cadena de verificación termina en algo así: no existe verificación sin un punto de partida aceptado.
+La **raíz de confianza** (*root of trust*) es la clave o el dato que el verificador da por bueno sin comprobarlo. Es el sentido de `SE-P39-C005` (firmas, checksums y verificación); `SE-P23-C007` (hardware seguro: TEE y atestación) lo aplica al hardware: el componente del que se parte sin verificación adicional. Toda cadena de verificación termina en algo así: no existe verificación sin un punto de partida aceptado.
 
 ## Por qué importa
 
@@ -10,18 +10,18 @@ La clave fijada es el punto que debe protegerse. Una firma impecable no vale nad
 
 ## Cómo funciona
 
-`SE-473` contrasta dos situaciones:
+`SE-P39-C005` contrasta dos situaciones:
 
 - **La clave pública llega con el archivo:** la raíz es el sitio de descarga, y el atacante que controla el sitio controla la raíz. La firma no aporta nada.
 - **La clave se fija de antemano** (viene en el instalador anterior, en el sistema operativo, en un repositorio de claves independiente, en el propio cliente): el atacante tiene que comprometer esa distribución anterior.
 
 La estrategia es **mover la raíz a un lugar más pequeño, de actualización rara y mejor vigilado**. No se elimina la confianza, se la confina. Por eso los sistemas de actualización robustos distinguen claves por rol (raíz, objetivos, marca de tiempo) y guardan las de mayor valor fuera de línea.
 
-En hardware (`SE-283`), la raíz es un componente, normalmente de silicio, cuyo comportamiento se asume correcto; la atestación demuestra a un tercero que el código arrancó sobre esa raíz.
+En hardware (`SE-P23-C007`), la raíz es un componente, normalmente de silicio, cuyo comportamiento se asume correcto; la atestación demuestra a un tercero que el código arrancó sobre esa raíz.
 
 ## Ejemplo
 
-`SE-473` compara con una alternativa que no usa claves de larga vida: se confía en un proveedor de identidad y en un registro público auditable. Eso desplaza el problema: ya no custodias una clave de larga vida, pero confías en el proveedor y en el registro. Cambia la superficie de ataque y la raíz; no las elimina. La recomendación de la clase es evaluar qué raíz es más fácil de proteger en tu caso.
+`SE-P39-C005` compara con una alternativa que no usa claves de larga vida: se confía en un proveedor de identidad y en un registro público auditable. Eso desplaza el problema: ya no custodias una clave de larga vida, pero confías en el proveedor y en el registro. Cambia la superficie de ataque y la raíz; no las elimina. La recomendación de la clase es evaluar qué raíz es más fácil de proteger en tu caso.
 
 ## Errores y confusiones comunes
 

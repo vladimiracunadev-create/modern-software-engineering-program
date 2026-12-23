@@ -1,4 +1,4 @@
-"""Figuras de ampliación de SE-390 y SE-391: conjuntos replicados sin conflicto y seguridad de un modelo reducido de elección y replicación."""
+"""Figuras de ampliación de SE-P32-C006 y SE-P32-C007: conjuntos replicados sin conflicto y seguridad de un modelo reducido de elección y replicación."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -28,5 +28,5 @@ def se343_seguridad() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-390-conjuntos-replicados-sin-conflicto.svg": se342_conjuntos,
-           "se-391-reglas-de-seguridad-de-un-modelo-de-raft.svg": se343_seguridad}
+FIGURES = {"se-p32-c006-conjuntos-replicados-sin-conflicto.svg": se342_conjuntos,
+           "se-p32-c007-reglas-de-seguridad-de-un-modelo-de-raft.svg": se343_seguridad}

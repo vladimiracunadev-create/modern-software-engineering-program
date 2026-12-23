@@ -1,4 +1,4 @@
-"""Figures for SE-583 to SE-588 (harness and agentic engineering: gates, real Git merges, seeded simulations, injected faults and a governed mini-harness; Windows 11, CPython 3.12.9, Git 2.55; no language model was invoked)."""
+"""Figures for SE-P48-C007 to SE-P48-C012 (harness and agentic engineering: gates, real Git merges, seeded simulations, injected faults and a governed mini-harness; Windows 11, CPython 3.12.9, Git 2.55; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9; ninguna ci
 SIM = "Simulación con semilla fija (parámetros del autor) ejecutada en Windows 11 con CPython 3.12.9; no mide ningún modelo real."
 
 
-# ---------------------------------------------------------------- SE-583
+# ---------------------------------------------------------------- SE-P48-C007
 def se499_cambios() -> Fig:
     return stacked_bars(
         "Qué atrapan las compuertas de un menú completo frente a las pruebas solas sobre 11 cambios defectuosos",
@@ -39,7 +39,7 @@ def se499_menu() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=76)
 
 
-# ---------------------------------------------------------------- SE-584
+# ---------------------------------------------------------------- SE-P48-C008
 def se500_fusiones() -> Fig:
     rows = [
         [("Archivos distintos", "plain"), ("Fusión limpia", "teal"), ("Las pruebas pasan", "teal")],
@@ -72,7 +72,7 @@ def se500_roles() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=76)
 
 
-# ---------------------------------------------------------------- SE-585
+# ---------------------------------------------------------------- SE-P48-C009
 def se501_trazas() -> Fig:
     return grouped_bars(
         "Métricas calculadas desde las trazas de cuatro configuraciones del harness mínimo",
@@ -104,7 +104,7 @@ def se501_falsos_positivos() -> Fig:
         note_kind="coral", foot=SIM)
 
 
-# ---------------------------------------------------------------- SE-586
+# ---------------------------------------------------------------- SE-P48-C010
 def se502_clasificacion() -> Fig:
     f, y = _kit_start("Clasificación de riesgo por reglas sobre rutas, tamaño y dependencias: ocho de doce cambios",
                       "Diagrama con ocho de doce cambios agrupados por el nivel de riesgo que les asignan reglas deterministas: en el riesgo bajo la documentación y un cambio de código con su prueba y 40 líneas; en el medio el código sin prueba, el cambio de 400 líneas y el archivo de dependencias; en el alto el workflow de integración continua, la autenticación y la migración.",
@@ -141,7 +141,7 @@ def se502_ciclo() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=76)
 
 
-# ---------------------------------------------------------------- SE-587
+# ---------------------------------------------------------------- SE-P48-C011
 def se503_fallos() -> Fig:
     return grouped_bars(
         "Seis fallos inyectados en el harness y cuántas veces los acierta el diagnóstico desde la traza",
@@ -170,7 +170,7 @@ def se503_procedimiento() -> Fig:
                 note_kind='gold', foot=EJEC, box_h=76)
 
 
-# ---------------------------------------------------------------- SE-588
+# ---------------------------------------------------------------- SE-P48-C012
 def se504_escenarios() -> Fig:
     rows = [
         [("Seis tareas normales", "plain"), ("6 de 6; 5,0 pasos", "teal"), ("6 de 6; 5,0 pasos", "teal")],
@@ -205,22 +205,22 @@ def se504_adversos() -> Fig:
 
 
 FIGURES = {
-    "se-583-defectos-y-compuertas.svg": se499_cambios,
-    "se-583-atrapados-por-compuerta.svg": se499_por_compuerta,
-    "se-583-menu-unico.svg": se499_menu,
-    "se-584-fusiones-de-git.svg": se500_fusiones,
-    "se-584-solapamiento-de-agentes.svg": se500_solapamiento,
-    "se-584-roles-de-coordinacion.svg": se500_roles,
-    "se-585-metricas-de-trazas.svg": se501_trazas,
-    "se-585-potencia-de-la-comparacion.svg": se501_potencia,
-    "se-585-falsos-positivos.svg": se501_falsos_positivos,
-    "se-586-clasificacion-de-riesgo.svg": se502_clasificacion,
-    "se-586-defectos-que-escapan.svg": se502_escapes,
-    "se-586-ciclo-con-compuertas.svg": se502_ciclo,
-    "se-587-fallos-inyectados.svg": se503_fallos,
-    "se-587-aciertos-del-diagnostico.svg": se503_aciertos,
-    "se-587-procedimiento.svg": se503_procedimiento,
-    "se-588-escenarios-adversos.svg": se504_escenarios,
-    "se-588-arquitectura.svg": se504_arquitectura,
-    "se-588-contencion.svg": se504_adversos,
+    "se-p48-c007-defectos-y-compuertas.svg": se499_cambios,
+    "se-p48-c007-atrapados-por-compuerta.svg": se499_por_compuerta,
+    "se-p48-c007-menu-unico.svg": se499_menu,
+    "se-p48-c008-fusiones-de-git.svg": se500_fusiones,
+    "se-p48-c008-solapamiento-de-agentes.svg": se500_solapamiento,
+    "se-p48-c008-roles-de-coordinacion.svg": se500_roles,
+    "se-p48-c009-metricas-de-trazas.svg": se501_trazas,
+    "se-p48-c009-potencia-de-la-comparacion.svg": se501_potencia,
+    "se-p48-c009-falsos-positivos.svg": se501_falsos_positivos,
+    "se-p48-c010-clasificacion-de-riesgo.svg": se502_clasificacion,
+    "se-p48-c010-defectos-que-escapan.svg": se502_escapes,
+    "se-p48-c010-ciclo-con-compuertas.svg": se502_ciclo,
+    "se-p48-c011-fallos-inyectados.svg": se503_fallos,
+    "se-p48-c011-aciertos-del-diagnostico.svg": se503_aciertos,
+    "se-p48-c011-procedimiento.svg": se503_procedimiento,
+    "se-p48-c012-escenarios-adversos.svg": se504_escenarios,
+    "se-p48-c012-arquitectura.svg": se504_arquitectura,
+    "se-p48-c012-contencion.svg": se504_adversos,
 }

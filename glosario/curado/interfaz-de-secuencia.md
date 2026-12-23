@@ -2,11 +2,11 @@
 
 ## Definición
 
-Una **interfaz de secuencia** es el conjunto de operaciones que ofrece una colección ordenada: **orden, longitud, acceso por posición e iteración**. `SE-085` subraya que esta interfaz **no fija la representación**: tanto un arreglo contiguo como una lista de nodos enlazados pueden ofrecerla, con costos muy distintos en cada operación. Así se separa qué se puede hacer con una secuencia (el contrato) de cómo está organizada en memoria (la implementación).
+Una **interfaz de secuencia** es el conjunto de operaciones que ofrece una colección ordenada: **orden, longitud, acceso por posición e iteración**. `SE-P07-C001` subraya que esta interfaz **no fija la representación**: tanto un arreglo contiguo como una lista de nodos enlazados pueden ofrecerla, con costos muy distintos en cada operación. Así se separa qué se puede hacer con una secuencia (el contrato) de cómo está organizada en memoria (la implementación).
 
 ## Por qué importa
 
-El mismo código que usa una secuencia puede ser rápido o lento según su representación. Elegir sin pensar la operación dominante lleva a errores caros: usar `lista.pop(0)` como cola en Python es lineal en cada llamada y vaciar 80 000 elementos tarda casi un segundo. La decisión que cambia es el orden del razonamiento: **primero se enumeran las operaciones que el programa necesita y su frecuencia**, y después se elige la representación que favorece las dominantes. Elegir al revés, por costumbre, es lo que `SE-085` desaconseja.
+El mismo código que usa una secuencia puede ser rápido o lento según su representación. Elegir sin pensar la operación dominante lleva a errores caros: usar `lista.pop(0)` como cola en Python es lineal en cada llamada y vaciar 80 000 elementos tarda casi un segundo. La decisión que cambia es el orden del razonamiento: **primero se enumeran las operaciones que el programa necesita y su frecuencia**, y después se elige la representación que favorece las dominantes. Elegir al revés, por costumbre, es lo que `SE-P07-C001` desaconseja.
 
 ## Cómo funciona
 
@@ -16,7 +16,7 @@ Cada representación optimiza unas operaciones a costa de otras:
 - **Lista enlazada:** insertar o borrar en una posición ya localizada en `O(1)`, pero acceso por posición `O(n)` y peor localidad.
 - **Cola de dos extremos** (`deque`): añadir y quitar en ambos extremos en `O(1)`, acceso por posición en el medio más lento.
 
-La clave de `SE-085` es que **acceso aleatorio, inserción interior y recorrido no pueden optimizarse todos con la misma organización**. Cada decisión de representación es un compromiso. Antes de elegir se enumeran las operaciones y su frecuencia relativa; la estructura que favorece la operación dominante gana, y se confirma con una medición sobre una carga representativa.
+La clave de `SE-P07-C001` es que **acceso aleatorio, inserción interior y recorrido no pueden optimizarse todos con la misma organización**. Cada decisión de representación es un compromiso. Antes de elegir se enumeran las operaciones y su frecuencia relativa; la estructura que favorece la operación dominante gana, y se confirma con una medición sobre una carga representativa.
 
 ## Ejemplo
 
@@ -37,7 +37,7 @@ while cola:
     cola.popleft()        # O(1)
 ```
 
-Ambas implementan «una secuencia con orden y longitud», pero solo una hace barata la operación dominante. `SE-085` documenta además otra trampa de secuencias anidadas: tres filas de una cuadrícula cambian a la vez porque `[[0]] * 3` repite la misma lista interna; se construye con `[[0] for _ in range(3)]` y se prueba una escritura aislada.
+Ambas implementan «una secuencia con orden y longitud», pero solo una hace barata la operación dominante. `SE-P07-C001` documenta además otra trampa de secuencias anidadas: tres filas de una cuadrícula cambian a la vez porque `[[0]] * 3` repite la misma lista interna; se construye con `[[0] for _ in range(3)]` y se prueba una escritura aislada.
 
 ## Errores y confusiones comunes
 
@@ -48,4 +48,4 @@ Ambas implementan «una secuencia con orden y longitud», pero solo una hace bar
 
 ## Límites y cuándo no aplica
 
-La secuencia preserva el orden, pero **no expresa por sí sola la disciplina LIFO, FIFO o de prioridad** (`SE-085`): una pila, una cola y una cola de prioridad son interfaces propias, que la clase siguiente diseña explícitamente. Para colecciones pequeñas, la elección casi no importa y conviene la más clara. Y cuando se necesita buscar por clave más que por posición, ya no se trata de una secuencia sino de un mapa o un conjunto.
+La secuencia preserva el orden, pero **no expresa por sí sola la disciplina LIFO, FIFO o de prioridad** (`SE-P07-C001`): una pila, una cola y una cola de prioridad son interfaces propias, que la clase siguiente diseña explícitamente. Para colecciones pequeñas, la elección casi no importa y conviene la más clara. Y cuando se necesita buscar por clave más que por posición, ya no se trata de una secuencia sino de un mapa o un conjunto.

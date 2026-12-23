@@ -1,4 +1,4 @@
-"""Experimentos de SE-619 a SE-624 (Parte 51): ArchiMate, transición, decisión, gobierno, taller y proyecto.
+"""Experimentos de SE-P51-C007 a SE-P51-C012 (Parte 51): ArchiMate, transición, decisión, gobierno, taller y proyecto.
 
 Uso: python scripts/experiments_part51_b.py [619|620|621|622|623|624]
 
@@ -14,7 +14,7 @@ import experiments_part51_lab as L
 from experiments_part51_lab import es, table
 
 
-# ====================================================================== SE-619
+# ====================================================================== SE-P51-C007
 # Subconjunto didáctico de relaciones válidas (NO es la tabla normativa del apéndice de ArchiMate).
 VALID = {
     "serving": {("app_service", "business_process"), ("app_service", "app_component"), ("tech_service", "app_component"),
@@ -120,7 +120,7 @@ def e619():
     print("Hechos que ninguna expresa:", none or "ninguno")
 
 
-# ====================================================================== SE-620
+# ====================================================================== SE-P51-C008
 WORK = {  # paquete: (nombre, persona-mes, dependencias, capacidad que habilita)
     "P1": ("Identidad ciudadana única", 8, [], "C01"),
     "P2": ("Catálogo y clasificación de datos", 6, [], "C12"),
@@ -183,7 +183,7 @@ def e620():
     print("Arquitecturas de transición (cuando termina al menos un paquete):", len(quarters))
 
 
-# ====================================================================== SE-621
+# ====================================================================== SE-P51-C009
 CRIT = {"Costo y mantenibilidad": 0.25, "Escalado independiente": 0.20, "Capacidad operacional": 0.25,
         "Tiempo de entrega": 0.20, "Evolución del dominio": 0.10}
 SCORE = {"Monolito modular": {"Costo y mantenibilidad": 4, "Escalado independiente": 2, "Capacidad operacional": 4,
@@ -240,7 +240,7 @@ def e621():
     print(f"Puntaje máximo posible de una opción excluida: {es(total_ms)}; sigue sin elegirse")
 
 
-# ====================================================================== SE-622
+# ====================================================================== SE-P51-C010
 EXCEPTIONS = [  # (id, estándar, riesgo 1-3, días abierta, vencimiento en días desde apertura)
     ("X01", "TLS 1.2 o superior", 3, 210, 180), ("X02", "Autenticación centralizada", 3, 95, 120),
     ("X03", "PHP vigente", 2, 400, 365), ("X04", "Respaldo probado", 3, 60, 90),
@@ -285,7 +285,7 @@ def e622():
     print(f"SaaS con alza de 8 % anual: {es(saas, 0)} frente a {options['Comprar (SaaS)'][0]} con precio fijo")
 
 
-# ====================================================================== SE-623
+# ====================================================================== SE-P51-C011
 def e623():
     """Taller: evaluación integrada de Valle Claro con las herramientas de las clases anteriores."""
     import experiments_part51_a as A
@@ -313,7 +313,7 @@ def e623():
     print("Hallazgos de gravedad ≥10:", sum(1 for f in findings if f[0] >= 10))
 
 
-# ====================================================================== SE-624
+# ====================================================================== SE-P51-C012
 def dossier_check(d: dict) -> list[str]:
     out = []
     reqs, caps = d["requirements"], set(d["capabilities"])

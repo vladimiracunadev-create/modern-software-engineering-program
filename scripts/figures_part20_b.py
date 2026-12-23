@@ -1,4 +1,4 @@
-"""Figures for SE-247 to SE-252 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
+"""Figures for SE-P20-C007 to SE-P20-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, scatter
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2), salvo los tiempos y los recuentos de hilos indicados."
 
 
-# ---------------------------------------------------------------- SE-247
+# ---------------------------------------------------------------- SE-P20-C007
 def se247_duplicados() -> Fig:
     items = [("Caída 5 % · handler ingenuo", 117, "coral", "117 efectos duplicados"),
              ("Caída 5 % · handler idempotente", 0, "teal", "0"),
@@ -41,7 +41,7 @@ def se247_venenoso() -> Fig:
         note="Un solo mensaje que siempre falla puede acaparar a los trabajadores. Limitar intentos y apartarlo convierte un fallo del sistema en una cola que una persona revisa. El 1 % de venenosos y la duración de 1 s son supuestos del autor.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-248
+# ---------------------------------------------------------------- SE-P20-C008
 def se248_memoria() -> Fig:
     items = [("Leer todo en memoria", 64.01, "coral", "64,01 MiB"), ("Trozos de 4 KiB", 0.02, "teal", "0,02 MiB"),
              ("Trozos de 64 KiB", 0.13, "teal", "0,13 MiB"), ("Trozos de 1 MiB", 2.01, "teal", "2,01 MiB")]
@@ -70,7 +70,7 @@ def se248_nombres() -> Fig:
         note="Los 12 nombres de archivo hostiles y la bomba de 200 MB están en la tabla. La diferencia entre sistemas sale de que Windows trata la barra invertida como separador. El tamaño comprimido no dice nada del descomprimido: el límite debe aplicarse a la salida. Los nombres y las razones son sintéticos; no se probó ningún formato real de archivo comprimido ni un antivirus.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-249
+# ---------------------------------------------------------------- SE-P20-C009
 def se249_cache() -> Fig:
     return scatter(
         "Aciertos de caché y lecturas obsoletas según capacidad y TTL (200 000 lecturas, Zipf s = 1,0, 5 000 entregas)",
@@ -101,7 +101,7 @@ def se249_limitadores() -> Fig:
         note="La ventana fija permite el doble del límite nominal en dos segundos. La deslizante es exacta pero rechaza más tráfico legítimo agrupado (920 frente a 966). La cubeta permite una ráfaga acotada por su capacidad y mantiene la tasa media. Ningún limitador distingue a un atacante de un cliente legítimo sin una identidad fiable.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-250
+# ---------------------------------------------------------------- SE-P20-C010
 def se250_liveness() -> Fig:
     return grouped_bars(
         "La base de datos cae 120 s de 600: segundos sin proceso según el diseño de sondeos",
@@ -129,7 +129,7 @@ def se250_calentamiento() -> Fig:
                 label_w=440, width=1040, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-251
+# ---------------------------------------------------------------- SE-P20-C011
 def se251_matriz() -> Fig:
     return heatmap(
         "Qué suite detecta cada defecto reintroducido en la API reparada",
@@ -160,7 +160,7 @@ def se251_suites() -> Fig:
                 label_w=370, width=1000, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-252
+# ---------------------------------------------------------------- SE-P20-C012
 def se252_caidas() -> Fig:
     return grouped_bars(
         "1 000 entregas con caídas, respuestas perdidas y trabajos entregados dos veces",
@@ -191,22 +191,22 @@ def se252_deriva() -> Fig:
 
 
 FIGURES = {
-    "se-247-efectos-duplicados-en-la-cola.svg": se247_duplicados,
-    "se-247-espera-segun-la-utilizacion.svg": se247_espera,
-    "se-247-mensaje-venenoso.svg": se247_venenoso,
-    "se-248-memoria-segun-como-se-lee.svg": se248_memoria,
-    "se-248-subida-reanudable.svg": se248_reanudable,
-    "se-248-nombres-hostiles-y-bombas.svg": se248_nombres,
-    "se-249-aciertos-y-obsolescencia.svg": se249_cache,
-    "se-249-estampida-de-cache.svg": se249_estampida,
-    "se-249-limitadores-en-el-borde-de-la-ventana.svg": se249_limitadores,
-    "se-250-sondeo-de-vida-que-consulta-la-base.svg": se250_liveness,
-    "se-250-apagado-abrupto-o-con-drenaje.svg": se250_apagado,
-    "se-250-calentamiento-y-readiness.svg": se250_calentamiento,
-    "se-251-defecto-que-detecta-cada-suite.svg": se251_matriz,
-    "se-251-inyeccion-sql.svg": se251_inyeccion,
-    "se-251-api-vulnerable-frente-a-suites.svg": se251_suites,
-    "se-252-caidas-inyectadas-en-el-flujo.svg": se252_caidas,
-    "se-252-alertas-por-tasa-de-consumo.svg": se252_alertas,
-    "se-252-deteccion-de-deriva-del-contrato.svg": se252_deriva,
+    "se-p20-c007-efectos-duplicados-en-la-cola.svg": se247_duplicados,
+    "se-p20-c007-espera-segun-la-utilizacion.svg": se247_espera,
+    "se-p20-c007-mensaje-venenoso.svg": se247_venenoso,
+    "se-p20-c008-memoria-segun-como-se-lee.svg": se248_memoria,
+    "se-p20-c008-subida-reanudable.svg": se248_reanudable,
+    "se-p20-c008-nombres-hostiles-y-bombas.svg": se248_nombres,
+    "se-p20-c009-aciertos-y-obsolescencia.svg": se249_cache,
+    "se-p20-c009-estampida-de-cache.svg": se249_estampida,
+    "se-p20-c009-limitadores-en-el-borde-de-la-ventana.svg": se249_limitadores,
+    "se-p20-c010-sondeo-de-vida-que-consulta-la-base.svg": se250_liveness,
+    "se-p20-c010-apagado-abrupto-o-con-drenaje.svg": se250_apagado,
+    "se-p20-c010-calentamiento-y-readiness.svg": se250_calentamiento,
+    "se-p20-c011-defecto-que-detecta-cada-suite.svg": se251_matriz,
+    "se-p20-c011-inyeccion-sql.svg": se251_inyeccion,
+    "se-p20-c011-api-vulnerable-frente-a-suites.svg": se251_suites,
+    "se-p20-c012-caidas-inyectadas-en-el-flujo.svg": se252_caidas,
+    "se-p20-c012-alertas-por-tasa-de-consumo.svg": se252_alertas,
+    "se-p20-c012-deteccion-de-deriva-del-contrato.svg": se252_deriva,
 }

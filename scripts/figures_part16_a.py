@@ -1,4 +1,4 @@
-"""Figures for SE-193 to SE-198 (Git real en repositorios temporales o datos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu salvo los tiempos)."""
+"""Figures for SE-P16-C001 to SE-P16-C006 (Git real en repositorios temporales o datos sintéticos con semilla fija; resultados idénticos en Windows y Ubuntu salvo los tiempos)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ GIT = "Git real en repositorios temporales con identidad y fechas fijas; salidas
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2). Los parámetros son supuestos del autor."
 
 
-# ---------------------------------------------------------------- SE-193
+# ---------------------------------------------------------------- SE-P16-C001
 def se193_ids() -> Fig:
     rows = [
         [("Blob de «hola entrega»", "plain"), ("SHA-1 de «blob 13», un byte nulo y el contenido", "plain"), ("Idéntico al de git hash-object: coincide", "teal")],
@@ -65,7 +65,7 @@ def se193_almacen() -> Fig:
                 label_w=380, width=1040, note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-194
+# ---------------------------------------------------------------- SE-P16-C002
 def se194_bisect() -> Fig:
     return grouped_bars(
         "Ejecuciones de la prueba de git bisect run sobre la misma pérdida de puntos con cuatro historias",
@@ -111,7 +111,7 @@ def se194_reset_revert() -> Fig:
         note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-195
+# ---------------------------------------------------------------- SE-P16-C003
 def se195_estrategias() -> Fig:
     return grouped_bars(
         "Tres formas de integrar una rama de 4 commits cuando main avanzó 3",
@@ -150,7 +150,7 @@ def se195_rerere() -> Fig:
         note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-196
+# ---------------------------------------------------------------- SE-P16-C004
 def se196_range_diff() -> Fig:
     items = [
         ("git diff entre las dos puntas (incluye lo que cambió main)", 26, "coral", "26 líneas"),
@@ -188,7 +188,7 @@ def se196_apilados() -> Fig:
         note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-197
+# ---------------------------------------------------------------- SE-P16-C005
 def se197_vida() -> Fig:
     items = [
         ("Ramas de 1 día (1 200 integraciones)", 45.3, "gold", "45,3 %"),
@@ -229,7 +229,7 @@ def se197_backports() -> Fig:
                 label_w=400, width=1000, note_kind="gold", foot=GIT)
 
 
-# ---------------------------------------------------------------- SE-198
+# ---------------------------------------------------------------- SE-P16-C006
 def se198_cierres() -> Fig:
     items = [
         ("Cierres que la persona quería hacer", 132, "grey", "132"),
@@ -269,22 +269,22 @@ def se198_trazabilidad() -> Fig:
 
 
 FIGURES = {
-    "se-193-identificadores-reconstruidos.svg": se193_ids,
-    "se-193-las-tres-areas.svg": se193_areas,
-    "se-193-sueltos-frente-a-empaquetado.svg": se193_almacen,
-    "se-194-ejecuciones-de-bisect.svg": se194_bisect,
-    "se-194-que-se-recupera.svg": se194_recuperacion,
-    "se-194-reset-frente-a-revert.svg": se194_reset_revert,
-    "se-195-merge-rebase-y-squash.svg": se195_estrategias,
-    "se-195-conflicto-segun-ediciones.svg": se195_conflicto,
-    "se-195-rerere.svg": se195_rerere,
-    "se-196-range-diff.svg": se196_range_diff,
-    "se-196-triaje-por-riesgo.svg": se196_triaje,
-    "se-196-pull-requests-apilados.svg": se196_apilados,
-    "se-197-vida-de-la-rama.svg": se197_vida,
-    "se-197-conflicto-semantico.svg": se197_semantico,
-    "se-197-backports.svg": se197_backports,
-    "se-198-cierres-recuperados.svg": se198_cierres,
-    "se-198-reproducir-segun-detalle.svg": se198_reproducir,
-    "se-198-trazabilidad-en-main.svg": se198_trazabilidad,
+    "se-p16-c001-identificadores-reconstruidos.svg": se193_ids,
+    "se-p16-c001-las-tres-areas.svg": se193_areas,
+    "se-p16-c001-sueltos-frente-a-empaquetado.svg": se193_almacen,
+    "se-p16-c002-ejecuciones-de-bisect.svg": se194_bisect,
+    "se-p16-c002-que-se-recupera.svg": se194_recuperacion,
+    "se-p16-c002-reset-frente-a-revert.svg": se194_reset_revert,
+    "se-p16-c003-merge-rebase-y-squash.svg": se195_estrategias,
+    "se-p16-c003-conflicto-segun-ediciones.svg": se195_conflicto,
+    "se-p16-c003-rerere.svg": se195_rerere,
+    "se-p16-c004-range-diff.svg": se196_range_diff,
+    "se-p16-c004-triaje-por-riesgo.svg": se196_triaje,
+    "se-p16-c004-pull-requests-apilados.svg": se196_apilados,
+    "se-p16-c005-vida-de-la-rama.svg": se197_vida,
+    "se-p16-c005-conflicto-semantico.svg": se197_semantico,
+    "se-p16-c005-backports.svg": se197_backports,
+    "se-p16-c006-cierres-recuperados.svg": se198_cierres,
+    "se-p16-c006-reproducir-segun-detalle.svg": se198_reproducir,
+    "se-p16-c006-trazabilidad-en-main.svg": se198_trazabilidad,
 }

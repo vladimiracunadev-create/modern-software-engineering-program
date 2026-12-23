@@ -1,4 +1,4 @@
-"""SE-469: fuentes de no determinismo en un build de archivo (real, hashlib/zipfile/tarfile)."""
+"""SE-P39-C001: fuentes de no determinismo en un build de archivo (real, hashlib/zipfile/tarfile)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import io, random, tarfile, zipfile, time, os, sys, tempfile

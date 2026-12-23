@@ -1,4 +1,4 @@
-"""Figures for SE-253 to SE-258 (synthetic models with fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P21-C001 to SE-P21-C006 (synthetic models with fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ SINT = "Modelo sintético con semilla fija; salidas idénticas en Windows y Ubun
 TIEMPO = "Tiempos medidos en un equipo (Windows 11, CPython 3.12.9); en Ubuntu (WSL2) la forma se repite con otras cifras."
 
 
-# ---------------------------------------------------------------- SE-253
+# ---------------------------------------------------------------- SE-P21-C001
 def se253_ancho() -> Fig:
     return line_chart(
         "Controles que se ven sin desplazar según el ancho de ventana: diseño fijo frente a diseño adaptable",
@@ -50,7 +50,7 @@ def se253_arranques() -> Fig:
                 label_w=400, width=1080, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-254
+# ---------------------------------------------------------------- SE-P21-C002
 def se254_ganchos() -> Fig:
     items = [
         ("Guardar solo al cerrar", 109.27, "coral", "109,27 (72,8 %)"),
@@ -91,7 +91,7 @@ def se254_coste() -> Fig:
                 label_w=260, width=940, note_kind="gold", foot=TIEMPO)
 
 
-# ---------------------------------------------------------------- SE-255
+# ---------------------------------------------------------------- SE-P21-C003
 def se255_pesos() -> Fig:
     items = [
         ("Nativo por plataforma", 37.9, "gold", "37,9 %"),
@@ -130,7 +130,7 @@ def se255_comunes() -> Fig:
                 label_w=220, width=860, note_kind="gold", foot="Capacidades sintéticas con semilla fija; no describen ninguna plataforma real. Idénticas en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-256
+# ---------------------------------------------------------------- SE-P21-C004
 def se256_transacciones() -> Fig:
     items = [
         ("Diario clásico, sincronización completa, 500 transacciones", 2874.5, "coral", "2874,5 ms"),
@@ -171,7 +171,7 @@ def se256_fusion() -> Fig:
                 label_w=470, width=1160, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-257
+# ---------------------------------------------------------------- SE-P21-C005
 def se257_estados() -> Fig:
     return grouped_bars(
         "Estados de un permiso y combinaciones de cuatro capacidades",
@@ -209,7 +209,7 @@ def se257_ubicacion() -> Fig:
                 label_w=290, width=900, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-258
+# ---------------------------------------------------------------- SE-P21-C006
 def se258_toque() -> Fig:
     return heatmap(
         "Toques simulados que caen dentro de un objetivo cuadrado según su lado y el error del dedo",
@@ -248,22 +248,22 @@ def se258_contraste() -> Fig:
 
 
 FIGURES = {
-    "se-253-ancho-de-ventana-y-controles-alcanzables.svg": se253_ancho,
-    "se-253-dos-instancias-sobre-un-archivo.svg": se253_instancias,
-    "se-253-arranques-en-frio-segun-la-recuperacion.svg": se253_arranques,
-    "se-254-perdidas-segun-el-gancho-de-guardado.svg": se254_ganchos,
-    "se-254-restaurar-tras-actualizar.svg": se254_migraciones,
-    "se-254-coste-de-guardar-el-estado.svg": se254_coste,
-    "se-255-ganador-segun-los-pesos.svg": se255_pesos,
-    "se-255-puente-entre-capas.svg": se255_puente,
-    "se-255-capacidades-comunes.svg": se255_comunes,
-    "se-256-transacciones-y-garantias-de-sqlite.svg": se256_transacciones,
-    "se-256-caida-a-mitad-de-escritura.svg": se256_caida,
-    "se-256-sincronizar-por-registro-o-por-campo.svg": se256_fusion,
-    "se-257-estados-de-permiso-y-combinaciones.svg": se257_estados,
-    "se-257-revocacion-en-mitad-de-la-sesion.svg": se257_revocacion,
-    "se-257-precision-de-ubicacion-y-unicidad.svg": se257_ubicacion,
-    "se-258-acierto-segun-el-tamano-del-objetivo.svg": se258_toque,
-    "se-258-orden-de-foco-defectuoso.svg": se258_foco,
-    "se-258-contraste-de-colores.svg": se258_contraste,
+    "se-p21-c001-ancho-de-ventana-y-controles-alcanzables.svg": se253_ancho,
+    "se-p21-c001-dos-instancias-sobre-un-archivo.svg": se253_instancias,
+    "se-p21-c001-arranques-en-frio-segun-la-recuperacion.svg": se253_arranques,
+    "se-p21-c002-perdidas-segun-el-gancho-de-guardado.svg": se254_ganchos,
+    "se-p21-c002-restaurar-tras-actualizar.svg": se254_migraciones,
+    "se-p21-c002-coste-de-guardar-el-estado.svg": se254_coste,
+    "se-p21-c003-ganador-segun-los-pesos.svg": se255_pesos,
+    "se-p21-c003-puente-entre-capas.svg": se255_puente,
+    "se-p21-c003-capacidades-comunes.svg": se255_comunes,
+    "se-p21-c004-transacciones-y-garantias-de-sqlite.svg": se256_transacciones,
+    "se-p21-c004-caida-a-mitad-de-escritura.svg": se256_caida,
+    "se-p21-c004-sincronizar-por-registro-o-por-campo.svg": se256_fusion,
+    "se-p21-c005-estados-de-permiso-y-combinaciones.svg": se257_estados,
+    "se-p21-c005-revocacion-en-mitad-de-la-sesion.svg": se257_revocacion,
+    "se-p21-c005-precision-de-ubicacion-y-unicidad.svg": se257_ubicacion,
+    "se-p21-c006-acierto-segun-el-tamano-del-objetivo.svg": se258_toque,
+    "se-p21-c006-orden-de-foco-defectuoso.svg": se258_foco,
+    "se-p21-c006-contraste-de-colores.svg": se258_contraste,
 }

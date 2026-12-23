@@ -1,4 +1,4 @@
-"""Experimentos sintéticos de las clases SE-529 a SE-534 (liderazgo, equipos, comunicación, mentoría, compromisos y riesgo).
+"""Experimentos sintéticos de las clases SE-P44-C001 a SE-P44-C006 (liderazgo, equipos, comunicación, mentoría, compromisos y riesgo).
 
 Todo usa la biblioteca estándar y semillas fijas. Las personas, los equipos, las decisiones y las
 cifras son construcciones del autor: no proceden de ninguna organización real. Ejecutar
@@ -29,7 +29,7 @@ def poisson(rng: random.Random, lam: float) -> int:
         k += 1
 
 
-# ---------------------------------------------------------------- SE-529
+# ---------------------------------------------------------------- SE-P44-C001
 def e445_umbral() -> dict:
     """Adopción en una red de 30 personas: cada una adopta cuando la fracción de sus vecinos que ya adoptó alcanza su umbral."""
     n, equipos = 30, 2000
@@ -107,7 +107,7 @@ def e445_consulta() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-530
+# ---------------------------------------------------------------- SE-P44-C002
 def e446_bus_factor() -> dict:
     """Factor de camión: personas que hay que quitar para dejar sin conocedor a más de la mitad de 300 archivos."""
     n_arch, n_pers, sims = 300, 8, 200
@@ -178,7 +178,7 @@ def e446_guardia() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-531
+# ---------------------------------------------------------------- SE-P44-C003
 def e447_anclaje() -> dict:
     """Estimación en grupo: cada persona acierta con ruido; hablar en orden arrastra al grupo."""
     resultado = {}
@@ -273,7 +273,7 @@ def e447_telefono() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-532
+# ---------------------------------------------------------------- SE-P44-C004
 def e448_zona() -> dict:
     """Crecimiento según la dificultad de las tareas asignadas durante 52 semanas (modelo de supuestos del autor)."""
     resultado = {}
@@ -336,7 +336,7 @@ def e448_calibracion() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-533
+# ---------------------------------------------------------------- SE-P44-C005
 def e449_suma_de_medianas() -> dict:
     """Doce tareas con mediana de 5 días: la suma de medianas no es la mediana de la suma."""
     n_tareas, sigma, sims = 12, 0.6, 20000
@@ -402,7 +402,7 @@ def e449_utilizacion() -> dict:
     return resultado
 
 
-# ---------------------------------------------------------------- SE-534
+# ---------------------------------------------------------------- SE-P44-C006
 def e450_matriz() -> dict:
     """Cartera de 30 riesgos: matriz 5x5 frente al valor esperado para elegir los 5 primeros."""
     def clase(v: float, cortes: list[float]) -> int:

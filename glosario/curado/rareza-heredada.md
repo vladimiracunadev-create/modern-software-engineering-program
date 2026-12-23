@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **rareza heredada** es un comportamiento no documentado del código existente que puede estar en uso (`SE-311`). Puede ser un defecto que nadie notó o un acuerdo implícito con clientes: el código hace algo inesperado, y alguien o algo puede depender de ello.
+Una **rareza heredada** es un comportamiento no documentado del código existente que puede estar en uso (`SE-P25-C011`). Puede ser un defecto que nadie notó o un acuerdo implícito con clientes: el código hace algo inesperado, y alguien o algo puede depender de ello.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Al refactorizar o modernizar se tiende a «arreglar» lo que parece un error. Pe
 
 ## Cómo funciona
 
-`SE-311` las descubre con el maestro dorado: cada diferencia detectada al comparar el código nuevo con el registro del actual es una decisión. La clase da dos ejemplos de tipos distintos:
+`SE-P25-C011` las descubre con el maestro dorado: cada diferencia detectada al comparar el código nuevo con el registro del actual es una decisión. La clase da dos ejemplos de tipos distintos:
 
 - **Defecto que nadie notó**: un cupón que da un monto negativo y se corrige a cero por un piso.
 - **Acuerdo implícito con clientes**: un `urgente` que llega como `2` o como `"si"` y se trata como falso porque la comparación es con `True`.
@@ -21,7 +21,7 @@ Para encontrar rarezas hace falta que el maestro incluya las entradas reales, no
 
 ## Ejemplo
 
-Una función de tarifas trata `urgente="si"` como falso por comparar con `True`. Un cliente antiguo envía `"si"` y recibe la tarifa normal; lo tiene asumido. Un refactor «limpia» la comparación y empieza a cobrar la tarifa urgente. El maestro dorado, con la entrada `"si"`, habría mostrado la diferencia y forzado la decisión. Caso de `SE-311`.
+Una función de tarifas trata `urgente="si"` como falso por comparar con `True`. Un cliente antiguo envía `"si"` y recibe la tarifa normal; lo tiene asumido. Un refactor «limpia» la comparación y empieza a cobrar la tarifa urgente. El maestro dorado, con la entrada `"si"`, habría mostrado la diferencia y forzado la decisión. Caso de `SE-P25-C011`.
 
 ## Errores y confusiones comunes
 
@@ -32,4 +32,4 @@ Una función de tarifas trata `urgente="si"` como falso por comparar con `True`.
 
 ## Límites y cuándo no aplica
 
-`SE-311` aclara que no se consultó a ningún cliente real ni se registró un maestro con tráfico real; la función, su dominio de entradas, los valores no booleanos y los 39 mutantes son construcciones del autor. Saber que una rareza está en uso exige evidencia (registros de uso, consulta a clientes); sin ella, la decisión es una apuesta. En código nuevo, sin consumidores, el concepto no aplica.
+`SE-P25-C011` aclara que no se consultó a ningún cliente real ni se registró un maestro con tráfico real; la función, su dominio de entradas, los valores no booleanos y los 39 mutantes son construcciones del autor. Saber que una rareza está en uso exige evidencia (registros de uso, consulta a clientes); sin ella, la decisión es una apuesta. En código nuevo, sin consumidores, el concepto no aplica.

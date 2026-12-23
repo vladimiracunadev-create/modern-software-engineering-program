@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **captura de cambios** (CDC, por *change data capture*) es el mecanismo que produce un flujo ordenado de altas, cambios y bajas de filas de una base de datos: «se insertó la fila X», «se actualizó la fila Y de este valor a este», «se borró la fila Z» (`SE-378`).
+La **captura de cambios** (CDC, por *change data capture*) es el mecanismo que produce un flujo ordenado de altas, cambios y bajas de filas de una base de datos: «se insertó la fila X», «se actualizó la fila Y de este valor a este», «se borró la fila Z» (`SE-P31-C006`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Sincronizar una base con un almacén analítico u otro sistema puede hacerse cop
 
 ## Cómo funciona
 
-`SE-378` presenta dos formas de producir el flujo:
+`SE-P31-C006` presenta dos formas de producir el flujo:
 
 - **Disparadores**: cada escritura inserta una fila en una tabla de cambios dentro de la misma transacción. Son simples y se ven en el esquema, pero añaden una escritura a cada operación.
 - **Lectura del registro de escritura anticipada** del motor, como la decodificación lógica de PostgreSQL o conectores como Debezium. No toca las operaciones de la aplicación, pero exige permisos y operar el conector.
@@ -19,7 +19,7 @@ La causa de que la captura exista es una limitación de la alternativa: la detec
 
 ## Ejemplo
 
-Una plataforma replica su tabla de entregas a un almacén analítico. Con detección por marca, una entrega eliminada sigue apareciendo en el almacén. Con captura de cambios, el flujo trae un evento de baja y el destino la retira. Como el consumidor puede recibir un evento repetido, aplica los eventos de forma idempotente. Es el patrón que enseña `SE-378` con datos sintéticos.
+Una plataforma replica su tabla de entregas a un almacén analítico. Con detección por marca, una entrega eliminada sigue apareciendo en el almacén. Con captura de cambios, el flujo trae un evento de baja y el destino la retira. Como el consumidor puede recibir un evento repetido, aplica los eventos de forma idempotente. Es el patrón que enseña `SE-P31-C006` con datos sintéticos.
 
 ## Errores y confusiones comunes
 
@@ -30,4 +30,4 @@ Una plataforma replica su tabla de entregas a un almacén analítico. Con detecc
 
 ## Límites y cuándo no aplica
 
-`SE-378` declara que sus experimentos son sintéticos, sin motor con registro lógico, conector, almacén ni red; los ritmos y porcentajes son construcciones del autor, por lo que no son una medición de un sistema real. En la práctica, la captura no resuelve por sí sola el orden entre tablas ni la evolución del esquema, y la lectura del registro exige operar el conector. Para volúmenes pequeños con cambios poco frecuentes, una recarga completa puede bastar.
+`SE-P31-C006` declara que sus experimentos son sintéticos, sin motor con registro lógico, conector, almacén ni red; los ritmos y porcentajes son construcciones del autor, por lo que no son una medición de un sistema real. En la práctica, la captura no resuelve por sí sola el orden entre tablas ni la evolución del esquema, y la lectura del registro exige operar el conector. Para volúmenes pequeños con cambios poco frecuentes, una recarga completa puede bastar.

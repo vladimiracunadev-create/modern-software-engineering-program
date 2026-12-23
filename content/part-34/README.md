@@ -42,16 +42,16 @@ Podrás lanzar 40 hilos contra un inventario de 10 unidades y mostrar que «comp
 
 ## Prerrequisitos enlazados
 
-- [Parte 11 — Economía, métricas y decisiones de producto](../../classes/part-11-economia-metricas-y-decisiones-de-producto/): modelos de negocio y sostenibilidad (`SE-133`), costos de construcción, operación y oportunidad (`SE-134`), telemetría de producto y consentimiento (`SE-137`) y FinOps de producto (`SE-140`).
-- [Parte 20 — Backend, APIs y procesamiento asíncrono](../../classes/part-20-backend-apis-y-procesamiento-asincrono/): idempotencia, reintentos y deduplicación (`SE-246`), jobs y colas (`SE-247`) y caching, rate limiting y protección (`SE-249`).
-- [Parte 24 — Software especializado y dominios](../../classes/part-24-software-especializado-y-dominios/): fintech, contabilidad e invariantes monetarias (`SE-294`).
-- [Parte 29 — Datos, persistencia y recuperación](../../classes/part-29-datos-persistencia-y-recuperacion/): transacciones, aislamiento y concurrencia (`SE-351`), restricciones e invariantes (`SE-352`) y backups y recuperación (`SE-357`).
-- [Parte 31 — Integración, eventos y mensajería](../../classes/part-31-integracion-eventos-y-mensajeria/): webhooks, polling y suscripciones (`SE-379`), entrega, orden y duplicación (`SE-376`) e idempotencia en procesamiento distribuido (`SE-392`).
-- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): multi-tenancy y aislamiento (`SE-342`), arquitectura celular y radio de impacto (`SE-344`) y 12-factor (`SE-345`).
-- [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): latencia, throughput y saturación (`SE-436`), circuit breakers, bulkheads y degradación (`SE-439`) y pruebas de caos (`SE-394`).
-- [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): autorización y mínimo privilegio (`SE-459`) y privacidad por diseño (`SE-463`).
-- [Parte 39 — Build, release y cadena de suministro](../../classes/part-39-build-release-y-cadena-de-suministro/): feature flags y entrega progresiva (`SE-475`) y entrega y despliegue continuos (`SE-485`).
-- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): SLI, SLO, SLA y presupuestos de error (`SE-497`), runbooks y guardias (`SE-499`) y gestión de incidentes (`SE-500`).
+- [Parte 11 — Economía, métricas y decisiones de producto](../../classes/part-11-economia-metricas-y-decisiones-de-producto/): modelos de negocio y sostenibilidad (`SE-P11-C001`), costos de construcción, operación y oportunidad (`SE-P11-C002`), telemetría de producto y consentimiento (`SE-P11-C005`) y FinOps de producto (`SE-P11-C008`).
+- [Parte 20 — Backend, APIs y procesamiento asíncrono](../../classes/part-20-backend-apis-y-procesamiento-asincrono/): idempotencia, reintentos y deduplicación (`SE-P20-C006`), jobs y colas (`SE-P20-C007`) y caching, rate limiting y protección (`SE-P20-C009`).
+- [Parte 24 — Software especializado y dominios](../../classes/part-24-software-especializado-y-dominios/): fintech, contabilidad e invariantes monetarias (`SE-P24-C006`).
+- [Parte 29 — Datos, persistencia y recuperación](../../classes/part-29-datos-persistencia-y-recuperacion/): transacciones, aislamiento y concurrencia (`SE-P29-C003`), restricciones e invariantes (`SE-P29-C004`) y backups y recuperación (`SE-P29-C009`).
+- [Parte 31 — Integración, eventos y mensajería](../../classes/part-31-integracion-eventos-y-mensajeria/): webhooks, polling y suscripciones (`SE-P31-C007`), entrega, orden y duplicación (`SE-P31-C004`) e idempotencia en procesamiento distribuido (`SE-P32-C008`).
+- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): multi-tenancy y aislamiento (`SE-P28-C006`), arquitectura celular y radio de impacto (`SE-P28-C008`) y 12-factor (`SE-P28-C009`).
+- [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): latencia, throughput y saturación (`SE-P36-C004`), circuit breakers, bulkheads y degradación (`SE-P36-C007`) y pruebas de caos (`SE-P32-C010`).
+- [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): autorización y mínimo privilegio (`SE-P38-C003`) y privacidad por diseño (`SE-P38-C007`).
+- [Parte 39 — Build, release y cadena de suministro](../../classes/part-39-build-release-y-cadena-de-suministro/): feature flags y entrega progresiva (`SE-P39-C007`) y entrega y despliegue continuos (`SE-P40-C005`).
+- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): SLI, SLO, SLA y presupuestos de error (`SE-P41-C005`), runbooks y guardias (`SE-P41-C007`) y gestión de incidentes (`SE-P41-C008`).
 - Python 3.11+ y terminal. Todos los experimentos usan solo la biblioteca estándar (`sqlite3`, `threading`, `tempfile`, `random`); no se necesita ningún paquete ni servicio externo.
 
 ## Bloques y progresión
@@ -77,79 +77,79 @@ Lo que **no se ejecutó** y se declara en cada clase: ningún procesador de pago
 
 ### Bloque 1 — Qué es SaaS y cómo se aísla al cliente
 
-#### SE-409 — Qué hace distinto a un producto SaaS
+#### SE-P34-C001 — Qué hace distinto a un producto SaaS
 
 Un producto SaaS se entrega continuamente desde una sola operación a muchos clientes y su ingreso depende de cada ciclo, no de la venta. La clase fija las tres propiedades y calcula con SQL la descomposición del ingreso recurrente (nuevos, expansión, contracción y bajas, comprobando que la suma cuadra), la diferencia entre retención bruta y neta y los meses que tarda en recuperarse el costo de adquirir un cliente con tres tasas de baja.
 
-El estudiante entrega el mapa de propiedades con las decisiones técnicas derivadas y su cálculo de recuperación. `SE-410` toma la segunda propiedad y mide el vecino ruidoso.
+El estudiante entrega el mapa de propiedades con las decisiones técnicas derivadas y su cálculo de recuperación. `SE-P34-C002` toma la segunda propiedad y mide el vecino ruidoso.
 
-#### SE-410 — Aislamiento multi-inquilino y vecino ruidoso
+#### SE-P34-C002 — Aislamiento multi-inquilino y vecino ruidoso
 
 Aislar datos no aísla recursos: un cliente puede hacer esperar a los demás sin tocar sus datos. La clase simula la ráfaga de un cliente sobre una capacidad compartida con una cola única, una cuota de tasa y una cola justa, mide la latencia de los otros y lo que paga el vecino en cada caso, compara el costo por cliente de tres modelos de aislamiento y trata el traslado de un cliente entre niveles.
 
-El estudiante entrega la política de aislamiento por plan con la medición de la latencia de los otros. `SE-411` automatiza el alta para asignar el nivel al crear al cliente.
+El estudiante entrega la política de aislamiento por plan con la medición de la latencia de los otros. `SE-P34-C003` automatiza el alta para asignar el nivel al crear al cliente.
 
-#### SE-411 — Alta, aprovisionamiento y configuración por cliente
+#### SE-P34-C003 — Alta, aprovisionamiento y configuración por cliente
 
 El alta es una saga con varios sistemas y debe poder cortarse y repetirse sin duplicar. La clase ejecuta un alta de cinco pasos con un fallo inyectado y la reanuda con registro de pasos, mide el costo de crear un inquilino como fila frente a esquema, estudia la compensación y diseña la configuración por capas y la diferencia entre configuración y derecho.
 
-El estudiante entrega el contrato de alta con sus pasos, su estado y su política de compensación. `SE-412` parte del estado activo que el alta deja.
+El estudiante entrega el contrato de alta con sus pasos, su estado y su política de compensación. `SE-P34-C004` parte del estado activo que el alta deja.
 
 ### Bloque 2 — El ciclo de ingresos
 
-#### SE-412 — Suscripciones, ciclos de facturación y dunning
+#### SE-P34-C004 — Suscripciones, ciclos de facturación y dunning
 
 Una suscripción es una máquina de estados con fechas, importes y eventos externos. La clase implementa transiciones explícitas, un ciclo anclado al día de alta, un prorrateo en centavos y un calendario de reintentos cuya recuperación por etapa se simula, y trata el manejo idempotente de los eventos del procesador y la política de acceso por estado.
 
-El estudiante entrega la tabla de estados y transiciones, el ciclo anclado y la política de cobros fallidos. `SE-413` pasa del cobro fijo al cobro por uso.
+El estudiante entrega la tabla de estados y transiciones, el ciclo anclado y la política de cobros fallidos. `SE-P34-C005` pasa del cobro fijo al cobro por uso.
 
-#### SE-413 — Medición de uso y facturación por consumo
+#### SE-P34-C005 — Medición de uso y facturación por consumo
 
 Con entrega «al menos una vez», sumar eventos sin identidad factura de más. La clase mide 30 000 eventos con duplicados y tardíos con y sin identificador, asigna cada evento a su periodo de ocurrencia, define el cierre y compara tramos graduales con precio por volumen, con el borde donde el segundo baja al consumir más.
 
-El estudiante entrega la definición de la métrica facturable, el esquema del evento y la política de cierre. `SE-414` hace cumplir lo contratado.
+El estudiante entrega la definición de la métrica facturable, el esquema del evento y la política de cierre. `SE-P34-C006` hace cumplir lo contratado.
 
-#### SE-414 — Planes, derechos de uso y banderas de funcionalidad
+#### SE-P34-C006 — Planes, derechos de uso y banderas de funcionalidad
 
 Plan, derecho y bandera son tres cosas con tres dueños. La clase construye con sqlite3 un motor de derechos que combina plan, excepción con vencimiento, estado de cuenta y consumo y contesta siete consultas con razón legible, trata el cambio de plan y clasifica las banderas por tipo y fecha de retiro.
 
-El estudiante entrega el modelo de derechos con su orden de decisión y su política de bajada de plan. `SE-415` decide qué se pone en cada plan.
+El estudiante entrega el modelo de derechos con su orden de decisión y su política de bajada de plan. `SE-P34-C007` decide qué se pone en cada plan.
 
-#### SE-415 — Precios, empaquetado y límites por plan
+#### SE-P34-C007 — Precios, empaquetado y límites por plan
 
 El diseño del precio mueve el ingreso más que su valor exacto. La clase compara con una población simulada un precio único, tres planes con límites y un precio por puesto, lee la meseta de la curva de ingreso, calcula qué porcentaje de clientes supera cada límite y trata el plan gratuito como una inversión y el cambio de precio como un cambio de contrato.
 
-El estudiante entrega el catálogo de planes con la métrica de valor y la razón de cada corte. `SE-416` lleva el precio a una plataforma con dos lados.
+El estudiante entrega el catálogo de planes con la métrica de valor y la razón de cada corte. `SE-P34-C008` lleva el precio a una plataforma con dos lados.
 
 ### Bloque 3 — Plataformas y dinero
 
-#### SE-416 — Marketplaces y plataformas de dos lados
+#### SE-P34-C008 — Marketplaces y plataformas de dos lados
 
 En una plataforma de dos lados el valor de uno depende de la masa del otro. La clase modela la liquidez según el número de vendedores, calcula el reparto de una venta con el costo fijo del procesador, diseña el flujo de un pago retenido y enlaza los casos del curso (Airbnb, Mercado Libre y Uber) para la confianza, la custodia y los lados múltiples.
 
-El estudiante entrega el diseño de un mercado mínimo con su métrica de liquidez, su comisión y su flujo de dinero. `SE-417` registra y concilia ese dinero.
+El estudiante entrega el diseño de un mercado mínimo con su métrica de liquidez, su comisión y su flujo de dinero. `SE-P34-C009` registra y concilia ese dinero.
 
-#### SE-417 — Pagos, idempotencia y conciliación
+#### SE-P34-C009 — Pagos, idempotencia y conciliación
 
 Un reintento sin clave cobra dos veces y una brecha pequeña puede ocultar cuatro causas. La clase cobra 1 000 renovaciones con y sin clave de idempotencia, registra 500 cobros en un libro de partida doble con sqlite3, lo concilia con una liquidación con diferencias sembradas y explica toda la brecha.
 
-El estudiante entrega la clave de cada operación de dinero, el plan de cuentas y el procedimiento de conciliación. `SE-418` los aplica a una tienda.
+El estudiante entrega la clave de cada operación de dinero, el plan de cuentas y el procedimiento de conciliación. `SE-P34-C010` los aplica a una tienda.
 
-#### SE-418 — Comercio electrónico: carrito, inventario, pagos y devoluciones
+#### SE-P34-C010 — Comercio electrónico: carrito, inventario, pagos y devoluciones
 
 «Comprobar y luego escribir» vende de más. La clase lanza 40 hilos contra 10 unidades con y sin actualización condicional, simula el compromiso de la duración de una reserva, diseña los estados de un pedido y trata la devolución como un proceso en el que se repone al recibir.
 
-El estudiante entrega la política de inventario, reserva y devolución con su prueba de concurrencia. `SE-419` compromete el servicio.
+El estudiante entrega la política de inventario, reserva y devolución con su prueba de concurrencia. `SE-P34-C011` compromete el servicio.
 
 ### Bloque 4 — Operar y demostrar
 
-#### SE-419 — SLA por nivel, soporte y operación del producto
+#### SE-P34-C011 — SLA por nivel, soporte y operación del producto
 
 Una disponibilidad agregada puede cumplir mientras un cliente no. La clase calcula los minutos de caída por nivel, la disponibilidad compuesta de una cadena de componentes, simula 100 inquilinos para mostrar la diferencia entre agregado y peor inquilino, lee tres meses de consumo de un presupuesto de errores y diseña la tabla de soporte por severidad y plan.
 
-El estudiante entrega el SLI, el SLO, el SLA con su cálculo de composición y la política de presupuesto. `SE-420` reúne todo.
+El estudiante entrega el SLI, el SLO, el SLA con su cálculo de composición y la política de presupuesto. `SE-P34-C012` reúne todo.
 
-#### SE-420 — Taller y proyecto integrador: producto SaaS mínimo con evidencia
+#### SE-P34-C012 — Taller y proyecto integrador: producto SaaS mínimo con evidencia
 
 Una prueba que nunca ha fallado no demuestra nada. El taller siembra seis defectos en un producto mínimo y comprueba qué prueba detecta cada uno; el proyecto exige un expediente con invariantes, matriz predicha y medida, ejecución limpia repetida, un caso que cruza dos mecanismos y la lista de lo que no se cubre.
 
@@ -159,18 +159,18 @@ El estudiante entrega el expediente reproducible de su producto mínimo. Con est
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-409](../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/) | Qué hace distinto a un producto SaaS | Entrega el mapa de propiedades con las decisiones técnicas derivadas y su cálculo de recuperación |
-| [SE-410](../../classes/part-34-saas-y-plataformas-de-producto/se-410-aislamiento-multi-inquilino-y-vecino-ruidoso/) | Aislamiento multi-inquilino y vecino ruidoso | Entrega la política de aislamiento por plan con la medición de la latencia de los otros |
-| [SE-411](../../classes/part-34-saas-y-plataformas-de-producto/se-411-alta-aprovisionamiento-y-configuracion-por-cliente/) | Alta, aprovisionamiento y configuración por cliente | Entrega el contrato de alta con sus pasos, su estado y su política de compensación |
-| [SE-412](../../classes/part-34-saas-y-plataformas-de-producto/se-412-suscripciones-ciclos-de-facturacion-y-dunning/) | Suscripciones, ciclos de facturación y dunning | Entrega la tabla de estados y transiciones, el ciclo anclado y la política de cobros fallidos |
-| [SE-413](../../classes/part-34-saas-y-plataformas-de-producto/se-413-medicion-de-uso-y-facturacion-por-consumo/) | Medición de uso y facturación por consumo | Entrega la definición de la métrica facturable, el esquema del evento y la política de cierre |
-| [SE-414](../../classes/part-34-saas-y-plataformas-de-producto/se-414-planes-derechos-de-uso-y-banderas-de-funcionalidad/) | Planes, derechos de uso y banderas de funcionalidad | Entrega el modelo de derechos con su orden de decisión y su política de bajada de plan |
-| [SE-415](../../classes/part-34-saas-y-plataformas-de-producto/se-415-precios-empaquetado-y-limites-por-plan/) | Precios, empaquetado y límites por plan | Entrega el catálogo de planes con la métrica de valor y la razón de cada corte |
-| [SE-416](../../classes/part-34-saas-y-plataformas-de-producto/se-416-marketplaces-y-plataformas-de-dos-lados/) | Marketplaces y plataformas de dos lados | Entrega el diseño de un mercado mínimo con su métrica de liquidez, su comisión y su flujo de dinero |
-| [SE-417](../../classes/part-34-saas-y-plataformas-de-producto/se-417-pagos-idempotencia-y-conciliacion/) | Pagos, idempotencia y conciliación | Entrega la clave de cada operación de dinero, el plan de cuentas y el procedimiento de conciliación |
-| [SE-418](../../classes/part-34-saas-y-plataformas-de-producto/se-418-comercio-electronico-carrito-inventario-pagos-y-devoluciones/) | Comercio electrónico: carrito, inventario, pagos y devoluciones | Entrega la política de inventario, reserva y devolución con su prueba de concurrencia |
-| [SE-419](../../classes/part-34-saas-y-plataformas-de-producto/se-419-sla-por-nivel-soporte-y-operacion-del-producto/) | SLA por nivel, soporte y operación del producto | Entrega el SLI, el SLO, el SLA con su cálculo de composición y la política de presupuesto |
-| [SE-420](../../classes/part-34-saas-y-plataformas-de-producto/se-420-taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia/) | Taller y proyecto integrador: producto SaaS mínimo con evidencia | Entrega el expediente reproducible de su producto mínimo |
+| [SE-P34-C001](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/) | Qué hace distinto a un producto SaaS | Entrega el mapa de propiedades con las decisiones técnicas derivadas y su cálculo de recuperación |
+| [SE-P34-C002](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c002-aislamiento-multi-inquilino-y-vecino-ruidoso/) | Aislamiento multi-inquilino y vecino ruidoso | Entrega la política de aislamiento por plan con la medición de la latencia de los otros |
+| [SE-P34-C003](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c003-alta-aprovisionamiento-y-configuracion-por-cliente/) | Alta, aprovisionamiento y configuración por cliente | Entrega el contrato de alta con sus pasos, su estado y su política de compensación |
+| [SE-P34-C004](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/) | Suscripciones, ciclos de facturación y dunning | Entrega la tabla de estados y transiciones, el ciclo anclado y la política de cobros fallidos |
+| [SE-P34-C005](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c005-medicion-de-uso-y-facturacion-por-consumo/) | Medición de uso y facturación por consumo | Entrega la definición de la métrica facturable, el esquema del evento y la política de cierre |
+| [SE-P34-C006](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c006-planes-derechos-de-uso-y-banderas-de-funcionalidad/) | Planes, derechos de uso y banderas de funcionalidad | Entrega el modelo de derechos con su orden de decisión y su política de bajada de plan |
+| [SE-P34-C007](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c007-precios-empaquetado-y-limites-por-plan/) | Precios, empaquetado y límites por plan | Entrega el catálogo de planes con la métrica de valor y la razón de cada corte |
+| [SE-P34-C008](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c008-marketplaces-y-plataformas-de-dos-lados/) | Marketplaces y plataformas de dos lados | Entrega el diseño de un mercado mínimo con su métrica de liquidez, su comisión y su flujo de dinero |
+| [SE-P34-C009](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c009-pagos-idempotencia-y-conciliacion/) | Pagos, idempotencia y conciliación | Entrega la clave de cada operación de dinero, el plan de cuentas y el procedimiento de conciliación |
+| [SE-P34-C010](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c010-comercio-electronico-carrito-inventario-pagos-y-devoluciones/) | Comercio electrónico: carrito, inventario, pagos y devoluciones | Entrega la política de inventario, reserva y devolución con su prueba de concurrencia |
+| [SE-P34-C011](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/) | SLA por nivel, soporte y operación del producto | Entrega el SLI, el SLO, el SLA con su cálculo de composición y la política de presupuesto |
+| [SE-P34-C012](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c012-taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia/) | Taller y proyecto integrador: producto SaaS mínimo con evidencia | Entrega el expediente reproducible de su producto mínimo |
 
 ## Fuentes
 

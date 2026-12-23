@@ -1,4 +1,4 @@
-"""Figures for SE-217 to SE-222 (synthetic data, fixed seeds; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2; times are one machine's)."""
+"""Figures for SE-P18-C001 to SE-P18-C006 (synthetic data, fixed seeds; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2; times are one machine's)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, stacked_bars
@@ -9,7 +9,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos y procesos locales; Windows (CPython 3.12.9) y Ubuntu/WSL2 (3.12.3); los tiempos son de un equipo."
 
 
-# ---------------------------------------------------------------- SE-217
+# ---------------------------------------------------------------- SE-P18-C001
 def se217_abreviaturas() -> Fig:
     items = [
         ("Prefijos probados de 5 flags", 15, "grey", "15"),
@@ -50,7 +50,7 @@ def se217_sugerencias() -> Fig:
                 label_w=480, width=1080, note_kind="gold", foot="Datos sintéticos con semilla 217: 12 subcomandos del dominio de la herramienta; resultados idénticos en ambos sistemas.")
 
 
-# ---------------------------------------------------------------- SE-218
+# ---------------------------------------------------------------- SE-P18-C002
 def se218_buffer() -> Fig:
     items = [
         ("Salida a tubería, por defecto", 1.2, "coral", "1,2 s"),
@@ -87,7 +87,7 @@ def se218_memoria() -> Fig:
                 label_w=370, width=1020, note_kind="teal", foot="Datos sintéticos con semilla 218; tracemalloc; mismas cifras en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-219
+# ---------------------------------------------------------------- SE-P18-C003
 def se219_precedencia() -> Fig:
     return heatmap(
         'Seis resolvedores defectuosos de precedencia frente a 64 combinaciones',
@@ -124,7 +124,7 @@ def se219_secreto() -> Fig:
         note='El valor usado fue FAKE-TOKEN-0001, sintético. Cualquier proceso del mismo usuario lo leyó mientras la herramienta corría; el historial del shell y los registros de procesos lo conservan además. Pasar secretos por flag es una decisión de diseño, no un detalle de comodidad.', note_kind='coral', foot="Medición en un equipo, mismo usuario; no incluye usuarios distintos, contenedores ni auditoría del sistema.")
 
 
-# ---------------------------------------------------------------- SE-220
+# ---------------------------------------------------------------- SE-P18-C004
 def se220_codigos() -> Fig:
     return fan(
         'El mismo código de salida observado desde el padre en Windows y en Ubuntu',
@@ -161,7 +161,7 @@ def se220_reintentos() -> Fig:
                 label_w=420, width=1020, note_kind="gold", foot="Simulación con semilla 220; porcentajes y la probabilidad de recuperación de 70 % son supuestos del autor, no mediciones.")
 
 
-# ---------------------------------------------------------------- SE-221
+# ---------------------------------------------------------------- SE-P18-C005
 def se221_color() -> Fig:
     return grouped_bars(
         'Un informe de 200 líneas con una palabra en rojo, escrito a una tubería',
@@ -197,7 +197,7 @@ def se221_ancho() -> Fig:
         note='En 607 de 1 000 filas len() no es el ancho en pantalla; rellenar con ljust desalineó esas 607 filas y rellenar por ancho estimado ninguna. Seis de los diez nombres tienen una forma NFD distinta de la NFC: se ven igual y son cadenas distintas hasta que se normalizan.', note_kind='gold', foot="Semilla 1; el ancho se estimó con East Asian Width y es una aproximación: el emoji compuesto se dibuja distinto según el terminal.")
 
 
-# ---------------------------------------------------------------- SE-222
+# ---------------------------------------------------------------- SE-P18-C006
 def se222_senales() -> Fig:
     return fan(
         'Pedir a un servicio que termine: lo que ocurre en Windows y en Ubuntu',
@@ -235,22 +235,22 @@ def se222_reinicios() -> Fig:
 
 
 FIGURES = {
-    "se-217-abreviaturas-que-dejan-de-valer.svg": se217_abreviaturas,
-    "se-217-contrato-observable-de-una-cli.svg": se217_contrato,
-    "se-217-sugerir-sin-adivinar.svg": se217_sugerencias,
-    "se-218-buffer-de-una-tuberia.svg": se218_buffer,
-    "se-218-cierre-de-tuberia-por-sistema.svg": se218_tuberia_rota,
-    "se-218-cargar-o-iterar.svg": se218_memoria,
-    "se-219-precedencia-y-combinaciones.svg": se219_precedencia,
-    "se-219-booleanos-del-entorno.svg": se219_booleanos,
-    "se-219-donde-se-ve-un-secreto.svg": se219_secreto,
-    "se-220-codigos-por-sistema.svg": se220_codigos,
-    "se-220-tuberias-y-estado.svg": se220_tuberias,
-    "se-220-coste-de-los-reintentos.svg": se220_reintentos,
-    "se-221-color-en-una-tuberia.svg": se221_color,
-    "se-221-truncar-sin-perder-la-diferencia.svg": se221_truncado,
-    "se-221-ancho-de-los-nombres.svg": se221_ancho,
-    "se-222-senales-por-sistema.svg": se222_senales,
-    "se-222-preparado-no-es-vivo.svg": se222_preparado,
-    "se-222-reinicios-en-bucle.svg": se222_reinicios,
+    "se-p18-c001-abreviaturas-que-dejan-de-valer.svg": se217_abreviaturas,
+    "se-p18-c001-contrato-observable-de-una-cli.svg": se217_contrato,
+    "se-p18-c001-sugerir-sin-adivinar.svg": se217_sugerencias,
+    "se-p18-c002-buffer-de-una-tuberia.svg": se218_buffer,
+    "se-p18-c002-cierre-de-tuberia-por-sistema.svg": se218_tuberia_rota,
+    "se-p18-c002-cargar-o-iterar.svg": se218_memoria,
+    "se-p18-c003-precedencia-y-combinaciones.svg": se219_precedencia,
+    "se-p18-c003-booleanos-del-entorno.svg": se219_booleanos,
+    "se-p18-c003-donde-se-ve-un-secreto.svg": se219_secreto,
+    "se-p18-c004-codigos-por-sistema.svg": se220_codigos,
+    "se-p18-c004-tuberias-y-estado.svg": se220_tuberias,
+    "se-p18-c004-coste-de-los-reintentos.svg": se220_reintentos,
+    "se-p18-c005-color-en-una-tuberia.svg": se221_color,
+    "se-p18-c005-truncar-sin-perder-la-diferencia.svg": se221_truncado,
+    "se-p18-c005-ancho-de-los-nombres.svg": se221_ancho,
+    "se-p18-c006-senales-por-sistema.svg": se222_senales,
+    "se-p18-c006-preparado-no-es-vivo.svg": se222_preparado,
+    "se-p18-c006-reinicios-en-bucle.svg": se222_reinicios,
 }

@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-361 a SE-364 (Parte 30): del dato operacional al analítico, ingesta,
+"""Experimentos de las clases SE-P30-C001 a SE-P30-C004 (Parte 30): del dato operacional al analítico, ingesta,
 modelado analítico y transformación idempotente.
 
 Uso: python scripts/experiments_part30_a.py [541|542|543|544]
@@ -21,9 +21,9 @@ from collections import defaultdict
 from experiments_part30_lab import SEED, fmt, mem_db, pct, table, timed
 
 
-# ====================================================================== SE-361
+# ====================================================================== SE-P30-C001
 def e541():
-    print("SE-361 — del dato operacional al analítico")
+    print("SE-P30-C001 — del dato operacional al analítico")
     rng = random.Random(SEED)
     n = 200_000
     con = mem_db()
@@ -106,7 +106,7 @@ def e541():
     table(rows_t)
 
 
-# ====================================================================== SE-362
+# ====================================================================== SE-P30-C002
 def gen_events(rng, n=10_000):
     ev = []
     for i in range(n):
@@ -121,7 +121,7 @@ def gen_events(rng, n=10_000):
 
 
 def e542():
-    print("SE-362 — ingesta batch y streaming")
+    print("SE-P30-C002 — ingesta batch y streaming")
     rng = random.Random(SEED)
     ev = gen_events(rng)
     uniq = {e["id"] for e in ev}
@@ -187,9 +187,9 @@ def e542():
     print(f"  escritura por clave: {applied} filas aplicadas de {len(ev)} entregas (las {len(ev)-applied} reentregas no cambian el resultado)")
 
 
-# ====================================================================== SE-363
+# ====================================================================== SE-P30-C003
 def e543():
-    print("SE-363 — modelado analítico: dimensional y Data Vault")
+    print("SE-P30-C003 — modelado analítico: dimensional y Data Vault")
     rng = random.Random(SEED)
     con = mem_db()
     con.executescript("""
@@ -272,7 +272,7 @@ def e543():
     print(f"  la misma pregunta: estrella con una unión por dimensión {fmt(t1,1)} ms; vault con hub, enlace y satélite {fmt(t2,1)} ms (el vault no se consulta directo: se construye una vista de negocio encima)")
 
 
-# ====================================================================== SE-364
+# ====================================================================== SE-P30-C004
 def run_load(strategy, src, fail_day=None, fail_after=None, txn=True, retry=True):
     con = mem_db()
     con.execute("CREATE TABLE fact(day INT, key INT, amount INT, PRIMARY KEY(day, key) ON CONFLICT REPLACE)" if strategy == "merge"
@@ -302,7 +302,7 @@ def run_load(strategy, src, fail_day=None, fail_after=None, txn=True, retry=True
 
 
 def e544():
-    print("SE-364 — transformación y orquestación idempotente con backfills")
+    print("SE-P30-C004 — transformación y orquestación idempotente con backfills")
     rng = random.Random(SEED)
     src = {d: [(k, rng.randrange(100, 9000)) for k in range(rng.randrange(40, 80))] for d in range(30)}
     truth_rows = sum(len(v) for v in src.values())

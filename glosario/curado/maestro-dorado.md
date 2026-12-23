@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **maestro dorado** (*golden master*) es el registro de las salidas de un programa para un conjunto de entradas, usado como oráculo para detectar cambios de comportamiento (`SE-311`). `SE-323` y `SE-519` lo usan en el mismo sentido: la salida del código actual para un conjunto fijo de entradas, contra la cual se compara el código nuevo.
+Un **maestro dorado** (*golden master*) es el registro de las salidas de un programa para un conjunto de entradas, usado como oráculo para detectar cambios de comportamiento (`SE-P25-C011`). `SE-P26-C011` y `SE-P43-C003` lo usan en el mismo sentido: la salida del código actual para un conjunto fijo de entradas, contra la cual se compara el código nuevo.
 
 ## Por qué importa
 
@@ -10,15 +10,15 @@ Refactorizar código sin pruebas finas exige saber si el comportamiento cambió,
 
 ## Cómo funciona
 
-`SE-311` es explícito con lo que el maestro **no** afirma: no dice que las salidas sean correctas; dice que son lo que el código hace hoy. Eso le da su uso: como oráculo de un refactor. Se ejecuta el código actual con un conjunto grande de entradas, se guardan las salidas, y tras cada paso del refactor se vuelve a ejecutar y se compara. Una diferencia no es necesariamente un error, pero sí un cambio que alguien debe aprobar o corregir.
+`SE-P25-C011` es explícito con lo que el maestro **no** afirma: no dice que las salidas sean correctas; dice que son lo que el código hace hoy. Eso le da su uso: como oráculo de un refactor. Se ejecuta el código actual con un conjunto grande de entradas, se guardan las salidas, y tras cada paso del refactor se vuelve a ejecutar y se compara. Una diferencia no es necesariamente un error, pero sí un cambio que alguien debe aprobar o corregir.
 
-Su calidad depende de las entradas: deben cubrir los caminos y los bordes, incluidas las entradas «raras» que los clientes reales envían. Un maestro con entradas limpias deja pasar cambios que rompen a los canales antiguos. Por eso `SE-519` lo combina con medición de cobertura y de mutantes, y con normalizar la variación (fechas, identificadores aleatorios) para que no genere diferencias falsas. El procedimiento completo de esa clase: crear una costura, registrar un maestro dorado, medir cobertura y mutantes, normalizar la variación y decidir qué hacer con cada comportamiento sospechoso.
+Su calidad depende de las entradas: deben cubrir los caminos y los bordes, incluidas las entradas «raras» que los clientes reales envían. Un maestro con entradas limpias deja pasar cambios que rompen a los canales antiguos. Por eso `SE-P43-C003` lo combina con medición de cobertura y de mutantes, y con normalizar la variación (fechas, identificadores aleatorios) para que no genere diferencias falsas. El procedimiento completo de esa clase: crear una costura, registrar un maestro dorado, medir cobertura y mutantes, normalizar la variación y decidir qué hacer con cada comportamiento sospechoso.
 
 Una práctica de disciplina: comparar tras cada paso y hacer un commit por paso, de modo que si el comportamiento cambia se sabe qué paso lo cambió.
 
 ## Ejemplo
 
-Una función de tarifas heredada no tiene pruebas. Se ejecuta con miles de combinaciones de entrada reales y se guardan los resultados. Se refactoriza en pasos pequeños; tras cada uno se compara con el maestro. En un paso aparece una diferencia en un caso de un canal antiguo: se detecta antes de desplegar. Procedimiento de `SE-311` y `SE-519`.
+Una función de tarifas heredada no tiene pruebas. Se ejecuta con miles de combinaciones de entrada reales y se guardan los resultados. Se refactoriza en pasos pequeños; tras cada uno se compara con el maestro. En un paso aparece una diferencia en un caso de un canal antiguo: se detecta antes de desplegar. Procedimiento de `SE-P25-C011` y `SE-P43-C003`.
 
 ## Errores y confusiones comunes
 
@@ -29,4 +29,4 @@ Una función de tarifas heredada no tiene pruebas. Se ejecuta con miles de combi
 
 ## Límites y cuándo no aplica
 
-`SE-323` lo limita: es útil cuando la función **no tiene** pruebas finas y se quiere refactorizar sin definir primero qué es correcto; las pruebas unitarias documentan la intención, y donde existen son preferibles. El maestro fija también los defectos actuales, así que no sirve para corregir comportamiento. Y solo ve lo que las entradas cubren: sin buena cobertura, da una falsa confianza.
+`SE-P26-C011` lo limita: es útil cuando la función **no tiene** pruebas finas y se quiere refactorizar sin definir primero qué es correcto; las pruebas unitarias documentan la intención, y donde existen son preferibles. El maestro fija también los defectos actuales, así que no sirve para corregir comportamiento. Y solo ve lo que las entradas cubren: sin buena cobertura, da una falsa confianza.

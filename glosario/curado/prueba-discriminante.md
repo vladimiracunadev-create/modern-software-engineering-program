@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **prueba discriminante** es un experimento (`SE-047`) u observación (`SE-035`) cuyo resultado separa hipótesis: da un resultado distinto según cuál sea cierta. No es cualquier prueba: una que pasa igual con las dos explicaciones no discrimina nada.
+Una **prueba discriminante** es un experimento (`SE-P03-C011`) u observación (`SE-P02-C011`) cuyo resultado separa hipótesis: da un resultado distinto según cuál sea cierta. No es cualquier prueba: una que pasa igual con las dos explicaciones no discrimina nada.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ En diagnóstico, es común acumular datos compatibles con todas las hipótesis y
 
 ## Cómo funciona
 
-`SE-047` presenta el método: después de la traza normal, se introduce un **único** fallo. La prueba debe producir un cambio **predicho**: un *override* de DNS, un puerto cerrado o una caché controlada. Si cambian varias señales, se vuelve a reducir antes de concluir. La estructura lógica es la de `SE-050`: «si H entonces O»; observar no-O refuta H (*modus tollens*), mientras observar O no prueba H (afirmar el consecuente es una falacia).
+`SE-P03-C011` presenta el método: después de la traza normal, se introduce un **único** fallo. La prueba debe producir un cambio **predicho**: un *override* de DNS, un puerto cerrado o una caché controlada. Si cambian varias señales, se vuelve a reducir antes de concluir. La estructura lógica es la de `SE-P04-C002`: «si H entonces O»; observar no-O refuta H (*modus tollens*), mientras observar O no prueba H (afirmar el consecuente es una falacia).
 
 Los pasos prácticos:
 
@@ -31,10 +31,10 @@ curl --resolve ejemplo.com:443:203.0.113.10 https://ejemplo.com/    # fija la IP
 
 ## Errores y confusiones comunes
 
-- **Informe con una lista de errores sin ordenar.** Causa: no se identificó la primera divergencia; corrección: comparar con el caso sano y señalar la primera fase que difiere (`SE-047`).
-- **Eventos de componentes que no se pueden unir.** Causa: falta un identificador propagado; corrección: generarlo en el borde, propagarlo y registrarlo en cada capa (`SE-047`).
+- **Informe con una lista de errores sin ordenar.** Causa: no se identificó la primera divergencia; corrección: comparar con el caso sano y señalar la primera fase que difiere (`SE-P03-C011`).
+- **Eventos de componentes que no se pueden unir.** Causa: falta un identificador propagado; corrección: generarlo en el borde, propagarlo y registrarlo en cada capa (`SE-P03-C011`).
 - **Cambiar varias cosas a la vez.** Si cambian varias señales, no se sabe cuál separó las hipótesis.
 
 ## Límites y cuándo no aplica
 
-El taller de `SE-047` no garantiza visibilidad dentro de redes de terceros, y no deben recolectarse tokens ni cuerpos personales. Una prueba discriminante supone que las hipótesis son exhaustivas: si la causa real no estaba entre ellas, la prueba puede «confirmar» la menos mala. Y en sistemas con fallos intermitentes, una sola ejecución no discrimina: hay que repetir.
+El taller de `SE-P03-C011` no garantiza visibilidad dentro de redes de terceros, y no deben recolectarse tokens ni cuerpos personales. Una prueba discriminante supone que las hipótesis son exhaustivas: si la causa real no estaba entre ellas, la prueba puede «confirmar» la menos mala. Y en sistemas con fallos intermitentes, una sola ejecución no discrimina: hay que repetir.

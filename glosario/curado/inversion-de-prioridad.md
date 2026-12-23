@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **inversión de prioridad** es la situación en que una tarea de alta prioridad espera por una de menor prioridad que, a su vez, es desplazada por otra de prioridad intermedia. Es el sentido de `SE-268` (sistemas de tiempo real y deadlines) y `SE-451` (RTOS y planificación). No es que la alta espere un poco: es que su espera depende de una tarea que no es la más urgente ni la que la bloquea.
+La **inversión de prioridad** es la situación en que una tarea de alta prioridad espera por una de menor prioridad que, a su vez, es desplazada por otra de prioridad intermedia. Es el sentido de `SE-P22-C004` (sistemas de tiempo real y deadlines) y `SE-P37-C007` (RTOS y planificación). No es que la alta espere un poco: es que su espera depende de una tarea que no es la más urgente ni la que la bloquea.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Retrasa a la tarea más urgente sin que haya carga alta: el sistema puede parece
 
 ## Cómo funciona
 
-`SE-268` describe la secuencia:
+`SE-P22-C004` describe la secuencia:
 
 1. La tarea de baja prioridad L toma un recurso (un mutex).
 2. La de alta prioridad H se libera, necesita el recurso y queda bloqueada.
@@ -21,7 +21,7 @@ Remedio: **herencia de prioridad.** Mientras L bloquea a H, L ejecuta con la pri
 
 ## Ejemplo
 
-`SE-268` plantea tres tareas: H (alta; 2 ms de trabajo y necesita un mutex al empezar), M (media; 8 ms, no usa el mutex) y L (baja; toma el mutex en t = 0 y lo retiene 6 ms de cómputo, más 2 ms después). H se libera en t = 1 ms; M, en un instante variable entre 2 y 10 ms. Sin herencia, si M llega mientras L tiene el mutex, H espera además los 8 ms de M. Con herencia, L corre con la prioridad de H y M no la interrumpe, de modo que la espera de H queda acotada a lo que le quede a L en su sección crítica.
+`SE-P22-C004` plantea tres tareas: H (alta; 2 ms de trabajo y necesita un mutex al empezar), M (media; 8 ms, no usa el mutex) y L (baja; toma el mutex en t = 0 y lo retiene 6 ms de cómputo, más 2 ms después). H se libera en t = 1 ms; M, en un instante variable entre 2 y 10 ms. Sin herencia, si M llega mientras L tiene el mutex, H espera además los 8 ms de M. Con herencia, L corre con la prioridad de H y M no la interrumpe, de modo que la espera de H queda acotada a lo que le quede a L en su sección crítica.
 
 ## Errores y confusiones comunes
 

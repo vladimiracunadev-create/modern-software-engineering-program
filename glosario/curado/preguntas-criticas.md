@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **pregunta crítica** es una pregunta cuya respuesta, si fuera desfavorable, cambiaría o cancelaría la decisión; se prioriza por riesgo y por costo de responderla (SE-124). Es la pregunta sobre un supuesto del que depende toda la idea.
+Una **pregunta crítica** es una pregunta cuya respuesta, si fuera desfavorable, cambiaría o cancelaría la decisión; se prioriza por riesgo y por costo de responderla (SE-P10-C004). Es la pregunta sobre un supuesto del que depende toda la idea.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Contrastar primero lo más riesgoso evita gastar semanas en lo que no podría hu
 
 ## Cómo funciona
 
-No todos los supuestos merecen una prueba. SE-124 define: una pregunta es crítica cuando **una respuesta negativa invalida la idea y no hay cómo compensarla**. Ejemplo de la clase: «¿las docentes autorizarán que el sistema guarde borradores de sus alumnos?». Si la respuesta es no, la propuesta no funciona, y ninguna otra característica lo compensa.
+No todos los supuestos merecen una prueba. SE-P10-C004 define: una pregunta es crítica cuando **una respuesta negativa invalida la idea y no hay cómo compensarla**. Ejemplo de la clase: «¿las docentes autorizarán que el sistema guarde borradores de sus alumnos?». Si la respuesta es no, la propuesta no funciona, y ninguna otra característica lo compensa.
 
 Se ordenan los supuestos con **dos ejes**: **cuánto mueve el resultado** (impacto, medido con la sensibilidad) y **cuán incierto es**. Los de alto impacto y alta incertidumbre se contrastan primero; los de bajo impacto se aceptan sin probar; los de alto impacto y baja incertidumbre se vigilan. El tercer criterio es el **costo de contrastar**: entre dos preguntas críticas, la barata va antes.
 
@@ -20,7 +20,7 @@ Un síntoma de no usarlas: el equipo mide el alcance durante semanas y no avanza
 
 ## Ejemplo
 
-Supuestos: (a) el alcance mensual es de 5.000 docentes (impacto bajo; incierto); (b) las docentes permiten guardar borradores (impacto alto, incierto, barato de preguntar); (c) la conversión de prueba a pago es del 10 % (impacto alto, incierto, caro de contrastar). Orden: primero (b), por barata y letal si falla; después (c) con un experimento de demanda; (a) se acepta con un rango. (Priorización ilustrativa según los ejes de SE-124.)
+Supuestos: (a) el alcance mensual es de 5.000 docentes (impacto bajo; incierto); (b) las docentes permiten guardar borradores (impacto alto, incierto, barato de preguntar); (c) la conversión de prueba a pago es del 10 % (impacto alto, incierto, caro de contrastar). Orden: primero (b), por barata y letal si falla; después (c) con un experimento de demanda; (a) se acepta con un rango. (Priorización ilustrativa según los ejes de SE-P10-C004.)
 
 ## Errores y confusiones comunes
 

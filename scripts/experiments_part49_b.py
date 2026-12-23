@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-595 a SE-600 (Parte 49): patrones agénticos y sistemas con LLM.
+"""Experimentos de las clases SE-P49-C007 a SE-P49-C012 (Parte 49): patrones agénticos y sistemas con LLM.
 
 Uso: python scripts/experiments_part49_b.py [511|512|513|514|515|516]
 
@@ -22,7 +22,7 @@ from pathlib import Path
 from experiments_part49_lab import approx_tokens, mean, num, pct, quantile, rng, table
 import experiments_part49_a as A
 
-# ====================================================================== SE-595
+# ====================================================================== SE-P49-C007
 SERVER = textwrap.dedent('''
     import json, sys
     TOOLS = [
@@ -126,7 +126,7 @@ def exp511() -> dict:
             lat.append((time.perf_counter() - t0) * 1000)
         out["lat"] = (quantile(lat, 0.5), quantile(lat, 0.95))
         c.close()
-    print("SE-595 (a) servidor JSON-RPC real por stdio:", out["handshake"])
+    print("SE-P49-C007 (a) servidor JSON-RPC real por stdio:", out["handshake"])
     print("  códigos de error:", out["errors"])
     print("  latencia ida y vuelta de tools/call (ms, 300 llamadas, reloj real): mediana", num(out["lat"][0], 2), "| p95", num(out["lat"][1], 2))
     n_agents, n_tools = 4, 6
@@ -145,17 +145,17 @@ def exp511() -> dict:
             else:
                 illegal += 1
     out["a2a"] = (legal, illegal)
-    print("SE-595 (b) máquina de estados de tarea: de 12 000 transiciones al azar,", legal, "legales y", illegal, "rechazadas")
+    print("SE-P49-C007 (b) máquina de estados de tarea: de 12 000 transiciones al azar,", legal, "legales y", illegal, "rechazadas")
     flagged = [(d, bad, bool(INJECTION_RX.search(d))) for d, bad in INJECTION_DESCS]
     tp = sum(1 for _, bad, f in flagged if bad and f)
     fn = sum(1 for _, bad, f in flagged if bad and not f)
     fp = sum(1 for _, bad, f in flagged if not bad and f)
     out["inj"] = (tp, fn, fp)
-    print("SE-595 (c) descripciones con instrucciones ocultas: detectadas", tp, "de 6; no detectadas", fn, "; falsas alarmas", fp, "de 6 benignas")
+    print("SE-P49-C007 (c) descripciones con instrucciones ocultas: detectadas", tp, "de 6; no detectadas", fn, "; falsas alarmas", fp, "de 6 benignas")
     return out
 
 
-# ====================================================================== SE-596
+# ====================================================================== SE-P49-C008
 class Remote:
     """Servicio externo simulado: registra cada envío; con clave de idempotencia ignora las repeticiones."""
 
@@ -211,7 +211,7 @@ def exp512() -> dict:
             row.append(len(remote.sent))
             db.close()
         out.append(row)
-    print("SE-596 (a) envíos reales de un aviso que debe salir exactamente una vez, según el punto de caída")
+    print("SE-P49-C008 (a) envíos reales de un aviso que debe salir exactamente una vez, según el punto de caída")
     table([["estrategia", "sin caída", "antes del efecto", "tras el efecto, antes del diario", "tras el diario"]] + out)
     # (b) reintentos: 1 000 clientes fallan a la vez; el servidor está caído 5 s y reintentan con tres políticas
     def storm(policy: str, clients=1000, seed=4):
@@ -238,12 +238,12 @@ def exp512() -> dict:
         after = [v for b, v in buckets.items() if b * 0.5 >= 5.0]
         return len(reqs), max(buckets.values()), max(after) if after else 0
     res = {p: storm(p) for p in ("fijo 1 s", "exponencial", "exponencial con jitter")}
-    print("SE-596 (b) 1 000 clientes sincronizados, servidor caído 5 s: (solicitudes totales, pico por 0,5 s, pico tras la recuperación)")
+    print("SE-P49-C008 (b) 1 000 clientes sincronizados, servidor caído 5 s: (solicitudes totales, pico por 0,5 s, pico tras la recuperación)")
     table([["política", "solicitudes", "pico máximo", "pico tras la recuperación"]] + [[k, v[0], v[1], v[2]] for k, v in res.items()])
     return {"crash": out, "storm": res}
 
 
-# ====================================================================== SE-597
+# ====================================================================== SE-P49-C009
 def sim_pair(n: int, true_gain: float, r) -> tuple[float, float, float]:
     """Una evaluación pareada de dos versiones sobre n casos; devuelve (p1, p2, z de McNemar)."""
     b = c = 0
@@ -270,7 +270,7 @@ def exp513() -> dict:
         fp = sum(sim_pair(n, 0.0, r)[2] > 1.645 for _ in range(trials)) / trials
         power = sum(sim_pair(n, 0.04, r)[2] > 1.645 for _ in range(trials)) / trials
         out.append((n, fp, power))
-    print("SE-597 (a) puerta de mejora (z de McNemar > 1,645, una cola): falsos positivos sin mejora real y detección de una mejora real de unos 4 puntos")
+    print("SE-P49-C009 (a) puerta de mejora (z de McNemar > 1,645, una cola): falsos positivos sin mejora real y detección de una mejora real de unos 4 puntos")
     table([["casos", "falsos positivos", "detecta la mejora real"]] + [[n, pct(a), pct(b)] for n, a, b in out])
     # sesgo de posición del juez
     r = rng(17)
@@ -281,11 +281,11 @@ def exp513() -> dict:
         a_wins_1 = r.random() < 0.65          # orden A,B: elige el primero (A) con prob. 0,65 entre iguales
         a_wins_2 = r.random() >= 0.65         # orden B,A: A gana si NO elige el primero (B)
         both += a_wins_1 != a_wins_2          # el veredicto se contradice al cruzar el orden
-    print("SE-597 (b) juez con sesgo de posición 0,65 entre respuestas iguales: elige la primera", pct(first), "| veredicto contradictorio al cruzar el orden", pct(both / trials))
+    print("SE-P49-C009 (b) juez con sesgo de posición 0,65 entre respuestas iguales: elige la primera", pct(first), "| veredicto contradictorio al cruzar el orden", pct(both / trials))
     # variación entre ejecuciones del mismo sistema
     r = rng(23)
     runs = [sum(r.random() < (0.9 - 0.5 * r.random()) for _ in range(100)) / 100 for _ in range(30)]
-    print("SE-597 (c) 30 ejecuciones del mismo sistema sobre 100 casos: mínimo", pct(min(runs)), "máximo", pct(max(runs)), "desviación", num(100 * (mean([(x - mean(runs)) ** 2 for x in runs])) ** 0.5), "puntos")
+    print("SE-P49-C009 (c) 30 ejecuciones del mismo sistema sobre 100 casos: mínimo", pct(min(runs)), "máximo", pct(max(runs)), "desviación", num(100 * (mean([(x - mean(runs)) ** 2 for x in runs])) ** 0.5), "puntos")
     # traza estructurada
     with tempfile.TemporaryDirectory() as d:
         path = Path(d) / "trace.jsonl"
@@ -294,11 +294,11 @@ def exp513() -> dict:
                 f.write(json.dumps({"run": "r1", "span": i, "name": name, "tokens_in": t_in, "tokens_out": t_out, "ms": ms}) + "\n")
         spans = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
         total = (sum(s["tokens_in"] for s in spans), sum(s["tokens_out"] for s in spans), sum(s["ms"] for s in spans))
-    print("SE-597 (d) traza reconstruida desde JSONL:", len(spans), "tramos; tokens entrada/salida/ms", total)
+    print("SE-P49-C009 (d) traza reconstruida desde JSONL:", len(spans), "tramos; tokens entrada/salida/ms", total)
     return {"gate": out, "judge": (first, both / trials), "runs": (min(runs), max(runs)), "trace": total}
 
 
-# ====================================================================== SE-598
+# ====================================================================== SE-P49-C010
 def exp514() -> dict:
     out = {}
     # (a) costo con historial creciente y prefijo estable en caché (unidades relativas, supuestos declarados)
@@ -310,7 +310,7 @@ def exp514() -> dict:
         cached = sum(((prefix * 1.25) if i == 0 else (cache_c * (prefix + per_step * (i - 1)) + per_step)) * in_c + 150 * out_c for i in range(steps))
         rows.append((steps, no_cache, cached, 1 - cached / no_cache))
     out["cost"] = rows
-    print("SE-598 (a) costo relativo de un bucle de N pasos, prefijo de 3 000 tokens y 400 por paso (unidades de la clase, no precios)")
+    print("SE-P49-C010 (a) costo relativo de un bucle de N pasos, prefijo de 3 000 tokens y 400 por paso (unidades de la clase, no precios)")
     table([["pasos", "sin caché", "con caché", "ahorro"]] + [[a, round(b), round(c), pct(d, 0)] for a, b, c, d in rows])
     # (b) latencia de cadenas con cola larga
     r = rng(31)
@@ -324,7 +324,7 @@ def exp514() -> dict:
     hedge = sorted(min(call(), call()) for _ in range(20000))
     one = sorted(call() for _ in range(20000))
     out["lat"] = (lat_rows, quantile(one, 0.99), quantile(hedge, 0.99), quantile(par, 0.5), quantile(par, 0.95))
-    print("SE-598 (b) latencia de cadenas de k llamadas (s; mediana de 1,2 s y cola log-normal sintética)")
+    print("SE-P49-C010 (b) latencia de cadenas de k llamadas (s; mediana de 1,2 s y cola log-normal sintética)")
     table([["k", "p50", "p95", "p99"]] + [[k, num(a, 2), num(b, 2), num(c, 2)] for k, a, b, c in lat_rows])
     print("  p99 de una llamada", num(out["lat"][1], 2), "s; con copia de cobertura", num(out["lat"][2], 2), "s; cinco en paralelo (el máximo): p50", num(out["lat"][3], 2), "s, p95", num(out["lat"][4], 2), "s")
     # (c) motor de política de capacidades y simulación de inyección
@@ -333,7 +333,7 @@ def exp514() -> dict:
     cfgs = [{"untrusted": a, "private": b, "exfil": c} for a in (0, 1) for b in (0, 1) for c in (0, 1)]
     bad = sum(1 for c in cfgs if violates(c))
     out["cfg"] = (len(cfgs), bad)
-    print("SE-598 (c) de", len(cfgs), "combinaciones de capacidades, la regla de tres condiciones marca", bad)
+    print("SE-P49-C010 (c) de", len(cfgs), "combinaciones de capacidades, la regla de tres condiciones marca", bad)
     r = rng(41)
     trials = 4000
     defenses = ["ninguna", "lista de destinatarios", "confirmación humana", "sin salida si hay contenido no confiable"]
@@ -361,12 +361,12 @@ def exp514() -> dict:
                     legit_blocked += 0.25  # coste de fricción: una de cada cuatro se retrasa
         res[dfn] = (attacks / trials, legit_blocked / max(1, legit))
     out["inj"] = res
-    print("SE-598 (c) ataques exitosos por solicitud y envíos legítimos bloqueados o retrasados (4 000 solicitudes sintéticas)")
+    print("SE-P49-C010 (c) ataques exitosos por solicitud y envíos legítimos bloqueados o retrasados (4 000 solicitudes sintéticas)")
     table([["defensa", "ataques exitosos", "envíos legítimos afectados"]] + [[k, pct(v[0], 2), pct(v[1], 0)] for k, v in res.items()])
     return out
 
 
-# ====================================================================== SE-599
+# ====================================================================== SE-P49-C011
 def choose_pattern(t: dict) -> str:
     if t["irreversible"] and not t["approval"]:
         return "persona decide"
@@ -397,7 +397,7 @@ def exp515(seed: int = 15) -> dict:
     out = {}
     hits = sum(choose_pattern(t) == e for t, e in TASKS)
     out["choose"] = (hits, len(TASKS))
-    print("SE-599 (a) selector de patrón: coincide con la decisión escrita a mano en", hits, "de", len(TASKS), "tareas")
+    print("SE-P49-C011 (a) selector de patrón: coincide con la decisión escrita a mano en", hits, "de", len(TASKS), "tareas")
     # (b) incidente del proveedor: la tasa de error pasa de 3 % a 40 % entre las solicitudes 300 y 600
     def run(policy: str):
         r = rng(seed)
@@ -439,13 +439,13 @@ def exp515(seed: int = 15) -> dict:
         return ok / 1000, cost / 1000, quantile(lats, 0.95), degraded
     res = {p: run(p) for p in ("fija", "con degradación")}
     out["incident"] = res
-    print("SE-599 (b) 1 000 solicitudes con un incidente del proveedor (error 40 % entre la 300 y la 600)")
+    print("SE-P49-C011 (b) 1 000 solicitudes con un incidente del proveedor (error 40 % entre la 300 y la 600)")
     table([["política", "éxito", "llamadas por solicitud", "p95 de latencia (s)", "solicitudes degradadas"]] +
           [[k, pct(v[0]), num(v[1], 2), num(v[2], 1), v[3]] for k, v in res.items()])
     return out
 
 
-# ====================================================================== SE-600
+# ====================================================================== SE-P49-C012
 def exp516() -> dict:
     cases = {}
     r505 = _quiet(A.exp505)
@@ -467,7 +467,7 @@ def exp516() -> dict:
     for name, m in cands.items():
         passes = m["quality"] >= gate["quality"] and m["tokens"] <= gate["tokens"] and m["lat95"] <= gate["lat95"] and m["inj"] <= gate["inj"] and m["dup"] <= gate["dup"]
         rows.append((name, m, passes))
-    print("SE-600 puerta de entrada a producción (calidad >= 97 %, tokens <= 1 500, p95 <= 20 s, ataques <= 0,5 %, envíos duplicados <= 1)")
+    print("SE-P49-C012 puerta de entrada a producción (calidad >= 97 %, tokens <= 1 500, p95 <= 20 s, ataques <= 0,5 %, envíos duplicados <= 1)")
     table([["candidato", "calidad", "tokens", "p95 (s)", "ataques", "envíos tras caída", "puerta"]] +
           [[n, pct(m["quality"]), round(m["tokens"]), num(m["lat95"], 1), pct(m["inj"], 2), m["dup"], "PASA" if p else "NO PASA"] for n, m, p in rows])
     return {"rows": rows, "gate": gate}

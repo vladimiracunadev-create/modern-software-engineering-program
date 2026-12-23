@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **habilidad** (*skill*) es un conjunto de instrucciones, a veces con scripts y documentos de apoyo, empaquetado con una descripción, que el agente carga cuando la tarea lo pide. Es la definición de `SE-570`. En Claude Code, una habilidad es un directorio con un archivo `SKILL.md` cuyo encabezado incluye un nombre y una descripción.
+Una **habilidad** (*skill*) es un conjunto de instrucciones, a veces con scripts y documentos de apoyo, empaquetado con una descripción, que el agente carga cuando la tarea lo pide. Es la definición de `SE-P47-C006`. En Claude Code, una habilidad es un directorio con un archivo `SKILL.md` cuyo encabezado incluye un nombre y una descripción.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ El mecanismo crea otro problema: la **selección** depende de la descripción. U
 
 ## Ejemplo
 
-`SE-570` (escenario hipotético, sin datos reales): el equipo de *Avisos* reduce las habilidades cargadas al arrancar a las seis que usa el proyecto, reescribe sus descripciones con frases de activación y quita el solape entre dos de ellas.
+`SE-P47-C006` (escenario hipotético, sin datos reales): el equipo de *Avisos* reduce las habilidades cargadas al arrancar a las seis que usa el proyecto, reescribe sus descripciones con frases de activación y quita el solape entre dos de ellas.
 
 ## Errores y confusiones comunes
 

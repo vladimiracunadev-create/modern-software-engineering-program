@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **retrospectiva** es una reunión periódica para examinar cómo trabajó el equipo y acordar cambios que puedan evaluarse (SE-190). Es la práctica con la que un equipo inspecciona su propio método. No debe confundirse con la retrospectiva basada en evidencia (una variante que el programa trata aparte) ni con el postmortem de un incidente, que examina un evento concreto.
+La **retrospectiva** es una reunión periódica para examinar cómo trabajó el equipo y acordar cambios que puedan evaluarse (SE-P15-C010). Es la práctica con la que un equipo inspecciona su propio método. No debe confundirse con la retrospectiva basada en evidencia (una variante que el programa trata aparte) ni con el postmortem de un incidente, que examina un evento concreto.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Es el lugar donde el equipo decide qué probar para mejorar. Sin una pausa delib
 
 ## Cómo funciona
 
-SE-190 dice que su valor no está en el formato (hay muchos) sino en **tres propiedades**:
+SE-P15-C010 dice que su valor no está en el formato (hay muchos) sino en **tres propiedades**:
 
 1. **Parte de datos y hechos**, no de impresiones: el tablero de flujo, las métricas y la hoja de acciones previas.
 2. **Termina con pocos cambios concretos**: uno o dos, no veinte.
@@ -18,11 +18,11 @@ SE-190 dice que su valor no está en el formato (hay muchos) sino en **tres prop
 
 La causa de cada propiedad es práctica. Sin datos, las impresiones recientes dominan. Con muchos cambios, ninguno se hace. Sin revisión de los previos, el equipo acumula intenciones sin saber si sirven. Y por eso la clase dice que lo que una retrospectiva produce se mide por **los cambios que ocurren después**, no por la calidad de la conversación.
 
-Un riesgo que SE-190 señala es que solo salgan causas externas, por falta de seguridad para hablar de las internas; se corrige facilitando de forma que no se busque culpables.
+Un riesgo que SE-P15-C010 señala es que solo salgan causas externas, por falta de seguridad para hablar de las internas; se corrige facilitando de forma que no se busque culpables.
 
 ## Ejemplo
 
-El equipo de la plataforma de entregas rediseña su retrospectiva (SE-190). Antes de la reunión, quien facilita prepara el tablero de la clase SE-189 y la hoja de acciones previas con su estado. La reunión dedica diez minutos a evaluar el cambio anterior con su señal; 20 a identificar qué parte del sistema produce el plazo largo (con la cola y la ley de Little como lentes); y 15 a elegir una acción, máximo dos. Al final queda una acción con responsable, fecha y la señal con la que se evaluará.
+El equipo de la plataforma de entregas rediseña su retrospectiva (SE-P15-C010). Antes de la reunión, quien facilita prepara el tablero de la clase SE-P15-C009 y la hoja de acciones previas con su estado. La reunión dedica diez minutos a evaluar el cambio anterior con su señal; 20 a identificar qué parte del sistema produce el plazo largo (con la cola y la ley de Little como lentes); y 15 a elegir una acción, máximo dos. Al final queda una acción con responsable, fecha y la señal con la que se evaluará.
 
 ## Errores y confusiones comunes
 

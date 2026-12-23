@@ -1,4 +1,4 @@
-"""Figures for SE-343 to SE-348 (architectural styles: runs of real CPython code and seeded models over the Avisos case; Windows CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P28-C007 to SE-P28-C012 (architectural styles: runs of real CPython code and seeded models over the Avisos case; Windows CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -9,7 +9,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9; los recuen
 MODELO = "Modelo con parámetros del autor y semilla fija 44; muestra un mecanismo, no mide un sistema real."
 
 
-# ---------------------------------------------------------------- SE-343
+# ---------------------------------------------------------------- SE-P28-C007
 def se535_cola_central() -> Fig:
     xs = [5, 10, 15, 20, 24]
     return line_chart(
@@ -45,7 +45,7 @@ def se535_derivas() -> Fig:
         note_kind="teal", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-344
+# ---------------------------------------------------------------- SE-P28-C008
 def se536_reubicacion() -> Fig:
     return grouped_bars(
         "Pasar de 8 a 9 celdas con 100 000 inquilinos: cuántos cambian de celda según la función de asignación",
@@ -76,7 +76,7 @@ def se536_costo_de_celdas() -> Fig:
         note_kind="coral", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-345
+# ---------------------------------------------------------------- SE-P28-C009
 def se537_linter() -> Fig:
     return grouped_bars(
         "Un linter de cuatro señales de 12-factor sobre una aplicación con defectos y su versión corregida",
@@ -108,7 +108,7 @@ def se537_desechabilidad() -> Fig:
         note_kind="teal", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-346
+# ---------------------------------------------------------------- SE-P28-C010
 def se538_divergencias() -> Fig:
     return grouped_bars(
         "Módulo heredado y módulo nuevo ejecutados sobre las mismas 20 000 peticiones: divergencias por causa",
@@ -143,7 +143,7 @@ def se538_escalones() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-347
+# ---------------------------------------------------------------- SE-P28-C011
 def se539_escenarios() -> Fig:
     return heatmap(
         "Seis escenarios de calidad de Avisos con su medida y su importancia en dos contextos",
@@ -178,7 +178,7 @@ def se539_sensibilidad() -> Fig:
         note_kind="coral", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-348
+# ---------------------------------------------------------------- SE-P28-C012
 def se540_lint_de_adr() -> Fig:
     names = ["Sección Contexto", "Sección Decisión", "Sección Alternativas", "Sección Consecuencias", "Sección Reversibilidad", "Sección Disparador de revisión",
              "Sección Evidencia", "Al menos 2 alternativas con motivo", "Consecuencia negativa declarada", "Criterio medible", "Disparador numérico"]
@@ -214,22 +214,22 @@ def se540_ciclo_de_decision() -> Fig:
 
 
 FIGURES = {
-    "se-343-cola-central.svg": se535_cola_central,
-    "se-343-personas-necesarias.svg": se535_personas_necesarias,
-    "se-343-derivas.svg": se535_derivas,
-    "se-344-reubicacion.svg": se536_reubicacion,
-    "se-344-radio.svg": se536_radio,
-    "se-344-costo-de-celdas.svg": se536_costo_de_celdas,
-    "se-345-linter.svg": se537_linter,
-    "se-345-sesiones.svg": se537_sesiones,
-    "se-345-desechabilidad.svg": se537_desechabilidad,
-    "se-346-divergencias.svg": se538_divergencias,
-    "se-346-modo-sombra.svg": se538_modo_sombra,
-    "se-346-escalones.svg": se538_escalones,
-    "se-347-escenarios.svg": se539_escenarios,
-    "se-347-candidatos.svg": se539_candidatos,
-    "se-347-sensibilidad.svg": se539_sensibilidad,
-    "se-348-lint-de-adr.svg": se540_lint_de_adr,
-    "se-348-funcion-de-aptitud.svg": se540_funcion_de_aptitud,
-    "se-348-ciclo-de-decision.svg": se540_ciclo_de_decision,
+    "se-p28-c007-cola-central.svg": se535_cola_central,
+    "se-p28-c007-personas-necesarias.svg": se535_personas_necesarias,
+    "se-p28-c007-derivas.svg": se535_derivas,
+    "se-p28-c008-reubicacion.svg": se536_reubicacion,
+    "se-p28-c008-radio.svg": se536_radio,
+    "se-p28-c008-costo-de-celdas.svg": se536_costo_de_celdas,
+    "se-p28-c009-linter.svg": se537_linter,
+    "se-p28-c009-sesiones.svg": se537_sesiones,
+    "se-p28-c009-desechabilidad.svg": se537_desechabilidad,
+    "se-p28-c010-divergencias.svg": se538_divergencias,
+    "se-p28-c010-modo-sombra.svg": se538_modo_sombra,
+    "se-p28-c010-escalones.svg": se538_escalones,
+    "se-p28-c011-escenarios.svg": se539_escenarios,
+    "se-p28-c011-candidatos.svg": se539_candidatos,
+    "se-p28-c011-sensibilidad.svg": se539_sensibilidad,
+    "se-p28-c012-lint-de-adr.svg": se540_lint_de_adr,
+    "se-p28-c012-funcion-de-aptitud.svg": se540_funcion_de_aptitud,
+    "se-p28-c012-ciclo-de-decision.svg": se540_ciclo_de_decision,
 }

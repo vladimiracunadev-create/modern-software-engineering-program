@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **invalidación** (de la caché) es la eliminación o actualización de una entrada de la caché cuando cambia el dato de origen (`SE-356`). Es la política que mantiene fresca la caché al escribir, en contraste con esperar a que las entradas expiren por su TTL.
+La **invalidación** (de la caché) es la eliminación o actualización de una entrada de la caché cuando cambia el dato de origen (`SE-P29-C008`). Es la política que mantiene fresca la caché al escribir, en contraste con esperar a que las entradas expiren por su TTL.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una caché mejora la latencia y descarga al origen, pero guarda copias que puede
 
 ## Cómo funciona
 
-`SE-356` explica por qué invalidar al escribir mantiene la caché fresca sin renunciar a los aciertos, y por qué es difícil por tres razones:
+`SE-P29-C008` explica por qué invalidar al escribir mantiene la caché fresca sin renunciar a los aciertos, y por qué es difícil por tres razones:
 
 1. **Una escritura puede afectar a muchas claves**: un cambio en un curso afecta a las listas de todos sus estudiantes; hay que saber cuáles invalidar.
 2. **La orden de invalidación puede perderse o llegar tarde** en un sistema distribuido.
@@ -22,7 +22,7 @@ La invalidación masiva (de muchas claves a la vez) puede provocar una estampida
 
 ## Ejemplo
 
-Un curso cambia su nombre. Se invalida la entrada del curso, pero también las listas de estudiantes que lo incluyen. Un lector que había empezado a leer antes de la escritura termina después de la invalidación y rellena la caché con el nombre viejo. Si cada valor lleva versión, el relleno de la versión vieja se descarta; si además hay TTL, el daño tiene fin aunque falle algo. Ejemplo de `SE-356`.
+Un curso cambia su nombre. Se invalida la entrada del curso, pero también las listas de estudiantes que lo incluyen. Un lector que había empezado a leer antes de la escritura termina después de la invalidación y rellena la caché con el nombre viejo. Si cada valor lleva versión, el relleno de la versión vieja se descarta; si además hay TTL, el daño tiene fin aunque falle algo. Ejemplo de `SE-P29-C008`.
 
 ## Errores y confusiones comunes
 

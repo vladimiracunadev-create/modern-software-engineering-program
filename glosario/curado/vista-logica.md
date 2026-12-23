@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **vista lógica** es la vista arquitectónica que muestra módulos o componentes y las dependencias *permitidas* entre ellos (`SE-326`). Responde a la pregunta «¿qué puedo cambiar sin romper a quién?» y gobierna la modificabilidad.
+La **vista lógica** es la vista arquitectónica que muestra módulos o componentes y las dependencias *permitidas* entre ellos (`SE-P27-C002`). Responde a la pregunta «¿qué puedo cambiar sin romper a quién?» y gobierna la modificabilidad.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un diagrama de módulos suele leerse como una descripción del sistema, pero des
 
 ## Cómo funciona
 
-`SE-326` señala el defecto característico de la vista lógica: **declara lo permitido, no lo que ocurre**. Con el tiempo, el código acumula dependencias que nadie dibujó: un módulo importa algo de otro por comodidad, y el diagrama sigue mostrando las flechas originales. La vista deja de ser un mapa fiel y pasa a ser una ilusión de orden.
+`SE-P27-C002` señala el defecto característico de la vista lógica: **declara lo permitido, no lo que ocurre**. Con el tiempo, el código acumula dependencias que nadie dibujó: un módulo importa algo de otro por comodidad, y el diagrama sigue mostrando las flechas originales. La vista deja de ser un mapa fiel y pasa a ser una ilusión de orden.
 
 La corrección es tratarla como una regla comprobable: comparar con las dependencias reales del código (un comprobador de importaciones) o con las trazas de ejecución en cada cambio. Hay dos señales de desajuste:
 
@@ -21,7 +21,7 @@ Se relaciona con el monolito modular, que impone justo esta clase de regla con u
 
 ## Ejemplo
 
-La vista lógica dice que Avisos puede depender de Entregas pero no de Calificaciones. Un comprobador recorre las importaciones y detecta que Avisos importa una función interna de Calificaciones, una arista que nadie dibujó. La integración falla hasta que se corrige. Aplicación del principio de `SE-326`.
+La vista lógica dice que Avisos puede depender de Entregas pero no de Calificaciones. Un comprobador recorre las importaciones y detecta que Avisos importa una función interna de Calificaciones, una arista que nadie dibujó. La integración falla hasta que se corrige. Aplicación del principio de `SE-P27-C002`.
 
 ## Errores y confusiones comunes
 

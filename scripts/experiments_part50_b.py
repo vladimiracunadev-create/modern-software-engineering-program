@@ -1,4 +1,4 @@
-"""Experimentos de SE-607 a SE-612 (Parte 50): despliegue, monitoreo, seguridad, gobierno, taller y proyecto.
+"""Experimentos de SE-P50-C007 a SE-P50-C012 (Parte 50): despliegue, monitoreo, seguridad, gobierno, taller y proyecto.
 
 Uso: python scripts/experiments_part50_b.py [559|560|561|562|563|564]
 
@@ -24,7 +24,7 @@ def brier(y, p):
     return float(np.mean((p - y) ** 2))
 
 
-# ====================================================================== SE-607
+# ====================================================================== SE-P50-C007
 def e559():
     # incumbente: logística entrenada con el periodo antiguo; candidato: boosting con el periodo reciente
     Xo, yo, _ = L.make_data(8000, 71)
@@ -112,7 +112,7 @@ def e559():
         print(f"Entrada con 5 columnas rechazada por el modelo: {type(ex).__name__}")
 
 
-# ====================================================================== SE-608
+# ====================================================================== SE-P50-C008
 def psi(a, b, bins=10):
     edges = np.quantile(a, np.linspace(0, 1, bins + 1)); edges[0], edges[-1] = -np.inf, np.inf
     ea = np.histogram(a, edges)[0] / len(a); eb = np.histogram(b, edges)[0] / len(b)
@@ -196,7 +196,7 @@ def e560():
     print(table(["Política", "Reentrenamientos", "AUC medio semanas 9-52", "AUC mínimo", "AUC medio últimas 12 semanas"], rows))
 
 
-# ====================================================================== SE-609
+# ====================================================================== SE-P50-C009
 def e561():
     X, y, _ = L.make_data(30000, 91)
     Xt, yt, _ = L.make_data(10000, 92)
@@ -308,7 +308,7 @@ def e561():
     print("Por tipo: unidad", int(caught[badidx[:250]].sum()), "/250; nulo", int(caught[badidx[250:500]].sum()), "/250; rango", int(caught[badidx[500:750]].sum()), "/250; horas diminutas", int(caught[badidx[750:]].sum()), "/250")
 
 
-# ====================================================================== SE-610
+# ====================================================================== SE-P50-C010
 def e562():
     # 1. triaje provisional de casos de uso: reglas simples de ejemplo (no es una clasificación jurídica)
     systems = [
@@ -393,7 +393,7 @@ def e562():
     print(f"Tamaño medio de un registro serializado: {np.mean([len(json.dumps(e)) for e, _ in ch]):.0f} bytes; para 20000 decisiones diarias: {np.mean([len(json.dumps(e)) for e, _ in ch])*20000/1e6:.1f} MB/día")
 
 
-# ====================================================================== SE-611
+# ====================================================================== SE-P50-C011
 def e563():
     hours = 14 * 24
     per = 400
@@ -476,7 +476,7 @@ def psi_(a, b, bins=10):
     return float(np.sum((eb - ea) * np.log(eb / ea)))
 
 
-# ====================================================================== SE-612
+# ====================================================================== SE-P50-C012
 CARD_FIELDS = ["uso_previsto", "uso_no_previsto", "datos", "metricas", "metricas_por_grupo", "limitaciones", "version_y_huella", "dueño", "fecha", "contacto"]
 
 
@@ -581,4 +581,4 @@ def e564():
 EXPERIMENTS = {"559": e559, "560": e560, "561": e561, "562": e562, "563": e563, "564": e564}
 
 if __name__ == "__main__":
-    raise SystemExit(L.run_cli(EXPERIMENTS, "Parte 50 B: SE-607 a SE-612 (datos sintéticos de Avisos-ML, semilla 46)"))
+    raise SystemExit(L.run_cli(EXPERIMENTS, "Parte 50 B: SE-P50-C007 a SE-P50-C012 (datos sintéticos de Avisos-ML, semilla 46)"))

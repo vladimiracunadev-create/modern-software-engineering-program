@@ -1,4 +1,4 @@
-"""Figures for SE-001 and SE-002."""
+"""Figures for SE-P00-C001 and SE-P00-C002."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -175,10 +175,10 @@ def se002_lotes() -> Fig:
 
 
 FIGURES = {
-    "se-001-fronteras.svg": se001_fronteras,
-    "se-001-solicitud-extremo-a-extremo.svg": se001_solicitud,
-    "se-001-decidir-frontera.svg": se001_decidir,
-    "se-002-canales-de-coordinacion.svg": se002_canales,
-    "se-002-cadena-causal.svg": se002_cadena,
-    "se-002-lote-vs-integracion.svg": se002_lotes,
+    "se-p00-c001-fronteras.svg": se001_fronteras,
+    "se-p00-c001-solicitud-extremo-a-extremo.svg": se001_solicitud,
+    "se-p00-c001-decidir-frontera.svg": se001_decidir,
+    "se-p00-c002-canales-de-coordinacion.svg": se002_canales,
+    "se-p00-c002-cadena-causal.svg": se002_cadena,
+    "se-p00-c002-lote-vs-integracion.svg": se002_lotes,
 }

@@ -55,11 +55,11 @@ Al finalizar podrás defender una plataforma mínima con su matriz de responsabi
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2, en el mismo equipo de 8 hilos lógicos. Los datos son **sintéticos** y las semillas están fijadas: las salidas de las simulaciones y los cálculos fueron idénticas en ambos sistemas en todas las cifras. Hay dos tipos de excepción, ambos del entorno y no del método. Los tiempos de `SE-398` (arranque de un hilo y de procesos, interferencia entre procesos) y de `SE-400` (arranque de un intérprete con módulos) son mediciones reales: cambian de una ejecución a otra y entre sistemas, se publican con su mediana y su rango y se leen como órdenes de magnitud. Y las sumas de comprobación de `SE-408` coinciden entre Windows y Ubuntu solo cuando el archivo normaliza también el campo que registra el sistema que lo creó. Todo el código usa solo la biblioteca estándar.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2, en el mismo equipo de 8 hilos lógicos. Los datos son **sintéticos** y las semillas están fijadas: las salidas de las simulaciones y los cálculos fueron idénticas en ambos sistemas en todas las cifras. Hay dos tipos de excepción, ambos del entorno y no del método. Los tiempos de `SE-P33-C002` (arranque de un hilo y de procesos, interferencia entre procesos) y de `SE-P33-C004` (arranque de un intérprete con módulos) son mediciones reales: cambian de una ejecución a otra y entre sistemas, se publican con su mediana y su rango y se leen como órdenes de magnitud. Y las sumas de comprobación de `SE-P33-C012` coinciden entre Windows y Ubuntu solo cuando el archivo normaliza también el campo que registra el sistema que lo creó. Todo el código usa solo la biblioteca estándar.
 
-Los experimentos son: una matriz de 12 capas por modelo de servicio, la exposición anual a vulnerabilidades con las mismas 127 vulnerabilidades en cuatro modelos y la probabilidad de dejar un ajuste mal configurado según el número de ajustes (`SE-397`); el arranque de un hilo y de tres tipos de proceso, la densidad de instancias según el sobrecoste de cada unidad y el trabajo por proceso con 1 a 16 procesos que consumen CPU (`SE-398`); tres políticas de ubicación con cuatro órdenes de llegada en 19 nodos con el 91 % de la CPU ocupada, las réplicas ausentes según el intervalo de un controlador con el retroceso de reinicios y la probabilidad de saturar un nodo según la sobreasignación (`SE-399`); los arranques en frío con cinco tasas y cuatro plazos de inactividad, el arranque de un proceso con cuatro conjuntos de módulos y los efectos repetidos de 976 reentregas con cinco ventanas de deduplicación (`SE-400`); los saltos hasta la base de datos tras cada una de 127 reglas posibles, cuatro estilos de política en 25 roles y cinco reglas de un detector sobre 260 cadenas (`SE-401`); la deriva que ve un plan con y sin refresco, todas las intercalaciones de dos y tres aplicaciones sobre un estado y el camino crítico de un grafo de 60 recursos (`SE-402`); el alcance de un error con tres estructuras de cuentas, la divergencia entre preproducción y producción con y sin promoción y las combinaciones tóxicas de 40 roles (`SE-403`); seis políticas de escalado sobre siete días de tráfico con picos, una cola de un servidor con cinco utilizaciones y el costo con siete niveles de compromiso (`SE-404`); cinco composiciones de disponibilidad de dos proveedores verificadas con 35 millones de horas simuladas, las funciones comunes de tres proveedores ficticios y el tiempo y el costo de mover datos (`SE-405`); la creación de un servicio con 23 y con 5 pasos, una cola de soporte con cuatro fracciones de adopción y un verificador de ocho reglas sobre 150 descriptores (`SE-406`); doce cortes de la creación de un entorno de carpetas locales con tres estrategias de estado, 5 000 órdenes de destrucción y un barrido por etiqueta con tres coberturas (`SE-407`); y cinco variantes de construcción de un paquete en dos sistemas, un validador con 208 mutaciones y el gasto de 500 meses con entornos olvidados (`SE-408`).
+Los experimentos son: una matriz de 12 capas por modelo de servicio, la exposición anual a vulnerabilidades con las mismas 127 vulnerabilidades en cuatro modelos y la probabilidad de dejar un ajuste mal configurado según el número de ajustes (`SE-P33-C001`); el arranque de un hilo y de tres tipos de proceso, la densidad de instancias según el sobrecoste de cada unidad y el trabajo por proceso con 1 a 16 procesos que consumen CPU (`SE-P33-C002`); tres políticas de ubicación con cuatro órdenes de llegada en 19 nodos con el 91 % de la CPU ocupada, las réplicas ausentes según el intervalo de un controlador con el retroceso de reinicios y la probabilidad de saturar un nodo según la sobreasignación (`SE-P33-C003`); los arranques en frío con cinco tasas y cuatro plazos de inactividad, el arranque de un proceso con cuatro conjuntos de módulos y los efectos repetidos de 976 reentregas con cinco ventanas de deduplicación (`SE-P33-C004`); los saltos hasta la base de datos tras cada una de 127 reglas posibles, cuatro estilos de política en 25 roles y cinco reglas de un detector sobre 260 cadenas (`SE-P33-C005`); la deriva que ve un plan con y sin refresco, todas las intercalaciones de dos y tres aplicaciones sobre un estado y el camino crítico de un grafo de 60 recursos (`SE-P33-C006`); el alcance de un error con tres estructuras de cuentas, la divergencia entre preproducción y producción con y sin promoción y las combinaciones tóxicas de 40 roles (`SE-P33-C007`); seis políticas de escalado sobre siete días de tráfico con picos, una cola de un servidor con cinco utilizaciones y el costo con siete niveles de compromiso (`SE-P33-C008`); cinco composiciones de disponibilidad de dos proveedores verificadas con 35 millones de horas simuladas, las funciones comunes de tres proveedores ficticios y el tiempo y el costo de mover datos (`SE-P33-C009`); la creación de un servicio con 23 y con 5 pasos, una cola de soporte con cuatro fracciones de adopción y un verificador de ocho reglas sobre 150 descriptores (`SE-P33-C010`); doce cortes de la creación de un entorno de carpetas locales con tres estrategias de estado, 5 000 órdenes de destrucción y un barrido por etiqueta con tres coberturas (`SE-P33-C011`); y cinco variantes de construcción de un paquete en dos sistemas, un validador con 208 mutaciones y el gasto de 500 meses con entornos olvidados (`SE-P33-C012`).
 
-Los parámetros (los 12 niveles de responsabilidad, las medianas de remedio de 3, 10 y 21 días, los 300, 120, 45 y 14 ajustes y el 1 y el 2 % de error por ajuste, el sobrecoste de 30 y 1 024 MiB, los 150 pods y los 19 nodos, el arranque de 7 s y el 0,2 % de fallo por segundo, la distribución del uso de recursos, las llegadas de Poisson y el 5 % de reentregas, los 13 nodos de la red y sus 17 flujos, los 25 roles y las 60 acciones, los 80 secretos y 180 señuelos, las duraciones de 5 a 120 s, los 24 recursos y el 5 % de acciones comodín, el 99,95 % de disponibilidad, los 23 y 5 pasos con el 2 % de error, las 0,3 y 2,0 solicitudes por servicio, los doce recursos con sus dependencias, el 15 % de entornos olvidados y todos los precios) son supuestos del autor, no datos de una plataforma, una organización, un proveedor ni de personas reales. Los precios no son tarifas de ningún proveedor y no se compara ninguna oferta. Los tres proveedores de `SE-405` son ficticios. El detector de secretos, el verificador de políticas y el validador de paquetes se escribieron conociendo los datos con que se evalúan: su exactitud real es desconocida. Los «secretos» son cadenas aleatorias que no abren nada. Los modelos de planificador, de bucle de reconciliación, de evaluación de permisos, de estado y de cola son versiones simplificadas del autor y no reproducen Kubernetes, Terraform, OpenTofu ni el motor de políticas de ningún proveedor. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún proveedor de nube, orquestador, contenedor, máquina virtual, función sin servidores, red real, herramienta de infraestructura como código ni cuenta de nadie; no se midió latencia de red, costo, tiempo de un despliegue real ni disponibilidad de un servicio; y no se evaluó ningún contrato, norma ni regulación. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-408` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes. Las ampliaciones añaden un modelo de movimiento lateral con cuatro reglas de red (`SE-401`) y una medición del SCI de dos implementaciones con supuestos declarados (`SE-404`).
+Los parámetros (los 12 niveles de responsabilidad, las medianas de remedio de 3, 10 y 21 días, los 300, 120, 45 y 14 ajustes y el 1 y el 2 % de error por ajuste, el sobrecoste de 30 y 1 024 MiB, los 150 pods y los 19 nodos, el arranque de 7 s y el 0,2 % de fallo por segundo, la distribución del uso de recursos, las llegadas de Poisson y el 5 % de reentregas, los 13 nodos de la red y sus 17 flujos, los 25 roles y las 60 acciones, los 80 secretos y 180 señuelos, las duraciones de 5 a 120 s, los 24 recursos y el 5 % de acciones comodín, el 99,95 % de disponibilidad, los 23 y 5 pasos con el 2 % de error, las 0,3 y 2,0 solicitudes por servicio, los doce recursos con sus dependencias, el 15 % de entornos olvidados y todos los precios) son supuestos del autor, no datos de una plataforma, una organización, un proveedor ni de personas reales. Los precios no son tarifas de ningún proveedor y no se compara ninguna oferta. Los tres proveedores de `SE-P33-C009` son ficticios. El detector de secretos, el verificador de políticas y el validador de paquetes se escribieron conociendo los datos con que se evalúan: su exactitud real es desconocida. Los «secretos» son cadenas aleatorias que no abren nada. Los modelos de planificador, de bucle de reconciliación, de evaluación de permisos, de estado y de cola son versiones simplificadas del autor y no reproducen Kubernetes, Terraform, OpenTofu ni el motor de políticas de ningún proveedor. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún proveedor de nube, orquestador, contenedor, máquina virtual, función sin servidores, red real, herramienta de infraestructura como código ni cuenta de nadie; no se midió latencia de red, costo, tiempo de un despliegue real ni disponibilidad de un servicio; y no se evaluó ningún contrato, norma ni regulación. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P33-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes. Las ampliaciones añaden un modelo de movimiento lateral con cuatro reglas de red (`SE-P33-C005`) y una medición del SCI de dos implementaciones con supuestos declarados (`SE-P33-C008`).
 
 ## Guía razonada clase por clase
 
@@ -67,83 +67,83 @@ La plataforma de entregas mantiene un caso, una pregunta y un paquete estables m
 
 ### Bloque 1 — Delegar y aislar
 
-#### SE-397 — IaaS, PaaS, SaaS y responsabilidad compartida
+#### SE-P33-C001 — IaaS, PaaS, SaaS y responsabilidad compartida
 
 Delegar la operación no es delegar la responsabilidad por los datos, la identidad ni la configuración. La clase construye una matriz de 12 capas por modelo, simula cuánto cambia la exposición a vulnerabilidades según quién parchea cada capa y calcula la probabilidad de dejar al menos un ajuste mal configurado según cuántos se poseen.
 
-El estudiante entrega la matriz de responsabilidades de las piezas de la plataforma con fuente y dueño por celda. `SE-398` pregunta qué hay bajo cada servicio: cómo se aíslan una máquina virtual, un contenedor y un proceso.
+El estudiante entrega la matriz de responsabilidades de las piezas de la plataforma con fuente y dueño por celda. `SE-P33-C002` pregunta qué hay bajo cada servicio: cómo se aíslan una máquina virtual, un contenedor y un proceso.
 
-#### SE-398 — Máquinas virtuales, contenedores y aislamiento
+#### SE-P33-C002 — Máquinas virtuales, contenedores y aislamiento
 
 Cada frontera comparte algo distinto con su vecino. La clase mide el arranque real de un hilo y de procesos con y sin dependencias, calcula cuántas instancias caben según el sobrecoste de cada unidad y observa cómo procesos que consumen CPU se quitan trabajo entre sí.
 
-El estudiante entrega un cuadro de fronteras por pieza con su modelo de amenaza. `SE-399` pregunta quién decide dónde corre cada unidad y qué hace cuando falla.
+El estudiante entrega un cuadro de fronteras por pieza con su modelo de amenaza. `SE-P33-C003` pregunta quién decide dónde corre cada unidad y qué hace cuando falla.
 
 ### Bloque 2 — Ejecutar y repartir
 
-#### SE-399 — Orquestación y scheduling
+#### SE-P33-C003 — Orquestación y scheduling
 
 Un orquestador empaqueta lo que se le pide y repara con retardo. La clase cuenta los pods que no caben con tres políticas y cuatro órdenes en un clúster casi lleno, calcula las réplicas ausentes según cada cuánto revisa el controlador y mide el riesgo de saturación según cuánto se sobreasigna.
 
-El estudiante entrega peticiones, límites y política de ubicación justificados. `SE-400` pregunta qué ocurre cuando ni siquiera se elige el nodo.
+El estudiante entrega peticiones, límites y política de ubicación justificados. `SE-P33-C004` pregunta qué ocurre cuando ni siquiera se elige el nodo.
 
-#### SE-400 — Serverless y ejecución gestionada
+#### SE-P33-C004 — Serverless y ejecución gestionada
 
 Sin servidores no es sin operación: aparecen los arranques en frío y las entregas repetidas. La clase simula siete días de llegadas con cinco tasas y cuatro plazos, mide cómo crece el arranque de un intérprete con sus dependencias y cuenta los efectos repetidos que deja pasar cada ventana de deduplicación.
 
-El estudiante entrega la clasificación de piezas para ejecución gestionada y el diseño de idempotencia de una. `SE-401` pregunta quién puede hablar con quién y con qué credenciales.
+El estudiante entrega la clasificación de piezas para ejecución gestionada y el diseño de idempotencia de una. `SE-P33-C005` pregunta quién puede hablar con quién y con qué credenciales.
 
 ### Bloque 3 — Acceso y declaración
 
-#### SE-401 — Redes, identidad y secretos en cloud
+#### SE-P33-C005 — Redes, identidad y secretos en cloud
 
 La seguridad de una red se mide en saltos, y la identidad la salta con una credencial. La clase calcula la distancia de internet a la base de datos tras cada regla posible, compara cuatro estilos de política por lo concedido y lo usado y evalúa cinco reglas de un detector de secretos con sus límites. La ampliación presenta la confianza cero con identidad de carga de trabajo, mTLS y microsegmentación, y mide con un modelo cuántos servicios alcanza un atacante según la regla de red.
 
-El estudiante entrega el grafo de flujos, una política mínima por servicio y un inventario de secretos con rotación. `SE-402` pregunta cómo se declara todo esto de forma repetible.
+El estudiante entrega el grafo de flujos, una política mínima por servicio y un inventario de secretos con rotación. `SE-P33-C006` pregunta cómo se declara todo esto de forma repetible.
 
-#### SE-402 — Infraestructura como código y estado
+#### SE-P33-C006 — Infraestructura como código y estado
 
 El código dice qué se desea y el estado, qué cree la herramienta que existe; la realidad es una tercera cosa. La clase mide la deriva que ve un plan con y sin refresco, enumera las escrituras simultáneas de un estado y calcula el camino crítico de un grafo de dependencias.
 
-El estudiante entrega la descripción declarativa con su política de estado y su plan de deriva. `SE-403` pregunta en qué cuentas se aplica y quién puede hacerlo.
+El estudiante entrega la descripción declarativa con su política de estado y su plan de deriva. `SE-P33-C007` pregunta en qué cuentas se aplica y quién puede hacerlo.
 
 ### Bloque 4 — Entornos y capacidad
 
-#### SE-403 — Entornos, cuentas y separación de responsabilidades
+#### SE-P33-C007 — Entornos, cuentas y separación de responsabilidades
 
 Lo que acota un error es una frontera de credenciales, no un prefijo. La clase compara el alcance de un error con tres estructuras de cuentas, mide la divergencia entre entornos con y sin promoción y cuenta cuántas personas acumulan una combinación tóxica de permisos al sumar roles.
 
-El estudiante entrega el mapa de cuentas, los pares incompatibles con su prueba y el procedimiento de emergencia. `SE-404` pregunta cuánta capacidad necesita cada entorno y cuánto cuesta.
+El estudiante entrega el mapa de cuentas, los pares incompatibles con su prueba y el procedimiento de emergencia. `SE-P33-C008` pregunta cuánta capacidad necesita cada entorno y cuánto cuesta.
 
-#### SE-404 — Escalado, capacidad y costos
+#### SE-P33-C008 — Escalado, capacidad y costos
 
 El escalado reactivo llega tarde y la espera se dispara antes de saturar. La clase compara seis políticas sobre siete días de tráfico con picos, relaciona la utilización con el tiempo en el sistema y busca el nivel de compromiso de capacidad de menor costo. La ampliación añade software verde y GreenOps: la intensidad de software por unidad funcional (SCI), una medición real de dos implementaciones y el desplazamiento de trabajo en el tiempo.
 
-El estudiante entrega la política de escalado y el nivel de compromiso con su señal de revisión. `SE-405` pregunta qué pasa si parte de la capacidad vive en otro proveedor.
+El estudiante entrega la política de escalado y el nivel de compromiso con su señal de revisión. `SE-P33-C009` pregunta qué pasa si parte de la capacidad vive en otro proveedor.
 
 ### Bloque 5 — Portar y ofrecer
 
-#### SE-405 — Multi-cloud, híbrido y portabilidad real
+#### SE-P33-C009 — Multi-cloud, híbrido y portabilidad real
 
 Dos proveedores no son siempre más disponibles que uno. La clase compone la disponibilidad con conmutación perfecta, imperfecta, con un DNS compartido y exigiendo ambos, cuenta las funciones que ofrecen a la vez tres proveedores ficticios y calcula el tiempo y el costo de mover datos.
 
-El estudiante entrega la clasificación de piezas por portabilidad con el motivo de la estrategia y su costo. `SE-406` pregunta cómo se ofrece todo esto a los equipos.
+El estudiante entrega la clasificación de piezas por portabilidad con el motivo de la estrategia y su costo. `SE-P33-C010` pregunta cómo se ofrece todo esto a los equipos.
 
-#### SE-406 — Plataformas internas y golden paths
+#### SE-P33-C010 — Plataformas internas y golden paths
 
 Un camino dorado quita pasos y no libertad. La clase calcula la probabilidad de crear un servicio sin errores con 23 y con 5 pasos, simula la cola de soporte del equipo de plataforma según la adopción y mide lo que un verificador de políticas ve y lo que no.
 
-El estudiante entrega el camino de cinco pasos, el verificador con sus pruebas y las medidas con lo que no miden. `SE-407` pone todo a prueba en un taller.
+El estudiante entrega el camino de cinco pasos, el verificador con sus pruebas y las medidas con lo que no miden. `SE-P33-C011` pone todo a prueba en un taller.
 
 ### Bloque 6 — Aplicar e integrar
 
-#### SE-407 — Taller: desplegar y destruir un entorno seguro
+#### SE-P33-C011 — Taller: desplegar y destruir un entorno seguro
 
 Crear no es atómico y destruir no es el inverso exacto. El taller corta la creación de doce recursos en cada paso con tres estrategias de estado, destruye en 5 000 órdenes al azar y en el correcto y barre por etiqueta con tres coberturas.
 
-El estudiante entrega el ciclo de vida de un entorno de laboratorio con su prueba de destrucción. `SE-408` lo integra en un paquete.
+El estudiante entrega el ciclo de vida de un entorno de laboratorio con su prueba de destrucción. `SE-P33-C012` lo integra en un paquete.
 
-#### SE-408 — Proyecto: plataforma mínima reproducible
+#### SE-P33-C012 — Proyecto: plataforma mínima reproducible
 
 Un paquete completo no es un paquete correcto. El proyecto construye el mismo paquete en dos sistemas hasta que sus sumas coinciden, mide qué detecta un validador sobre 208 mutaciones y simula el gasto de entornos olvidados con y sin plazo.
 
@@ -153,18 +153,18 @@ El estudiante entrega la plataforma mínima con su manifiesto, su validador y `L
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-397](../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/) | IaaS, PaaS, SaaS y responsabilidad compartida | Entrega la matriz de responsabilidades de las piezas de la plataforma con fuente y dueño por celda |
-| [SE-398](../../classes/part-33-cloud-plataforma-e-infraestructura/se-398-maquinas-virtuales-contenedores-y-aislamiento/) | Máquinas virtuales, contenedores y aislamiento | Entrega un cuadro de fronteras por pieza con su modelo de amenaza |
-| [SE-399](../../classes/part-33-cloud-plataforma-e-infraestructura/se-399-orquestacion-y-scheduling/) | Orquestación y scheduling | Entrega peticiones, límites y política de ubicación justificados |
-| [SE-400](../../classes/part-33-cloud-plataforma-e-infraestructura/se-400-serverless-y-ejecucion-gestionada/) | Serverless y ejecución gestionada | Entrega la clasificación de piezas para ejecución gestionada y el diseño de idempotencia de una |
-| [SE-401](../../classes/part-33-cloud-plataforma-e-infraestructura/se-401-redes-identidad-y-secretos-en-cloud/) | Redes, identidad y secretos en cloud | Entrega el grafo de flujos, una política mínima por servicio y un inventario de secretos con rotación |
-| [SE-402](../../classes/part-33-cloud-plataforma-e-infraestructura/se-402-infraestructura-como-codigo-y-estado/) | Infraestructura como código y estado | Entrega la descripción declarativa con su política de estado y su plan de deriva |
-| [SE-403](../../classes/part-33-cloud-plataforma-e-infraestructura/se-403-entornos-cuentas-y-separacion-de-responsabilidades/) | Entornos, cuentas y separación de responsabilidades | Entrega el mapa de cuentas, los pares incompatibles con su prueba y el procedimiento de emergencia |
-| [SE-404](../../classes/part-33-cloud-plataforma-e-infraestructura/se-404-escalado-capacidad-y-costos/) | Escalado, capacidad y costos | Entrega la política de escalado y el nivel de compromiso con su señal de revisión |
-| [SE-405](../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/) | Multi-cloud, híbrido y portabilidad real | Entrega la clasificación de piezas por portabilidad con el motivo de la estrategia y su costo |
-| [SE-406](../../classes/part-33-cloud-plataforma-e-infraestructura/se-406-plataformas-internas-y-golden-paths/) | Plataformas internas y golden paths | Entrega el camino de cinco pasos, el verificador con sus pruebas y las medidas con lo que no miden |
-| [SE-407](../../classes/part-33-cloud-plataforma-e-infraestructura/se-407-taller-desplegar-y-destruir-un-entorno-seguro/) | Taller: desplegar y destruir un entorno seguro | Entrega el ciclo de vida de un entorno de laboratorio con su prueba de destrucción |
-| [SE-408](../../classes/part-33-cloud-plataforma-e-infraestructura/se-408-proyecto-plataforma-minima-reproducible/) | Proyecto: plataforma mínima reproducible | Entrega la plataforma mínima con su manifiesto, su validador y `LIMITES.md` |
+| [SE-P33-C001](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/) | IaaS, PaaS, SaaS y responsabilidad compartida | Entrega la matriz de responsabilidades de las piezas de la plataforma con fuente y dueño por celda |
+| [SE-P33-C002](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c002-maquinas-virtuales-contenedores-y-aislamiento/) | Máquinas virtuales, contenedores y aislamiento | Entrega un cuadro de fronteras por pieza con su modelo de amenaza |
+| [SE-P33-C003](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c003-orquestacion-y-scheduling/) | Orquestación y scheduling | Entrega peticiones, límites y política de ubicación justificados |
+| [SE-P33-C004](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c004-serverless-y-ejecucion-gestionada/) | Serverless y ejecución gestionada | Entrega la clasificación de piezas para ejecución gestionada y el diseño de idempotencia de una |
+| [SE-P33-C005](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/) | Redes, identidad y secretos en cloud | Entrega el grafo de flujos, una política mínima por servicio y un inventario de secretos con rotación |
+| [SE-P33-C006](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/) | Infraestructura como código y estado | Entrega la descripción declarativa con su política de estado y su plan de deriva |
+| [SE-P33-C007](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/) | Entornos, cuentas y separación de responsabilidades | Entrega el mapa de cuentas, los pares incompatibles con su prueba y el procedimiento de emergencia |
+| [SE-P33-C008](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c008-escalado-capacidad-y-costos/) | Escalado, capacidad y costos | Entrega la política de escalado y el nivel de compromiso con su señal de revisión |
+| [SE-P33-C009](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/) | Multi-cloud, híbrido y portabilidad real | Entrega la clasificación de piezas por portabilidad con el motivo de la estrategia y su costo |
+| [SE-P33-C010](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/) | Plataformas internas y golden paths | Entrega el camino de cinco pasos, el verificador con sus pruebas y las medidas con lo que no miden |
+| [SE-P33-C011](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c011-taller-desplegar-y-destruir-un-entorno-seguro/) | Taller: desplegar y destruir un entorno seguro | Entrega el ciclo de vida de un entorno de laboratorio con su prueba de destrucción |
+| [SE-P33-C012](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c012-proyecto-plataforma-minima-reproducible/) | Proyecto: plataforma mínima reproducible | Entrega la plataforma mínima con su manifiesto, su validador y `LIMITES.md` |
 
 ## Fuentes
 

@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-337 a SE-342 (Parte 28): estilos arquitectónicos.
+"""Experimentos de las clases SE-P28-C001 a SE-P28-C006 (Parte 28): estilos arquitectónicos.
 
 Uso: python scripts/experiments_part28_a.py [529|530|531|532|533|534]
 
@@ -35,7 +35,7 @@ import experiments_part28_lab as L
 from experiments_part28_lab import fmt, pct, table
 
 
-# ====================================================================== SE-337
+# ====================================================================== SE-P28-C001
 STYLES = ["Monolito en capas", "Monolito modular", "Microkernel", "Pipes and filters", "Microservicios", "Arquitectura celular"]
 ATTRS = ["Despliegue independiente", "Cambio localizado", "Latencia interna", "Simplicidad operativa",
          "Aislamiento de fallos", "Extensión por terceros", "Costo a pequeña escala"]
@@ -65,7 +65,7 @@ def winner(weights, ratings=RATINGS):
 
 
 def e529():
-    print("SE-337 — estilos como respuestas a fuerzas de calidad")
+    print("SE-P28-C001 — estilos como respuestas a fuerzas de calidad")
     print("  suma de pesos por perfil:", [round(sum(w), 2) for w in PROFILES.values()])
     rows = [["Perfil", "Ganador", "Puntaje", "Segundo", "Diferencia"]]
     for name, w in PROFILES.items():
@@ -95,7 +95,7 @@ def e529():
     print("  estilos distintos que ganan en algún perfil:", len({winner(w) for w in PROFILES.values()}))
 
 
-# ====================================================================== SE-338
+# ====================================================================== SE-P28-C002
 PLUGIN_TEMPLATE = '''API = {api}
 NAME = "{name}"
 
@@ -150,7 +150,7 @@ def monolith_source(channels):
 
 
 def e530():
-    print("SE-338 — microkernel y arquitecturas de plugins")
+    print("SE-P28-C002 — microkernel y arquitecturas de plugins")
     kernel_src = inspect.getsource(Kernel)
     h0 = hashlib.sha256(kernel_src.encode()).hexdigest()[:12]
     base = ["email", "sms", "push"]
@@ -238,7 +238,7 @@ def e530():
         print("  núcleo v2 con adaptador para API 1: cargados", len(both.plugins), "rechazados", len(both.rejected))
 
 
-# ====================================================================== SE-339
+# ====================================================================== SE-P28-C003
 def gen_rows(n, seed=44):
     rng = random.Random(seed)
     for i in range(n):
@@ -293,7 +293,7 @@ def peak(fn, n):
 
 
 def e531():
-    print("SE-339 — pipes and filters y arquitecturas de flujo")
+    print("SE-P28-C003 — pipes and filters y arquitecturas de flujo")
     n = 100_000
     r1, p1 = peak(run_batch, n)
     r2, p2 = peak(run_stream, n)
@@ -363,9 +363,9 @@ def e531():
     print(f"    procesados {ok}, rechazados {rejects}")
 
 
-# ====================================================================== SE-340
+# ====================================================================== SE-P28-C004
 def e532():
-    print("SE-340 — microservicios y sus costes reales")
+    print("SE-P28-C004 — microservicios y sus costes reales")
     server = L.start_server()
     port = server.server_address[1]
     n = 400
@@ -437,7 +437,7 @@ def e532():
     print("    con un cambio compatible (campo opcional añadido) y consumidores tolerantes: 0 despliegues coordinados")
 
 
-# ====================================================================== SE-341
+# ====================================================================== SE-P28-C005
 def backend_data():
     rng = random.Random(44)
     profile = {f"campo{i}": "v" * rng.randrange(6, 20) for i in range(20)}
@@ -449,7 +449,7 @@ def backend_data():
 
 
 def e533():
-    print("SE-341 — BFF, API gateway y service mesh")
+    print("SE-P28-C005 — BFF, API gateway y service mesh")
     profile, courses, deliveries, notifications = backend_data()
     size = lambda o: len(json.dumps(o, separators=(",", ":")).encode())
     full = {"profile": profile, "courses": courses, "deliveries": deliveries, "notifications": notifications}
@@ -519,7 +519,7 @@ def e533():
     server.shutdown()
 
 
-# ====================================================================== SE-342
+# ====================================================================== SE-P28-C006
 SCHEMA = """
 create table deliveries_all(id integer primary key, tenant_id integer, student text, due integer, submitted integer);
 create index ix_t on deliveries_all(tenant_id);
@@ -610,7 +610,7 @@ def noisy_neighbor(policy, seed=44):
 
 
 def e534():
-    print("SE-342 — multi-tenancy y aislamiento")
+    print("SE-P28-C006 — multi-tenancy y aislamiento")
     conn = make_conn()
     total = conn.execute("select count(*) from deliveries_all").fetchone()[0]
     print(f"  tabla compartida: {total} filas de 5 inquilinos (200 cada uno)")

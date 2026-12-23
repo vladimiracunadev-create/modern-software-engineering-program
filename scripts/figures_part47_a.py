@@ -1,4 +1,4 @@
-"""Figures for SE-565 to SE-570 (SPEC, agents and agentic life cycle: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
+"""Figures for SE-P47-C001 to SE-P47-C006 (SPEC, agents and agentic life cycle: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
-# ---------------------------------------------------------------- SE-565
+# ---------------------------------------------------------------- SE-P47-C001
 def se469_vocabulario_vago() -> Fig:
     return grouped_bars(
         "Cuatro detectores de vaguedad sobre 125 frases de requisitos: 60 vagas y 65 comprobables",
@@ -20,7 +20,7 @@ def se469_vocabulario_vago() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-565
+# ---------------------------------------------------------------- SE-P47-C001
 def se469_espacio_de_interpretaciones() -> Fig:
     xs = [0, 2, 4, 6, 8]
     return line_chart(
@@ -33,7 +33,7 @@ def se469_espacio_de_interpretaciones() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-565
+# ---------------------------------------------------------------- SE-P47-C001
 def se469_trazabilidad_y_vacias() -> Fig:
     return stacked_bars(
         "Doce defectos inyectados entre 25 entradas de especificación y 24 pruebas: qué comprobación encuentra cada uno",
@@ -45,7 +45,7 @@ def se469_trazabilidad_y_vacias() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-566
+# ---------------------------------------------------------------- SE-P47-C002
 def se470_incoherencias_entre_artefactos() -> Fig:
     return grouped_bars(
         "Hallazgos de un analizador de texto sobre constitución, plan y tareas con incoherencias inyectadas",
@@ -58,7 +58,7 @@ def se470_incoherencias_entre_artefactos() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-566
+# ---------------------------------------------------------------- SE-P47-C002
 def se470_presupuesto_de_preguntas() -> Fig:
     xs = [0, 3, 5, 8, 14]
     return line_chart(
@@ -72,7 +72,7 @@ def se470_presupuesto_de_preguntas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-566
+# ---------------------------------------------------------------- SE-P47-C002
 def se470_tareas_y_ruta_critica() -> Fig:
     return grouped_bars(
         "Cuarenta tareas con 53 dependencias: duración con distinto número de trabajadores y orden del archivo",
@@ -84,7 +84,7 @@ def se470_tareas_y_ruta_critica() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-567
+# ---------------------------------------------------------------- SE-P47-C003
 def se471_bucle_y_regresion() -> Fig:
     return grouped_bars(
         "Bucle implementar y converger con 40 criterios y 20 abiertos: pasadas según la tasa de regresión (5 000 corridas por fila)",
@@ -96,7 +96,7 @@ def se471_bucle_y_regresion() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-567
+# ---------------------------------------------------------------- SE-P47-C003
 def se471_verificador_parcial() -> Fig:
     return grouped_bars(
         "Declaración de convergencia de un agente según la cobertura de su verificador (40 criterios, 5 000 corridas)",
@@ -108,7 +108,7 @@ def se471_verificador_parcial() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-567
+# ---------------------------------------------------------------- SE-P47-C003
 def se471_criterios_y_variantes() -> Fig:
     return grouped_bars(
         "Tres conjuntos de criterios ejecutables frente a diez variantes defectuosas de la regla de avisos",
@@ -120,7 +120,7 @@ def se471_criterios_y_variantes() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-568
+# ---------------------------------------------------------------- SE-P47-C004
 def se472_leer_un_repositorio_ajeno() -> Fig:
     return grouped_bars(
         "Cinco estrategias para encontrar los usos de una función en un repositorio sintético de 300 módulos y 1 004 KB",
@@ -132,7 +132,7 @@ def se472_leer_un_repositorio_ajeno() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-568
+# ---------------------------------------------------------------- SE-P47-C004
 def se472_verificar_una_correccion() -> Fig:
     return heatmap(
         "Cinco errores y cuatro candidatos de arreglo: cuántos acepta cada política de verificación",
@@ -145,7 +145,7 @@ def se472_verificar_una_correccion() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-568
+# ---------------------------------------------------------------- SE-P47-C004
 def se472_cuando_evaluar_una_idea() -> Fig:
     xs = [5, 10, 25, 50, 75]
     return line_chart(
@@ -159,7 +159,7 @@ def se472_cuando_evaluar_una_idea() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-569
+# ---------------------------------------------------------------- SE-P47-C005
 def se473_reglas_de_permiso() -> Fig:
     return grouped_bars(
         "Cuatro políticas de permisos frente a 30 órdenes de shell (16 peligrosas y 14 inocuas), sin ejecutar ninguna",
@@ -171,7 +171,7 @@ def se473_reglas_de_permiso() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-569
+# ---------------------------------------------------------------- SE-P47-C005
 def se473_radio_de_dano() -> Fig:
     return grouped_bars(
         "Sesiones de 20 acciones con un 5 % de desvíos y 12 herramientas: sesiones con algún daño según la configuración (5 000 sesiones)",
@@ -183,7 +183,7 @@ def se473_radio_de_dano() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-569
+# ---------------------------------------------------------------- SE-P47-C005
 def se473_reglas_que_se_acumulan() -> Fig:
     return grouped_bars(
         "Reglas «permitir siempre» tras 24 semanas con 6 solicitudes semanales (500 equipos por fila)",
@@ -195,7 +195,7 @@ def se473_reglas_que_se_acumulan() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-570
+# ---------------------------------------------------------------- SE-P47-C006
 def se474_gancho_y_modo_de_fallo() -> Fig:
     return grouped_bars(
         "Un gancho de política ejecutado como proceso sobre 58 eventos (18 peligrosos): salidas y modo de fallo",
@@ -207,7 +207,7 @@ def se474_gancho_y_modo_de_fallo() -> Fig:
         note_kind="coral", foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-570
+# ---------------------------------------------------------------- SE-P47-C006
 def se474_cargar_habilidades() -> Fig:
     return grouped_bars(
         "Cuarenta habilidades y cien peticiones: selección según el estilo de descripción y costo de contexto de tres formas de cargar",
@@ -219,7 +219,7 @@ def se474_cargar_habilidades() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-570
+# ---------------------------------------------------------------- SE-P47-C006
 def se474_confinar_rutas() -> Fig:
     return grouped_bars(
         "Cuatro comprobaciones de confinamiento al directorio de trabajo sobre 22 intentos (10 legítimos y 12 de escape)",
@@ -232,22 +232,22 @@ def se474_confinar_rutas() -> Fig:
 
 
 FIGURES = {
-    "se-565-vocabulario-vago.svg": se469_vocabulario_vago,
-    "se-565-espacio-de-interpretaciones.svg": se469_espacio_de_interpretaciones,
-    "se-565-trazabilidad-y-vacias.svg": se469_trazabilidad_y_vacias,
-    "se-566-incoherencias-entre-artefactos.svg": se470_incoherencias_entre_artefactos,
-    "se-566-presupuesto-de-preguntas.svg": se470_presupuesto_de_preguntas,
-    "se-566-tareas-y-ruta-critica.svg": se470_tareas_y_ruta_critica,
-    "se-567-bucle-y-regresion.svg": se471_bucle_y_regresion,
-    "se-567-verificador-parcial.svg": se471_verificador_parcial,
-    "se-567-criterios-y-variantes.svg": se471_criterios_y_variantes,
-    "se-568-leer-un-repositorio-ajeno.svg": se472_leer_un_repositorio_ajeno,
-    "se-568-verificar-una-correccion.svg": se472_verificar_una_correccion,
-    "se-568-cuando-evaluar-una-idea.svg": se472_cuando_evaluar_una_idea,
-    "se-569-reglas-de-permiso.svg": se473_reglas_de_permiso,
-    "se-569-radio-de-dano.svg": se473_radio_de_dano,
-    "se-569-reglas-que-se-acumulan.svg": se473_reglas_que_se_acumulan,
-    "se-570-gancho-y-modo-de-fallo.svg": se474_gancho_y_modo_de_fallo,
-    "se-570-cargar-habilidades.svg": se474_cargar_habilidades,
-    "se-570-confinar-rutas.svg": se474_confinar_rutas,
+    "se-p47-c001-vocabulario-vago.svg": se469_vocabulario_vago,
+    "se-p47-c001-espacio-de-interpretaciones.svg": se469_espacio_de_interpretaciones,
+    "se-p47-c001-trazabilidad-y-vacias.svg": se469_trazabilidad_y_vacias,
+    "se-p47-c002-incoherencias-entre-artefactos.svg": se470_incoherencias_entre_artefactos,
+    "se-p47-c002-presupuesto-de-preguntas.svg": se470_presupuesto_de_preguntas,
+    "se-p47-c002-tareas-y-ruta-critica.svg": se470_tareas_y_ruta_critica,
+    "se-p47-c003-bucle-y-regresion.svg": se471_bucle_y_regresion,
+    "se-p47-c003-verificador-parcial.svg": se471_verificador_parcial,
+    "se-p47-c003-criterios-y-variantes.svg": se471_criterios_y_variantes,
+    "se-p47-c004-leer-un-repositorio-ajeno.svg": se472_leer_un_repositorio_ajeno,
+    "se-p47-c004-verificar-una-correccion.svg": se472_verificar_una_correccion,
+    "se-p47-c004-cuando-evaluar-una-idea.svg": se472_cuando_evaluar_una_idea,
+    "se-p47-c005-reglas-de-permiso.svg": se473_reglas_de_permiso,
+    "se-p47-c005-radio-de-dano.svg": se473_radio_de_dano,
+    "se-p47-c005-reglas-que-se-acumulan.svg": se473_reglas_que_se_acumulan,
+    "se-p47-c006-gancho-y-modo-de-fallo.svg": se474_gancho_y_modo_de_fallo,
+    "se-p47-c006-cargar-habilidades.svg": se474_cargar_habilidades,
+    "se-p47-c006-confinar-rutas.svg": se474_confinar_rutas,
 }

@@ -1,4 +1,4 @@
-"""Figures for SE-559 to SE-564 (AI-assisted development: synthetic processes with fixed seeds and real runs of standard-library code).
+"""Figures for SE-P46-C007 to SE-P46-C012 (AI-assisted development: synthetic processes with fixed seeds and real runs of standard-library code).
 
 Los números se calculan con scripts/experiments_part46_b.py para que figuras y texto no se transcriban a mano.
 """
@@ -18,7 +18,7 @@ def R(name: str):
     return getattr(ex, name)()
 
 
-# ---------------------------------------------------------------- SE-559
+# ---------------------------------------------------------------- SE-P46-C007
 def se463_umbral_del_revisor() -> Fig:
     f = R("e463_umbral")["filas"]
     ts = [(r["umbral"], n(r["umbral"], 2)) for r in f]
@@ -52,7 +52,7 @@ def se463_explicar_el_comentario() -> Fig:
                label_w=250, width=940, note_kind='coral', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-560
+# ---------------------------------------------------------------- SE-P46-C008
 def se464_espacio_de_interpretaciones() -> Fig:
     d = R("e464_ambiguedad")
     f = d["filas"]
@@ -85,7 +85,7 @@ def se464_reglas_que_chocan() -> Fig:
         note='Un detector que compara reglas del mismo tema las encuentra todas, pero solo si las reglas se escriben de forma estructurada; en prosa libre la contradicción pasa desapercibida. Las 500 muestras por tamaño y la elección al azar de tema y polaridad son del autor.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-561
+# ---------------------------------------------------------------- SE-P46-C009
 def se465_tamano_del_conjunto() -> Fig:
     f = R("e465_tamano")["filas"]
     return percentile_intervals(
@@ -119,7 +119,7 @@ def se465_sesgos_del_juez() -> Fig:
                label_w=300, width=980, note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-562
+# ---------------------------------------------------------------- SE-P46-C010
 def se466_escaner_de_datos() -> Fig:
     d = R("e466_escaner")
     nombres = {"correo": "Correo electrónico", "secreto": "Cadena aleatoria alfanumérica", "secreto_hex": "Cadena aleatoria hexadecimal", "identificador": "Identificador con guion", "limpio": "Texto sin datos sensibles"}
@@ -156,7 +156,7 @@ def se466_parecido_con_licencia() -> Fig:
         note='Cambiar los nombres engaña a la comparación literal pero no a la normalizada; un idioma muy común coincide al 100 % sin ser copia de nadie. Un parecido alto es una señal para investigar y no un veredicto de infracción. El corpus de una función es mínimo y del autor.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-563
+# ---------------------------------------------------------------- SE-P46-C011
 def se467_tres_flujos() -> Fig:
     d = R("e467_flujos")
     return percentile_intervals(
@@ -189,7 +189,7 @@ def se467_diseno_pareado() -> Fig:
         note='La dificultad varía mucho más entre tareas que entre flujos; si cada flujo hace tareas distintas, esa variación tapa el efecto. Hacer las mismas tareas en los dos flujos (con orden alternado) lo revela con una fracción de las tareas. La variación de tareas es lognormal del autor.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-564
+# ---------------------------------------------------------------- SE-P46-C012
 def se468_bitacora_encadenada() -> Fig:
     d = R("e468_bitacora")
     return fan(
@@ -227,22 +227,22 @@ def se468_reversion_limpia() -> Fig:
 
 
 FIGURES = {
-    "se-559-umbral-del-revisor.svg": se463_umbral_del_revisor,
-    "se-559-equivalencia-por-entradas.svg": se463_equivalencia_por_entradas,
-    "se-559-explicar-el-comentario.svg": se463_explicar_el_comentario,
-    "se-560-espacio-de-interpretaciones.svg": se464_espacio_de_interpretaciones,
-    "se-560-versiones-en-contexto.svg": se464_versiones_en_contexto,
-    "se-560-reglas-que-chocan.svg": se464_reglas_que_chocan,
-    "se-561-tamano-del-conjunto.svg": se465_tamano_del_conjunto,
-    "se-561-frontera-costo-calidad.svg": se465_frontera_costo_calidad,
-    "se-561-sesgos-del-juez.svg": se465_sesgos_del_juez,
-    "se-562-escaner-de-datos.svg": se466_escaner_de_datos,
-    "se-562-patrones-inseguros.svg": se466_patrones_inseguros,
-    "se-562-parecido-con-licencia.svg": se466_parecido_con_licencia,
-    "se-563-tres-flujos.svg": se467_tres_flujos,
-    "se-563-punto-de-equilibrio.svg": se467_punto_de_equilibrio,
-    "se-563-diseno-pareado.svg": se467_diseno_pareado,
-    "se-564-bitacora-encadenada.svg": se468_bitacora_encadenada,
-    "se-564-compuertas.svg": se468_compuertas,
-    "se-564-reversion-limpia.svg": se468_reversion_limpia,
+    "se-p46-c007-umbral-del-revisor.svg": se463_umbral_del_revisor,
+    "se-p46-c007-equivalencia-por-entradas.svg": se463_equivalencia_por_entradas,
+    "se-p46-c007-explicar-el-comentario.svg": se463_explicar_el_comentario,
+    "se-p46-c008-espacio-de-interpretaciones.svg": se464_espacio_de_interpretaciones,
+    "se-p46-c008-versiones-en-contexto.svg": se464_versiones_en_contexto,
+    "se-p46-c008-reglas-que-chocan.svg": se464_reglas_que_chocan,
+    "se-p46-c009-tamano-del-conjunto.svg": se465_tamano_del_conjunto,
+    "se-p46-c009-frontera-costo-calidad.svg": se465_frontera_costo_calidad,
+    "se-p46-c009-sesgos-del-juez.svg": se465_sesgos_del_juez,
+    "se-p46-c010-escaner-de-datos.svg": se466_escaner_de_datos,
+    "se-p46-c010-patrones-inseguros.svg": se466_patrones_inseguros,
+    "se-p46-c010-parecido-con-licencia.svg": se466_parecido_con_licencia,
+    "se-p46-c011-tres-flujos.svg": se467_tres_flujos,
+    "se-p46-c011-punto-de-equilibrio.svg": se467_punto_de_equilibrio,
+    "se-p46-c011-diseno-pareado.svg": se467_diseno_pareado,
+    "se-p46-c012-bitacora-encadenada.svg": se468_bitacora_encadenada,
+    "se-p46-c012-compuertas.svg": se468_compuertas,
+    "se-p46-c012-reversion-limpia.svg": se468_reversion_limpia,
 }

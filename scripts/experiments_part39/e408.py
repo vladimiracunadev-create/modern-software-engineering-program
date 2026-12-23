@@ -1,4 +1,4 @@
-"""SE-480: proyecto de release firmado y recuperable. Pipeline completo, verificación entre sistemas y simulacros de recuperación."""
+"""SE-P39-C012: proyecto de release firmado y recuperable. Pipeline completo, verificación entre sistemas y simulacros de recuperación."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import json, os, shutil, sys, tempfile, time

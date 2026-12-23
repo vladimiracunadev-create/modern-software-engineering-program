@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **guía práctica** (*how-to guide*) es, en SE-206, una página orientada a un objetivo de trabajo concreto que supone competencia previa y admite bifurcaciones. Es uno de los cuatro tipos de documentación que distingue la clase: tutorial, guía práctica, referencia y explicación. No debe confundirse con el uso coloquial de «guía» como manual general.
+Una **guía práctica** (*how-to guide*) es, en SE-P17-C002, una página orientada a un objetivo de trabajo concreto que supone competencia previa y admite bifurcaciones. Es uno de los cuatro tipos de documentación que distingue la clase: tutorial, guía práctica, referencia y explicación. No debe confundirse con el uso coloquial de «guía» como manual general.
 
 ## Por qué importa
 
@@ -12,7 +12,7 @@ Resuelve un problema de quien ya sabe lo básico y necesita hacer algo específi
 
 Una guía responde a un objetivo del trabajo («cambiar el tope de penalización de un curso»), da por sentado que quien la lee sabe lo básico y evita enseñar. Es una receta con **precondiciones**, **pasos** y una **forma de comprobar** que funcionó. Se distingue del tutorial porque admite bifurcaciones («si el curso tiene prórrogas activas, antes haz esto») y porque no garantiza que sea la primera vez de nadie: el tutorial guía a un principiante por un camino único y seguro.
 
-El error típico que describe SE-206 es que la guía **crece**: se le añaden definiciones, el porqué del tope, una tabla de parámetros, y deja de ser una guía. La regla es que lo que sobra se enlaza: las definiciones y el porqué van a la explicación y los parámetros a la referencia. Empezar la guía con la historia de la política es la mezcla de contexto con procedimiento, y se corrige moviendo esa historia a la explicación y enlazándola desde el primer párrafo.
+El error típico que describe SE-P17-C002 es que la guía **crece**: se le añaden definiciones, el porqué del tope, una tabla de parámetros, y deja de ser una guía. La regla es que lo que sobra se enlaza: las definiciones y el porqué van a la explicación y los parámetros a la referencia. Empezar la guía con la historia de la política es la mezcla de contexto con procedimiento, y se corrige moviendo esa historia a la explicación y enlazándola desde el primer párrafo.
 
 ## Ejemplo
 

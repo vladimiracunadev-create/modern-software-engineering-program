@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-445 a SE-450 (Parte 37): análisis de riesgo y normas de seguridad.
+"""Experimentos de las clases SE-P37-C001 a SE-P37-C006 (Parte 37): análisis de riesgo y normas de seguridad.
 
 Uso: python scripts/experiments_part37_a.py [565|566|567|568|569|570]
 
@@ -18,7 +18,7 @@ import experiments_part37_lab as L
 from experiments_part37_lab import fmt, sci, table
 
 
-# ====================================================================== SE-445
+# ====================================================================== SE-P37-C001
 GATES = {
     "TOPE": ("and", ["PIERDE_CONTROL", "PIERDE_PROTECCION"]),
     "PIERDE_CONTROL": ("or", ["SENSOR_BAJO", "FALLO_SW", "TRIAC_CORTO"]),
@@ -46,7 +46,7 @@ FMEA = [  # (modo de fallo, S, O, D) valoraciones 1-10 del autor
 
 
 def e565():
-    print("SE-445 — peligro, riesgo y análisis: FTA, FMEA y STPA sobre el Horno de curado")
+    print("SE-P37-C001 — peligro, riesgo y análisis: FTA, FMEA y STPA sobre el Horno de curado")
     cuts = L.mocus("TOPE", GATES)
     exact = L.exact_probability("TOPE", GATES, P)
     rare = sum(eval_cut(c, P) for c in cuts)
@@ -151,7 +151,7 @@ def plant_run(setpoint, door_open_from, limiter, limit=250.0, seconds=900):
     return tmax, door_heat
 
 
-# ====================================================================== SE-446
+# ====================================================================== SE-P37-C002
 BANDS = [(1e-5, 1e-4, "SIL 4"), (1e-4, 1e-3, "SIL 3"), (1e-3, 1e-2, "SIL 2"), (1e-2, 1e-1, "SIL 1")]
 
 
@@ -175,7 +175,7 @@ def pfd_2oo3(lam, T, beta):
 
 
 def e566():
-    print("SE-446 — seguridad funcional y probabilidad de fallo bajo demanda (modelo simplificado de baja demanda)")
+    print("SE-P37-C002 — seguridad funcional y probabilidad de fallo bajo demanda (modelo simplificado de baja demanda)")
     lam = 2e-6   # fallos peligrosos no detectados por hora
     year = 8760
     rows = [["Arquitectura", "Prueba cada", "beta", "PFDavg", "Banda"]]
@@ -221,13 +221,13 @@ def e566():
         print(f"    {d} demandas/año con PFDavg {sci(pfd_1oo1(lam, year))}: fallos peligrosos esperados por año {sci(d * pfd_1oo1(lam, year))}")
 
 
-# ====================================================================== SE-447
+# ====================================================================== SE-P37-C003
 def torque(pedal, gain=3, off=40):
     return ((pedal * gain) >> 1) + off
 
 
 def e567():
-    print("SE-447 — automoción: métricas de fallo único y diagnóstico por inyección de fallos (concepto, no texto de la norma)")
+    print("SE-P37-C003 — automoción: métricas de fallo único y diagnóstico por inyección de fallos (concepto, no texto de la norma)")
     comps = [("sensor", 40.0, 0.90, 0.99), ("microcontrolador", 120.0, 0.60, 0.99), ("driver de salida", 25.0, 0.00, 0.97), ("alimentación", 15.0, 0.90, 0.90)]  # (FIT del autor, cobertura diseño A, cobertura diseño B)
     total = sum(c[1] for c in comps)
     print("  fallos peligrosos por 1e9 horas (FIT) del autor:", {c[0]: c[1] for c in comps})
@@ -278,7 +278,7 @@ def e567():
     print("  el doble cálculo no ve un fallo posterior a la comparación: la relectura de la salida lo cierra; el rango solo ve valores imposibles")
 
 
-# ====================================================================== SE-448
+# ====================================================================== SE-P37-C004
 def limitador(temp, limite, puerta, habilitado, modo=0):
     """Lógica del limitador del Horno de curado. Las líneas marcadas son las del experimento."""
     if temp is None:                      # R5: sensor sin lectura -> estado seguro
@@ -345,7 +345,7 @@ def static_lines_and_arcs(fn):
 
 
 def e568():
-    print("SE-448 — aviación: cobertura de requisitos y cobertura estructural sobre la lógica del limitador")
+    print("SE-P37-C004 — aviación: cobertura de requisitos y cobertura estructural sobre la lógica del limitador")
     stmts = static_lines_and_arcs(limitador)
     # quitar el docstring (expresión) del cómputo
     import inspect
@@ -381,7 +381,7 @@ def e568():
     print("  la puerta trasera (limite == 42) solo la ve una prueba de estructura: ningún requisito pide esa conducta")
 
 
-# ====================================================================== SE-449
+# ====================================================================== SE-P37-C005
 MODULES = {  # módulo: (clase propia asignada por el autor, dependencias)
     "control de dosis": ("C", ["bomba", "validador", "registro"]),
     "validador": ("C", []),
@@ -416,7 +416,7 @@ def effective_class(segregated):
 
 
 def e569():
-    print("SE-449 — dispositivos médicos: clases de seguridad del software y segregación (concepto de IEC 62304 por literatura abierta)")
+    print("SE-P37-C005 — dispositivos médicos: clases de seguridad del software y segregación (concepto de IEC 62304 por literatura abierta)")
     for seg in (False, True):
         cls = effective_class(seg)
         counts = {k: sum(1 for v in cls.values() if v == k) for k in "ABC"}
@@ -438,7 +438,7 @@ def e569():
     print(f"  deslizamiento del punto decimal en el 2 % de {n} órdenes (semilla 47): sin control {hazard_without} órdenes peligrosas; con tope global de 100 ml/h pasan {hazard_global}; con tope por perfil (3 veces la velocidad habitual) pasan {hazard_profile}")
 
 
-# ====================================================================== SE-450
+# ====================================================================== SE-P37-C006
 def build_case(seed):
     rng = random.Random(seed)
     claims = {"G0": ["G1", "G2", "G3", "G4"], "G1": ["E1", "E2"], "G2": ["E3"], "G3": ["E4", "E5", "E6"], "G4": []}
@@ -448,7 +448,7 @@ def build_case(seed):
 
 
 def e570():
-    print("SE-450 — casos de seguridad y trazabilidad: estructura de un argumento y su fragilidad")
+    print("SE-P37-C006 — casos de seguridad y trazabilidad: estructura de un argumento y su fragilidad")
     claims, evidence, rng = build_case(47)
     used = {e for es in claims.values() for e in es if e in evidence}
     orphan_ev = sorted(set(evidence) - used)

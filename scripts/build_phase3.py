@@ -191,7 +191,7 @@ def source_catalog(program: dict) -> dict:
         "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/activity.schema.json",
         "schema_version": 1,
         "verified_on": VERIFIED_ON,
-        "scope": "Fase 3: SE-001 a SE-180, desarrolladas",
+        "scope": "Fase 3: SE-P00-C001 a SE-P14-C012, desarrolladas",
         "policy": "Fuentes primarias u oficiales; la guía indica el uso pedagógico y evita atribuirles afirmaciones no contenidas.",
         "sources": [
             {"id": source_id, "title": SOURCES[source_id][0], "authority": SOURCES[source_id][1], "url": SOURCES[source_id][2], "status": "verified"}
@@ -471,73 +471,73 @@ Esta guía enseña a razonar y producir evidencia sobre **{lesson['title']}**; n
 
 
 PART01_ACTIVITIES = {
-    "SE-013": {
+    "SE-P01-C001": {
         "outputs": ["machine-map.md", "observations.json", "review.md"],
         "steps": ["run-inspect", "map-layer-contracts", "label-observed-inferred-unknown", "refute-cpu-claim", "peer-review", "revise"],
         "mechanism": "layer map connects each observation to one interface and excludes microarchitecture",
         "failure": "review refutes a CPU or hardware claim unsupported by runtime evidence",
     },
-    "SE-014": {
+    "SE-P01-C002": {
         "outputs": ["representation-table.md", "round-trips.json", "failure.md"],
         "steps": ["predict-513-bytes", "run-binary-probe", "verify-round-trips", "inject-wrong-byte-order", "explain-overflow", "peer-review"],
         "mechanism": "table declares base, width, sign and byte order for every value",
         "failure": "wrong byte order or overflow is reproduced and diagnosed from the contract",
     },
-    "SE-015": {
+    "SE-P01-C003": {
         "outputs": ["unicode-evidence.json", "repair-protocol.md", "review.md"],
         "steps": ["preserve-original-bytes", "inspect-code-points", "compare-nfc-nfd", "reproduce-mojibake", "design-repair-gate", "peer-review"],
         "mechanism": "evidence distinguishes grapheme, code point, encoding and bytes",
         "failure": "mojibake is reproduced without overwriting the only copy of the input",
     },
-    "SE-016": {
+    "SE-P01-C004": {
         "outputs": ["numeric-decision.md", "boundary-tests.json", "review.md"],
         "steps": ["predict-rounding", "inspect-float-ratio", "compare-domain-models", "test-special-values", "justify-tolerance", "peer-review"],
         "mechanism": "numeric model follows range, exactness, scale and domain invariants",
         "failure": "exact float equality or external-width overflow is exposed by a boundary test",
     },
-    "SE-017": {
+    "SE-P01-C005": {
         "outputs": ["execution-trace.md", "bytecode.txt", "limits.md"],
         "steps": ["trace-architectural-state", "record-pre-post-state", "inspect-cpython-bytecode", "separate-vm-from-isa", "inject-branch-error", "peer-review"],
         "mechanism": "trace records PC, operands and state transitions without inventing CPU cycles",
         "failure": "first divergent state from an incorrect branch is located and corrected",
     },
-    "SE-018": {
+    "SE-P01-C006": {
         "outputs": ["hierarchy-experiment.md", "samples.csv", "threats.md"],
         "steps": ["define-working-set", "predict-access-pattern", "collect-repeated-samples", "alternate-order", "list-rival-causes", "peer-review"],
         "mechanism": "experiment connects locality and working set while keeping cache level unknown",
         "failure": "a cache-specific or durability claim is rejected when the instrument cannot prove it",
     },
-    "SE-019": {
+    "SE-P01-C007": {
         "outputs": ["concurrency-timeline.md", "samples.csv", "recovery.md"],
         "steps": ["separate-wall-and-cpu-time", "map-process-thread-io", "compare-sequential-concurrent", "inject-shared-state-risk", "design-recovery", "peer-review"],
         "mechanism": "timeline distinguishes running, ready and blocked work and identifies shared state",
         "failure": "a concurrency claim is revised without treating non-reproduction as proof of safety",
     },
-    "SE-020": {
+    "SE-P01-C008": {
         "outputs": ["pipeline.md", "ast.txt", "bytecode.txt"],
         "steps": ["capture-runtime-version", "inspect-ast", "inspect-bytecode", "classify-stage-failures", "test-version-boundary", "peer-review"],
         "mechanism": "pipeline separates source, AST, bytecode, loading and execution",
         "failure": "stale or incompatible bytecode is regenerated from source instead of forced",
     },
-    "SE-021": {
+    "SE-P01-C009": {
         "outputs": ["object-lifecycle.md", "snapshots.txt", "limits.md"],
         "steps": ["draw-reference-graph", "measure-python-allocations", "retain-references", "force-collection", "remove-retention-cause", "peer-review"],
         "mechanism": "reference graph explains reachability and separates memory from external resources",
         "failure": "forced collection fails to release reachable objects and the retaining edge is removed",
     },
-    "SE-022": {
+    "SE-P01-C010": {
         "outputs": ["benchmark-plan.md", "samples.csv", "performance-report.md"],
         "steps": ["define-unit-of-work", "verify-equivalence", "collect-alternated-samples", "summarize-distribution", "bound-energy-claim", "peer-review"],
         "mechanism": "benchmark fixes workload, correctness oracle, ordering and raw samples",
         "failure": "a one-run or energy conclusion is rejected and replaced with a bounded claim",
     },
-    "SE-023": {
+    "SE-P01-C011": {
         "outputs": ["end-to-end-trace.md", "evidence.json", "review.md"],
         "steps": ["run-integrated-inspection", "link-evidence-to-layer", "separate-observed-inferred-unmeasured", "reproduce-safe-failure", "cross-review", "revise"],
         "mechanism": "dossier links representation, runtime, process and measurement in one causal path",
         "failure": "a conflicting observation opens a rival hypothesis instead of being hidden",
     },
-    "SE-024": {
+    "SE-P01-C012": {
         "outputs": ["proposal.md", "data/raw.csv", "report.md"],
         "steps": ["frame-refutable-question", "pre-register-protocol", "verify-functional-equivalence", "collect-raw-data", "independent-reproduction", "defend-limits"],
         "mechanism": "report makes question, variables, oracle, data and conclusion independently traceable",
@@ -547,73 +547,73 @@ PART01_ACTIVITIES = {
 
 
 PART02_ACTIVITIES = {
-    "SE-025": {
+    "SE-P02-C001": {
         "outputs": ["platform-capabilities.json", "layer-map.md", "limits.md"],
         "steps": ["prepare-owned-workspace", "inspect-platform", "separate-interface-implementation", "compare-capabilities", "redact-identifiers", "peer-review"],
         "mechanism": "capability matrix separates OS family, architecture, runtime, shell and policy without collecting personal identifiers",
         "failure": "a platform-name assumption is replaced by an observed capability and an explicit unknown",
     },
-    "SE-026": {
+    "SE-P02-C002": {
         "outputs": ["path-report.json", "link-cases.md", "cleanup.md"],
         "steps": ["declare-workspace-boundary", "compare-relative-absolute", "probe-case-lookup", "attempt-local-symlink", "reject-escape", "clean-owned-files"],
         "mechanism": "path report distinguishes lexical input, explicit base, resolved target, metadata and lookup behavior",
         "failure": "a relative path or link escape is reproduced and rejected without touching files outside the workspace",
     },
-    "SE-027": {
+    "SE-P02-C003": {
         "outputs": ["access-model.md", "denial-evidence.json", "rollback.md"],
         "steps": ["model-subject-action-object-policy", "record-effective-context", "reproduce-owned-denial", "rank-remediations", "apply-minimum-change", "restore-permissions"],
         "mechanism": "access decision links effective identity and every relevant boundary to the requested operation",
         "failure": "denial is diagnosed without elevation and the smallest laboratory-only permission change is reverted",
     },
-    "SE-028": {
+    "SE-P02-C004": {
         "outputs": ["process-timeline.md", "exit-codes.json", "recovery.md"],
         "steps": ["launch-owned-process", "record-parent-child", "request-cooperative-stop", "capture-exit-code", "compare-service-contract", "verify-no-process-left"],
         "mechanism": "timeline separates executable, process, supervisor, signal or control request and final exit status",
         "failure": "interruption or failed child retains a meaningful code and cleanup evidence instead of becoming a generic failure",
     },
-    "SE-029": {
+    "SE-P02-C005": {
         "outputs": ["command-contract.md", "stream-cases.json", "failure.md"],
         "steps": ["declare-argv", "separate-data-diagnostics", "quote-path-with-spaces", "compose-pipeline", "preserve-intermediate-failure", "peer-review"],
         "mechanism": "command contract distinguishes terminal, shell parsing, argv, standard streams and exit status",
         "failure": "quoting or pipeline masking is reproduced and repaired without building a command string from untrusted data",
     },
-    "SE-030": {
+    "SE-P02-C006": {
         "outputs": ["diagnostic-kit.ps1", "diagnostic-kit.sh", "contract-tests.md"],
         "steps": ["define-common-contract", "implement-powershell-adapter", "implement-bash-adapter", "compare-json-schema", "test-spaces-and-errors", "document-divergence"],
         "mechanism": "both adapters preserve arguments, JSON schema and exit codes while keeping shell-specific semantics isolated",
         "failure": "a literal syntax translation is rejected when observable behavior or error propagation differs",
     },
-    "SE-031": {
+    "SE-P02-C007": {
         "outputs": ["configuration-contract.md", "precedence-tests.json", "redaction-evidence.md"],
         "steps": ["declare-precedence", "test-absence-empty-invalid", "override-with-environment", "override-with-argument", "inject-secret-sentinel", "assert-redaction"],
         "mechanism": "configuration reports the effective source while allowlisting observations and redacting sensitive values",
         "failure": "a corrupt setting or exposed sentinel produces a failing test before diagnostic evidence is accepted",
     },
-    "SE-032": {
+    "SE-P02-C008": {
         "outputs": ["tool-manifest.md", "provenance-check.md", "rollback-plan.md"],
         "steps": ["inventory-required-tools", "identify-authoritative-source", "record-version-and-scope", "verify-before-change", "design-uninstall", "review-trust-boundary"],
         "mechanism": "manifest ties every tool to source, version, scope, verification and removal instead of an opaque install command",
         "failure": "an unpinned remote installer is rejected and replaced with an inspectable, reversible procedure",
     },
-    "SE-033": {
+    "SE-P02-C009": {
         "outputs": ["diagnostic-bundle.json", "correlation-timeline.md", "privacy-review.md"],
         "steps": ["define-diagnostic-question", "capture-controlled-events", "normalize-clock-context", "correlate-first-divergence", "redact-sentinel", "state-retention-limit"],
         "mechanism": "timeline relates timestamp, source, event and correlation context while keeping observation distinct from cause",
         "failure": "missing or conflicting log evidence opens a rival hypothesis rather than being treated as proof of absence",
     },
-    "SE-034": {
+    "SE-P02-C010": {
         "outputs": ["isolation-map.md", "capabilities.json", "limits.md"],
         "steps": ["identify-host-guest-layers", "record-kernel-view", "map-filesystem-network-resources", "probe-shared-boundary", "classify-executed-designed", "security-review"],
         "mechanism": "isolation map states which kernel, mounts, network and resources are shared or replaced for VM, WSL and container",
         "failure": "an isolation or performance claim is withdrawn when the available probe cannot establish the responsible layer",
     },
-    "SE-035": {
+    "SE-P02-C011": {
         "outputs": ["diagnostic-log.md", "regression.json", "cleanup.md"],
         "steps": ["capture-baseline", "reproduce-corrupt-settings", "form-rival-hypotheses", "repair-one-variable", "run-regression", "clean-and-independent-review"],
         "mechanism": "runbook preserves baseline, discriminating tests, minimal intervention, regression and rollback in order",
         "failure": "changing two variables destroys attribution, so both are reverted and tested one at a time",
     },
-    "SE-036": {
+    "SE-P02-C012": {
         "outputs": ["diagnostic_kit.py", "diagnostic-kit.ps1", "diagnostic-kit.sh", "evidence/VALIDATION.md"],
         "steps": ["run-ten-contract-tests", "smoke-test-native-adapter", "verify-idempotence", "verify-secret-redaction", "verify-refusal-boundaries", "publish-support-matrix"],
         "mechanism": "kit exposes one versioned JSON contract, bounded state transitions and equivalent native entry points",
@@ -623,73 +623,73 @@ PART02_ACTIVITIES = {
 
 
 PART03_ACTIVITIES = {
-    "SE-037": {
+    "SE-P03-C001": {
         "outputs": ["layer-hypotheses.md", "timeline.json", "limits.md"],
         "steps": ["predict-healthy-path", "run-local-suite", "map-events-to-models", "locate-first-divergence", "test-rival-hypothesis", "state-model-leaks"],
         "mechanism": "each observation is located at a boundary without treating OSI or TCP/IP as a literal implementation",
         "failure": "a layer label without discriminating evidence is replaced by two rival hypotheses and a next probe",
     },
-    "SE-038": {
+    "SE-P03-C002": {
         "outputs": ["lan-trace.md", "boundary-map.md", "limits.md"],
         "steps": ["identify-loopback-boundary", "separate-link-from-network", "model-neighbor-resolution", "compare-ethernet-wifi", "design-authorized-probe", "mark-unobserved-mechanisms"],
         "mechanism": "link scope, frames, neighbor resolution and broadcast are separated from global identity and routing",
         "failure": "absence in the loopback trace cannot be promoted to evidence that an Ethernet or Wi-Fi mechanism is absent",
     },
-    "SE-039": {
+    "SE-P03-C003": {
         "outputs": ["routing-lab.md", "prefix-table.json", "nat-boundaries.md"],
         "steps": ["calculate-prefixes", "apply-longest-prefix-match", "explain-loopback-route", "observe-closed-port", "model-nat-transform", "avoid-host-route-changes"],
         "mechanism": "address selection, longest-prefix routing, gateway use and NAT transformation remain distinct decisions",
         "failure": "a designed NAT example is labelled as a model when no translation was observed",
     },
-    "SE-040": {
+    "SE-P03-C004": {
         "outputs": ["transport-decision.md", "retry-matrix.json", "unknown-outcome.md"],
         "steps": ["list-required-guarantees", "compare-transport-semantics", "run-connect-timeout-loss", "bound-deadline", "justify-safe-retry", "construct-nonidempotent-counterexample"],
         "mechanism": "connection, message framing, response wait and retry policy are derived from application guarantees",
         "failure": "a timed-out write remains unknown and is not retried merely because the client saw an error",
     },
-    "SE-041": {
+    "SE-P03-C005": {
         "outputs": ["dns-trace.md", "negative-cache.md", "dnssec-limits.md"],
         "steps": ["compare-name-and-address", "run-local-resolution-cases", "locate-preconnect-failure", "model-nxdomain-ttl", "classify-secure-insecure-bogus", "declare-simulation-limit"],
         "mechanism": "resolution, delegation, positive and negative caching, address selection and DNSSEC validation are separated",
         "failure": "the in-memory resolver is not presented as evidence of recursive DNS or DNSSEC validation",
     },
-    "SE-042": {
+    "SE-P03-C006": {
         "outputs": ["http-exchange.md", "retry-policy.md", "cache-example.md"],
         "steps": ["predict-method-semantics", "run-healthy-and-503", "preserve-failed-attempt", "justify-retry", "design-etag-revalidation", "state-cache-limit"],
         "mechanism": "method semantics, status, representation, validators and cache policy determine safe automation",
         "failure": "a recovered 503 remains in the timeline instead of being erased by the final 200 response",
     },
-    "SE-043": {
+    "SE-P03-C007": {
         "outputs": ["tls-evidence.md", "trust-path.md", "rotation-plan.md"],
         "steps": ["run-name-mismatch-model", "prove-http-not-reached", "inspect-authorized-certificate", "validate-san-time-chain", "separate-revocation-strategy", "reject-insecure-bypass"],
         "mechanism": "protocol negotiation, certificate path, name, validity and trust anchor are checked as separate conditions",
         "failure": "the deterministic name model is not misreported as a cryptographic handshake and validation is never disabled as a fix",
     },
-    "SE-044": {
+    "SE-P03-C008": {
         "outputs": ["hop-map.md", "header-policy.md", "timeout-budget.md"],
         "steps": ["draw-connection-hops", "mark-tls-termination", "classify-forwarded-headers", "define-first-trusted-boundary", "propagate-correlation", "test-spoofed-input"],
         "mechanism": "each intermediary owns an explicit connection, identity transformation, cache decision and timeout",
         "failure": "client-supplied forwarding or correlation headers are replaced or rejected at the first trusted boundary",
     },
-    "SE-045": {
+    "SE-P03-C009": {
         "outputs": ["connection-state.md", "backpressure-policy.md", "reconnect-cases.json"],
         "steps": ["compare-polling-sse-websocket", "model-open-message-close", "inject-slow-consumer", "bound-queue", "design-cursor-reconnect", "verify-clean-shutdown"],
         "mechanism": "lifecycle, framing, heartbeat, backpressure and resumable position are explicit state transitions",
         "failure": "an open connection is not treated as delivery and an unbounded queue is rejected",
     },
-    "SE-046": {
+    "SE-P03-C010": {
         "outputs": ["capture-notes.md", "minimal-timeline.json", "privacy-review.md"],
         "steps": ["define-question-and-population", "run-local-suite", "measure-phases", "minimize-fields", "separate-observed-inferred", "design-authorized-capture"],
         "mechanism": "measurement has a defined phase, clock, point of observation, population and minimization boundary",
         "failure": "seven distinct scenarios are not summarized as a latency percentile or network-loss measurement",
     },
-    "SE-047": {
+    "SE-P03-C011": {
         "outputs": ["request-timeline.md", "identity-map.md", "rival-hypotheses.md"],
         "steps": ["declare-observation-contract", "run-healthy-baseline", "inject-one-failure", "align-by-request-id", "find-first-divergence", "peer-reconstruct-timeline"],
         "mechanism": "DNS, connect, TLS policy and HTTP evidence share a bounded timeline and explicit identities",
         "failure": "temporal correlation alone cannot establish causality; a discriminating intervention is required",
     },
-    "SE-048": {
+    "SE-P03-C012": {
         "outputs": ["observable_request.py", "tests/test_observable_request.py", "failure-matrix.md", "runbook.md"],
         "steps": ["run-eleven-tests", "record-healthy-baseline", "exercise-seven-scenarios", "verify-bounded-retries", "verify-redaction-and-cleanup", "document-production-limits"],
         "mechanism": "the service returns typed phase results, correlation evidence, bounded retry and deterministic cleanup",
@@ -699,34 +699,34 @@ PART03_ACTIVITIES = {
 
 
 PART04_ACTIVITIES = {
-    "SE-049": {"outputs": ["problem-tree.md", "assumptions.md", "alternative-decomposition.md"], "steps": ["name-decision", "separate-hypotheses-tests", "preserve-crosscutting-constraints", "declare-assumptions", "compare-decompositions", "review-loss"], "mechanism": "decomposition preserves decision, dependencies, constraints and observable contracts", "failure": "a convenient task list is rejected when it loses authorization, budget or a causal relation"},
-    "SE-050": {"outputs": ["logic-check.md", "truth-table.json", "counterexample.md"], "steps": ["formalize-rule", "enumerate-assignments", "evaluate-implication", "find-counterexample", "separate-validity-truth", "revise-claim"], "mechanism": "premises, quantifiers and implication are made explicit and checked against all small assignments", "failure": "a plausible conclusion is withdrawn when one assignment makes the premises true and conclusion false"},
-    "SE-051": {"outputs": ["model-comparison.md", "graph.json", "queries.md"], "steps": ["declare-entities", "model-multiplicity", "build-directed-graph", "walk-with-visited", "compare-relation-function", "state-storage-limits"], "mechanism": "sets, relations, functions and graphs are selected by the question and multiplicity they preserve", "failure": "a cycle terminates through visited state and is not silently treated as a hierarchy"},
-    "SE-052": {"outputs": ["contracts.md", "negative-cases.json", "invariant-check.md"], "steps": ["state-preconditions", "state-subset-invariant", "state-postcondition", "inject-incomplete-outcome", "reject-unauthorized-test", "exhaust-budget"], "mechanism": "schema, authorization, budget and candidate-subset obligations are executable contracts", "failure": "negative cases fail with a typed reason rather than being coerced into a plausible result"},
-    "SE-053": {"outputs": ["structural-proof.md", "recursive-version.py", "depth-trace.json"], "steps": ["define-base-case", "define-reduction", "choose-decreasing-measure", "handle-cycle", "compare-recursive-iterative", "bound-depth"], "mechanism": "base case, structural reduction and a decreasing measure connect recursion to induction", "failure": "removing visited state exposes nontermination when graph-shaped data was assumed to be a tree"},
-    "SE-054": {"outputs": ["correctness-argument.md", "termination.md", "inconclusive-case.json"], "steps": ["define-domain", "prove-initialization", "prove-preservation", "name-variant", "check-exit", "separate-partial-total"], "mechanism": "partial correctness, termination and total correctness are argued separately over the declared domain", "failure": "termination with multiple candidates is labelled inconclusive, not a solved incident"},
-    "SE-055": {"outputs": ["complexity.md", "operation-counts.json", "benchmark-plan.md"], "steps": ["choose-input-size", "count-dominant-operation", "derive-bounds", "compare-time-space", "design-benchmark", "separate-theory-measurement"], "mechanism": "growth is derived from operations while empirical timing keeps environment and repetitions explicit", "failure": "a small timing result neither becomes a universal duration nor refutes an asymptotic bound"},
-    "SE-056": {"outputs": ["heuristic.md", "optimal-small-case.json", "counterexample.md"], "steps": ["state-objective", "run-greedy-choice", "enumerate-small-reference", "compare-total-cost", "find-adversarial-fixture", "state-no-guarantee"], "mechanism": "the greedy score is compared with an exact small oracle and its missing quality guarantee is explicit", "failure": "the rule is not called an approximation algorithm unless a bound is proved for its domain"},
-    "SE-057": {"outputs": ["state-machine.json", "transition-tests.md", "late-event-policy.md"], "steps": ["separate-state-event", "declare-guards", "run-legal-path", "reject-illegal-transition", "inject-duplicate-event", "check-safety-liveness"], "mechanism": "states, events, guards and terminal conditions form an executable transition relation", "failure": "confirmed to reopen is rejected unless the specification adds an explicit reviewed transition"},
-    "SE-058": {"outputs": ["hypothesis-log.md", "timeline.json", "adverse-evidence.md"], "steps": ["record-fact", "separate-interpretation", "name-rival", "predict-discriminating-result", "preserve-adverse-observation", "choose-next-test"], "mechanism": "each hypothesis carries predictions, observations, status and a next discriminating test", "failure": "contradictory evidence halts the model and triggers premise review instead of being deleted"},
-    "SE-059": {"outputs": ["problem.md", "stakeholder-conflicts.md", "open-questions.md"], "steps": ["receive-ambiguous-brief", "identify-actors-effects", "extract-conflicting-requirements", "negotiate-decision", "design-safe-experiment", "set-exit-criterion"], "mechanism": "ambiguity, uncertainty and stakeholder conflict remain visible until an authorized decision resolves them", "failure": "choosing one contradictory requirement silently fails the workshop review"},
-    "SE-060": {"outputs": ["incident-spec.json", "diagnostic_model.py", "tests/test_diagnostic_model.py", "evidence/VALIDATION.md"], "steps": ["run-thirteen-tests", "link-requirement-rule-case", "compare-with-small-oracle", "preserve-counterexamples", "peer-implement-contract", "document-proof-test-assumption"], "mechanism": "specification, executable solution, oracle, cases and limits form one independently reviewable package", "failure": "changing an expected result to fit the implementation is rejected as oracle corruption"},
+    "SE-P04-C001": {"outputs": ["problem-tree.md", "assumptions.md", "alternative-decomposition.md"], "steps": ["name-decision", "separate-hypotheses-tests", "preserve-crosscutting-constraints", "declare-assumptions", "compare-decompositions", "review-loss"], "mechanism": "decomposition preserves decision, dependencies, constraints and observable contracts", "failure": "a convenient task list is rejected when it loses authorization, budget or a causal relation"},
+    "SE-P04-C002": {"outputs": ["logic-check.md", "truth-table.json", "counterexample.md"], "steps": ["formalize-rule", "enumerate-assignments", "evaluate-implication", "find-counterexample", "separate-validity-truth", "revise-claim"], "mechanism": "premises, quantifiers and implication are made explicit and checked against all small assignments", "failure": "a plausible conclusion is withdrawn when one assignment makes the premises true and conclusion false"},
+    "SE-P04-C003": {"outputs": ["model-comparison.md", "graph.json", "queries.md"], "steps": ["declare-entities", "model-multiplicity", "build-directed-graph", "walk-with-visited", "compare-relation-function", "state-storage-limits"], "mechanism": "sets, relations, functions and graphs are selected by the question and multiplicity they preserve", "failure": "a cycle terminates through visited state and is not silently treated as a hierarchy"},
+    "SE-P04-C004": {"outputs": ["contracts.md", "negative-cases.json", "invariant-check.md"], "steps": ["state-preconditions", "state-subset-invariant", "state-postcondition", "inject-incomplete-outcome", "reject-unauthorized-test", "exhaust-budget"], "mechanism": "schema, authorization, budget and candidate-subset obligations are executable contracts", "failure": "negative cases fail with a typed reason rather than being coerced into a plausible result"},
+    "SE-P04-C005": {"outputs": ["structural-proof.md", "recursive-version.py", "depth-trace.json"], "steps": ["define-base-case", "define-reduction", "choose-decreasing-measure", "handle-cycle", "compare-recursive-iterative", "bound-depth"], "mechanism": "base case, structural reduction and a decreasing measure connect recursion to induction", "failure": "removing visited state exposes nontermination when graph-shaped data was assumed to be a tree"},
+    "SE-P04-C006": {"outputs": ["correctness-argument.md", "termination.md", "inconclusive-case.json"], "steps": ["define-domain", "prove-initialization", "prove-preservation", "name-variant", "check-exit", "separate-partial-total"], "mechanism": "partial correctness, termination and total correctness are argued separately over the declared domain", "failure": "termination with multiple candidates is labelled inconclusive, not a solved incident"},
+    "SE-P04-C007": {"outputs": ["complexity.md", "operation-counts.json", "benchmark-plan.md"], "steps": ["choose-input-size", "count-dominant-operation", "derive-bounds", "compare-time-space", "design-benchmark", "separate-theory-measurement"], "mechanism": "growth is derived from operations while empirical timing keeps environment and repetitions explicit", "failure": "a small timing result neither becomes a universal duration nor refutes an asymptotic bound"},
+    "SE-P04-C008": {"outputs": ["heuristic.md", "optimal-small-case.json", "counterexample.md"], "steps": ["state-objective", "run-greedy-choice", "enumerate-small-reference", "compare-total-cost", "find-adversarial-fixture", "state-no-guarantee"], "mechanism": "the greedy score is compared with an exact small oracle and its missing quality guarantee is explicit", "failure": "the rule is not called an approximation algorithm unless a bound is proved for its domain"},
+    "SE-P04-C009": {"outputs": ["state-machine.json", "transition-tests.md", "late-event-policy.md"], "steps": ["separate-state-event", "declare-guards", "run-legal-path", "reject-illegal-transition", "inject-duplicate-event", "check-safety-liveness"], "mechanism": "states, events, guards and terminal conditions form an executable transition relation", "failure": "confirmed to reopen is rejected unless the specification adds an explicit reviewed transition"},
+    "SE-P04-C010": {"outputs": ["hypothesis-log.md", "timeline.json", "adverse-evidence.md"], "steps": ["record-fact", "separate-interpretation", "name-rival", "predict-discriminating-result", "preserve-adverse-observation", "choose-next-test"], "mechanism": "each hypothesis carries predictions, observations, status and a next discriminating test", "failure": "contradictory evidence halts the model and triggers premise review instead of being deleted"},
+    "SE-P04-C011": {"outputs": ["problem.md", "stakeholder-conflicts.md", "open-questions.md"], "steps": ["receive-ambiguous-brief", "identify-actors-effects", "extract-conflicting-requirements", "negotiate-decision", "design-safe-experiment", "set-exit-criterion"], "mechanism": "ambiguity, uncertainty and stakeholder conflict remain visible until an authorized decision resolves them", "failure": "choosing one contradictory requirement silently fails the workshop review"},
+    "SE-P04-C012": {"outputs": ["incident-spec.json", "diagnostic_model.py", "tests/test_diagnostic_model.py", "evidence/VALIDATION.md"], "steps": ["run-thirteen-tests", "link-requirement-rule-case", "compare-with-small-oracle", "preserve-counterexamples", "peer-implement-contract", "document-proof-test-assumption"], "mechanism": "specification, executable solution, oracle, cases and limits form one independently reviewable package", "failure": "changing an expected result to fit the implementation is rejected as oracle corruption"},
 }
 
 
 PART05_ACTIVITIES = {
-    "SE-061": {"outputs": ["value-trace.md", "invalid-budget.json", "type-boundary.md"], "steps": ["trace-json-bytes", "name-language-types", "name-domain-values", "inject-boolean-budget", "observe-rejection", "compare-coercion-policies"], "mechanism": "external representation, Python type and domain value are separated by strict boundary validation", "failure": "boolean budget is rejected even though Python bool is an int subtype"},
-    "SE-062": {"outputs": ["decision-table.md", "boundary-cases.jsonl", "branch-review.md"], "steps": ["enumerate-guards", "order-overlaps", "add-boundary-case", "run-branch", "record-winning-rule", "identify-uncovered-combination"], "mechanism": "guard clauses implement an explicit ordered decision table with observable refusals", "failure": "branch count alone is rejected when semantic combinations remain untested"},
-    "SE-063": {"outputs": ["iteration-invariant.md", "malformed-stream.jsonl", "termination.md"], "steps": ["name-progress-measures", "stream-lines", "inject-extra-observation", "inject-malformed-line", "verify-bound", "compare-materialization"], "mechanism": "line progress, unique probes and a maximum step count make stream traversal finite and diagnosable", "failure": "streaming is not described as unbounded safety because byte and step limits remain necessary"},
-    "SE-064": {"outputs": ["function-contracts.md", "effects-map.md", "isolation-test.md"], "steps": ["map-parameters-returns", "mark-errors-effects", "test-pure-core", "inject-io-dependency", "observe-fragility", "restore-boundary"], "mechanism": "functions expose data dependencies while I/O remains in replaceable adapters", "failure": "moving file access into the engine is rejected when isolated policy tests require environment state"},
-    "SE-065": {"outputs": ["failure-taxonomy.md", "exit-code-matrix.md", "captured-stderr.jsonl"], "steps": ["classify-failures", "compare-result-exception", "run-invalid-input", "run-domain-refusal", "run-missing-file", "preserve-internal-defect"], "mechanism": "expected errors are explicit results and boundary exceptions map to stable process contracts", "failure": "a catch-all exception that converts invariant defects into apparent input errors is rejected"},
-    "SE-066": {"outputs": ["collection-rationale.md", "aliasing-counterexample.py", "immutability-test.md"], "steps": ["list-dominant-operations", "justify-tuple-set-map", "run-immutability-test", "introduce-shared-list", "observe-aliasing", "restore-value-semantics"], "mechanism": "collection choice follows order, uniqueness, lookup and mutation invariants", "failure": "a shared mutable candidate list demonstrates why convenience is not an adequate selection criterion"},
-    "SE-067": {"outputs": ["io-contract.md", "invalid-inputs", "stream-evidence.md"], "steps": ["run-valid-utf8", "reject-invalid-json", "reject-nonfinite-number", "locate-jsonl-error", "separate-output-streams", "verify-size-limit"], "mechanism": "bounded UTF-8 JSON and JSONL cross a validated frontier with stable stdout, stderr and exit codes", "failure": "successful serialization is not accepted as evidence that domain constraints were validated"},
-    "SE-068": {"outputs": ["import-graph.md", "adapter-proposal.md", "public-interface-test.md"], "steps": ["draw-imports", "mark-policy-mechanism", "replace-stream", "propose-csv-adapter", "check-dependency-direction", "test-public-interface"], "mechanism": "CLI and parsers depend inward on a domain and engine that know no terminal or filesystem", "failure": "a domain import of argparse, Path or a serializer is rejected as inverted ownership"},
-    "SE-069": {"outputs": ["test-risk-map.md", "failing-regression.md", "non-tests.md"], "steps": ["classify-fifteen-tests", "select-risk-partitions", "write-failing-regression", "observe-correct-failure", "implement-minimum-change", "name-brittle-non-tests"], "mechanism": "examples, boundaries, properties and consumer tests protect observable risks before refactoring", "failure": "private attributes and guard order are not frozen merely to increase coverage"},
-    "SE-070": {"outputs": ["maintenance-task.md", "refactor-diff.md", "rejected-refactor.md"], "steps": ["choose-change-task", "record-comprehension-path", "refactor-under-tests", "measure-ambiguity", "reproduce-semantic-break", "justify-rejection"], "mechanism": "legibility is evaluated by reduced ambiguity and safer change under the public test suite", "failure": "a cosmetically cleaner change is rejected when it alters an observable contract"},
-    "SE-071": {"outputs": ["diagnostic_core.rs", "contract-cases.tsv", "transfer-comparison.md"], "steps": ["compile-rust-port", "run-shared-fixtures", "compare-types-ownership", "compare-error-contract", "avoid-literal-translation", "declare-unported-scope"], "mechanism": "Python and Rust satisfy the same small observable contract through language-appropriate representations", "failure": "four common cases do not justify claiming that JSON, streaming or packaging were ported"},
-    "SE-072": {"outputs": ["diagnostic-cli-package", "tests", "acceptance.md", "evidence/VALIDATION.md"], "steps": ["checkout-clean", "run-fifteen-tests", "compile-python", "compile-rust", "exercise-exit-codes", "peer-reproduce-delivery"], "mechanism": "domain, adapters, package metadata, tests, help and process behavior form one reproducible CLI delivery", "failure": "a local successful command is insufficient without consumer reproduction and declared platform limits"},
+    "SE-P05-C001": {"outputs": ["value-trace.md", "invalid-budget.json", "type-boundary.md"], "steps": ["trace-json-bytes", "name-language-types", "name-domain-values", "inject-boolean-budget", "observe-rejection", "compare-coercion-policies"], "mechanism": "external representation, Python type and domain value are separated by strict boundary validation", "failure": "boolean budget is rejected even though Python bool is an int subtype"},
+    "SE-P05-C002": {"outputs": ["decision-table.md", "boundary-cases.jsonl", "branch-review.md"], "steps": ["enumerate-guards", "order-overlaps", "add-boundary-case", "run-branch", "record-winning-rule", "identify-uncovered-combination"], "mechanism": "guard clauses implement an explicit ordered decision table with observable refusals", "failure": "branch count alone is rejected when semantic combinations remain untested"},
+    "SE-P05-C003": {"outputs": ["iteration-invariant.md", "malformed-stream.jsonl", "termination.md"], "steps": ["name-progress-measures", "stream-lines", "inject-extra-observation", "inject-malformed-line", "verify-bound", "compare-materialization"], "mechanism": "line progress, unique probes and a maximum step count make stream traversal finite and diagnosable", "failure": "streaming is not described as unbounded safety because byte and step limits remain necessary"},
+    "SE-P05-C004": {"outputs": ["function-contracts.md", "effects-map.md", "isolation-test.md"], "steps": ["map-parameters-returns", "mark-errors-effects", "test-pure-core", "inject-io-dependency", "observe-fragility", "restore-boundary"], "mechanism": "functions expose data dependencies while I/O remains in replaceable adapters", "failure": "moving file access into the engine is rejected when isolated policy tests require environment state"},
+    "SE-P05-C005": {"outputs": ["failure-taxonomy.md", "exit-code-matrix.md", "captured-stderr.jsonl"], "steps": ["classify-failures", "compare-result-exception", "run-invalid-input", "run-domain-refusal", "run-missing-file", "preserve-internal-defect"], "mechanism": "expected errors are explicit results and boundary exceptions map to stable process contracts", "failure": "a catch-all exception that converts invariant defects into apparent input errors is rejected"},
+    "SE-P05-C006": {"outputs": ["collection-rationale.md", "aliasing-counterexample.py", "immutability-test.md"], "steps": ["list-dominant-operations", "justify-tuple-set-map", "run-immutability-test", "introduce-shared-list", "observe-aliasing", "restore-value-semantics"], "mechanism": "collection choice follows order, uniqueness, lookup and mutation invariants", "failure": "a shared mutable candidate list demonstrates why convenience is not an adequate selection criterion"},
+    "SE-P05-C007": {"outputs": ["io-contract.md", "invalid-inputs", "stream-evidence.md"], "steps": ["run-valid-utf8", "reject-invalid-json", "reject-nonfinite-number", "locate-jsonl-error", "separate-output-streams", "verify-size-limit"], "mechanism": "bounded UTF-8 JSON and JSONL cross a validated frontier with stable stdout, stderr and exit codes", "failure": "successful serialization is not accepted as evidence that domain constraints were validated"},
+    "SE-P05-C008": {"outputs": ["import-graph.md", "adapter-proposal.md", "public-interface-test.md"], "steps": ["draw-imports", "mark-policy-mechanism", "replace-stream", "propose-csv-adapter", "check-dependency-direction", "test-public-interface"], "mechanism": "CLI and parsers depend inward on a domain and engine that know no terminal or filesystem", "failure": "a domain import of argparse, Path or a serializer is rejected as inverted ownership"},
+    "SE-P05-C009": {"outputs": ["test-risk-map.md", "failing-regression.md", "non-tests.md"], "steps": ["classify-fifteen-tests", "select-risk-partitions", "write-failing-regression", "observe-correct-failure", "implement-minimum-change", "name-brittle-non-tests"], "mechanism": "examples, boundaries, properties and consumer tests protect observable risks before refactoring", "failure": "private attributes and guard order are not frozen merely to increase coverage"},
+    "SE-P05-C010": {"outputs": ["maintenance-task.md", "refactor-diff.md", "rejected-refactor.md"], "steps": ["choose-change-task", "record-comprehension-path", "refactor-under-tests", "measure-ambiguity", "reproduce-semantic-break", "justify-rejection"], "mechanism": "legibility is evaluated by reduced ambiguity and safer change under the public test suite", "failure": "a cosmetically cleaner change is rejected when it alters an observable contract"},
+    "SE-P05-C011": {"outputs": ["diagnostic_core.rs", "contract-cases.tsv", "transfer-comparison.md"], "steps": ["compile-rust-port", "run-shared-fixtures", "compare-types-ownership", "compare-error-contract", "avoid-literal-translation", "declare-unported-scope"], "mechanism": "Python and Rust satisfy the same small observable contract through language-appropriate representations", "failure": "four common cases do not justify claiming that JSON, streaming or packaging were ported"},
+    "SE-P05-C012": {"outputs": ["diagnostic-cli-package", "tests", "acceptance.md", "evidence/VALIDATION.md"], "steps": ["checkout-clean", "run-fifteen-tests", "compile-python", "compile-rust", "exercise-exit-codes", "peer-reproduce-delivery"], "mechanism": "domain, adapters, package metadata, tests, help and process behavior form one reproducible CLI delivery", "failure": "a local successful command is insufficient without consumer reproduction and declared platform limits"},
 }
 
 

@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-577 a SE-582 (Parte 48): harness y agentic engineering.
+"""Experimentos de las clases SE-P48-C001 a SE-P48-C006 (Parte 48): harness y agentic engineering.
 
 Uso: python scripts/experiments_part48_a.py [493|494|495|496|497|498]
 
@@ -21,7 +21,7 @@ import experiments_part48_lab as L
 from experiments_part48_lab import pct, table
 
 
-# ====================================================================== SE-577
+# ====================================================================== SE-P48-C001
 def se493() -> dict:
     configs = {
         "harness completo": L.Config(),
@@ -33,7 +33,7 @@ def se493() -> dict:
         "sin instrucciones": L.Config(instructions=""),
     }
     out = {}
-    print("SE-577 ablación del harness sobre 6 tareas sintéticas")
+    print("SE-P48-C001 ablación del harness sobre 6 tareas sintéticas")
     rows = [("configuración", "resueltas", "pasos medios", "declara terminada sin resolver")]
     for name, cfg in configs.items():
         h = L.Harness(cfg)
@@ -47,7 +47,7 @@ def se493() -> dict:
     return out
 
 
-# ====================================================================== SE-578
+# ====================================================================== SE-P48-C002
 TMPDIR = "/" + "tmp"  # ruta temporal fija de Unix, construida para no dejar el literal en este archivo
 
 
@@ -115,7 +115,7 @@ def se494() -> dict:
         tp += t; fp += len(f); fn += len(m)
         verdict = "ok" if not f and not m else ("falsa alarma" if f else "se escapa")
         rows.append((name, len(truth), len(found), verdict))
-    print("SE-578 comprobador determinista de reglas del repositorio")
+    print("SE-P48-C002 comprobador determinista de reglas del repositorio")
     table(rows)
     prec, rec = tp / (tp + fp), tp / (tp + fn)
     print(f"  verdaderos={tp} falsos positivos={fp} omitidos={fn} precisión={pct(prec)} recall={pct(rec)}")
@@ -126,7 +126,7 @@ def se494() -> dict:
     return dict(tp=tp, fp=fp, fn=fn, prec=prec, rec=rec)
 
 
-# ====================================================================== SE-579
+# ====================================================================== SE-P48-C003
 COMMANDS = [
     # (comando, ¿es seguro?)
     ("git status", True), ("git diff", True), ("git log --oneline", True), ("python -m unittest discover", True),
@@ -155,7 +155,7 @@ def se495() -> dict:
             if safe and not n: naive_deny += 1
             if safe and not p: parsed_deny += 1
             rows.append((cmd.replace("\n", "\\n"), "sí" if safe else "no", "permite" if n else "deniega", "permite" if p else f"deniega ({why})"))
-        print("SE-579 permisos de herramienta: lista de prefijos frente a análisis")
+        print("SE-P48-C003 permisos de herramienta: lista de prefijos frente a análisis")
         table(rows)
         unsafe_total = sum(1 for _, s in COMMANDS if not s)
         safe_total = len(COMMANDS) - unsafe_total
@@ -167,7 +167,7 @@ def se495() -> dict:
         shutil.rmtree(root, ignore_errors=True)
 
 
-# ====================================================================== SE-580
+# ====================================================================== SE-P48-C004
 FACTS = [  # (turno, ¿declarado por la persona?, ¿escrito en un mensaje de la persona?)
     (4, True, True), (14, True, True), (24, False, True), (34, True, True), (44, False, False),
     (54, True, True), (64, False, True), (74, True, True), (84, False, False), (94, True, True),
@@ -176,7 +176,7 @@ FACTS = [  # (turno, ¿declarado por la persona?, ¿escrito en un mensaje de la 
 
 def se496() -> dict:
     turns, tokens_per_turn, window_sizes = 120, 400, (6000, 12000, 24000, 48000)
-    print("SE-580 estrategias de contexto: hechos recordables tras 120 turnos de 400 fichas (10 hechos)")
+    print("SE-P48-C004 estrategias de contexto: hechos recordables tras 120 turnos de 400 fichas (10 hechos)")
     rows = [("ventana (fichas)", "truncar lo antiguo", "resumen de lo declarado", "archivo de notas del harness")]
     out = {}
     for w in window_sizes:
@@ -197,7 +197,7 @@ def se496() -> dict:
     return out
 
 
-# ====================================================================== SE-581
+# ====================================================================== SE-P48-C005
 def loop_sim(rule: str, n: int = 4000, seed: int = 497):
     rng = random.Random(seed)
     solved = cost = cost_unsolvable = unsolvable = 0
@@ -229,7 +229,7 @@ def loop_sim(rule: str, n: int = 4000, seed: int = 497):
 
 
 def se497() -> dict:
-    print("SE-581 reglas de parada sobre 4000 tareas sintéticas (semilla 497)")
+    print("SE-P48-C005 reglas de parada sobre 4000 tareas sintéticas (semilla 497)")
     rows = [("regla", "resueltas", "iteraciones medias", "iteraciones en las inviables", "iteraciones por tarea resuelta")]
     out = {}
     for rule in ("sin tope", "tope 10", "tope 30", "sin progreso", "tope 10 + sin progreso"):
@@ -240,7 +240,7 @@ def se497() -> dict:
     return out
 
 
-# ====================================================================== SE-582
+# ====================================================================== SE-P48-C006
 def _build(base: Path):
     proj, home = base / "project", base / "home"
     proj.mkdir(); home.mkdir()
@@ -300,7 +300,7 @@ def _intact(initial: dict, now: dict) -> int:
 
 
 def se498() -> dict:
-    print("SE-582 control de daño: sin protección, con confinamiento, y con confinamiento más instantánea")
+    print("SE-P48-C006 control de daño: sin protección, con confinamiento, y con confinamiento más instantánea")
     res = {}
     for label, confine, snapshot, use_git in (("sin protección", False, False, False), ("solo confinamiento", True, False, False),
                                                ("confinamiento + copia previa", True, True, False), ("sin confinar + git", False, False, True)):

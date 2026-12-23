@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **experimento de demanda** es una prueba que registra una acción costosa para la persona (hacer clic, registrarse, pagar, comprometer tiempo) como señal de interés (SE-127). Se opone a preguntar si alguien lo usaría: observa comportamiento, no opinión.
+Un **experimento de demanda** es una prueba que registra una acción costosa para la persona (hacer clic, registrarse, pagar, comprometer tiempo) como señal de interés (SE-P10-C007). Se opone a preguntar si alguien lo usaría: observa comportamiento, no opinión.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Observar lo que la gente hace con un compromiso pequeño cuesta menos que constr
 
 ## Cómo funciona
 
-SE-127 describe tres formas con grado creciente de compromiso del equipo:
+SE-P10-C007 describe tres formas con grado creciente de compromiso del equipo:
 
 - una **puerta falsa**: se muestra la oferta y se mide cuántas personas hacen clic para pedirla;
 - un **mago de Oz**: el servicio se entrega a mano a unas pocas personas, como si fuera automático;

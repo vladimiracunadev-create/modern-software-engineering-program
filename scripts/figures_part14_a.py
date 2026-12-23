@@ -1,4 +1,4 @@
-"""Figures for SE-169 to SE-174 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P14-C001 to SE-P14-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, stacked_bars
@@ -13,7 +13,7 @@ def auto_bars(title, desc, items, note, label_w=330, width=1000, note_kind="gold
     return bars(title, desc, items, scale, note, label_w=label_w, width=width, note_kind=note_kind, foot=foot)
 
 
-# ---------------------------------------------------------------- SE-169
+# ---------------------------------------------------------------- SE-P14-C001
 def se169_klm() -> Fig:
     items = [
         ("A: formulario de nueve campos, ratón y teclado", 50.7, "coral", "50,7 s"),
@@ -56,7 +56,7 @@ def se169_embudo() -> Fig:
                      label_w=360, width=980)
 
 
-# ---------------------------------------------------------------- SE-170
+# ---------------------------------------------------------------- SE-P14-C002
 def se170_anchura() -> Fig:
     xs = [2, 4, 8, 16, 64, 4096]
     return line_chart(
@@ -94,7 +94,7 @@ def se170_menu() -> Fig:
         note="Con menú global, 17 / 47 / 41 / 14 páginas están a 1 / 2 / 3 / 4 clics; sin él, 9 / 23 / 20 / 20 / 16 / 10 / 7 / 9 / 5 páginas a 1 a 9 clics. Sin enlace a la portada solo se alcanza el 13 % del sitio. Un recorrido en anchura sobre un grafo de enlaces mide alcance y profundidad, no si la gente entiende las etiquetas. El grafo se generó con una semilla y 30 % de enlaces cruzados.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-171
+# ---------------------------------------------------------------- SE-P14-C003
 def se171_fitts() -> Fig:
     xs = [16, 24, 32, 44, 48]
     return line_chart(
@@ -134,7 +134,7 @@ def se171_deshacer() -> Fig:
                      label_w=480, width=1100, headroom=200)
 
 
-# ---------------------------------------------------------------- SE-172
+# ---------------------------------------------------------------- SE-P14-C004
 def se172_estados() -> Fig:
     return grouped_bars(
         "Banderas independientes frente a un estado explícito",
@@ -169,7 +169,7 @@ def se172_latencia() -> Fig:
                      label_w=320, width=980, headroom=210)
 
 
-# ---------------------------------------------------------------- SE-173
+# ---------------------------------------------------------------- SE-P14-C005
 def se173_contraste() -> Fig:
     return grouped_bars(
         "Razón de contraste de pares de colores de las figuras del programa y límites de WCAG",
@@ -203,7 +203,7 @@ def se173_destinos() -> Fig:
                      label_w=360, width=980, headroom=230)
 
 
-# ---------------------------------------------------------------- SE-174
+# ---------------------------------------------------------------- SE-P14-C006
 def se174_tab() -> Fig:
     items = [
         ("Sin enlace de salto: pulsaciones de Tab hasta «Enviar»", 43, "coral", "43"),
@@ -238,22 +238,22 @@ def se174_estructura() -> Fig:
         note_kind="gold", foot=SINT)
 
 FIGURES = {
-    "se-169-tiempo-por-diseno.svg": se169_klm,
-    "se-169-el-promedio-no-existe.svg": se169_promedio,
-    "se-169-etapa-que-pierde-mas-gente.svg": se169_embudo,
-    "se-170-anchura-frente-a-profundidad.svg": se170_anchura,
-    "se-170-participantes-en-card-sorting.svg": se170_cards,
-    "se-170-alcance-del-menu-global.svg": se170_menu,
-    "se-171-tamano-del-objetivo.svg": se171_fitts,
-    "se-171-doble-envio.svg": se171_doble,
-    "se-171-confirmar-o-deshacer.svg": se171_deshacer,
-    "se-172-estados-imposibles.svg": se172_estados,
-    "se-172-politicas-de-reintento.svg": se172_reintentos,
-    "se-172-umbrales-de-latencia.svg": se172_latencia,
-    "se-173-razones-de-contraste.svg": se173_contraste,
-    "se-173-lo-que-ve-un-auditor-automatico.svg": se173_auditor,
-    "se-173-separacion-entre-destinos.svg": se173_destinos,
-    "se-174-teclado-hasta-enviar.svg": se174_tab,
-    "se-174-nombre-accesible.svg": se174_nombre,
-    "se-174-encabezados-reales.svg": se174_estructura,
+    "se-p14-c001-tiempo-por-diseno.svg": se169_klm,
+    "se-p14-c001-el-promedio-no-existe.svg": se169_promedio,
+    "se-p14-c001-etapa-que-pierde-mas-gente.svg": se169_embudo,
+    "se-p14-c002-anchura-frente-a-profundidad.svg": se170_anchura,
+    "se-p14-c002-participantes-en-card-sorting.svg": se170_cards,
+    "se-p14-c002-alcance-del-menu-global.svg": se170_menu,
+    "se-p14-c003-tamano-del-objetivo.svg": se171_fitts,
+    "se-p14-c003-doble-envio.svg": se171_doble,
+    "se-p14-c003-confirmar-o-deshacer.svg": se171_deshacer,
+    "se-p14-c004-estados-imposibles.svg": se172_estados,
+    "se-p14-c004-politicas-de-reintento.svg": se172_reintentos,
+    "se-p14-c004-umbrales-de-latencia.svg": se172_latencia,
+    "se-p14-c005-razones-de-contraste.svg": se173_contraste,
+    "se-p14-c005-lo-que-ve-un-auditor-automatico.svg": se173_auditor,
+    "se-p14-c005-separacion-entre-destinos.svg": se173_destinos,
+    "se-p14-c006-teclado-hasta-enviar.svg": se174_tab,
+    "se-p14-c006-nombre-accesible.svg": se174_nombre,
+    "se-p14-c006-encabezados-reales.svg": se174_estructura,
 }

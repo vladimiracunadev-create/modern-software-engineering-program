@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **informe de decisión** es, en el proyecto de `SE-084`, el documento que cierra una comparación de paradigmas **conectando cuatro cosas: fuerza, observación, consecuencia y elección por contexto**. Parte de las fuerzas del problema, presenta lo que se observó al implementarlo y probarlo, deduce las consecuencias y recomienda una elección **para un contexto**, no una verdad general. Es un entregable propio del programa, cercano a un registro de decisión de arquitectura pero centrado en la comparación de modelos.
+Un **informe de decisión** es, en el proyecto de `SE-P06-C012`, el documento que cierra una comparación de paradigmas **conectando cuatro cosas: fuerza, observación, consecuencia y elección por contexto**. Parte de las fuerzas del problema, presenta lo que se observó al implementarlo y probarlo, deduce las consecuencias y recomienda una elección **para un contexto**, no una verdad general. Es un entregable propio del programa, cercano a un registro de decisión de arquitectura pero centrado en la comparación de modelos.
 
 ## Por qué importa
 
@@ -17,7 +17,7 @@ La estructura sigue la cadena de justificación:
 3. **Consecuencia:** qué implica esa observación para mantener y evolucionar el sistema.
 4. **Elección por contexto:** qué se recomienda **dado ese contexto**.
 
-`SE-084` ilustra que la recomendación puede ser **mixta**: reglas para la política y flujo reactivo para la telemetría, unidos por un adaptador pequeño. Y exige una cláusula honesta: el informe **declara cuándo esa combinación dejaría de ser adecuada**, es decir, qué cambio en las fuerzas invalidaría la elección. La causa de que esto importe es que las decisiones de diseño caducan cuando cambia el contexto, y sin esa cláusula nadie sabe cuándo revisarlas.
+`SE-P06-C012` ilustra que la recomendación puede ser **mixta**: reglas para la política y flujo reactivo para la telemetría, unidos por un adaptador pequeño. Y exige una cláusula honesta: el informe **declara cuándo esa combinación dejaría de ser adecuada**, es decir, qué cambio en las fuerzas invalidaría la elección. La causa de que esto importe es que las decisiones de diseño caducan cuando cambia el contexto, y sin esa cláusula nadie sabe cuándo revisarlas.
 
 ## Ejemplo
 
@@ -44,4 +44,4 @@ Dos errores documentados en la clase se evitan con este formato: el informe que 
 
 ## Límites y cuándo no aplica
 
-El proyecto demuestra equivalencia para el corpus y las propiedades declaradas, no para todas las entradas posibles ni para cargas de producción (`SE-084`). Un informe no sustituye datos de mantenimiento reales, que solo llegan con el tiempo. Para decisiones pequeñas y reversibles, una nota breve en el cambio basta; el informe completo se justifica cuando la decisión es costosa de revertir.
+El proyecto demuestra equivalencia para el corpus y las propiedades declaradas, no para todas las entradas posibles ni para cargas de producción (`SE-P06-C012`). Un informe no sustituye datos de mantenimiento reales, que solo llegan con el tiempo. Para decisiones pequeñas y reversibles, una nota breve en el cambio basta; el informe completo se justifica cuando la decisión es costosa de revertir.

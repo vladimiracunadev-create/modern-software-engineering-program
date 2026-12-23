@@ -1,4 +1,4 @@
-"""Figures for SE-293 to SE-300 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P24-C005 to SE-P24-C012 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import (Fig, _kit_finish, _kit_start, grouped_bars, heatmap, line_chart,
@@ -8,7 +8,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-293
+# ---------------------------------------------------------------- SE-P24-C005
 def se281_buffer() -> Fig:
     return line_chart(
         "Búfer de audio a 48 kHz: latencia que se añade y callbacks que no llegan a tiempo",
@@ -46,7 +46,7 @@ def se281_cuadros() -> Fig:
         note='El promedio engaña: con un coste medio de 8 ms, por debajo de 11,1, aún el 7 % de los fotogramas se pierde y con sincronización cada uno se muestra el doble de tiempo (22,2 ms en el percentil 99). En realidad virtual esos fotogramas son los que se sienten. Tiempos lognormales con σ = 0,25 supuestos; no se midió ningún casco.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-294
+# ---------------------------------------------------------------- SE-P24-C006
 def se282_redondeo() -> Fig:
     f, y = _kit_start("Dinero con coma flotante, con decimales y con enteros: seis comprobaciones",
                       "Diagrama de seis comprobaciones agrupadas en tres bloques: la suma repetida, la igualdad y el redondeo en coma flotante fallan por representación; la suma de líneas redondeadas y el total redondeado difieren en el 38,68 por ciento de 100000 facturas; repartir 100,00 en tres pierde un céntimo con coma flotante y es exacto con enteros de céntimos.",
@@ -104,7 +104,7 @@ def se282_idempotencia() -> Fig:
         note='El reintento es correcto para el cliente y desastroso para el cargo si el servidor no reconoce la repetición. La clave de idempotencia convierte «lo intenté de nuevo» en «es el mismo cobro». Modelo de 100 000 pagos; el procesador siempre recibe la petición y solo se pierde la respuesta.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-295
+# ---------------------------------------------------------------- SE-P24-C007
 def se283_kanon() -> Fig:
     return line_chart(
         "Anonimizar 5 000 registros sintéticos por generalización: quién queda único",
@@ -140,7 +140,7 @@ def se283_alarmas() -> Fig:
         note='No hay umbral sin coste: el que detecta casi todo emite 272 avisos por cada deterioro real, que nadie puede atender; el que casi no molesta deja pasar dos de cada tres. Pacientes, señales y deterioros sintéticos; no representan ninguna cohorte ni dispositivo, y la clase no propone umbrales clínicos.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-296
+# ---------------------------------------------------------------- SE-P24-C008
 def se284_pow() -> Fig:
     return line_chart(
         "Prueba de trabajo con SHA-256: intentos para hallar un hash con n ceros iniciales",
@@ -176,7 +176,7 @@ def se284_reentrada() -> Fig:
         note='El defecto no está en la aritmética sino en el orden: llamar a código ajeno antes de actualizar el estado permite que ese código vuelva a entrar con el estado viejo. Comprobar, actualizar y luego interactuar elimina esta clase de ataque; no elimina otras. Modelo de juguete en Python, no un contrato real ni una red.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-297
+# ---------------------------------------------------------------- SE-P24-C009
 def se285_distancia() -> Fig:
     return grouped_bars(
         "Error al tratar grados de longitud y latitud como un plano (pares a menos de 100 km)",
@@ -210,7 +210,7 @@ def se285_indice() -> Fig:
         note='El índice reduce el trabajo de 20 000 a 18 candidatos cuando los datos se reparten por igual, y a 1 260 cuando se agrupan: la distribución de los datos decide cuánto ayuda. Una celda mucho mayor que el radio pierde la ventaja. Se cuentan candidatos, no milisegundos: no se midió ninguna base de datos espacial.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-298
+# ---------------------------------------------------------------- SE-P24-C010
 def se286_pares() -> Fig:
     return line_chart(
         "Un flujo con 10 bifurcaciones (1 024 caminos): defectos de dos bifurcaciones que halla cada conjunto de pruebas",
@@ -250,7 +250,7 @@ def se286_huerfanas() -> Fig:
         note='La revisión anual no sirve si no queda nadie a quien reasignar: solo cambia el resultado cuando hay al menos dos responsables y la revisión repone al que se fue. La tasa de salida del 15 % es un supuesto, no una medición de ninguna organización; el patrón (no basta revisar) es el hallazgo.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-299
+# ---------------------------------------------------------------- SE-P24-C011
 def se287_ranking() -> Fig:
     return grouped_bars(
         "Diez dominios puntuados en seis criterios: cuánto cambia el ranking al variar los pesos (5 000 sorteos)",
@@ -284,7 +284,7 @@ def se287_cobertura() -> Fig:
         note='Una lista universal corta cubre mucho en promedio y deja a algún dominio casi sin protección. Los riesgos más repetidos (privacidad, duplicados, pérdida de datos) aparecen en cuatro dominios cada uno; los demás son propios de uno. La matriz de controles y riesgos es una construcción del autor.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-300
+# ---------------------------------------------------------------- SE-P24-C012
 def se288_validador() -> Fig:
     return grouped_bars(
         "Validador de forma de un dosier: mutaciones detectadas de 25 por tipo",
@@ -319,28 +319,28 @@ def se288_huellas() -> Fig:
 
 
 FIGURES = {
-    "se-293-latencia-y-subcargas-de-audio.svg": se281_buffer,
-    "se-293-aliasing-de-un-tono.svg": se281_alias,
-    "se-293-fotogramas-fuera-de-presupuesto.svg": se281_cuadros,
-    "se-294-dinero-con-coma-flotante.svg": se282_redondeo,
-    "se-294-mutantes-de-un-libro-mayor.svg": se282_mutantes,
-    "se-294-cobros-duplicados.svg": se282_idempotencia,
-    "se-295-anonimizar-por-generalizacion.svg": se283_kanon,
-    "se-295-fusion-de-fichas.svg": se283_fusion,
-    "se-295-fatiga-de-alarmas.svg": se283_alarmas,
-    "se-296-prueba-de-trabajo.svg": se284_pow,
-    "se-296-doble-gasto.svg": se284_doble_gasto,
-    "se-296-reentrada-en-un-contrato.svg": se284_reentrada,
-    "se-297-distancia-en-grados.svg": se285_distancia,
-    "se-297-un-ano-de-reloj.svg": se285_reloj,
-    "se-297-indice-de-rejilla.svg": se285_indice,
-    "se-298-caminos-frente-a-pares.svg": se286_pares,
-    "se-298-eventos-duplicados.svg": se286_duplicados,
-    "se-298-automatizaciones-huerfanas.svg": se286_huerfanas,
-    "se-299-estabilidad-de-un-ranking.svg": se287_ranking,
-    "se-299-acuerdo-entre-evaluadores.svg": se287_acuerdo,
-    "se-299-controles-frente-a-riesgos.svg": se287_cobertura,
-    "se-300-mutaciones-de-un-dosier.svg": se288_validador,
-    "se-300-sensibilidad-de-supuestos.svg": se288_sensibilidad,
-    "se-300-huella-del-paquete.svg": se288_huellas,
+    "se-p24-c005-latencia-y-subcargas-de-audio.svg": se281_buffer,
+    "se-p24-c005-aliasing-de-un-tono.svg": se281_alias,
+    "se-p24-c005-fotogramas-fuera-de-presupuesto.svg": se281_cuadros,
+    "se-p24-c006-dinero-con-coma-flotante.svg": se282_redondeo,
+    "se-p24-c006-mutantes-de-un-libro-mayor.svg": se282_mutantes,
+    "se-p24-c006-cobros-duplicados.svg": se282_idempotencia,
+    "se-p24-c007-anonimizar-por-generalizacion.svg": se283_kanon,
+    "se-p24-c007-fusion-de-fichas.svg": se283_fusion,
+    "se-p24-c007-fatiga-de-alarmas.svg": se283_alarmas,
+    "se-p24-c008-prueba-de-trabajo.svg": se284_pow,
+    "se-p24-c008-doble-gasto.svg": se284_doble_gasto,
+    "se-p24-c008-reentrada-en-un-contrato.svg": se284_reentrada,
+    "se-p24-c009-distancia-en-grados.svg": se285_distancia,
+    "se-p24-c009-un-ano-de-reloj.svg": se285_reloj,
+    "se-p24-c009-indice-de-rejilla.svg": se285_indice,
+    "se-p24-c010-caminos-frente-a-pares.svg": se286_pares,
+    "se-p24-c010-eventos-duplicados.svg": se286_duplicados,
+    "se-p24-c010-automatizaciones-huerfanas.svg": se286_huerfanas,
+    "se-p24-c011-estabilidad-de-un-ranking.svg": se287_ranking,
+    "se-p24-c011-acuerdo-entre-evaluadores.svg": se287_acuerdo,
+    "se-p24-c011-controles-frente-a-riesgos.svg": se287_cobertura,
+    "se-p24-c012-mutaciones-de-un-dosier.svg": se288_validador,
+    "se-p24-c012-sensibilidad-de-supuestos.svg": se288_sensibilidad,
+    "se-p24-c012-huella-del-paquete.svg": se288_huellas,
 }

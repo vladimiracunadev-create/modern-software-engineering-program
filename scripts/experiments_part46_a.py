@@ -1,4 +1,4 @@
-"""Experimentos de SE-553 a SE-558 (desarrollo asistido por IA).
+"""Experimentos de SE-P46-C001 a SE-P46-C006 (desarrollo asistido por IA).
 
 Ningún experimento llama a un modelo real: los «modelos» son procesos sintéticos con
 parámetros declarados y semilla fija, o código estándar que se ejecuta de verdad
@@ -28,7 +28,7 @@ def pct(x: float, digits: int = 1) -> float:
     return round(100 * x, digits)
 
 
-# ------------------------------------------------------------------ SE-553
+# ------------------------------------------------------------------ SE-P46-C001
 def e457_temperatura() -> dict:
     """Cinco respuestas candidatas con logits fijos; la correcta no es la más probable a T=1."""
     logits = [2.0, 1.6, 1.2, 0.4, 0.0]  # la correcta es la segunda (índice 1)
@@ -92,7 +92,7 @@ def e457_ventana() -> dict:
     return {"archivos": len(tam), "tokens_totales": total, "mediana": int(statistics.median(tam)), "maximo": max(tam), "filas": filas}
 
 
-# ------------------------------------------------------------------ SE-554
+# ------------------------------------------------------------------ SE-P46-C002
 def e458_requisitos() -> dict:
     """Seis requisitos ocultos; cada requisito no especificado se cumple con p=0.5, el especificado con 0.95."""
     rng = random.Random(458)
@@ -172,7 +172,7 @@ def e458_conflicto() -> dict:
     return {"filas": filas}
 
 
-# ------------------------------------------------------------------ SE-555
+# ------------------------------------------------------------------ SE-P46-C003
 TEMAS = {
     "redondeo": "redondeo nota decimal media ponderada entero mitad hacia arriba",
     "exportacion": "exportacion archivo ministerio formato columna cabecera delimitador",
@@ -301,7 +301,7 @@ def e459_presupuesto() -> dict:
     return {"medias": tot, "mejora_densidad_vs_relevancia": pct(tot["densidad"] / tot["relevancia"] - 1)}
 
 
-# ------------------------------------------------------------------ SE-556
+# ------------------------------------------------------------------ SE-P46-C004
 def e460_aceptacion() -> dict:
     """1000 sugerencias, 78 % correctas; revisor con sesgo de automatización según su política."""
     rng = random.Random(460)
@@ -376,7 +376,7 @@ def e460_debounce() -> dict:
     return {"filas": filas}
 
 
-# ------------------------------------------------------------------ SE-557
+# ------------------------------------------------------------------ SE-P46-C005
 def e461_mejor_de_n() -> dict:
     """Calidad real ~ N(0,1) de cada alternativa; el evaluador mide con ruido sigma. Calidad real de la elegida."""
     rng = random.Random(461)
@@ -459,7 +459,7 @@ def e461_brecha() -> dict:
             "fraccion_pendiente_mediana": pct(statistics.median(resultados) / total), "atributos": len(atributos)}
 
 
-# ------------------------------------------------------------------ SE-558
+# ------------------------------------------------------------------ SE-P46-C006
 def nota_final(trabajos, examen):
     """Calcula la nota final: 40 % trabajos (promedio) y 60 % examen; redondea a un decimal; aprueba con 4,0."""
     prom = sum(trabajos) / len(trabajos)

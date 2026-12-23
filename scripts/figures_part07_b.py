@@ -1,4 +1,4 @@
-"""Figures for SE-091 to SE-096 (values measured or computed with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
+"""Figures for SE-P07-C007 to SE-P07-C012 (values measured or computed with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -8,7 +8,7 @@ from figures_part07_a import MEDIDO, bars
 DET = "Cuentas deterministas con semilla fija; no dependen del equipo."
 
 
-# ---------------------------------------------------------------- SE-091
+# ---------------------------------------------------------------- SE-P07-C007
 def se091_monedas() -> Fig:
     return case_cards("Cambio mínimo: voraz frente a programación dinámica",
                       "Cinco sistemas de monedas como tarjetas: con 1, 5, 10, 25 y objetivo 63 voraz y dinámica dan 6 monedas; con 1, 3, 4 y objetivo 6 el voraz da 3 y la dinámica 2; 442 de 2000 sistemas aleatorios hicieron que el voraz no fuera óptimo.",
@@ -41,7 +41,7 @@ def se091_memoria() -> Fig:
                       note_kind="teal", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-092
+# ---------------------------------------------------------------- SE-P07-C008
 def se092_reinas() -> Fig:
     ns = [4, 5, 6, 7, 8, 9]
     return line_chart("N reinas: nodos visitados con poda frente a permutaciones",
@@ -73,7 +73,7 @@ def se092_dyc() -> Fig:
                         note_kind="gold", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-093
+# ---------------------------------------------------------------- SE-P07-C009
 def se093_filtros() -> Fig:
     return grouped_bars("Estructuras probabilísticas: el error es un parámetro que se elige",
                         "Barras agrupadas con el error medido frente al teórico: un filtro de Bloom con 8 bits por elemento dio 2,12 por ciento de falsos positivos frente a 2,16 teórico, con 16 bits 0,04 frente a 0,05, y HyperLogLog con 1024 registros estimó con 3,02 por ciento de error frente a 3,25 teórico, sin falsos negativos.",
@@ -109,7 +109,7 @@ def se093_persistente() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-094
+# ---------------------------------------------------------------- SE-P07-C010
 def se094_pendientes() -> Fig:
     return grouped_bars("Pendiente de la recta log-log: estimar el exponente en vez de adivinarlo",
                         "Barras agrupadas con la pendiente log-log del tiempo frente a n: x en lista da 1,02 en Windows y 1,01 en Linux frente a la teoría de 1, sorted 1,10 y 1,24 frente a 1 de n log n, un bucle de insert en cero 2,10 y 2,11 frente a 2, y la pertenencia en un set 0,01 y 0 frente a 0.",
@@ -142,7 +142,7 @@ def se094_pequenos() -> Fig:
                       note_kind="teal", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-095
+# ---------------------------------------------------------------- SE-P07-C011
 def se095_colas() -> Fig:
     items = [("Equilibrada, list.pop(0)", 4.4, "coral", "4,4 ms"), ("Equilibrada, deque.popleft()", 3.8, "teal", "3,8 ms"),
              ("Con más entradas, list.pop(0)", 21.6, "coral", "21,6 ms"), ("Con más entradas, deque.popleft()", 3.7, "teal", "3,7 ms")]
@@ -173,7 +173,7 @@ def se095_umbral() -> Fig:
                       note_kind="teal", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-096
+# ---------------------------------------------------------------- SE-P07-C012
 def se096_mutantes() -> Fig:
     return grouped_bars("Seis mutantes de una secuencia ordenada: ejemplos frente a oráculo diferencial",
                         "Barras horizontales con el porcentaje de detección de seis defectos inyectados: las pruebas de ejemplo solo detectan dos (agregar al final y rango cerrado), y el oráculo diferencial con 200 semillas de 60 pasos detecta cinco entre 97,5 y 100 por ciento y no detecta left_dups, que es equivalente para enteros.",
@@ -214,22 +214,22 @@ def se096_bordes() -> Fig:
 
 
 FIGURES = {
-    "se-091-monedas-voraz-y-dinamica.svg": se091_monedas,
-    "se-091-intervalos-y-mochila.svg": se091_seleccion,
-    "se-091-tabla-y-memoria.svg": se091_memoria,
-    "se-092-reinas-y-poda.svg": se092_reinas,
-    "se-092-poda-y-orden.svg": se092_poda,
-    "se-092-divide-y-venceras.svg": se092_dyc,
-    "se-093-filtros-y-sketches.svg": se093_filtros,
-    "se-093-indices-y-selectividad.svg": se093_indice,
-    "se-093-estructura-persistente.svg": se093_persistente,
-    "se-094-pendientes-log-log.svg": se094_pendientes,
-    "se-094-ruido-y-sobrecosto.svg": se094_ruido,
-    "se-094-constantes-y-cruce.svg": se094_pequenos,
-    "se-095-cola-segun-la-carga.svg": se095_colas,
-    "se-095-matriz-de-compromisos.svg": se095_matriz,
-    "se-095-umbral-de-reutilizacion.svg": se095_umbral,
-    "se-096-mutantes-y-oraculo.svg": se096_mutantes,
-    "se-096-defecto-en-la-referencia.svg": se096_hallazgo,
-    "se-096-bordes-y-comparacion.svg": se096_bordes,
+    "se-p07-c007-monedas-voraz-y-dinamica.svg": se091_monedas,
+    "se-p07-c007-intervalos-y-mochila.svg": se091_seleccion,
+    "se-p07-c007-tabla-y-memoria.svg": se091_memoria,
+    "se-p07-c008-reinas-y-poda.svg": se092_reinas,
+    "se-p07-c008-poda-y-orden.svg": se092_poda,
+    "se-p07-c008-divide-y-venceras.svg": se092_dyc,
+    "se-p07-c009-filtros-y-sketches.svg": se093_filtros,
+    "se-p07-c009-indices-y-selectividad.svg": se093_indice,
+    "se-p07-c009-estructura-persistente.svg": se093_persistente,
+    "se-p07-c010-pendientes-log-log.svg": se094_pendientes,
+    "se-p07-c010-ruido-y-sobrecosto.svg": se094_ruido,
+    "se-p07-c010-constantes-y-cruce.svg": se094_pequenos,
+    "se-p07-c011-cola-segun-la-carga.svg": se095_colas,
+    "se-p07-c011-matriz-de-compromisos.svg": se095_matriz,
+    "se-p07-c011-umbral-de-reutilizacion.svg": se095_umbral,
+    "se-p07-c012-mutantes-y-oraculo.svg": se096_mutantes,
+    "se-p07-c012-defecto-en-la-referencia.svg": se096_hallazgo,
+    "se-p07-c012-bordes-y-comparacion.svg": se096_bordes,
 }

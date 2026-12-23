@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **receptor idempotente** es un receptor para el que procesar un mensaje repetido no cambia el resultado: ante un duplicado, no repite el efecto. Es el sentido de `SE-319` (Enterprise Integration Patterns como lenguaje común) y de `SE-298` (low-code y automatización visual). Es el patrón que acompaña a un canal de entrega al menos una vez.
+Un **receptor idempotente** es un receptor para el que procesar un mensaje repetido no cambia el resultado: ante un duplicado, no repite el efecto. Es el sentido de `SE-P26-C007` (Enterprise Integration Patterns como lenguaje común) y de `SE-P24-C010` (low-code y automatización visual). Es el patrón que acompaña a un canal de entrega al menos una vez.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Convierte «al menos una vez» en efecto único. Un canal que puede duplicar men
 
 ## Cómo funciona
 
-`SE-319` lo muestra con un experimento: 1000 mensajes (60 % pagos, 20 % avisos, 20 % bajas) por un canal al menos una vez que duplica un 20 % y reordena en ventanas de 6. Se entregan 1208 mensajes (208 duplicados).
+`SE-P26-C007` lo muestra con un experimento: 1000 mensajes (60 % pagos, 20 % avisos, 20 % bajas) por un canal al menos una vez que duplica un 20 % y reordena en ventanas de 6. Se entregan 1208 mensajes (208 duplicados).
 
 - La suma real de pagos es **15 682**.
 - Sin receptor idempotente, el consumidor suma **18 759**, un error de **+3 077**.
@@ -25,7 +25,7 @@ El diagnóstico de la clase es ordenado: contar cuántos identificadores aparece
 
 ## Ejemplo
 
-Ilustración propia: la tabla `procesados(mensaje_id primary key)`. El receptor inserta el identificador en la misma transacción que aplica el efecto; si el `INSERT` choca con la clave, el mensaje ya se procesó y se descarta. Es la *inbox* de `SE-377`.
+Ilustración propia: la tabla `procesados(mensaje_id primary key)`. El receptor inserta el identificador en la misma transacción que aplica el efecto; si el `INSERT` choca con la clave, el mensaje ya se procesó y se descarta. Es la *inbox* de `SE-P31-C005`.
 
 ## Errores y confusiones comunes
 
@@ -36,4 +36,4 @@ Ilustración propia: la tabla `procesados(mensaje_id primary key)`. El receptor 
 
 ## Límites y cuándo no aplica
 
-La ventana de retención limita la protección. Si el efecto es sobre un sistema externo sin clave de idempotencia, la deduplicación local no basta. El experimento de `SE-319` es una simulación con duplicados y reordenamientos construidos por el autor.
+La ventana de retención limita la protección. Si el efecto es sobre un sistema externo sin clave de idempotencia, la deduplicación local no basta. El experimento de `SE-P26-C007` es una simulación con duplicados y reordenamientos construidos por el autor.

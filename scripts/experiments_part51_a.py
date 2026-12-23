@@ -1,4 +1,4 @@
-"""Experimentos de SE-613 a SE-618 (Parte 51): especialidades, capacidades, ADM, 42010, C4, BPMN y DMN.
+"""Experimentos de SE-P51-C001 a SE-P51-C006 (Parte 51): especialidades, capacidades, ADM, 42010, C4, BPMN y DMN.
 
 Uso: python scripts/experiments_part51_a.py [613|614|615|616|617|618]
 
@@ -13,7 +13,7 @@ import experiments_part51_lab as L
 from experiments_part51_lab import es, table
 
 
-# ====================================================================== SE-613
+# ====================================================================== SE-P51-C001
 ROLES = ["EA", "BA", "SOL", "SWA", "APP", "TEC", "INF", "DAT", "INT", "SEC", "CLD", "INFO", "DTA", "SYS", "PLT"]
 
 # decisión -> {rol: letra}; cada decisión tiene exactamente una A.
@@ -74,7 +74,7 @@ def e613():
     print(f"Pares que nunca coinciden: {sum(1 for p in L.pairs(ROLES) if p not in shared)} de {len(list(L.pairs(ROLES)))}")
 
 
-# ====================================================================== SE-614
+# ====================================================================== SE-P51-C002
 def e614():
     """Capacidades: prioridad = importancia × brecha de madurez, y apoyo de aplicaciones."""
     cov = L.coverage()
@@ -104,7 +104,7 @@ def e614():
     print("Aplicaciones por estado:", state)
 
 
-# ====================================================================== SE-615
+# ====================================================================== SE-P51-C003
 PHASES = ["Preliminar", "A", "B", "C", "D", "E", "F", "G", "H"]
 NEEDS = {"B": ["A"], "C": ["A", "B"], "D": ["A"], "E": ["B", "C", "D"], "F": ["E"], "G": ["F"], "H": ["G"]}
 
@@ -140,7 +140,7 @@ def e615():
     print(f"SBB sin ABB en este alcance: {len(sbb_orphans)} de {len(L.APPLICATIONS)}")
 
 
-# ====================================================================== SE-616
+# ====================================================================== SE-P51-C004
 STAKEHOLDERS = {
     "Alcalde": ["K1 Rendición de cuentas", "K2 Costo total"],
     "Directora de obras": ["K3 Tiempo de tramitación", "K4 Trazabilidad del expediente"],
@@ -187,7 +187,7 @@ def e616():
     print("Escenarios en el cuadrante de riesgo alto (producto ≥ 6):", sum(1 for _, i, d in utility if i * d >= 6), "de", len(utility))
 
 
-# ====================================================================== SE-617
+# ====================================================================== SE-P51-C005
 def c4_check(model: dict) -> list[str]:
     el, rel = model["elements"], model["relations"]
     out = []
@@ -269,7 +269,7 @@ def e617():
     print("Relaciones del nivel de contenedores:", sum(1 for r in good["relations"] if good["elements"][r["from"]]["type"] in ("container", "person") and good["elements"][r["to"]]["type"] in ("container", "external")))
 
 
-# ====================================================================== SE-618
+# ====================================================================== SE-P51-C006
 def simulate_process(n=20000):
     rnd = L.rng()
     steps = ["Recepción", "Revisión de admisibilidad", "Revisión técnica", "Respuesta del solicitante", "Pago de derechos", "Emisión"]

@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-200: cuello de botella de los mantenedores en InnerSource.
+"""Experimento de ampliación de SE-P16-C008: cuello de botella de los mantenedores en InnerSource.
 
 Modelo sintético (cola de un solo servidor con retorno), semilla fija, solo biblioteca estándar.
 Uso: python scripts/experiments_part16_ext.py   (imprime una línea JSON)

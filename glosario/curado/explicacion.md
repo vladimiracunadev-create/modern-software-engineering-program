@@ -2,11 +2,11 @@
 
 ## Definición
 
-En documentación técnica, una **explicación** es una página que aporta contexto, causas y alternativas para comprender, sin pasos ni listados. Es el sentido de `SE-206` (tutoriales, how-to, referencia y explicación), donde es uno de los cuatro tipos de página, junto al tutorial, la guía práctica y la referencia. No se usa aquí como «explicar algo en general», sino como tipo de documento con función propia.
+En documentación técnica, una **explicación** es una página que aporta contexto, causas y alternativas para comprender, sin pasos ni listados. Es el sentido de `SE-P17-C002` (tutoriales, how-to, referencia y explicación), donde es uno de los cuatro tipos de página, junto al tutorial, la guía práctica y la referencia. No se usa aquí como «explicar algo en general», sino como tipo de documento con función propia.
 
 ## Por qué importa
 
-Cambia dónde se escriben los porqués. Según `SE-206`, es la única página donde caben las tensiones entre dos buenas razones. Es también el tipo que más se omite, porque no tiene una tarea inmediata, y por eso la gente reinventa decisiones ya tomadas.
+Cambia dónde se escriben los porqués. Según `SE-P17-C002`, es la única página donde caben las tensiones entre dos buenas razones. Es también el tipo que más se omite, porque no tiene una tarea inmediata, y por eso la gente reinventa decisiones ya tomadas.
 
 ## Cómo funciona
 
@@ -32,4 +32,4 @@ La plataforma separa la penalización en cuatro páginas con nombres propios: un
 
 ## Límites y cuándo no aplica
 
-No todo componente necesita explicación: una opción de configuración solo necesita referencia, mientras que una decisión de diseño pide explicación (`SE-206`). Una explicación sin fecha ni dueño envejece y se vuelve fuente de errores; conviene revisarla cuando cambia la decisión que describe. Tampoco sustituye a un registro de decisiones fechado donde haga falta trazabilidad formal.
+No todo componente necesita explicación: una opción de configuración solo necesita referencia, mientras que una decisión de diseño pide explicación (`SE-P17-C002`). Una explicación sin fecha ni dueño envejece y se vuelve fuente de errores; conviene revisarla cuando cambia la decisión que describe. Tampoco sustituye a un registro de decisiones fechado donde haga falta trazabilidad formal.

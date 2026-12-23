@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **estampida** (*cache stampede*) es el pico de consultas a la base que ocurre cuando muchas entradas de la caché faltan o expiran a la vez (`SE-356`). Una caché existe para proteger a la base; la estampida es el momento en que esa protección desaparece de golpe y toda la carga cae sobre ella.
+La **estampida** (*cache stampede*) es el pico de consultas a la base que ocurre cuando muchas entradas de la caché faltan o expiran a la vez (`SE-P29-C008`). Una caché existe para proteger a la base; la estampida es el momento en que esa protección desaparece de golpe y toda la carga cae sobre ella.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ El sistema funciona bien con la caché caliente y se cae justo cuando más depen
 
 ## Cómo funciona
 
-`SE-356` describe el mecanismo en dos escalas. A escala de una clave: cuando una clave popular expira, muchas peticiones simultáneas encuentran la caché vacía y todas van a la base a calcular lo mismo; el trabajo se repite tantas veces como peticiones llegaron en esa ventana. A escala del sistema: si mil claves se crearon al mismo tiempo (un despliegue, un arranque en frío), expiran juntas y el pico es mil veces peor. Una caché fría tras un reinicio es el mismo problema a escala de todo el sistema.
+`SE-P29-C008` describe el mecanismo en dos escalas. A escala de una clave: cuando una clave popular expira, muchas peticiones simultáneas encuentran la caché vacía y todas van a la base a calcular lo mismo; el trabajo se repite tantas veces como peticiones llegaron en esa ventana. A escala del sistema: si mil claves se crearon al mismo tiempo (un despliegue, un arranque en frío), expiran juntas y el pico es mil veces peor. Una caché fría tras un reinicio es el mismo problema a escala de todo el sistema.
 
 La causa es la sincronización: todas las entradas comparten el mismo instante de creación y el mismo TTL, así que expiran juntas. Los remedios que da la clase se combinan:
 
@@ -22,7 +22,7 @@ La clase añade el cuidado con las versiones: un lector lento puede rellenar la 
 
 ## Ejemplo
 
-Tras un despliegue, la caché de calificaciones queda vacía y el tráfico de una hora pico va directo a la base, que se satura. Con TTL aleatorio, recarga única y precalentamiento escalonado, solo una petición por clave llega a la base y las expiraciones dejan de coincidir. Escenario de las simulaciones de `SE-356`.
+Tras un despliegue, la caché de calificaciones queda vacía y el tráfico de una hora pico va directo a la base, que se satura. Con TTL aleatorio, recarga única y precalentamiento escalonado, solo una petición por clave llega a la base y las expiraciones dejan de coincidir. Escenario de las simulaciones de `SE-P29-C008`.
 
 ## Errores y confusiones comunes
 
@@ -33,4 +33,4 @@ Tras un despliegue, la caché de calificaciones queda vacía y el tráfico de un
 
 ## Límites y cuándo no aplica
 
-`SE-356` aclara que no usó una caché real ni red de entrega: el reloj es discreto, la popularidad Zipf, el 5 % de escrituras, la recarga de 2 s y los TTL son supuestos del autor, y no se midió la espera de los clientes ni la latencia. La estampida solo importa donde la base no soporta el tráfico sin caché; si la base tiene holgura de sobra, el efecto es menor. La recarga única sirve valores viejos durante la recarga, lo que exige que el negocio acepte esa obsolescencia.
+`SE-P29-C008` aclara que no usó una caché real ni red de entrega: el reloj es discreto, la popularidad Zipf, el 5 % de escrituras, la recarga de 2 s y los TTL son supuestos del autor, y no se midió la espera de los clientes ni la latencia. La estampida solo importa donde la base no soporta el tráfico sin caché; si la base tiene holgura de sobra, el efecto es menor. La recarga única sirve valores viejos durante la recarga, lo que exige que el negocio acepte esa obsolescencia.

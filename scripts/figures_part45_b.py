@@ -1,4 +1,4 @@
-"""Figures for SE-547 to SE-552 (development methodologies: contracts, specification drift, evaluation gates, a real Git history, five methodologies on one change, and a team policy; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
+"""Figures for SE-P45-C007 to SE-P45-C012 (development methodologies: contracts, specification drift, evaluation gates, a real Git history, five methodologies on one change, and a team policy; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, scatter, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Simulación con semilla fija; Windows y Ubuntu (WSL2) dan cifras idénti
 GIT = "Historiales de Git creados de verdad en un directorio temporal y ejecutados en Windows 11 y Ubuntu (WSL2) con los mismos resultados."
 
 
-# ---------------------------------------------------------------- SE-547
+# ---------------------------------------------------------------- SE-P45-C007
 def se487_cambios_del_proveedor() -> Fig:
     cambios = [("C01 añadir priority", 0, 1, 1, 0), ("C02 renombrar due por due_at", 1, 1, 1, 1), ("C03 due pasa a texto ISO", 1, 1, 1, 1), ("C04 eliminar student", 1, 1, 1, 1),
                ("C05 submitted pasa a «yes» o «no»", 1, 1, 1, 1), ("C06 añadir course", 0, 1, 1, 0), ("C07 reordenar los campos", 0, 0, 0, 0), ("C08 due pasa de entero a decimal", 0, 0, 1, 0),
@@ -40,7 +40,7 @@ def se487_falsas_alarmas() -> Fig:
                 note_kind='gold', foot=EJEC, label_w=300)
 
 
-# ---------------------------------------------------------------- SE-548
+# ---------------------------------------------------------------- SE-P45-C008
 def se488_derivas_inyectadas() -> Fig:
     return stacked_bars(
         "Diez derivas entre especificación, código y pruebas inyectadas y lo que ve un comprobador mecánico",
@@ -72,7 +72,7 @@ def se488_que_ve_y_que_no() -> Fig:
         note='La especificación pagada con comprobaciones mecánicas gana lo que se puede enunciar como estructura; el significado sigue exigiendo pruebas ejecutables que lo enuncien.', note_kind='gold', foot='')
 
 
-# ---------------------------------------------------------------- SE-549
+# ---------------------------------------------------------------- SE-P45-C009
 def se489_tamano_del_conjunto() -> Fig:
     xs = [20, 50, 100, 400, 1600]
     return line_chart(
@@ -105,7 +105,7 @@ def se489_regresion_concentrada() -> Fig:
         note='Un conjunto pequeño y curado en lo difícil detecta una regresión que una muestra grande al azar no ve. Al revés, la misma versión puede variar 23 puntos entre corridas con 100 casos: una sola corrida no mide.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-550
+# ---------------------------------------------------------------- SE-P45-C010
 def se490_dos_historiales() -> Fig:
     return grouped_bars(
         "Dos historiales de Git reales evaluados contra tres reglas del flujo ODD: el commit más grande",
@@ -136,7 +136,7 @@ def se490_que_ve_el_comprobador() -> Fig:
         note='Comprobar la forma del flujo es barato y ayuda; comprobar su fondo exige que alguien retome el trabajo con solo el documento y diga si pudo.', note_kind='gold', foot='')
 
 
-# ---------------------------------------------------------------- SE-551
+# ---------------------------------------------------------------- SE-P45-C011
 def se491_cinco_metodologias() -> Fig:
     return grouped_bars(
         "El mismo cambio, silenciar un curso, con cinco metodologías: siete silencios mal hechos que mata cada una",
@@ -166,14 +166,14 @@ def se491_lo_que_deja_vivo() -> Fig:
         note='En todos los casos la causa es una dimensión que el artefacto no varía o una regla que no repite. Añadir un ejemplo con dos personas y un curso común mata S4 en TDD, BDD y ATDD.', note_kind='coral', foot=LAB)
 
 
-# ---------------------------------------------------------------- SE-552
+# ---------------------------------------------------------------- SE-P45-C012
 def se492_politicas() -> Fig:
     return scatter(
         "Cinco políticas aplicadas a 300 cambios sintéticos: costo frente a impacto escapado",
         "Puntos con el costo en horas y el impacto escapado de cinco políticas sobre 300 cambios sintéticos: no hacer nada cuesta 0 y deja escapar 1 157; TDD en todo cuesta 232 y deja 745; todo en todo cuesta 1 240 y deja 489; por riesgo cuesta 482 y deja 532; por riesgo y ambigüedad cuesta 485 y deja 499.",
         [("Políticas", [(0, 1157, "Nada", "r"), (232, 745, "TDD en todo", "r"), (1240, 489, "Todo en todo", "t"), (482, 532, "Por riesgo", "l"), (485, 499, "Por riesgo y ambigüedad", "r")], "teal")],
         x_label="Costo (horas)", y_label="Impacto escapado", decimals=0, y_zero=True,
-        note='Aplicarlo todo a todo es la política más cara y deja menos impacto, pero evita 0,54 por hora frente a 1,77 de TDD en todo. Costos, riesgos y fracción con reglas son supuestos del autor; solo las tasas de detección vienen del experimento de SE-541.', note_kind='gold', foot=SINT)
+        note='Aplicarlo todo a todo es la política más cara y deja menos impacto, pero evita 0,54 por hora frente a 1,77 de TDD en todo. Costos, riesgos y fracción con reglas son supuestos del autor; solo las tasas de detección vienen del experimento de SE-P45-C001.', note_kind='gold', foot=SINT)
 
 
 def se492_arbol_de_politica() -> Fig:
@@ -194,22 +194,22 @@ def se492_tasas_de_deteccion() -> Fig:
 
 
 FIGURES = {
-    "se-547-cambios-del-proveedor.svg": se487_cambios_del_proveedor,
-    "se-547-asercion-y-optimizacion.svg": se487_asercion_y_optimizacion,
-    "se-547-falsas-alarmas.svg": se487_falsas_alarmas,
-    "se-548-derivas-inyectadas.svg": se488_derivas_inyectadas,
-    "se-548-tres-niveles.svg": se488_tres_niveles,
-    "se-548-que-ve-y-que-no.svg": se488_que_ve_y_que_no,
-    "se-549-tamano-del-conjunto.svg": se489_tamano_del_conjunto,
-    "se-549-bucle-de-evaluacion.svg": se489_bucle_de_evaluacion,
-    "se-549-regresion-concentrada.svg": se489_regresion_concentrada,
-    "se-550-dos-historiales.svg": se490_dos_historiales,
-    "se-550-flujo-odd.svg": se490_flujo_odd,
-    "se-550-que-ve-el-comprobador.svg": se490_que_ve_el_comprobador,
-    "se-551-cinco-metodologias.svg": se491_cinco_metodologias,
-    "se-551-silencios-que-matan.svg": se491_silencios_que_matan,
-    "se-551-lo-que-deja-vivo.svg": se491_lo_que_deja_vivo,
-    "se-552-politicas.svg": se492_politicas,
-    "se-552-arbol-de-politica.svg": se492_arbol_de_politica,
-    "se-552-tasas-de-deteccion.svg": se492_tasas_de_deteccion,
+    "se-p45-c007-cambios-del-proveedor.svg": se487_cambios_del_proveedor,
+    "se-p45-c007-asercion-y-optimizacion.svg": se487_asercion_y_optimizacion,
+    "se-p45-c007-falsas-alarmas.svg": se487_falsas_alarmas,
+    "se-p45-c008-derivas-inyectadas.svg": se488_derivas_inyectadas,
+    "se-p45-c008-tres-niveles.svg": se488_tres_niveles,
+    "se-p45-c008-que-ve-y-que-no.svg": se488_que_ve_y_que_no,
+    "se-p45-c009-tamano-del-conjunto.svg": se489_tamano_del_conjunto,
+    "se-p45-c009-bucle-de-evaluacion.svg": se489_bucle_de_evaluacion,
+    "se-p45-c009-regresion-concentrada.svg": se489_regresion_concentrada,
+    "se-p45-c010-dos-historiales.svg": se490_dos_historiales,
+    "se-p45-c010-flujo-odd.svg": se490_flujo_odd,
+    "se-p45-c010-que-ve-el-comprobador.svg": se490_que_ve_el_comprobador,
+    "se-p45-c011-cinco-metodologias.svg": se491_cinco_metodologias,
+    "se-p45-c011-silencios-que-matan.svg": se491_silencios_que_matan,
+    "se-p45-c011-lo-que-deja-vivo.svg": se491_lo_que_deja_vivo,
+    "se-p45-c012-politicas.svg": se492_politicas,
+    "se-p45-c012-arbol-de-politica.svg": se492_arbol_de_politica,
+    "se-p45-c012-tasas-de-deteccion.svg": se492_tasas_de_deteccion,
 }

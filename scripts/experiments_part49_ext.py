@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-597: curva de aprendizaje y contaminación de la evaluación al ajustar un modelo.
+"""Experimento de ampliación de SE-P49-C009: curva de aprendizaje y contaminación de la evaluación al ajustar un modelo.
 
 Datos sintéticos, semilla fija, solo biblioteca estándar. Analogía deliberadamente pequeña: no se ajusta ningún
 modelo de lenguaje; se entrena un clasificador de texto con memoria (vecino más próximo) para mostrar qué le ocurre a

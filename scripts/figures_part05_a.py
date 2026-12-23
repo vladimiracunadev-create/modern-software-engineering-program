@@ -1,4 +1,4 @@
-"""Figures for SE-061 to SE-066 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P05-C001 to SE-P05-C006 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -11,7 +11,7 @@ def _fig(h: int, title: str, desc: str) -> Fig:
     return Fig(W, h, title, desc)
 
 
-# ---------------------------------------------------------------- SE-061
+# ---------------------------------------------------------------- SE-P05-C001
 def se061_expresiones() -> Fig:
     f = _fig(520, "Expresiones cuyo resultado el tipo decide",
              "Tabla con siete expresiones de Python ejecutadas: 0.1+0.2 da 0.30000000000000004, bool('false') es True, 3/2 es 1.5 y 3//2 es 1, "
@@ -72,7 +72,7 @@ def se061_frontera() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-062
+# ---------------------------------------------------------------- SE-P05-C002
 def se062_verdad() -> Fig:
     f = _fig(500, "Qué valores son falsos en Python (trece medidos)",
              "Tabla de truthiness: 0, 0.0, cadena vacía, lista vacía, diccionario vacío, None, tupla vacía y set vacío son falsos; "
@@ -121,7 +121,7 @@ def se062_cadena_tabla() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-063
+# ---------------------------------------------------------------- SE-P05-C003
 def se063_recursion() -> Fig:
     f = _fig(520, "Suma de 1 a 900 con recursión y con bucle, y el límite de pila",
              "Sumar 1..900 recursivamente tarda 148.8 microsegundos en Windows y 164.0 en Linux; con un bucle 39.4 y 36.3. "
@@ -168,7 +168,7 @@ def se063_memoria() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-064
+# ---------------------------------------------------------------- SE-P05-C004
 def se064_defecto() -> Fig:
     f = _fig(480, "El argumento por defecto mutable se crea una sola vez",
              "Con def bad(item, acc=[]) tres llamadas devuelven [1, 2, 3] porque comparten la misma lista; con acc=None y una lista nueva dentro, cada llamada devuelve su propia lista. "
@@ -214,7 +214,7 @@ def se064_costo() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-065
+# ---------------------------------------------------------------- SE-P05-C005
 def se065_jerarquia() -> Fig:
     f = _fig(500, "Jerarquía de excepciones: qué captura cada except",
              "KeyError desciende de LookupError, Exception y BaseException; FileNotFoundError de OSError; KeyboardInterrupt desciende directamente de BaseException. "
@@ -268,7 +268,7 @@ def se065_orden() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-066
+# ---------------------------------------------------------------- SE-P05-C006
 def se066_pertenencia() -> Fig:
     f = _fig(500, "Buscar un elemento: lista frente a conjunto y diccionario",
              "Preguntar si el último elemento está en una lista cuesta 8.41 microsegundos con 1000 elementos, 94.28 con 10000 y 997.55 con 100000 en Windows; "
@@ -316,22 +316,22 @@ def se066_trampas() -> Fig:
 
 
 FIGURES = {
-    "se-061-expresiones-y-tipos.svg": se061_expresiones,
-    "se-061-nombres-e-identidad.svg": se061_identidad,
-    "se-061-frontera-del-presupuesto.svg": se061_frontera,
-    "se-062-valores-verdaderos-y-falsos.svg": se062_verdad,
-    "se-062-cortocircuito-y-cadenas.svg": se062_cortocircuito,
-    "se-062-cadena-o-tabla.svg": se062_cadena_tabla,
-    "se-063-recursion-contra-bucle.svg": se063_recursion,
-    "se-063-mutar-mientras-se-recorre.svg": se063_mutar,
-    "se-063-memoria-de-iteradores.svg": se063_memoria,
-    "se-064-argumento-por-defecto.svg": se064_defecto,
-    "se-064-alcance-y-cierres.svg": se064_alcance,
-    "se-064-costo-de-llamar.svg": se064_costo,
-    "se-065-jerarquia-de-excepciones.svg": se065_jerarquia,
-    "se-065-costo-de-excepciones.svg": se065_costo,
-    "se-065-orden-y-encadenamiento.svg": se065_orden,
-    "se-066-costo-de-pertenencia.svg": se066_pertenencia,
-    "se-066-memoria-de-colecciones.svg": se066_memoria,
-    "se-066-trampas-de-colecciones.svg": se066_trampas,
+    "se-p05-c001-expresiones-y-tipos.svg": se061_expresiones,
+    "se-p05-c001-nombres-e-identidad.svg": se061_identidad,
+    "se-p05-c001-frontera-del-presupuesto.svg": se061_frontera,
+    "se-p05-c002-valores-verdaderos-y-falsos.svg": se062_verdad,
+    "se-p05-c002-cortocircuito-y-cadenas.svg": se062_cortocircuito,
+    "se-p05-c002-cadena-o-tabla.svg": se062_cadena_tabla,
+    "se-p05-c003-recursion-contra-bucle.svg": se063_recursion,
+    "se-p05-c003-mutar-mientras-se-recorre.svg": se063_mutar,
+    "se-p05-c003-memoria-de-iteradores.svg": se063_memoria,
+    "se-p05-c004-argumento-por-defecto.svg": se064_defecto,
+    "se-p05-c004-alcance-y-cierres.svg": se064_alcance,
+    "se-p05-c004-costo-de-llamar.svg": se064_costo,
+    "se-p05-c005-jerarquia-de-excepciones.svg": se065_jerarquia,
+    "se-p05-c005-costo-de-excepciones.svg": se065_costo,
+    "se-p05-c005-orden-y-encadenamiento.svg": se065_orden,
+    "se-p05-c006-costo-de-pertenencia.svg": se066_pertenencia,
+    "se-p05-c006-memoria-de-colecciones.svg": se066_memoria,
+    "se-p05-c006-trampas-de-colecciones.svg": se066_trampas,
 }

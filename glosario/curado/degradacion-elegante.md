@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **degradación elegante** (*graceful degradation*) es una respuesta reducida pero útil que se ofrece cuando la respuesta completa no es posible. `SE-439` (circuit breakers, bulkheads y degradación) es su clase principal. `SE-249` la ve como reducción controlada de funciones para mantener lo esencial bajo sobrecarga, y `SE-321` como una respuesta parcial o antigua en lugar de un fallo total.
+La **degradación elegante** (*graceful degradation*) es una respuesta reducida pero útil que se ofrece cuando la respuesta completa no es posible. `SE-P36-C007` (circuit breakers, bulkheads y degradación) es su clase principal. `SE-P20-C009` la ve como reducción controlada de funciones para mantener lo esencial bajo sobrecarga, y `SE-P26-C009` como una respuesta parcial o antigua en lugar de un fallo total.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una respuesta pobre pero útil vale más que un error. Convierte un fallo en ser
 
 ## Cómo funciona
 
-`SE-439` define una **respuesta degradada** como una respuesta más barata y menos completa que sigue siendo útil. Ejemplos de la clase: una miniatura genérica en lugar de la vista previa, la lista de entregas de la última caché con una marca de «actualizada hace 5 min», un resumen sin las estadísticas de la semana.
+`SE-P36-C007` define una **respuesta degradada** como una respuesta más barata y menos completa que sigue siendo útil. Ejemplos de la clase: una miniatura genérica en lugar de la vista previa, la lista de entregas de la última caché con una marca de «actualizada hace 5 min», un resumen sin las estadísticas de la semana.
 
 Tres condiciones:
 
@@ -22,7 +22,7 @@ Y un riesgo: servir datos viejos puede ser inaceptable para una calificación y 
 
 ## Ejemplo
 
-En `SE-439`, cuando la dependencia que genera vistas previas se satura, el servicio responde con la miniatura genérica y sigue atendiendo entregas. Ilustración propia: si el servicio de recomendaciones cae, la página de inicio muestra los más recientes en vez de los personalizados, con el aviso correspondiente.
+En `SE-P36-C007`, cuando la dependencia que genera vistas previas se satura, el servicio responde con la miniatura genérica y sigue atendiendo entregas. Ilustración propia: si el servicio de recomendaciones cae, la página de inicio muestra los más recientes en vez de los personalizados, con el aviso correspondiente.
 
 ## Errores y confusiones comunes
 

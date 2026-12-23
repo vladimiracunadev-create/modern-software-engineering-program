@@ -1,4 +1,4 @@
-"""Figures for SE-211 to SE-216 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P17-C007 to SE-P17-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -8,7 +8,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-211
+# ---------------------------------------------------------------- SE-P17-C007
 def se211_idempotencia() -> Fig:
     return case_cards("Ejecutar cada paso de un runbook dos veces: ¿queda el mismo estado?",
                       "Ocho pasos de un runbook ejecutados dos veces sobre un estado simulado como tarjetas: cuatro dejan el mismo estado, tres lo cambian (añadir una línea, subir una réplica, rotar el registro) y uno falla al repetirse (crear el usuario temporal); reanudar desde el paso interrumpido acierta las 8 veces y volver a empezar solo 1.",
@@ -46,7 +46,7 @@ def se211_lint() -> Fig:
                         note="Una regla léxica no distingue ejecutar de advertir contra ejecutar, y se salta lo que se escribe distinto. Sirve como red antes de la revisión humana, no como garantía; cada patrón nuevo se justifica con un caso real que se coló.",
                         note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-212
+# ---------------------------------------------------------------- SE-P17-C008
 def se212_enlaces() -> Fig:
     return grouped_bars("Comprobador de enlaces de un corpus de 60 archivos Markdown",
                         "Barras agrupadas con los enlaces marcados como rotos: el corpus original de 480 enlaces no tiene ninguno; si el comprobador lee el interior de los bloques de código marca 60 enlaces de ejemplo como rotos; tras renombrar 5 archivos y 8 encabezados aparecen 52 enlaces a archivo rotos y 14 anclas rotas.",
@@ -77,7 +77,7 @@ def se212_vallas() -> Fig:
                 label_w=430, width=1020, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-213
+# ---------------------------------------------------------------- SE-P17-C009
 def se213_busqueda() -> Fig:
     items = [
         ("Búsqueda por la palabra tal cual: acierta en las 3 primeras", 80.8, "coral", "80,8 %"),
@@ -109,7 +109,7 @@ def se213_alcance() -> Fig:
                         note="El 4 % de páginas huérfanas es invisible para la navegación y solo aparece por búsqueda, si está indexada. La profundidad no fue el problema en este sitio porque los índices cuelgan de la portada; en uno real, la profundidad y la huérfana se miden con el mismo recorrido en anchura.",
                         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-214
+# ---------------------------------------------------------------- SE-P17-C010
 def se214_fragmentos() -> Fig:
     items = [
         ("Trozos fijos de 500 caracteres", 33.4, "coral", "33,4 % · trozo medio 498"),
@@ -143,7 +143,7 @@ def se214_inyeccion() -> Fig:
                 label_w=360, width=1060, note_kind="coral", foot="Veintidós textos escritos por el autor; sin ningún modelo ni agente; idéntico en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-215
+# ---------------------------------------------------------------- SE-P17-C011
 def se215_factor_bus() -> Fig:
     items = [
         ("Nadie se va", 97.5, "teal", "97,5 %"),
@@ -180,7 +180,7 @@ def se215_fuentes() -> Fig:
                       note="Diez documentos que repiten el mismo error cuentan como uno. Al reconstruir conocimiento perdido, la coincidencia entre fuentes solo suma evidencia cuando se puede mostrar que no se copiaron. Fiabilidad y probabilidad de copia son supuestos, no medidas (100 000 simulaciones por celda).",
                       note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-216
+# ---------------------------------------------------------------- SE-P17-C012
 def se216_versiones() -> Fig:
     return grouped_bars("Tres versiones etiquetadas de un portal de 10 páginas: enlaces internos rotos por versión",
                         "Barras agrupadas con páginas, enlaces internos y enlaces rotos de tres versiones de un portal construidas desde etiquetas de git: v1 tiene 10 páginas, 30 enlaces y 0 rotos; v2, que elimina dos páginas y renombra una, 8, 21 y 7; v3, que añade una página, 9, 23 y 7.",
@@ -209,22 +209,22 @@ def se216_auditoria() -> Fig:
                         note_kind="gold", foot=SINT)
 
 FIGURES = {
-    "se-211-pasos-repetibles.svg": se211_idempotencia,
-    "se-211-cobertura-de-runbooks.svg": se211_cola,
-    "se-211-linter-de-runbooks.svg": se211_lint,
-    "se-212-comprobador-de-enlaces.svg": se212_enlaces,
-    "se-212-construccion-reproducible.svg": se212_determinismo,
-    "se-212-linter-y-bloques-de-codigo.svg": se212_vallas,
-    "se-213-busqueda-y-sinonimos.svg": se213_busqueda,
-    "se-213-conflictos-de-glosario.svg": se213_glosario,
-    "se-213-paginas-alcanzables.svg": se213_alcance,
-    "se-214-fragmentos-y-excepciones.svg": se214_fragmentos,
-    "se-214-metadatos-y-antiguedad.svg": se214_metadatos,
-    "se-214-filtro-de-instrucciones-ocultas.svg": se214_inyeccion,
-    "se-215-factor-bus.svg": se215_factor_bus,
-    "se-215-arqueologia-del-historial.svg": se215_arqueologia,
-    "se-215-fuentes-que-se-copian.svg": se215_fuentes,
-    "se-216-versiones-y-enlaces.svg": se216_versiones,
-    "se-216-paquete-reproducible.svg": se216_paquete,
-    "se-216-auditoria-del-portal.svg": se216_auditoria,
+    "se-p17-c007-pasos-repetibles.svg": se211_idempotencia,
+    "se-p17-c007-cobertura-de-runbooks.svg": se211_cola,
+    "se-p17-c007-linter-de-runbooks.svg": se211_lint,
+    "se-p17-c008-comprobador-de-enlaces.svg": se212_enlaces,
+    "se-p17-c008-construccion-reproducible.svg": se212_determinismo,
+    "se-p17-c008-linter-y-bloques-de-codigo.svg": se212_vallas,
+    "se-p17-c009-busqueda-y-sinonimos.svg": se213_busqueda,
+    "se-p17-c009-conflictos-de-glosario.svg": se213_glosario,
+    "se-p17-c009-paginas-alcanzables.svg": se213_alcance,
+    "se-p17-c010-fragmentos-y-excepciones.svg": se214_fragmentos,
+    "se-p17-c010-metadatos-y-antiguedad.svg": se214_metadatos,
+    "se-p17-c010-filtro-de-instrucciones-ocultas.svg": se214_inyeccion,
+    "se-p17-c011-factor-bus.svg": se215_factor_bus,
+    "se-p17-c011-arqueologia-del-historial.svg": se215_arqueologia,
+    "se-p17-c011-fuentes-que-se-copian.svg": se215_fuentes,
+    "se-p17-c012-versiones-y-enlaces.svg": se216_versiones,
+    "se-p17-c012-paquete-reproducible.svg": se216_paquete,
+    "se-p17-c012-auditoria-del-portal.svg": se216_auditoria,
 }

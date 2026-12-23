@@ -1,4 +1,4 @@
-"""Figures for SE-133 to SE-138 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P11-C001 to SE-P11-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, percentile_intervals, stacked_bars
@@ -6,7 +6,7 @@ from figures_part07_a import bars
 from figures_part10_a import SINT, intervals
 
 
-# ---------------------------------------------------------------- SE-133
+# ---------------------------------------------------------------- SE-P11-C001
 def se133_ltv() -> Fig:
     items = [("Punto (valores centrales)", 11.48, 11.48, 11.48, "gold", "11,5 veces"),
              ("Intervalo p5–p95 (20 000 sorteos)", 1.15, 10.96, 50.26, "teal", "mediana 11,0 veces")]
@@ -42,7 +42,7 @@ def se133_concentracion() -> Fig:
                 label_w=300, width=940, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-134
+# ---------------------------------------------------------------- SE-P11-C002
 def se134_tco() -> Fig:
     return percentile_intervals(
         "Costo total a cinco años: el valor central frente a 20 000 sorteos (miles)",
@@ -75,7 +75,7 @@ def se134_descuento() -> Fig:
         note="El cruce está en 12,97 % anual. Quien descuenta alto (capital escaso, incertidumbre) prefiere lo que rinde antes. La tasa es un juicio sobre el costo de oportunidad, no un dato: se declara y se prueba el cruce.", note_kind="gold", foot="Cálculo determinista; cifras en unidades monetarias ficticias.")
 
 
-# ---------------------------------------------------------------- SE-135
+# ---------------------------------------------------------------- SE-P11-C003
 def se135_goodhart() -> Fig:
     return grouped_bars(
         "Premiar lo cerrado: el número sube y lo resuelto baja (diez agentes, doce semanas)",
@@ -106,7 +106,7 @@ def se135_actividad() -> Fig:
                 label_w=330, width=940, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-136
+# ---------------------------------------------------------------- SE-P11-C004
 def se136_curva() -> Fig:
     return line_chart(
         "Retención por semana: la curva agregada aplana mientras cada segmento decae por igual",
@@ -137,7 +137,7 @@ def se136_censura() -> Fig:
         note="Se simularon 3 000 personas registradas a lo largo de 60 días; la devolución a 30 días tiene probabilidad real 0,34. Las cohortes recientes parecen peores solo porque aún no pasó el tiempo. Un intervalo estrecho no corrige un sesgo de medición: solo mide el azar de muestrear.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-137
+# ---------------------------------------------------------------- SE-P11-C005
 def se137_consentimiento() -> Fig:
     items = [("Consiente 42 % de las personas", 15.7, "coral", "+15,7 %"),
              ("Consiente 54 %", 9.8, "coral", "+9,8 %"),
@@ -169,7 +169,7 @@ def se137_mutantes() -> Fig:
         note="Puntaje de mutación: 2 de 11 con las pruebas del camino feliz y 10 de 11 con las completas. El mutante equivalente sobrevive con razón: el código resultante se comporta igual. Un 100 % no se espera; hay que revisar cada superviviente y decidir.", note_kind="gold", foot="Código y pruebas reales ejecutados; idénticos en Windows y Ubuntu (WSL2).")
 
 
-# ---------------------------------------------------------------- SE-138
+# ---------------------------------------------------------------- SE-P11-C006
 def se138_seleccion() -> Fig:
     items = [("Efecto verdadero", 0.50, "navy", "0,50"), ("Aleatorizado", 0.48, "teal", "0,48"),
              ("Estratificado con un indicador ruidoso", 1.80, "gold", "1,80"), ("Comparación ingenua de quienes adoptan", 2.62, "coral", "2,62")]
@@ -198,22 +198,22 @@ def se138_regresion() -> Fig:
 
 
 FIGURES = {
-    "se-133-valor-de-vida-sobre-costo-de-adquisicion.svg": se133_ltv,
-    "se-133-modelos-de-precio-y-caja.svg": se133_precios,
-    "se-133-concentracion-de-ingresos.svg": se133_concentracion,
-    "se-134-construir-es-la-parte-menor.svg": se134_tco,
-    "se-134-suma-de-medianas.svg": se134_suma,
-    "se-134-tasa-de-descuento-y-ranking.svg": se134_descuento,
-    "se-135-premiar-lo-cerrado.svg": se135_goodhart,
-    "se-135-acumulado-frente-a-activos.svg": se135_acumulado,
-    "se-135-actividad-y-resultado.svg": se135_actividad,
-    "se-136-curva-agregada-y-segmentos.svg": se136_curva,
-    "se-136-definicion-de-activo.svg": se136_activo,
-    "se-136-cohortes-incompletas-y-pequenas.svg": se136_censura,
-    "se-137-sesgo-por-consentimiento.svg": se137_consentimiento,
-    "se-137-campos-que-identifican.svg": se137_identifica,
-    "se-137-mutantes-del-control-de-consentimiento.svg": se137_mutantes,
-    "se-138-sesgo-de-seleccion.svg": se138_seleccion,
-    "se-138-desajuste-de-proporcion-de-muestra.svg": se138_srm,
-    "se-138-regresion-a-la-media.svg": se138_regresion,
+    "se-p11-c001-valor-de-vida-sobre-costo-de-adquisicion.svg": se133_ltv,
+    "se-p11-c001-modelos-de-precio-y-caja.svg": se133_precios,
+    "se-p11-c001-concentracion-de-ingresos.svg": se133_concentracion,
+    "se-p11-c002-construir-es-la-parte-menor.svg": se134_tco,
+    "se-p11-c002-suma-de-medianas.svg": se134_suma,
+    "se-p11-c002-tasa-de-descuento-y-ranking.svg": se134_descuento,
+    "se-p11-c003-premiar-lo-cerrado.svg": se135_goodhart,
+    "se-p11-c003-acumulado-frente-a-activos.svg": se135_acumulado,
+    "se-p11-c003-actividad-y-resultado.svg": se135_actividad,
+    "se-p11-c004-curva-agregada-y-segmentos.svg": se136_curva,
+    "se-p11-c004-definicion-de-activo.svg": se136_activo,
+    "se-p11-c004-cohortes-incompletas-y-pequenas.svg": se136_censura,
+    "se-p11-c005-sesgo-por-consentimiento.svg": se137_consentimiento,
+    "se-p11-c005-campos-que-identifican.svg": se137_identifica,
+    "se-p11-c005-mutantes-del-control-de-consentimiento.svg": se137_mutantes,
+    "se-p11-c006-sesgo-de-seleccion.svg": se138_seleccion,
+    "se-p11-c006-desajuste-de-proporcion-de-muestra.svg": se138_srm,
+    "se-p11-c006-regresion-a-la-media.svg": se138_regresion,
 }

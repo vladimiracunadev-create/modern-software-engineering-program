@@ -2,7 +2,7 @@
 
 ## Definición
 
-En aprendizaje automático, una **característica** (*feature*) es una variable de entrada calculada a partir de eventos anteriores a la decisión (`SE-602`). Las características son lo que el modelo ve; el valor que debe predecir es la etiqueta.
+En aprendizaje automático, una **característica** (*feature*) es una variable de entrada calculada a partir de eventos anteriores a la decisión (`SE-P50-C002`). Las características son lo que el modelo ve; el valor que debe predecir es la etiqueta.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ La condición «anteriores a la decisión» es el punto de la definición. Una c
 
 ## Cómo funciona
 
-`SE-602` explica que la causa más frecuente de fuga no es un descuido grande sino una **ventana mal cortada**: un agregado que incluye el día de la decisión, una normalización calculada con todo el conjunto, un identificador que codifica el resultado. En su medición, un modelo con una característica contaminada («entregas tardías de la semana» que incluye la entrega misma) alcanzó un AUC de 0,987 frente a 0,851 sin ella: 0,136 de mejora ficticia.
+`SE-P50-C002` explica que la causa más frecuente de fuga no es un descuido grande sino una **ventana mal cortada**: un agregado que incluye el día de la decisión, una normalización calculada con todo el conjunto, un identificador que codifica el resultado. En su medición, un modelo con una característica contaminada («entregas tardías de la semana» que incluye la entrega misma) alcanzó un AUC de 0,987 frente a 0,851 sin ella: 0,136 de mejora ficticia.
 
 ## Ejemplo
 

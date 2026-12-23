@@ -1,4 +1,4 @@
-"""Figures for SE-438 to SE-444 (synthetic data, fixed seeds, virtual time; real probes on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P36-C006 to SE-P36-C012 (synthetic data, fixed seeds, virtual time; real probes on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the same measured numbers; the Markdown tables of the classes keep the exact values.
 """
@@ -10,7 +10,7 @@ SINT = "Datos sintéticos con semilla fija y tiempo virtual; Windows y Ubuntu (W
 REAL = "Sondas reales en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); cada fila es una observación, no una norma."
 
 
-# ---------------------------------------------------------------- SE-438
+# ---------------------------------------------------------------- SE-P36-C006
 
 def se378_tormenta() -> Fig:
     return heatmap(
@@ -55,7 +55,7 @@ def se378_timeout() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-439
+# ---------------------------------------------------------------- SE-P36-C007
 def se379_interruptor() -> Fig:
     return grouped_bars(
         "Una dependencia que se cuelga 60 s a 100 req/s: llamadas que llegan a ella y solicitudes rechazadas según el interruptor",
@@ -90,7 +90,7 @@ def se379_degradar() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-440
+# ---------------------------------------------------------------- SE-P36-C008
 def se380_disponibilidad() -> Fig:
     return grouped_bars(
         "Disponibilidad simulada durante 400 años: minutos de caída al año según la arquitectura y la causa común de fallo",
@@ -133,7 +133,7 @@ def se380_deteccion() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-441
+# ---------------------------------------------------------------- SE-P36-C009
 def se381_sondas() -> Fig:
     return grouped_bars(
         "Doce sondas de portabilidad ejecutadas con el mismo script de Python en Windows 11 y en Ubuntu bajo WSL2",
@@ -169,7 +169,7 @@ def se381_matriz() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-442
+# ---------------------------------------------------------------- SE-P36-C010
 def se382_campo() -> Fig:
     return grouped_bars(
         "La misma página (440 KB) vista desde el laboratorio y desde tres segmentos de dispositivos: percentil 75 de la carga",
@@ -205,7 +205,7 @@ def se382_contraste() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-443
+# ---------------------------------------------------------------- SE-P36-C011
 def se383_umbral() -> Fig:
     return grouped_bars(
         "Umbral de la hipótesis de estado estable (p95 por ventana de 10 s): falsas alarmas y detección de un aumento de 10 ms",
@@ -240,7 +240,7 @@ def se383_radio() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-444
+# ---------------------------------------------------------------- SE-P36-C012
 def se384_validador() -> Fig:
     detected = ["Quitar un campo obligatorio", "Alterar una fila de los datos", "Alterar un resultado un 10 %", "Invertir el veredicto",
                 "Vaciar los límites («n/a»)", "Dejar el entorno incompleto", "Cambiar el umbral sin el plan"]
@@ -279,25 +279,25 @@ def se384_seleccion() -> Fig:
 
 
 FIGURES = {
-    "se-438-tormenta-de-reintentos.svg": se378_tormenta,
-    "se-438-amplificacion-por-capas.svg": se378_capas,
-    "se-438-eleccion-del-timeout.svg": se378_timeout,
-    "se-439-interruptor-de-circuito.svg": se379_interruptor,
-    "se-439-mamparos.svg": se379_mamparos,
-    "se-439-degradar-bajo-sobrecarga.svg": se379_degradar,
-    "se-440-disponibilidad-y-causa-comun.svg": se380_disponibilidad,
-    "se-440-durabilidad-y-reparacion.svg": se380_durabilidad,
-    "se-440-umbral-de-deteccion-de-fallos.svg": se380_deteccion,
-    "se-441-doce-sondas-de-portabilidad.svg": se381_sondas,
-    "se-441-datos-que-cambian-de-significado.svg": se381_interop,
-    "se-441-matriz-de-compatibilidad.svg": se381_matriz,
-    "se-442-campo-frente-a-laboratorio.svg": se382_campo,
-    "se-442-deriva-de-peso.svg": se382_deriva,
-    "se-442-contraste-medido.svg": se382_contraste,
-    "se-443-umbral-de-estado-estable.svg": se383_umbral,
-    "se-443-matriz-de-fallos.svg": se383_matriz,
-    "se-443-deteccion-y-radio-de-impacto.svg": se383_radio,
-    "se-444-validador-de-paquetes.svg": se384_validador,
-    "se-444-reproducibilidad-entre-sistemas.svg": se384_reproducibilidad,
-    "se-444-seleccion-de-resultados.svg": se384_seleccion,
+    "se-p36-c006-tormenta-de-reintentos.svg": se378_tormenta,
+    "se-p36-c006-amplificacion-por-capas.svg": se378_capas,
+    "se-p36-c006-eleccion-del-timeout.svg": se378_timeout,
+    "se-p36-c007-interruptor-de-circuito.svg": se379_interruptor,
+    "se-p36-c007-mamparos.svg": se379_mamparos,
+    "se-p36-c007-degradar-bajo-sobrecarga.svg": se379_degradar,
+    "se-p36-c008-disponibilidad-y-causa-comun.svg": se380_disponibilidad,
+    "se-p36-c008-durabilidad-y-reparacion.svg": se380_durabilidad,
+    "se-p36-c008-umbral-de-deteccion-de-fallos.svg": se380_deteccion,
+    "se-p36-c009-doce-sondas-de-portabilidad.svg": se381_sondas,
+    "se-p36-c009-datos-que-cambian-de-significado.svg": se381_interop,
+    "se-p36-c009-matriz-de-compatibilidad.svg": se381_matriz,
+    "se-p36-c010-campo-frente-a-laboratorio.svg": se382_campo,
+    "se-p36-c010-deriva-de-peso.svg": se382_deriva,
+    "se-p36-c010-contraste-medido.svg": se382_contraste,
+    "se-p36-c011-umbral-de-estado-estable.svg": se383_umbral,
+    "se-p36-c011-matriz-de-fallos.svg": se383_matriz,
+    "se-p36-c011-deteccion-y-radio-de-impacto.svg": se383_radio,
+    "se-p36-c012-validador-de-paquetes.svg": se384_validador,
+    "se-p36-c012-reproducibilidad-entre-sistemas.svg": se384_reproducibilidad,
+    "se-p36-c012-seleccion-de-resultados.svg": se384_seleccion,
 }

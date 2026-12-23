@@ -2,7 +2,7 @@
 
 ## Definición
 
-En pruebas basadas en propiedades, un **generador** es el procedimiento que produce las entradas de prueba, con una semilla si la ejecución debe ser reproducible. Es la definición de trabajo de `SE-425`. (No se debe confundir con los generadores de Python, las funciones con `yield`, ni con los generadores de código; aquí el término es el de las pruebas.)
+En pruebas basadas en propiedades, un **generador** es el procedimiento que produce las entradas de prueba, con una semilla si la ejecución debe ser reproducible. Es la definición de trabajo de `SE-P35-C005`. (No se debe confundir con los generadores de Python, las funciones con `yield`, ni con los generadores de código; aquí el término es el de las pruebas.)
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una prueba basada en propiedades afirma algo para *todas* las entradas, pero sol
 
 ## Cómo funciona
 
-`SE-425` da el ejemplo numérico. Un generador **uniforme** sobre un rango grande produce valores típicos y casi nunca las fronteras: con `n` entre 0 y 600 y `k` entre 1 y 12, la probabilidad de que `n < k` es de aproximadamente el 1 %. Por eso un generador útil añade **sesgo**:
+`SE-P35-C005` da el ejemplo numérico. Un generador **uniforme** sobre un rango grande produce valores típicos y casi nunca las fronteras: con `n` entre 0 y 600 y `k` entre 1 y 12, la probabilidad de que `n < k` es de aproximadamente el 1 %. Por eso un generador útil añade **sesgo**:
 
 - hacia los **bordes**: vacío, uno, el límite, el límite más uno;
 - hacia **combinaciones raras** de parámetros.
@@ -41,7 +41,7 @@ Con generación uniforme sobre 0-600, el defecto de `n == k - 1` casi nunca sald
 
 ## Errores y confusiones comunes
 
-- **La propiedad pasa y la función tiene un defecto conocido.** Causa señalada en `SE-425`: generador que no llega a la frontera. Corrección: sesgo hacia vacío, límites y combinaciones.
+- **La propiedad pasa y la función tiene un defecto conocido.** Causa señalada en `SE-P35-C005`: generador que no llega a la frontera. Corrección: sesgo hacia vacío, límites y combinaciones.
 - **Creer que más casos compensan un mal generador.** Un millón de casos uniformes siguen sin tocar un borde que ocupa el 1 %.
 - **No registrar la semilla.** El fallo no se puede reproducir.
 - **Generar entradas inválidas sin querer.** Si el generador viola precondiciones, la propiedad falla por entradas fuera de dominio.

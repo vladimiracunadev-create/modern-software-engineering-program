@@ -1,4 +1,4 @@
-"""SE-477: instaladores y actualizaciones. Inyección de fallos real sobre el sistema de archivos y simulación de sesgo de versiones (semilla)."""
+"""SE-P39-C009: instaladores y actualizaciones. Inyección de fallos real sobre el sistema de archivos y simulación de sesgo de versiones (semilla)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import os, shutil, tempfile, hashlib, json, random, sys, collections

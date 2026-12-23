@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **ensayo** es una repetición del evento con el que se comprueba un control, por ejemplo revocar una credencial y verificar que deja de funcionar (`SE-514`).
+Un **ensayo** es una repetición del evento con el que se comprueba un control, por ejemplo revocar una credencial y verificar que deja de funcionar (`SE-P42-C010`).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ Si el control tiene eficacia real *p*, la probabilidad de que *n* ensayos indepe
 
 ## Ejemplo
 
-`SE-514` (caso hipotético): para la revocación, el criterio de aceptación es «con 59 ensayos con cuentas de prueba, el acceso termina en menos de 30 s en todos».
+`SE-P42-C010` (caso hipotético): para la revocación, el criterio de aceptación es «con 59 ensayos con cuentas de prueba, el acceso termina en menos de 30 s en todos».
 
 ## Errores y confusiones comunes
 

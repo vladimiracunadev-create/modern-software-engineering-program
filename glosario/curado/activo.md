@@ -2,7 +2,7 @@
 
 ## Definición
 
-En seguridad, un **activo** es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día del cierre (`SE-457`). Es el punto de partida del modelo de amenazas.
+En seguridad, un **activo** es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día del cierre (`SE-P38-C001`). Es el punto de partida del modelo de amenazas.
 
 ## Por qué importa
 
@@ -10,11 +10,11 @@ Un modelo de amenazas empieza por lo que se quiere conservar y no por lo que se 
 
 ## Cómo funciona
 
-Cada activo se asocia a una propiedad que hay que proteger y a un atacante con una razón distinta. En la plataforma de `SE-457`: las **calificaciones** (integridad: que nadie las altere), las **entregas** de cada estudiante (confidencialidad: que solo las lea quien debe), la **disponibilidad el día del cierre** y la **confianza de las familias**. Los atacantes concretan capacidad, paciencia y recursos: un estudiante que desea mejorar su nota conoce la plataforma por dentro y tiene una cuenta válida; un tercero que busca datos de menores parte de internet sin ninguna.
+Cada activo se asocia a una propiedad que hay que proteger y a un atacante con una razón distinta. En la plataforma de `SE-P38-C001`: las **calificaciones** (integridad: que nadie las altere), las **entregas** de cada estudiante (confidencialidad: que solo las lea quien debe), la **disponibilidad el día del cierre** y la **confianza de las familias**. Los atacantes concretan capacidad, paciencia y recursos: un estudiante que desea mejorar su nota conoce la plataforma por dentro y tiene una cuenta válida; un tercero que busca datos de menores parte de internet sin ninguna.
 
 ## Ejemplo
 
-`SE-457` dibuja fronteras, enumera amenazas por elemento, calcula el camino más barato hasta el activo y lo recalcula tras cada decisión. Pide, como transferencia, repetirlo en otro dominio (un taller que gestiona citas): cambian activos y actores, no el procedimiento.
+`SE-P38-C001` dibuja fronteras, enumera amenazas por elemento, calcula el camino más barato hasta el activo y lo recalcula tras cada decisión. Pide, como transferencia, repetirlo en otro dominio (un taller que gestiona citas): cambian activos y actores, no el procedimiento.
 
 ## Errores y confusiones comunes
 

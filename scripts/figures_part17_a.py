@@ -1,4 +1,4 @@
-"""Figures for SE-205 to SE-210 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P17-C001 to SE-P17-C006 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -8,7 +8,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos, semilla fija; idénticos en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-205
+# ---------------------------------------------------------------- SE-P17-C001
 def se205_navegacion() -> Fig:
     ps = [20, 40, 60, 80, 100]
     arbol = [22.05, 17.49, 12.58, 7.88, 3.0]
@@ -48,7 +48,7 @@ def se205_legibilidad() -> Fig:
                 label_w=360, width=1060, note_kind="gold", foot="Cuatro textos escritos por el autor; sílabas contadas con una regla aproximada; idéntico en Windows y Ubuntu.")
 
 
-# ---------------------------------------------------------------- SE-206
+# ---------------------------------------------------------------- SE-P17-C002
 def se206_clasificador() -> Fig:
     items = [
         ("Párrafos puros bien clasificados", 100, "teal", "200 de 200"),
@@ -85,7 +85,7 @@ def se206_tutorial() -> Fig:
                    note="Solo el primer fallo informa; los demás son consecuencia (con el renombrado, el paso 1 falla y los 2 y 3 fallan por arrastre; con el redondeo fallan las dos comprobaciones de nota; con el cuarto argumento, las dos llamadas y el recuento). Un tutorial ejecutable convierte la deriva en un fallo de integración continua, pero solo detecta lo que sus pasos ejercen: un cambio que ningún paso comprueba pasa sin ruido.",
                    note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-207
+# ---------------------------------------------------------------- SE-P17-C003
 def se207_embudo() -> Fig:
     return grouped_bars("Quién llega al primer éxito según el número de pasos y la probabilidad de fallo por paso",
                         "Barras agrupadas con el porcentaje de 40 000 recorridos simulados que llegan al primer éxito frente al teórico (1 − p)ⁿ: con 4, 6 y 10 pasos y 3 por ciento de fallo por paso llegan 88,9, 82,9 y 73,6 por ciento; con 6 por ciento, 69,2 con 6 pasos y 53,9 con 10; el simulado y el teórico casi coinciden.",
@@ -119,7 +119,7 @@ def se207_omision() -> Fig:
                       note="Los pasos de comprobación son los únicos que pueden desaparecer sin que nada falle, y son los que dan al lector la evidencia del primer éxito. Omitir la activación es el caso peor: el error aparece dos pasos después y lejos de la causa. Máquina de estados de seis reglas escrita por el autor, no una instalación real.",
                       note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-208
+# ---------------------------------------------------------------- SE-P17-C004
 def se208_linter() -> Fig:
     return stacked_bars("Un linter de ADR sobre 300 registros con defectos conocidos",
                         "Barras horizontales apiladas con lo que detecta un linter de ADR en 300 registros sintéticos: ve las 54 secciones ausentes y las 45 fechas ilegibles, pero ninguna de las 54 alternativas vacías, 60 consecuencias vacías ni 46 contextos sin razón, y no marca ninguno de los 41 registros correctos.",
@@ -152,7 +152,7 @@ def se208_caducidad() -> Fig:
                    note="Cuantas más suposiciones lleva una decisión, antes pierde vigencia alguna. Por eso un ADR útil enumera sus suposiciones y fija una fecha de revisión. Las tasas de cambio de 10 % y 25 % al año son supuestos del autor, no medidas sobre proyectos reales (20 000 simulaciones por celda).",
                    note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-209
+# ---------------------------------------------------------------- SE-P17-C005
 def se209_cruces() -> Fig:
     return grouped_bars("Cruces de aristas en un diagrama de cuatro capas: orden aleatorio frente a orden por baricentro",
                         "Barras agrupadas con la media de cruces de 150 grafos por tamaño: con 4 nodos por capa el orden aleatorio produce 27,1 cruces y el orden por baricentro 11,4; con 8 nodos 149,6 y 55,5; con 16 nodos 672,9 y 240,3, una reducción de 58 a 64 por ciento.",
@@ -180,7 +180,7 @@ def se209_importaciones() -> Fig:
                         note="Las 16 reales son 12 declaradas + 3 añadidas + 2 dinámicas + 1 diferida − 2 retiradas. Las 14 incluyen la importación dentro de una función; la diferida queda fuera de las 13; las 2 invisibles usan importlib.import_module con el nombre en texto; las 2 que sobran son dependencias retiradas del código y las 4 que faltan, añadidas sin actualizar. Comparar el diagrama con el código convierte «creo que está al día» en una lista de diferencias concretas; el análisis tiene un techo: lo que se decide en tiempo de ejecución no deja huella en el árbol sintáctico.",
                         note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-210
+# ---------------------------------------------------------------- SE-P17-C006
 def se210_ejemplos() -> Fig:
     return grouped_bars("Diez ejemplos ejecutables de una API frente a cinco cambios del proveedor",
                         "Barras con los ejemplos que fallan de diez ejecutados contra una API tras cada cambio: sin cambios 0, con el campo renombrado 4, con el estado 201 cambiado a 200 fallan 2, con el id pasado a texto 2 y con la ruta movida 2; una comparación de nombres de campos solo detecta el renombrado.",
@@ -216,22 +216,22 @@ def se210_codigos() -> Fig:
 
 
 FIGURES = {
-    "se-205-clics-hasta-la-pagina-correcta.svg": se205_navegacion,
-    "se-205-coherencia-segun-copias.svg": se205_duplicacion,
-    "se-205-legibilidad-por-audiencia.svg": se205_legibilidad,
-    "se-206-clasificar-paginas-mezcladas.svg": se206_clasificador,
-    "se-206-palabras-hasta-los-pasos.svg": se206_palabras,
-    "se-206-tutorial-ejecutable.svg": se206_tutorial,
-    "se-207-embudo-de-pasos.svg": se207_embudo,
-    "se-207-deriva-readme-y-cli.svg": se207_deriva,
-    "se-207-paso-omitido.svg": se207_omision,
-    "se-208-linter-de-adr.svg": se208_linter,
-    "se-208-grafo-de-sustituciones.svg": se208_grafo,
-    "se-208-caducidad-de-suposiciones.svg": se208_caducidad,
-    "se-209-cruces-de-aristas.svg": se209_cruces,
-    "se-209-diff-de-diagrama-generado.svg": se209_estable,
-    "se-209-diagrama-frente-al-codigo.svg": se209_importaciones,
-    "se-210-ejemplos-ejecutables-de-api.svg": se210_ejemplos,
-    "se-210-docstrings-de-la-biblioteca-estandar.svg": se210_docstrings,
-    "se-210-codigos-observados-y-documentados.svg": se210_codigos,
+    "se-p17-c001-clics-hasta-la-pagina-correcta.svg": se205_navegacion,
+    "se-p17-c001-coherencia-segun-copias.svg": se205_duplicacion,
+    "se-p17-c001-legibilidad-por-audiencia.svg": se205_legibilidad,
+    "se-p17-c002-clasificar-paginas-mezcladas.svg": se206_clasificador,
+    "se-p17-c002-palabras-hasta-los-pasos.svg": se206_palabras,
+    "se-p17-c002-tutorial-ejecutable.svg": se206_tutorial,
+    "se-p17-c003-embudo-de-pasos.svg": se207_embudo,
+    "se-p17-c003-deriva-readme-y-cli.svg": se207_deriva,
+    "se-p17-c003-paso-omitido.svg": se207_omision,
+    "se-p17-c004-linter-de-adr.svg": se208_linter,
+    "se-p17-c004-grafo-de-sustituciones.svg": se208_grafo,
+    "se-p17-c004-caducidad-de-suposiciones.svg": se208_caducidad,
+    "se-p17-c005-cruces-de-aristas.svg": se209_cruces,
+    "se-p17-c005-diff-de-diagrama-generado.svg": se209_estable,
+    "se-p17-c005-diagrama-frente-al-codigo.svg": se209_importaciones,
+    "se-p17-c006-ejemplos-ejecutables-de-api.svg": se210_ejemplos,
+    "se-p17-c006-docstrings-de-la-biblioteca-estandar.svg": se210_docstrings,
+    "se-p17-c006-codigos-observados-y-documentados.svg": se210_codigos,
 }

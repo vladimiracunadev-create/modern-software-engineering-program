@@ -1,4 +1,4 @@
-"""Figures for SE-475 to SE-480 (synthetic data with fixed seeds, real file/hash/openssl probes; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P39-C007 to SE-P39-C012 (synthetic data with fixed seeds, real file/hash/openssl probes; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -10,7 +10,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); lo que difiere entre sistemas se indica en la figura."
 
 
-# ---------------------------------------------------------------- SE-475
+# ---------------------------------------------------------------- SE-P39-C007
 def se403_segmentacion() -> Fig:
     return grouped_bars(
         'Segmentación por huella de usuario: uniformidad, independencia entre banderas y consistencia al ampliar',
@@ -42,7 +42,7 @@ def se403_deuda() -> Fig:
         note='Una bandera al 100 % durante meses es una rama muerta que sigue ejecutándose en las pruebas y confundiendo a quien lee. Las probabilidades de retirada son supuestos del autor; el patrón, que la deuda crece linealmente si nadie retira, es robusto.', note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-476
+# ---------------------------------------------------------------- SE-P39-C008
 def se404_deteccion() -> Fig:
     return line_chart(
         'Tiempo hasta detectar un defecto que sube el error de 0,5 % a 1,5 % según la fracción de tráfico que recibe el canario',
@@ -77,7 +77,7 @@ def se404_tamano() -> Fig:
         note='Existe un defecto demasiado pequeño para este canario y esta ventana: la ausencia de alarma no prueba ausencia de defecto. En blue-green sin migración incompatible el retroceso es un cambio de ruta; con una migración destructiva que ya recibió escrituras nuevas, el retroceso sin perder datos fue posible en el 18,5 % de los casos simulados.', note_kind='gold', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-477
+# ---------------------------------------------------------------- SE-P39-C009
 def se405_fallos() -> Fig:
     return grouped_bars(
         'Fallo inyectado en cada paso de una actualización de 6 módulos y un manifiesto: estado final de la instalación (archivos reales)',
@@ -111,7 +111,7 @@ def se405_saltos() -> Fig:
                 label_w=220, width=940, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-478
+# ---------------------------------------------------------------- SE-P39-C010
 def se406_real() -> Fig:
     return grouped_bars(
         'Escaneo real de los tres workflows de este repositorio con siete reglas',
@@ -145,7 +145,7 @@ def se406_alcance() -> Fig:
         note='Es un modelo de alcance a partir de la documentación de GitHub Actions, sin medir ningún ataque. Reducir permisos no evita el compromiso; reduce lo que se pierde cuando ocurre.', note_kind='gold', foot="Análisis del autor a partir de la documentación oficial.")
 
 
-# ---------------------------------------------------------------- SE-479
+# ---------------------------------------------------------------- SE-P39-C011
 def se407_detectadas() -> Fig:
     return merge(
         'Doce manipulaciones de un release firmado y la comprobación que rechaza cada una (verificador de 12 comprobaciones)',
@@ -183,7 +183,7 @@ def se407_reconstruccion() -> Fig:
         note='Una reconstrucción independiente sobre una fuente conocida y revisada convierte la mentira del primer caso en una discrepancia visible. Si la fuente es la maliciosa, el build reproducible solo reproduce con fidelidad el daño.', note_kind='gold', foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-480
+# ---------------------------------------------------------------- SE-P39-C012
 def se408_sistemas() -> Fig:
     return fan(
         'Releases cruzados: cada sistema verifica el release que construyó el otro',
@@ -217,22 +217,22 @@ def se408_tiempos() -> Fig:
 
 
 FIGURES = {
-    "se-475-segmentacion-por-huella.svg": se403_segmentacion,
-    "se-475-combinatoria-de-banderas.svg": se403_combinatoria,
-    "se-475-deuda-de-banderas.svg": se403_deuda,
-    "se-476-deteccion-segun-canario.svg": se404_deteccion,
-    "se-476-falsas-alarmas.svg": se404_alarmas,
-    "se-476-tamano-del-defecto.svg": se404_tamano,
-    "se-477-fallo-en-cada-paso.svg": se405_fallos,
-    "se-477-sesgo-de-versiones.svg": se405_sesgo,
-    "se-477-saltos-de-version.svg": se405_saltos,
-    "se-478-workflows-reales.svg": se406_real,
-    "se-478-escaner-frente-a-mutaciones.svg": se406_mutaciones,
-    "se-478-alcance-de-un-paso-comprometido.svg": se406_alcance,
-    "se-479-manipulaciones-detectadas.svg": se407_detectadas,
-    "se-479-mentiras-coherentes.svg": se407_mentiras,
-    "se-479-reconstruccion-independiente.svg": se407_reconstruccion,
-    "se-480-verificacion-entre-sistemas.svg": se408_sistemas,
-    "se-480-simulacros-de-recuperacion.svg": se408_simulacros,
-    "se-480-costo-del-canal.svg": se408_tiempos,
+    "se-p39-c007-segmentacion-por-huella.svg": se403_segmentacion,
+    "se-p39-c007-combinatoria-de-banderas.svg": se403_combinatoria,
+    "se-p39-c007-deuda-de-banderas.svg": se403_deuda,
+    "se-p39-c008-deteccion-segun-canario.svg": se404_deteccion,
+    "se-p39-c008-falsas-alarmas.svg": se404_alarmas,
+    "se-p39-c008-tamano-del-defecto.svg": se404_tamano,
+    "se-p39-c009-fallo-en-cada-paso.svg": se405_fallos,
+    "se-p39-c009-sesgo-de-versiones.svg": se405_sesgo,
+    "se-p39-c009-saltos-de-version.svg": se405_saltos,
+    "se-p39-c010-workflows-reales.svg": se406_real,
+    "se-p39-c010-escaner-frente-a-mutaciones.svg": se406_mutaciones,
+    "se-p39-c010-alcance-de-un-paso-comprometido.svg": se406_alcance,
+    "se-p39-c011-manipulaciones-detectadas.svg": se407_detectadas,
+    "se-p39-c011-mentiras-coherentes.svg": se407_mentiras,
+    "se-p39-c011-reconstruccion-independiente.svg": se407_reconstruccion,
+    "se-p39-c012-verificacion-entre-sistemas.svg": se408_sistemas,
+    "se-p39-c012-simulacros-de-recuperacion.svg": se408_simulacros,
+    "se-p39-c012-costo-del-canal.svg": se408_tiempos,
 }

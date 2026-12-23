@@ -2,15 +2,15 @@
 
 ## Definición
 
-Un **hallazgo** es la observación de un incumplimiento con su criterio, lugar, reproducción, afectados, gravedad y evidencia (`SE-179`). Otros usos en el programa: la coincidencia de una regla del verificador con un patrón de riesgo (`SE-491`) y la relación estructurada entre evidencia, interpretación y siguiente prueba (`SE-036`). Lo común es que un hallazgo es un registro accionable, no una impresión.
+Un **hallazgo** es la observación de un incumplimiento con su criterio, lugar, reproducción, afectados, gravedad y evidencia (`SE-P14-C011`). Otros usos en el programa: la coincidencia de una regla del verificador con un patrón de riesgo (`SE-P40-C011`) y la relación estructurada entre evidencia, interpretación y siguiente prueba (`SE-P02-C012`). Lo común es que un hallazgo es un registro accionable, no una impresión.
 
 ## Por qué importa
 
-Una auditoría sin hallazgos bien formados no se puede reparar ni comprobar. `SE-179` lo dice con claridad: «mejorar accesibilidad» es un hallazgo vago. Con campos completos, el equipo puede priorizar, asignar y verificar el cierre. Además, decide la lectura de cero hallazgos: no significa «cumple», significa «las reglas no encontraron nada».
+Una auditoría sin hallazgos bien formados no se puede reparar ni comprobar. `SE-P14-C011` lo dice con claridad: «mejorar accesibilidad» es un hallazgo vago. Con campos completos, el equipo puede priorizar, asignar y verificar el cierre. Además, decide la lectura de cero hallazgos: no significa «cumple», significa «las reglas no encontraron nada».
 
 ## Cómo funciona
 
-Un hallazgo (`SE-179`) registra:
+Un hallazgo (`SE-P14-C011`) registra:
 
 - el **criterio** incumplido;
 - **dónde** ocurre y **cómo se reproduce**;
@@ -28,13 +28,13 @@ reproducción: Tab no alcanza "Enviar" | afectados: usuarios de teclado
 gravedad: bloqueo total | evidencia: captura + secuencia de teclas
 ```
 
-En `SE-491`, un hallazgo de un verificador de workflows puede ser texto de terceros insertado en un script, o código de terceros descargado y ejecutado.
+En `SE-P40-C011`, un hallazgo de un verificador de workflows puede ser texto de terceros insertado en un script, o código de terceros descargado y ejecutado.
 
 ## Errores y confusiones comunes
 
-- **Declarar accesible un flujo con cero hallazgos.** Causa: se confundió «las reglas no encuentran nada» con accesibilidad; corrección: declarar alcance, revisión humana y lo no comprobado (`SE-179`).
-- **Arreglar los baratos y dejar esperar los bloqueos.** Causa: orden por facilidad; corrección: comparar órdenes con personas bloqueadas y esfuerzo (`SE-179`).
-- **Verificador en cero y hay un incidente.** Causa: se confió en la ausencia de hallazgos; corrección: lista de lo que no ve y revisión humana (`SE-491`).
+- **Declarar accesible un flujo con cero hallazgos.** Causa: se confundió «las reglas no encuentran nada» con accesibilidad; corrección: declarar alcance, revisión humana y lo no comprobado (`SE-P14-C011`).
+- **Arreglar los baratos y dejar esperar los bloqueos.** Causa: orden por facilidad; corrección: comparar órdenes con personas bloqueadas y esfuerzo (`SE-P14-C011`).
+- **Verificador en cero y hay un incidente.** Causa: se confió en la ausencia de hallazgos; corrección: lista de lo que no ve y revisión humana (`SE-P40-C011`).
 
 ## Límites y cuándo no aplica
 

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **prueba de integración** ejecuta dos o más piezas reales juntas y comprueba el acuerdo entre ellas (`SE-423`).
+Una **prueba de integración** ejecuta dos o más piezas reales juntas y comprueba el acuerdo entre ellas (`SE-P35-C003`).
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ La prueba ejecuta las piezas reales y verifica que la asunción de una coincide 
 
 ## Ejemplo
 
-`SE-423`: el servicio de notas guarda una carpeta `contratos/` con `panel.json`, `exportador.json` y `avisos.json`; su integración continua ejecuta los tres en cada propuesta de cambio. Los consumidores abren un contrato cuando empiezan a usar un campo y retiran cláusulas que dejaron de usar. Las pruebas de integración del panel lo ejecutan contra la respuesta real del servicio con una base sembrada.
+`SE-P35-C003`: el servicio de notas guarda una carpeta `contratos/` con `panel.json`, `exportador.json` y `avisos.json`; su integración continua ejecuta los tres en cada propuesta de cambio. Los consumidores abren un contrato cuando empiezan a usar un campo y retiran cláusulas que dejaron de usar. Las pruebas de integración del panel lo ejecutan contra la respuesta real del servicio con una base sembrada.
 
 ## Errores y confusiones comunes
 

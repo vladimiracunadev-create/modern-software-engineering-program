@@ -1,4 +1,4 @@
-"""Figures for SE-271 to SE-276 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P22-C007 to SE-P22-C012 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, fmt_es, grouped_bars, heatmap, line_chart, scatter, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-271
+# ---------------------------------------------------------------- SE-P22-C007
 def se271_cortes() -> Fig:
     return stacked_bars(
         "Corte de energía en cada paso posible de una actualización (enumeración exhaustiva)",
@@ -49,7 +49,7 @@ def se271_etapas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-272
+# ---------------------------------------------------------------- SE-P22-C008
 def se272_radio() -> Fig:
     return grouped_bars(
         "Dispositivos suplantables tras extraer k claves de una flota de 10 000",
@@ -87,7 +87,7 @@ def se272_semilla() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-273
+# ---------------------------------------------------------------- SE-P22-C009
 def se273_reporte() -> Fig:
     return scatter(
         "Costo en bytes frente al error de reconstrucción de cinco estrategias de reporte",
@@ -128,7 +128,7 @@ def se273_carga() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-274
+# ---------------------------------------------------------------- SE-P22-C010
 def se274_voto() -> Fig:
     return grouped_bars(
         "Fallo peligroso no detectado en una misión: un sensor frente a votación 2 de 3",
@@ -166,7 +166,7 @@ def se274_vuelta() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-275
+# ---------------------------------------------------------------- SE-P22-C011
 def se275_inyeccion() -> Fig:
     return heatmap(
         "Fallos detectados de 100 inyectados por tipo según las comprobaciones activas",
@@ -205,7 +205,7 @@ def se275_amfe() -> Fig:
                 label_w=470, width=1010, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-276
+# ---------------------------------------------------------------- SE-P22-C012
 def se276_mes() -> Fig:
     return grouped_bars(
         "Un mes de 1000 dispositivos simulados con cortes de red, cuelgues y una actualización",
@@ -251,22 +251,22 @@ def se276_flota() -> Fig:
 
 
 FIGURES = {
-    "se-271-cortes-de-energia-en-una-actualizacion.svg": se271_cortes,
-    "se-271-actualizacion-diferencial.svg": se271_delta,
-    "se-271-despliegue-por-etapas.svg": se271_etapas,
-    "se-272-claves-extraidas-de-una-flota.svg": se272_radio,
-    "se-272-ventana-de-tiempo-y-desfase.svg": se272_reloj,
-    "se-272-semillas-debiles.svg": se272_semilla,
-    "se-273-estrategias-de-reporte.svg": se273_reporte,
-    "se-273-decision-local-o-en-la-nube.svg": se273_plazo,
-    "se-273-codificacion-de-la-carga.svg": se273_carga,
-    "se-274-votacion-y-causa-comun.svg": se274_voto,
-    "se-274-plazo-de-vigilancia.svg": se274_vigilancia,
-    "se-274-vuelta-del-contador.svg": se274_vuelta,
-    "se-275-inyeccion-de-fallos.svg": se275_inyeccion,
-    "se-275-corte-durante-la-escritura.svg": se275_escritura,
-    "se-275-estabilidad-de-un-amfe.svg": se275_amfe,
-    "se-276-un-mes-de-flota-simulada.svg": se276_mes,
-    "se-276-validador-de-paquetes.svg": se276_validador,
-    "se-276-flota-y-version-defectuosa.svg": se276_flota,
+    "se-p22-c007-cortes-de-energia-en-una-actualizacion.svg": se271_cortes,
+    "se-p22-c007-actualizacion-diferencial.svg": se271_delta,
+    "se-p22-c007-despliegue-por-etapas.svg": se271_etapas,
+    "se-p22-c008-claves-extraidas-de-una-flota.svg": se272_radio,
+    "se-p22-c008-ventana-de-tiempo-y-desfase.svg": se272_reloj,
+    "se-p22-c008-semillas-debiles.svg": se272_semilla,
+    "se-p22-c009-estrategias-de-reporte.svg": se273_reporte,
+    "se-p22-c009-decision-local-o-en-la-nube.svg": se273_plazo,
+    "se-p22-c009-codificacion-de-la-carga.svg": se273_carga,
+    "se-p22-c010-votacion-y-causa-comun.svg": se274_voto,
+    "se-p22-c010-plazo-de-vigilancia.svg": se274_vigilancia,
+    "se-p22-c010-vuelta-del-contador.svg": se274_vuelta,
+    "se-p22-c011-inyeccion-de-fallos.svg": se275_inyeccion,
+    "se-p22-c011-corte-durante-la-escritura.svg": se275_escritura,
+    "se-p22-c011-estabilidad-de-un-amfe.svg": se275_amfe,
+    "se-p22-c012-un-mes-de-flota-simulada.svg": se276_mes,
+    "se-p22-c012-validador-de-paquetes.svg": se276_validador,
+    "se-p22-c012-flota-y-version-defectuosa.svg": se276_flota,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **función de orden superior** es una función que **recibe otras funciones como argumento o las devuelve como resultado**. En `SE-076`, el uso central es **pasar una regla como valor**: en lugar de escribir condicionales que decidan qué regla aplicar, se entrega la regla como argumento y se **parametriza la evaluación**. `map`, `filter` y `reduce` son los ejemplos clásicos: reciben una función y la aplican a una colección. Es un concepto de la programación funcional, pero está presente en la mayoría de los lenguajes modernos.
+Una **función de orden superior** es una función que **recibe otras funciones como argumento o las devuelve como resultado**. En `SE-P06-C004`, el uso central es **pasar una regla como valor**: en lugar de escribir condicionales que decidan qué regla aplicar, se entrega la regla como argumento y se **parametriza la evaluación**. `map`, `filter` y `reduce` son los ejemplos clásicos: reciben una función y la aplican a una colección. Es un concepto de la programación funcional, pero está presente en la mayoría de los lenguajes modernos.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ El mecanismo es que las funciones son **valores** de primera clase: se guardan e
 - Una función puede **construir** otra: recibe un parámetro y devuelve una función que lo recuerda (un **cierre**, que captura variables del entorno donde se creó).
 - Se pueden **componer** funciones pequeñas en una transformación mayor.
 
-`SE-076` marca dos precauciones. Una cadena larga de `map`/`filter`/`reduce` puede **ocultar orden, errores o complejidad**: cuántas pasadas se hacen, en qué orden, dónde falla. La forma debe servir al modelo, no demostrar virtuosismo sintáctico. Y los cierres tienen una trampa conocida: **capturan la variable, no su valor**.
+`SE-P06-C004` marca dos precauciones. Una cadena larga de `map`/`filter`/`reduce` puede **ocultar orden, errores o complejidad**: cuántas pasadas se hacen, en qué orden, dónde falla. La forma debe servir al modelo, no demostrar virtuosismo sintáctico. Y los cierres tienen una trampa conocida: **capturan la variable, no su valor**.
 
 ## Ejemplo
 
@@ -30,7 +30,7 @@ urgentes = evaluar(casos, lambda c: c["prioridad"] <= 2)
 grandes  = evaluar(casos, lambda c: c["monto"] > 1000)
 ```
 
-El síntoma que `SE-076` documenta es el siguiente: todas las funciones de una lista devuelven el **último** valor, porque el cierre captura la variable del bucle y no su valor en cada vuelta.
+El síntoma que `SE-P06-C004` documenta es el siguiente: todas las funciones de una lista devuelven el **último** valor, porque el cierre captura la variable del bucle y no su valor en cada vuelta.
 
 ```python
 fs = [lambda: i for i in range(3)]
@@ -44,9 +44,9 @@ La corrección es capturar el valor con un argumento por defecto o con `functool
 
 - **Cierres que capturan la variable del bucle.** Todas ven el último valor.
 - **Cadenas excesivas.** Ocultan el orden de evaluación, dónde se produce un error y el costo real.
-- **Creer que «inmutable» es automático.** Una tupla puede contener un objeto mutable que cambia (`SE-076`); se usan contenidos inmutables o se copia al construir.
+- **Creer que «inmutable» es automático.** Una tupla puede contener un objeto mutable que cambia (`SE-P06-C004`); se usan contenidos inmutables o se copia al construir.
 - **Usar `reduce` cuando un bucle o una función con nombre es más claro.** La concisión no es el objetivo.
 
 ## Límites y cuándo no aplica
 
-Pureza y composición no resuelven automáticamente interacción, latencia ni grandes flujos de datos (`SE-076`). Pasar funciones como argumento puede dificultar la depuración (trazas con funciones anónimas) y la serialización (no se pueden enviar sin más por red). Cuando solo hay dos variantes estables, un condicional simple es más directo que una abstracción por funciones.
+Pureza y composición no resuelven automáticamente interacción, latencia ni grandes flujos de datos (`SE-P06-C004`). Pasar funciones como argumento puede dificultar la depuración (trazas con funciones anónimas) y la serialización (no se pueden enviar sin más por red). Cuando solo hay dos variantes estables, un condicional simple es más directo que una abstracción por funciones.

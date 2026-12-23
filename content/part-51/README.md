@@ -41,21 +41,21 @@ Podrás clasificar brechas, calcular la ruta crítica y planificar con capacidad
 ## Prerrequisitos enlazados
 
 - [Parte 27 — Arquitectura de software y dominio](../../classes/part-27-arquitectura-de-software-y-dominio/): decisiones de arquitectura y ADR.
-- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): el monolito modular y los microservicios que `SE-621` compara.
+- [Parte 28 — Estilos arquitectónicos](../../classes/part-28-estilos-arquitectonicos/): el monolito modular y los microservicios que `SE-P51-C009` compara.
 - [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): atributos de calidad medibles y percentiles.
 - [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): clasificación de la información que describe una arquitectura.
 - Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar, con semilla 51, y no escriben fuera de la salida estándar.
 
 ## Bloques y progresión
 
-1. **Ver la institución:** `SE-613` y `SE-614` reparten decisiones entre especialidades y priorizan capacidades.
-2. **Métodos, marcos y notaciones:** `SE-615` a `SE-619` presentan el ADM, comparan marcos y enseñan C4, UML, BPMN, DMN y ArchiMate con un verificador cada una.
-3. **Decidir y gobernar:** `SE-620` a `SE-622` convierten brechas en una hoja de ruta, deciden con una matriz y un ADR, y gobiernan excepciones y costos.
-4. **Ensayar y entregar:** `SE-623` y `SE-624` evalúan una institución y entregan un dossier trazable.
+1. **Ver la institución:** `SE-P51-C001` y `SE-P51-C002` reparten decisiones entre especialidades y priorizan capacidades.
+2. **Métodos, marcos y notaciones:** `SE-P51-C003` a `SE-P51-C007` presentan el ADM, comparan marcos y enseñan C4, UML, BPMN, DMN y ArchiMate con un verificador cada una.
+3. **Decidir y gobernar:** `SE-P51-C008` a `SE-P51-C010` convierten brechas en una hoja de ruta, deciden con una matriz y un ADR, y gobiernan excepciones y costos.
+4. **Ensayar y entregar:** `SE-P51-C011` y `SE-P51-C012` evalúan una institución y entregan un dossier trazable.
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12 en Windows 11, sin dependencias externas; los recuentos y las simulaciones con semilla fija 51 se repiten idénticos en las mismas versiones. Los experimentos son: una matriz de 16 decisiones por 15 especialidades (`SE-613`); la priorización de 14 capacidades cruzadas con 18 aplicaciones (`SE-614`); un verificador de bitácoras del ADM y una tabla de bloques (`SE-615`); la cobertura de nueve preocupaciones y un árbol de utilidad de ocho escenarios (`SE-616`); nueve reglas sobre un modelo C4 defectuoso y uno corregido (`SE-617`); una simulación de 20.000 expedientes y el análisis de una tabla de decisión con 240 combinaciones (`SE-618`); un validador de relaciones de ArchiMate sobre 17 elementos y 22 relaciones, un análisis de impacto y la clasificación de 16 hechos por notación (`SE-619`); un planificador de diez paquetes con cuatro escenarios de capacidad (`SE-620`); una matriz de cinco criterios con sensibilidad y 10.000 sorteos (`SE-621`); diez excepciones, ocho aplicaciones frente a seis estándares y tres opciones de costo a tres horizontes (`SE-622`); once hallazgos con una regla de gravedad (`SE-623`) y un verificador de seis reglas de trazabilidad (`SE-624`).
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12 en Windows 11, sin dependencias externas; los recuentos y las simulaciones con semilla fija 51 se repiten idénticos en las mismas versiones. Los experimentos son: una matriz de 16 decisiones por 15 especialidades (`SE-P51-C001`); la priorización de 14 capacidades cruzadas con 18 aplicaciones (`SE-P51-C002`); un verificador de bitácoras del ADM y una tabla de bloques (`SE-P51-C003`); la cobertura de nueve preocupaciones y un árbol de utilidad de ocho escenarios (`SE-P51-C004`); nueve reglas sobre un modelo C4 defectuoso y uno corregido (`SE-P51-C005`); una simulación de 20.000 expedientes y el análisis de una tabla de decisión con 240 combinaciones (`SE-P51-C006`); un validador de relaciones de ArchiMate sobre 17 elementos y 22 relaciones, un análisis de impacto y la clasificación de 16 hechos por notación (`SE-P51-C007`); un planificador de diez paquetes con cuatro escenarios de capacidad (`SE-P51-C008`); una matriz de cinco criterios con sensibilidad y 10.000 sorteos (`SE-P51-C009`); diez excepciones, ocho aplicaciones frente a seis estándares y tres opciones de costo a tres horizontes (`SE-P51-C010`); once hallazgos con una regla de gravedad (`SE-P51-C011`) y un verificador de seis reglas de trazabilidad (`SE-P51-C012`).
 
 Los parámetros (las capacidades y sus importancias, las aplicaciones, las decisiones y las letras, los tiempos y probabilidades del trámite, los pesos y puntajes de la matriz, los esfuerzos y los costos) son supuestos del autor sobre una institución ficticia y se declaran en cada clase; no son mediciones.
 
@@ -67,82 +67,82 @@ Cada clase explica qué instrumento construye, qué experimento lo respalda, qu�
 
 ### Bloque 1 — Ver la institución
 
-#### SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades
+#### SE-P51-C001 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades
 
 La clase fija el caso conductor y mide la frontera entre quince especialidades con una matriz de 16 decisiones que un programa valida: una sola responsable final por decisión y al menos un ejecutor; muestra que seguridad y nube comparten más decisiones y que 41 de 105 pares no coinciden nunca.
 
-Entrega el mapa de decisiones de una organización con responsable final, ejecutor y pares que coinciden. `SE-614` define las capacidades que esa matriz asigna a la arquitectura empresarial.
+Entrega el mapa de decisiones de una organización con responsable final, ejecutor y pares que coinciden. `SE-P51-C002` define las capacidades que esa matriz asigna a la arquitectura empresarial.
 
-#### SE-614 — Estrategia, capacidades y cadena de valor
+#### SE-P51-C002 — Estrategia, capacidades y cadena de valor
 
 Calcula la prioridad como importancia por brecha de madurez para 14 capacidades, muestra que cinco concentran el 65,7 % de los 70 puntos y cruza con 18 aplicaciones para encontrar duplicidad, aplicaciones sin capacidad y capacidades importantes apoyadas en legado o planilla.
 
-Entrega el mapa de capacidades con prioridad y aplicaciones que las sostienen. `SE-615` usa esa priorización como entrada del método de TOGAF.
+Entrega el mapa de capacidades con prioridad y aplicaciones que las sostienen. `SE-P51-C003` usa esa priorización como entrada del método de TOGAF.
 
 
 ### Bloque 2 — Métodos, marcos y notaciones
 
-#### SE-615 — TOGAF: ADM, repositorio, bloques de arquitectura y contratos
+#### SE-P51-C003 — TOGAF: ADM, repositorio, bloques de arquitectura y contratos
 
 Distingue el ADM como ciclo iterativo con requisitos en el centro, verifica tres bitácoras (una limpia con 12 pasos y dos con 3 y 5 hallazgos) y empareja bloques de arquitectura con soluciones para encontrar necesidades sin solución.
 
-Entrega un ADM adaptado con bitácora y tabla de bloques. `SE-616` compara TOGAF con otros marcos.
+Entrega un ADM adaptado con bitácora y tabla de bloques. `SE-P51-C004` compara TOGAF con otros marcos.
 
-#### SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM
+#### SE-P51-C004 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM
 
 Separa estándar, marco, método, notación y herramienta; mide qué preocupaciones de seis partes interesadas no tienen punto de vista (3 de 9) ni vista construida (4) y ordena ocho escenarios de calidad por importancia y dificultad.
 
-Entrega la cobertura de preocupaciones y el árbol de utilidad. `SE-617` pasa a las notaciones.
+Entrega la cobertura de preocupaciones y el árbol de utilidad. `SE-P51-C005` pasa a las notaciones.
 
-#### SE-617 — C4 y UML: del contexto al despliegue
+#### SE-P51-C005 — C4 y UML: del contexto al despliegue
 
 Presenta los cuatro niveles de C4, distingue contenedor de C4 de contenedor de Docker y comprueba nueve reglas sobre un modelo defectuoso (9 hallazgos) y uno corregido (0).
 
-Entrega el modelo C4 con relaciones descritas y verificado. `SE-618` describe procesos y decisiones.
+Entrega el modelo C4 con relaciones descritas y verificado. `SE-P51-C006` describe procesos y decisiones.
 
-#### SE-618 — BPMN y DMN: procesos y decisiones ejecutables
+#### SE-P51-C006 — BPMN y DMN: procesos y decisiones ejecutables
 
 Modela un trámite con dos ciclos y un temporizador, simula 20.000 expedientes (mediana 16,4 días, p90 30,9, p99 49,7; 45,9 % del tiempo en revisión técnica) y analiza una tabla de decisión con 60 huecos y 50 contradicciones que queda en 0 y 0 tras corregirla.
 
-Entrega el proceso, los tiempos y la tabla de decisión verificada. `SE-619` junta las notaciones.
+Entrega el proceso, los tiempos y la tabla de decisión verificada. `SE-P51-C007` junta las notaciones.
 
-#### SE-619 — ArchiMate y la comparación de notaciones
+#### SE-P51-C007 — ArchiMate y la comparación de notaciones
 
 Modela el permiso en tres capas, valida relaciones con un subconjunto didáctico (4 inválidas de 22), calcula el impacto de tres fallas y cuenta qué hechos expresa cada notación (ArchiMate 9, UML 8, C4 6, BPMN 5 de 16).
 
-Entrega el modelo, el impacto y la tabla de hechos por notación. `SE-620` usa el modelo para calcular brechas.
+Entrega el modelo, el impacto y la tabla de hechos por notación. `SE-P51-C008` usa el modelo para calcular brechas.
 
 
 ### Bloque 3 — Decidir y gobernar
 
-#### SE-620 — AS-IS, TO-BE, brechas y arquitecturas de transición
+#### SE-P51-C008 — AS-IS, TO-BE, brechas y arquitecturas de transición
 
 Clasifica brechas, calcula la ruta crítica (44 persona-mes de 108) y planifica con capacidad limitada: seis trimestres con 20 persona-mes y tres frentes, y por qué más capacidad no acorta nada si el paralelismo manda.
 
-Entrega la hoja de ruta con arquitecturas de transición operables. `SE-621` resuelve una decisión de esa hoja de ruta.
+Entrega la hoja de ruta con arquitecturas de transición operables. `SE-P51-C009` resuelve una decisión de esa hoja de ruta.
 
-#### SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR
+#### SE-P51-C009 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR
 
 Elige entre monolito modular y microservicios con pesos 25/20/25/20/10 (3,50 contra 3,00), mide a partir de qué peso cambia el resultado (32 % del escalado), simula incertidumbre (18,8 % de victorias de servicios) y aplica un criterio excluyente; cierra con un ADR de trece campos.
 
-Entrega una decisión propia con matriz, sensibilidad y ADR. `SE-622` lleva la decisión al gobierno.
+Entrega una decisión propia con matriz, sensibilidad y ADR. `SE-P51-C010` lleva la decisión al gobierno.
 
-#### SE-622 — Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar
+#### SE-P51-C010 — Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar
 
 Mide cuatro de diez excepciones vencidas, una conformidad global de 47,9 % y compara construir, comprar y reutilizar a tres, cinco y ocho años con costo de salida y alza de precio.
 
-Entrega el registro de excepciones, la conformidad y la comparación con salida. `SE-623` junta todo en un taller.
+Entrega el registro de excepciones, la conformidad y la comparación con salida. `SE-P51-C011` junta todo en un taller.
 
 
 ### Bloque 4 — Ensayar y entregar
 
-#### SE-623 — Taller: evaluar una institución de punta a punta
+#### SE-P51-C011 — Taller: evaluar una institución de punta a punta
 
 Cruza inventario, vistas, decisiones y estándares en 11 hallazgos con una regla de gravedad declarada, y exige separar lo medido, lo supuesto y lo no evaluado.
 
-Entrega el informe de evaluación con su regla y sus límites. `SE-624` exige trazabilidad verificable.
+Entrega el informe de evaluación con su regla y sus límites. `SE-P51-C012` exige trazabilidad verificable.
 
-#### SE-624 — Proyecto: dossier de arquitectura empresarial trazable
+#### SE-P51-C012 — Proyecto: dossier de arquitectura empresarial trazable
 
 Conecta capacidades, requisitos, ADR, brechas, paquetes y riesgos con seis reglas verificables: un dossier defectuoso con seis violaciones y uno corregido sin ninguna.
 
@@ -152,18 +152,18 @@ Entrega el dossier con la salida del verificador sobre ambas versiones. Cierra l
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-613](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/) | Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades | Entrega el mapa de decisiones de una organización con responsable final, ejecutor y pares que coinciden. |
-| [SE-614](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor/) | Estrategia, capacidades y cadena de valor | Entrega el mapa de capacidades con prioridad y aplicaciones que las sostienen. |
-| [SE-615](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/) | TOGAF: ADM, repositorio, bloques de arquitectura y contratos | Entrega un ADM adaptado con bitácora y tabla de bloques. |
-| [SE-616](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/) | Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM | Entrega la cobertura de preocupaciones y el árbol de utilidad. |
-| [SE-617](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/) | C4 y UML: del contexto al despliegue | Entrega el modelo C4 con relaciones descritas y verificado. |
-| [SE-618](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/) | BPMN y DMN: procesos y decisiones ejecutables | Entrega el proceso, los tiempos y la tabla de decisión verificada. |
-| [SE-619](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones/) | ArchiMate y la comparación de notaciones | Entrega el modelo, el impacto y la tabla de hechos por notación. |
-| [SE-620](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion/) | AS-IS, TO-BE, brechas y arquitecturas de transición | Entrega la hoja de ruta con arquitecturas de transición operables. |
-| [SE-621](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/) | Decisión arquitectónica: matriz ponderada, sensibilidad y ADR | Entrega una decisión propia con matriz, sensibilidad y ADR. |
-| [SE-622](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-622-gobierno-de-arquitectura-excepciones-portafolio-y-construir-comprar-o-reutilizar/) | Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar | Entrega el registro de excepciones, la conformidad y la comparación con salida. |
-| [SE-623](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/) | Taller: evaluar una institución de punta a punta | Entrega el informe de evaluación con su regla y sus límites. |
-| [SE-624](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable/) | Proyecto: dossier de arquitectura empresarial trazable | Entrega el dossier con la salida del verificador sobre ambas versiones. |
+| [SE-P51-C001](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c001-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/) | Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades | Entrega el mapa de decisiones de una organización con responsable final, ejecutor y pares que coinciden. |
+| [SE-P51-C002](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c002-estrategia-capacidades-y-cadena-de-valor/) | Estrategia, capacidades y cadena de valor | Entrega el mapa de capacidades con prioridad y aplicaciones que las sostienen. |
+| [SE-P51-C003](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c003-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/) | TOGAF: ADM, repositorio, bloques de arquitectura y contratos | Entrega un ADM adaptado con bitácora y tabla de bloques. |
+| [SE-P51-C004](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c004-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/) | Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM | Entrega la cobertura de preocupaciones y el árbol de utilidad. |
+| [SE-P51-C005](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c005-c4-y-uml-del-contexto-al-despliegue/) | C4 y UML: del contexto al despliegue | Entrega el modelo C4 con relaciones descritas y verificado. |
+| [SE-P51-C006](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c006-bpmn-y-dmn-procesos-y-decisiones-ejecutables/) | BPMN y DMN: procesos y decisiones ejecutables | Entrega el proceso, los tiempos y la tabla de decisión verificada. |
+| [SE-P51-C007](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c007-archimate-y-la-comparacion-de-notaciones/) | ArchiMate y la comparación de notaciones | Entrega el modelo, el impacto y la tabla de hechos por notación. |
+| [SE-P51-C008](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c008-as-is-to-be-brechas-y-arquitecturas-de-transicion/) | AS-IS, TO-BE, brechas y arquitecturas de transición | Entrega la hoja de ruta con arquitecturas de transición operables. |
+| [SE-P51-C009](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c009-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/) | Decisión arquitectónica: matriz ponderada, sensibilidad y ADR | Entrega una decisión propia con matriz, sensibilidad y ADR. |
+| [SE-P51-C010](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c010-gobierno-de-arquitectura-excepciones-portafolio-y-construir-comprar-o-reutilizar/) | Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar | Entrega el registro de excepciones, la conformidad y la comparación con salida. |
+| [SE-P51-C011](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c011-taller-evaluar-una-institucion-de-punta-a-punta/) | Taller: evaluar una institución de punta a punta | Entrega el informe de evaluación con su regla y sus límites. |
+| [SE-P51-C012](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c012-proyecto-dossier-de-arquitectura-empresarial-trazable/) | Proyecto: dossier de arquitectura empresarial trazable | Entrega el dossier con la salida del verificador sobre ambas versiones. |
 
 ## Fuentes
 

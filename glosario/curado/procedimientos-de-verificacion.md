@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **procedimiento de verificación** es la descripción de qué se ejecuta, con qué datos, en qué entorno, cuántas veces y cómo se decide (SE-155). Convierte un criterio («responde rápido») en una medición con método y variación conocidos.
+Un **procedimiento de verificación** es la descripción de qué se ejecuta, con qué datos, en qué entorno, cuántas veces y cómo se decide (SE-P12-C011). Convierte un criterio («responde rápido») en una medición con método y variación conocidos.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un criterio sin procedimiento no se puede comprobar de forma repetible: dos pers
 
 ## Cómo funciona
 
-SE-155 enumera los elementos: **qué se ejecuta** (la operación medida), **con qué datos** (un conjunto representativo), **en qué entorno** (hardware, carga de fondo), **cuántas veces** y **cómo se decide** (el umbral y la regla). Una medición de percentil tiene **variación entre corridas**: el mismo procedimiento da valores distintos cada vez. Por eso la decisión debe indicar cuánta **tolerancia** acepta y cuántas **repeticiones** hacen falta.
+SE-P12-C011 enumera los elementos: **qué se ejecuta** (la operación medida), **con qué datos** (un conjunto representativo), **en qué entorno** (hardware, carga de fondo), **cuántas veces** y **cómo se decide** (el umbral y la regla). Una medición de percentil tiene **variación entre corridas**: el mismo procedimiento da valores distintos cada vez. Por eso la decisión debe indicar cuánta **tolerancia** acepta y cuántas **repeticiones** hacen falta.
 
 La clase aclara que un procedimiento **no es necesariamente una prueba automatizada**. Puede ser una inspección con criterios, una prueba con personas con una tarea y un umbral, o una revisión de un artefacto por una lista. Lo que lo define es que alguien más pueda ejecutarlo y llegar a la misma decisión.
 
@@ -18,7 +18,7 @@ El procedimiento se conecta con los patrones de reparación: tras cuantificar y 
 
 ## Ejemplo
 
-Criterio: «el 95 % de las peticiones de listado responde en 1.500 ms o menos con 200 usuarios concurrentes». Procedimiento: ejecutar el listado con 200 clientes simulados durante 5 minutos sobre el conjunto de datos de referencia en el entorno de pruebas, repetir 5 veces, calcular el percentil 95 de cada corrida; se acepta si el máximo de las 5 corridas es ≤ 1.500 ms y se investiga si la variación entre corridas supera el 10 %. (Procedimiento ilustrativo según los elementos de SE-155.)
+Criterio: «el 95 % de las peticiones de listado responde en 1.500 ms o menos con 200 usuarios concurrentes». Procedimiento: ejecutar el listado con 200 clientes simulados durante 5 minutos sobre el conjunto de datos de referencia en el entorno de pruebas, repetir 5 veces, calcular el percentil 95 de cada corrida; se acepta si el máximo de las 5 corridas es ≤ 1.500 ms y se investiga si la variación entre corridas supera el 10 %. (Procedimiento ilustrativo según los elementos de SE-P12-C011.)
 
 ## Errores y confusiones comunes
 

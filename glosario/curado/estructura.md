@@ -2,15 +2,15 @@
 
 ## Definición
 
-En el programa, **estructura** es lo que se conserva de un problema cuando se descartan los detalles que no importan: las relaciones entre sus partes. `SE-049` lo plantea como pregunta («¿qué relaciones se conservan?») dentro del pensamiento computacional, y `SE-051` la concreta en las **estructuras de datos**: la forma en que se organizan los elementos para responder bien a las consultas que importan. Una estructura se elige por las preguntas que debe contestar, no por familiaridad.
+En el programa, **estructura** es lo que se conserva de un problema cuando se descartan los detalles que no importan: las relaciones entre sus partes. `SE-P04-C001` lo plantea como pregunta («¿qué relaciones se conservan?») dentro del pensamiento computacional, y `SE-P04-C003` la concreta en las **estructuras de datos**: la forma en que se organizan los elementos para responder bien a las consultas que importan. Una estructura se elige por las preguntas que debe contestar, no por familiaridad.
 
 ## Por qué importa
 
-Elegir la estructura es declarar las consultas del problema (`SE-051`). Si hay que preguntar «¿esto ya fue visto?», la estructura correcta es un conjunto, no una lista; usar la equivocada convierte una consulta casi inmediata en un recorrido completo. Además, la estructura puede ser lo que garantiza que un algoritmo termine.
+Elegir la estructura es declarar las consultas del problema (`SE-P04-C003`). Si hay que preguntar «¿esto ya fue visto?», la estructura correcta es un conjunto, no una lista; usar la equivocada convierte una consulta casi inmediata en un recorrido completo. Además, la estructura puede ser lo que garantiza que un algoritmo termine.
 
 ## Cómo funciona
 
-`SE-051` da el criterio de elección: la estructura que **preserve la operación que importa**.
+`SE-P04-C003` da el criterio de elección: la estructura que **preserve la operación que importa**.
 
 - ¿«ya fue visto»? → un conjunto.
 - ¿asociar clave y valor? → un mapa.
@@ -31,10 +31,10 @@ En el recorrido del grafo anterior, sin `vistos` el ciclo D→A reinicia el reco
 
 ## Errores y confusiones comunes
 
-- **Una lista donde se pregunta «¿ya está?».** Causa: estructura equivocada para la consulta; corrección: cambiar a conjunto o mapa y medir (`SE-051`).
+- **Una lista donde se pregunta «¿ya está?».** Causa: estructura equivocada para la consulta; corrección: cambiar a conjunto o mapa y medir (`SE-P04-C003`).
 - **Recorrer un grafo sin conjunto de visitados.** El ciclo impide la terminación.
-- **Confundir estructura de datos con estructura del problema.** La primera es una elección de implementación; la segunda son las relaciones que el modelo preserva (`SE-049`).
+- **Confundir estructura de datos con estructura del problema.** La primera es una elección de implementación; la segunda son las relaciones que el modelo preserva (`SE-P04-C001`).
 
 ## Límites y cuándo no aplica
 
-No hay estructura óptima en abstracto: depende del conjunto de consultas y del tamaño. Para colecciones pequeñas la diferencia puede ser irrelevante y la claridad pesa más. Y la elección debe medirse (`SE-051` pide medir al cambiar), porque la constante oculta o la localidad de memoria pueden invertir la expectativa teórica.
+No hay estructura óptima en abstracto: depende del conjunto de consultas y del tamaño. Para colecciones pequeñas la diferencia puede ser irrelevante y la claridad pesa más. Y la elección debe medirse (`SE-P04-C003` pide medir al cambiar), porque la constante oculta o la localidad de memoria pueden invertir la expectativa teórica.

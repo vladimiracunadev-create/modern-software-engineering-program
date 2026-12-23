@@ -2,7 +2,7 @@
 
 ## Definición
 
-**MoSCoW** es una técnica de priorización que clasifica los requisitos en cuatro categorías: lo que **debe** estar (*Must*), lo que **debería** (*Should*), lo que **podría** (*Could*) y lo que **no estará esta vez** (*Won't*). Las «o» del nombre son de relleno. Es el sentido de SE-150.
+**MoSCoW** es una técnica de priorización que clasifica los requisitos en cuatro categorías: lo que **debe** estar (*Must*), lo que **debería** (*Should*), lo que **podría** (*Could*) y lo que **no estará esta vez** (*Won't*). Las «o» del nombre son de relleno. Es el sentido de SE-P12-C006.
 
 ## Por qué importa
 
@@ -12,9 +12,9 @@ Obliga a decir «no» de forma explícita. En una conversación de alcance, la t
 
 Cada requisito recibe una categoría. Must son los imprescindibles: sin ellos el producto no cumple su propósito; Should son importantes pero con alternativa; Could son deseables; Won't quedan fuera de esta entrega, y se anotan para que no reaparezcan como sorpresa.
 
-SE-150 señala su debilidad principal: **no impone un presupuesto**. Si cada interesado puede marcar Must, la categoría crece hasta cubrir casi todo y deja de ordenar. Este es el síntoma «casi todo es Must». La causa es que la técnica clasifica pero no limita. Las guías de la técnica recomiendan limitar Must a una fracción del esfuerzo disponible; la clase subraya que ese límite es una decisión del equipo, no una propiedad del método. La corrección es fijar un tope como fracción del esfuerzo y desempatar con una regla escrita.
+SE-P12-C006 señala su debilidad principal: **no impone un presupuesto**. Si cada interesado puede marcar Must, la categoría crece hasta cubrir casi todo y deja de ordenar. Este es el síntoma «casi todo es Must». La causa es que la técnica clasifica pero no limita. Las guías de la técnica recomiendan limitar Must a una fracción del esfuerzo disponible; la clase subraya que ese límite es una decisión del equipo, no una propiedad del método. La corrección es fijar un tope como fracción del esfuerzo y desempatar con una regla escrita.
 
-Otra falla que SE-150 menciona en el mismo contexto de priorización: un plan aprobado que no se puede construir porque se ordenó por valor sin comprobar dependencias. La corrección es verificar el cierre del conjunto (que todo lo que un Must necesita también esté dentro) antes de aprobar. Y todo el orden se registra en una tabla con la razón y quién decidió.
+Otra falla que SE-P12-C006 menciona en el mismo contexto de priorización: un plan aprobado que no se puede construir porque se ordenó por valor sin comprobar dependencias. La corrección es verificar el cierre del conjunto (que todo lo que un Must necesita también esté dentro) antes de aprobar. Y todo el orden se registra en una tabla con la razón y quién decidió.
 
 ## Ejemplo
 

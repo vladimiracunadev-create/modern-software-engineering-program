@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **concurrencia estructurada** es la disciplina por la que toda tarea hija vive dentro de un bloque que la espera, propaga sus errores y la cancela al salir (`SE-387`). La vida de las tareas queda anidada en la estructura del código, igual que las variables locales quedan anidadas en las funciones.
+La **concurrencia estructurada** es la disciplina por la que toda tarea hija vive dentro de un bloque que la espera, propaga sus errores y la cancela al salir (`SE-P32-C003`). La vida de las tareas queda anidada en la estructura del código, igual que las variables locales quedan anidadas en las funciones.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Lanzar tareas «sueltas» deja trabajo huérfano: tareas que siguen escribiendo,
 
 ## Cómo funciona
 
-`SE-387` fija tres reglas del bloque:
+`SE-P32-C003` fija tres reglas del bloque:
 
 1. **No termina hasta que todas las hijas terminan**: el bloque espera.
 2. **Un error de una hija cancela a las hermanas**: no quedan tareas corriendo sobre un resultado que ya es inválido.
@@ -22,7 +22,7 @@ La cancelación en estos modelos es cooperativa: la tarea hija debe ceder en pun
 
 ## Ejemplo
 
-Un servicio consulta tres fuentes en paralelo para armar una respuesta. Con un `TaskGroup`, si una consulta falla las otras dos se cancelan y el error sube al llamador; al salir del bloque no queda ninguna consulta en vuelo. Con tareas sueltas, las otras dos siguen ejecutándose y pueden escribir en una caché después de que el llamador devolvió un error. Es el contraste que describe `SE-387`.
+Un servicio consulta tres fuentes en paralelo para armar una respuesta. Con un `TaskGroup`, si una consulta falla las otras dos se cancelan y el error sube al llamador; al salir del bloque no queda ninguna consulta en vuelo. Con tareas sueltas, las otras dos siguen ejecutándose y pueden escribir en una caché después de que el llamador devolvió un error. Es el contraste que describe `SE-P32-C003`.
 
 ## Errores y confusiones comunes
 

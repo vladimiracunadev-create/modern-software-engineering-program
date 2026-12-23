@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **gate** (compuerta) es un punto de la integración continua que bloquea o avisa según un umbral (`SE-432`).
+Un **gate** (compuerta) es un punto de la integración continua que bloquea o avisa según un umbral (`SE-P35-C012`).
 
 ## Por qué importa
 
@@ -10,11 +10,11 @@ Una estrategia de pruebas escrita en un documento que nadie ejecuta no protege n
 
 ## Cómo funciona
 
-`SE-432` propone un paquete estructurado (JSON) con las decisiones: por componente, probabilidad e impacto estimados, clase de fallo, nivel de prueba que la ve, horas asignadas y pruebas; una lista de gates con su umbral y su acción (bloquear o avisar); una lista de exclusiones con razón y caducidad; y los límites. La estructura obliga a que cada riesgo tenga pruebas, cada prueba un riesgo y cada exclusión una fecha, y permite que un programa lo valide en cada cambio.
+`SE-P35-C012` propone un paquete estructurado (JSON) con las decisiones: por componente, probabilidad e impacto estimados, clase de fallo, nivel de prueba que la ve, horas asignadas y pruebas; una lista de gates con su umbral y su acción (bloquear o avisar); una lista de exclusiones con razón y caducidad; y los límites. La estructura obliga a que cada riesgo tenga pruebas, cada prueba un riesgo y cada exclusión una fecha, y permite que un programa lo valide en cada cambio.
 
 ## Ejemplo
 
-`SE-432`: el equipo versiona `estrategia.json`. El paquete lista nueve componentes probados, tres exclusiones con caducidad a 75 días y dos gates: el **rápido** (diez minutos, bloquea con unitarias, de contrato y de integración por interfaz) y el **nocturno** (90 minutos, avisa con extremo a extremo y carga ligera).
+`SE-P35-C012`: el equipo versiona `estrategia.json`. El paquete lista nueve componentes probados, tres exclusiones con caducidad a 75 días y dos gates: el **rápido** (diez minutos, bloquea con unitarias, de contrato y de integración por interfaz) y el **nocturno** (90 minutos, avisa con extremo a extremo y carga ligera).
 
 ## Errores y confusiones comunes
 

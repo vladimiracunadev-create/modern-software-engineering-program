@@ -21,18 +21,18 @@ prueba que el mundo real esté completo ni que las premisas sean verdaderas.
 
 | Clase | Trabajo con el laboratorio | Evidencia |
 |---|---|---|
-| `SE-049` | separar decisión, hipótesis, pruebas y restricciones | árbol y supuestos |
-| `SE-050` | construir la tabla de la implicación y un contraejemplo | `logic-check.md` |
-| `SE-051` | representar dependencias como grafo con ciclos | consultas y recorrido |
-| `SE-052` | comprobar autorización, presupuesto y subconjunto | contratos e invariantes |
-| `SE-053` | explicar caso base, reducción y visitados | argumento estructural |
-| `SE-054` | usar candidatos restantes como variante | corrección parcial y terminación |
-| `SE-055` | comparar conteos lineales y por pares | teoría separada de benchmark |
-| `SE-056` | adversar la selección codiciosa | límite y contraejemplo de heurística |
-| `SE-057` | ejecutar transiciones legales e ilegales | máquina de estados |
-| `SE-058` | conservar hipótesis, observación y descarte | registro trazable |
-| `SE-059` | introducir requisitos contradictorios | preguntas abiertas y negociación |
-| `SE-060` | empaquetar especificación, solución, oráculo y casos | suite de trece pruebas |
+| `SE-P04-C001` | separar decisión, hipótesis, pruebas y restricciones | árbol y supuestos |
+| `SE-P04-C002` | construir la tabla de la implicación y un contraejemplo | `logic-check.md` |
+| `SE-P04-C003` | representar dependencias como grafo con ciclos | consultas y recorrido |
+| `SE-P04-C004` | comprobar autorización, presupuesto y subconjunto | contratos e invariantes |
+| `SE-P04-C005` | explicar caso base, reducción y visitados | argumento estructural |
+| `SE-P04-C006` | usar candidatos restantes como variante | corrección parcial y terminación |
+| `SE-P04-C007` | comparar conteos lineales y por pares | teoría separada de benchmark |
+| `SE-P04-C008` | adversar la selección codiciosa | límite y contraejemplo de heurística |
+| `SE-P04-C009` | ejecutar transiciones legales e ilegales | máquina de estados |
+| `SE-P04-C010` | conservar hipótesis, observación y descarte | registro trazable |
+| `SE-P04-C011` | introducir requisitos contradictorios | preguntas abiertas y negociación |
+| `SE-P04-C012` | empaquetar especificación, solución, oráculo y casos | suite de trece pruebas |
 
 ## Contrato de evaluación
 

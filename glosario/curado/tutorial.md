@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **tutorial** es, en SE-206, una página que guía a quien aprende por pasos hacia un resultado seguro, sin ramificar ni explicar. Es uno de los cuatro tipos de documentación (tutorial, guía práctica, referencia, explicación) y el orientado al aprendizaje.
+Un **tutorial** es, en SE-P17-C002, una página que guía a quien aprende por pasos hacia un resultado seguro, sin ramificar ni explicar. Es uno de los cuatro tipos de documentación (tutorial, guía práctica, referencia, explicación) y el orientado al aprendizaje.
 
 ## Por qué importa
 
@@ -14,11 +14,11 @@ Un tutorial es **una lección**: quien lo escribe asume la responsabilidad de qu
 
 En la plataforma, el tutorial «Tu primera entrega con retraso» lleva a una persona nueva a hacer una entrega tardía y ver el descuento aplicado. Se distingue de la guía práctica, que supone competencia previa y admite bifurcaciones.
 
-El riesgo que SE-206 destaca: **un tutorial se rompe en silencio cuando el entorno cambia** y deja a quien aprende creyendo que el error es suyo. Por eso es el tipo que **más gana si se ejecuta en cada cambio**: un script ejecuta los pasos contra la biblioteca o el sistema y reporta cuáles pasan. El fragmento de la clase ejecuta los pasos de un tutorial y pide predecir qué pasos fallan si se renombra `entregar` a `enviar`. Tres fallos y sus correcciones: notas avanzadas a mitad de los pasos (se mueven a una explicación con un enlace de una línea), tutorial que funciona en la máquina de quien lo escribió y no en otra (depende de un estado previo no declarado: se ejecuta desde un entorno limpio en integración continua) y explicación que nadie encuentra (se enlaza desde el tutorial, la guía y la referencia).
+El riesgo que SE-P17-C002 destaca: **un tutorial se rompe en silencio cuando el entorno cambia** y deja a quien aprende creyendo que el error es suyo. Por eso es el tipo que **más gana si se ejecuta en cada cambio**: un script ejecuta los pasos contra la biblioteca o el sistema y reporta cuáles pasan. El fragmento de la clase ejecuta los pasos de un tutorial y pide predecir qué pasos fallan si se renombra `entregar` a `enviar`. Tres fallos y sus correcciones: notas avanzadas a mitad de los pasos (se mueven a una explicación con un enlace de una línea), tutorial que funciona en la máquina de quien lo escribió y no en otra (depende de un estado previo no declarado: se ejecuta desde un entorno limpio en integración continua) y explicación que nadie encuentra (se enlaza desde el tutorial, la guía y la referencia).
 
 ## Ejemplo
 
-Paso 3 del tutorial: «Ejecuta `entregar --archivo mi-tarea.pdf --tarde`. Verás: `Entrega recibida. Descuento: 10 %`». Si tras renombrar el comando a `enviar` el paso falla, la integración continua lo detecta y el tutorial se corrige antes de que alguien lo siga. (Ejemplo ilustrativo del mecanismo de SE-206.)
+Paso 3 del tutorial: «Ejecuta `entregar --archivo mi-tarea.pdf --tarde`. Verás: `Entrega recibida. Descuento: 10 %`». Si tras renombrar el comando a `enviar` el paso falla, la integración continua lo detecta y el tutorial se corrige antes de que alguien lo siga. (Ejemplo ilustrativo del mecanismo de SE-P17-C002.)
 
 ## Errores y confusiones comunes
 

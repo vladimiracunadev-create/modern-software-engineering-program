@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **punto de no retorno** es el paso de una migración desde el cual volver atrás exige un respaldo anterior a él (`SE-354`). `SE-528` lo formula como el paso a partir del cual volver atrás es imposible o destruye datos. Todo cambio que pierde información tiene uno.
+El **punto de no retorno** es el paso de una migración desde el cual volver atrás exige un respaldo anterior a él (`SE-P29-C006`). `SE-P43-C012` lo formula como el paso a partir del cual volver atrás es imposible o destruye datos. Todo cambio que pierde información tiene uno.
 
 ## Por qué importa
 
@@ -10,15 +10,15 @@ Una migración con varios pasos mezcla pasos reversibles y otros que no lo son. 
 
 ## Cómo funciona
 
-`SE-354` lo ubica dentro del patrón expandir y contraer. Las fases de expandir y migrar son reversibles: se puede volver al código anterior sin perder datos. Contraer, es decir, quitar la columna o estructura vieja, no lo es: una vez eliminada, volver exige restaurar desde un respaldo anterior a ese paso (`SE-357`). Por eso la clase pide que el plan lo diga con todas las letras: «el paso 4 (quitar `nombre`) es el punto de no retorno; antes de él se toma un respaldo verificado y se espera una semana sin instancias viejas».
+`SE-P29-C006` lo ubica dentro del patrón expandir y contraer. Las fases de expandir y migrar son reversibles: se puede volver al código anterior sin perder datos. Contraer, es decir, quitar la columna o estructura vieja, no lo es: una vez eliminada, volver exige restaurar desde un respaldo anterior a ese paso (`SE-P29-C009`). Por eso la clase pide que el plan lo diga con todas las letras: «el paso 4 (quitar `nombre`) es el punto de no retorno; antes de él se toma un respaldo verificado y se espera una semana sin instancias viejas».
 
 La clase observa el riesgo de ocultarlo: las migraciones que mezclan pasos reversibles e irreversibles en un solo despliegue esconden ese punto y obligan a decidir bajo presión. Separar los pasos en despliegues distintos hace que el punto sea un lugar concreto del calendario, con su preparación: respaldo verificado (con prueba de restauración), un periodo de espera sin versiones viejas y la decisión explícita de cruzarlo.
 
-`SE-528` aplica la misma idea a la modernización de sistemas heredados: identificar el paso desde el cual el sistema antiguo ya no se puede reanudar y preparar el ensayo de vuelta atrás antes.
+`SE-P43-C012` aplica la misma idea a la modernización de sistemas heredados: identificar el paso desde el cual el sistema antiguo ya no se puede reanudar y preparar el ensayo de vuelta atrás antes.
 
 ## Ejemplo
 
-Para separar una columna `direccion` en varias, el plan descompone el cambio en fases compatibles. Las tres primeras (añadir columnas nuevas, escribir en ambas, migrar lecturas) son reversibles. La cuarta, quitar `direccion`, es el punto de no retorno: antes se toma un respaldo verificado y se espera una semana sin instancias de la versión vieja. Ejercicio de transferencia de `SE-354`.
+Para separar una columna `direccion` en varias, el plan descompone el cambio en fases compatibles. Las tres primeras (añadir columnas nuevas, escribir en ambas, migrar lecturas) son reversibles. La cuarta, quitar `direccion`, es el punto de no retorno: antes se toma un respaldo verificado y se espera una semana sin instancias de la versión vieja. Ejercicio de transferencia de `SE-P29-C006`.
 
 ## Errores y confusiones comunes
 

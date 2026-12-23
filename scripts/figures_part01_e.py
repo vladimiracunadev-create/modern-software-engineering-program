@@ -1,10 +1,10 @@
-"""Figures for SE-023 and SE-024."""
+"""Figures for SE-P01-C011 and SE-P01-C012."""
 from __future__ import annotations
 
 from figure_kit import Fig
 
 
-# ---------------------------------------------------------------- SE-023
+# ---------------------------------------------------------------- SE-P01-C011
 def se023_ruta() -> Fig:
     f = Fig(960, 500, "Ruta vertical de un evento sintético con los valores de una ejecución real",
             "Seis capas con el instrumento, el valor observado en una ejecución de ejemplo y lo que ese valor no demuestra: texto y bytes, entrada canónica, "
@@ -60,7 +60,7 @@ def se023_protocolo() -> Fig:
     f = Fig(960, 470, "Protocolo de reproducción con limpieza segura",
             "Seis pasos: preparar, ejecutar, capturar, verificar invariantes, limpiar con vista previa y revisión cruzada que reproduce tres hallazgos.")
     steps = [
-        ("1 Preparar", "Directorio work/SE-023, versiones y entrada fija", "teal"),
+        ("1 Preparar", "Directorio work/SE-P01-C011, versiones y entrada fija", "teal"),
         ("2 Ejecutar", "Un comando documentado, sin privilegios", "teal"),
         ("3 Capturar", "Salida, tiempos y pico en archivos", "teal"),
         ("4 Verificar", "Hash de salida igual antes de comparar recursos", "gold"),
@@ -73,7 +73,7 @@ def se023_protocolo() -> Fig:
         f.box(x, 74, 146, 110, text, kind, 12)
         if i < 5:
             f.arrow([(x + 146, 46), (x + 156, 46)])
-    f.box(14, 210, 930, 130, "Guarda de limpieza: resolver la ruta y comprobar que está dentro de work/SE-023 antes de borrar, por ejemplo "
+    f.box(14, 210, 930, 130, "Guarda de limpieza: resolver la ruta y comprobar que está dentro de work/SE-P01-C011 antes de borrar, por ejemplo "
           "«destino = Path(ruta).resolve(); if not destino.is_relative_to(base.resolve()): abortar». "
           "Una limpieza que acepta rutas amplias puede borrar mucho más de lo previsto.", "coral", 13)
     f.box(14, 356, 930, 94, "Reproducible significa que otra persona obtiene el mismo hash y una tendencia equivalente siguiendo solo el README; "
@@ -81,7 +81,7 @@ def se023_protocolo() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-024
+# ---------------------------------------------------------------- SE-P01-C012
 def se024_pregunta() -> Fig:
     f = Fig(940, 470, "De una pregunta vaga a una pregunta contrastable",
             "Cinco pasos que añaden carga, métrica, umbral y entorno a la pregunta «qué es más rápido»: la pregunta final fija qué se mide, "
@@ -177,11 +177,11 @@ def se024_informe() -> Fig:
 
 
 FIGURES = {
-    "se-023-ruta-vertical.svg": se023_ruta,
-    "se-023-mapa-de-evidencia.svg": se023_mapa,
-    "se-023-protocolo-de-reproduccion.svg": se023_protocolo,
-    "se-024-pregunta-contrastable.svg": se024_pregunta,
-    "se-024-hipotesis-rivales.svg": se024_hipotesis,
-    "se-024-resultados-del-ejemplo.svg": se024_resultados,
-    "se-024-cadena-de-procedencia.svg": se024_informe,
+    "se-p01-c011-ruta-vertical.svg": se023_ruta,
+    "se-p01-c011-mapa-de-evidencia.svg": se023_mapa,
+    "se-p01-c011-protocolo-de-reproduccion.svg": se023_protocolo,
+    "se-p01-c012-pregunta-contrastable.svg": se024_pregunta,
+    "se-p01-c012-hipotesis-rivales.svg": se024_hipotesis,
+    "se-p01-c012-resultados-del-ejemplo.svg": se024_resultados,
+    "se-p01-c012-cadena-de-procedencia.svg": se024_informe,
 }

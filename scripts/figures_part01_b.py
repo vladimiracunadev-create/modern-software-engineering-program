@@ -1,4 +1,4 @@
-"""Figures for SE-017 and SE-018."""
+"""Figures for SE-P01-C005 and SE-P01-C006."""
 from __future__ import annotations
 
 import math
@@ -6,7 +6,7 @@ import math
 from figure_kit import Fig
 
 
-# ---------------------------------------------------------------- SE-017
+# ---------------------------------------------------------------- SE-P01-C005
 def se017_campos() -> Fig:
     f = Fig(960, 420, "Una instrucción por dentro: ADD x3, x1, x2 en RISC-V",
             "Formato R de RISC-V de 32 bits con sus seis campos: funct7 (0000000), rs2 (00010, registro x2), rs1 (00001, "
@@ -113,7 +113,7 @@ def se017_pipeline() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-018
+# ---------------------------------------------------------------- SE-P01-C006
 def se018_recorrido() -> Fig:
     f = Fig(940, 470, "Recorrer una lista en orden o barajado: tiempo por acceso según el tamaño",
             "Gráfico de líneas con una medición real en CPython 3.12.9: el tiempo por acceso en orden secuencial se mantiene "
@@ -183,10 +183,10 @@ def se018_durabilidad() -> Fig:
 
 
 FIGURES = {
-    "se-017-campos-de-instruccion.svg": se017_campos,
-    "se-017-traza-de-un-bucle.svg": se017_traza,
-    "se-017-pipeline-y-dependencia.svg": se017_pipeline,
-    "se-018-recorrido-secuencial-barajado.svg": se018_recorrido,
-    "se-018-lista-frente-a-array.svg": se018_memoria,
-    "se-018-costo-de-durabilidad.svg": se018_durabilidad,
+    "se-p01-c005-campos-de-instruccion.svg": se017_campos,
+    "se-p01-c005-traza-de-un-bucle.svg": se017_traza,
+    "se-p01-c005-pipeline-y-dependencia.svg": se017_pipeline,
+    "se-p01-c006-recorrido-secuencial-barajado.svg": se018_recorrido,
+    "se-p01-c006-lista-frente-a-array.svg": se018_memoria,
+    "se-p01-c006-costo-de-durabilidad.svg": se018_durabilidad,
 }

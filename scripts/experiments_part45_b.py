@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-547 a SE-552 (Parte 45): metodologías de desarrollo.
+"""Experimentos de las clases SE-P45-C007 a SE-P45-C012 (Parte 45): metodologías de desarrollo.
 
 Uso: python scripts/experiments_part45_b.py [487|488|489|490|491|492]
 
@@ -35,7 +35,7 @@ def pct(x, d=1):
     return f"{100 * x:.{d}f} %".replace(".", ",")
 
 
-# ====================================================================== SE-547
+# ====================================================================== SE-P45-C007
 SNIPPET = """
 def reminder_hours(due, now):
     assert due > now, "precondición: la entrega no ha vencido"
@@ -136,7 +136,7 @@ def snapshot_detects(response):
 
 
 def e487():
-    print("SE-547 — contratos: aserciones en tiempo de ejecución y contratos de consumidor")
+    print("SE-P45-C007 — contratos: aserciones en tiempo de ejecución y contratos de consumidor")
     for flag in ([], ["-O"]):
         out = subprocess.run([sys.executable, *flag, "-c", SNIPPET], capture_output=True, text=True, check=True, encoding="utf-8", env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"}).stdout.strip()
         print(f"  python {' '.join(flag) or '(normal)'}: {out}")
@@ -159,7 +159,7 @@ def e487():
         print(f"  {name}: detecta {tally[key][0]} de {breaking}, falsas alarmas {tally[key][1]} de {len(CHANGES) - breaking}")
 
 
-# ====================================================================== SE-548
+# ====================================================================== SE-P45-C008
 SPEC = {
     "rules": {
         "RF-01": "avisos a 72, 24 y 1 horas",
@@ -233,7 +233,7 @@ TESTS_OK = "\n".join(f"# @covers {r}" for r in sorted(SPEC["rules"]))
 
 
 def e488():
-    print("SE-548 — SDD: generador y comprobador de deriva sobre una especificación")
+    print("SE-P45-C008 — SDD: generador y comprobador de deriva sobre una especificación")
     spec_text = json.dumps(SPEC, sort_keys=True)
     code = generate(SPEC)
     generated = L.load(code)
@@ -264,7 +264,7 @@ def e488():
     print(f"  detectadas: {detected} de {len(cases)}")
 
 
-# ====================================================================== SE-549
+# ====================================================================== SE-P45-C009
 def gate_rates(n, true_good, true_bad, threshold, repeats, trials, seed):
     rng = random.Random(seed)
 
@@ -278,7 +278,7 @@ def gate_rates(n, true_good, true_bad, threshold, repeats, trials, seed):
 
 
 def e489():
-    print("SE-549 — EDD: tamaño del conjunto de evaluación y fiabilidad de la puerta de release")
+    print("SE-P45-C009 — EDD: tamaño del conjunto de evaluación y fiabilidad de la puerta de release")
     good, bad = 0.85, 0.80
     print(f"  precisión verdadera de la versión actual {good}; de la versión con regresión {bad}; umbral 0,825")
     rows = [["Casos", "Repeticiones", "Pasa una versión con regresión", "Rechaza una versión sana"]]
@@ -313,7 +313,7 @@ def e489():
           f"desviación {statistics.pstdev(scores):.3f}, mín {min(scores):.2f}, máx {max(scores):.2f}".replace(".", ","))
 
 
-# ====================================================================== SE-550
+# ====================================================================== SE-P45-C010
 TASK_DOC = """# Tarea: silenciar un curso
 ## Alcance
 Un estudiante puede silenciar un curso; el aviso de la última hora se conserva.
@@ -381,7 +381,7 @@ def check_odd(repo):
 
 
 def e490():
-    print("SE-550 — ODD: un historial de Git real contra las reglas del flujo")
+    print("SE-P45-C010 — ODD: un historial de Git real contra las reglas del flujo")
     with tempfile.TemporaryDirectory() as tmp:
         a = Path(tmp) / "a"
         a.mkdir()
@@ -403,7 +403,7 @@ def e490():
     print("  el comprobador mira orden, tamaño y estado de las pruebas; no puede saber si el documento dice la verdad")
 
 
-# ====================================================================== SE-551
+# ====================================================================== SE-P45-C011
 SILENCE_MUTANTS = {
     "S1 ignora el silencio": ('if (d["student"], d["course"]) in silenced and offset != 1:', 'if False:'),
     "S2 silencia también la última hora": ('in silenced and offset != 1', 'in silenced and True'),
@@ -428,7 +428,7 @@ def feature_subset(names):
 
 
 def e491():
-    print("SE-551 — el mismo cambio («silenciar un curso») con cinco metodologías")
+    print("SE-P45-C011 — el mismo cambio («silenciar un curso») con cinco metodologías")
     versions = silence_versions()
     original = L.load(L.SOURCE)
     bdd = feature_subset({"un curso silenciado conserva el aviso de la última hora", "un curso silenciado no recibe el de 24 horas", "el silencio de un curso no afecta a otro"})
@@ -480,15 +480,15 @@ def _ok(test, fn):
         return False
 
 
-# ====================================================================== SE-552
+# ====================================================================== SE-P45-C012
 def e492():
-    print("SE-552 — política metodológica de equipo evaluada sobre 300 cambios sintéticos")
+    print("SE-P45-C012 — política metodológica de equipo evaluada sobre 300 cambios sintéticos")
     rng = random.Random(492)
-    # tasas de detección ancladas en lo medido en SE-541 (mutantes no equivalentes que mata cada oráculo)
+    # tasas de detección ancladas en lo medido en SE-P45-C001 (mutantes no equivalentes que mata cada oráculo)
     matrix, _ = L.kill_matrix()
     real = [k for k in matrix if k not in ("M19", "M20")]
     rate = {label: sum(matrix[k][label] for k in real) / len(real) for label in L.ORACLES}
-    print("  tasas de detección usadas (medidas en SE-541):", {k: round(v, 2) for k, v in rate.items()})
+    print("  tasas de detección usadas (medidas en SE-P45-C001):", {k: round(v, 2) for k, v in rate.items()})
     # costo en horas por práctica: supuesto del autor, proporcional al tamaño del artefacto medido
     cost = {"nada": 0.0, "TDD": 1.5, "BDD+ATDD": 2.5, "contrato": 1.0, "SDD": 3.0}
     detect = {"nada": 0.0, "TDD": rate["Ocho pruebas TDD"], "BDD+ATDD": rate["Escenarios de aceptación"], "contrato": rate["Contrato con 400 estados"], "SDD": rate["Modelo de referencia"]}
@@ -529,7 +529,7 @@ def e492():
         c, e = outcome(pol)
         rows.append([name, f"{c:.0f}", f"{e:.0f}", f"{(base - e) / c:.2f}" if c else "—"])
     table(rows)
-    print("  Los costos, la distribución de riesgos y la fracción con reglas son supuestos; solo las tasas de detección vienen de SE-541.")
+    print("  Los costos, la distribución de riesgos y la fracción con reglas son supuestos; solo las tasas de detección vienen de SE-P45-C001.")
 
 
 if __name__ == "__main__":

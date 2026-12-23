@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **sobreasignación** (*overcommit*) es admitir peticiones de recursos por una suma mayor que la capacidad del nodo, apostando a que no se usarán todas a la vez (`SE-399`). Es una práctica habitual de los orquestadores para aprovechar mejor el hardware.
+La **sobreasignación** (*overcommit*) es admitir peticiones de recursos por una suma mayor que la capacidad del nodo, apostando a que no se usarán todas a la vez (`SE-P33-C003`). Es una práctica habitual de los orquestadores para aprovechar mejor el hardware.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Reservar recursos según lo que cada carga pide, sin margen, deja mucho hardware
 
 ## Cómo funciona
 
-`SE-399` razona así. Si todos los pods usaran siempre lo que piden, convendría que la suma de peticiones igualara la capacidad. Pero el uso medio suele ser inferior y **nunca coincide en el tiempo**, así que admitir más peticiones que capacidad aprovecha mejor el hardware. Los orquestadores de producción reutilizan los recursos reservados y no usados con esta idea.
+`SE-P33-C003` razona así. Si todos los pods usaran siempre lo que piden, convendría que la suma de peticiones igualara la capacidad. Pero el uso medio suele ser inferior y **nunca coincide en el tiempo**, así que admitir más peticiones que capacidad aprovecha mejor el hardware. Los orquestadores de producción reutilizan los recursos reservados y no usados con esta idea.
 
 El riesgo está en la **cola de la distribución**: cuando varios pods suben a la vez, el nodo se satura. La apuesta pierde a veces, y eso no se puede evitar, solo dimensionar. La clave de diseño es medir con qué probabilidad coinciden los picos. Si los usos son independientes, sumarlos con una media funciona bien; si están **correlacionados** (todos suben en la semana de cierre), la media engaña y la sobreasignación calculada con ella satura los nodos justo en el peor momento.
 
@@ -18,7 +18,7 @@ Por eso la corrección que da la clase es calcular el cociente de sobreasignaci�
 
 ## Ejemplo
 
-Un nodo tiene 10 unidades de capacidad. Se admiten 15 unidades en peticiones, porque cada pod usa en promedio 6 de cada 10 pedidas. Normalmente cabe. En la semana de cierre todos los pods suben a la vez, la demanda supera la capacidad y los nodos se saturan. Un cociente calculado con el pico y la correlación habría sido menor. Escenario de `SE-399` con datos sintéticos.
+Un nodo tiene 10 unidades de capacidad. Se admiten 15 unidades en peticiones, porque cada pod usa en promedio 6 de cada 10 pedidas. Normalmente cabe. En la semana de cierre todos los pods suben a la vez, la demanda supera la capacidad y los nodos se saturan. Un cociente calculado con el pico y la correlación habría sido menor. Escenario de `SE-P33-C003` con datos sintéticos.
 
 ## Errores y confusiones comunes
 
@@ -29,4 +29,4 @@ Un nodo tiene 10 unidades de capacidad. Se admiten 15 unidades en peticiones, po
 
 ## Límites y cuándo no aplica
 
-`SE-399` precisa que no usó ningún orquestador real: las políticas son simplificaciones, el arranque de 7 s, los fallos y la distribución del uso son supuestos del autor, y el resultado no se extrapola a otra carga. No aplica a cargas que necesitan garantías estrictas de recursos (latencia crítica, tiempo real), ni a memoria sin margen, donde el exceso no se comparte con elegancia: un nodo sin memoria mata procesos.
+`SE-P33-C003` precisa que no usó ningún orquestador real: las políticas son simplificaciones, el arranque de 7 s, los fallos y la distribución del uso son supuestos del autor, y el resultado no se extrapola a otra carga. No aplica a cargas que necesitan garantías estrictas de recursos (latencia crítica, tiempo real), ni a memoria sin margen, donde el exceso no se comparte con elegancia: un nodo sin memoria mata procesos.

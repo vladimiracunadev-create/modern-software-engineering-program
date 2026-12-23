@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **generación determinista** es la propiedad de un generador que produce salida idéntica para la misma entrada (SE-165). Un generador (de clientes, de documentación, de diagramas, de índices) es determinista si ejecutarlo dos veces sobre la misma fuente da exactamente los mismos bytes.
+La **generación determinista** es la propiedad de un generador que produce salida idéntica para la misma entrada (SE-P13-C009). Un generador (de clientes, de documentación, de diagramas, de índices) es determinista si ejecutarlo dos veces sobre la misma fuente da exactamente los mismos bytes.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un generador que no es reproducible hace imposible comparar y revisar lo generad
 
 ## Cómo funciona
 
-SE-165 señala las **fuentes habituales de no determinación**:
+SE-P13-C009 señala las **fuentes habituales de no determinación**:
 
 - **Iterar estructuras sin orden garantizado**: en Python, el orden de iteración de un conjunto de cadenas puede cambiar entre procesos porque el valor de hash de las cadenas se aleatoriza por proceso; recorrerlo y emitir en ese orden da salidas distintas.
 - **Marcas de tiempo** o **rutas absolutas** incrustadas en la salida.
@@ -24,7 +24,7 @@ El segundo fallo que la clase enlaza es la **regeneración que borra trabajo man
 
 ## Ejemplo
 
-Un generador emite un diagrama con las dependencias de un conjunto de servicios iterando un `set` de Python. En cada ejecución las aristas salen en distinto orden y el archivo cambia, así que cada regeneración produce un diff de decenas de líneas aunque nada cambió. Al ordenar nodos y aristas alfabéticamente antes de emitir, la salida es idéntica y el diff vacío. (Ilustración del mecanismo de SE-165 y SE-209.)
+Un generador emite un diagrama con las dependencias de un conjunto de servicios iterando un `set` de Python. En cada ejecución las aristas salen en distinto orden y el archivo cambia, así que cada regeneración produce un diff de decenas de líneas aunque nada cambió. Al ordenar nodos y aristas alfabéticamente antes de emitir, la salida es idéntica y el diff vacío. (Ilustración del mecanismo de SE-P13-C009 y SE-P17-C005.)
 
 ## Errores y confusiones comunes
 

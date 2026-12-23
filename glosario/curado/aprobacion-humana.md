@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **aprobación humana** es la confirmación explícita de una persona antes de una acción (`SE-586`). En el desarrollo con agentes es uno de los controles que se aplican de forma proporcional al riesgo.
+La **aprobación humana** es la confirmación explícita de una persona antes de una acción (`SE-P48-C010`). En el desarrollo con agentes es uno de los controles que se aplican de forma proporcional al riesgo.
 
 ## Por qué importa
 
-Gobernar el desarrollo con agentes es decidir cuánto control reciben distintos cambios. `SE-586` apoya esa decisión en dos referencias: NIST organiza la gestión del riesgo de IA en funciones (gobernar, mapear, medir y gestionar), y su valor para la clase es la secuencia (quién decide, qué puede salir mal, medir, actuar); OWASP recomienda limitar la autonomía de un agente y exigir aprobación humana para acciones de alto impacto.
+Gobernar el desarrollo con agentes es decidir cuánto control reciben distintos cambios. `SE-P48-C010` apoya esa decisión en dos referencias: NIST organiza la gestión del riesgo de IA en funciones (gobernar, mapear, medir y gestionar), y su valor para la clase es la secuencia (quién decide, qué puede salir mal, medir, actuar); OWASP recomienda limitar la autonomía de un agente y exigir aprobación humana para acciones de alto impacto.
 
 ## Cómo funciona
 

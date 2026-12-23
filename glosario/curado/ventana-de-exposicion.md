@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **ventana de exposición** es el tiempo transcurrido entre la publicación de un aviso de seguridad y el momento en que el sistema deja de usar la versión afectada (`SE-520`). `SE-397` la formula en un sentido más amplio: el tiempo que transcurre entre que existe una vulnerabilidad y que se corrige o se mitiga.
+La **ventana de exposición** es el tiempo transcurrido entre la publicación de un aviso de seguridad y el momento en que el sistema deja de usar la versión afectada (`SE-P43-C004`). `SE-P33-C001` la formula en un sentido más amplio: el tiempo que transcurre entre que existe una vulnerabilidad y que se corrige o se mitiga.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Mientras la ventana está abierta, el sistema es vulnerable a una falla ya conoc
 
 ## Cómo funciona
 
-`SE-520` descompone la ventana en tres tramos:
+`SE-P43-C004` descompone la ventana en tres tramos:
 
 1. Hasta que el **proveedor publica** una versión corregida.
 2. Hasta que **tu política decide** aplicarla.
@@ -22,7 +22,7 @@ La clase explica por qué las actualizaciones espaciadas son más difíciles: se
 
 ## Ejemplo
 
-Se publica un aviso crítico sobre una biblioteca. El proveedor libera la corrección al día siguiente. Con política mensual, el equipo la aplica en la próxima ventana (hasta 30 días después); con política continua y carril rápido para explotación conocida, la aplica en un par de días. La diferencia es el tamaño del segundo tramo. Aplicación del razonamiento de `SE-520`.
+Se publica un aviso crítico sobre una biblioteca. El proveedor libera la corrección al día siguiente. Con política mensual, el equipo la aplica en la próxima ventana (hasta 30 días después); con política continua y carril rápido para explotación conocida, la aplica en un par de días. La diferencia es el tamaño del segundo tramo. Aplicación del razonamiento de `SE-P43-C004`.
 
 ## Errores y confusiones comunes
 
@@ -33,4 +33,4 @@ Se publica un aviso crítico sobre una biblioteca. El proveedor libera la correc
 
 ## Límites y cuándo no aplica
 
-El primer tramo (que el proveedor publique una corrección) escapa al control del equipo, y para dependencias sin soporte puede no cerrarse nunca; ahí corresponde mitigar o reemplazar. Una política continua exige pruebas fiables: sin ellas, actualizar rápido es arriesgado. `SE-520` presenta la cadencia como decisión con compromisos, no como una cifra única.
+El primer tramo (que el proveedor publique una corrección) escapa al control del equipo, y para dependencias sin soporte puede no cerrarse nunca; ahí corresponde mitigar o reemplazar. Una política continua exige pruebas fiables: sin ellas, actualizar rápido es arriesgado. `SE-P43-C004` presenta la cadencia como decisión con compromisos, no como una cifra única.

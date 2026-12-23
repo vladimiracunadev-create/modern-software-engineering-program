@@ -1,4 +1,4 @@
-"""SE-472: SBOM y procedencia. Validador de forma frente a 240 mutaciones; completitud por método de inventario (semilla fija)."""
+"""SE-P39-C004: SBOM y procedencia. Validador de forma frente a 240 mutaciones; completitud por método de inventario (semilla fija)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import json, random, copy, hashlib, collections

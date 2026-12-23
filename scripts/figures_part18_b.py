@@ -1,4 +1,4 @@
-"""Figures for SE-223 to SE-228 (synthetic data, fixed seeds; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2; times are one machine's)."""
+"""Figures for SE-P18-C007 to SE-P18-C012 (synthetic data, fixed seeds; CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2; times are one machine's)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, stacked_bars
@@ -9,7 +9,7 @@ from figures_part07_a import bars
 SINT = "Datos sintéticos y procesos locales; Windows (CPython 3.12.9) y Ubuntu/WSL2 (3.12.3); los tiempos son de un equipo."
 
 
-# ---------------------------------------------------------------- SE-223
+# ---------------------------------------------------------------- SE-P18-C007
 def se223_solapes() -> Fig:
     return grouped_bars(
         'Un trabajo cada 60 s cuya duración varía: tres políticas durante 1 440 ejecuciones',
@@ -40,7 +40,7 @@ def se223_veneno() -> Fig:
         note='Un solo trabajo que siempre falla, reintentado al frente de la cola, bloquea al resto: 994 trabajos sanos quedaron sin procesar. Un límite de intentos y un lugar donde esperan los fallidos convierten un bloqueo en una lista de revisión.', note_kind='coral', foot="Simulación con semilla 23; tasas del 3 % y del 10 % son supuestos del autor.")
 
 
-# ---------------------------------------------------------------- SE-224
+# ---------------------------------------------------------------- SE-P18-C008
 def se224_idempotencia() -> Fig:
     return dumbbell(
         'Una ejecución frente a tres: qué operaciones se pueden repetir',
@@ -73,7 +73,7 @@ def se224_reemplazo() -> Fig:
         note='El reemplazo atómico no es igual de atómico en los dos sistemas: en Windows exige que nadie tenga el destino abierto y la automatización debe reintentar o fallar con un código temporal. La solución no es ignorar el error sino tratarlo como una condición esperada.', note_kind='coral', foot="Un proceso lector y un reemplazo en el mismo equipo; no se midieron antivirus, indexadores ni sistemas de red.")
 
 
-# ---------------------------------------------------------------- SE-225
+# ---------------------------------------------------------------- SE-P18-C009
 def se225_integridad() -> Fig:
     return heatmap(
         'Archivo sintético de 20 MB: qué comprobación detecta cada alteración',
@@ -111,7 +111,7 @@ def se225_arranque() -> Fig:
         note='Empaquetar en un zipapp no cambia el arranque de forma apreciable: el intérprete domina. Lo que sí cambia es la corrección: 1.10.0 < 1.2.0 al ordenar como texto, y una actualización que «ve» una versión anterior como más nueva no se instala. Comparar versiones con tuplas numéricas.', note_kind='teal', foot="Un equipo; el antivirus y la caché de archivos afectan al arranque en Windows y no se controlaron.")
 
 
-# ---------------------------------------------------------------- SE-226
+# ---------------------------------------------------------------- SE-P18-C010
 def se226_unicidad() -> Fig:
     items = [
         ("1 atributo", 0.0, "teal", "0,0 %"),
@@ -149,7 +149,7 @@ def se226_sesgo() -> Fig:
                 label_w=420, width=1000, note_kind="coral", foot="Población sintética de 100 000 con semilla 226; las tasas de aceptación y de adopción son supuestos del autor.")
 
 
-# ---------------------------------------------------------------- SE-227
+# ---------------------------------------------------------------- SE-P18-C011
 def se227_matriz() -> Fig:
     return stacked_bars(
         'Diez fallos inyectados en una copia de seguridad: versión frágil frente a endurecida',
@@ -185,7 +185,7 @@ def se227_citado() -> Fig:
         note='La misma cadena se interpreta distinto según el shell. Con una lista de argumentos el sistema no reinterpreta nada. El único fallo restante (ñandú en Windows) es de otra naturaleza: la salida del hijo se escribió en la codificación local y el padre la leyó como UTF-8.', note_kind='coral', foot="Doce nombres de prueba; el comando ejecutado es un script que imprime sus argumentos, sin tocar archivos reales.")
 
 
-# ---------------------------------------------------------------- SE-228
+# ---------------------------------------------------------------- SE-P18-C012
 def se228_mutantes() -> Fig:
     return grouped_bars(
         'Trece pruebas de contrato sobre la herramienta de referencia y seis defectos inyectados',
@@ -223,22 +223,22 @@ def se228_flaky() -> Fig:
 
 
 FIGURES = {
-    "se-223-politicas-ante-solapes.svg": se223_solapes,
-    "se-223-hilos-y-procesos.svg": se223_pools,
-    "se-223-trabajo-venenoso.svg": se223_veneno,
-    "se-224-operaciones-repetibles.svg": se224_idempotencia,
-    "se-224-caidas-en-cada-paso.svg": se224_caidas,
-    "se-224-reemplazo-con-destino-abierto.svg": se224_reemplazo,
-    "se-225-integridad-de-un-binario.svg": se225_integridad,
-    "se-225-lanzamiento-escalonado.svg": se225_escalonado,
-    "se-225-arranque-y-versiones.svg": se225_arranque,
-    "se-226-combinar-atributos-identifica.svg": se226_unicidad,
-    "se-226-compuerta-de-consentimiento.svg": se226_compuerta,
-    "se-226-sesgo-del-opt-in.svg": se226_sesgo,
-    "se-227-diez-fallos-inyectados.svg": se227_matriz,
-    "se-227-actualizaciones-perdidas.svg": se227_perdidas,
-    "se-227-citado-de-argumentos.svg": se227_citado,
-    "se-228-pruebas-de-contrato-y-defectos.svg": se228_mutantes,
-    "se-228-lo-que-no-ve-el-manifiesto.svg": se228_manifiesto,
-    "se-228-esperar-un-tiempo-o-un-evento.svg": se228_flaky,
+    "se-p18-c007-politicas-ante-solapes.svg": se223_solapes,
+    "se-p18-c007-hilos-y-procesos.svg": se223_pools,
+    "se-p18-c007-trabajo-venenoso.svg": se223_veneno,
+    "se-p18-c008-operaciones-repetibles.svg": se224_idempotencia,
+    "se-p18-c008-caidas-en-cada-paso.svg": se224_caidas,
+    "se-p18-c008-reemplazo-con-destino-abierto.svg": se224_reemplazo,
+    "se-p18-c009-integridad-de-un-binario.svg": se225_integridad,
+    "se-p18-c009-lanzamiento-escalonado.svg": se225_escalonado,
+    "se-p18-c009-arranque-y-versiones.svg": se225_arranque,
+    "se-p18-c010-combinar-atributos-identifica.svg": se226_unicidad,
+    "se-p18-c010-compuerta-de-consentimiento.svg": se226_compuerta,
+    "se-p18-c010-sesgo-del-opt-in.svg": se226_sesgo,
+    "se-p18-c011-diez-fallos-inyectados.svg": se227_matriz,
+    "se-p18-c011-actualizaciones-perdidas.svg": se227_perdidas,
+    "se-p18-c011-citado-de-argumentos.svg": se227_citado,
+    "se-p18-c012-pruebas-de-contrato-y-defectos.svg": se228_mutantes,
+    "se-p18-c012-lo-que-no-ve-el-manifiesto.svg": se228_manifiesto,
+    "se-p18-c012-esperar-un-tiempo-o-un-evento.svg": se228_flaky,
 }

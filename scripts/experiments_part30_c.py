@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-369 a SE-372 (Parte 30): gobierno y privacidad, costos y operación, taller de
+"""Experimentos de las clases SE-P30-C009 a SE-P30-C012 (Parte 30): gobierno y privacidad, costos y operación, taller de
 un pipeline defectuoso y proyecto de plataforma de datos mínima gobernada.
 
 Uso: python scripts/experiments_part30_c.py [549|550|551|552]
@@ -25,7 +25,7 @@ from collections import Counter, defaultdict
 from experiments_part30_lab import SEED, fmt, mem_db, pct, table, timed
 
 
-# ====================================================================== SE-369
+# ====================================================================== SE-P30-C009
 def users(rng, n=5000):
     cities = ["Santiago", "Temuco", "Arica", "Puerto Montt", "Iquique", "Valdivia"]
     out = []
@@ -42,7 +42,7 @@ PATTERNS = {"correo": re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "teléfono": re.c
 
 
 def e549():
-    print("SE-369 — gobierno, privacidad y retención")
+    print("SE-P30-C009 — gobierno, privacidad y retención")
     rng = random.Random(SEED)
     data = users(rng)
     cols = list(data[0])
@@ -114,9 +114,9 @@ def e549():
         print(f"  retención de {keep} días sobre 1000 días de registros: se purgan {n} de {len(ev)} filas ({fmt(n/len(ev)*100,1)} %)")
 
 
-# ====================================================================== SE-370
+# ====================================================================== SE-P30-C010
 def e550():
-    print("SE-370 — costos y operación de una plataforma de datos")
+    print("SE-P30-C010 — costos y operación de una plataforma de datos")
     import experiments_part30_b as B
     rng = random.Random(SEED)
     n = 200_000
@@ -196,7 +196,7 @@ def e550():
         print(f"  reducir a la mitad {t} ({d} min): la ruta pasa a {g('report'):g} min")
 
 
-# ====================================================================== SE-371
+# ====================================================================== SE-P30-C011
 DAYS = 14
 TZ = -3 * 3600
 
@@ -267,7 +267,7 @@ def run_pipeline(orders, defects, runs=1, source_cols=None):
 
 
 def e551():
-    print("SE-371 — taller: diagnóstico de un pipeline defectuoso")
+    print("SE-P30-C011 — taller: diagnóstico de un pipeline defectuoso")
     rng = random.Random(SEED)
     orders = source_orders(rng)
     truth = truth_mart(orders)
@@ -324,7 +324,7 @@ def e551():
     table([["Paso", "Días con resultado distinto", "Filas de más o de menos"]] + [[a, b, f"{c:+d}"] for a, b, c in seq])
 
 
-# ====================================================================== SE-372
+# ====================================================================== SE-P30-C012
 BASE_PLATFORM = {
     "raw_orders": {"owner": "equipo-pedidos", "layer": "raw", "columns": {"order_id": "INT", "email": "TEXT", "amount": "INT", "day": "INT"}, "pii": ["email"], "retention_days": 400,
                    "checks": ["unique:order_id", "rows>0"], "inputs": [], "max_age_days": 1},
@@ -390,7 +390,7 @@ def gate(spec, sql, con, today=30):
 
 
 def e552():
-    print("SE-372 — proyecto: plataforma de datos mínima gobernada")
+    print("SE-P30-C012 — proyecto: plataforma de datos mínima gobernada")
     con = build_platform(SQL, {k: dict(v["columns"]) for k, v in BASE_PLATFORM.items() if k != "raw_orders"})
     base = gate(BASE_PLATFORM, SQL, con)
     print(f"  plataforma base de 3 conjuntos (raw, staging, mart): reglas que fallan: {base or 'ninguna'}")

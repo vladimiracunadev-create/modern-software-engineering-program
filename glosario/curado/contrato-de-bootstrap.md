@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **contrato de bootstrap** es, en `SE-108`, una guía que **parte de un host soportado y termina en una prueba verde**: describe cómo pasar de una máquina con lo mínimo declarado a un entorno de desarrollo que ejecuta las pruebas con éxito. Se llama contrato porque promete algo comprobable: quien siga los pasos, en el tipo de máquina indicado, obtiene ese resultado. No es un tutorial informal ni un README orientativo; cada paso tiene una condición de éxito observable. Es un término propio del programa.
+El **contrato de bootstrap** es, en `SE-P08-C012`, una guía que **parte de un host soportado y termina en una prueba verde**: describe cómo pasar de una máquina con lo mínimo declarado a un entorno de desarrollo que ejecuta las pruebas con éxito. Se llama contrato porque promete algo comprobable: quien siga los pasos, en el tipo de máquina indicado, obtiene ese resultado. No es un tutorial informal ni un README orientativo; cada paso tiene una condición de éxito observable. Es un término propio del programa.
 
 ## Por qué importa
 
@@ -22,7 +22,7 @@ Termina en una **prueba verde**: ejecutar la suite o una prueba de humo demuestr
 
 ## Ejemplo
 
-En el proyecto de entorno autocontenido de `SE-108`, el contrato sería un archivo corto del repositorio, con una estructura como esta (ilustración):
+En el proyecto de entorno autocontenido de `SE-P08-C012`, el contrato sería un archivo corto del repositorio, con una estructura como esta (ilustración):
 
 ```text
 Host soportado: Linux x86-64, Windows 11 con WSL2.
@@ -43,4 +43,4 @@ Los errores que la clase documenta tienen su paso: «el entorno no se reconstruy
 
 ## Límites y cuándo no aplica
 
-El entorno reduce variabilidad conocida, no congela hardware, red ni servicios externos (`SE-108`): un bootstrap que depende de un servicio caído fallará aunque esté bien escrito. Se mantiene vivo solo si se ejecuta con frecuencia (por ejemplo, en integración continua); si no, envejece. Para proyectos de un solo autor y de vida corta, el esfuerzo de escribir y mantener el contrato puede no compensar.
+El entorno reduce variabilidad conocida, no congela hardware, red ni servicios externos (`SE-P08-C012`): un bootstrap que depende de un servicio caído fallará aunque esté bien escrito. Se mantiene vivo solo si se ejecuta con frecuencia (por ejemplo, en integración continua); si no, envejece. Para proyectos de un solo autor y de vida corta, el esfuerzo de escribir y mantener el contrato puede no compensar.

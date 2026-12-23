@@ -2,7 +2,7 @@
 
 ## Definición
 
-En una canalización de integración continua, una **entrada no confiable** es un dato del contexto del evento que puede convertirse en código si el flujo lo interpreta mal (`SE-478`): el título de una solicitud, el nombre de una rama, el cuerpo de un comentario.
+En una canalización de integración continua, una **entrada no confiable** es un dato del contexto del evento que puede convertirse en código si el flujo lo interpreta mal (`SE-P39-C010`): el título de una solicitud, el nombre de una rama, el cuerpo de un comentario.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Quien controla esos datos puede ser una persona externa. Si el flujo los interpo
 
 ## Cómo funciona
 
-`SE-478` trata el análisis de seguridad de una canalización como un procedimiento: listar los **activos** (secretos, permisos) y las **entradas no confiables**, fijar las dependencias del CI, minimizar el alcance, evaluar el escáner con mutaciones y preparar la respuesta. Dos errores típicos: interpolar el contexto directamente en un paso `run`, y referenciar acciones por etiqueta movible.
+`SE-P39-C010` trata el análisis de seguridad de una canalización como un procedimiento: listar los **activos** (secretos, permisos) y las **entradas no confiables**, fijar las dependencias del CI, minimizar el alcance, evaluar el escáner con mutaciones y preparar la respuesta. Dos errores típicos: interpolar el contexto directamente en un paso `run`, y referenciar acciones por etiqueta movible.
 
 ## Ejemplo
 
@@ -23,4 +23,4 @@ Un flujo hace `echo "${{ github.event.pull_request.title }}"` dentro de un `run`
 
 ## Límites y cuándo no aplica
 
-La sintaxis es de una plataforma concreta; en GitLab o Jenkins cambian permisos y secretos, pero se conserva el procedimiento. `SE-478` pide poder decir cuál es en la nueva plataforma el equivalente a `pull_request_target` y qué runner conserva estado.
+La sintaxis es de una plataforma concreta; en GitLab o Jenkins cambian permisos y secretos, pero se conserva el procedimiento. `SE-P39-C010` pide poder decir cuál es en la nueva plataforma el equivalente a `pull_request_target` y qué runner conserva estado.

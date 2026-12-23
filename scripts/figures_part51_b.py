@@ -1,4 +1,4 @@
-"""Figuras de SE-619 a SE-624 (Parte 51: arquitectura empresarial, parte 2).
+"""Figuras de SE-P51-C007 a SE-P51-C012 (Parte 51: arquitectura empresarial, parte 2).
 
 Los datos salen de ejecutar `experiments_part51_b.py` sobre el caso ficticio de la Municipalidad de Valle Claro
 (semilla 51, solo biblioteca estándar). Los puntajes, los costos y las duraciones son supuestos del autor.
@@ -14,7 +14,7 @@ EJEC = "Datos sintéticos de la Municipalidad de Valle Claro (ficticia); código
 SUPUESTO = "Los puntajes, los costos y las duraciones son supuestos del autor para mostrar un método, no mediciones de una institución real."
 
 
-# ---------------------------------------------------------------- SE-619
+# ---------------------------------------------------------------- SE-P51-C007
 def se619_capas() -> Fig:
     f = Fig(1000, 540, "El permiso de edificación en tres capas de ArchiMate",
             "Tres capas de ArchiMate: en negocio el ciudadano y el funcionario asignados a los procesos, que realizan un servicio y una capacidad; en aplicación el sistema de permisos que realiza un servicio de expediente que sirve a la revisión; en tecnología un servidor con SQL Server que sirve al sistema.")
@@ -73,7 +73,7 @@ def se619_notaciones() -> Fig:
         note_kind="gold", foot=SUPUESTO)
 
 
-# ---------------------------------------------------------------- SE-620
+# ---------------------------------------------------------------- SE-P51-C008
 def _spans():
     plan, done = B.schedule(20, 3)
     first, last = {}, {}
@@ -120,7 +120,7 @@ def se620_uso() -> Fig:
         note_kind="gold", foot=SUPUESTO)
 
 
-# ---------------------------------------------------------------- SE-621
+# ---------------------------------------------------------------- SE-P51-C009
 def se621_matriz() -> Fig:
     opts = list(B.SCORE)
     series = []
@@ -165,7 +165,7 @@ def se621_excluyente() -> Fig:
         note_kind="coral", foot="10.000 sorteos con semilla 51; los pesos varían alrededor de los dados y cada puntaje varía en uno hacia arriba o abajo; ambos supuestos son del autor.")
 
 
-# ---------------------------------------------------------------- SE-622
+# ---------------------------------------------------------------- SE-P51-C010
 def se622_excepciones() -> Fig:
     rows = sorted(B.EXCEPTIONS, key=lambda e: (-(e[3] - e[4]), e[0]))
     return dumbbell(
@@ -206,7 +206,7 @@ def se622_tco() -> Fig:
         note_kind="gold", foot=SUPUESTO)
 
 
-# ---------------------------------------------------------------- SE-623
+# ---------------------------------------------------------------- SE-P51-C011
 def _findings():
     cov = L.coverage()
     apps = {a[0]: a for a in L.APPLICATIONS}
@@ -271,7 +271,7 @@ def se623_flujo() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-624
+# ---------------------------------------------------------------- SE-P51-C012
 def se624_cadena() -> Fig:
     f = Fig(1000, 380, "Cadena de trazabilidad del dossier de arquitectura",
             "Cadena de seis eslabones con sus cantidades en el dossier corregido: 3 capacidades, 4 requisitos, 2 ADR, 3 brechas, 3 paquetes de trabajo y 2 riesgos con control; cada eslabón apunta al anterior.")
@@ -309,10 +309,10 @@ def se624_secciones() -> Fig:
 
 
 FIGURES = {
-    "se-619-capas.svg": se619_capas, "se-619-impacto.svg": se619_impacto, "se-619-notaciones.svg": se619_notaciones,
-    "se-620-hoja-ruta.svg": se620_hoja_ruta, "se-620-capacidad.svg": se620_capacidad, "se-620-uso.svg": se620_uso,
-    "se-621-matriz.svg": se621_matriz, "se-621-sensibilidad.svg": se621_sensibilidad, "se-621-excluyente.svg": se621_excluyente,
-    "se-622-excepciones.svg": se622_excepciones, "se-622-conformidad.svg": se622_conformidad, "se-622-tco.svg": se622_tco,
-    "se-623-hallazgos.svg": se623_hallazgos, "se-623-fuentes.svg": se623_fuentes, "se-623-flujo.svg": se623_flujo,
-    "se-624-cadena.svg": se624_cadena, "se-624-defectos.svg": se624_defectos, "se-624-secciones.svg": se624_secciones,
+    "se-p51-c007-capas.svg": se619_capas, "se-p51-c007-impacto.svg": se619_impacto, "se-p51-c007-notaciones.svg": se619_notaciones,
+    "se-p51-c008-hoja-ruta.svg": se620_hoja_ruta, "se-p51-c008-capacidad.svg": se620_capacidad, "se-p51-c008-uso.svg": se620_uso,
+    "se-p51-c009-matriz.svg": se621_matriz, "se-p51-c009-sensibilidad.svg": se621_sensibilidad, "se-p51-c009-excluyente.svg": se621_excluyente,
+    "se-p51-c010-excepciones.svg": se622_excepciones, "se-p51-c010-conformidad.svg": se622_conformidad, "se-p51-c010-tco.svg": se622_tco,
+    "se-p51-c011-hallazgos.svg": se623_hallazgos, "se-p51-c011-fuentes.svg": se623_fuentes, "se-p51-c011-flujo.svg": se623_flujo,
+    "se-p51-c012-cadena.svg": se624_cadena, "se-p51-c012-defectos.svg": se624_defectos, "se-p51-c012-secciones.svg": se624_secciones,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **entorno de vista previa** (*preview environment*) es una instancia completa y temporal de la aplicación creada para un cambio propuesto, con una dirección propia donde revisar el resultado antes de integrarlo. Es la definición de `SE-488`.
+Un **entorno de vista previa** (*preview environment*) es una instancia completa y temporal de la aplicación creada para un cambio propuesto, con una dirección propia donde revisar el resultado antes de integrarlo. Es la definición de `SE-P40-C008`.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Convierte la revisión de algo que se *lee* en algo que se *prueba*. En lugar de
 
 ## Cómo funciona
 
-`SE-488` le atribuye un requisito y un ciclo de vida.
+`SE-P40-C008` le atribuye un requisito y un ciclo de vida.
 
 **Requisito:** que el sistema se pueda levantar desde código. Eso significa infraestructura declarada, configuración por entorno y datos iniciales. Si levantar la aplicación exige pasos manuales, no hay vista previa automática posible.
 
@@ -27,7 +27,7 @@ La causa de su utilidad es que cada cambio recibe un aislamiento propio, de modo
 
 ## Ejemplo
 
-Se abre una solicitud que cambia la pantalla de entregas. La automatización levanta una instancia con su dirección propia, carga datos iniciales y publica el enlace en la solicitud. Quien revisa prueba el flujo; se actualiza la rama y la instancia se renueva; al fusionar o cerrar la solicitud, la instancia se destruye. Los datos iniciales son un asunto aparte: `SE-488` advierte que un entorno de pruebas con datos que identifican a personas por vinculación es un riesgo, y por eso los datos se enmascaran.
+Se abre una solicitud que cambia la pantalla de entregas. La automatización levanta una instancia con su dirección propia, carga datos iniciales y publica el enlace en la solicitud. Quien revisa prueba el flujo; se actualiza la rama y la instancia se renueva; al fusionar o cerrar la solicitud, la instancia se destruye. Los datos iniciales son un asunto aparte: `SE-P40-C008` advierte que un entorno de pruebas con datos que identifican a personas por vinculación es un riesgo, y por eso los datos se enmascaran.
 
 ## Errores y confusiones comunes
 

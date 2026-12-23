@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-458: ventana de exposición de una credencial robada según el diseño (modelo sintético)."""
+"""Figura de ampliación de SE-P38-C002: ventana de exposición de una credencial robada según el diseño (modelo sintético)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -17,4 +17,4 @@ def se386_exposicion() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-458-exposicion-de-una-credencial-robada.svg": se386_exposicion}
+FIGURES = {"se-p38-c002-exposicion-de-una-credencial-robada.svg": se386_exposicion}

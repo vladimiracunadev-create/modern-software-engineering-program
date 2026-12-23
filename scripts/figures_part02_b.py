@@ -1,11 +1,11 @@
-"""Figures for SE-031 to SE-036 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P02-C007 to SE-P02-C012 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
 from figure_flows import columnas, mapa
 
 
-# ---------------------------------------------------------------- SE-031
+# ---------------------------------------------------------------- SE-P02-C007
 def se031_precedencia() -> Fig:
     f = Fig(960, 440, "Precedencia de configuración: tres resoluciones reales",
             "Tres casos de la función de precedencia argumento, entorno, archivo y valor por omisión. En cada uno la fuente más prioritaria que tiene valor gana y las demás quedan tapadas: sin argumento gana el entorno (8081), con argumento gana el argumento (9000) y sin nada gana el valor por omisión (8080).")
@@ -62,7 +62,7 @@ def se031_secreto() -> Fig:
                 note_kind="coral", left_w=260, mid_w=340, row_h=88, heads=("Dónde viaja el secreto", "Resultado observado", "Lectura"))
 
 
-# ---------------------------------------------------------------- SE-032
+# ---------------------------------------------------------------- SE-P02-C008
 def se032_paquete() -> Fig:
     return mapa("Un paquete visto desde el gestor del sistema: coreutils en Ubuntu 24.04",
                 "Cinco campos reales que dpkg y apt informan para el paquete coreutils, cada uno con su valor y lo que comunica: mantenedor Ubuntu Developers, versión instalada 9.4-3ubuntu6 en amd64, versión candidata 9.4-3ubuntu6.3 de noble-updates, dependencias previas como libacl1 y libc6, y verificación de archivos sin diferencias.",
@@ -101,7 +101,7 @@ def se032_instalar() -> Fig:
                 note_kind="coral", left_w=250, mid_w=340, row_h=76, heads=("Mecanismo", "Evidencia (observado o documentado)", "Consecuencia"))
 
 
-# ---------------------------------------------------------------- SE-033
+# ---------------------------------------------------------------- SE-P02-C009
 def se033_evento() -> Fig:
     f = Fig(960, 420, "Anatomía de un evento del Registro de eventos de Windows",
             "Tres eventos reales del registro Application en orden cronológico, cada uno con su hora de creación, identificador, nivel y proveedor: 8302 de System-Restore a las 11:25:41 y dos eventos 8224 de VSS, 12 segundos y 12 minutos y 7 segundos después. El registro es circular.")
@@ -155,7 +155,7 @@ def se033_linea() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-034
+# ---------------------------------------------------------------- SE-P02-C010
 def se034_capas() -> Fig:
     f = Fig(960, 470, "Capas de WSL2 con la evidencia que cada una deja",
             "Pila de capas: Windows como anfitrión, una máquina virtual ligera, un kernel de Linux con cadena microsoft-standard-WSL2, systemd como proceso 1 y el usuario; y el montaje 9p que conecta la unidad de Windows. "
@@ -173,7 +173,7 @@ def se034_capas() -> Fig:
         f.box(444, y, 500, 60, ev, "plain", 12)
         if i < 4:
             f.arrow([(224, y + 60), (224, y + 72)])
-    f.box(14, 392, 930, 62, "Montajes observados: la raíz de Linux es ext4 y /mnt/c es 9p. Cruzar de una a otra cuesta rendimiento y cambia la semántica de permisos y de nombres (SE-026 y SE-027).", "grey", 13)
+    f.box(14, 392, 930, 62, "Montajes observados: la raíz de Linux es ext4 y /mnt/c es 9p. Cruzar de una a otra cuesta rendimiento y cambia la semántica de permisos y de nombres (SE-P02-C002 y SE-P02-C003).", "grey", 13)
     return f
 
 
@@ -213,7 +213,7 @@ def se034_comparacion() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-035
+# ---------------------------------------------------------------- SE-P02-C011
 def se035_incidente() -> Fig:
     f = Fig(960, 480, "Incidente reproducido: un script falla al pasar de Windows a Linux",
             "Seis pasos: estabilizar el escenario, formular el síntoma, reducir hipótesis por capas, aplicar el cambio mínimo, verificar el caso original y el vecino, y documentar. Datos reales: el error de bash\\r, la prueba con file y la corrección.")
@@ -281,7 +281,7 @@ def se035_hipotesis() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-036
+# ---------------------------------------------------------------- SE-P02-C012
 def se036_arquitectura() -> Fig:
     f = Fig(960, 450, "Arquitectura del kit: un núcleo y dos adaptadores",
             "Un núcleo en Python (diagnostic_kit.py) con tres comandos, prepare, inspect, repair y clean, y dos adaptadores finos: diagnostic-kit.sh para Bash y diagnostic-kit.ps1 para PowerShell. "
@@ -319,22 +319,22 @@ def se036_estados() -> Fig:
 
 
 FIGURES = {
-    "se-031-precedencia-resuelta.svg": se031_precedencia,
-    "se-031-entorno-en-dos-sistemas.svg": se031_entorno,
-    "se-031-donde-se-ve-un-secreto.svg": se031_secreto,
-    "se-032-paquete-observado.svg": se032_paquete,
-    "se-032-duenos-de-una-ruta.svg": se032_usrmerge,
-    "se-032-instalar-ejecuta-codigo.svg": se032_instalar,
-    "se-033-anatomia-de-un-evento.svg": se033_evento,
-    "se-033-hora-local-y-utc.svg": se033_tiempo,
-    "se-033-diagnostico-por-hipotesis.svg": se033_linea,
-    "se-034-capas-de-wsl2.svg": se034_capas,
-    "se-034-espacios-de-nombres.svg": se034_namespaces,
-    "se-034-vm-contenedor-proceso.svg": se034_comparacion,
-    "se-035-incidente-reproducido.svg": se035_incidente,
-    "se-035-secuencia-del-laboratorio.svg": se035_secuencia_lab,
-    "se-035-hipotesis-por-capa.svg": se035_hipotesis,
-    "se-036-arquitectura-del-kit.svg": se036_arquitectura,
-    "se-036-matriz-de-pruebas.svg": se036_pruebas,
-    "se-036-estados-y-codigos.svg": se036_estados,
+    "se-p02-c007-precedencia-resuelta.svg": se031_precedencia,
+    "se-p02-c007-entorno-en-dos-sistemas.svg": se031_entorno,
+    "se-p02-c007-donde-se-ve-un-secreto.svg": se031_secreto,
+    "se-p02-c008-paquete-observado.svg": se032_paquete,
+    "se-p02-c008-duenos-de-una-ruta.svg": se032_usrmerge,
+    "se-p02-c008-instalar-ejecuta-codigo.svg": se032_instalar,
+    "se-p02-c009-anatomia-de-un-evento.svg": se033_evento,
+    "se-p02-c009-hora-local-y-utc.svg": se033_tiempo,
+    "se-p02-c009-diagnostico-por-hipotesis.svg": se033_linea,
+    "se-p02-c010-capas-de-wsl2.svg": se034_capas,
+    "se-p02-c010-espacios-de-nombres.svg": se034_namespaces,
+    "se-p02-c010-vm-contenedor-proceso.svg": se034_comparacion,
+    "se-p02-c011-incidente-reproducido.svg": se035_incidente,
+    "se-p02-c011-secuencia-del-laboratorio.svg": se035_secuencia_lab,
+    "se-p02-c011-hipotesis-por-capa.svg": se035_hipotesis,
+    "se-p02-c012-arquitectura-del-kit.svg": se036_arquitectura,
+    "se-p02-c012-matriz-de-pruebas.svg": se036_pruebas,
+    "se-p02-c012-estados-y-codigos.svg": se036_estados,
 }

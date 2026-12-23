@@ -1,4 +1,4 @@
-"""SE-473: checksums y firmas Ed25519 reales con openssl (se ejecuta openssl del equipo); matriz de ataques frente a 6 estrategias de verificación."""
+"""SE-P39-C005: checksums y firmas Ed25519 reales con openssl (se ejecuta openssl del equipo); matriz de ataques frente a 6 estrategias de verificación."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import subprocess, tempfile, os, hashlib, json, time, sys

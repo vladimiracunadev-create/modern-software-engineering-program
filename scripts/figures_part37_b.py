@@ -1,4 +1,4 @@
-"""Figures for SE-451 to SE-456 (real-time, verification and assurance: runs of real CPython code and seeded models over the Horno de curado case and the Therac-25 case; Windows CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P37-C007 to SE-P37-C012 (real-time, verification and assurance: runs of real CPython code and seeded models over the Horno de curado case and the Therac-25 case; Windows CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, line_chart, percentile_intervals, stacked_bars
@@ -9,7 +9,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9; los recuen
 MODELO = "Modelo con parámetros del autor y semilla fija 47; muestra un mecanismo, no mide un producto real."
 
 
-# ---------------------------------------------------------------- SE-451
+# ---------------------------------------------------------------- SE-P37-C007
 def se571_inversion() -> Fig:
     return grouped_bars(
         "Tres tareas con un mutex compartido durante 400 ms simulados: plazos perdidos y ticks bloqueados de la tarea de más prioridad",
@@ -41,7 +41,7 @@ def se571_wcet() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-452
+# ---------------------------------------------------------------- SE-P37-C008
 def se572_reglas() -> Fig:
     return grouped_bars(
         "Seis reglas comprobables por máquina sobre dos versiones de las mismas tres funciones: avisos por regla",
@@ -72,7 +72,7 @@ def se572_cadena() -> Fig:
                 note_kind="teal", box_h=118, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-453
+# ---------------------------------------------------------------- SE-P37-C009
 def se573_estados() -> Fig:
     return grouped_bars(
         "Cuatro protocolos de exclusión mutua para dos procesos: estados alcanzables explorados por el verificador",
@@ -105,7 +105,7 @@ def se573_explosion() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-454
+# ---------------------------------------------------------------- SE-P37-C010
 def se574_mutantes() -> Fig:
     return percentile_intervals(
         "Mutantes de una decisión de cuatro condiciones que matan los conjuntos mínimos de cada criterio (17 mutantes en total)",
@@ -138,7 +138,7 @@ def se574_costo() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-455
+# ---------------------------------------------------------------- SE-P37-C011
 def se575_variantes() -> Fig:
     return grouped_bars(
         "Modelo de la carrera de edición del Therac-25: 100 000 tratamientos con 15 % de ediciones y un ajuste de 8 segundos",
@@ -171,7 +171,7 @@ def se575_contador() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-456
+# ---------------------------------------------------------------- SE-P37-C012
 def se576_peligros() -> Fig:
     return stacked_bars(
         "Cinco peligros del Horno de curado: estado de su evidencia en el paquete de aseguramiento inicial",
@@ -204,22 +204,22 @@ def se576_paquete() -> Fig:
 
 
 FIGURES = {
-    "se-451-inversion.svg": se571_inversion,
-    "se-451-analisis.svg": se571_analisis,
-    "se-451-wcet.svg": se571_wcet,
-    "se-452-reglas.svg": se572_reglas,
-    "se-452-desbordamiento.svg": se572_desbordamiento,
-    "se-452-cadena.svg": se572_cadena,
-    "se-453-estados.svg": se573_estados,
-    "se-453-azar.svg": se573_azar,
-    "se-453-explosion.svg": se573_explosion,
-    "se-454-mutantes.svg": se574_mutantes,
-    "se-454-retardo.svg": se574_retardo,
-    "se-454-costo.svg": se574_costo,
-    "se-455-variantes.svg": se575_variantes,
-    "se-455-ventana.svg": se575_ventana,
-    "se-455-contador.svg": se575_contador,
-    "se-456-peligros.svg": se576_peligros,
-    "se-456-evidencia.svg": se576_evidencia,
-    "se-456-paquete.svg": se576_paquete,
+    "se-p37-c007-inversion.svg": se571_inversion,
+    "se-p37-c007-analisis.svg": se571_analisis,
+    "se-p37-c007-wcet.svg": se571_wcet,
+    "se-p37-c008-reglas.svg": se572_reglas,
+    "se-p37-c008-desbordamiento.svg": se572_desbordamiento,
+    "se-p37-c008-cadena.svg": se572_cadena,
+    "se-p37-c009-estados.svg": se573_estados,
+    "se-p37-c009-azar.svg": se573_azar,
+    "se-p37-c009-explosion.svg": se573_explosion,
+    "se-p37-c010-mutantes.svg": se574_mutantes,
+    "se-p37-c010-retardo.svg": se574_retardo,
+    "se-p37-c010-costo.svg": se574_costo,
+    "se-p37-c011-variantes.svg": se575_variantes,
+    "se-p37-c011-ventana.svg": se575_ventana,
+    "se-p37-c011-contador.svg": se575_contador,
+    "se-p37-c012-peligros.svg": se576_peligros,
+    "se-p37-c012-evidencia.svg": se576_evidencia,
+    "se-p37-c012-paquete.svg": se576_paquete,
 }

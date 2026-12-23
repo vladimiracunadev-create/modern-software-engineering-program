@@ -1,4 +1,4 @@
-"""Figures for SE-607 to SE-612 (ML in production: runs of numpy and scikit-learn code over the synthetic Avisos-ML case, seed 46; Windows CPython 3.12.9, numpy 2.4.4, scikit-learn 1.8.0; no language model was invoked, no GPU was used)."""
+"""Figures for SE-P50-C007 to SE-P50-C012 (ML in production: runs of numpy and scikit-learn code over the synthetic Avisos-ML case, seed 46; Windows CPython 3.12.9, numpy 2.4.4, scikit-learn 1.8.0; no language model was invoked, no GPU was used)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, line_chart
@@ -13,7 +13,7 @@ def signed(before: float, after: float) -> str:
     return f"{after - before:+.3f}".replace(".", ",")
 
 
-# ---------------------------------------------------------------- SE-607
+# ---------------------------------------------------------------- SE-P50-C007
 def se559_sombra() -> Fig:
     return grouped_bars(
         "Ejecución en sombra, sin etiquetas: a qué estudiantes marca cada modelo en dos segmentos",
@@ -47,7 +47,7 @@ def se559_exposicion() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-608
+# ---------------------------------------------------------------- SE-P50-C008
 def se560_deteccion() -> Fig:
     return heatmap(
         "Ventanas en que el PSI de la carga supera 0,2, según el tamaño de la ventana y el aumento de la media",
@@ -79,7 +79,7 @@ def se560_politicas() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-609
+# ---------------------------------------------------------------- SE-P50-C009
 def se561_evasion() -> Fig:
     xs = [0.1, 0.25, 0.5, 1.0]
     return line_chart(
@@ -115,7 +115,7 @@ def se561_pertenencia() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-610
+# ---------------------------------------------------------------- SE-P50-C010
 def se562_documentacion() -> Fig:
     return heatmap(
         "Cuatro estados de la documentación de un modelo: porcentaje de elementos cubiertos por área",
@@ -150,7 +150,7 @@ def se562_marcos() -> Fig:
         note_kind="gold", box_h=96, gap=36, foot="Mapa didáctico del autor; no sustituye una evaluación de conformidad ni asesoría jurídica.")
 
 
-# ---------------------------------------------------------------- SE-611
+# ---------------------------------------------------------------- SE-P50-C011
 def se563_matriz() -> Fig:
     return heatmap(
         "Horas hasta la primera alerta tras la falla, por falla inyectada y por monitor",
@@ -184,7 +184,7 @@ def se563_mitigaciones() -> Fig:
         note_kind="coral", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-612
+# ---------------------------------------------------------------- SE-P50-C012
 def se564_puerta() -> Fig:
     checks = ["Huella del modelo coincide", "Reproducible bit a bit", "AUC de al menos 0,80", "Brecha entre segmentos de 0,05 o menos", "Rollback exacto", "Alerta de deriva probada",
               "Sin falsa alarma", "Validación bloquea la unidad errónea", "Guarda de canary por segmento", "Ficha con 10 campos", "Dueño en el runbook"]
@@ -226,22 +226,22 @@ def se564_evidencia() -> Fig:
 
 
 FIGURES = {
-    "se-607-sombra.svg": se559_sombra,
-    "se-607-potencia.svg": se559_potencia,
-    "se-607-exposicion.svg": se559_exposicion,
-    "se-608-deteccion.svg": se560_deteccion,
-    "se-608-covariables-concepto.svg": se560_covariables_concepto,
-    "se-608-politicas.svg": se560_politicas,
-    "se-609-evasion.svg": se561_evasion,
-    "se-609-puerta-trasera.svg": se561_puerta_trasera,
-    "se-609-pertenencia.svg": se561_pertenencia,
-    "se-610-documentacion.svg": se562_documentacion,
-    "se-610-grupos.svg": se562_grupos,
-    "se-610-marcos.svg": se562_marcos,
-    "se-611-matriz.svg": se563_matriz,
-    "se-611-exposicion.svg": se563_exposicion,
-    "se-611-mitigaciones.svg": se563_mitigaciones,
-    "se-612-puerta.svg": se564_puerta,
-    "se-612-aprobadas.svg": se564_aprobadas,
-    "se-612-evidencia.svg": se564_evidencia,
+    "se-p50-c007-sombra.svg": se559_sombra,
+    "se-p50-c007-potencia.svg": se559_potencia,
+    "se-p50-c007-exposicion.svg": se559_exposicion,
+    "se-p50-c008-deteccion.svg": se560_deteccion,
+    "se-p50-c008-covariables-concepto.svg": se560_covariables_concepto,
+    "se-p50-c008-politicas.svg": se560_politicas,
+    "se-p50-c009-evasion.svg": se561_evasion,
+    "se-p50-c009-puerta-trasera.svg": se561_puerta_trasera,
+    "se-p50-c009-pertenencia.svg": se561_pertenencia,
+    "se-p50-c010-documentacion.svg": se562_documentacion,
+    "se-p50-c010-grupos.svg": se562_grupos,
+    "se-p50-c010-marcos.svg": se562_marcos,
+    "se-p50-c011-matriz.svg": se563_matriz,
+    "se-p50-c011-exposicion.svg": se563_exposicion,
+    "se-p50-c011-mitigaciones.svg": se563_mitigaciones,
+    "se-p50-c012-puerta.svg": se564_puerta,
+    "se-p50-c012-aprobadas.svg": se564_aprobadas,
+    "se-p50-c012-evidencia.svg": se564_evidencia,
 }

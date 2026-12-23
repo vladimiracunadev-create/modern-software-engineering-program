@@ -1,4 +1,4 @@
-"""Figures for SE-553 to SE-558 (AI-assisted development: synthetic processes with fixed seeds and real runs of standard-library code).
+"""Figures for SE-P46-C001 to SE-P46-C006 (AI-assisted development: synthetic processes with fixed seeds and real runs of standard-library code).
 
 Los números se calculan con scripts/experiments_part46_a.py para que figuras y texto no se transcriban a mano.
 """
@@ -30,7 +30,7 @@ def R(name: str):
     return getattr(ex, name)()
 
 
-# ---------------------------------------------------------------- SE-553
+# ---------------------------------------------------------------- SE-P46-C001
 def se457_muestreo_y_mayoria() -> Fig:
     f = R("e457_temperatura")["filas"]
     ts = [(r["T"], n(r["T"])) for r in f]
@@ -69,7 +69,7 @@ def se457_ventana_y_conjuntos() -> Fig:
         note=f'El repositorio suma {n(d["tokens_totales"]/1e6, 2)} millones de tokens (tamaños lognormales con mediana {d["mediana"]}): ninguna ventana lo contiene, así que alguien decide qué entra. La distribución de tamaños y el recuento de 1 token ≈ 4 caracteres son supuestos del autor.', note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-554
+# ---------------------------------------------------------------- SE-P46-C002
 def se458_requisitos_sin_decir() -> Fig:
     f = R("e458_requisitos")["filas"]
     items = [(f'{r["especificados"]} de 6 especificados', r["todos"], 'coral' if r["todos"] < 25 else ('gold' if r["todos"] < 60 else 'teal'), p(r["todos"])) for r in f]
@@ -106,7 +106,7 @@ def se458_instrucciones_que_chocan() -> Fig:
         note='Los pares crecen con el cuadrado de las instrucciones, así que añadir reglas «por si acaso» vuelve casi seguro algún choque. La probabilidad por par es un supuesto del autor y supone pares independientes.', note_kind='gold', foot='Cálculo exacto (1 − q)^pares; no hay simulación ni modelo real.')
 
 
-# ---------------------------------------------------------------- SE-555
+# ---------------------------------------------------------------- SE-P46-C003
 def se459_tamano_de_fragmento() -> Fig:
     f = R("e459_fragmentos")["filas"]
     return line_chart(
@@ -138,7 +138,7 @@ def se459_presupuesto_de_contexto() -> Fig:
                label_w=250, width=940, note_kind='teal', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-556
+# ---------------------------------------------------------------- SE-P46-C004
 def se460_politica_de_aceptacion() -> Fig:
     f = R("e460_aceptacion")["filas"]
     return grouped_bars(
@@ -172,7 +172,7 @@ def se460_retardo_de_sugerencias() -> Fig:
         note='Esperar a que la escritura se detenga elimina casi todo el gasto sin perder las pausas donde la sugerencia se habría mostrado. El ritmo de escritura y la regla «útil si hay una pausa de 0,5 s» son supuestos del autor; con otra persona cambiarían.', note_kind='teal', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-557
+# ---------------------------------------------------------------- SE-P46-C005
 def se461_mejor_de_n() -> Fig:
     f = R("e461_mejor_de_n")["filas"]
     ts = [(r["n"], str(r["n"])) for r in f]
@@ -205,7 +205,7 @@ def se461_brecha_a_produccion() -> Fig:
                label_w=270, width=940, note_kind='coral', foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-558
+# ---------------------------------------------------------------- SE-P46-C006
 def se462_pruebas_copiadas() -> Fig:
     d = R("e462_pruebas")
     nom = {"peso_40_cambiado": "Peso del 40 % cambiado", "umbral_mayor": "Umbral mayor", "sin_redondeo": "Sin redondeo", "redondeo_cero": "Redondeo a cero",
@@ -244,22 +244,22 @@ def se462_migracion_silenciosa() -> Fig:
 
 
 FIGURES = {
-    "se-553-muestreo-y-mayoria.svg": se457_muestreo_y_mayoria,
-    "se-553-confianza-no-es-exactitud.svg": se457_confianza_no_es_exactitud,
-    "se-553-ventana-y-conjuntos.svg": se457_ventana_y_conjuntos,
-    "se-554-requisitos-sin-decir.svg": se458_requisitos_sin_decir,
-    "se-554-capas-de-validacion.svg": se458_capas_de_validacion,
-    "se-554-instrucciones-que-chocan.svg": se458_instrucciones_que_chocan,
-    "se-555-tamano-de-fragmento.svg": se459_tamano_de_fragmento,
-    "se-555-memoria-que-caduca.svg": se459_memoria_que_caduca,
-    "se-555-presupuesto-de-contexto.svg": se459_presupuesto_de_contexto,
-    "se-556-politica-de-aceptacion.svg": se460_politica_de_aceptacion,
-    "se-556-alcance-de-la-edicion.svg": se460_alcance_de_la_edicion,
-    "se-556-retardo-de-sugerencias.svg": se460_retardo_de_sugerencias,
-    "se-557-mejor-de-n.svg": se461_mejor_de_n,
-    "se-557-andamiaje-sin-uso.svg": se461_andamiaje_sin_uso,
-    "se-557-brecha-a-produccion.svg": se461_brecha_a_produccion,
-    "se-558-pruebas-copiadas.svg": se462_pruebas_copiadas,
-    "se-558-documentacion-que-deriva.svg": se462_documentacion_que_deriva,
-    "se-558-migracion-silenciosa.svg": se462_migracion_silenciosa,
+    "se-p46-c001-muestreo-y-mayoria.svg": se457_muestreo_y_mayoria,
+    "se-p46-c001-confianza-no-es-exactitud.svg": se457_confianza_no_es_exactitud,
+    "se-p46-c001-ventana-y-conjuntos.svg": se457_ventana_y_conjuntos,
+    "se-p46-c002-requisitos-sin-decir.svg": se458_requisitos_sin_decir,
+    "se-p46-c002-capas-de-validacion.svg": se458_capas_de_validacion,
+    "se-p46-c002-instrucciones-que-chocan.svg": se458_instrucciones_que_chocan,
+    "se-p46-c003-tamano-de-fragmento.svg": se459_tamano_de_fragmento,
+    "se-p46-c003-memoria-que-caduca.svg": se459_memoria_que_caduca,
+    "se-p46-c003-presupuesto-de-contexto.svg": se459_presupuesto_de_contexto,
+    "se-p46-c004-politica-de-aceptacion.svg": se460_politica_de_aceptacion,
+    "se-p46-c004-alcance-de-la-edicion.svg": se460_alcance_de_la_edicion,
+    "se-p46-c004-retardo-de-sugerencias.svg": se460_retardo_de_sugerencias,
+    "se-p46-c005-mejor-de-n.svg": se461_mejor_de_n,
+    "se-p46-c005-andamiaje-sin-uso.svg": se461_andamiaje_sin_uso,
+    "se-p46-c005-brecha-a-produccion.svg": se461_brecha_a_produccion,
+    "se-p46-c006-pruebas-copiadas.svg": se462_pruebas_copiadas,
+    "se-p46-c006-documentacion-que-deriva.svg": se462_documentacion_que_deriva,
+    "se-p46-c006-migracion-silenciosa.svg": se462_migracion_silenciosa,
 }

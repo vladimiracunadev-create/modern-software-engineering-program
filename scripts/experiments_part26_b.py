@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-319 a SE-324 (Parte 26): integración, resiliencia, antipatrones y taller.
+"""Experimentos de las clases SE-P26-C007 a SE-P26-C012 (Parte 26): integración, resiliencia, antipatrones y taller.
 
 Uso: python scripts/experiments_part26_b.py [523|524|525|526|527|528]
 
@@ -23,9 +23,9 @@ from collections import Counter, defaultdict
 from experiments_part26_a import cargar_fuente, cyclomatic, max_function_cc, node_count
 
 
-# ----------------------------------------------------------------------------- SE-319
+# ----------------------------------------------------------------------------- SE-P26-C007
 def e523() -> None:
-    print("SE-319 · Enterprise Integration Patterns (simulación con semilla 523)")
+    print("SE-P26-C007 · Enterprise Integration Patterns (simulación con semilla 523)")
     rng = random.Random(523)
     n = 1000
     mensajes = [{"id": i, "tipo": rng.choice(["pago", "pago", "pago", "aviso", "baja"]), "monto": rng.randint(1, 50)} for i in range(n)]
@@ -105,7 +105,7 @@ def e523() -> None:
     print(f"  Correlation Identifier: 20 respuestas llegan en orden {orden[:6]}…; asociadas correctamente por id: {asociadas} de 20; asociadas por posición: {sum(1 for pos, i in enumerate(orden) if pos == i)} de 20")
 
 
-# ----------------------------------------------------------------------------- SE-320
+# ----------------------------------------------------------------------------- SE-P26-C008
 def simular_reintentos(estrategia: str, clientes=1000, capacidad=60, seed=524):
     """Un servicio que falla hasta t=1000 ms y luego acepta `capacidad` peticiones por cada 100 ms."""
     rng = random.Random(seed)
@@ -145,7 +145,7 @@ def simular_reintentos(estrategia: str, clientes=1000, capacidad=60, seed=524):
 
 
 def e524() -> None:
-    print("SE-320 · Resiliencia: timeout, retry con jitter y circuit breaker (simulación con semilla 524)")
+    print("SE-P26-C008 · Resiliencia: timeout, retry con jitter y circuit breaker (simulación con semilla 524)")
     print("  1000 clientes, el servicio vuelve a t=1000 ms y acepta 60 peticiones por cada 100 ms")
     for est in ("fijo", "exponencial", "jitter_completo", "jitter_equilibrado"):
         r = simular_reintentos(est)
@@ -192,7 +192,7 @@ def e524() -> None:
     print(f"  Latencia lognormal (semilla fija): p50={p50:.0f} ms, p99={p99:.0f} ms, p99,9={p999:.0f} ms; un timeout de 80 ms corta el {sum(1 for x in lat if x > 80) * 100 / 20000:.1f} % de las llamadas sanas")
 
 
-# ----------------------------------------------------------------------------- SE-321
+# ----------------------------------------------------------------------------- SE-P26-C009
 def sim_pool(tamanios: dict, seed=525, dur=40.0):
     """Simulación de eventos discretos: dos dependencias A (sana) y B (se degrada de t=10 a t=30).
     `tamanios` mapea dependencia → tamaño del grupo (un grupo compartido usa la clave 'compartido')."""
@@ -229,7 +229,7 @@ def sim_pool(tamanios: dict, seed=525, dur=40.0):
 
 
 def e525() -> None:
-    print("SE-321 · Resiliencia: bulkhead, sidecar, ambassador y degradación")
+    print("SE-P26-C009 · Resiliencia: bulkhead, sidecar, ambassador y degradación")
     comp = sim_pool({"compartido": 10})
     sepa = sim_pool({"A": 8, "B": 2})
     print(f"  Dependencia B lenta (3 s) entre t=10 y t=30; plazo de 0,5 s; solicitudes A 40/s y B 8/s")
@@ -318,7 +318,7 @@ def e525() -> None:
     print(f"  mediana por petición-respuesta: directa ≈{directo:.0f} µs, con un salto intermedio ≈{via:.0f} µs (≈{via / directo:.1f}×); orden de magnitud, varía por equipo")
 
 
-# ----------------------------------------------------------------------------- SE-322
+# ----------------------------------------------------------------------------- SE-P26-C010
 GOD = textwrap.dedent('''
     class Servicio:
         def __init__(self, db, mail, sms, cache, log, cfg, clock, queue):
@@ -441,7 +441,7 @@ def ciclos(grafo: dict):
 
 
 def e526() -> None:
-    print("SE-322 · Antipatrones y deuda de diseño (ast, determinista)")
+    print("SE-P26-C010 · Antipatrones y deuda de diseño (ast, determinista)")
     print("  clase | métodos | dependencias en el constructor | pares de métodos que no comparten estado | pares")
     for nombre, src in (("antes", GOD), ("después", SPLIT)):
         for fila in metricas_clase(src):
@@ -471,7 +471,7 @@ def e526() -> None:
     print(f"  con un pago de 6 horas en el cambio 5: {pagado}; acumulado sin pagar={sum(costos):.1f} h, pagando={sum(pagado):.1f} h")
 
 
-# ----------------------------------------------------------------------------- SE-323
+# ----------------------------------------------------------------------------- SE-P26-C011
 LEGACY = textwrap.dedent('''
     def precio_aviso(canal, urgente, horas, adjuntos, grupo):
         if canal == "email":
@@ -542,7 +542,7 @@ def _cargar(src: str):
 
 
 def e527() -> None:
-    print("SE-323 · Taller: refactorizar con patrones y medir su costo (ast, semilla 527)")
+    print("SE-P26-C011 · Taller: refactorizar con patrones y medir su costo (ast, semilla 527)")
     rng = random.Random(527)
     casos = [(rng.choice(["email", "sms", "push", "voz"]), rng.random() < 0.5, rng.randint(0, 48), rng.randint(0, 5), rng.choice([1, 10, 60, 150, 1200]))
              for _ in range(5000)]
@@ -596,7 +596,7 @@ def e527() -> None:
     print(f"  añadir un canal: complejidad máxima antes→{max_function_cc(legacy2)} (+{max_function_cc(legacy2) - max_function_cc(LEGACY)}); después: una clase nueva y una línea de registro; las funciones existentes no cambian")
 
 
-# ----------------------------------------------------------------------------- SE-324
+# ----------------------------------------------------------------------------- SE-P26-C012
 CORPUS = {
     "Reales con nombre ajeno al patrón": [
         ("""
@@ -758,7 +758,7 @@ def evaluar(detector):
 
 
 def e528() -> None:
-    print("SE-324 · Proyecto: catálogo de patrones de un sistema real (corpus sintético etiquetado)")
+    print("SE-P26-C012 · Proyecto: catálogo de patrones de un sistema real (corpus sintético etiquetado)")
     total = sum(len(v) for v in CORPUS.values())
     real = sum(1 for v in CORPUS.values() for _, r in v if r)
     print(f"  corpus de {total} fragmentos escritos por el autor: {real} con un patrón real y {total - real} sin él; el detector de estructura se escribió conociendo parte del corpus, así que su resultado es optimista")

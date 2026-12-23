@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **pregunta sobre el pasado** es la que pide a la persona describir algo que hizo en una situación concreta, en lugar de opinar, predecir o confirmar una idea del entrevistador (SE-123). Es el tipo de pregunta recomendado en entrevistas de descubrimiento.
+Una **pregunta sobre el pasado** es la que pide a la persona describir algo que hizo en una situación concreta, en lugar de opinar, predecir o confirmar una idea del entrevistador (SE-P10-C003). Es el tipo de pregunta recomendado en entrevistas de descubrimiento.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Las preguntas sobre hechos pasados dan datos; las hipotéticas y guiadas dan cor
 
 ## Cómo funciona
 
-SE-123 contrasta formulaciones. «¿Pagarías por un recordatorio?» invita a una respuesta **amable y barata**: decir que sí cuesta nada. «Cuéntame la última vez que se te pasó un plazo y qué hiciste» pide un **hecho verificable en la memoria**: la persona describe una situación real, con detalles que se pueden sondear.
+SE-P10-C003 contrasta formulaciones. «¿Pagarías por un recordatorio?» invita a una respuesta **amable y barata**: decir que sí cuesta nada. «Cuéntame la última vez que se te pasó un plazo y qué hiciste» pide un **hecho verificable en la memoria**: la persona describe una situación real, con detalles que se pueden sondear.
 
 Las otras formas: las preguntas **guiadas** («¿no crees que sería mejor…?») instalan la respuesta; las **hipotéticas** piden predecir un comportamiento futuro que casi nadie predice bien; las **cerradas** («¿es difícil?») ahorran el relato y esconden el contexto. Una guía de entrevista bien hecha contiene pocas preguntas abiertas sobre episodios pasados y una lista de sondeos («¿y entonces qué hiciste?», «¿qué pasó después?», «¿qué otras cosas probaste?»).
 
@@ -20,7 +20,7 @@ La entrevista conserva un registro: participante (código, no nombre), fecha, qu
 
 ## Ejemplo
 
-Hipotética: «¿Usarías un panel de pendientes?». Sobre el pasado: «Cuéntame la última vez que necesitaste saber quién no había entregado. ¿Qué hiciste primero? ¿Cuánto tardaste? ¿Qué te molestó?». La segunda revela un episodio con tiempos y costos (por ejemplo, 40 minutos abriendo entregas una a una), que se contrasta con otras entrevistas. (Ejemplo ilustrativo construido con la distinción de SE-123.)
+Hipotética: «¿Usarías un panel de pendientes?». Sobre el pasado: «Cuéntame la última vez que necesitaste saber quién no había entregado. ¿Qué hiciste primero? ¿Cuánto tardaste? ¿Qué te molestó?». La segunda revela un episodio con tiempos y costos (por ejemplo, 40 minutos abriendo entregas una a una), que se contrasta con otras entrevistas. (Ejemplo ilustrativo construido con la distinción de SE-P10-C003.)
 
 ## Errores y confusiones comunes
 

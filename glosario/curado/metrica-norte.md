@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **métrica norte** (*north star metric*) es la medida única de resultado que resume el valor entregado y orienta las decisiones del equipo (SE-139). Es la cifra que mejor representa que el producto está haciendo lo que debe, y que el equipo puede mover.
+La **métrica norte** (*north star metric*) es la medida única de resultado que resume el valor entregado y orienta las decisiones del equipo (SE-P11-C007). Es la cifra que mejor representa que el producto está haciendo lo que debe, y que el equipo puede mover.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Orienta decisiones de todo el equipo; si no representa valor, orienta mal a todo
 
 ## Cómo funciona
 
-SE-139 pide tres propiedades. Debe ser un **resultado y no una actividad** (SE-135): cambio en lo que consiguen las personas, no movimiento dentro del producto. Debe ser **calculable**, con definición explícita (numerador, denominador, ventana y filtros). Y debe ser **sensible al cambio**: moverse cuando el equipo mejora algo, en un plazo útil para decidir.
+SE-P11-C007 pide tres propiedades. Debe ser un **resultado y no una actividad** (SE-P11-C003): cambio en lo que consiguen las personas, no movimiento dentro del producto. Debe ser **calculable**, con definición explícita (numerador, denominador, ventana y filtros). Y debe ser **sensible al cambio**: moverse cuando el equipo mejora algo, en un plazo útil para decidir.
 
 En la plataforma de entregas, «entregas aceptadas a tiempo por estudiante activo de la semana» es un candidato: es resultado (la entrega fue aceptada y a tiempo), está definida con denominador explícito y responde a mejoras del flujo. «Sesiones» no lo es: es actividad, puede subir sin valor.
 
@@ -20,7 +20,7 @@ Otro fallo que la clase señala: la métrica norte cambia de tendencia sin razó
 
 ## Ejemplo
 
-Definición: numerador, entregas aceptadas antes del plazo en la semana; denominador, estudiantes con al menos una entrega aceptada o intento en la semana; ventana, semanal. Guardas: tasa de reclamos de nota por entrega no debe subir más de 10 %; tiempo de respuesta de la subida p95 no debe superar 3 s. Si un experimento sube la norte un 5 % pero los reclamos suben un 15 %, se detiene. (Definición ilustrativa en el estilo de SE-139.)
+Definición: numerador, entregas aceptadas antes del plazo en la semana; denominador, estudiantes con al menos una entrega aceptada o intento en la semana; ventana, semanal. Guardas: tasa de reclamos de nota por entrega no debe subir más de 10 %; tiempo de respuesta de la subida p95 no debe superar 3 s. Si un experimento sube la norte un 5 % pero los reclamos suben un 15 %, se detiene. (Definición ilustrativa en el estilo de SE-P11-C007.)
 
 ## Errores y confusiones comunes
 

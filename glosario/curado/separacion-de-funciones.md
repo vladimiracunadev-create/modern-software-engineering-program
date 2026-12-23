@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **separación de funciones** es el principio de que ninguna persona complete sola una actividad crítica (`SE-403`). Es un control de NIST: quien propone un cambio no es quien lo aprueba, quien despliega no puede alterar el registro de auditoría, quien crea usuarios no puede asignarles administración.
+La **separación de funciones** es el principio de que ninguna persona complete sola una actividad crítica (`SE-P33-C007`). Es un control de NIST: quien propone un cambio no es quien lo aprueba, quien despliega no puede alterar el registro de auditoría, quien crea usuarios no puede asignarles administración.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Si una sola persona puede iniciar, aprobar y ocultar una acción, un error o un 
 
 ## Cómo funciona
 
-`SE-403` propone expresar cada **par prohibido** como una regla comprobable sobre los **permisos efectivos**. Ejemplos de pares: proponer y aprobar un cambio; desplegar y alterar el registro de auditoría; crear usuarios y asignarles administración. La regla se evalúa automáticamente contra la configuración de permisos real.
+`SE-P33-C007` propone expresar cada **par prohibido** como una regla comprobable sobre los **permisos efectivos**. Ejemplos de pares: proponer y aprobar un cambio; desplegar y alterar el registro de auditoría; crear usuarios y asignarles administración. La regla se evalúa automáticamente contra la configuración de permisos real.
 
 La dificultad que señala la clase es la **combinación**: un rol puede ser inocuo y la suma de dos, no. Por eso se revisa la **unión** de los roles de cada persona y no cada rol por separado. Una persona con el rol A y el rol B puede tener, en conjunto, los dos permisos que el par prohíbe aunque ninguno de sus roles lo haga individualmente.
 
@@ -18,7 +18,7 @@ Conecta con otros mecanismos del mismo tema. El **acceso de emergencia** es la e
 
 ## Ejemplo
 
-Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción» y «modificar el registro de auditoría». El verificador calcula los permisos efectivos de cada persona (suma de todos sus roles) y detecta que una persona, por pertenecer a dos grupos, tiene ambos. Se corrige antes de que ocurra un incidente. Mecanismo descrito en `SE-403`.
+Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción» y «modificar el registro de auditoría». El verificador calcula los permisos efectivos de cada persona (suma de todos sus roles) y detecta que una persona, por pertenecer a dos grupos, tiene ambos. Se corrige antes de que ocurra un incidente. Mecanismo descrito en `SE-P33-C007`.
 
 ## Errores y confusiones comunes
 
@@ -29,4 +29,4 @@ Una regla dice: ninguna identidad puede tener a la vez «desplegar a producción
 
 ## Límites y cuándo no aplica
 
-En equipos muy pequeños puede no haber dos personas para cada función; entonces se compensa con registros inmutables y revisión posterior, y se declara el límite. La separación añade fricción y tiempo de espera: se aplica a las actividades críticas, no a todas. `SE-403` aclara que sus experimentos son sintéticos (12 permisos y 6 pares de ejemplo) y no evalúan ninguna organización real.
+En equipos muy pequeños puede no haber dos personas para cada función; entonces se compensa con registros inmutables y revisión posterior, y se declara el límite. La separación añade fricción y tiempo de espera: se aplica a las actividades críticas, no a todas. `SE-P33-C007` aclara que sus experimentos son sintéticos (12 permisos y 6 pares de ejemplo) y no evalúan ninguna organización real.

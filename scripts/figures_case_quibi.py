@@ -351,7 +351,7 @@ def capital_por_tramos() -> Fig:
         f.arrow([(x + w / 2, y + 202), (x + w / 2, y + 232)], color="#c0432f", dashed=True)
     bx(f, 10, y + 232, 920, 58, "Si el hito no se cumple: cambiar de modelo, devolver el capital restante o parar, según criterios firmados antes de gastar", "coral", 13, bold=True)
     return done(f, y + 310, "La proporción de capital por tramo es ilustrativa. Propuesta de este programa: no afirma que los inversores la habrían aceptado ni que el resultado habría cambiado.",
-                foot="Fuente: análisis propio apoyado en las clases SE-130 y SE-141 del curso.")
+                foot="Fuente: análisis propio apoyado en las clases SE-P10-C010 y SE-P11-C009 del curso.")
 
 
 # ------------------------------------------------------------------ 17. árbol de fallas

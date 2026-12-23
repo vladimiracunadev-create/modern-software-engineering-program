@@ -1,4 +1,4 @@
-"""Figures for SE-379 to SE-384 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P31-C007 to SE-P31-C012 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -9,7 +9,7 @@ from figure_kit import Fig, grouped_bars, heatmap, line_chart, stacked_bars
 SINT = "Datos sintéticos con semilla fija; CPython 3.12 en Windows y Ubuntu (WSL2); cifras idénticas salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-379
+# ---------------------------------------------------------------- SE-P31-C007
 def se331_sondeo() -> Fig:
     mean = [5.1, 15.7, 31.6, 146.4, 447.3, 1807.5]
     p95 = [9.5, 28.9, 57.1, 289.7, 856.1, 3379.3]
@@ -52,7 +52,7 @@ def se331_reintentos() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-380
+# ---------------------------------------------------------------- SE-P31-C008
 def se332_matriz() -> Fig:
     return heatmap(
         "Siete cambios de esquema: compatibilidad según quién lee y en qué sentido",
@@ -90,7 +90,7 @@ def se332_enum() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-381
+# ---------------------------------------------------------------- SE-P31-C009
 def se333_registros() -> Fig:
     return stacked_bars(
         "5 000 notas de un sistema externo con cuatro formatos distintos",
@@ -140,7 +140,7 @@ def se333_fidelidad() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-382
+# ---------------------------------------------------------------- SE-P31-C010
 def se334_correlacion() -> Fig:
     xs = [0, 1, 5, 20]
     return line_chart(
@@ -178,7 +178,7 @@ def se334_fugas() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-383
+# ---------------------------------------------------------------- SE-P31-C011
 def se335_causas() -> Fig:
     return grouped_bars(
         "Cinco formas de provocar duplicados en un consumidor sin defensa (2 000 mensajes)",
@@ -216,7 +216,7 @@ def se335_orden_clave() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-384
+# ---------------------------------------------------------------- SE-P31-C012
 def se336_validador() -> Fig:
     return stacked_bars(
         "Un validador sobre 200 mutaciones de un paquete de integración: 140 detectadas",
@@ -252,22 +252,22 @@ def se336_tormenta() -> Fig:
 
 
 FIGURES = {
-    "se-379-sondeo-y-latencia.svg": se331_sondeo,
-    "se-379-firmas-y-repeticiones.svg": se331_firma,
-    "se-379-reintentos-del-emisor.svg": se331_reintentos,
-    "se-380-matriz-de-compatibilidad.svg": se332_matriz,
-    "se-380-fallos-en-un-despliegue-gradual.svg": se332_despliegue,
-    "se-380-valor-nuevo-de-un-enum.svg": se332_enum,
-    "se-381-registros-del-sistema-externo.svg": se333_registros,
-    "se-381-cambio-del-proveedor.svg": se333_cambio,
-    "se-381-traduccion-con-perdida.svg": se333_fidelidad,
-    "se-382-propagar-la-correlacion.svg": se334_correlacion,
-    "se-382-senales-de-un-consumidor.svg": se334_senales,
-    "se-382-fugas-en-los-registros.svg": se334_fugas,
-    "se-383-cinco-causas-de-duplicados.svg": se335_causas,
-    "se-383-defensas-contra-causas.svg": se335_defensas,
-    "se-383-orden-de-clave-y-efecto.svg": se335_orden_clave,
-    "se-384-validador-del-paquete.svg": se336_validador,
-    "se-384-flujo-ingenuo-frente-a-tolerante.svg": se336_flujo,
-    "se-384-tormenta-de-reintentos.svg": se336_tormenta,
+    "se-p31-c007-sondeo-y-latencia.svg": se331_sondeo,
+    "se-p31-c007-firmas-y-repeticiones.svg": se331_firma,
+    "se-p31-c007-reintentos-del-emisor.svg": se331_reintentos,
+    "se-p31-c008-matriz-de-compatibilidad.svg": se332_matriz,
+    "se-p31-c008-fallos-en-un-despliegue-gradual.svg": se332_despliegue,
+    "se-p31-c008-valor-nuevo-de-un-enum.svg": se332_enum,
+    "se-p31-c009-registros-del-sistema-externo.svg": se333_registros,
+    "se-p31-c009-cambio-del-proveedor.svg": se333_cambio,
+    "se-p31-c009-traduccion-con-perdida.svg": se333_fidelidad,
+    "se-p31-c010-propagar-la-correlacion.svg": se334_correlacion,
+    "se-p31-c010-senales-de-un-consumidor.svg": se334_senales,
+    "se-p31-c010-fugas-en-los-registros.svg": se334_fugas,
+    "se-p31-c011-cinco-causas-de-duplicados.svg": se335_causas,
+    "se-p31-c011-defensas-contra-causas.svg": se335_defensas,
+    "se-p31-c011-orden-de-clave-y-efecto.svg": se335_orden_clave,
+    "se-p31-c012-validador-del-paquete.svg": se336_validador,
+    "se-p31-c012-flujo-ingenuo-frente-a-tolerante.svg": se336_flujo,
+    "se-p31-c012-tormenta-de-reintentos.svg": se336_tormenta,
 }

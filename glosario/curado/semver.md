@@ -2,15 +2,15 @@
 
 ## Definición
 
-**SemVer** (*Semantic Versioning*, versionado semántico) es una convención de la especificación publicada en semver.org para numerar versiones con tres componentes, `MAYOR.MENOR.PARCHE`, de modo que el número **comunique el tipo de cambio**: se incrementa la **mayor** cuando hay cambios incompatibles de la API pública, la **menor** cuando se añade funcionalidad de forma compatible y el **parche** cuando se corrige un defecto de forma compatible. `SE-110` subraya la condición previa: SemVer **exige declarar la API pública**; sin ella, los números no significan nada. Existen reglas particulares antes de la 1.0.0.
+**SemVer** (*Semantic Versioning*, versionado semántico) es una convención de la especificación publicada en semver.org para numerar versiones con tres componentes, `MAYOR.MENOR.PARCHE`, de modo que el número **comunique el tipo de cambio**: se incrementa la **mayor** cuando hay cambios incompatibles de la API pública, la **menor** cuando se añade funcionalidad de forma compatible y el **parche** cuando se corrige un defecto de forma compatible. `SE-P09-C002` subraya la condición previa: SemVer **exige declarar la API pública**; sin ella, los números no significan nada. Existen reglas particulares antes de la 1.0.0.
 
 ## Por qué importa
 
-Quien depende de una biblioteca necesita decidir si puede actualizar sin romper su código. Con SemVer, esa decisión se apoya en el número: un parche o una versión menor deberían ser seguros; una mayor exige revisar. Pero `SE-110` cuida el alcance: **el número comunica una intención; no verifica que el cambio la cumpla, ni reemplaza una política de soporte**. La decisión que cambia es cuánta confianza se deposita en el número de versión de terceros y cuánta responsabilidad se asume al emitir el propio: el número es una promesa que hay que respaldar con pruebas de compatibilidad.
+Quien depende de una biblioteca necesita decidir si puede actualizar sin romper su código. Con SemVer, esa decisión se apoya en el número: un parche o una versión menor deberían ser seguros; una mayor exige revisar. Pero `SE-P09-C002` cuida el alcance: **el número comunica una intención; no verifica que el cambio la cumpla, ni reemplaza una política de soporte**. La decisión que cambia es cuánta confianza se deposita en el número de versión de terceros y cuánta responsabilidad se asume al emitir el propio: el número es una promesa que hay que respaldar con pruebas de compatibilidad.
 
 ## Cómo funciona
 
-Las reglas de la especificación que `SE-110` utiliza:
+Las reglas de la especificación que `SE-P09-C002` utiliza:
 
 - **MAYOR** (`X.y.z`): cambios incompatibles de la API pública.
 - **MENOR** (`x.Y.z`): funcionalidad nueva compatible hacia atrás.
@@ -19,7 +19,7 @@ Las reglas de la especificación que `SE-110` utiliza:
 - La versión **0.y.z** es para desarrollo inicial: cualquier cosa puede cambiar en cualquier momento y la API pública no debe considerarse estable.
 - Las versiones **preliminares** (*prerelease*) se marcan con un sufijo (`1.0.0-rc.1`).
 
-Un punto crítico es el entorno concreto. Python no usa SemVer como esquema propio sino el de **PEP 440**, que difiere en detalles. `SE-110` documenta dos consecuencias: una versión SemVer con guion (`1.0.0-alpha.beta`) se rechaza al publicar porque **no es una versión PEP 440 válida**, y la corrección es normalizar al esquema de Python o cambiar de esquema y documentarlo; y `1.0.post1 > 1.0.0` es un concepto (la **post-versión**) que SemVer no define. Es decir, SemVer se adapta al ecosistema de empaquetado en que se usa.
+Un punto crítico es el entorno concreto. Python no usa SemVer como esquema propio sino el de **PEP 440**, que difiere en detalles. `SE-P09-C002` documenta dos consecuencias: una versión SemVer con guion (`1.0.0-alpha.beta`) se rechaza al publicar porque **no es una versión PEP 440 válida**, y la corrección es normalizar al esquema de Python o cambiar de esquema y documentarlo; y `1.0.post1 > 1.0.0` es un concepto (la **post-versión**) que SemVer no define. Es decir, SemVer se adapta al ecosistema de empaquetado en que se usa.
 
 ## Ejemplo
 

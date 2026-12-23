@@ -2,11 +2,11 @@
 
 ## Definición
 
-Una **aserción** es la comprobación en ejecución de un supuesto del programa (`SE-452`): una condición que el código declara cierta en un punto y que se verifica al llegar a él.
+Una **aserción** es la comprobación en ejecución de un supuesto del programa (`SE-P37-C008`): una condición que el código declara cierta en un punto y que se verifica al llegar a él.
 
 ## Por qué importa
 
-Convierte un supuesto silencioso en un fallo inmediato y localizado. En sistemas críticos, `SE-452` recoge las reglas de Holzmann, diez reglas que caben en una página, escritas para que una herramienta las compruebe; una de ellas pide un mínimo de aserciones por función.
+Convierte un supuesto silencioso en un fallo inmediato y localizado. En sistemas críticos, `SE-P37-C008` recoge las reglas de Holzmann, diez reglas que caben en una página, escritas para que una herramienta las compruebe; una de ellas pide un mínimo de aserciones por función.
 
 ## Cómo funciona
 
@@ -28,4 +28,4 @@ Usar aserciones para validar entradas externas (esas se validan con errores norm
 
 ## Límites y cuándo no aplica
 
-`SE-452` aclara que las ideas (cotas, comprobación de retornos, aserciones, sin excepciones vacías) se trasladan a otros lenguajes, mientras que las reglas de C sobre punteros o preprocesador no. En Python, ejecutar con optimización elimina las sentencias `assert`, así que no deben ser la única defensa.
+`SE-P37-C008` aclara que las ideas (cotas, comprobación de retornos, aserciones, sin excepciones vacías) se trasladan a otros lenguajes, mientras que las reglas de C sobre punteros o preprocesador no. En Python, ejecutar con optimización elimina las sentencias `assert`, así que no deben ser la única defensa.

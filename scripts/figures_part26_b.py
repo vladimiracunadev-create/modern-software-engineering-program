@@ -1,4 +1,4 @@
-"""Figures for SE-319 to SE-324 (integration, resilience, antipatterns and workshop: seeded simulations, ast analysis and a local socket measurement; Windows CPython 3.12; no language model was invoked)."""
+"""Figures for SE-P26-C007 to SE-P26-C012 (integration, resilience, antipatterns and workshop: seeded simulations, ast analysis and a local socket measurement; Windows CPython 3.12; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, line_chart, scatter, stacked_bars
@@ -10,7 +10,7 @@ EJEC = "Código ejecutado de verdad (CPython 3.12, Windows 11); los recuentos so
 SIM = "Simulación con semilla fija sobre código ejecutado de verdad (CPython 3.12); las magnitudes son de este modelo, no de un sistema real."
 
 
-# ---------------------------------------------------------------- SE-319
+# ---------------------------------------------------------------- SE-P26-C007
 def se523_receptor_idempotente() -> Fig:
     return dumbbell(
         'Mil mensajes con entrega al menos una vez: 208 duplicados y la suma de pagos',
@@ -42,7 +42,7 @@ def se523_garantias() -> Fig:
                 note_kind='gold', box_h=86, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-320
+# ---------------------------------------------------------------- SE-P26-C008
 def se524_reintentos() -> Fig:
     return grouped_bars(
         'Mil clientes reintentan tras una caída de un segundo: cuatro políticas de espera',
@@ -71,7 +71,7 @@ def se524_amplificacion() -> Fig:
                 note_kind='coral', foot=EJEC, label_w=360)
 
 
-# ---------------------------------------------------------------- SE-321
+# ---------------------------------------------------------------- SE-P26-C009
 def se525_bulkhead() -> Fig:
     return bars('Una dependencia lenta de 3 segundos entre t=10 y t=30: éxito de las peticiones de la dependencia sana',
                 'Gráfico de barras con el porcentaje de peticiones de una dependencia sana que terminan dentro de 0,5 segundos mientras otra dependencia está lenta: 30,6 por ciento con un grupo compartido de 10 hilos y 100 por ciento con un compartimento propio de 8 hilos.',
@@ -98,7 +98,7 @@ def se525_salto_adicional() -> Fig:
         note='El sidecar o el ambassador sacan reintentos, TLS o métricas de la aplicación al precio de un salto. En una red real el salto se mide en milisegundos y en el mismo equipo en decenas de microsegundos; esta cifra es de un equipo y de un protocolo trivial.', note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-322
+# ---------------------------------------------------------------- SE-P26-C010
 def se526_god_class() -> Fig:
     return grouped_bars(
         'Una clase con demasiadas razones para cambiar, medida antes y después de separarla',
@@ -131,7 +131,7 @@ def se526_interes_de_la_deuda() -> Fig:
         note='Es un modelo con supuestos del autor (un atajo cada dos cambios, interés lineal): ilustra por qué el costo se acumula, no predice un proyecto. Medir el interés real exige tiempos de cambio de un equipo.', note_kind='gold', foot=SIM)
 
 
-# ---------------------------------------------------------------- SE-323
+# ---------------------------------------------------------------- SE-P26-C011
 def se527_antes_despues() -> Fig:
     return dumbbell(
         'Tarifa de avisos: función con cadena de condiciones frente a Strategy con registro',
@@ -159,7 +159,7 @@ def se527_pasos_del_taller() -> Fig:
                 note_kind='gold', box_h=90, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-324
+# ---------------------------------------------------------------- SE-P26-C012
 def se528_detectores() -> Fig:
     return grouped_bars(
         'Dos detectores de patrones sobre un corpus etiquetado de 14 fragmentos',
@@ -191,22 +191,22 @@ def se528_del_codigo_al_catalogo() -> Fig:
 
 
 FIGURES = {
-    "se-319-receptor-idempotente.svg": se523_receptor_idempotente,
-    "se-319-cuatro-patrones.svg": se523_cuatro_patrones,
-    "se-319-garantias.svg": se523_garantias,
-    "se-320-reintentos.svg": se524_reintentos,
-    "se-320-circuit-breaker.svg": se524_circuit_breaker,
-    "se-320-amplificacion.svg": se524_amplificacion,
-    "se-321-bulkhead.svg": se525_bulkhead,
-    "se-321-degradacion.svg": se525_degradacion,
-    "se-321-salto-adicional.svg": se525_salto_adicional,
-    "se-322-god-class.svg": se526_god_class,
-    "se-322-ciclos.svg": se526_ciclos,
-    "se-322-interes-de-la-deuda.svg": se526_interes_de_la_deuda,
-    "se-323-antes-despues.svg": se527_antes_despues,
-    "se-323-maestro-dorado.svg": se527_maestro_dorado,
-    "se-323-pasos-del-taller.svg": se527_pasos_del_taller,
-    "se-324-detectores.svg": se528_detectores,
-    "se-324-entrada-de-catalogo.svg": se528_entrada_de_catalogo,
-    "se-324-del-codigo-al-catalogo.svg": se528_del_codigo_al_catalogo,
+    "se-p26-c007-receptor-idempotente.svg": se523_receptor_idempotente,
+    "se-p26-c007-cuatro-patrones.svg": se523_cuatro_patrones,
+    "se-p26-c007-garantias.svg": se523_garantias,
+    "se-p26-c008-reintentos.svg": se524_reintentos,
+    "se-p26-c008-circuit-breaker.svg": se524_circuit_breaker,
+    "se-p26-c008-amplificacion.svg": se524_amplificacion,
+    "se-p26-c009-bulkhead.svg": se525_bulkhead,
+    "se-p26-c009-degradacion.svg": se525_degradacion,
+    "se-p26-c009-salto-adicional.svg": se525_salto_adicional,
+    "se-p26-c010-god-class.svg": se526_god_class,
+    "se-p26-c010-ciclos.svg": se526_ciclos,
+    "se-p26-c010-interes-de-la-deuda.svg": se526_interes_de_la_deuda,
+    "se-p26-c011-antes-despues.svg": se527_antes_despues,
+    "se-p26-c011-maestro-dorado.svg": se527_maestro_dorado,
+    "se-p26-c011-pasos-del-taller.svg": se527_pasos_del_taller,
+    "se-p26-c012-detectores.svg": se528_detectores,
+    "se-p26-c012-entrada-de-catalogo.svg": se528_entrada_de_catalogo,
+    "se-p26-c012-del-codigo-al-catalogo.svg": se528_del_codigo_al_catalogo,
 }

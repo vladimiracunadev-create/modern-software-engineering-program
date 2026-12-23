@@ -1,4 +1,4 @@
-"""Figures for SE-011 and SE-012."""
+"""Figures for SE-P00-C011 and SE-P00-C012."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -155,10 +155,10 @@ def se012_capacidad() -> Fig:
 
 
 FIGURES = {
-    "se-011-flujo-vertical.svg": se011_flujo,
-    "se-011-observado-inferido-desconocido.svg": se011_triaje,
-    "se-011-priorizar-gaps.svg": se011_gaps,
-    "se-012-mapa-de-competencias.svg": se012_competencias,
-    "se-012-ciclo-del-contrato.svg": se012_experimento,
-    "se-012-capacidad-y-wip.svg": se012_capacidad,
+    "se-p00-c011-flujo-vertical.svg": se011_flujo,
+    "se-p00-c011-observado-inferido-desconocido.svg": se011_triaje,
+    "se-p00-c011-priorizar-gaps.svg": se011_gaps,
+    "se-p00-c012-mapa-de-competencias.svg": se012_competencias,
+    "se-p00-c012-ciclo-del-contrato.svg": se012_experimento,
+    "se-p00-c012-capacidad-y-wip.svg": se012_capacidad,
 }

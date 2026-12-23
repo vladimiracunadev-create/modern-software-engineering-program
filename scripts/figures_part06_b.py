@@ -1,4 +1,4 @@
-"""Figures for SE-079 to SE-084 (CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P06-C007 to SE-P06-C012 (CPython 3.12.9 on Windows 11 and 3.12.3 on Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -12,7 +12,7 @@ def _note(f: Fig, y: float, text: str = OBS) -> None:
     f.text(f.width / 2, y, text, 12, "middle", 400, "#5c1f14")
 
 
-# ---------------------------------------------------------------- SE-079
+# ---------------------------------------------------------------- SE-P06-C007
 def se079_orden() -> Fig:
     f = Fig(960, 340, "Orden en que el bucle de eventos de asyncio atiende lo que se programó",
             "Secuencia observada: primero el código síncrono que sigue a la programación, luego las dos devoluciones de llamada call_soon en el orden en que se registraron, "
@@ -56,7 +56,7 @@ def se079_fallos() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-080
+# ---------------------------------------------------------------- SE-P06-C008
 def se080_memoria() -> Fig:
     f = Fig(940, 360, "Un flujo perezoso evita materializar los elementos",
             "Barras: producir un millón de elementos en una lista alcanza un pico de 39 496 KiB, mientras que consumirlos con un generador tiene un pico cercano a cero. "
@@ -95,7 +95,7 @@ def se080_semantica() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-081
+# ---------------------------------------------------------------- SE-P06-C009
 def se081_carrera() -> Fig:
     f = Fig(960, 420, "Una condición de carrera que a veces no aparece",
             "Cuatro hilos incrementan un contador 200000 veces cada uno. Sin ceder el hilo el resultado fue 800000 en ambos sistemas; cediendo el hilo cada 50 iteraciones fue cerca de 200800, y cediendo en cada iteración 200064; con un cerrojo 800000.")
@@ -134,7 +134,7 @@ def se081_buzon() -> Fig:
         note_kind="coral", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-082
+# ---------------------------------------------------------------- SE-P06-C010
 def se082_tamano() -> Fig:
     return grouped_bars(
         "Cinco implementaciones de la misma regla: tamaño y líneas que cambian al añadir la regla R4",
@@ -174,7 +174,7 @@ def se082_matriz() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-083
+# ---------------------------------------------------------------- SE-P06-C011
 def se083_contrato() -> Fig:
     f = Fig(960, 400, "Una regla, cinco implementaciones y un contrato común",
             "Diagrama: una observación con latencia y autorización entra a cinco implementaciones (imperativa, funcional, objetos, declarativa y lógica) que devuelven la misma estructura de acción y regla. "
@@ -213,7 +213,7 @@ def se083_mutantes() -> Fig:
         note_kind="gold", foot=OBS)
 
 
-# ---------------------------------------------------------------- SE-084
+# ---------------------------------------------------------------- SE-P06-C012
 def se084_matriz() -> Fig:
     rows = [
         [("Contrato: 14 casos fijos × 5 implementaciones", "plain"), ("70 de 70", "teal"), ("Ejecutado", "teal"), ("Ejecutado", "teal")],
@@ -256,22 +256,22 @@ def se084_informe() -> Fig:
 
 
 FIGURES = {
-    "se-079-orden-de-despacho.svg": se079_orden,
-    "se-079-manejador-bloqueante.svg": se079_bloqueo,
-    "se-079-fallos-de-un-bus.svg": se079_fallos,
-    "se-080-memoria-perezosa.svg": se080_memoria,
-    "se-080-contrapresion.svg": se080_contrapresion,
-    "se-080-semantica-de-flujos.svg": se080_semantica,
-    "se-081-condicion-de-carrera.svg": se081_carrera,
-    "se-081-hilos-y-procesos.svg": se081_cpu,
-    "se-081-buzones-y-cerrojos.svg": se081_buzon,
-    "se-082-tamano-y-cambio.svg": se082_tamano,
-    "se-082-costo-de-ejecucion.svg": se082_costo,
-    "se-082-criterios-y-evidencia.svg": se082_matriz,
-    "se-083-contrato-comun.svg": se083_contrato,
-    "se-083-superficie-de-cambio.svg": se083_superficie,
-    "se-083-mutantes.svg": se083_mutantes,
-    "se-084-matriz-de-evidencia.svg": se084_matriz,
-    "se-084-suites-y-mutantes.svg": se084_suites,
-    "se-084-estructura-del-informe.svg": se084_informe,
+    "se-p06-c007-orden-de-despacho.svg": se079_orden,
+    "se-p06-c007-manejador-bloqueante.svg": se079_bloqueo,
+    "se-p06-c007-fallos-de-un-bus.svg": se079_fallos,
+    "se-p06-c008-memoria-perezosa.svg": se080_memoria,
+    "se-p06-c008-contrapresion.svg": se080_contrapresion,
+    "se-p06-c008-semantica-de-flujos.svg": se080_semantica,
+    "se-p06-c009-condicion-de-carrera.svg": se081_carrera,
+    "se-p06-c009-hilos-y-procesos.svg": se081_cpu,
+    "se-p06-c009-buzones-y-cerrojos.svg": se081_buzon,
+    "se-p06-c010-tamano-y-cambio.svg": se082_tamano,
+    "se-p06-c010-costo-de-ejecucion.svg": se082_costo,
+    "se-p06-c010-criterios-y-evidencia.svg": se082_matriz,
+    "se-p06-c011-contrato-comun.svg": se083_contrato,
+    "se-p06-c011-superficie-de-cambio.svg": se083_superficie,
+    "se-p06-c011-mutantes.svg": se083_mutantes,
+    "se-p06-c012-matriz-de-evidencia.svg": se084_matriz,
+    "se-p06-c012-suites-y-mutantes.svg": se084_suites,
+    "se-p06-c012-estructura-del-informe.svg": se084_informe,
 }

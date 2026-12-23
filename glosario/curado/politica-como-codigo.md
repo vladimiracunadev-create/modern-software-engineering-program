@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **política como código** es una regla de configuración escrita de forma que una herramienta pueda comprobarla de manera automática (`SE-406`). `SE-483` la define con más precisión: una regla escrita en un lenguaje ejecutable que se evalúa sobre datos de entrada (la configuración de infraestructura, un archivo de flujo de trabajo, una lista de dependencias) y produce una decisión auditable.
+La **política como código** es una regla de configuración escrita de forma que una herramienta pueda comprobarla de manera automática (`SE-P33-C010`). `SE-P40-C003` la define con más precisión: una regla escrita en un lenguaje ejecutable que se evalúa sobre datos de entrada (la configuración de infraestructura, un archivo de flujo de trabajo, una lista de dependencias) y produce una decisión auditable.
 
 ## Por qué importa
 
@@ -10,18 +10,18 @@ Las normas escritas en un documento dependen de que alguien las recuerde y las r
 
 ## Cómo funciona
 
-`SE-406` describe un verificador de políticas que lee un descriptor de servicio (qué imagen, con qué usuario, qué límites) y comprueba reglas escritas como código: el servicio debe tener dueño, límites, una imagen con versión fija y un usuario sin privilegios. Dos propiedades hacen valiosa la puerta:
+`SE-P33-C010` describe un verificador de políticas que lee un descriptor de servicio (qué imagen, con qué usuario, qué límites) y comprueba reglas escritas como código: el servicio debe tener dueño, límites, una imagen con versión fija y un usuario sin privilegios. Dos propiedades hacen valiosa la puerta:
 
 - **Independencia del origen**: un servicio de la plantilla (camino dorado) y uno hecho a mano pasan por la misma puerta. La plataforma no depende de que todos usen el camino fácil.
 - **Decisión auditable**: la regla es texto versionado y la decisión se puede reproducir con los mismos datos de entrada.
 
-Herramientas como Open Policy Agent ofrecen un lenguaje para escribir esas reglas. `SE-483` las inserta en la canalización de CI/CD como compuerta: una violación bloquea el cambio antes de llegar a producción.
+Herramientas como Open Policy Agent ofrecen un lenguaje para escribir esas reglas. `SE-P40-C003` las inserta en la canalización de CI/CD como compuerta: una violación bloquea el cambio antes de llegar a producción.
 
 El límite está en la propia clase: estas políticas comprueban **forma, no sentido**. Un límite de CPU de mil núcleos cumple la regla «tiene límite» y es absurdo. Por eso se acompañan de rangos razonables y de revisión.
 
 ## Ejemplo
 
-Una regla exige que todo descriptor declare un usuario distinto de root. El verificador revisa los descriptores en cada cambio. Un servicio nuevo sin usuario declarado falla la compuerta antes de desplegarse y el equipo recibe el motivo. El resultado es igual para el servicio generado por plantilla y para el escrito a mano. Mecanismo descrito en `SE-406`.
+Una regla exige que todo descriptor declare un usuario distinto de root. El verificador revisa los descriptores en cada cambio. Un servicio nuevo sin usuario declarado falla la compuerta antes de desplegarse y el equipo recibe el motivo. El resultado es igual para el servicio generado por plantilla y para el escrito a mano. Mecanismo descrito en `SE-P33-C010`.
 
 ## Errores y confusiones comunes
 

@@ -2,17 +2,17 @@
 
 ## Definición
 
-En el vocabulario de métricas del programa, la **producción** (*output*) es lo que el equipo entrega, contable y controlable: líneas de código, versiones, tickets cerrados, funciones lanzadas (SE-135). No es el entorno de producción donde corre el software (ese es otro concepto del glosario), sino el primer eslabón de la cadena producción → actividad → resultado.
+En el vocabulario de métricas del programa, la **producción** (*output*) es lo que el equipo entrega, contable y controlable: líneas de código, versiones, tickets cerrados, funciones lanzadas (SE-P11-C003). No es el entorno de producción donde corre el software (ese es otro concepto del glosario), sino el primer eslabón de la cadena producción → actividad → resultado.
 
 ## Por qué importa
 
-Es lo más fácil de contar y por eso lo más fácil de convertir en meta. Cambia cómo se evalúa a un equipo: con producción se mide cuánto hizo; con resultado, qué cambió en la vida de quien usa el producto. SE-135 advierte que un equipo con alta producción y resultados nulos es posible, y que uno con poca producción y alto resultado también.
+Es lo más fácil de contar y por eso lo más fácil de convertir en meta. Cambia cómo se evalúa a un equipo: con producción se mide cuánto hizo; con resultado, qué cambió en la vida de quien usa el producto. SE-P11-C003 advierte que un equipo con alta producción y resultados nulos es posible, y que uno con poca producción y alto resultado también.
 
 ## Cómo funciona
 
 La producción tiene una virtud y un límite. La virtud: es **controlable por el equipo** y se cuenta sin ambigüedad (un ticket está cerrado o no). El límite: **no dice si lo producido sirvió**. Un ticket cerrado puede resolver un problema real o ser trabajo innecesario; una función lanzada puede ser ignorada.
 
-Por eso sirve para **planificar capacidad** (cuánto puede entregar el equipo en un periodo) y no para evaluar valor. Cuando se convierte en meta se activa la ley de Goodhart: la gente optimiza la cifra. SE-135 describe dos síntomas con su causa: la meta se cumple y nadie mejora (se premió la producción), y un equipo gana premios con malos resultados (se compararon producciones). La corrección es acompañar o reemplazar la producción con un resultado y su métrica contraria, y comparar equipos por resultado o por una métrica equilibrada.
+Por eso sirve para **planificar capacidad** (cuánto puede entregar el equipo en un periodo) y no para evaluar valor. Cuando se convierte en meta se activa la ley de Goodhart: la gente optimiza la cifra. SE-P11-C003 describe dos síntomas con su causa: la meta se cumple y nadie mejora (se premió la producción), y un equipo gana premios con malos resultados (se compararon producciones). La corrección es acompañar o reemplazar la producción con un resultado y su métrica contraria, y comparar equipos por resultado o por una métrica equilibrada.
 
 En la auditoría de métricas de la plataforma, cada métrica se clasifica en producción, actividad, resultado o vanidad, con la decisión que informa y su métrica contraria. Esa clasificación hace visible cuántas métricas del panel son solo producción.
 

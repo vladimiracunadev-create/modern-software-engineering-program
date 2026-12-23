@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **selección parcial** es obtener solo una parte del orden de una colección sin ordenarla toda: los *k* mayores (*top-k*), el elemento que ocuparía la posición *k* (la mediana, por ejemplo) o los primeros resultados. En `SE-090` se presentan dos técnicas: un **montículo (*heap*) de tamaño *k*** y **quickselect**. La idea común es que para responder «¿cuáles son los 10 mejores de un millón?» no hace falta ordenar el millón.
+La **selección parcial** es obtener solo una parte del orden de una colección sin ordenarla toda: los *k* mayores (*top-k*), el elemento que ocuparía la posición *k* (la mediana, por ejemplo) o los primeros resultados. En `SE-P07-C006` se presentan dos técnicas: un **montículo (*heap*) de tamaño *k*** y **quickselect**. La idea común es que para responder «¿cuáles son los 10 mejores de un millón?» no hace falta ordenar el millón.
 
 ## Por qué importa
 
@@ -15,7 +15,7 @@ Hay dos mecanismos con compromisos distintos:
 - **Montículo de tamaño *k*:** se mantiene un montículo mínimo con los *k* mejores vistos hasta el momento. Para cada elemento nuevo, si es mejor que el menor del montículo, lo reemplaza. Cada operación cuesta `O(log k)`, y el total es `O(n log k)`. Usa **espacio acotado** (*k* elementos) y funciona con datos **en flujo**, sin conocer *n* de antemano. En Python, `heapq.nlargest` lo implementa.
 - **Quickselect:** igual que el *quicksort*, elige un pivote y reparte, pero **solo continúa en el lado que contiene la posición buscada**. El costo esperado es **lineal** `O(n)` con pivotes adecuados, aunque el peor caso es `O(n²)` si los pivotes son malos (pivote aleatorio lo evita en la práctica). Modifica o necesita copia de los datos y no encaja con flujos.
 
-La elección depende, como indica `SE-090`, de **si llegan datos en flujo, si *k* cambia y si se necesita la salida ordenada**. El montículo da los *k* mejores pero no ordenados entre sí sin un paso final; quickselect da la partición, no el orden.
+La elección depende, como indica `SE-P07-C006`, de **si llegan datos en flujo, si *k* cambia y si se necesita la salida ordenada**. El montículo da los *k* mejores pero no ordenados entre sí sin un paso final; quickselect da la partición, no el orden.
 
 ## Ejemplo
 
@@ -42,4 +42,4 @@ Con *n* grande y *k* = 5, la primera forma hace mucho menos trabajo. Si los caso
 
 ## Límites y cuándo no aplica
 
-Elegir *top-k* no resuelve decisiones secuenciales con subproblemas o restricciones (`SE-090`): seleccionar los mejores uno a uno no equivale a elegir el mejor conjunto cuando los elementos interactúan; ahí entran las estrategias voraces y la programación dinámica. Si *k* es comparable a *n*, ordenar todo es igual de bueno y más simple. Y para colecciones pequeñas la diferencia es irrelevante.
+Elegir *top-k* no resuelve decisiones secuenciales con subproblemas o restricciones (`SE-P07-C006`): seleccionar los mejores uno a uno no equivale a elegir el mejor conjunto cuando los elementos interactúan; ahí entran las estrategias voraces y la programación dinámica. Si *k* es comparable a *n*, ordenar todo es igual de bueno y más simple. Y para colecciones pequeñas la diferencia es irrelevante.

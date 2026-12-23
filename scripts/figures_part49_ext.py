@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-597: curva de aprendizaje y evaluación contaminada de un clasificador con memoria (datos sintéticos)."""
+"""Figura de ampliación de SE-P49-C009: curva de aprendizaje y evaluación contaminada de un clasificador con memoria (datos sintéticos)."""
 from __future__ import annotations
 
 from figure_kit import Fig, line_chart
@@ -24,4 +24,4 @@ def se513_contaminacion() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-597-curva-de-aprendizaje-y-contaminacion.svg": se513_contaminacion}
+FIGURES = {"se-p49-c009-curva-de-aprendizaje-y-contaminacion.svg": se513_contaminacion}

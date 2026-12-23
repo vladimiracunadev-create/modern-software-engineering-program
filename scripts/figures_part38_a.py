@@ -1,4 +1,4 @@
-"""Figures for SE-457 to SE-462 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P38-C001 to SE-P38-C006 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -9,7 +9,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 REAL = "Lectura de reloj de un equipo Windows 11 (CPython 3.12.9); en otro equipo los milisegundos cambian."
 
 
-# ---------------------------------------------------------------- SE-457
+# ---------------------------------------------------------------- SE-P38-C001
 def se385_camino() -> Fig:
     return grouped_bars("Un grafo de ataque de 12 aristas: costo mínimo para alterar una nota tras cada decisión de defensa",
                         "Barras con el costo mínimo del camino de ataque para alterar una nota tras cada decisión: 7 en la línea base y tras corregir la inyección SQL, 8 tras bloquear cada uno de los tres caminos más baratos y 27 tras el cuarto bloqueo, cuando ya no queda ninguna ruta de costo 10 o menos.",
@@ -40,7 +40,7 @@ def se385_deriva() -> Fig:
                         note="Ninguna política llega a cero: el disparador por cambio solo acierta donde la regla ve la frontera (12 de 24 en esta simulación) y la revisión periódica acota lo que la regla no ve. La combinación es la única que cierra el peor caso por debajo de los 90 días.",
                         note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-458
+# ---------------------------------------------------------------- SE-P38-C002
 def se386_costo() -> Fig:
     return grouped_bars("Una hora de un núcleo contra 10 000 contraseñas filtradas: cuántas caen según cómo se guardaron",
                         "Barras agrupadas con el porcentaje de contraseñas rotas en una hora de un núcleo: con SHA-256 de una vuelta 70,0 sin sal y 46,2 con sal por usuario, con PBKDF2 de 1 000 iteraciones 70,0 y 9,0, con 600 000 iteraciones 22,5 y 0,9 y con scrypt 36,7 y 2,4.",
@@ -68,7 +68,7 @@ def se386_sesion() -> Fig:
                       note="Un token largo no es seguro si su origen es predecible: la longitud no es la entropía. La seguridad real de la tercera fila depende de que el token no se filtre, caduque y se invalide al cerrar sesión, nada de lo cual mide este experimento.",
                       note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-459
+# ---------------------------------------------------------------- SE-P38-C003
 def se387_mutantes() -> Fig:
     items = [
         ("Solo ruta feliz (18 pruebas)", 0, "coral", "0 de 13"),
@@ -105,7 +105,7 @@ def se387_permisos() -> Fig:
                 label_w=330, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-460
+# ---------------------------------------------------------------- SE-P38-C004
 def se388_sql() -> Fig:
     return heatmap("Doce cargas por contexto contra SQLite real: cuántas alteran la consulta según la defensa",
                    "Mapa de calor con las cargas de 12 que alteran la consulta por defensa y contexto: concatenar deja pasar 4 en un valor de texto, 9 en un número y 4 en un identificador de ORDER BY; duplicar comillas cierra el texto y no el número; una lista de palabras deja pasar 1, 6 y 2; el parámetro enlazado cierra texto y número; solo la lista blanca resuelve el identificador.",
@@ -131,7 +131,7 @@ def se388_orden() -> Fig:
                         note="Cambiar el orden reduce el daño (de 48 a 31) y la lista negra sigue incompleta. La lista blanca elimina lo peligroso y cuesta falsos rechazos: la regla ASCII estricta rechaza «María_López.pdf» y «informe final.pdf». Ese costo es una decisión de producto, no un error de la lista.",
                         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-461
+# ---------------------------------------------------------------- SE-P38-C005
 def se389_nonce() -> Fig:
     return grouped_bars("Cifrado de flujo de juguete (HMAC-SHA256 en modo contador) con y sin nonce repetido, 200 pares de mensajes",
                         "Barras agrupadas con lo que se recupera sin la clave de 200 pares de mensajes: con el mismo nonce se recupera el 100 por ciento de los bytes y la plantilla común acierta 200 de 200; con un nonce distinto de 96 bits se acierta el 0,4 por ciento de los bytes, lo que da el azar, y la plantilla 0 de 200.",
@@ -161,7 +161,7 @@ def se389_colision() -> Fig:
                       note="Con 96 bits, una probabilidad de colisión de 2^-32 llega con unos 6,07 × 10^9 mensajes por clave; NIST SP 800-38D limita las invocaciones con IV aleatorio de 96 bits a 2^32 por clave. Envolver un millón de claves de datos con una clave maestra mueve 48 MB; recifrar 2 TB de datos para rotar sin sobre-cifrado es unas 40 000 veces más.",
                       note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-462
+# ---------------------------------------------------------------- SE-P38-C006
 def se390_escaner() -> Fig:
     return scatter("Escáner de secretos de juguete sobre 500 líneas con 60 secretos plantados y 140 señuelos",
                    "Puntos con los secretos detectados de 60 y las falsas alarmas de cuatro escáneres: patrones de proveedor 40 detectados y 24 falsas alarmas, palabra clave 38 y 51, entropía 45 y 21, y la combinación de patrones y palabra clave con entropía 60 y 24; ninguno encuentra todo sin falsas alarmas.",
@@ -190,22 +190,22 @@ def se390_radio() -> Fig:
                         note_kind="gold", foot=SINT)
 
 FIGURES = {
-    "se-457-camino-mas-barato.svg": se385_camino,
-    "se-457-puntajes-dispares.svg": se385_puntajes,
-    "se-457-deriva-del-modelo.svg": se385_deriva,
-    "se-458-costo-de-adivinar.svg": se386_costo,
-    "se-458-relleno-de-credenciales.svg": se386_relleno,
-    "se-458-adivinar-una-sesion.svg": se386_sesion,
-    "se-459-mutantes-de-autorizacion.svg": se387_mutantes,
-    "se-459-identificadores-adivinables.svg": se387_ids,
-    "se-459-acumulacion-de-permisos.svg": se387_permisos,
-    "se-460-defensas-sql.svg": se388_sql,
-    "se-460-contexto-de-salida.svg": se388_contexto,
-    "se-460-orden-de-validacion.svg": se388_orden,
-    "se-461-nonce-repetido.svg": se389_nonce,
-    "se-461-comparacion-temprana.svg": se389_comparacion,
-    "se-461-colision-de-nonces.svg": se389_colision,
-    "se-462-escaner-de-secretos.svg": se390_escaner,
-    "se-462-rotacion-sin-caida.svg": se390_rotacion,
-    "se-462-radio-de-una-fuga.svg": se390_radio,
+    "se-p38-c001-camino-mas-barato.svg": se385_camino,
+    "se-p38-c001-puntajes-dispares.svg": se385_puntajes,
+    "se-p38-c001-deriva-del-modelo.svg": se385_deriva,
+    "se-p38-c002-costo-de-adivinar.svg": se386_costo,
+    "se-p38-c002-relleno-de-credenciales.svg": se386_relleno,
+    "se-p38-c002-adivinar-una-sesion.svg": se386_sesion,
+    "se-p38-c003-mutantes-de-autorizacion.svg": se387_mutantes,
+    "se-p38-c003-identificadores-adivinables.svg": se387_ids,
+    "se-p38-c003-acumulacion-de-permisos.svg": se387_permisos,
+    "se-p38-c004-defensas-sql.svg": se388_sql,
+    "se-p38-c004-contexto-de-salida.svg": se388_contexto,
+    "se-p38-c004-orden-de-validacion.svg": se388_orden,
+    "se-p38-c005-nonce-repetido.svg": se389_nonce,
+    "se-p38-c005-comparacion-temprana.svg": se389_comparacion,
+    "se-p38-c005-colision-de-nonces.svg": se389_colision,
+    "se-p38-c006-escaner-de-secretos.svg": se390_escaner,
+    "se-p38-c006-rotacion-sin-caida.svg": se390_rotacion,
+    "se-p38-c006-radio-de-una-fuga.svg": se390_radio,
 }

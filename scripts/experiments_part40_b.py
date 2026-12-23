@@ -1,4 +1,4 @@
-"""Experimentos de SE-487 a SE-492 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P40-C007 a SE-P40-C012 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part40_b.py   (imprime una línea JSON por experimento)
 """
@@ -15,10 +15,10 @@ import subprocess
 import sys
 from functools import lru_cache
 
-from experiments_part40_a import _refined_findings  # noqa: E402  (verificador de SE-483 reutilizado en SE-491)
+from experiments_part40_a import _refined_findings  # noqa: E402  (verificador de SE-P40-C003 reutilizado en SE-P40-C011)
 
 
-# ------------------------------------------------------------------ SE-487
+# ------------------------------------------------------------------ SE-P40-C007
 @lru_cache(None)
 def e415_bucle() -> dict:
     r = random.Random(4151)
@@ -79,7 +79,7 @@ def e415_poda() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-488
+# ------------------------------------------------------------------ SE-P40-C008
 @lru_cache(None)
 def e416_reidentificacion() -> dict:
     r = random.Random(4161)
@@ -208,7 +208,7 @@ def e416_previews() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-489
+# ------------------------------------------------------------------ SE-P40-C009
 @lru_cache(None)
 def e417_adopcion() -> dict:
     r = random.Random(4171)
@@ -287,7 +287,7 @@ def e417_cola() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-490
+# ------------------------------------------------------------------ SE-P40-C010
 @lru_cache(None)
 def e418_definiciones() -> dict:
     r = random.Random(4181)
@@ -369,7 +369,7 @@ def e418_ruido() -> dict:
     return out
 
 
-# ------------------------------------------------------------------ SE-491
+# ------------------------------------------------------------------ SE-P40-C011
 VULNERABLE = """name: ci
 on:
   pull_request_target:
@@ -468,7 +468,7 @@ def e419_permisos() -> dict:
     return {"write-all": write_all, "mínimo": least, "ambitos": len(SCOPES)}
 
 
-# ------------------------------------------------------------------ SE-492
+# ------------------------------------------------------------------ SE-P40-C012
 @lru_cache(None)
 def e420_rollback() -> dict:
     def run(variant):

@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **rebase** es la reaplicación de commits sobre otra base, que crea commits nuevos con otros identificadores (SE-195). Toma los commits de una rama y los reaplica uno por uno sobre otro punto de partida; el resultado es una historia lineal.
+El **rebase** es la reaplicación de commits sobre otra base, que crea commits nuevos con otros identificadores (SE-P16-C003). Toma los commits de una rama y los reaplica uno por uno sobre otro punto de partida; el resultado es una historia lineal.
 
 ## Por qué importa
 
@@ -10,9 +10,9 @@ Cambia cómo se ve y cómo se comparte la historia. Un rebase limpia la bifurcac
 
 ## Cómo funciona
 
-Git toma cada commit de la rama, calcula su cambio respecto de su padre y lo aplica sobre la nueva base. Cada commit reaplicado es un **objeto nuevo con otro identificador**, aunque diga lo mismo, porque el identificador depende del contenido, del padre y de los metadatos. Los commits originales siguen existiendo hasta que dejan de ser alcanzables (SE-193): el registro de movimientos (reflog) permite recuperarlos.
+Git toma cada commit de la rama, calcula su cambio respecto de su padre y lo aplica sobre la nueva base. Cada commit reaplicado es un **objeto nuevo con otro identificador**, aunque diga lo mismo, porque el identificador depende del contenido, del padre y de los metadatos. Los commits originales siguen existiendo hasta que dejan de ser alcanzables (SE-P16-C001): el registro de movimientos (reflog) permite recuperarlos.
 
-Esa reescritura explica la regla central de SE-195: **rebasar solo ramas propias no publicadas, o ramas acordadas**. Si otra persona ya tiene los commits originales, tras el rebase tendrá commits «duplicados» con otro nombre, y al integrar aparecerán dos versiones del mismo trabajo. Un segundo problema es la repetición: una rama que vive semanas y se rebasa varias veces repite los mismos conflictos; `rerere` (reutilizar resoluciones registradas) ahorra la decisión, pero la rama larga es el problema de fondo (SE-197).
+Esa reescritura explica la regla central de SE-P16-C003: **rebasar solo ramas propias no publicadas, o ramas acordadas**. Si otra persona ya tiene los commits originales, tras el rebase tendrá commits «duplicados» con otro nombre, y al integrar aparecerán dos versiones del mismo trabajo. Un segundo problema es la repetición: una rama que vive semanas y se rebasa varias veces repite los mismos conflictos; `rerere` (reutilizar resoluciones registradas) ahorra la decisión, pero la rama larga es el problema de fondo (SE-P16-C005).
 
 La clase insiste en elegir la estrategia por la rama y documentarla (squash para ramas cortas de intención única, fusión cuando importa quién hizo qué, rebase para correcciones urgentes antes de la revisión), en lugar de aplicar una sola a todo, porque se pierde la información que alguna rama sí necesitaba.
 

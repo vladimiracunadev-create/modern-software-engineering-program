@@ -1,4 +1,4 @@
-"""Figures for SE-325 to SE-330 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P27-C001 to SE-P27-C006 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, fmt_es, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y
 REAL = "Medición real en bucle local: depende de la máquina; rangos de cinco ejecuciones en Windows y cuatro en Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-325
+# ---------------------------------------------------------------- SE-P27-C001
 def se301_pico() -> Fig:
     return percentile_intervals(
         "Latencia de la entrega en el pico según el número de trabajadores (33 803 peticiones)",
@@ -42,7 +42,7 @@ def se301_pareto() -> Fig:
                 label_w=160, width=960, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-326
+# ---------------------------------------------------------------- SE-P27-C002
 def se302_trazas() -> Fig:
     return line_chart(
         "Dependencias reales no declaradas que aparecen según cuántas trazas se miran",
@@ -81,7 +81,7 @@ def se302_cadena() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-327
+# ---------------------------------------------------------------- SE-P27-C003
 def se303_llamada() -> Fig:
     return percentile_intervals(
         "Coste de una llamada: en proceso, serializada y por TCP en bucle local",
@@ -113,7 +113,7 @@ def se303_fronteras() -> Fig:
                 label_w=330, width=1000, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-328
+# ---------------------------------------------------------------- SE-P27-C004
 def se304_impacto() -> Fig:
     return grouped_bars(
         "Módulos que dependen de la base de datos (40 módulos: 15 de dominio, 10 de aplicación, 8 web, 7 de infraestructura)",
@@ -143,7 +143,7 @@ def se304_contrato() -> Fig:
                 label_w=300, width=960, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-329
+# ---------------------------------------------------------------- SE-P27-C005
 def se305_contextos() -> Fig:
     items = [("Un único modelo de 14 atributos", 56.8, "coral", "56,8 %"), ("Tres contextos con 3 atributos de contrato", 20.2, "teal", "20,2 %")]
     return bars("Probabilidad de que un cambio de un atributo afecte a código de otro equipo",
@@ -175,7 +175,7 @@ def se305_notas() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-330
+# ---------------------------------------------------------------- SE-P27-C006
 def se306_consumo() -> Fig:
     return heatmap(
         "Entregas (de 2000) con estado erróneo según cómo procesa el consumidor",
@@ -213,22 +213,22 @@ def se306_lectura() -> Fig:
 
 
 FIGURES = {
-    "se-325-pico-de-entrega.svg": se301_pico,
-    "se-325-disponibilidad-en-serie.svg": se301_serie,
-    "se-325-frontera-de-pareto.svg": se301_pareto,
-    "se-326-trazas-y-vista-logica.svg": se302_trazas,
-    "se-326-radio-de-explosion.svg": se302_explosion,
-    "se-326-latencia-de-una-cadena.svg": se302_cadena,
-    "se-327-coste-de-una-llamada.svg": se303_llamada,
-    "se-327-consistencia-entre-servicios.svg": se303_consistencia,
-    "se-327-fronteras-de-un-monolito-modular.svg": se303_fronteras,
-    "se-328-impacto-de-cambiar-la-base.svg": se304_impacto,
-    "se-328-velocidad-de-las-pruebas.svg": se304_pruebas,
-    "se-328-pruebas-de-contrato.svg": se304_contrato,
-    "se-329-acoplamiento-entre-contextos.svg": se305_contextos,
-    "se-329-invariante-de-un-agregado.svg": se305_agregado,
-    "se-329-redondeo-de-notas.svg": se305_notas,
-    "se-330-consumidores-de-eventos.svg": se306_consumo,
-    "se-330-reconstruccion-con-instantaneas.svg": se306_reconstruccion,
-    "se-330-retraso-del-modelo-de-lectura.svg": se306_lectura,
+    "se-p27-c001-pico-de-entrega.svg": se301_pico,
+    "se-p27-c001-disponibilidad-en-serie.svg": se301_serie,
+    "se-p27-c001-frontera-de-pareto.svg": se301_pareto,
+    "se-p27-c002-trazas-y-vista-logica.svg": se302_trazas,
+    "se-p27-c002-radio-de-explosion.svg": se302_explosion,
+    "se-p27-c002-latencia-de-una-cadena.svg": se302_cadena,
+    "se-p27-c003-coste-de-una-llamada.svg": se303_llamada,
+    "se-p27-c003-consistencia-entre-servicios.svg": se303_consistencia,
+    "se-p27-c003-fronteras-de-un-monolito-modular.svg": se303_fronteras,
+    "se-p27-c004-impacto-de-cambiar-la-base.svg": se304_impacto,
+    "se-p27-c004-velocidad-de-las-pruebas.svg": se304_pruebas,
+    "se-p27-c004-pruebas-de-contrato.svg": se304_contrato,
+    "se-p27-c005-acoplamiento-entre-contextos.svg": se305_contextos,
+    "se-p27-c005-invariante-de-un-agregado.svg": se305_agregado,
+    "se-p27-c005-redondeo-de-notas.svg": se305_notas,
+    "se-p27-c006-consumidores-de-eventos.svg": se306_consumo,
+    "se-p27-c006-reconstruccion-con-instantaneas.svg": se306_reconstruccion,
+    "se-p27-c006-retraso-del-modelo-de-lectura.svg": se306_lectura,
 }

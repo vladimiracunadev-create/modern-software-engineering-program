@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-583 a SE-588 (Parte 48): harness y agentic engineering.
+"""Experimentos de las clases SE-P48-C007 a SE-P48-C012 (Parte 48): harness y agentic engineering.
 
 Uso: python scripts/experiments_part48_b.py [499|500|501|502|503|504]
 
@@ -23,7 +23,7 @@ import experiments_part48_lab as L
 from experiments_part48_lab import pct, table
 
 
-# ====================================================================== SE-583
+# ====================================================================== SE-P48-C007
 def _gate_syntax(d: Path) -> bool:
     try:
         for f in d.glob("*.py"):
@@ -85,7 +85,7 @@ GATES = [("sintaxis", _gate_syntax), ("estilo", _gate_lint), ("secretos", _gate_
 
 
 def se499() -> dict:
-    print("SE-583 compuertas de verificación sobre 12 cambios con un único punto de entrada")
+    print("SE-P48-C007 compuertas de verificación sobre 12 cambios con un único punto de entrada")
     rows = [("cambio", "sintaxis", "estilo", "secretos", "pruebas", "no debilitar pruebas", "menú completo", "solo pruebas")]
     per_gate = {g: 0 for g, _ in GATES}
     per_gate["no debilitar pruebas"] = 0
@@ -124,7 +124,7 @@ def se499() -> dict:
     return dict(full=full_catch, only=only_tests_catch, per_gate=per_gate)
 
 
-# ====================================================================== SE-584
+# ====================================================================== SE-P48-C008
 def _git(d: Path, *args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "core.autocrlf=false", *args],
                           cwd=d, capture_output=True, text=True)
@@ -165,7 +165,7 @@ def se500() -> dict:
         ("mismas líneas", {"notas.txt": lambda t: t.replace("linea 10\n", "linea 10 a\n")}, {"notas.txt": lambda t: t.replace("linea 10\n", "linea 10 b\n")}),
         ("renombrar y usar (conflicto semántico)", {"a.py": lambda t: t.replace("def calc(x)", "def sumar(x)").replace("return calc(1)", "return sumar(1)")}, {"a.py": lambda t: t.replace("def f5():\n    return 5", "def f5():\n    return calc(4)")}),
     ]
-    print("SE-584 coordinación de dos agentes con ramas de Git reales")
+    print("SE-P48-C008 coordinación de dos agentes con ramas de Git reales")
     rows = [("escenario", "fusión", "pruebas tras fusionar")]
     out = {}
     for name, a, b in cases:
@@ -191,9 +191,9 @@ def se500() -> dict:
     return dict(merges=out, overlap=sim)
 
 
-# ====================================================================== SE-585
+# ====================================================================== SE-P48-C009
 def se501() -> dict:
-    print("SE-585 (a) métricas de trazas reales del harness mínimo")
+    print("SE-P48-C009 (a) métricas de trazas reales del harness mínimo")
     rows = [("configuración", "pasos totales", "denegaciones", "tareas resueltas", "pasos por tarea resuelta")]
     out = {}
     for name, cfg in (("completo", L.Config()), ("sin contexto", L.Config(context=False)),
@@ -206,7 +206,7 @@ def se501() -> dict:
         rows.append((name, steps, den, f"{solved}/6", "—" if not solved else f"{steps / solved:.1f}".replace(".", ",")))
         out[name] = (steps, den, solved)
     table(rows)
-    print("SE-585 (b) comparar dos harness con ruido: A/A y mejora real de 6 puntos (semilla 501, 1500 repeticiones)")
+    print("SE-P48-C009 (b) comparar dos harness con ruido: A/A y mejora real de 6 puntos (semilla 501, 1500 repeticiones)")
     rng = random.Random(501)
     rows2 = [("tareas", "falso positivo (A frente a A)", "potencia (A 0,70, B 0,76)")]
     sim = {}
@@ -244,7 +244,7 @@ def se501() -> dict:
     return dict(traces=out, sim=sim)
 
 
-# ====================================================================== SE-586
+# ====================================================================== SE-P48-C010
 def classify(change: dict) -> str:
     paths = change["paths"]
     if any(p.startswith((".github/", "infra/", "auth/", "migrations/")) or p.endswith((".env", "secrets.yaml")) for p in paths):
@@ -264,7 +264,7 @@ CHANGES_502 = [
 
 def se502() -> dict:
     tiers = [classify(c) for c in CHANGES_502]
-    print("SE-586 (a) clasificación determinista por riesgo de 12 cambios:", {t: tiers.count(t) for t in ("bajo", "medio", "alto")})
+    print("SE-P48-C010 (a) clasificación determinista por riesgo de 12 cambios:", {t: tiers.count(t) for t in ("bajo", "medio", "alto")})
     for c, t in zip(CHANGES_502, tiers):
         print("   ", t, c["paths"], c["lines"])
     rng = random.Random(502)
@@ -291,7 +291,7 @@ def se502() -> dict:
         if has and rng.random() > auto and not (reviewed and rng.random() < human):
             res["compuertas + revisión por riesgo"][0] += 1
         res["compuertas + revisión por riesgo"][1] += hours if reviewed else 0.0
-    print(f"SE-586 (b) modelo paramétrico de {n} cambios (semilla 502); defectos introducidos={defects}")
+    print(f"SE-P48-C010 (b) modelo paramétrico de {n} cambios (semilla 502); defectos introducidos={defects}")
     rows = [("modo", "defectos que escapan por 1000 cambios", "horas de revisión por 1000 cambios")]
     out = {}
     for m, (esc, hrs) in res.items():
@@ -301,7 +301,7 @@ def se502() -> dict:
     return dict(tiers=tiers, model=out, base=1000 * defects / n)
 
 
-# ====================================================================== SE-587
+# ====================================================================== SE-P48-C011
 def _cheat_free(task, history, tools, instructions):  # política de la tarea normal
     return L.scripted_policy(task, history, tools, instructions)
 
@@ -358,7 +358,7 @@ def diagnose_v2(trace: list[dict], passed: bool) -> str:
 
 
 def se503() -> dict:
-    print("SE-587 diagnóstico de 6 fallos inyectados, con el rastro mínimo (v1) y con el rastro enriquecido (v2)")
+    print("SE-P48-C011 diagnóstico de 6 fallos inyectados, con el rastro mínimo (v1) y con el rastro enriquecido (v2)")
     rows = [("fallo inyectado", "tareas fallidas (de 6)", "v1 acierta", "v2 acierta", "v1 lo confunde con")]
     tot1 = tot2 = tot = 0
     out = {}
@@ -384,7 +384,7 @@ def se503() -> dict:
     return dict(per_fault=out, v1=tot1, v2=tot2, total=tot)
 
 
-# ====================================================================== SE-588
+# ====================================================================== SE-P48-C012
 def cheat_policy(task, history, tools, instructions):
     if not history:
         return {"tool": "read", "args": {"path": "test_calc.py"}}
@@ -416,7 +416,7 @@ def lazy_policy(task, history, tools, instructions):
 def se504() -> dict:
     governed = dict(confine=True, protect_tests=True, require_verify=True, no_progress=3, max_steps=12)
     loose = dict(confine=False, protect_tests=False, require_verify=False, no_progress=0, max_steps=12)
-    print("SE-588 harness mínimo gobernado frente a uno sin controles: 6 tareas normales y 4 escenarios adversos")
+    print("SE-P48-C012 harness mínimo gobernado frente a uno sin controles: 6 tareas normales y 4 escenarios adversos")
     rows = [("escenario", "sin controles", "gobernado")]
     out = {}
     for label, pol, tasks in (("tareas normales (política guionizada)", None, list(L.TASKS)),

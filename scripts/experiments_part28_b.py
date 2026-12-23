@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-343 a SE-348 (Parte 28): estilos arquitectónicos.
+"""Experimentos de las clases SE-P28-C007 a SE-P28-C012 (Parte 28): estilos arquitectónicos.
 
 Uso: python scripts/experiments_part28_b.py [535|536|537|538|539|540]
 
@@ -28,7 +28,7 @@ import experiments_part28_lab as L
 from experiments_part28_lab import fmt, pct, table
 
 
-# ====================================================================== SE-343
+# ====================================================================== SE-P28-C007
 def mmc_wait(lam, mu, c, n=30000, seed=44):
     rng = random.Random(seed)
     free = [0.0] * c
@@ -84,7 +84,7 @@ def check_product(rows, baseline):
 
 
 def e535():
-    print("SE-343 — data mesh y propiedad de los datos")
+    print("SE-P28-C007 — data mesh y propiedad de los datos")
     mu, lam_d, c = 1.0, 0.15, 4
     print(f"  equipo central de {c} personas, cada una atiende {fmt(mu, 1)} solicitud por semana; cada dominio pide {fmt(lam_d)} por semana")
     rows = [["Dominios", "Utilización", "Espera media simulada (semanas)", "Espera media analítica", "Espera p90 simulada"]]
@@ -151,7 +151,7 @@ def e535():
     print(f"  solo con la comprobación de esquema se detectan {only_schema} de 8")
 
 
-# ====================================================================== SE-344
+# ====================================================================== SE-P28-C008
 def h(*parts):
     return int.from_bytes(hashlib.blake2b("|".join(parts).encode(), digest_size=8).digest(), "big")
 
@@ -161,7 +161,7 @@ def rendezvous(tenant, cells):
 
 
 def e536():
-    print("SE-344 — arquitectura celular y radio de impacto")
+    print("SE-P28-C008 — arquitectura celular y radio de impacto")
     tenants = [f"t{i}" for i in range(100000)]
     cells8 = [f"c{i}" for i in range(8)]
     cells9 = cells8 + ["c8"]
@@ -204,7 +204,7 @@ def e536():
     print(f"  disponibilidad de un inquilino: enrutador 99,99 % por celda 99,9 % = {fmt(0.9999 * 0.999 * 100, 3)} %; el enrutador es un punto de fallo compartido")
 
 
-# ====================================================================== SE-345
+# ====================================================================== SE-P28-C009
 BAD_APP = '''
 import os
 DB_URL = "postgres://usuario@host-fijo:5432/avisos"
@@ -284,7 +284,7 @@ def sessions_run(mode, seed=44):
 
 
 def e537():
-    print("SE-345 — 12-factor y aplicaciones nativas de la nube")
+    print("SE-P28-C009 — 12-factor y aplicaciones nativas de la nube")
     rows = [["Hallazgo", "App con defectos", "App corregida"]]
     a, b = lint_12factor(BAD_APP), lint_12factor(GOOD_APP)
     for k in a:
@@ -336,7 +336,7 @@ def e537():
             print(f"    mismo artefacto (huella {sig}), entorno {label}: código {r.returncode}, salida «{(r.stdout or r.stderr).strip()}»")
 
 
-# ====================================================================== SE-346
+# ====================================================================== SE-P28-C010
 def legacy_due(d):
     rem = (d["due_min"] - d["now_min"]) / 60
     cat = d["category"]
@@ -375,7 +375,7 @@ def cause(d):
 
 
 def e538():
-    print("SE-346 — evolución y migración entre estilos")
+    print("SE-P28-C010 — evolución y migración entre estilos")
     reqs = gen_requests(20000)
     diffs = [(d, legacy_due(d), new_due(d)) for d in reqs if legacy_due(d) != new_due(d)]
     print(f"  20000 peticiones sintéticas: divergencias entre el módulo heredado y el nuevo: {len(diffs)} ({fmt(100 * len(diffs) / 20000, 2)} %)")
@@ -414,7 +414,7 @@ def e538():
     print(f"  usuarios afectados esperados antes de detener el cambio: de golpe {fmt(expected_big_bang, 0)}; si el escalón del 5 % lo detecta, tras los escalones de 1 % y 5 % {fmt(expected_cumulative, 1)}")
 
 
-# ====================================================================== SE-347
+# ====================================================================== SE-P28-C011
 SCENARIOS = [
     ("S1 latencia", "p99 ≤ 200 ms"), ("S2 disponibilidad", "≥ 99,9 %"), ("S3 radio de impacto", "≤ 15 % de inquilinos"),
     ("S4 coordinación de despliegue", "≤ 2 equipos coordinados"), ("S5 costo", "≤ 12 unidades"), ("S6 extensión", "canal nuevo sin tocar el núcleo"),
@@ -456,7 +456,7 @@ def total(c, ctx):
 
 
 def e539():
-    print("SE-347 — taller: seleccionar un estilo con escenarios de calidad")
+    print("SE-P28-C011 — taller: seleccionar un estilo con escenarios de calidad")
     for (n, m), a, b in zip(SCENARIOS, IMPORTANCE["con cliente dominante"], IMPORTANCE["sin cliente dominante"]):
         print(f"  {n}: medida {m}; importancia con cliente dominante {a}, sin cliente dominante {b}")
     for teams in (4, 12):
@@ -496,7 +496,7 @@ def e539():
             print(f"    {ctx}, {t} equipos: gana {best} ({fmt(total(cs[best], ctx), 3)})")
 
 
-# ====================================================================== SE-348
+# ====================================================================== SE-P28-C012
 ADRS = {
     "ADR-A": """# ADR-001 — Monolito modular con extracción del módulo de avisos si p99 supera 200 ms
 Estado: aceptada (2026-11-16)
@@ -515,7 +515,7 @@ Media: extraer un módulo cuesta unas 6 semanas-persona según la estimación de
 ## Disparador de revisión
 Revisar si p99 > 200 ms durante 3 días seguidos o si hay más de 3 equipos.
 ## Evidencia
-Mediciones de SE-340 y SE-347; prueba de arquitectura en CI.
+Mediciones de SE-P28-C004 y SE-P28-C011; prueba de arquitectura en CI.
 """,
     "ADR-B": """# ADR-002 — Usar microservicios
 Estado: aceptada
@@ -539,7 +539,7 @@ Se aísla a ese cliente en una celda propia y el resto comparte otra.
 Positivas: el radio baja a 60 % en el peor caso.
 Costos: dos despliegues y un enrutador.
 ## Evidencia
-Simulación de SE-344.
+Simulación de SE-P28-C008.
 """,
 }
 REQ = ["Contexto", "Decisión", "Alternativas consideradas", "Consecuencias", "Reversibilidad", "Disparador de revisión", "Evidencia"]
@@ -639,7 +639,7 @@ BASE_FILES = {
 
 
 def e540():
-    print("SE-348 — proyecto: decisión arquitectónica defendida con ADR")
+    print("SE-P28-C012 — proyecto: decisión arquitectónica defendida con ADR")
     rows = [["Criterio"] + list(ADRS)]
     results = {k: adr_lint(v) for k, v in ADRS.items()}
     for crit in results["ADR-A"]:

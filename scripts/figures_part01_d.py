@@ -1,10 +1,10 @@
-"""Figures for SE-021 and SE-022."""
+"""Figures for SE-P01-C009 and SE-P01-C010."""
 from __future__ import annotations
 
 from figure_kit import Fig
 
 
-# ---------------------------------------------------------------- SE-021
+# ---------------------------------------------------------------- SE-P01-C009
 def se021_ciclos() -> Fig:
     f = Fig(960, 470, "Conteo de referencias y un ciclo que solo recupera el recolector de ciclos",
             "Tres paneles. A: dos objetos que se referencian mutuamente tienen conteo 2 cada uno (un nombre y el otro objeto). "
@@ -90,7 +90,7 @@ def se021_pila_heap() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-022
+# ---------------------------------------------------------------- SE-P01-C010
 def se022_amdahl() -> Fig:
     f = Fig(940, 470, "Límite de acelerar una fracción del trabajo (ley de Amdahl)",
             "Gráfico de líneas: si una fracción p del tiempo se acelera por un factor s, el beneficio total es 1 sobre (1 menos p más p dividido s). "
@@ -190,11 +190,11 @@ def se022_energia() -> Fig:
 
 
 FIGURES = {
-    "se-021-conteo-y-ciclos.svg": se021_ciclos,
-    "se-021-retencion-frente-a-flujo.svg": se021_retencion,
-    "se-021-pila-y-heap.svg": se021_pila_heap,
-    "se-022-ley-de-amdahl.svg": se022_amdahl,
-    "se-022-materializar-frente-a-flujo.svg": se022_comparacion,
-    "se-022-promedio-y-cola.svg": se022_cola,
-    "se-022-tiempo-no-es-energia.svg": se022_energia,
+    "se-p01-c009-conteo-y-ciclos.svg": se021_ciclos,
+    "se-p01-c009-retencion-frente-a-flujo.svg": se021_retencion,
+    "se-p01-c009-pila-y-heap.svg": se021_pila_heap,
+    "se-p01-c010-ley-de-amdahl.svg": se022_amdahl,
+    "se-p01-c010-materializar-frente-a-flujo.svg": se022_comparacion,
+    "se-p01-c010-promedio-y-cola.svg": se022_cola,
+    "se-p01-c010-tiempo-no-es-energia.svg": se022_energia,
 }

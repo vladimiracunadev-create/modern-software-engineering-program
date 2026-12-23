@@ -1,4 +1,4 @@
-"""Figuras de SE-535 a SE-540: datos sintéticos con semilla fija y ejecuciones de código propio sobre datos sintéticos (CPython 3.12.9 en Windows 11, repetido con 3.12.3 en Ubuntu bajo WSL2)."""
+"""Figuras de SE-P44-C007 a SE-P44-C012: datos sintéticos con semilla fija y ejecuciones de código propio sobre datos sintéticos (CPython 3.12.9 en Windows 11, repetido con 3.12.3 en Ubuntu bajo WSL2)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -8,7 +8,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 
 
-# ---------------------------------------------------------------- SE-535
+# ---------------------------------------------------------------- SE-P44-C007
 def se451_pesos_y_ganador() -> Fig:
     return grouped_bars('Cuánto depende el ganador de los pesos',
                         'Barras agrupadas con cinco proveedores sintéticos evaluados en seis criterios: con 20 000 combinaciones de pesos sorteadas gana A el 7,6 por ciento, B el 19,4, C el 30,9, D el 21,1 y E el 20,9; al exigir seguridad de 6 o más D queda fuera y ganan A 18,9, B 24,2, C 36 y E 20,9, aunque con los pesos base el mejor puntaje es el de B, 6,95.',
@@ -18,7 +18,7 @@ def se451_pesos_y_ganador() -> Fig:
                         note='D no pasa la puerta de seguridad. El proveedor B gana con los pesos del equipo por 0,25 puntos, pero con pesos al azar gana solo una de cada cinco veces; C, que queda tercero con los pesos base, gana casi una de cada tres. La puerta de seguridad cambia el reparto, no el hecho de que ninguno domina.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-535
+# ---------------------------------------------------------------- SE-P44-C007
 def se451_comprar_o_construir() -> Fig:
     return grouped_bars('Cuánto cuesta comprar o construir en cinco años',
                         'Barras agrupadas con 10 000 casos sintéticos de costo a cinco años: comprar cuesta de media 870, mediana 796 y percentil 90 de 1235; construir de media 867, mediana 842 y percentil 90 de 1085; comprar cuesta más que construir en el 45,8 por ciento de los casos.',
@@ -28,7 +28,7 @@ def se451_comprar_o_construir() -> Fig:
                         note='Comprar cuesta más que construir en el 45,8 % de los casos. Las medias son casi iguales y las medianas favorecen comprar, pero el percentil 90 de comprar es 150 unidades mayor: la cola de alzas y de migración forzada. La decisión depende de cuánta cola puede asumir el equipo.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-535
+# ---------------------------------------------------------------- SE-P44-C007
 def se451_cadena_de_disponibilidad() -> Fig:
     return grouped_bars('Cuánto cae una cadena de proveedores',
                         'Barras agrupadas con los minutos de caída al año de una cadena de proveedores cada uno al 99,9 por ciento: uno da 526 calculados y 536 simulados, tres 1575 y 1572, cinco 2623 y 2615, y cinco con el más débil duplicado 2100 y 2083.',
@@ -38,7 +38,7 @@ def se451_cadena_de_disponibilidad() -> Fig:
                         note='Cada proveedor adicional agrega unos 525 minutos de caída esperada, y la cadena de cinco pasa de 8,8 a 43,7 horas al año. Duplicar solo el eslabón más débil recupera la quinta parte del daño.',
                         note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-536
+# ---------------------------------------------------------------- SE-P44-C008
 def se452_licencias_y_politica() -> Fig:
     return stacked_bars('Qué bloquea una política de distribución',
                         'Barras horizontales apiladas con 60 dependencias sintéticas: un analizador de expresiones de licencia clasifica 42 como permitidas, 11 por revisar, 4 bloqueadas y 3 desconocidas, mientras la búsqueda ingenua de la cadena GPL marca 15, de las cuales 11 no están bloqueadas, ve las 4 bloqueadas y da por buenas las 3 desconocidas.',
@@ -49,7 +49,7 @@ def se452_licencias_y_politica() -> Fig:
                         note='La búsqueda ingenua deja sin marcar las otras 45 dependencias (entre ellas las 3 desconocidas) y marca 15 dependencias, casi cuatro veces las 4 bloqueadas (porque encuentra LGPL, MIT OR GPL-2.0-only y excepciones), no deja de ver ninguna bloqueada y a la vez no ve las tres desconocidas. Los dos errores son distintos: uno frena trabajo innecesariamente y el otro deja pasar lo que no se sabe.',
                         note_kind='gold', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-536
+# ---------------------------------------------------------------- SE-P44-C008
 def se452_firma_de_origen() -> Fig:
     return grouped_bars('Qué detecta una verificación de firma',
                         'Barras horizontales con 2 000 mensajes de commit sintéticos: 1 709 con pie de firma correcto los aceptan las dos verificaciones; la ingenua acepta además 54 con firma de otra persona, 49 con el pie en medio del texto y 61 con correo roto, y la estricta rechaza todos esos y los 83 sin firma y los 44 con el pie mal escrito.',
@@ -59,7 +59,7 @@ def se452_firma_de_origen() -> Fig:
                         note='Total aceptado: 1 873 con la ingenua y 1 709 con la estricta. La búsqueda ingenua da por firmados 164 commits que la estricta rechaza: la firma de otra persona, el pie en medio y el correo roto. Cada uno es un tipo de defecto distinto, con causa y corrección distintas.',
                         note_kind='coral', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-536
+# ---------------------------------------------------------------- SE-P44-C008
 def se452_costo_del_patron_oscuro() -> Fig:
     ms = [3, 6, 12]
     return line_chart('Qué cuesta un flujo de cancelación escondido',
@@ -69,7 +69,7 @@ def se452_costo_del_patron_oscuro() -> Fig:
                       note='Reclamos acumulados al mes 12: 104 con el flujo honesto y 956 con el de cancelación escondida; personas suscritas: 3 620 y 4 279. En esta simulación el flujo escondido gana en ingresos todo el año: 38 141 más a los doce meses. La contrapartida es nueve veces más reclamos.',
                       note_kind='teal', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-537
+# ---------------------------------------------------------------- SE-P44-C009
 def se453_orden_y_costo_de_demora() -> Fig:
     return grouped_bars('Cuánto cuesta esperar según el orden',
                         'Barras agrupadas con el costo de 3 000 carteras sintéticas de 12 iniciativas frente al óptimo: el orden de llegada cuesta 1,80 veces de media y 2,61 en el percentil 95, lo más corto primero 1,30 y 1,66, el mayor costo de demora primero 1,13 y 1,26, y el costo de demora entre duración 1,00 y 1,00.',
@@ -79,7 +79,7 @@ def se453_orden_y_costo_de_demora() -> Fig:
                         note='Esperar sin criterio cuesta un 80 % más que el óptimo de media y más del doble en una de cada veinte carteras; ordenar solo por valor o solo por duración recupera buena parte, pero no todo. La última categoría es 1,00 por construcción: es el orden que minimiza el costo.',
                         note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-537
+# ---------------------------------------------------------------- SE-P44-C009
 def se453_valor_presente_y_orden() -> Fig:
     ts = [5, 10, 20, 30]
     return line_chart('Cuándo un proyecto deja de ser el mejor',
@@ -91,7 +91,7 @@ def se453_valor_presente_y_orden() -> Fig:
                       note='Valores con 10 % y 20 %: plataforma interna 49,0 y −3,5; rediseñar el módulo 46,3 y 6,5; automatizar el cierre 29,2 y 7,4. Suma sin descontar: 60, 110 y 140. TIR: 24,3 %, 22,1 % y 19,1 %; recuperación: año 2, año 4 y año 5. A tasas del 5 % y del 10 %, la plataforma interna es la mejor por VAN; a partir del 20 % pasa a ser la peor y el primero es «Automatizar el cierre». La suma sin descontar y el VAN a tasa baja favorecen lo tardío; la TIR y la recuperación favorecen lo temprano.',
                       note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-537
+# ---------------------------------------------------------------- SE-P44-C009
 def se453_propio_nube_y_equilibrio() -> Fig:
     return case_cards('Propio o nube, y cuántas personas hacen falta',
                       'Cinco preguntas sobre servidores propios frente a nube como tarjetas: el cruce llega en el mes 33 sin descuento y en el 39 con una tasa mensual de 0,8 por ciento, el equilibrio es de 6 250 personas usuarias con márgenes de −86,7, 0, 30 y 63,3 por ciento, y alcanzarlo en 12 meses tiene probabilidad 0, 52,5 y 99,3 por ciento desde 2 000, 4 000 y 6 000.',
@@ -103,7 +103,7 @@ def se453_propio_nube_y_equilibrio() -> Fig:
                       note='Descontar retrasa seis meses el cruce, porque la inversión inicial pesa más que las cuotas futuras. El equilibrio de 6 250 personas separa a un servicio que pierde de uno que gana, pero alcanzarlo en un año es casi imposible desde 2 000 personas y casi seguro desde 6 000.',
                       note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-538
+# ---------------------------------------------------------------- SE-P44-C010
 def se454_entrevistas_y_eleccion() -> Fig:
     return grouped_bars('Qué eligen las entrevistas',
                         'Barras horizontales con la fracción de lo alcanzable que logra cada procedimiento de selección entre 10 candidaturas: una conversación libre 61,6 por ciento, tres libres 71,2, una entrevista estructurada 80,9, tres estructuradas 91,1 y elegir al azar 0, con habilidad media de la persona elegida de 0,95, 1,10, 1,25, 1,41 y 0.',
@@ -113,7 +113,7 @@ def se454_entrevistas_y_eleccion() -> Fig:
                         note='Entre paréntesis, la habilidad media de la persona elegida. Añadir entrevistadoras ayuda, pero menos que estructurar: una estructurada (80,9 %) supera a tres libres (71,2 %), porque el halo compartido no se promedia.',
                         note_kind='gold', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-538
+# ---------------------------------------------------------------- SE-P44-C010
 def se454_verificador_de_portafolio() -> Fig:
     return stacked_bars('Qué comprueba un verificador de portafolio',
                         'Barras horizontales apiladas con las reglas cumplidas de seis por cuatro entradas sintéticas de portafolio: con evidencia 6, a medias 2 (faltan comando, límite, decisión con alternativa y versión), de adjetivos 0 y con relleno 6 sin tener sustancia.',
@@ -123,7 +123,7 @@ def se454_verificador_de_portafolio() -> Fig:
                         note='A la entrada a medias le faltan comando, límite, decisión y alternativa, y versión; a la de adjetivos, todo. El verificador separa con claridad las dos entradas extremas y distingue la que tiene la estructura incompleta. La última barra es el límite: una entrada con cifras, un comando y un enlace inventados cumple las seis reglas.',
                         note_kind='coral', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-538
+# ---------------------------------------------------------------- SE-P44-C010
 def se454_defensa_por_profundidad() -> Fig:
     return grouped_bars('Qué impresión deja cada estrategia de defensa',
                         'Barras horizontales con el porcentaje de errores seguros detectados en una persona que responde seis preguntas de profundidad creciente: con conocimiento de nivel 2 defender todo con seguridad se descubre en 98,4 por ciento de los casos y declarar el límite en 0; con nivel 4, 87,1 y 0; las impresiones medias son −4,8, 2,3, 0,56 y 4,3.',
@@ -133,7 +133,7 @@ def se454_defensa_por_profundidad() -> Fig:
                         note='Entre paréntesis, la impresión media. Con conocimiento de nivel 4, defender todo deja una impresión cercana a cero; declarar el límite, de 4,3. Con nivel 2 la diferencia es mayor (−4,8 frente a 2,3), porque hay más preguntas en que inventar.',
                         note_kind='teal', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-539
+# ---------------------------------------------------------------- SE-P44-C011
 def se455_resultado_o_proceso() -> Fig:
     ns = [5, 10, 20, 50, 100]
     return line_chart('Cuántas decisiones hacen falta para distinguir a quien decide mejor',
@@ -143,7 +143,7 @@ def se455_resultado_o_proceso() -> Fig:
                       note='Con diez decisiones por persona, juzgar por resultados apenas supera el azar (57,6 %); incluso con cien decisiones, el 26 % de las veces se elige a la persona equivocada. Juzgar el proceso, aun con una auditoría imperfecta, acierta más con cualquier cantidad.',
                       note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-539
+# ---------------------------------------------------------------- SE-P44-C011
 def se455_cobertura_de_un_panel() -> Fig:
     return grouped_bars('Qué cobertura logra un panel',
                         'Barras agrupadas con 5 000 revisiones sintéticas de 30 modos de fallo en tres dominios: cuatro revisoras del mismo dominio cubren el 58 por ciento de media y 31,5 el dominio peor cubierto; dos y dos de dos dominios 67,2 y 39,8; una generalista y tres de dominios distintos 71,0 y 58,8; la misma composición con ejercicio previo al fallo 83,2 y 73,1.',
@@ -153,7 +153,7 @@ def se455_cobertura_de_un_panel() -> Fig:
                         note='La composición pesa más que el número de personas: cuatro del mismo dominio dejan un dominio con menos de un tercio cubierto, y una composición diversa lo sube a más de la mitad. El ejercicio previo al fallo suma otros doce puntos.',
                         note_kind='coral', foot=SINT)
 
-# ---------------------------------------------------------------- SE-539
+# ---------------------------------------------------------------- SE-P44-C011
 def se455_calibracion_y_brier() -> Fig:
     cs = [55, 65, 75, 85, 95]
     return line_chart('Qué dice la confianza declarada',
@@ -164,7 +164,7 @@ def se455_calibracion_y_brier() -> Fig:
                       note='La línea gris es la calibración perfecta: acierta lo que declara. La calibrada declara 95 % y acierta alrededor de 94 %; la sobreconfiada, con la misma declaración, acierta 74 %. La diferencia es invisible mientras nadie contrasta las probabilidades con los resultados.',
                       note_kind='teal', foot=SINT)
 
-# ---------------------------------------------------------------- SE-540
+# ---------------------------------------------------------------- SE-P44-C012
 def se456_verificador_de_dossier() -> Fig:
     return case_cards('Qué detecta el verificador',
                       'Seis variantes sintéticas de un dossier verificadas por un script como tarjetas: la completa no tiene defectos, la sin límites se detecta por tener menos de tres, la afirmación sin evidencia en C5, la evidencia alterada en C2, la evidencia borrada en C3, y la cifra distinta se detecta por el conflicto en el costo a cinco años pero no por la guardia de cinco o seis personas.',
@@ -177,7 +177,7 @@ def se456_verificador_de_dossier() -> Fig:
                       note='Cada variante tiene un defecto distinto y el verificador lo señala con la afirmación o el archivo exactos. La última tarjeta muestra el límite: se introdujeron dos incoherencias y se detectó una; la otra (personas de guardia, 5 en riesgos y 6 en el README) no se vio porque la cifra del README no estaba etiquetada.',
                       note_kind='gold', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-540
+# ---------------------------------------------------------------- SE-P44-C012
 def se456_probabilidad_de_ser_vista() -> Fig:
     ns = [3, 5, 8, 12]
     return line_chart('Cuánto se encuentra al muestrear',
@@ -188,7 +188,7 @@ def se456_probabilidad_de_ser_vista() -> Fig:
                       note='Una sola afirmación sin respaldo entre treinta supera el 25 % de probabilidad de ser vista solo si se inspeccionan ocho. Para encontrar con 80 % un problema de tres afirmaciones hay que inspeccionar doce.',
                       note_kind='coral', foot=EJEC)
 
-# ---------------------------------------------------------------- SE-540
+# ---------------------------------------------------------------- SE-P44-C012
 def se456_hora_de_revision() -> Fig:
     return percentile_intervals('Cuántas afirmaciones se comprueban en una hora',
                                 'Rangos de las afirmaciones comprobadas en 5 000 revisiones simuladas de 60 minutos sobre un dossier de 30 afirmaciones: sin trazabilidad 5,7 de media, entre 4 y 7 en los percentiles 10 y 90; con una tabla de afirmación, evidencia y huella 21,7, entre 19 y 24.',
@@ -198,22 +198,22 @@ def se456_hora_de_revision() -> Fig:
                                 note_kind='teal', foot=EJEC)
 
 FIGURES = {
-    "se-535-pesos-y-ganador.svg": se451_pesos_y_ganador,
-    "se-535-comprar-o-construir.svg": se451_comprar_o_construir,
-    "se-535-cadena-de-disponibilidad.svg": se451_cadena_de_disponibilidad,
-    "se-536-licencias-y-politica.svg": se452_licencias_y_politica,
-    "se-536-firma-de-origen.svg": se452_firma_de_origen,
-    "se-536-costo-del-patron-oscuro.svg": se452_costo_del_patron_oscuro,
-    "se-537-orden-y-costo-de-demora.svg": se453_orden_y_costo_de_demora,
-    "se-537-valor-presente-y-orden.svg": se453_valor_presente_y_orden,
-    "se-537-propio-nube-y-equilibrio.svg": se453_propio_nube_y_equilibrio,
-    "se-538-entrevistas-y-eleccion.svg": se454_entrevistas_y_eleccion,
-    "se-538-verificador-de-portafolio.svg": se454_verificador_de_portafolio,
-    "se-538-defensa-por-profundidad.svg": se454_defensa_por_profundidad,
-    "se-539-resultado-o-proceso.svg": se455_resultado_o_proceso,
-    "se-539-cobertura-de-un-panel.svg": se455_cobertura_de_un_panel,
-    "se-539-calibracion-y-brier.svg": se455_calibracion_y_brier,
-    "se-540-verificador-de-dossier.svg": se456_verificador_de_dossier,
-    "se-540-probabilidad-de-ser-vista.svg": se456_probabilidad_de_ser_vista,
-    "se-540-hora-de-revision.svg": se456_hora_de_revision,
+    "se-p44-c007-pesos-y-ganador.svg": se451_pesos_y_ganador,
+    "se-p44-c007-comprar-o-construir.svg": se451_comprar_o_construir,
+    "se-p44-c007-cadena-de-disponibilidad.svg": se451_cadena_de_disponibilidad,
+    "se-p44-c008-licencias-y-politica.svg": se452_licencias_y_politica,
+    "se-p44-c008-firma-de-origen.svg": se452_firma_de_origen,
+    "se-p44-c008-costo-del-patron-oscuro.svg": se452_costo_del_patron_oscuro,
+    "se-p44-c009-orden-y-costo-de-demora.svg": se453_orden_y_costo_de_demora,
+    "se-p44-c009-valor-presente-y-orden.svg": se453_valor_presente_y_orden,
+    "se-p44-c009-propio-nube-y-equilibrio.svg": se453_propio_nube_y_equilibrio,
+    "se-p44-c010-entrevistas-y-eleccion.svg": se454_entrevistas_y_eleccion,
+    "se-p44-c010-verificador-de-portafolio.svg": se454_verificador_de_portafolio,
+    "se-p44-c010-defensa-por-profundidad.svg": se454_defensa_por_profundidad,
+    "se-p44-c011-resultado-o-proceso.svg": se455_resultado_o_proceso,
+    "se-p44-c011-cobertura-de-un-panel.svg": se455_cobertura_de_un_panel,
+    "se-p44-c011-calibracion-y-brier.svg": se455_calibracion_y_brier,
+    "se-p44-c012-verificador-de-dossier.svg": se456_verificador_de_dossier,
+    "se-p44-c012-probabilidad-de-ser-vista.svg": se456_probabilidad_de_ser_vista,
+    "se-p44-c012-hora-de-revision.svg": se456_hora_de_revision,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **refactor** es un cambio de estructura que conserva el comportamiento, hecho con todas las pruebas en verde (`SE-542`).
+Un **refactor** es un cambio de estructura que conserva el comportamiento, hecho con todas las pruebas en verde (`SE-P45-C002`).
 
 ## Por qué importa
 
@@ -22,4 +22,4 @@ Mezclar refactor con cambios de comportamiento en un mismo cambio; refactorizar 
 
 ## Límites y cuándo no aplica
 
-`SE-542` señala que la afirmación de que TDD «produce mejor diseño» es donde los profesionales discrepan, y que la clase no mide ese efecto. Sin pruebas de caracterización, en código heredado, el refactor se hace después de fijar el comportamiento actual.
+`SE-P45-C002` señala que la afirmación de que TDD «produce mejor diseño» es donde los profesionales discrepan, y que la clase no mide ese efecto. Sin pruebas de caracterización, en código heredado, el refactor se hace después de fijar el comportamiento actual.

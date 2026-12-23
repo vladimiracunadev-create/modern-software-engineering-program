@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **espacio de estados** es el conjunto de todas las situaciones parciales por las que puede pasar la resolución de un problema, organizado como un grafo: en `SE-092`, **cada nodo representa una decisión parcial y cada arista una elección**. Antes de programar una búsqueda se define el **estado**, las **acciones** posibles, el **objetivo** y qué hace a un estado **inválido**. El backtracking y otras exploraciones recorren este espacio sin construirlo entero en memoria; existe como una forma de pensar el problema.
+El **espacio de estados** es el conjunto de todas las situaciones parciales por las que puede pasar la resolución de un problema, organizado como un grafo: en `SE-P07-C008`, **cada nodo representa una decisión parcial y cada arista una elección**. Antes de programar una búsqueda se define el **estado**, las **acciones** posibles, el **objetivo** y qué hace a un estado **inválido**. El backtracking y otras exploraciones recorren este espacio sin construirlo entero en memoria; existe como una forma de pensar el problema.
 
 ## Por qué importa
 
@@ -21,7 +21,7 @@ El tamaño del espacio suele ser exponencial en el número de decisiones. Lo que
 
 ## Ejemplo
 
-En `SE-092`, el orden de resolución de casos con dependencias se modela así (ilustración):
+En `SE-P07-C008`, el orden de resolución de casos con dependencias se modela así (ilustración):
 
 ```text
 estado:      (casos ya resueltos, caso pendiente actual)
@@ -41,4 +41,4 @@ Si el resultado depende solo de **qué** casos están resueltos y no del orden e
 
 ## Límites y cuándo no aplica
 
-La exploración exacta puede seguir siendo intratable (`SE-092`): modelar bien el espacio no reduce su tamaño si no hay estados repetidos ni poda eficaz. Cuando el espacio es continuo o no se puede enumerar, otros métodos (optimización, aproximación) son más apropiados. Modelar un problema trivial como un grafo de estados puede ser más formal de lo necesario; la técnica se justifica cuando hay decisiones encadenadas.
+La exploración exacta puede seguir siendo intratable (`SE-P07-C008`): modelar bien el espacio no reduce su tamaño si no hay estados repetidos ni poda eficaz. Cuando el espacio es continuo o no se puede enumerar, otros métodos (optimización, aproximación) son más apropiados. Modelar un problema trivial como un grafo de estados puede ser más formal de lo necesario; la técnica se justifica cuando hay decisiones encadenadas.

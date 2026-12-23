@@ -2,7 +2,7 @@
 
 ## Definición
 
-Decir que un **índice es una proyección** es afirmar, con `SE-093`, que **todo índice duplica una vista derivada de los datos** y por eso **puede quedar desincronizado**. El índice no es la fuente de verdad: es una copia organizada para responder rápido a cierta consulta (por ejemplo, ordenada por una columna). La palabra «proyección» expresa que contiene una parte o una reorganización de la información original, calculada a partir de ella. Es un enfoque del programa para hablar de índices, no un término normalizado.
+Decir que un **índice es una proyección** es afirmar, con `SE-P07-C009`, que **todo índice duplica una vista derivada de los datos** y por eso **puede quedar desincronizado**. El índice no es la fuente de verdad: es una copia organizada para responder rápido a cierta consulta (por ejemplo, ordenada por una columna). La palabra «proyección» expresa que contiene una parte o una reorganización de la información original, calculada a partir de ella. Es un enfoque del programa para hablar de índices, no un término normalizado.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Los índices aceleran las consultas, y es fácil olvidar que tienen un costo y u
 
 ## Cómo funciona
 
-Para que un índice sea de fiar, tres cosas deben estar definidas (`SE-093`):
+Para que un índice sea de fiar, tres cosas deben estar definidas (`SE-P07-C009`):
 
 - **Quién lo actualiza:** el propio motor de la base de datos (en un índice de base de datos, de forma transaccional), o el código de la aplicación (en un índice en memoria que mantiene el programa). Si lo mantiene el código, cada ruta de escritura debe pasar por el mismo punto.
 - **Cómo se reconstruye:** como es derivado, siempre debe poder recrearse desde los datos. Si no, un error no tiene remedio.
@@ -30,7 +30,7 @@ def test_indice_equivale_a_escaneo(casos, indice):
         assert por_indice == por_escaneo
 ```
 
-`SE-093` documenta además un síntoma asociado: la consulta sigue lenta tras crear el índice porque la selectividad es baja o el planificador no lo usa; se lee `EXPLAIN QUERY PLAN` y se mide con y sin índice. El índice puede existir y no usarse: crearlo no basta.
+`SE-P07-C009` documenta además un síntoma asociado: la consulta sigue lenta tras crear el índice porque la selectividad es baja o el planificador no lo usa; se lee `EXPLAIN QUERY PLAN` y se mide con y sin índice. El índice puede existir y no usarse: crearlo no basta.
 
 ## Errores y confusiones comunes
 
@@ -41,4 +41,4 @@ def test_indice_equivale_a_escaneo(casos, indice):
 
 ## Límites y cuándo no aplica
 
-Una garantía teórica no predice constantes, asignaciones ni la distribución real de los datos (`SE-093`). Para tablas pequeñas, un escaneo completo es más rápido que consultar un índice. Si la carga es de muchas escrituras y pocas lecturas, el costo de mantener el índice puede superar su beneficio. En bases de datos que mantienen los índices transaccionalmente, el riesgo de desincronización es menor, pero el costo de espacio y de escritura sigue ahí.
+Una garantía teórica no predice constantes, asignaciones ni la distribución real de los datos (`SE-P07-C009`). Para tablas pequeñas, un escaneo completo es más rápido que consultar un índice. Si la carga es de muchas escrituras y pocas lecturas, el costo de mantener el índice puede superar su beneficio. En bases de datos que mantienen los índices transaccionalmente, el riesgo de desincronización es menor, pero el costo de espacio y de escritura sigue ahí.

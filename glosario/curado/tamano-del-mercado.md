@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **tamaño del mercado** es la estimación de cuántas personas o cuánto dinero hay detrás de un segmento, con el método y los rangos usados a la vista (SE-126). No es una cifra dada: es una estimación con supuestos, y por eso debe publicarse siempre con su rango.
+El **tamaño del mercado** es la estimación de cuántas personas o cuánto dinero hay detrás de un segmento, con el método y los rangos usados a la vista (SE-P10-C006). No es una cifra dada: es una estimación con supuestos, y por eso debe publicarse siempre con su rango.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Estimar con «el 1 % de un mercado grande» esconde una incertidumbre que cambia
 
 ## Cómo funciona
 
-SE-126 describe **dos maneras de estimar**. **Arriba-abajo** parte de un total (personas en el sector) y aplica una cuota; es rápida y se apoya en un porcentaje que nadie ha observado («si capturamos el 1 %»). **Abajo-arriba** parte de lo que se puede alcanzar con un canal concreto, aplica una conversión y un precio, y se parece a un plan de ventas; multiplica tres incertidumbres (alcance, conversión, precio) y por eso su rango es ancho.
+SE-P10-C006 describe **dos maneras de estimar**. **Arriba-abajo** parte de un total (personas en el sector) y aplica una cuota; es rápida y se apoya en un porcentaje que nadie ha observado («si capturamos el 1 %»). **Abajo-arriba** parte de lo que se puede alcanzar con un canal concreto, aplica una conversión y un precio, y se parece a un plan de ventas; multiplica tres incertidumbres (alcance, conversión, precio) y por eso su rango es ancho.
 
 **Ninguna da «el» tamaño**: ambas dan rangos que dependen de sus supuestos. Contrastarlas es útil: si el arriba-abajo da 10.000 personas y el abajo-arriba, 300, la diferencia señala que alguno de los supuestos es muy optimista y dónde investigar.
 
@@ -18,7 +18,7 @@ La regla de la plataforma de entregas es que el tamaño de cada segmento se cons
 
 ## Ejemplo
 
-Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha observado). Abajo-arriba: 2 departamentos con los que ya se trabaja × entre 15 y 40 docentes × conversión entre 20 % y 60 % = entre 6 y 48 docentes. El rango del segundo es honesto y alcanzable; el primero ilustra el peligro de la cuota imaginaria. (Cálculo propio para ilustrar los dos métodos de SE-126.)
+Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha observado). Abajo-arriba: 2 departamentos con los que ya se trabaja × entre 15 y 40 docentes × conversión entre 20 % y 60 % = entre 6 y 48 docentes. El rango del segundo es honesto y alcanzable; el primero ilustra el peligro de la cuota imaginaria. (Cálculo propio para ilustrar los dos métodos de SE-P10-C006.)
 
 ## Errores y confusiones comunes
 
@@ -29,4 +29,4 @@ Arriba-abajo: 40.000 docentes en el país × 1 % = 400 (pero ese 1 % nadie lo ha
 
 ## Límites y cuándo no aplica
 
-Para mercados nuevos no hay datos de base; las estimaciones son especulativas. El tamaño no dice si el segmento pagaría ni si se puede alcanzar. Las cifras de SE-126 son supuestos del autor que muestran el método.
+Para mercados nuevos no hay datos de base; las estimaciones son especulativas. El tamaño no dice si el segmento pagaría ni si se puede alcanzar. Las cifras de SE-P10-C006 son supuestos del autor que muestran el método.

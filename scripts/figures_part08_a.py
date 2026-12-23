@@ -1,4 +1,4 @@
-"""Figures for SE-097 to SE-108 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
+"""Figures for SE-P08-C001 to SE-P08-C012 (values measured with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
 from __future__ import annotations
 
 from figure_kit import Fig, _kit_finish, _kit_start, grouped_bars, heatmap, timeline
@@ -10,7 +10,7 @@ M = "Medido con CPython 3.12.9 en Windows 11 (ruff 0.15.20, mypy 2.1.0); los tie
 S = "Medido con CPython 3.12.9 en Windows 11; Linux (WSL2, CPython 3.12.3) donde se indica."
 
 
-# ---------------------------------------------------------------- SE-097
+# ---------------------------------------------------------------- SE-P08-C001
 def se097_intercambio() -> Fig:
     return grouped_bars(
         'Un intercambio LSP real con ruff server',
@@ -50,7 +50,7 @@ def se097_tolerancia() -> Fig:
         note='Un editor trabaja casi siempre con código incompleto. Por eso los servidores usan analizadores tolerantes a errores y actualizaciones incrementales; la biblioteca estándar es un compilador, no un servicio interactivo.', note_kind='gold', foot=M)
 
 
-# ---------------------------------------------------------------- SE-098
+# ---------------------------------------------------------------- SE-P08-C002
 def se098_sesion() -> Fig:
     return chain(
         'Una sesión de pdb guionada',
@@ -78,7 +78,7 @@ def se098_breakpoint() -> Fig:
         note='Un breakpoint() olvidado en el código es un defecto: puede colgar un proceso sin terminal. La política es una regla de revisión y una variable de entorno de entornos no interactivos.', note_kind='gold', foot=S)
 
 
-# ---------------------------------------------------------------- SE-099
+# ---------------------------------------------------------------- SE-P08-C003
 def se099_cprofile() -> Fig:
     items = [("Carga sin perfilar", 27.4, "teal", "27,4 ms"), ("Con cProfile", 132.5, "coral", "132,5 ms · 4,8×")]
     return bars("El perfilador determinista altera la carga", "Barras con el tiempo de una carga con 1 200 018 llamadas: 27,4 milisegundos sin perfilar y 132,5 milisegundos con cProfile, 4,8 veces más.",
@@ -101,7 +101,7 @@ def se099_muestreo() -> Fig:
         note='Con 30 muestras en total la precisión es baja: el muestreo señala dónde se gasta el tiempo con un margen amplio. Perturba mucho menos (+7 % frente a 4,8×), a cambio de menos detalle y de funciones rápidas que pueden no aparecer.', note_kind='gold', foot=S)
 
 
-# ---------------------------------------------------------------- SE-100
+# ---------------------------------------------------------------- SE-P08-C004
 def se100_matriz() -> Fig:
     return heatmap(
         'Qué detecta cada herramienta',
@@ -136,7 +136,7 @@ def se100_formato() -> Fig:
     return out
 
 
-# ---------------------------------------------------------------- SE-101
+# ---------------------------------------------------------------- SE-P08-C005
 def se101_orden() -> Fig:
     return timeline(
         'El estado oculto de un cuaderno',
@@ -163,7 +163,7 @@ def se101_exploracion() -> Fig:
         labels=["", ""], note='La exploración es valiosa si termina en un artefacto que otra persona pueda ejecutar de arriba abajo. Lo explorado en una sesión sin registro es una conjetura, no evidencia.', note_kind='gold', foot=S)
 
 
-# ---------------------------------------------------------------- SE-102
+# ---------------------------------------------------------------- SE-P08-C006
 def se102_arranque() -> Fig:
     items = [("Windows, arranque normal", 127, "gold", "127 ms"), ("Windows, -I -S", 63, "teal", "63 ms"),
              ("Linux (WSL2), arranque normal", 31, "gold", "31 ms"), ("Linux (WSL2), -I -S", 19, "teal", "19 ms")]
@@ -195,7 +195,7 @@ def se102_versiones() -> Fig:
     return out
 
 
-# ---------------------------------------------------------------- SE-103
+# ---------------------------------------------------------------- SE-P08-C007
 def se103_tamano() -> Fig:
     return grouped_bars(
         'Crear un entorno virtual cuesta lo que se instala',
@@ -233,7 +233,7 @@ def se103_paquete() -> Fig:
         note='Se instaló una rueda construida localmente, sin red. La reproducibilidad del entorno depende de poder instalar los mismos archivos exactos, no de la versión escrita en un archivo de requisitos.', note_kind='gold', foot=S)
 
 
-# ---------------------------------------------------------------- SE-104
+# ---------------------------------------------------------------- SE-P08-C008
 def se104_estado() -> Fig:
     return grouped_bars(
         'Qué se midió con el motor en marcha',
@@ -266,7 +266,7 @@ def se104_desechable() -> Fig:
         note='Más aislamiento no es mejor por defecto: cuesta tiempo y recursos. Se elige el nivel que cubre el riesgo (dependencias, herramientas o sistema operativo) y se declara el resto.', note_kind='gold', foot="El costo de la máquina virtual no se midió; 314 ms es crear, no arrancar, un contenedor.")
 
 
-# ---------------------------------------------------------------- SE-105
+# ---------------------------------------------------------------- SE-P08-C009
 def se105_ddmin() -> Fig:
     return chain(
         'Reducir un caso hasta lo esencial',
@@ -291,7 +291,7 @@ def se105_pasos() -> Fig:
                 items, 1.3, "Elegir la estrategia cambia el costo en órdenes de magnitud. El conteo de pruebas es reproducible; el tiempo de cada prueba depende de lo que se ejecute.", label_w=290, foot=S)
 
 
-# ---------------------------------------------------------------- SE-106
+# ---------------------------------------------------------------- SE-P08-C010
 def se106_contraste() -> Fig:
     return grouped_bars(
         'Contraste calculado con la fórmula de WCAG',
@@ -318,7 +318,7 @@ def se106_latencia() -> Fig:
                 items, 0.9, "La herramienta debe responder dentro del ritmo de la persona. Con 5 ms la ayuda es continua; con 351 ms es perceptible; con 432 ms por pulsación, inutilizable. Una herramienta lenta se vuelve una herramienta que se desactiva.", label_w=330, foot=M)
 
 
-# ---------------------------------------------------------------- SE-107
+# ---------------------------------------------------------------- SE-P08-C011
 def se107_flujo() -> Fig:
     return chain(
         'Diagnosticar un fallo desconocido: la secuencia',
@@ -359,7 +359,7 @@ def se107_limites() -> Fig:
     return out
 
 
-# ---------------------------------------------------------------- SE-108
+# ---------------------------------------------------------------- SE-P08-C012
 def se108_inventario() -> Fig:
     return chain(
         'Inventario de un entorno autocontenido',
@@ -402,40 +402,40 @@ def se108_aceptacion() -> Fig:
 
 
 FIGURES = {
-    "se-097-intercambio-lsp.svg": se097_intercambio,
-    "se-097-capacidades-declaradas.svg": se097_capacidades,
-    "se-097-codigo-roto-y-latencia.svg": se097_tolerancia,
-    "se-098-sesion-pdb.svg": se098_sesion,
-    "se-098-costo-de-observar.svg": se098_costo,
-    "se-098-breakpoint-olvidado.svg": se098_breakpoint,
-    "se-099-costo-de-cprofile.svg": se099_cprofile,
-    "se-099-costo-de-tracemalloc.svg": se099_memoria,
-    "se-099-perfil-por-muestreo.svg": se099_muestreo,
-    "se-100-que-detecta-cada-herramienta.svg": se100_matriz,
-    "se-100-velocidad-de-analisis.svg": se100_velocidad,
-    "se-100-formato-y-reglas.svg": se100_formato,
-    "se-101-estado-oculto.svg": se101_orden,
-    "se-101-tamano-del-ipynb.svg": se101_json,
-    "se-101-de-la-exploracion-al-codigo.svg": se101_exploracion,
-    "se-102-arranque-del-interprete.svg": se102_arranque,
-    "se-102-que-python-se-ejecuta.svg": se102_resolucion,
-    "se-102-versiones-medidas.svg": se102_versiones,
-    "se-103-costo-del-entorno.svg": se103_tamano,
-    "se-103-como-se-aisla.svg": se103_cfg,
-    "se-103-instalacion-local.svg": se103_paquete,
-    "se-104-lo-verificado.svg": se104_estado,
-    "se-104-anatomia-devcontainer.svg": se104_config,
-    "se-104-niveles-de-aislamiento.svg": se104_desechable,
-    "se-105-reduccion-de-casos.svg": se105_ddmin,
-    "se-105-biseccion-de-64-commits.svg": se105_bisect,
-    "se-105-pruebas-por-estrategia.svg": se105_pasos,
-    "se-106-contraste-wcag.svg": se106_contraste,
-    "se-106-temas-del-editor.svg": se106_tema,
-    "se-106-presupuesto-de-latencia.svg": se106_latencia,
-    "se-107-secuencia-de-diagnostico.svg": se107_flujo,
-    "se-107-registro-de-hipotesis.svg": se107_hipotesis,
-    "se-107-condiciones-de-cada-tecnica.svg": se107_limites,
-    "se-108-inventario-del-entorno.svg": se108_inventario,
-    "se-108-hash-de-la-rueda.svg": se108_hash,
-    "se-108-criterios-de-aceptacion.svg": se108_aceptacion,
+    "se-p08-c001-intercambio-lsp.svg": se097_intercambio,
+    "se-p08-c001-capacidades-declaradas.svg": se097_capacidades,
+    "se-p08-c001-codigo-roto-y-latencia.svg": se097_tolerancia,
+    "se-p08-c002-sesion-pdb.svg": se098_sesion,
+    "se-p08-c002-costo-de-observar.svg": se098_costo,
+    "se-p08-c002-breakpoint-olvidado.svg": se098_breakpoint,
+    "se-p08-c003-costo-de-cprofile.svg": se099_cprofile,
+    "se-p08-c003-costo-de-tracemalloc.svg": se099_memoria,
+    "se-p08-c003-perfil-por-muestreo.svg": se099_muestreo,
+    "se-p08-c004-que-detecta-cada-herramienta.svg": se100_matriz,
+    "se-p08-c004-velocidad-de-analisis.svg": se100_velocidad,
+    "se-p08-c004-formato-y-reglas.svg": se100_formato,
+    "se-p08-c005-estado-oculto.svg": se101_orden,
+    "se-p08-c005-tamano-del-ipynb.svg": se101_json,
+    "se-p08-c005-de-la-exploracion-al-codigo.svg": se101_exploracion,
+    "se-p08-c006-arranque-del-interprete.svg": se102_arranque,
+    "se-p08-c006-que-python-se-ejecuta.svg": se102_resolucion,
+    "se-p08-c006-versiones-medidas.svg": se102_versiones,
+    "se-p08-c007-costo-del-entorno.svg": se103_tamano,
+    "se-p08-c007-como-se-aisla.svg": se103_cfg,
+    "se-p08-c007-instalacion-local.svg": se103_paquete,
+    "se-p08-c008-lo-verificado.svg": se104_estado,
+    "se-p08-c008-anatomia-devcontainer.svg": se104_config,
+    "se-p08-c008-niveles-de-aislamiento.svg": se104_desechable,
+    "se-p08-c009-reduccion-de-casos.svg": se105_ddmin,
+    "se-p08-c009-biseccion-de-64-commits.svg": se105_bisect,
+    "se-p08-c009-pruebas-por-estrategia.svg": se105_pasos,
+    "se-p08-c010-contraste-wcag.svg": se106_contraste,
+    "se-p08-c010-temas-del-editor.svg": se106_tema,
+    "se-p08-c010-presupuesto-de-latencia.svg": se106_latencia,
+    "se-p08-c011-secuencia-de-diagnostico.svg": se107_flujo,
+    "se-p08-c011-registro-de-hipotesis.svg": se107_hipotesis,
+    "se-p08-c011-condiciones-de-cada-tecnica.svg": se107_limites,
+    "se-p08-c012-inventario-del-entorno.svg": se108_inventario,
+    "se-p08-c012-hash-de-la-rueda.svg": se108_hash,
+    "se-p08-c012-criterios-de-aceptacion.svg": se108_aceptacion,
 }

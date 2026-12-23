@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **cambio incompatible** es el que puede hacer fallar o cambiar el resultado de un cliente que seguía el contrato (`SE-474`).
+Un **cambio incompatible** es el que puede hacer fallar o cambiar el resultado de un cliente que seguía el contrato (`SE-P39-C006`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Quien publica una biblioteca o una API promete a quien depende de ella; el versi
 
 ## Cómo funciona
 
-`SE-474`: el **versionado semántico** asigna significado a los tres números: el **mayor** sube cuando hay cambios incompatibles de la API pública, el **menor** cuando se añade funcionalidad compatible y el **parche** cuando se corrige un error sin cambiar la API. Quien depende puede escribir rangos (`>=1.4,<2`) y automatizar actualizaciones menores. Su debilidad: la compatibilidad se declara, no se comprueba, y un cambio de comportamiento con la firma intacta rompe clientes sin que el número lo anuncie.
+`SE-P39-C006`: el **versionado semántico** asigna significado a los tres números: el **mayor** sube cuando hay cambios incompatibles de la API pública, el **menor** cuando se añade funcionalidad compatible y el **parche** cuando se corrige un error sin cambiar la API. Quien depende puede escribir rangos (`>=1.4,<2`) y automatizar actualizaciones menores. Su debilidad: la compatibilidad se declara, no se comprueba, y un cambio de comportamiento con la firma intacta rompe clientes sin que el número lo anuncie.
 
 ## Ejemplo
 

@@ -61,11 +61,11 @@ ejecutar un escáner de datos sensibles con tres reglas sobre 240 mensajes, comp
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las simulaciones (muestreo, calibración, requisitos, memoria, presupuesto, aceptación, selección, umbral de un revisor, tamaño de una eval, juez, flujos, potencia, compuertas y reversión) son de tiempo virtual o de recuento: las salidas de los experimentos con semilla fueron idénticas en ambos sistemas, cifra por cifra, y no dependen del orden de iteración de los conjuntos. Hay ejecuciones de código real sobre datos sintéticos: una recuperación BM25 implementada con la biblioteca estándar, `difflib` sobre un archivo generado, `ast` sobre un andamiaje, ocho mutantes de una función, `doctest` sobre módulos escritos en una carpeta temporal, SQLite en memoria, un validador por capas, un detector de contradicciones, un escáner de tres reglas, dos técnicas de detección de patrones inseguros, un cálculo de huellas de código y una bitácora encadenada con `hashlib` atacada de cinco maneras. No hay lecturas de reloj en ninguna medición.
 
-Los experimentos son: el muestreo de cinco respuestas candidatas, la calibración de 1 000 preguntas y los conjuntos de ocho archivos que caben en cuatro ventanas (`SE-553`); la probabilidad de cumplir seis requisitos según cuántos se escriben, la validación por capas de 200 salidas y las instrucciones en conflicto (`SE-554`); fragmentos de 50 a 900 palabras sobre 240 documentos con BM25, una memoria con cuatro caducidades y un presupuesto de 3 000 tokens (`SE-555`); tres políticas de aceptación de 1 000 sugerencias, una edición de 2 líneas frente a un archivo regenerado de 124 y una traza de 467 pulsaciones (`SE-556`); la mejor de N alternativas con tres niveles de ruido, un andamiaje de 40 funciones y la brecha a producción (`SE-557`); ocho mutantes frente a dos suites, `doctest` sobre 30 funciones y la migración de 2 000 notas (`SE-558`); el umbral de un revisor sobre 400 cambios, cuatro versiones refactorizadas frente a la original y treinta explicaciones (`SE-559`); las 729 interpretaciones de una petición, 300 consultas con versiones mezcladas y archivos de instrucciones de 5 a 40 reglas (`SE-560`); el intervalo de Wilson para cinco tamaños, seis configuraciones por costo por solución aceptada y los sesgos de un juez (`SE-561`); 240 mensajes con tres reglas, 17 fragmentos con dos técnicas y el parecido con un corpus (`SE-562`); tres flujos sobre 200 tareas, el punto de equilibrio del flujo asistido y la potencia de dos diseños (`SE-563`); y una bitácora de seis pasos con cinco manipulaciones, cuatro compuertas y la reversión limpia (`SE-564`). El código está en `scripts/experiments_part46_a.py` y `scripts/experiments_part46_b.py`, y las figuras se calculan desde esos mismos módulos.
+Los experimentos son: el muestreo de cinco respuestas candidatas, la calibración de 1 000 preguntas y los conjuntos de ocho archivos que caben en cuatro ventanas (`SE-P46-C001`); la probabilidad de cumplir seis requisitos según cuántos se escriben, la validación por capas de 200 salidas y las instrucciones en conflicto (`SE-P46-C002`); fragmentos de 50 a 900 palabras sobre 240 documentos con BM25, una memoria con cuatro caducidades y un presupuesto de 3 000 tokens (`SE-P46-C003`); tres políticas de aceptación de 1 000 sugerencias, una edición de 2 líneas frente a un archivo regenerado de 124 y una traza de 467 pulsaciones (`SE-P46-C004`); la mejor de N alternativas con tres niveles de ruido, un andamiaje de 40 funciones y la brecha a producción (`SE-P46-C005`); ocho mutantes frente a dos suites, `doctest` sobre 30 funciones y la migración de 2 000 notas (`SE-P46-C006`); el umbral de un revisor sobre 400 cambios, cuatro versiones refactorizadas frente a la original y treinta explicaciones (`SE-P46-C007`); las 729 interpretaciones de una petición, 300 consultas con versiones mezcladas y archivos de instrucciones de 5 a 40 reglas (`SE-P46-C008`); el intervalo de Wilson para cinco tamaños, seis configuraciones por costo por solución aceptada y los sesgos de un juez (`SE-P46-C009`); 240 mensajes con tres reglas, 17 fragmentos con dos técnicas y el parecido con un corpus (`SE-P46-C010`); tres flujos sobre 200 tareas, el punto de equilibrio del flujo asistido y la potencia de dos diseños (`SE-P46-C011`); y una bitácora de seis pasos con cinco manipulaciones, cuatro compuertas y la reversión limpia (`SE-P46-C012`). El código está en `scripts/experiments_part46_a.py` y `scripts/experiments_part46_b.py`, y las figuras se calculan desde esos mismos módulos.
 
 Los parámetros (los logits de las respuestas candidatas, la distribución de la confianza, los tamaños de archivo, las probabilidades de cumplir un requisito con y sin instrucción, los seis tipos de defecto, el vocabulario del corpus, la tasa de cambio del 1 % diario, la tasa de acierto de las sugerencias, la curva de detección según el tamaño del diff, el ritmo de escritura, la distribución de calidad y el ruido del evaluador, los ocho mutantes, la mezcla de notas, las puntuaciones del revisor, las seis dimensiones de decisión, las tasas de éxito, los costos y las latencias de las configuraciones, los sesgos del juez, las plantillas de mensajes, los fragmentos de código, los tiempos de cada flujo, las probabilidades de cada compuerta y la tasa de defecto del 20 %) son supuestos del autor, y los resultados dependen de ellos. Que un voto de mayoría empeore a temperatura baja, que una suite copiada detecte 4 de 8 mutantes o que el flujo automatizado resulte más rápido en la simulación es consecuencia de cómo se construyeron los casos, no una propiedad medida de ninguna herramienta.
 
-Lo que **no se hizo**: no se llamó a ningún modelo de lenguaje, no se evaluó ningún asistente, agente, revisor automático, escáner, analizador ni juez de terceros, no se midió a ninguna persona ni equipo, y no se integró ningún cambio en ningún repositorio real; no se consultó ningún conjunto de evaluación público; no se usó recuperación por vectores ni ninguna base de datos distinta de SQLite en memoria; no hay firmas digitales, sellos de tiempo ni concurrencia real; no se probó macOS ni otras versiones de Python; las cadenas que simulan secretos se generan al azar al ejecutar y no son datos reales, y nada de lo dicho sobre protección de datos, propiedad intelectual o la Ley de IA es asesoría legal. Las citas de estudios (el experimento con Copilot, el ensayo de METR, el estudio de código inseguro) se atribuyen a su fuente y a su contexto, y ninguna se presenta como magnitud aplicable a un equipo concreto. El contenido sigue pendiente de revisión humana independiente. La ampliación de `SE-562` prueba un verificador de la ficha de un sistema de IA con 200 mutaciones sintéticas.
+Lo que **no se hizo**: no se llamó a ningún modelo de lenguaje, no se evaluó ningún asistente, agente, revisor automático, escáner, analizador ni juez de terceros, no se midió a ninguna persona ni equipo, y no se integró ningún cambio en ningún repositorio real; no se consultó ningún conjunto de evaluación público; no se usó recuperación por vectores ni ninguna base de datos distinta de SQLite en memoria; no hay firmas digitales, sellos de tiempo ni concurrencia real; no se probó macOS ni otras versiones de Python; las cadenas que simulan secretos se generan al azar al ejecutar y no son datos reales, y nada de lo dicho sobre protección de datos, propiedad intelectual o la Ley de IA es asesoría legal. Las citas de estudios (el experimento con Copilot, el ensayo de METR, el estudio de código inseguro) se atribuyen a su fuente y a su contexto, y ninguna se presenta como magnitud aplicable a un equipo concreto. El contenido sigue pendiente de revisión humana independiente. La ampliación de `SE-P46-C010` prueba un verificador de la ficha de un sistema de IA con 200 mutaciones sintéticas.
 
 ## Guía razonada clase por clase
 
@@ -73,81 +73,81 @@ El módulo de calificaciones mantiene un contrato, un conjunto de tareas y un pa
 
 ### Bloque 1 — Entender la herramienta y hablarle
 
-#### SE-553 — Capacidades y límites de los modelos generativos
+#### SE-P46-C001 — Capacidades y límites de los modelos generativos
 
 La seguridad de una respuesta no informa de su verdad, y lo delegable es lo comprobable. La clase muestrea cinco respuestas candidatas a cuatro temperaturas, mide la brecha entre confianza y acierto en 1 000 preguntas y calcula qué conjuntos de trabajo caben en cuatro ventanas.
 
-El estudiante entrega la política de «cuándo confío y cuándo compruebo». `SE-554` pregunta cómo se escribe el encargo para que la salida pueda comprobarse.
+El estudiante entrega la política de «cuándo confío y cuándo compruebo». `SE-P46-C002` pregunta cómo se escribe el encargo para que la salida pueda comprobarse.
 
-#### SE-554 — Prompting, instrucciones y criterios de salida
+#### SE-P46-C002 — Prompting, instrucciones y criterios de salida
 
 Un prompt es una especificación, y los requisitos no escritos se componen. La clase calcula la probabilidad de cumplir seis requisitos según cuántos se escriben, valida por capas 200 salidas defectuosas y calcula cuántas instrucciones aguanta un encargo sin contradecirse.
 
-El estudiante entrega el encargo de una tarea con su validador. `SE-555` pregunta de dónde sale la información que el encargo no puede contener.
+El estudiante entrega el encargo de una tarea con su validador. `SE-P46-C003` pregunta de dónde sale la información que el encargo no puede contener.
 
-#### SE-555 — Contexto, archivos, memoria y recuperación
+#### SE-P46-C003 — Contexto, archivos, memoria y recuperación
 
 Solo existe para el modelo lo que está en su ventana. La clase ejecuta una recuperación BM25 sobre 240 documentos con cuatro tamaños de fragmento, simula una memoria con cuatro caducidades y empaqueta fragmentos en un presupuesto por dos criterios.
 
-El estudiante entrega la política de contexto con su medición. `SE-556` pregunta cómo vuelve la salida al código.
+El estudiante entrega la política de contexto con su medición. `SE-P46-C004` pregunta cómo vuelve la salida al código.
 
 ### Bloque 2 — Trabajar con ella
 
-#### SE-556 — Autocompletado, chat, edición y generación
+#### SE-P46-C004 — Autocompletado, chat, edición y generación
 
 Cada modo pide una política de aceptación distinta. La clase compara tres políticas con 1 000 sugerencias, mide con `difflib` una edición dirigida frente a un archivo regenerado y cuenta las peticiones de una traza de 467 pulsaciones según el retardo.
 
-El estudiante entrega la política de modos y aceptación. `SE-557` pregunta qué hacer con la abundancia de alternativas.
+El estudiante entrega la política de modos y aceptación. `SE-P46-C005` pregunta qué hacer con la abundancia de alternativas.
 
-#### SE-557 — Prototipado, scaffolding y exploración de alternativas
+#### SE-P46-C005 — Prototipado, scaffolding y exploración de alternativas
 
 Explorar es barato y la ganadora decepciona. La clase mide la brecha entre la calidad medida y la real de la mejor de N alternativas, cuenta con `ast` las funciones de un andamiaje que se usan y estima el trabajo que separa un prototipo de producción.
 
-El estudiante entrega una exploración con criterios previos y registro de decisión. `SE-558` pregunta qué ocurre con lo que controla al código.
+El estudiante entrega una exploración con criterios previos y registro de decisión. `SE-P46-C006` pregunta qué ocurre con lo que controla al código.
 
-#### SE-558 — Generación de pruebas, documentación y migraciones
+#### SE-P46-C006 — Generación de pruebas, documentación y migraciones
 
 Un control derivado de lo que controla hereda su error. La clase ejecuta ocho mutantes contra una suite copiada y otra derivada de la especificación, mide qué detecta `doctest` y migra 2 000 notas en SQLite con y sin validación.
 
-El estudiante entrega los controles de función, documentación y datos con su medición. `SE-559` pregunta cómo se revisa con ayuda.
+El estudiante entrega los controles de función, documentación y datos con su medición. `SE-P46-C007` pregunta cómo se revisa con ayuda.
 
 ### Bloque 3 — Revisar y diseñar el contexto
 
-#### SE-559 — Revisión, refactorización y explicación asistidas
+#### SE-P46-C007 — Revisión, refactorización y explicación asistidas
 
 La ausencia de hallazgos mide la cobertura del revisor, no la corrección. La clase barre el umbral de un revisor sobre 400 cambios, calcula cuántas entradas distinguen cuatro versiones refactorizadas y contrasta treinta explicaciones con el código.
 
-El estudiante entrega el procedimiento de revisión con umbrales y generador de comparación. `SE-560` pregunta cómo se reduce la ambigüedad que hace falible la revisión.
+El estudiante entrega el procedimiento de revisión con umbrales y generador de comparación. `SE-P46-C008` pregunta cómo se reduce la ambigüedad que hace falible la revisión.
 
-#### SE-560 — Context engineering y reducción de ambigüedad
+#### SE-P46-C008 — Context engineering y reducción de ambigüedad
 
 La ambigüedad se cuenta y se reduce. La clase enumera las 729 interpretaciones de una petición, mide el efecto de filtrar por versión y detecta contradicciones en archivos de instrucciones de distinto tamaño.
 
-El estudiante entrega el contexto diseñado con su archivo de instrucciones. `SE-561` pregunta cómo se mide si funciona.
+El estudiante entrega el contexto diseñado con su archivo de instrucciones. `SE-P46-C009` pregunta cómo se mide si funciona.
 
 ### Bloque 4 — Medir y proteger
 
-#### SE-561 — Evals de exactitud, utilidad, costo y latencia
+#### SE-P46-C009 — Evals de exactitud, utilidad, costo y latencia
 
 Una diferencia pequeña en un conjunto pequeño es ruido. La clase calcula intervalos de Wilson para cinco tamaños, compara seis configuraciones por costo por solución aceptada y mide los sesgos de un juez automático.
 
-El estudiante entrega una eval con conjunto reservado, tamaño calculado y juez calibrado. `SE-562` pregunta qué se arriesga aunque la eval sea buena.
+El estudiante entrega una eval con conjunto reservado, tamaño calculado y juez calibrado. `SE-P46-C010` pregunta qué se arriesga aunque la eval sea buena.
 
-#### SE-562 — Privacidad, propiedad intelectual y código inseguro
+#### SE-P46-C010 — Privacidad, propiedad intelectual y código inseguro
 
 Un riesgo no se gestiona con una instrucción sino con un control. La clase ejecuta un escáner de tres reglas sobre 240 mensajes, compara texto y árbol sobre 17 fragmentos y mide el parecido literal y normalizado con un corpus. La ampliación presenta el Reglamento de IA de la UE y la norma ISO/IEC 42001 como obligaciones que el software debe poder evidenciar; la Parte 50, aún no publicada, desarrolla la gobernanza de IA.
 
-El estudiante entrega la clasificación de datos con sus controles. `SE-563` compara flujos completos con esos controles incluidos.
+El estudiante entrega la clasificación de datos con sus controles. `SE-P46-C011` compara flujos completos con esos controles incluidos.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-563 — Taller: comparar flujos manual, asistido y automatizado
+#### SE-P46-C011 — Taller: comparar flujos manual, asistido y automatizado
 
 Cada flujo ahorra tiempo y deja pasar más defectos. El taller simula 200 tareas con un intervalo bootstrap, halla el punto de equilibrio del flujo asistido y calcula cuántas tareas necesita un diseño pareado frente a uno con tareas distintas.
 
-El estudiante entrega el protocolo y el análisis comparativo. `SE-564` aplica el flujo elegido a un cambio real.
+El estudiante entrega el protocolo y el análisis comparativo. `SE-P46-C012` aplica el flujo elegido a un cambio real.
 
-#### SE-564 — Proyecto: cambio real con trazabilidad y revisión humana
+#### SE-P46-C012 — Proyecto: cambio real con trazabilidad y revisión humana
 
 La trazabilidad es un rastro verificable, no una conversación guardada. El proyecto encadena por hash una bitácora de seis pasos y la ataca de cinco maneras, combina cuatro compuertas y mide cuánto dura la ventana de reversión limpia.
 
@@ -157,18 +157,18 @@ El estudiante entrega un paquete con plan, bitácora anclada, diff mínimo, comp
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-553](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/) | Capacidades y límites de los modelos generativos | Entrega la política de «cuándo confío y cuándo compruebo» |
-| [SE-554](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-554-prompting-instrucciones-y-criterios-de-salida/) | Prompting, instrucciones y criterios de salida | Entrega el encargo de una tarea con su validador |
-| [SE-555](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-555-contexto-archivos-memoria-y-recuperacion/) | Contexto, archivos, memoria y recuperación | Entrega la política de contexto con su medición |
-| [SE-556](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-556-autocompletado-chat-edicion-y-generacion/) | Autocompletado, chat, edición y generación | Entrega la política de modos y aceptación |
-| [SE-557](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-557-prototipado-scaffolding-y-exploracion-de-alternativas/) | Prototipado, scaffolding y exploración de alternativas | Entrega una exploración con criterios previos y registro de decisión |
-| [SE-558](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-558-generacion-de-pruebas-documentacion-y-migraciones/) | Generación de pruebas, documentación y migraciones | Entrega los controles de función, documentación y datos con su medición |
-| [SE-559](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-559-revision-refactorizacion-y-explicacion-asistidas/) | Revisión, refactorización y explicación asistidas | Entrega el procedimiento de revisión con umbrales y generador de comparación |
-| [SE-560](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/) | Context engineering y reducción de ambigüedad | Entrega el contexto diseñado con su archivo de instrucciones |
-| [SE-561](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-561-evals-de-exactitud-utilidad-costo-y-latencia/) | Evals de exactitud, utilidad, costo y latencia | Entrega una eval con conjunto reservado, tamaño calculado y juez calibrado |
-| [SE-562](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-562-privacidad-propiedad-intelectual-y-codigo-inseguro/) | Privacidad, propiedad intelectual y código inseguro | Entrega la clasificación de datos con sus controles |
-| [SE-563](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-563-taller-comparar-flujos-manual-asistido-y-automatizado/) | Taller: comparar flujos manual, asistido y automatizado | Entrega el protocolo y el análisis comparativo |
-| [SE-564](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-564-proyecto-cambio-real-con-trazabilidad-y-revision-humana/) | Proyecto: cambio real con trazabilidad y revisión humana | Entrega un paquete con plan, bitácora anclada, diff mínimo, compuertas, revisión con nombre, ensayo de reversión y `LIMITES.md` |
+| [SE-P46-C001](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/) | Capacidades y límites de los modelos generativos | Entrega la política de «cuándo confío y cuándo compruebo» |
+| [SE-P46-C002](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c002-prompting-instrucciones-y-criterios-de-salida/) | Prompting, instrucciones y criterios de salida | Entrega el encargo de una tarea con su validador |
+| [SE-P46-C003](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c003-contexto-archivos-memoria-y-recuperacion/) | Contexto, archivos, memoria y recuperación | Entrega la política de contexto con su medición |
+| [SE-P46-C004](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c004-autocompletado-chat-edicion-y-generacion/) | Autocompletado, chat, edición y generación | Entrega la política de modos y aceptación |
+| [SE-P46-C005](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c005-prototipado-scaffolding-y-exploracion-de-alternativas/) | Prototipado, scaffolding y exploración de alternativas | Entrega una exploración con criterios previos y registro de decisión |
+| [SE-P46-C006](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c006-generacion-de-pruebas-documentacion-y-migraciones/) | Generación de pruebas, documentación y migraciones | Entrega los controles de función, documentación y datos con su medición |
+| [SE-P46-C007](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c007-revision-refactorizacion-y-explicacion-asistidas/) | Revisión, refactorización y explicación asistidas | Entrega el procedimiento de revisión con umbrales y generador de comparación |
+| [SE-P46-C008](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c008-context-engineering-y-reduccion-de-ambiguedad/) | Context engineering y reducción de ambigüedad | Entrega el contexto diseñado con su archivo de instrucciones |
+| [SE-P46-C009](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c009-evals-de-exactitud-utilidad-costo-y-latencia/) | Evals de exactitud, utilidad, costo y latencia | Entrega una eval con conjunto reservado, tamaño calculado y juez calibrado |
+| [SE-P46-C010](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c010-privacidad-propiedad-intelectual-y-codigo-inseguro/) | Privacidad, propiedad intelectual y código inseguro | Entrega la clasificación de datos con sus controles |
+| [SE-P46-C011](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c011-taller-comparar-flujos-manual-asistido-y-automatizado/) | Taller: comparar flujos manual, asistido y automatizado | Entrega el protocolo y el análisis comparativo |
+| [SE-P46-C012](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c012-proyecto-cambio-real-con-trazabilidad-y-revision-humana/) | Proyecto: cambio real con trazabilidad y revisión humana | Entrega un paquete con plan, bitácora anclada, diff mínimo, compuertas, revisión con nombre, ensayo de reversión y `LIMITES.md` |
 
 ## Fuentes
 

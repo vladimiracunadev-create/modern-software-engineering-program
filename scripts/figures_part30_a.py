@@ -1,4 +1,4 @@
-"""Figures for SE-361 to SE-366 (data engineering: runs of real CPython and SQLite code and seeded models over the Avisos case; Windows CPython 3.12.9, SQLite 3.45.3; no language model was invoked)."""
+"""Figures for SE-P30-C001 to SE-P30-C006 (data engineering: runs of real CPython and SQLite code and seeded models over the Avisos case; Windows CPython 3.12.9, SQLite 3.45.3; no language model was invoked)."""
 from __future__ import annotations
 
 from experiments_part30_b import series as daily_series
@@ -11,7 +11,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9 y SQLite 3.
 MODELO = "Modelo con parámetros del autor y semilla fija 45; muestra un mecanismo, no mide un sistema real."
 
 
-# ---------------------------------------------------------------- SE-361
+# ---------------------------------------------------------------- SE-P30-C001
 def se541_bytes_por_consulta() -> Fig:
     return grouped_bars(
         "Datos que debe tocar cada consulta sobre 200 000 pedidos guardados por filas en SQLite",
@@ -45,7 +45,7 @@ def se541_lectores_y_escritores() -> Fig:
         note_kind="gold", foot=EJEC, left_w=290, mid_w=270)
 
 
-# ---------------------------------------------------------------- SE-362
+# ---------------------------------------------------------------- SE-P30-C002
 def se542_politicas() -> Fig:
     return grouped_bars(
         "Eventos que cada política de ingesta deja fuera de su ventana, sobre 10 000 eventos con 3 % de llegadas tardías",
@@ -78,7 +78,7 @@ def se542_duplicados() -> Fig:
         note_kind="gold", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-363
+# ---------------------------------------------------------------- SE-P30-C003
 def se543_ciudad() -> Fig:
     cities = ["Santiago", "Valparaíso", "Concepción", "Temuco"]
     return grouped_bars(
@@ -112,7 +112,7 @@ def se543_vault() -> Fig:
         note_kind="teal", box_h=96, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-364
+# ---------------------------------------------------------------- SE-P30-C004
 def se544_estrategias() -> Fig:
     return grouped_bars(
         "Filas de más respecto de la verdad según la estrategia de carga y el escenario, sobre 30 días y 1790 filas",
@@ -146,7 +146,7 @@ def se544_dependencias() -> Fig:
         note_kind="teal", box_h=84, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-365
+# ---------------------------------------------------------------- SE-P30-C005
 def se545_detectores() -> Fig:
     return grouped_bars(
         "Tres detectores de volumen sobre 120 días con 4 incidentes: incidentes vistos, falsas alarmas e incidentes perdidos",
@@ -188,7 +188,7 @@ def se545_matriz() -> Fig:
         note_kind="teal", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-366
+# ---------------------------------------------------------------- SE-P30-C006
 def se546_compatibilidad() -> Fig:
     names = ["Añadir campo opcional con valor por defecto", "Añadir campo requerido sin valor por defecto", "Quitar un campo con valor por defecto", "Quitar un campo requerido", "Renombrar un campo", "Ampliar el tipo de int a long", "Estrechar el tipo de long a int", "Cambiar el tipo a texto", "Cambiar la unidad de horas a minutos", "Reordenar los campos"]
     vals = [[1, 1], [0, 1], [1, 1], [1, 0], [0, 0], [1, 0], [0, 1], [0, 0], [1, 1], [1, 1]]
@@ -225,22 +225,22 @@ def se546_expandir_y_contraer() -> Fig:
 
 
 FIGURES = {
-    "se-361-bytes-por-consulta.svg": se541_bytes_por_consulta,
-    "se-361-camino-del-dato.svg": se541_camino_del_dato,
-    "se-361-lectores-y-escritores.svg": se541_lectores_y_escritores,
-    "se-362-politicas.svg": se542_politicas,
-    "se-362-reloj-y-ventana.svg": se542_reloj_y_ventana,
-    "se-362-duplicados.svg": se542_duplicados,
-    "se-363-ciudad.svg": se543_ciudad,
-    "se-363-abanico.svg": se543_abanico,
-    "se-363-vault.svg": se543_vault,
-    "se-364-estrategias.svg": se544_estrategias,
-    "se-364-ventana-de-reproceso.svg": se544_ventana_de_reproceso,
-    "se-364-dependencias.svg": se544_dependencias,
-    "se-365-detectores.svg": se545_detectores,
-    "se-365-serie-de-volumen.svg": se545_serie_de_volumen,
-    "se-365-matriz.svg": se545_matriz,
-    "se-366-compatibilidad.svg": se546_compatibilidad,
-    "se-366-registros-ilegibles.svg": se546_registros_ilegibles,
-    "se-366-expandir-y-contraer.svg": se546_expandir_y_contraer,
+    "se-p30-c001-bytes-por-consulta.svg": se541_bytes_por_consulta,
+    "se-p30-c001-camino-del-dato.svg": se541_camino_del_dato,
+    "se-p30-c001-lectores-y-escritores.svg": se541_lectores_y_escritores,
+    "se-p30-c002-politicas.svg": se542_politicas,
+    "se-p30-c002-reloj-y-ventana.svg": se542_reloj_y_ventana,
+    "se-p30-c002-duplicados.svg": se542_duplicados,
+    "se-p30-c003-ciudad.svg": se543_ciudad,
+    "se-p30-c003-abanico.svg": se543_abanico,
+    "se-p30-c003-vault.svg": se543_vault,
+    "se-p30-c004-estrategias.svg": se544_estrategias,
+    "se-p30-c004-ventana-de-reproceso.svg": se544_ventana_de_reproceso,
+    "se-p30-c004-dependencias.svg": se544_dependencias,
+    "se-p30-c005-detectores.svg": se545_detectores,
+    "se-p30-c005-serie-de-volumen.svg": se545_serie_de_volumen,
+    "se-p30-c005-matriz.svg": se545_matriz,
+    "se-p30-c006-compatibilidad.svg": se546_compatibilidad,
+    "se-p30-c006-registros-ilegibles.svg": se546_registros_ilegibles,
+    "se-p30-c006-expandir-y-contraer.svg": se546_expandir_y_contraer,
 }

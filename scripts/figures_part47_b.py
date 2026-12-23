@@ -1,4 +1,4 @@
-"""Figures for SE-571 to SE-576 (SPEC, agents and agentic life cycle: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
+"""Figures for SE-P47-C007 to SE-P47-C012 (SPEC, agents and agentic life cycle: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -8,7 +8,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
-# ---------------------------------------------------------------- SE-571
+# ---------------------------------------------------------------- SE-P47-C007
 def se475_validar_cada_mensaje() -> Fig:
     return heatmap(
         "Cien mensajes y tres niveles de comprobación: cuántos de cada clase se ejecutan",
@@ -21,7 +21,7 @@ def se475_validar_cada_mensaje() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-571
+# ---------------------------------------------------------------- SE-P47-C007
 def se475_descripciones_y_huellas() -> Fig:
     return grouped_bars(
         "Catálogo de 20 herramientas con 4 descripciones con instrucciones: buscador de patrones y huellas fijadas",
@@ -33,7 +33,7 @@ def se475_descripciones_y_huellas() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-571
+# ---------------------------------------------------------------- SE-P47-C007
 def se475_cache_y_obsolescencia() -> Fig:
     return grouped_bars(
         "Caché de listados durante siete días con 120 consultas por hora y un cambio de catálogo cada seis horas de media",
@@ -45,7 +45,7 @@ def se475_cache_y_obsolescencia() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-572
+# ---------------------------------------------------------------- SE-P47-C008
 def se476_contexto_con_subagentes() -> Fig:
     return grouped_bars(
         "Contexto de entrada procesado por un agente único y por ocho subagentes según la lectura redundante",
@@ -57,7 +57,7 @@ def se476_contexto_con_subagentes() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-572
+# ---------------------------------------------------------------- SE-P47-C008
 def se476_hechos_que_sobreviven() -> Fig:
     return grouped_bars(
         "Probabilidad de que cinco hechos necesarios lleguen al orquestador según la retención de cada resumen",
@@ -69,7 +69,7 @@ def se476_hechos_que_sobreviven() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-572
+# ---------------------------------------------------------------- SE-P47-C008
 def se476_colisiones_de_edicion() -> Fig:
     xs = [2, 3, 4, 6, 8]
     return line_chart(
@@ -82,7 +82,7 @@ def se476_colisiones_de_edicion() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-572
+# ---------------------------------------------------------------- SE-P47-C008
 def se476_protocolos_de_escritura() -> Fig:
     return grouped_bars(
         "Tres protocolos de escritura de cuatro agentes sobre una fila compartida de SQLite en 200 rondas",
@@ -94,7 +94,7 @@ def se476_protocolos_de_escritura() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-573
+# ---------------------------------------------------------------- SE-P47-C009
 def se477_politicas_de_aprobacion() -> Fig:
     return grouped_bars(
         "Cuatro políticas de aprobación en 5 000 sesiones de 200 acciones con un 4 % irreversibles",
@@ -106,7 +106,7 @@ def se477_politicas_de_aprobacion() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-573
+# ---------------------------------------------------------------- SE-P47-C009
 def se477_deshacer_con_diario() -> Fig:
     return stacked_bars(
         "Sesenta acciones de un generador con semilla sobre 40 archivos y su deshacer con un diario por acción",
@@ -117,7 +117,7 @@ def se477_deshacer_con_diario() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-573
+# ---------------------------------------------------------------- SE-P47-C009
 def se477_compensar_un_flujo() -> Fig:
     return stacked_bars(
         "Flujo de cinco pasos con 8 % de fallo por intento: consistencia según la estrategia de compensación (20 000 ejecuciones)",
@@ -129,7 +129,7 @@ def se477_compensar_un_flujo() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-574
+# ---------------------------------------------------------------- SE-P47-C010
 def se478_filtros_de_instrucciones() -> Fig:
     return heatmap(
         "Cuatro filtros de instrucciones inyectadas sobre 200 documentos: 40 con una orden de prueba en cinco formas y 160 inocuos",
@@ -142,7 +142,7 @@ def se478_filtros_de_instrucciones() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-574
+# ---------------------------------------------------------------- SE-P47-C010
 def se478_tres_capacidades() -> Fig:
     return stacked_bars(
         "Doce tareas típicas de un agente y cinco políticas sobre datos privados, contenido no confiable y comunicación hacia fuera",
@@ -154,7 +154,7 @@ def se478_tres_capacidades() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-574
+# ---------------------------------------------------------------- SE-P47-C010
 def se478_registro_que_se_nota() -> Fig:
     return heatmap(
         "Cinco manipulaciones de un registro de auditoría de 500 eventos: fracción detectada por esquema (200 ensayos cada una)",
@@ -167,7 +167,7 @@ def se478_registro_que_se_nota() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-575
+# ---------------------------------------------------------------- SE-P47-C011
 def se479_reglas_de_parada() -> Fig:
     return heatmap(
         "Pasos ejecutados antes de la parada según la regla, para cinco comportamientos de agente (tope de 200)",
@@ -180,7 +180,7 @@ def se479_reglas_de_parada() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-575
+# ---------------------------------------------------------------- SE-P47-C011
 def se479_reanudar_sin_duplicar() -> Fig:
     return grouped_bars(
         "Reanudar tras una caída en una tarea de 30 pasos que envía un aviso por paso (500 caídas por variante)",
@@ -192,7 +192,7 @@ def se479_reanudar_sin_duplicar() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-575
+# ---------------------------------------------------------------- SE-P47-C011
 def se479_evaluar_con_ruido() -> Fig:
     xs = [20, 50, 100, 300, 1000]
     return line_chart(
@@ -205,7 +205,7 @@ def se479_evaluar_con_ruido() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-576
+# ---------------------------------------------------------------- SE-P47-C012
 def se480_autodeclaracion_y_verificacion() -> Fig:
     return heatmap(
         "Seis defectos inyectados en un servicio de diez requisitos: qué vía de verificación los detecta",
@@ -218,7 +218,7 @@ def se480_autodeclaracion_y_verificacion() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-576
+# ---------------------------------------------------------------- SE-P47-C012
 def se480_restaurar_una_copia() -> Fig:
     return grouped_bars(
         "Restaurar una copia de un servicio con 30 entregas y 60 pasadas al día durante tres días (400 caídas por fila)",
@@ -230,7 +230,7 @@ def se480_restaurar_una_copia() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-576
+# ---------------------------------------------------------------- SE-P47-C012
 def se480_paquete_de_evidencia() -> Fig:
     return heatmap(
         "Paquete de evidencia de diez requisitos y doce pruebas: qué requisitos tienen una variante que su prueba detecta",
@@ -245,23 +245,23 @@ def se480_paquete_de_evidencia() -> Fig:
 
 
 FIGURES = {
-    "se-571-validar-cada-mensaje.svg": se475_validar_cada_mensaje,
-    "se-571-descripciones-y-huellas.svg": se475_descripciones_y_huellas,
-    "se-571-cache-y-obsolescencia.svg": se475_cache_y_obsolescencia,
-    "se-572-contexto-con-subagentes.svg": se476_contexto_con_subagentes,
-    "se-572-hechos-que-sobreviven.svg": se476_hechos_que_sobreviven,
-    "se-572-colisiones-de-edicion.svg": se476_colisiones_de_edicion,
-    "se-572-protocolos-de-escritura.svg": se476_protocolos_de_escritura,
-    "se-573-politicas-de-aprobacion.svg": se477_politicas_de_aprobacion,
-    "se-573-deshacer-con-diario.svg": se477_deshacer_con_diario,
-    "se-573-compensar-un-flujo.svg": se477_compensar_un_flujo,
-    "se-574-filtros-de-instrucciones.svg": se478_filtros_de_instrucciones,
-    "se-574-tres-capacidades.svg": se478_tres_capacidades,
-    "se-574-registro-que-se-nota.svg": se478_registro_que_se_nota,
-    "se-575-reglas-de-parada.svg": se479_reglas_de_parada,
-    "se-575-reanudar-sin-duplicar.svg": se479_reanudar_sin_duplicar,
-    "se-575-evaluar-con-ruido.svg": se479_evaluar_con_ruido,
-    "se-576-autodeclaracion-y-verificacion.svg": se480_autodeclaracion_y_verificacion,
-    "se-576-restaurar-una-copia.svg": se480_restaurar_una_copia,
-    "se-576-paquete-de-evidencia.svg": se480_paquete_de_evidencia,
+    "se-p47-c007-validar-cada-mensaje.svg": se475_validar_cada_mensaje,
+    "se-p47-c007-descripciones-y-huellas.svg": se475_descripciones_y_huellas,
+    "se-p47-c007-cache-y-obsolescencia.svg": se475_cache_y_obsolescencia,
+    "se-p47-c008-contexto-con-subagentes.svg": se476_contexto_con_subagentes,
+    "se-p47-c008-hechos-que-sobreviven.svg": se476_hechos_que_sobreviven,
+    "se-p47-c008-colisiones-de-edicion.svg": se476_colisiones_de_edicion,
+    "se-p47-c008-protocolos-de-escritura.svg": se476_protocolos_de_escritura,
+    "se-p47-c009-politicas-de-aprobacion.svg": se477_politicas_de_aprobacion,
+    "se-p47-c009-deshacer-con-diario.svg": se477_deshacer_con_diario,
+    "se-p47-c009-compensar-un-flujo.svg": se477_compensar_un_flujo,
+    "se-p47-c010-filtros-de-instrucciones.svg": se478_filtros_de_instrucciones,
+    "se-p47-c010-tres-capacidades.svg": se478_tres_capacidades,
+    "se-p47-c010-registro-que-se-nota.svg": se478_registro_que_se_nota,
+    "se-p47-c011-reglas-de-parada.svg": se479_reglas_de_parada,
+    "se-p47-c011-reanudar-sin-duplicar.svg": se479_reanudar_sin_duplicar,
+    "se-p47-c011-evaluar-con-ruido.svg": se479_evaluar_con_ruido,
+    "se-p47-c012-autodeclaracion-y-verificacion.svg": se480_autodeclaracion_y_verificacion,
+    "se-p47-c012-restaurar-una-copia.svg": se480_restaurar_una_copia,
+    "se-p47-c012-paquete-de-evidencia.svg": se480_paquete_de_evidencia,
 }

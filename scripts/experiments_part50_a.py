@@ -1,4 +1,4 @@
-"""Experimentos de SE-601 a SE-606 (Parte 50): del ciclo de vida del modelo a servirlo.
+"""Experimentos de SE-P50-C001 a SE-P50-C006 (Parte 50): del ciclo de vida del modelo a servirlo.
 
 Uso: python scripts/experiments_part50_a.py [553|554|555|556|557|558]
 
@@ -19,7 +19,7 @@ import experiments_part50_lab as L
 from experiments_part50_lab import auc, fmt, table
 
 
-# ====================================================================== SE-601
+# ====================================================================== SE-P50-C001
 def e553():
     """Un modelo bueno fuera de línea que falla en producción: cuatro causas, medidas por separado."""
     Xtr, ytr, _ = L.make_data(20000, 1)
@@ -60,10 +60,10 @@ def e553():
     # retraso de etiquetas: cuántas semanas hasta saber la verdad
     print(f"\nPrevalencia de entrega tardía: {yte.mean():.3f}; AUC por mes cuenta con etiqueta 7 días después de la entrega")
     # componentes: cuántos pasos distintos tiene el ciclo
-    print("Componentes del ciclo (SE-601): datos, etiquetas, características, entrenamiento, evaluación, registro, despliegue, servicio, monitoreo, reentrenamiento")
+    print("Componentes del ciclo (SE-P50-C001): datos, etiquetas, características, entrenamiento, evaluación, registro, despliegue, servicio, monitoreo, reentrenamiento")
 
 
-# ====================================================================== SE-602
+# ====================================================================== SE-P50-C002
 def point_in_time_join(events_t, feat_t, feat_v):
     """Para cada evento devuelve el último valor de la característica con tiempo <= t_evento."""
     idx = np.searchsorted(feat_t, events_t, side="right") - 1
@@ -138,7 +138,7 @@ def e554():
     print("\nParidad por característica (fracción distinta) con la definición alternativa de load:", [f"{d:.2f}" for d in diff])
 
 
-# ====================================================================== SE-603
+# ====================================================================== SE-P50-C003
 def e555():
     from sklearn.ensemble import RandomForestClassifier
     X, y, _ = L.make_data(12000, 21)
@@ -198,7 +198,7 @@ def e555():
     print(f"Con otra semilla la huella cambia: {L.sha(X3) != rec['data_sha']}")
 
 
-# ====================================================================== SE-604
+# ====================================================================== SE-P50-C004
 def reliability(y, p, bins=10):
     edges = np.linspace(0, 1, bins + 1)
     ece, rows = 0.0, []
@@ -278,7 +278,7 @@ def e556():
     print(f"\nValidación aleatoria sobre el pasado: AUC {a_rand:.3f}; validación temporal (último periodo): {a_temp:.3f}; el mismo modelo en el periodo futuro: {a_future:.3f}")
 
 
-# ====================================================================== SE-605
+# ====================================================================== SE-P50-C005
 def e557():
     from sklearn.linear_model import SGDClassifier
     from sklearn.preprocessing import StandardScaler
@@ -339,7 +339,7 @@ def e557():
     print(table(["Filas", "ms de entrenamiento (HGB, 80 iteraciones)"], rows))
 
 
-# ====================================================================== SE-606
+# ====================================================================== SE-P50-C006
 def e558():
     X, y, _ = L.make_data(20000, 61)
     rng = np.random.default_rng(4)
@@ -429,4 +429,4 @@ def e558():
 EXPERIMENTS = {"553": e553, "554": e554, "555": e555, "556": e556, "557": e557, "558": e558}
 
 if __name__ == "__main__":
-    raise SystemExit(L.run_cli(EXPERIMENTS, "Parte 50 A: SE-601 a SE-606 (datos sintéticos de Avisos-ML, semilla 46)"))
+    raise SystemExit(L.run_cli(EXPERIMENTS, "Parte 50 A: SE-P50-C001 a SE-P50-C006 (datos sintéticos de Avisos-ML, semilla 46)"))

@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-365 a SE-368 (Parte 30): calidad y observabilidad, contratos y evolución de
+"""Experimentos de las clases SE-P30-C005 a SE-P30-C008 (Parte 30): calidad y observabilidad, contratos y evolución de
 esquemas, linaje y catálogo, y almacenes, lagos y formatos columnares.
 
 Uso: python scripts/experiments_part30_b.py [545|546|547|548]
@@ -26,7 +26,7 @@ from collections import defaultdict
 from experiments_part30_lab import SEED, fmt, mem_db, pct, table, timed
 
 
-# ====================================================================== SE-365
+# ====================================================================== SE-P30-C005
 def series(rng, days=120):
     rows, amounts = [], []
     for d in range(days):
@@ -39,7 +39,7 @@ def series(rng, days=120):
 
 
 def e545():
-    print("SE-365 — calidad y observabilidad de datos")
+    print("SE-P30-C005 — calidad y observabilidad de datos")
     rng = random.Random(SEED)
     rows, amounts = series(rng)
     incidents = {42: ("carga parcial en día hábil (50 %)", 0.5), 54: ("carga parcial en sábado (70 %)", 0.7), 71: ("duplicados (el doble de filas)", 2.0), 89: ("la carga no corrió, sábado (0 filas)", 0.0)}
@@ -116,7 +116,7 @@ def e545():
     print("  matriz:", json.dumps(mat))
 
 
-# ====================================================================== SE-366
+# ====================================================================== SE-P30-C006
 PRIM = {"int": 0, "long": 1, "float": 2, "double": 3, "string": 9, "bool": 8}
 
 
@@ -151,7 +151,7 @@ CHANGES = {
 
 
 def e546():
-    print("SE-366 — contratos de datos y evolución de esquemas")
+    print("SE-P30-C006 — contratos de datos y evolución de esquemas")
     # el cambio «quitar un campo con valor por defecto» se evalúa sobre un esquema que ya tiene uno
     base = {**V1, "note": ("string", "")}
     rows = [["Cambio", "Retrocompatible (lector nuevo, datos viejos)", "Adelantecompatible (lector viejo, datos nuevos)", "Completa"]]
@@ -229,7 +229,7 @@ def e546():
     print("  nota: el paso 3 solo es seguro cuando el lector viejo ya no existe; la tabla muestra por qué hay que esperar a eso")
 
 
-# ====================================================================== SE-367
+# ====================================================================== SE-P30-C007
 PIPE = [
     ("stg_orders", "CREATE TABLE stg_orders AS SELECT o.order_id AS order_id, o.customer_id AS customer_id, o.amount / 100.0 AS amount_clp, o.day AS day FROM raw_orders o WHERE o.status <> 'cancelled'"),
     ("stg_customers", "CREATE TABLE stg_customers AS SELECT c.customer_id AS customer_id, UPPER(c.city) AS city FROM raw_customers c"),
@@ -299,7 +299,7 @@ def parse_lineage():
 
 
 def e547():
-    print("SE-367 — linaje, catálogo y metadatos")
+    print("SE-P30-C007 — linaje, catálogo y metadatos")
     con = mem_db()
     build_raw(con)
     base = snapshot(con)
@@ -349,7 +349,7 @@ def e547():
     print("  SQL armado por concatenación en código (por ejemplo f'SELECT {col} FROM {tabla}'): el analizador de texto no lo ve; solo la ejecución observada o los metadatos de la consulta lo recuperan")
 
 
-# ====================================================================== SE-368
+# ====================================================================== SE-P30-C008
 def make_rows(rng, n, sort_by_day=True):
     rows = []
     for i in range(n):
@@ -407,7 +407,7 @@ def read_columnar(path, meta, need, day_lo, day_hi):
 
 
 def e548():
-    print("SE-368 — almacén, lago y lakehouse; formatos columnares")
+    print("SE-P30-C008 — almacén, lago y lakehouse; formatos columnares")
     rng = random.Random(SEED)
     n = 200_000
     rows = make_rows(rng, n)

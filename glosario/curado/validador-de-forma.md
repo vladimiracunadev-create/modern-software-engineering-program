@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **validador de forma** es un programa que comprueba la estructura y las referencias de un dosier, no su sentido. `SE-408` (proyecto: plataforma mínima reproducible) lo define como un comprobador que decide si un paquete está completo y es coherente en su estructura, sin interpretar su contenido; `SE-276` lo describe como un programa que comprueba la estructura de un documento sin entender su sentido; `SE-336` lo usa en el dosier de arquitectura.
+Un **validador de forma** es un programa que comprueba la estructura y las referencias de un dosier, no su sentido. `SE-P33-C012` (proyecto: plataforma mínima reproducible) lo define como un comprobador que decide si un paquete está completo y es coherente en su estructura, sin interpretar su contenido; `SE-P22-C012` lo describe como un programa que comprueba la estructura de un documento sin entender su sentido; `SE-P27-C012` lo usa en el dosier de arquitectura.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Impide dosieres rotos sin pretender evaluarlos. Es barato y se ejecuta en cada c
 
 ## Cómo funciona
 
-`SE-336` enumera reglas típicas de un validador:
+`SE-P27-C012` enumera reglas típicas de un validador:
 
 - Identificadores únicos.
 - Referencias que existen.
@@ -24,13 +24,13 @@ Son reglas locales y de referencia que un programa puede comprobar mecánicament
 
 ## Ejemplo
 
-En `SE-336`, el equipo entrega `architecture-dossier/` con un `modelo.yaml` del que se generan las cuatro vistas, doce escenarios y cuatro ADR. El validador comprueba que cada driver tenga escenario y que cada escenario alto tenga función de aptitud. En `SE-276`, el paquete del dispositivo pasa su validador y aun así puede fallar en la flota si falta una regla de sentido.
+En `SE-P27-C012`, el equipo entrega `architecture-dossier/` con un `modelo.yaml` del que se generan las cuatro vistas, doce escenarios y cuatro ADR. El validador comprueba que cada driver tenga escenario y que cada escenario alto tenga función de aptitud. En `SE-P22-C012`, el paquete del dispositivo pasa su validador y aun así puede fallar en la flota si falta una regla de sentido.
 
 ## Errores y confusiones comunes
 
-- **El paquete pasa el validador y falla en la flota:** validador de forma sin reglas de sentido; corrección, reglas de sentido y revisión humana (`SE-276`).
+- **El paquete pasa el validador y falla en la flota:** validador de forma sin reglas de sentido; corrección, reglas de sentido y revisión humana (`SE-P22-C012`).
 - **Tomar «validado» por «correcto».**
-- **Un dosier completo con afirmaciones sin evidencia** (`SE-300`).
+- **Un dosier completo con afirmaciones sin evidencia** (`SE-P24-C012`).
 - **Añadir reglas que parecen de sentido pero solo comprueban presencia.**
 
 ## Límites y cuándo no aplica

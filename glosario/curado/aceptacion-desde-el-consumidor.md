@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **aceptación desde el consumidor** es el criterio de cierre de un producto reutilizable que `SE-120` plantea así: una persona nueva, que no conoce el código, sigue el quickstart, ejecuta un caso, interpreta un error, instala un plugin y migra de una versión a otra. El producto se acepta cuando esa persona lo consigue con la documentación y los artefactos publicados, no cuando quien lo construyó puede demostrarlo en su máquina. En el programa el término aparece en el proyecto SDK y CLI; no es una certificación formal, es un procedimiento de aceptación propio del proyecto.
+La **aceptación desde el consumidor** es el criterio de cierre de un producto reutilizable que `SE-P09-C012` plantea así: una persona nueva, que no conoce el código, sigue el quickstart, ejecuta un caso, interpreta un error, instala un plugin y migra de una versión a otra. El producto se acepta cuando esa persona lo consigue con la documentación y los artefactos publicados, no cuando quien lo construyó puede demostrarlo en su máquina. En el programa el término aparece en el proyecto SDK y CLI; no es una certificación formal, es un procedimiento de aceptación propio del proyecto.
 
 ## Por qué importa
 
@@ -22,7 +22,7 @@ Se anotan el tiempo hasta el primer éxito y cada punto donde la persona se detu
 
 ## Ejemplo
 
-En el producto reutilizable de `SE-120`, un release agrupa contrato público, artefactos inmutables, dependencias, procedencia, ejemplos, errores y ruta de migración. La aceptación consiste en que alguien ajeno parta del paquete instalado (no del repositorio clonado) y recorra los cinco pasos. Si en el paso 3 el mensaje dice solo «error de configuración», el bloqueo se registra y la corrección es mejorar el mensaje, no explicarlo en voz alta. Una forma mínima de dejarlo escrito (ilustración, no un formato del programa):
+En el producto reutilizable de `SE-P09-C012`, un release agrupa contrato público, artefactos inmutables, dependencias, procedencia, ejemplos, errores y ruta de migración. La aceptación consiste en que alguien ajeno parta del paquete instalado (no del repositorio clonado) y recorra los cinco pasos. Si en el paso 3 el mensaje dice solo «error de configuración», el bloqueo se registra y la corrección es mejorar el mensaje, no explicarlo en voz alta. Una forma mínima de dejarlo escrito (ilustración, no un formato del programa):
 
 ```text
 paso: instalar plugin incompatible
@@ -34,10 +34,10 @@ bloqueo: sí (12 min)  -> corregir mensaje antes de aceptar
 ## Errores y confusiones comunes
 
 - **Aceptar con la demo del autor.** El autor conoce los atajos; la prueba pierde su valor. Debe ejecutarla alguien que no escribió el producto.
-- **Confundirla con una prueba de contrato.** La prueba de contrato (`SE-120` la pide desde el consumidor) verifica promesas automáticamente; la aceptación verifica además documentación, mensajes y migración con una persona.
+- **Confundirla con una prueba de contrato.** La prueba de contrato (`SE-P09-C012` la pide desde el consumidor) verifica promesas automáticamente; la aceptación verifica además documentación, mensajes y migración con una persona.
 - **Medir solo el éxito.** Sin tiempo ni bloqueos registrados no hay dato para mejorar.
 - **Omitir problemas conocidos y rollback.** Un cierre sin ellos oculta el riesgo de adoptar la versión.
 
 ## Límites y cuándo no aplica
 
-Una persona es una muestra pequeña: encuentra bloqueos, pero no estima cuántos usuarios fallarían. El procedimiento acredita un release candidato dentro de su matriz de versiones y entornos, no disponibilidad, seguridad ni soporte en producción (`SE-120` lo declara). No aplica a código interno de un solo uso, donde el costo de reclutar a alguien supera lo que se aprende, y no sustituye una prueba de usabilidad con varios perfiles cuando el producto tiene muchos consumidores.
+Una persona es una muestra pequeña: encuentra bloqueos, pero no estima cuántos usuarios fallarían. El procedimiento acredita un release candidato dentro de su matriz de versiones y entornos, no disponibilidad, seguridad ni soporte en producción (`SE-P09-C012` lo declara). No aplica a código interno de un solo uso, donde el costo de reclutar a alguien supera lo que se aprende, y no sustituye una prueba de usabilidad con varios perfiles cuando el producto tiene muchos consumidores.

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **archivo de bloqueo** (*lockfile*) es el documento que fija la versión exacta y la huella de cada pieza de la clausura de dependencias (`SE-471`); en `SE-520` es el archivo que fija las versiones exactas de todas las dependencias para repetir una instalación.
+Un **archivo de bloqueo** (*lockfile*) es el documento que fija la versión exacta y la huella de cada pieza de la clausura de dependencias (`SE-P39-C003`); en `SE-P43-C004` es el archivo que fija las versiones exactas de todas las dependencias para repetir una instalación.
 
 ## Por qué importa
 
@@ -14,7 +14,7 @@ El bloqueo registra la **clausura** completa (directas y transitivas) con versi�
 
 ## Ejemplo
 
-`SE-471`: el equipo de la API de entregas mantiene un manifiesto con seis dependencias directas y rangos amplios, y un bloqueo con 31 piezas, versiones exactas y huellas. El CI instala exigiendo las huellas; las actualizaciones llegan como solicitudes semanales automáticas que modifican el bloqueo y pasan las pruebas antes de fusionarse. La clase observa que sin archivo de bloqueo el conjunto cambia casi todos los días con novedad, y con él casi nunca.
+`SE-P39-C003`: el equipo de la API de entregas mantiene un manifiesto con seis dependencias directas y rangos amplios, y un bloqueo con 31 piezas, versiones exactas y huellas. El CI instala exigiendo las huellas; las actualizaciones llegan como solicitudes semanales automáticas que modifican el bloqueo y pasan las pruebas antes de fusionarse. La clase observa que sin archivo de bloqueo el conjunto cambia casi todos los días con novedad, y con él casi nunca.
 
 ## Errores y confusiones comunes
 

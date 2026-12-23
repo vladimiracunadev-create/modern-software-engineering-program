@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **retención** es el plazo durante el cual se conserva cada tipo de dato (`SE-358`). El programa lo usa con matices cercanos: plazo máximo de conservación (`SE-369`), plazo con su costo en TB-mes (`SE-370`), tiempo con su fundamento (`SE-525`) y, en construcción y releases, la política que decide qué artefactos se conservan y cuánto tiempo (`SE-470`).
+La **retención** es el plazo durante el cual se conserva cada tipo de dato (`SE-P29-C010`). El programa lo usa con matices cercanos: plazo máximo de conservación (`SE-P30-C009`), plazo con su costo en TB-mes (`SE-P30-C010`), tiempo con su fundamento (`SE-P43-C009`) y, en construcción y releases, la política que decide qué artefactos se conservan y cuánto tiempo (`SE-P39-C002`).
 
 ## Por qué importa
 
@@ -10,20 +10,20 @@ Conservar datos para siempre «por si acaso» tiene costos: almacenamiento, ries
 
 ## Cómo funciona
 
-`SE-358` fija cuatro reglas:
+`SE-P29-C010` fija cuatro reglas:
 
 1. El plazo depende de la **finalidad** y de las **obligaciones aplicables**, y lo decide la institución con asesoría, no el equipo técnico solo.
 2. Una retención sin ejecución es un deseo: hace falta un **trabajo programado de purga**, una **medida de cuánto hay vencido** y un plazo para cada copia.
 3. Un registro de accesos conservado «por si acaso» crece sin límite, aumenta el daño de una filtración y puede dejar de tener base para conservarse.
 4. El plazo también cubre los **respaldos**: una copia con datos vencidos los conserva hasta que ella misma expira.
 
-`SE-525` añade matiz de modernización: un corte único de retención borra actas que debían conservarse; la corrección son reglas por tipo con fundamento y retención legal, y una tabla de retención con proceso de borrado verificado. `SE-370` pone el costo (TB-mes) como parte de la decisión, y `SE-470` aplica la idea a artefactos: la retención de los artefactos se justifica con la profundidad de los retrocesos que se quieran poder hacer.
+`SE-P43-C009` añade matiz de modernización: un corte único de retención borra actas que debían conservarse; la corrección son reglas por tipo con fundamento y retención legal, y una tabla de retención con proceso de borrado verificado. `SE-P30-C010` pone el costo (TB-mes) como parte de la decisión, y `SE-P39-C002` aplica la idea a artefactos: la retención de los artefactos se justifica con la profundidad de los retrocesos que se quieran poder hacer.
 
 Lo que se compra con retención es frente a la compactación: retener descarta por antigüedad, compactar conserva el último valor por clave.
 
 ## Ejemplo
 
-La tabla de eventos crece sin parar porque nadie purga. Se define: eventos de depuración, 30 días; registros de acceso, un plazo fijado con asesoría; actas, retención legal. Un trabajo programado borra lo vencido, mide cuánto queda fuera de plazo y alerta si crece. Los respaldos tienen su propio plazo para que los datos vencidos no sobrevivan en ellos. Aplicación de `SE-358`.
+La tabla de eventos crece sin parar porque nadie purga. Se define: eventos de depuración, 30 días; registros de acceso, un plazo fijado con asesoría; actas, retención legal. Un trabajo programado borra lo vencido, mide cuánto queda fuera de plazo y alerta si crece. Los respaldos tienen su propio plazo para que los datos vencidos no sobrevivan en ellos. Aplicación de `SE-P29-C010`.
 
 ## Errores y confusiones comunes
 

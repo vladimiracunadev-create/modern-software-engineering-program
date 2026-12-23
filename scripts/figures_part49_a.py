@@ -1,4 +1,4 @@
-"""Figures for SE-589 to SE-594 (agentic patterns and LLM systems: synthetic model with fixed seed, real tools, router, retrieval over the corpus of Parts 39 and 40; no language model was invoked)."""
+"""Figures for SE-P49-C001 to SE-P49-C006 (agentic patterns and LLM systems: synthetic model with fixed seed, real tools, router, retrieval over the corpus of Parts 39 and 40; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -9,7 +9,7 @@ SIM = "Experimento propio con la biblioteca estándar; el modelo es sintético c
 REAL = "Código y corpus reales del repositorio; las consultas son sintéticas y no se invocó ningún modelo de lenguaje."
 
 
-# ---------------------------------------------------------------- SE-589
+# ---------------------------------------------------------------- SE-P49-C001
 def se505_workflow_frente_a_agente() -> Fig:
     return grouped_bars('Workflow fijo frente a agente en tres tipos de solicitud de Avisos: llamadas, solicitudes resueltas y tokens',
                         'Barras agrupadas con el porcentaje de solicitudes resueltas por tipo de solicitud de Avisos: en la consulta de plazo el workflow resuelve el 100,0 por ciento y el agente el 99,0 con 1,2 veces los tokens; en silenciar un curso 100,0 y 96,7 con 2,8 veces; en la incidencia abierta el workflow no resuelve ninguna y se escala a una persona, mientras el agente resuelve el 93,1 con 7,0 veces los tokens.',
@@ -35,7 +35,7 @@ def se505_arbol_de_decision() -> Fig:
                 [[t for t in r] for r in rows], note='Cómo leer la figura: se recorre de izquierda a derecha y la segunda fila resuelve la segunda pregunta. Dónde deja de valer: es un criterio de partida y no sustituye la medición de calidad y costo con casos reales.', foot='')
 
 
-# ---------------------------------------------------------------- SE-590
+# ---------------------------------------------------------------- SE-P49-C002
 def se506_cadena_con_puerta() -> Fig:
     items = [('Cadena de 3 pasos sin puerta', 85.8, 'coral', '85,8 %'), ('Con puerta programática y un reintento', 97.8, 'teal', '97,8 %; 0,148 reintentos por ejecución')]
     return bars('Éxito de una cadena de tres pasos con y sin puerta programática entre pasos',
@@ -65,7 +65,7 @@ def se506_paralelo_y_votacion() -> Fig:
                       note='Cómo leer la figura: los tiempos son del reloj real y varían entre equipos; los porcentajes son simulaciones con semilla. Dónde deja de valer: las esperas son de sueño, no de red, y la correlación del 50 % es un supuesto, no una medida de ningún modelo.',
                       note_kind='gold', foot='Hilos de CPython y simulación con semilla; no se invocó ningún modelo de lenguaje.')
 
-# ---------------------------------------------------------------- SE-591
+# ---------------------------------------------------------------- SE-P49-C003
 def se507_reparto_de_carga() -> Fig:
     return grouped_bars('Tiempo de reloj de un repaso de entregas con un agente, con reparto fijo y con orquestador',
                         'Barras agrupadas con el tiempo de reloj en unidades de trabajo de un repaso de entregas: con cursos de tamaño parecido un solo agente tarda 57,2, un reparto fijo entre tres trabajadores 23,1 y un orquestador 20,8; con cursos de tamaño de cola larga 155,4, 87,1 y 68,5.',
@@ -92,7 +92,7 @@ def se507_quien_decide() -> Fig:
                 rows, note='Cómo leer la figura: la decisión de cuántas subtareas hay es del orquestador y no se fija antes de ver la entrada. Dónde deja de valer: si el número de subtareas se conoce de antemano, es una paralelización de la clase anterior y no hace falta un orquestador.', foot='')
 
 
-# ---------------------------------------------------------------- SE-592
+# ---------------------------------------------------------------- SE-P49-C004
 def se508_estrategias() -> Fig:
     ss = [0, 15, 35]
     return line_chart('Cuatro estrategias en un entorno de avisos con contactos que faltan o estudiantes que se cambiaron de curso',
@@ -121,7 +121,7 @@ def se508_cuando_cada_una() -> Fig:
                       note='Cómo leer la figura: es una guía de criterio y no una medida; lo medido está en la primera figura de la clase. Dónde deja de valer: en tareas de pocas herramientas la diferencia de costo es pequeña y pesa más la facilidad de depurar.',
                       note_kind='teal', foot='')
 
-# ---------------------------------------------------------------- SE-593
+# ---------------------------------------------------------------- SE-P49-C005
 def se509_recuperacion_de_hechos() -> Fig:
     items = [('Contexto completo con presupuesto', 67.1, 'gold', '67,1 %'), ('Ventana de 20 turnos', 41.5, 'coral', '41,5 %'), ('Resumen con pérdidas', 74.8, 'gold', '74,8 %'),
              ('Almacén sin versión', 40.8, 'coral', '40,8 %'), ('Almacén con versión', 95.2, 'teal', '95,2 %')]
@@ -148,7 +148,7 @@ def se509_capas_de_memoria() -> Fig:
                 rows, note='Cómo leer la figura: la memoria no es una sola cosa; cada capa tiene un costo y una forma de fallar distintos. Dónde deja de valer: una memoria con datos personales exige además base legal, plazo y derecho de borrado, que el esquema no muestra.', foot='')
 
 
-# ---------------------------------------------------------------- SE-594
+# ---------------------------------------------------------------- SE-P49-C006
 def se510_recuperadores() -> Fig:
     return heatmap('Tres recuperadores sobre 835 fragmentos de las Partes 47 y 45 y 120 consultas sintéticas',
                    'Mapa de calor con el acierto de tres recuperadores sobre 835 fragmentos: con consultas exactas BM25 acierta en primer lugar el 98,3 por ciento, el vector por trigramas el 65,0 y el híbrido el 85,0; con erratas y raíces BM25 el 75,0, el vector el 59,2 y el híbrido el 77,5; en los cinco primeros 100,0, 80,0, 93,3 y 90,8, 77,5, 90,0.',
@@ -176,22 +176,22 @@ def se510_canalizacion() -> Fig:
 
 
 FIGURES = {
-    "se-589-workflow-frente-a-agente.svg": se505_workflow_frente_a_agente,
-    "se-589-costo-por-solicitud.svg": se505_costo_por_solicitud,
-    "se-589-arbol-de-decision.svg": se505_arbol_de_decision,
-    "se-590-cadena-con-puerta.svg": se506_cadena_con_puerta,
-    "se-590-enrutamiento.svg": se506_enrutamiento,
-    "se-590-paralelo-y-votacion.svg": se506_paralelo_y_votacion,
-    "se-591-reparto-de-carga.svg": se507_reparto_de_carga,
-    "se-591-evaluador-optimizador.svg": se507_evaluador_optimizador,
-    "se-591-quien-decide.svg": se507_quien_decide,
-    "se-592-estrategias.svg": se508_estrategias,
-    "se-592-bucle-react-y-plan.svg": se508_bucle_react_y_plan,
-    "se-592-cuando-cada-una.svg": se508_cuando_cada_una,
-    "se-593-recuperacion-de-hechos.svg": se509_recuperacion_de_hechos,
-    "se-593-costo-de-recordar.svg": se509_costo_de_recordar,
-    "se-593-capas-de-memoria.svg": se509_capas_de_memoria,
-    "se-594-recuperadores.svg": se510_recuperadores,
-    "se-594-reformulacion-y-abstencion.svg": se510_reformulacion_y_abstencion,
-    "se-594-canalizacion.svg": se510_canalizacion,
+    "se-p49-c001-workflow-frente-a-agente.svg": se505_workflow_frente_a_agente,
+    "se-p49-c001-costo-por-solicitud.svg": se505_costo_por_solicitud,
+    "se-p49-c001-arbol-de-decision.svg": se505_arbol_de_decision,
+    "se-p49-c002-cadena-con-puerta.svg": se506_cadena_con_puerta,
+    "se-p49-c002-enrutamiento.svg": se506_enrutamiento,
+    "se-p49-c002-paralelo-y-votacion.svg": se506_paralelo_y_votacion,
+    "se-p49-c003-reparto-de-carga.svg": se507_reparto_de_carga,
+    "se-p49-c003-evaluador-optimizador.svg": se507_evaluador_optimizador,
+    "se-p49-c003-quien-decide.svg": se507_quien_decide,
+    "se-p49-c004-estrategias.svg": se508_estrategias,
+    "se-p49-c004-bucle-react-y-plan.svg": se508_bucle_react_y_plan,
+    "se-p49-c004-cuando-cada-una.svg": se508_cuando_cada_una,
+    "se-p49-c005-recuperacion-de-hechos.svg": se509_recuperacion_de_hechos,
+    "se-p49-c005-costo-de-recordar.svg": se509_costo_de_recordar,
+    "se-p49-c005-capas-de-memoria.svg": se509_capas_de_memoria,
+    "se-p49-c006-recuperadores.svg": se510_recuperadores,
+    "se-p49-c006-reformulacion-y-abstencion.svg": se510_reformulacion_y_abstencion,
+    "se-p49-c006-canalizacion.svg": se510_canalizacion,
 }

@@ -1,4 +1,4 @@
-"""Experimentos de SE-373 a SE-378 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P31-C001 a SE-P31-C006 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part31_a.py   (imprime una línea JSON por experimento)
 """

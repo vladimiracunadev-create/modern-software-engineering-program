@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-562: verificador de una ficha de sistema de IA frente a obligaciones de alto riesgo.
+"""Experimento de ampliación de SE-P46-C010: verificador de una ficha de sistema de IA frente a obligaciones de alto riesgo.
 
 Datos sintéticos, semilla fija, solo biblioteca estándar.
 Uso: python scripts/experiments_part46_ext.py   (imprime una línea JSON)

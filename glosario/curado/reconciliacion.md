@@ -2,14 +2,14 @@
 
 ## Definición
 
-La **reconciliación** es la comparación periódica de dos registros independientes del mismo hecho, para detectar y reparar sus diferencias (`SE-596`). El programa la usa con matices:
+La **reconciliación** es la comparación periódica de dos registros independientes del mismo hecho, para detectar y reparar sus diferencias (`SE-P49-C008`). El programa la usa con matices:
 
-- En `SE-378` y `SE-352` (datos): comparación periódica entre dos fuentes para detectar y reparar diferencias que ninguna restricción impide.
-- En `SE-379` (integración): comparación periódica entre lo recibido y el listado del proveedor para procesar lo que faltó.
-- En `SE-487` (CI/CD): comparación periódica del estado real con el deseado y aplicación de la diferencia.
-- En `SE-524` (modernización): comparación de dos copias para encontrar y reparar diferencias.
+- En `SE-P31-C006` y `SE-P29-C004` (datos): comparación periódica entre dos fuentes para detectar y reparar diferencias que ninguna restricción impide.
+- En `SE-P31-C007` (integración): comparación periódica entre lo recibido y el listado del proveedor para procesar lo que faltó.
+- En `SE-P40-C007` (CI/CD): comparación periódica del estado real con el deseado y aplicación de la diferencia.
+- En `SE-P43-C008` (modernización): comparación de dos copias para encontrar y reparar diferencias.
 
-No debe confundirse con la conciliación contable de `SE-417` (otra entrada), aunque comparten la idea de contrastar fuentes.
+No debe confundirse con la conciliación contable de `SE-P34-C009` (otra entrada), aunque comparten la idea de contrastar fuentes.
 
 ## Por qué importa
 
@@ -17,15 +17,15 @@ Ningún mecanismo de sincronización es infalible: un evento perdido, un conecto
 
 ## Cómo funciona
 
-`SE-378` explica el mecanismo: una lápida olvidada, un conector parado o un cambio de esquema dejan divergencias. La reconciliación **compara periódicamente origen y destino** con conteos, sumas de control por rangos o muestras, y reporta las diferencias. Es también la herramienta de arranque y reparación: al detectar una divergencia, se vuelve a tomar una instantánea del rango afectado.
+`SE-P31-C006` explica el mecanismo: una lápida olvidada, un conector parado o un cambio de esquema dejan divergencias. La reconciliación **compara periódicamente origen y destino** con conteos, sumas de control por rangos o muestras, y reporta las diferencias. Es también la herramienta de arranque y reparación: al detectar una divergencia, se vuelve a tomar una instantánea del rango afectado.
 
-Su costo se acota comparando **agregados por rango** y descendiendo solo donde difieren (`SE-524`): si la suma del rango coincide, no hace falta mirar sus filas; si difiere, se parte el rango y se repite. Así la reconciliación que tardaba horas porque comparaba todo siempre pasa a comparar solo lo distinto.
+Su costo se acota comparando **agregados por rango** y descendiendo solo donde difieren (`SE-P43-C008`): si la suma del rango coincide, no hace falta mirar sus filas; si difiere, se parte el rango y se repite. Así la reconciliación que tardaba horas porque comparaba todo siempre pasa a comparar solo lo distinto.
 
-En integración (`SE-379`), recibir webhooks no basta: pueden perderse. Se compara periódicamente lo recibido con el listado del proveedor, desde un punto de control, y se alerta si el avance se detiene. En despliegue (`SE-487`), la reconciliación continua del estado real contra el deseado es el principio de los controladores declarativos.
+En integración (`SE-P31-C007`), recibir webhooks no basta: pueden perderse. Se compara periódicamente lo recibido con el listado del proveedor, desde un punto de control, y se alerta si el avance se detiene. En despliegue (`SE-P40-C007`), la reconciliación continua del estado real contra el deseado es el principio de los controladores declarativos.
 
 ## Ejemplo
 
-Un servicio recibe eventos de pago por webhook. Tras un mantenimiento, el endpoint estuvo caído y se perdieron algunos. Cada hora, un trabajo lista los pagos del proveedor desde el último punto de control, compara con lo recibido y procesa lo que faltó. Si el punto de control no avanza, genera una alerta. Mecanismo de `SE-379`.
+Un servicio recibe eventos de pago por webhook. Tras un mantenimiento, el endpoint estuvo caído y se perdieron algunos. Cada hora, un trabajo lista los pagos del proveedor desde el último punto de control, compara con lo recibido y procesa lo que faltó. Si el punto de control no avanza, genera una alerta. Mecanismo de `SE-P31-C007`.
 
 ## Errores y confusiones comunes
 

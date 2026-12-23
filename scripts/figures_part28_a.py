@@ -1,4 +1,4 @@
-"""Figures for SE-337 to SE-342 (architectural styles: runs of real CPython code and seeded models over the Avisos case; Windows CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P28-C001 to SE-P28-C006 (architectural styles: runs of real CPython code and seeded models over the Avisos case; Windows CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -9,7 +9,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9; los recuen
 MODELO = "Modelo con parámetros del autor y semilla fija 44; muestra un mecanismo, no mide un sistema real."
 
 
-# ---------------------------------------------------------------- SE-337
+# ---------------------------------------------------------------- SE-P28-C001
 def se529_cuatro_contextos() -> Fig:
     return grouped_bars(
         "Cuatro contextos, cuatro estilos distintos: la misma matriz de valoraciones con pesos de cada contexto",
@@ -39,7 +39,7 @@ def se529_victorias_por_estilo() -> Fig:
                 note_kind='gold', foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-338
+# ---------------------------------------------------------------- SE-P28-C002
 def se530_alta_de_canales() -> Fig:
     return grouped_bars(
         "Añadir tres canales de aviso: líneas tocadas del núcleo en un monolito con if y elif y en un núcleo con complementos",
@@ -72,7 +72,7 @@ def se530_version_del_contrato() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-339
+# ---------------------------------------------------------------- SE-P28-C003
 def se531_memoria() -> Fig:
     return bars('Pico de memoria al procesar 100 000 registros: por lotes, en flujo y en flujo con un filtro que necesita todo',
                 'Gráfico de barras con el pico de memoria medido con tracemalloc sobre 100 000 registros: por lotes 48,4 megabytes, en flujo con generadores 0,006 megabytes y en flujo con un filtro de ordenación al final 1,2 megabytes; las tres versiones producen la misma salida de 16 259 elementos.',
@@ -102,7 +102,7 @@ def se531_contrapresion() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-340
+# ---------------------------------------------------------------- SE-P28-C004
 def se532_costo_de_llamada() -> Fig:
     return grouped_bars(
         "Costo medido de una consulta de aviso según cómo se llame: en proceso, serializada y por HTTP en la misma máquina",
@@ -136,7 +136,7 @@ def se532_acoplamiento() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-341
+# ---------------------------------------------------------------- SE-P28-C005
 def se533_rondas_y_bytes() -> Fig:
     return grouped_bars(
         "Una pantalla de avisos con cuatro servicios detrás: rondas, bytes y tiempo modelado según quién agrega",
@@ -167,7 +167,7 @@ def se533_saltos_de_proxy() -> Fig:
                 note_kind='gold', foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-342
+# ---------------------------------------------------------------- SE-P28-C006
 def se534_fugas() -> Fig:
     return grouped_bars(
         "Doce consultas sobre una tabla compartida por cinco inquilinos: cuántas filtran datos ajenos según la protección",
@@ -202,22 +202,22 @@ def se534_vecino_ruidoso() -> Fig:
 
 
 FIGURES = {
-    "se-337-cuatro-contextos.svg": se529_cuatro_contextos,
-    "se-337-de-fuerza-a-estilo.svg": se529_de_fuerza_a_estilo,
-    "se-337-victorias-por-estilo.svg": se529_victorias_por_estilo,
-    "se-338-alta-de-canales.svg": se530_alta_de_canales,
-    "se-338-aislamiento.svg": se530_aislamiento,
-    "se-338-version-del-contrato.svg": se530_version_del_contrato,
-    "se-339-memoria.svg": se531_memoria,
-    "se-339-orden-de-filtros.svg": se531_orden_de_filtros,
-    "se-339-contrapresion.svg": se531_contrapresion,
-    "se-340-costo-de-llamada.svg": se532_costo_de_llamada,
-    "se-340-cadena-de-servicios.svg": se532_cadena_de_servicios,
-    "se-340-acoplamiento.svg": se532_acoplamiento,
-    "se-341-rondas-y-bytes.svg": se533_rondas_y_bytes,
-    "se-341-confianza-en-el-borde.svg": se533_confianza_en_el_borde,
-    "se-341-saltos-de-proxy.svg": se533_saltos_de_proxy,
-    "se-342-fugas.svg": se534_fugas,
-    "se-342-costo-de-aislar.svg": se534_costo_de_aislar,
-    "se-342-vecino-ruidoso.svg": se534_vecino_ruidoso,
+    "se-p28-c001-cuatro-contextos.svg": se529_cuatro_contextos,
+    "se-p28-c001-de-fuerza-a-estilo.svg": se529_de_fuerza_a_estilo,
+    "se-p28-c001-victorias-por-estilo.svg": se529_victorias_por_estilo,
+    "se-p28-c002-alta-de-canales.svg": se530_alta_de_canales,
+    "se-p28-c002-aislamiento.svg": se530_aislamiento,
+    "se-p28-c002-version-del-contrato.svg": se530_version_del_contrato,
+    "se-p28-c003-memoria.svg": se531_memoria,
+    "se-p28-c003-orden-de-filtros.svg": se531_orden_de_filtros,
+    "se-p28-c003-contrapresion.svg": se531_contrapresion,
+    "se-p28-c004-costo-de-llamada.svg": se532_costo_de_llamada,
+    "se-p28-c004-cadena-de-servicios.svg": se532_cadena_de_servicios,
+    "se-p28-c004-acoplamiento.svg": se532_acoplamiento,
+    "se-p28-c005-rondas-y-bytes.svg": se533_rondas_y_bytes,
+    "se-p28-c005-confianza-en-el-borde.svg": se533_confianza_en_el_borde,
+    "se-p28-c005-saltos-de-proxy.svg": se533_saltos_de_proxy,
+    "se-p28-c006-fugas.svg": se534_fugas,
+    "se-p28-c006-costo-de-aislar.svg": se534_costo_de_aislar,
+    "se-p28-c006-vecino-ruidoso.svg": se534_vecino_ruidoso,
 }

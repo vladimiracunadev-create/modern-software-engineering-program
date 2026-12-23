@@ -1,4 +1,4 @@
-"""Figures for SE-433 to SE-437 (synthetic data, fixed seeds, virtual time; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P36-C001 to SE-P36-C005 (synthetic data, fixed seeds, virtual time; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure but the first is a chart of the same measured numbers; the Markdown tables of the classes keep the exact values.
 """
@@ -11,7 +11,7 @@ SINT = "Datos sintéticos con semilla fija y tiempo virtual; Windows y Ubuntu (W
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
 
-# ---------------------------------------------------------------- SE-433
+# ---------------------------------------------------------------- SE-P36-C001
 def se373_cola() -> Fig:
     items = [
         ("Mediana", 121.0, "teal", "121 ms"),
@@ -52,7 +52,7 @@ def se373_linter() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-434
+# ---------------------------------------------------------------- SE-P36-C002
 def se374_reglas() -> Fig:
     return grouped_bars(
         "Tres reglas de análisis estático con ast sobre 300 funciones generadas con defectos conocidos",
@@ -92,7 +92,7 @@ def se374_espurios() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-435
+# ---------------------------------------------------------------- SE-P36-C003
 def se375_pruebas() -> Fig:
     return line_chart(
         "Rampa de estrés sobre el sistema sintético: percentil 95 según la carga (4 servidores, capacidad nominal de 80 req/s)",
@@ -133,7 +133,7 @@ def se375_duracion() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-436
+# ---------------------------------------------------------------- SE-P36-C004
 def se376_utilizacion() -> Fig:
     xs = [50, 70, 80, 90, 95, 99]
     mean_sim = [99, 165, 246, 481, 973, 6115]
@@ -178,7 +178,7 @@ def se376_agregar() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-437
+# ---------------------------------------------------------------- SE-P36-C005
 def se377_variacion() -> Fig:
     return percentile_intervals(
         "La misma función (ordenar 20 000 enteros) medida 30 veces en cinco procesos nuevos de Windows 11",
@@ -220,19 +220,19 @@ def se377_aa() -> Fig:
 
 
 FIGURES = {
-    "se-433-la-media-oculta-la-cola.svg": se373_cola,
-    "se-433-un-mes-seis-definiciones.svg": se373_mes,
-    "se-433-verificador-de-escenarios.svg": se373_linter,
-    "se-434-reglas-de-analisis-estatico.svg": se374_reglas,
-    "se-434-compuertas-de-cobertura.svg": se374_compuerta,
-    "se-434-bloqueos-espurios.svg": se374_espurios,
-    "se-435-cuatro-pruebas-un-sistema.svg": se375_pruebas,
-    "se-435-omision-coordinada.svg": se375_omision,
-    "se-435-duracion-y-calentamiento.svg": se375_duracion,
-    "se-436-latencia-segun-la-utilizacion.svg": se376_utilizacion,
-    "se-436-variabilidad-del-servicio.svg": se376_variabilidad,
-    "se-436-agregar-percentiles-y-capacidad.svg": se376_agregar,
-    "se-437-variacion-entre-procesos.svg": se377_variacion,
-    "se-437-perfilador-y-cache.svg": se377_perfilador,
-    "se-437-copias-identicas-que-difieren.svg": se377_aa,
+    "se-p36-c001-la-media-oculta-la-cola.svg": se373_cola,
+    "se-p36-c001-un-mes-seis-definiciones.svg": se373_mes,
+    "se-p36-c001-verificador-de-escenarios.svg": se373_linter,
+    "se-p36-c002-reglas-de-analisis-estatico.svg": se374_reglas,
+    "se-p36-c002-compuertas-de-cobertura.svg": se374_compuerta,
+    "se-p36-c002-bloqueos-espurios.svg": se374_espurios,
+    "se-p36-c003-cuatro-pruebas-un-sistema.svg": se375_pruebas,
+    "se-p36-c003-omision-coordinada.svg": se375_omision,
+    "se-p36-c003-duracion-y-calentamiento.svg": se375_duracion,
+    "se-p36-c004-latencia-segun-la-utilizacion.svg": se376_utilizacion,
+    "se-p36-c004-variabilidad-del-servicio.svg": se376_variabilidad,
+    "se-p36-c004-agregar-percentiles-y-capacidad.svg": se376_agregar,
+    "se-p36-c005-variacion-entre-procesos.svg": se377_variacion,
+    "se-p36-c005-perfilador-y-cache.svg": se377_perfilador,
+    "se-p36-c005-copias-identicas-que-difieren.svg": se377_aa,
 }

@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **relleno por lotes** es la actualización de una columna en muchas filas dividida en transacciones cortas e idempotentes (`SE-354`). Es el paso de una migración que lleva los datos existentes a la estructura nueva sin bloquear el sistema.
+El **relleno por lotes** es la actualización de una columna en muchas filas dividida en transacciones cortas e idempotentes (`SE-P29-C006`). Es el paso de una migración que lleva los datos existentes a la estructura nueva sin bloquear el sistema.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Actualizar cien mil filas con una sola sentencia parece lo más simple, pero man
 
 ## Cómo funciona
 
-`SE-354` explica el daño de la transacción larga según el motor. En uno con **bloqueo de escritura**, los demás escritores esperan todo ese tiempo. En uno con **versiones**, la transacción retiene espacio y retrasa la limpieza. En ambos, la aplicación se degrada mientras dura la migración.
+`SE-P29-C006` explica el daño de la transacción larga según el motor. En uno con **bloqueo de escritura**, los demás escritores esperan todo ese tiempo. En uno con **versiones**, la transacción retiene espacio y retrasa la limpieza. En ambos, la aplicación se degrada mientras dura la migración.
 
 El remedio es **dividir en lotes**: cada uno es una transacción corta que confirma y libera. El tamaño es un equilibrio: lotes pequeños reducen el bloqueo pero aumentan el número de transacciones y la sobrecarga; lotes grandes hacen lo contrario. La clase lo mide en un experimento y propone elegir según el tiempo de bloqueo tolerable.
 
@@ -23,7 +23,7 @@ Es la fase de «migrar» del patrón de expandir y contraer: la estructura nueva
 
 ## Ejemplo
 
-Para rellenar `calificacion` desde `nota` en 100 000 filas, un trabajo procesa 1 000 filas por transacción, actualizando solo las que tienen `calificacion` nula, y avanza por identificador. Si se interrumpe, al relanzarlo solo procesa lo que falta. La aplicación sigue respondiendo porque ninguna transacción dura mucho. Ejemplo de la línea de `SE-354`.
+Para rellenar `calificacion` desde `nota` en 100 000 filas, un trabajo procesa 1 000 filas por transacción, actualizando solo las que tienen `calificacion` nula, y avanza por identificador. Si se interrumpe, al relanzarlo solo procesa lo que falta. La aplicación sigue respondiendo porque ninguna transacción dura mucho. Ejemplo de la línea de `SE-P29-C006`.
 
 ## Errores y confusiones comunes
 

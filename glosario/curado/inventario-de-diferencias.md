@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **inventario de diferencias** es una tabla de los comportamientos del producto que pueden variar entre plataformas, cada uno ejecutado y registrado en cada plataforma. Es el sentido de `SE-263` (taller: adaptar un producto a dos plataformas). Lo distintivo es el verbo: no se enumera lo que se recuerda, se *ejecuta* y se registra el resultado.
+Un **inventario de diferencias** es una tabla de los comportamientos del producto que pueden variar entre plataformas, cada uno ejecutado y registrado en cada plataforma. Es el sentido de `SE-P21-C011` (taller: adaptar un producto a dos plataformas). Lo distintivo es el verbo: no se enumera lo que se recuerda, se *ejecuta* y se registra el resultado.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Las diferencias se miden, no se recuerdan. Lo que se recuerda («Linux distingue
 
 ## Cómo funciona
 
-Según `SE-263`:
+Según `SE-P21-C011`:
 
 1. **Enumerar** cada comportamiento que pueda variar (rutas, mayúsculas en nombres, finales de línea, hora, notificaciones, selección de archivos).
 2. **Ejecutarlo** en cada plataforma, con el mismo programa de prueba.
@@ -21,7 +21,7 @@ Con el inventario se clasifica cada función como *igual*, *a adaptar* o *ausent
 
 ## Ejemplo
 
-El equipo del cliente de entregas hace el taller en cuatro pasos (`SE-263`): ejecuta el inventario en los dos sistemas y guarda la tabla con la salida de cada uno; clasifica cada función y estima el costo con un intervalo; define puertos y escribe un contrato ejecutable por puerto; y escribe qué se comparte (reglas del borrador, sincronización), qué se adapta (rutas, notificaciones) y qué se excluye en una plataforma, con el aviso a la persona.
+El equipo del cliente de entregas hace el taller en cuatro pasos (`SE-P21-C011`): ejecuta el inventario en los dos sistemas y guarda la tabla con la salida de cada uno; clasifica cada función y estima el costo con un intervalo; define puertos y escribe un contrato ejecutable por puerto; y escribe qué se comparte (reglas del borrador, sincronización), qué se adapta (rutas, notificaciones) y qué se excluye en una plataforma, con el aviso a la persona.
 
 ## Errores y confusiones comunes
 

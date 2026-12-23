@@ -1,4 +1,4 @@
-"""Figures for SE-025 to SE-030 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P02-C001 to SE-P02-C006 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from pathlib import PurePosixPath, PureWindowsPath
@@ -7,7 +7,7 @@ from figure_kit import Fig, text_width
 from figure_flows import columnas, mapa
 
 
-# ---------------------------------------------------------------- SE-025
+# ---------------------------------------------------------------- SE-P02-C001
 def se025_capas() -> Fig:
     return mapa("Una pregunta diagnóstica por frontera",
                 "Cinco capas apiladas de la aplicación al hardware. De cada capa sale una pregunta que permite ubicar un fallo y una evidencia que la discrimina.",
@@ -48,7 +48,7 @@ def se025_sintomas() -> Fig:
                 note_kind="grey", left_w=300, mid_w=250, row_h=96, heads=("Mensaje observado", "Capa que señala", "Prueba que lo discrimina"))
 
 
-# ---------------------------------------------------------------- SE-026
+# ---------------------------------------------------------------- SE-P02-C002
 def se026_comparacion() -> Fig:
     return columnas("Tres sistemas de archivos, tres comportamientos medidos",
                     "Seis propiedades de una misma prueba ejecutada en NTFS bajo Windows, ext4 bajo WSL2 y el montaje 9p de la unidad de Windows. Cuando los tres dan el mismo resultado las cajas se unen en una; en las demás propiedades se separan: sensibilidad a mayúsculas, enlaces simbólicos, efecto de chmod 600 y nombres con dos puntos.",
@@ -112,7 +112,7 @@ def se026_rutas() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-027
+# ---------------------------------------------------------------- SE-P02-C003
 def se027_modos() -> Fig:
     return columnas("Qué hace chmod en Linux y en Windows: resultados reales",
                     "Cuatro modos aplicados a un archivo propio. Cada modo pedido produce un resultado en Linux (ext4, usuario sin privilegios) y otro en Windows, expresado como el modo que se ve, si se puede leer y si se puede escribir; solo el modo 0o444 da lo mismo en ambos.",
@@ -154,7 +154,7 @@ def se027_denegacion() -> Fig:
                 left_w=200, mid_w=330, row_h=76, heads=("Intento", "Resultado observado", "Lectura correcta"))
 
 
-# ---------------------------------------------------------------- SE-028
+# ---------------------------------------------------------------- SE-P02-C004
 def se028_codigos() -> Fig:
     return columnas("Cómo termina un proceso: códigos de salida observados en Windows y Linux",
                     "Seis formas de terminar un proceso observadas desde Python. Tres dan el mismo resultado en ambos sistemas (sys.exit(3), una excepción sin tratar y el tiempo agotado de subprocess.run) y tres divergen: terminate() da 1 en Windows y -15 en Linux, SIGKILL solo existe como señal en Linux (-9) y un manejador de SIGTERM limpia y sale con 0.",
@@ -200,7 +200,7 @@ def se028_arranque() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-029
+# ---------------------------------------------------------------- SE-P02-C005
 def se029_expansion() -> Fig:
     cases = [
         ("prog /tmp/p02*.txt", "Bash", ["/tmp/p02a.txt", "/tmp/p02b.txt"], "gold", "el comodín se expande antes de llegar al programa"),  # nosec B108
@@ -261,7 +261,7 @@ def se029_canales() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-030
+# ---------------------------------------------------------------- SE-P02-C006
 def se030_objetos() -> Fig:
     return columnas("PowerShell pasa objetos; Bash pasa texto",
                     "Cuatro aspectos con la respuesta de cada shell: en PowerShell 5.1 el pipeline lleva objetos System.Diagnostics.Process con propiedades como BasePriority y una lista de cadenas es un arreglo de objetos String; en Bash los comandos intercambian bytes de texto que cada programa debe analizar.",
@@ -298,22 +298,22 @@ def se030_niveles() -> Fig:
 
 
 FIGURES = {
-    "se-025-pregunta-por-frontera.svg": se025_capas,
-    "se-025-misma-etiqueta-otro-sistema.svg": se025_misma_etiqueta,
-    "se-025-tres-mensajes-reales.svg": se025_sintomas,
-    "se-026-tres-sistemas-de-archivos.svg": se026_comparacion,
-    "se-026-costo-de-metadatos.svg": se026_costo,
-    "se-026-rutas-como-texto.svg": se026_rutas,
-    "se-027-chmod-en-dos-sistemas.svg": se027_modos,
-    "se-027-directorio-r-y-x.svg": se027_directorio,
-    "se-027-denegacion-es-informacion.svg": se027_denegacion,
-    "se-028-codigos-de-salida.svg": se028_codigos,
-    "se-028-apagado-ordenado.svg": se028_apagado,
-    "se-028-costo-de-arrancar-procesos.svg": se028_arranque,
-    "se-029-expansion-de-argumentos.svg": se029_expansion,
-    "se-029-codigo-de-un-pipeline.svg": se029_pipefail,
-    "se-029-tres-canales.svg": se029_canales,
-    "se-030-objetos-frente-a-texto.svg": se030_objetos,
-    "se-030-errores-en-dos-shells.svg": se030_errores,
-    "se-030-niveles-de-portabilidad.svg": se030_niveles,
+    "se-p02-c001-pregunta-por-frontera.svg": se025_capas,
+    "se-p02-c001-misma-etiqueta-otro-sistema.svg": se025_misma_etiqueta,
+    "se-p02-c001-tres-mensajes-reales.svg": se025_sintomas,
+    "se-p02-c002-tres-sistemas-de-archivos.svg": se026_comparacion,
+    "se-p02-c002-costo-de-metadatos.svg": se026_costo,
+    "se-p02-c002-rutas-como-texto.svg": se026_rutas,
+    "se-p02-c003-chmod-en-dos-sistemas.svg": se027_modos,
+    "se-p02-c003-directorio-r-y-x.svg": se027_directorio,
+    "se-p02-c003-denegacion-es-informacion.svg": se027_denegacion,
+    "se-p02-c004-codigos-de-salida.svg": se028_codigos,
+    "se-p02-c004-apagado-ordenado.svg": se028_apagado,
+    "se-p02-c004-costo-de-arrancar-procesos.svg": se028_arranque,
+    "se-p02-c005-expansion-de-argumentos.svg": se029_expansion,
+    "se-p02-c005-codigo-de-un-pipeline.svg": se029_pipefail,
+    "se-p02-c005-tres-canales.svg": se029_canales,
+    "se-p02-c006-objetos-frente-a-texto.svg": se030_objetos,
+    "se-p02-c006-errores-en-dos-shells.svg": se030_errores,
+    "se-p02-c006-niveles-de-portabilidad.svg": se030_niveles,
 }

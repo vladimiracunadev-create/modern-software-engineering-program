@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **propuesta de valor** es una promesa específica de un progreso que una persona logra en su trabajo con este producto y no con la alternativa actual (SE-125). No es un eslogan ni una lista de funciones: nombra un trabajo concreto, la alternativa con que se compite y el progreso que la persona notaría.
+Una **propuesta de valor** es una promesa específica de un progreso que una persona logra en su trabajo con este producto y no con la alternativa actual (SE-P10-C005). No es un eslogan ni una lista de funciones: nombra un trabajo concreto, la alternativa con que se compite y el progreso que la persona notaría.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Dice qué progreso se promete a qué trabajo, y eso da criterio para decidir qu�
 
 ## Cómo funciona
 
-SE-125 contrasta dos formulaciones. «Recuperación de borradores con historial» describe una **función**. «Cuando se acerca el plazo, comprobar en menos de diez segundos que mi trabajo está a salvo» describe un **progreso**. La segunda se redacta como «cuando… puedo… sin…» y permite medir si se cumple.
+SE-P10-C005 contrasta dos formulaciones. «Recuperación de borradores con historial» describe una **función**. «Cuando se acerca el plazo, comprobar en menos de diez segundos que mi trabajo está a salvo» describe un **progreso**. La segunda se redacta como «cuando… puedo… sin…» y permite medir si se cumple.
 
 El lienzo de propuesta de valor organiza la relación en dos lados: del cliente, sus trabajos, frustraciones y ganancias; del producto, sus aliviadores de frustraciones y creadores de ganancias. La clase subraya que es una **hipótesis estructurada, no un resultado**: se completa con suposiciones que luego se contrastan.
 
@@ -29,4 +29,4 @@ Función: «historial de versiones del borrador». Promesa: «cuando se acerca e
 
 ## Límites y cuándo no aplica
 
-Una propuesta clara no garantiza que alguien pague o use el producto: se valida con experimentos. En productos que sirven a varios trabajos muy distintos, una sola propuesta es insuficiente y hace falta una por segmento. Los datos de SE-125 son sintéticos, de modo que muestran el método y no el ranking real de ningún producto.
+Una propuesta clara no garantiza que alguien pague o use el producto: se valida con experimentos. En productos que sirven a varios trabajos muy distintos, una sola propuesta es insuficiente y hace falta una por segmento. Los datos de SE-P10-C005 son sintéticos, de modo que muestran el método y no el ranking real de ningún producto.

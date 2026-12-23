@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-200: cuello de botella de revisión en InnerSource (modelo sintético con semilla fija)."""
+"""Figura de ampliación de SE-P16-C008: cuello de botella de revisión en InnerSource (modelo sintético con semilla fija)."""
 from __future__ import annotations
 
 from figure_kit import Fig, line_chart
@@ -23,4 +23,4 @@ def se200_innersource() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-200-cuello-de-revision-innersource.svg": se200_innersource}
+FIGURES = {"se-p16-c008-cuello-de-revision-innersource.svg": se200_innersource}

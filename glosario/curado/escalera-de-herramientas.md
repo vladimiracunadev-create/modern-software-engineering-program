@@ -2,11 +2,11 @@
 
 ## Definición
 
-La **escalera de herramientas** es el orden en que `SE-107` propone usar los instrumentos de diagnóstico ante un fallo desconocido: se empieza por lo más barato y básico (**versión, registros y reproducción**) y solo se sube a un **depurador**, un **perfilador** o un **análisis** más pesado según la pregunta que quede abierta. Cada peldaño responde a una pregunta distinta, y no se sube por prestigio de la herramienta sino por necesidad. Es una metáfora del programa para ordenar el diagnóstico, no un procedimiento normalizado.
+La **escalera de herramientas** es el orden en que `SE-P08-C011` propone usar los instrumentos de diagnóstico ante un fallo desconocido: se empieza por lo más barato y básico (**versión, registros y reproducción**) y solo se sube a un **depurador**, un **perfilador** o un **análisis** más pesado según la pregunta que quede abierta. Cada peldaño responde a una pregunta distinta, y no se sube por prestigio de la herramienta sino por necesidad. Es una metáfora del programa para ordenar el diagnóstico, no un procedimiento normalizado.
 
 ## Por qué importa
 
-Ante un fallo, la tentación es abrir la herramienta más potente o cambiar código «para ver». `SE-107` lo desaconseja con una regla de evidencia: una herramienta más sofisticada **no implica mejor evidencia**. Un depurador sin reproducción mostrará el estado de una ejecución que quizá no falle; un perfilador sin hipótesis dará números sin pregunta. La decisión que cambia es en qué orden se gasta el esfuerzo: primero se asegura saber *qué* se está ejecutando y *si* se puede repetir el fallo, y después se mide.
+Ante un fallo, la tentación es abrir la herramienta más potente o cambiar código «para ver». `SE-P08-C011` lo desaconseja con una regla de evidencia: una herramienta más sofisticada **no implica mejor evidencia**. Un depurador sin reproducción mostrará el estado de una ejecución que quizá no falle; un perfilador sin hipótesis dará números sin pregunta. La decisión que cambia es en qué orden se gasta el esfuerzo: primero se asegura saber *qué* se está ejecutando y *si* se puede repetir el fallo, y después se mide.
 
 ## Cómo funciona
 
@@ -22,7 +22,7 @@ Cada paso **registra qué descartó y qué incertidumbre queda**. Eso evita repe
 
 ## Ejemplo
 
-En `SE-107`, el taller diagnostica un fallo desconocido en la biblioteca de estructuras y algoritmos. Una bitácora mínima, con la estructura de la escalera (ilustración, datos inventados):
+En `SE-P08-C011`, el taller diagnostica un fallo desconocido en la biblioteca de estructuras y algoritmos. Una bitácora mínima, con la estructura de la escalera (ilustración, datos inventados):
 
 ```text
 1. versión: paquete 1.3.0, Python 3.12 -> igual que en CI. Descartado: versión.
@@ -42,4 +42,4 @@ Los dos errores documentados en la clase se evitan con este orden: cambiar códi
 
 ## Límites y cuándo no aplica
 
-El taller produce un diagnóstico del caso dado; no demuestra que todo el equipo pueda recrearlo (`SE-107`), y por eso el proyecto siguiente lo convierte en un entorno autocontenido. La escalera es una heurística: algunos fallos exigen subir directamente (un cuelgue en producción puede pedir un volcado de hilos antes de cualquier reproducción), y en fallos de concurrencia la reproducción determinista puede no existir.
+El taller produce un diagnóstico del caso dado; no demuestra que todo el equipo pueda recrearlo (`SE-P08-C011`), y por eso el proyecto siguiente lo convierte en un entorno autocontenido. La escalera es una heurística: algunos fallos exigen subir directamente (un cuelgue en producción puede pedir un volcado de hilos antes de cualquier reproducción), y en fallos de concurrencia la reproducción determinista puede no existir.

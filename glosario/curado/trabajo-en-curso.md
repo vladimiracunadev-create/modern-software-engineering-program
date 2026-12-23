@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **trabajo en curso** (*work in progress*, WIP) es la cantidad de elementos iniciados y no terminados (`SE-533`).
+El **trabajo en curso** (*work in progress*, WIP) es la cantidad de elementos iniciados y no terminados (`SE-P44-C005`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Explica por qué un equipo con muchas cosas abiertas termina todo más tarde. Re
 
 ## Cómo funciona
 
-`SE-533` aplica la ley de Little: en un sistema estable, el trabajo promedio en curso es el ritmo de entrada por el tiempo promedio de permanencia. Si el ritmo es fijo, bajar el tiempo exige bajar el WIP. Además, según Kingman, la espera de una cola de un servidor crece de forma brusca al aproximarse la utilización a uno: un equipo al 95 % no tiene elementos lentos por pereza sino por saturación. El compromiso incluye entonces un **límite de trabajo en curso** y una **reserva de capacidad**.
+`SE-P44-C005` aplica la ley de Little: en un sistema estable, el trabajo promedio en curso es el ritmo de entrada por el tiempo promedio de permanencia. Si el ritmo es fijo, bajar el tiempo exige bajar el WIP. Además, según Kingman, la espera de una cola de un servidor crece de forma brusca al aproximarse la utilización a uno: un equipo al 95 % no tiene elementos lentos por pereza sino por saturación. El compromiso incluye entonces un **límite de trabajo en curso** y una **reserva de capacidad**.
 
 ## Ejemplo
 

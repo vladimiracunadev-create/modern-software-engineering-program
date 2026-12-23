@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **métrica de vanidad** es una cifra que sube sin que ninguna decisión cambie si baja, a menudo porque es acumulada (SE-135). Ejemplos de la clase: registros acumulados, descargas, páginas vistas. Favorece la presentación pero no informa una decisión.
+Una **métrica de vanidad** es una cifra que sube sin que ninguna decisión cambie si baja, a menudo porque es acumulada (SE-P11-C003). Ejemplos de la clase: registros acumulados, descargas, páginas vistas. Favorece la presentación pero no informa una decisión.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Una organización que se guía por métricas de vanidad se siente bien y no apre
 
 ## Cómo funciona
 
-SE-135 da la prueba de detección: **preguntar qué se haría distinto si la cifra bajara a la mitad**. Si la respuesta es «nada», es de vanidad; si hay una acción concreta, la métrica informa una decisión. Tiene dos defectos típicos: es **acumulada** (solo sube, aunque la gente deje de usar el producto) y **no está ligada a un comportamiento de valor** (descargar no es usar; registrarse no es lograr algo).
+SE-P11-C003 da la prueba de detección: **preguntar qué se haría distinto si la cifra bajara a la mitad**. Si la respuesta es «nada», es de vanidad; si hay una acción concreta, la métrica informa una decisión. Tiene dos defectos típicos: es **acumulada** (solo sube, aunque la gente deje de usar el producto) y **no está ligada a un comportamiento de valor** (descargar no es usar; registrarse no es lograr algo).
 
 La clase la ubica en una clasificación de cuatro tipos (producción, actividad, resultado, vanidad) en una auditoría de métricas con una fila por métrica: definición calculable (numerador, denominador, ventana, filtros), tipo, decisión que informa, métrica contraria y fecha de revisión. El contrato es que ninguna métrica se convierte en meta sin su métrica contraria y sin la pregunta «qué haría distinto si bajara». La corrección más frecuente es reemplazar el acumulado por una métrica **por periodo** (activos del mes, retenidos) y acompañarla de un resultado.
 

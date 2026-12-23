@@ -2,11 +2,11 @@
 
 ## Definición
 
-Un **incidente** es un evento que degrada o amenaza el servicio de un modo que requiere una respuesta coordinada y no rutinaria. Es la definición de `SE-500`.
+Un **incidente** es un evento que degrada o amenaza el servicio de un modo que requiere una respuesta coordinada y no rutinaria. Es la definición de `SE-P41-C008`.
 
 ## Por qué importa
 
-Distinguir un incidente de un fallo cotidiano decide cuándo se activa la maquinaria de respuesta (canal propio, roles, comunicación). `SE-500` señala una asimetría: **declararlo** pronto tiene un costo bajo (una persona avisa, se abre un canal) y es mucho más barato que declararlo tarde, cuando ya hay confusión.
+Distinguir un incidente de un fallo cotidiano decide cuándo se activa la maquinaria de respuesta (canal propio, roles, comunicación). `SE-P41-C008` señala una asimetría: **declararlo** pronto tiene un costo bajo (una persona avisa, se abre un canal) y es mucho más barato que declararlo tarde, cuando ya hay confusión.
 
 ## Cómo funciona
 
@@ -14,7 +14,7 @@ La **severidad** clasifica el impacto en niveles (por ejemplo, 1 a 4) y decide q
 
 ## Ejemplo
 
-`SE-500` (caso hipotético, no medición): severidad 1 si más del 10 % de las entregas falla o hay pérdida de datos; 2 entre 1 % y 10 %; 3 degradación sin pérdida visible; 4 sin impacto externo. Las severidades 1 y 2 abren un canal con cuatro roles (comando, operaciones, comunicaciones, escriba) con suplentes por rotación; la página de estado publica una actualización a los 10 minutos y luego cada 30, aunque no haya novedades.
+`SE-P41-C008` (caso hipotético, no medición): severidad 1 si más del 10 % de las entregas falla o hay pérdida de datos; 2 entre 1 % y 10 %; 3 degradación sin pérdida visible; 4 sin impacto externo. Las severidades 1 y 2 abren un canal con cuatro roles (comando, operaciones, comunicaciones, escriba) con suplentes por rotación; la página de estado publica una actualización a los 10 minutos y luego cada 30, aunque no haya novedades.
 
 ## Errores y confusiones comunes
 

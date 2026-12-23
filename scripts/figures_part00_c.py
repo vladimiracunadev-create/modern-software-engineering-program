@@ -1,4 +1,4 @@
-"""Figures for SE-005 and SE-006."""
+"""Figures for SE-P00-C005 and SE-P00-C006."""
 from __future__ import annotations
 
 import math
@@ -164,10 +164,10 @@ def se006_incertidumbre() -> Fig:
 
 
 FIGURES = {
-    "se-005-red-de-incidente.svg": se005_incidente,
-    "se-005-derechos-de-decision.svg": se005_derechos,
-    "se-005-silo-y-momento.svg": se005_silo,
-    "se-006-observacion-a-supuesto.svg": se006_observacion,
-    "se-006-latencia-desglose.svg": se006_latencia,
-    "se-006-incertidumbre.svg": se006_incertidumbre,
+    "se-p00-c005-red-de-incidente.svg": se005_incidente,
+    "se-p00-c005-derechos-de-decision.svg": se005_derechos,
+    "se-p00-c005-silo-y-momento.svg": se005_silo,
+    "se-p00-c006-observacion-a-supuesto.svg": se006_observacion,
+    "se-p00-c006-latencia-desglose.svg": se006_latencia,
+    "se-p00-c006-incertidumbre.svg": se006_incertidumbre,
 }

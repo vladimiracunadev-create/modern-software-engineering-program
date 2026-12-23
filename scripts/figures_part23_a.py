@@ -1,4 +1,4 @@
-"""Figures for SE-277 to SE-282 (WebAssembly, eBPF, accelerators and isolation boundaries: real runs of wasmtime 50.0.1, of the Linux kernel verifier under WSL2 and of NumPy proxies; Windows 11, CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P23-C001 to SE-P23-C006 (WebAssembly, eBPF, accelerators and isolation boundaries: real runs of wasmtime 50.0.1, of the Linux kernel verifier under WSL2 and of NumPy proxies; Windows 11, CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, scatter
@@ -11,7 +11,7 @@ PROXY = "Medida de CPU con NumPy como proxy: muestra la forma del efecto, no su 
 MODELO = "Modelo con parámetros del autor y semilla fija 48; muestra un mecanismo, no mide un sistema real."
 
 
-# ---------------------------------------------------------------- SE-277
+# ---------------------------------------------------------------- SE-P23-C001
 def se577_velocidad_suma() -> Fig:
     return grouped_bars(
         "La misma suma de 5 000 000 de enteros en tres tecnologías: WebAssembly con combustible, Python puro y NumPy",
@@ -47,7 +47,7 @@ def se577_mecanismos() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-278
+# ---------------------------------------------------------------- SE-P23-C002
 def se578_pasos_del_arranque() -> Fig:
     return grouped_bars(
         "Los pasos del arranque de un módulo de WebAssembly y, como referencia, el arranque de un proceso de Python",
@@ -82,7 +82,7 @@ def se578_componentes() -> Fig:
         note_kind="gold", box_h=118, foot="Diagrama conceptual basado en la documentación citada; no es una medición.")
 
 
-# ---------------------------------------------------------------- SE-279
+# ---------------------------------------------------------------- SE-P23-C003
 def se579_presupuesto_del_verificador() -> Fig:
     return grouped_bars(
         "Instrucciones que el verificador del núcleo procesó antes de decidir, en siete programas",
@@ -119,7 +119,7 @@ def se579_costo_por_evento() -> Fig:
         note_kind="gold", foot=NUCLEO)
 
 
-# ---------------------------------------------------------------- SE-280
+# ---------------------------------------------------------------- SE-P23-C004
 def se580_patron_de_acceso() -> Fig:
     return grouped_bars(
         "Sumar 1 048 576 elementos de un arreglo de 64 MiB según cómo se leen: contiguos, con salto y en orden aleatorio",
@@ -153,7 +153,7 @@ def se580_intensidad_aritmetica() -> Fig:
         note_kind="gold", foot=PROXY)
 
 
-# ---------------------------------------------------------------- SE-281
+# ---------------------------------------------------------------- SE-P23-C005
 def se581_lote_y_rendimiento() -> Fig:
     ks = [1, 4, 16, 64, 256]
     return line_chart(
@@ -189,7 +189,7 @@ def se581_costo_por_demanda() -> Fig:
         note_kind="coral", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-282
+# ---------------------------------------------------------------- SE-P23-C006
 def se582_costo_de_frontera() -> Fig:
     return grouped_bars(
         "Costo de crear y destruir una frontera de aislamiento: instancia de WebAssembly, hilo y proceso de Python",
@@ -228,22 +228,22 @@ def se582_escala_de_fronteras() -> Fig:
 
 
 FIGURES = {
-    "se-277-velocidad-suma.svg": se577_velocidad_suma,
-    "se-277-capacidades-wasi.svg": se577_capacidades_wasi,
-    "se-277-mecanismos.svg": se577_mecanismos,
-    "se-278-pasos-del-arranque.svg": se578_pasos_del_arranque,
-    "se-278-estado-entre-peticiones.svg": se578_estado_entre_peticiones,
-    "se-278-componentes.svg": se578_componentes,
-    "se-279-presupuesto-del-verificador.svg": se579_presupuesto_del_verificador,
-    "se-279-ciclo-de-carga.svg": se579_ciclo_de_carga,
-    "se-279-costo-por-evento.svg": se579_costo_por_evento,
-    "se-280-patron-de-acceso.svg": se580_patron_de_acceso,
-    "se-280-divergencia.svg": se580_divergencia,
-    "se-280-intensidad-aritmetica.svg": se580_intensidad_aritmetica,
-    "se-281-lote-y-rendimiento.svg": se581_lote_y_rendimiento,
-    "se-281-amdahl-con-transferencia.svg": se581_amdahl_con_transferencia,
-    "se-281-costo-por-demanda.svg": se581_costo_por_demanda,
-    "se-282-costo-de-frontera.svg": se582_costo_de_frontera,
-    "se-282-capas-y-causas-comunes.svg": se582_capas_y_causas_comunes,
-    "se-282-escala-de-fronteras.svg": se582_escala_de_fronteras,
+    "se-p23-c001-velocidad-suma.svg": se577_velocidad_suma,
+    "se-p23-c001-capacidades-wasi.svg": se577_capacidades_wasi,
+    "se-p23-c001-mecanismos.svg": se577_mecanismos,
+    "se-p23-c002-pasos-del-arranque.svg": se578_pasos_del_arranque,
+    "se-p23-c002-estado-entre-peticiones.svg": se578_estado_entre_peticiones,
+    "se-p23-c002-componentes.svg": se578_componentes,
+    "se-p23-c003-presupuesto-del-verificador.svg": se579_presupuesto_del_verificador,
+    "se-p23-c003-ciclo-de-carga.svg": se579_ciclo_de_carga,
+    "se-p23-c003-costo-por-evento.svg": se579_costo_por_evento,
+    "se-p23-c004-patron-de-acceso.svg": se580_patron_de_acceso,
+    "se-p23-c004-divergencia.svg": se580_divergencia,
+    "se-p23-c004-intensidad-aritmetica.svg": se580_intensidad_aritmetica,
+    "se-p23-c005-lote-y-rendimiento.svg": se581_lote_y_rendimiento,
+    "se-p23-c005-amdahl-con-transferencia.svg": se581_amdahl_con_transferencia,
+    "se-p23-c005-costo-por-demanda.svg": se581_costo_por_demanda,
+    "se-p23-c006-costo-de-frontera.svg": se582_costo_de_frontera,
+    "se-p23-c006-capas-y-causas-comunes.svg": se582_capas_y_causas_comunes,
+    "se-p23-c006-escala-de-fronteras.svg": se582_escala_de_fronteras,
 }

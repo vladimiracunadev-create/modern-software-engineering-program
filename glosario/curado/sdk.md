@@ -2,11 +2,11 @@
 
 ## Definición
 
-Un **SDK** (*Software Development Kit*, kit de desarrollo de software) es, según `SE-109`, un conjunto que **reduce la fricción para integrar una capacidad**: incluye cliente, modelos de datos, autenticación, ejemplos, herramientas y documentación. Normalmente integra una **biblioteca** y puede añadir una CLI, pero su promesa no es el código sino una **experiencia coherente** de integración. Se distingue de la biblioteca (que ofrece funciones que se llaman) y del *framework* (que invierte el control) por su propósito: facilitar el uso de un servicio, una plataforma o una capacidad concreta.
+Un **SDK** (*Software Development Kit*, kit de desarrollo de software) es, según `SE-P09-C001`, un conjunto que **reduce la fricción para integrar una capacidad**: incluye cliente, modelos de datos, autenticación, ejemplos, herramientas y documentación. Normalmente integra una **biblioteca** y puede añadir una CLI, pero su promesa no es el código sino una **experiencia coherente** de integración. Se distingue de la biblioteca (que ofrece funciones que se llaman) y del *framework* (que invierte el control) por su propósito: facilitar el uso de un servicio, una plataforma o una capacidad concreta.
 
 ## Por qué importa
 
-Integrar un servicio remoto con solo su documentación obliga a cada consumidor a reescribir la autenticación, la serialización, los reintentos y la paginación. Un SDK lo hace una vez. Pero también concentra decisiones: **lo que el SDK decide por defecto lo hereda cada consumidor sin saberlo** (`SE-109`): el tiempo de espera, los reintentos, el formato de los errores. La decisión que cambia es cuánto confiar en esos valores por defecto y cuánto exigir que el SDK los haga visibles.
+Integrar un servicio remoto con solo su documentación obliga a cada consumidor a reescribir la autenticación, la serialización, los reintentos y la paginación. Un SDK lo hace una vez. Pero también concentra decisiones: **lo que el SDK decide por defecto lo hereda cada consumidor sin saberlo** (`SE-P09-C001`): el tiempo de espera, los reintentos, el formato de los errores. La decisión que cambia es cuánto confiar en esos valores por defecto y cuánto exigir que el SDK los haga visibles.
 
 ## Cómo funciona
 
@@ -17,7 +17,7 @@ Un SDK bien diseñado cumple varias condiciones:
 - **Es barato de importar.** Importarlo no debe abrir red ni leer credenciales.
 - **Se clasifica por control y contrato, no por nombre.**
 
-`SE-109` documenta tres defectos concretos. Clasificar «es un SDK porque se llama SDK» (se clasificó por marketing); la corrección es imprimir la pila desde una función de retorno y decidir por quién ocupa el fondo. `import mi_sdk` tarda 300 ms y carga más de 100 módulos porque el `__init__` importa un runtime completo aunque se use una función; se importa de forma perezosa o se divide en extras. Y `import mi_sdk` falla en integración continua sin credenciales porque el módulo lee variables de entorno o abre red al importarse; se mueven los efectos a `connect()` y se comprueba con un gancho de auditoría.
+`SE-P09-C001` documenta tres defectos concretos. Clasificar «es un SDK porque se llama SDK» (se clasificó por marketing); la corrección es imprimir la pila desde una función de retorno y decidir por quién ocupa el fondo. `import mi_sdk` tarda 300 ms y carga más de 100 módulos porque el `__init__` importa un runtime completo aunque se use una función; se importa de forma perezosa o se divide en extras. Y `import mi_sdk` falla en integración continua sin credenciales porque el módulo lee variables de entorno o abre red al importarse; se mueven los efectos a `connect()` y se comprueba con un gancho de auditoría.
 
 ## Ejemplo
 

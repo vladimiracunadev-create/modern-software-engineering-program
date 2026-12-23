@@ -1,4 +1,4 @@
-"""Figures for SE-187 to SE-192 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P15-C007 to SE-P15-C012 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, scatter, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-187
+# ---------------------------------------------------------------- SE-P15-C007
 def se187_exposicion() -> Fig:
     return percentile_intervals(
         "Diez riesgos: retraso en días con riesgos independientes y con una causa común",
@@ -41,7 +41,7 @@ def se187_registro() -> Fig:
         note="El linter acierta 142 de 200 y falla exactamente donde importa el criterio humano: el sentido de lo escrito. Las reglas se escribieron conociendo las mutaciones, así que el 100 % por tipo es optimista.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-188
+# ---------------------------------------------------------------- SE-P15-C008
 def se188_escapes() -> Fig:
     return line_chart(
         "Defectos que se escapan de 10 000 según cuántas comprobaciones forman la definición de terminado",
@@ -79,7 +79,7 @@ def se188_criterios() -> Fig:
         note="Ajuste 8 de 8; casos nuevos 6 de 8, con 4 aciertos y 2 falsos avisos. Con ocho casos la exactitud real es desconocida. El linter ve palabras, no si un criterio se puede comprobar.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-189
+# ---------------------------------------------------------------- SE-P15-C009
 def se189_resumen() -> Fig:
     items = [
         ("Mediana", 4.01, "teal", "4,01 d"),
@@ -116,7 +116,7 @@ def se189_muestra() -> Fig:
         note="Con pocos elementos los percentiles altos son imprecisos: el percentil 95 de 20 elementos puede estar 2,6 veces por encima del real. Informar el tamaño de la muestra junto al percentil es parte de la métrica.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-190
+# ---------------------------------------------------------------- SE-P15-C010
 def se190_acciones() -> Fig:
     return line_chart(
         "Acciones acordadas por retrospectiva con 2 días de capacidad de mejora por sprint (12 sprints)",
@@ -153,7 +153,7 @@ def se190_intervenciones() -> Fig:
                 label_w=470, width=1010, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-191
+# ---------------------------------------------------------------- SE-P15-C011
 def se191_calibracion() -> Fig:
     return heatmap(
         "Calibración de pronósticos de «cuándo termina» con alcance que crece de 0 a 20 %",
@@ -188,7 +188,7 @@ def se191_tornado() -> Fig:
                 label_w=470, width=1010, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-192
+# ---------------------------------------------------------------- SE-P15-C012
 def se192_disparadores() -> Fig:
     return scatter(
         "Disparador de replanificación por pronóstico P85: falsas alarmas frente a retraso de detección",
@@ -222,22 +222,22 @@ def se192_replay() -> Fig:
 
 
 FIGURES = {
-    "se-187-riesgos-independientes-y-causa-comun.svg": se187_exposicion,
-    "se-187-orden-de-validacion-de-supuestos.svg": se187_supuestos,
-    "se-187-linter-de-decisiones.svg": se187_registro,
-    "se-188-comprobaciones-correlacionadas.svg": se188_escapes,
-    "se-188-refinar-antes-de-empezar.svg": se188_listo,
-    "se-188-linter-de-criterios.svg": se188_criterios,
-    "se-189-que-numero-resumir.svg": se189_resumen,
-    "se-189-velocidad-premiada.svg": se189_velocidad,
-    "se-189-tamano-de-muestra.svg": se189_muestra,
-    "se-190-acciones-por-retrospectiva.svg": se190_acciones,
-    "se-190-detectar-una-mejora.svg": se190_deteccion,
-    "se-190-intervenciones-sobre-el-sistema.svg": se190_intervenciones,
-    "se-191-calibracion-de-pronosticos.svg": se191_calibracion,
-    "se-191-margen-o-colchon.svg": se191_colchon,
-    "se-191-sensibilidad-del-plan.svg": se191_tornado,
-    "se-192-disparadores-de-replanificacion.svg": se192_disparadores,
-    "se-192-validador-de-planes.svg": se192_validador,
-    "se-192-reproduccion-de-proyectos.svg": se192_replay,
+    "se-p15-c007-riesgos-independientes-y-causa-comun.svg": se187_exposicion,
+    "se-p15-c007-orden-de-validacion-de-supuestos.svg": se187_supuestos,
+    "se-p15-c007-linter-de-decisiones.svg": se187_registro,
+    "se-p15-c008-comprobaciones-correlacionadas.svg": se188_escapes,
+    "se-p15-c008-refinar-antes-de-empezar.svg": se188_listo,
+    "se-p15-c008-linter-de-criterios.svg": se188_criterios,
+    "se-p15-c009-que-numero-resumir.svg": se189_resumen,
+    "se-p15-c009-velocidad-premiada.svg": se189_velocidad,
+    "se-p15-c009-tamano-de-muestra.svg": se189_muestra,
+    "se-p15-c010-acciones-por-retrospectiva.svg": se190_acciones,
+    "se-p15-c010-detectar-una-mejora.svg": se190_deteccion,
+    "se-p15-c010-intervenciones-sobre-el-sistema.svg": se190_intervenciones,
+    "se-p15-c011-calibracion-de-pronosticos.svg": se191_calibracion,
+    "se-p15-c011-margen-o-colchon.svg": se191_colchon,
+    "se-p15-c011-sensibilidad-del-plan.svg": se191_tornado,
+    "se-p15-c012-disparadores-de-replanificacion.svg": se192_disparadores,
+    "se-p15-c012-validador-de-planes.svg": se192_validador,
+    "se-p15-c012-reproduccion-de-proyectos.svg": se192_replay,
 }

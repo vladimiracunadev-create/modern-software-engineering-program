@@ -1,4 +1,4 @@
-"""Experimentos de SE-457 a SE-462 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P38-C001 a SE-P38-C006 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part38_a.py   (imprime una línea JSON por experimento)
 
@@ -23,7 +23,7 @@ from urllib.parse import quote, unquote
 sys.stdout.reconfigure(encoding="utf-8")
 
 
-# ----------------------------------------------------------------- SE-457
+# ----------------------------------------------------------------- SE-P38-C001
 def e385_grafo():
     edges = [
         ("internet", "cuenta_estudiante", 4, "robo de credenciales"),
@@ -182,7 +182,7 @@ def e385_deriva():
     return out
 
 
-# ----------------------------------------------------------------- SE-458
+# ----------------------------------------------------------------- SE-P38-C002
 def e386_hash():
     pw, salt = b"correct horse battery", b"0123456789abcdef"
     res = []
@@ -270,7 +270,7 @@ def e386_sesion():
     }
 
 
-# ----------------------------------------------------------------- SE-459
+# ----------------------------------------------------------------- SE-P38-C003
 ACCIONES = ["submit", "view_submission", "list_submissions", "view_grade", "set_grade", "delete_submission", "export_course"]
 ROLES = ["estudiante", "docente", "ayudante", "coordinador", "admin", "servicio"]
 RELS = ["owner", "in_course", "other_course_same_program", "other_course", "missing"]
@@ -407,7 +407,7 @@ def e387_deriva():
     return {"acumular": sim(0), "revision_trimestral": sim(1), "caducidad_30_dias": sim(2), "reasignar_al_cambiar_de_rol": sim(3)}
 
 
-# ----------------------------------------------------------------- SE-460
+# ----------------------------------------------------------------- SE-P38-C004
 def _db():
     c = sqlite3.connect(":memory:")
     c.executescript("""
@@ -582,7 +582,7 @@ def e388_orden():
     return res
 
 
-# ----------------------------------------------------------------- SE-461
+# ----------------------------------------------------------------- SE-P38-C005
 def _ks(key, nonce, n):
     out = b""
     c = 0
@@ -684,7 +684,7 @@ def e389_cumpleanos():
             "reenvoltura": {"envolver_dek_bytes": llaves * 48, "reencriptar_datos_bytes": 2 * 10 ** 12}}
 
 
-# ----------------------------------------------------------------- SE-462
+# ----------------------------------------------------------------- SE-P38-C006
 def e390_escaner():
     r = random.Random(3901)
     ALF = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"

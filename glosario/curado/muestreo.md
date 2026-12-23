@@ -2,7 +2,7 @@
 
 ## Definición
 
-En observabilidad, **muestreo** es conservar solo una parte de los registros o trazas para limitar el volumen (`SE-494`, `SE-496`).
+En observabilidad, **muestreo** es conservar solo una parte de los registros o trazas para limitar el volumen (`SE-P41-C002`, `SE-P41-C004`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Almacenar todo cuesta; muestrear mal borra justo lo que se necesitaba. La decisi
 
 ## Cómo funciona
 
-`SE-496` distingue dos momentos. En el **muestreo de cabeza**, se decide al comenzar la traza (barato, pero ciego al resultado). En el **muestreo de cola**, se decide al terminar, con conocimiento del estado y la duración, de modo que se pueden conservar todas las trazas con error o lentas. Para que el de cola decida bien, todos los tramos de una traza deben llegar al mismo recolector; se consigue enrutando por hash del identificador de traza. `SE-494` añade el criterio para registros: conservar por contenido (nivel, estado) en lugar de uniformemente.
+`SE-P41-C004` distingue dos momentos. En el **muestreo de cabeza**, se decide al comenzar la traza (barato, pero ciego al resultado). En el **muestreo de cola**, se decide al terminar, con conocimiento del estado y la duración, de modo que se pueden conservar todas las trazas con error o lentas. Para que el de cola decida bien, todos los tramos de una traza deben llegar al mismo recolector; se consigue enrutando por hash del identificador de traza. `SE-P41-C002` añade el criterio para registros: conservar por contenido (nivel, estado) en lugar de uniformemente.
 
 ## Ejemplo
 

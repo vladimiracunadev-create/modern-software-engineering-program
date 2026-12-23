@@ -1,4 +1,4 @@
-"""Experimentos sintéticos de las clases SE-493 a SE-498 (observabilidad, señales y alertas).
+"""Experimentos sintéticos de las clases SE-P41-C001 a SE-P41-C006 (observabilidad, señales y alertas).
 
 Todo usa la biblioteca estándar, semillas fijas y tiempo virtual. Las cifras no proceden de
 ningún sistema real: los servicios, las latencias y los incidentes son construcciones del autor.
@@ -34,7 +34,7 @@ def poisson(rng: random.Random, lam: float) -> int:
         k += 1
 
 
-# ---------------------------------------------------------------- SE-493
+# ---------------------------------------------------------------- SE-P41-C001
 SERVICES = ["pasarela", "api", "base", "almacén"]
 SELF_MS = {"pasarela": 6.0, "api": 18.0, "base": 30.0, "almacén": 40.0}
 
@@ -134,7 +134,7 @@ def e421_preguntas(seed: int = 4212) -> dict:
     }
 
 
-# ---------------------------------------------------------------- SE-494
+# ---------------------------------------------------------------- SE-P41-C002
 V1 = "Entrega {id} aceptada para curso {c} en {ms} ms"
 TEXT = [
     "Entrega {id} aceptada para curso {c} en {ms} ms",
@@ -239,7 +239,7 @@ def e422_politicas(seed: int = 4222) -> dict:
     }
 
 
-# ---------------------------------------------------------------- SE-495
+# ---------------------------------------------------------------- SE-P41-C003
 @cache
 def e423_cardinalidad() -> dict:
     steps = [("endpoint × estado × región", 5 * 3 * 3), ("+ curso (30)", 5 * 3 * 3 * 30), ("+ cliente (40)", 5 * 3 * 3 * 30 * 40),
@@ -324,7 +324,7 @@ def e423_histogramas(seed: int = 4231, n: int = 100000) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- SE-496
+# ---------------------------------------------------------------- SE-P41-C004
 def traceparent(rng: random.Random) -> str:
     return "00-%032x-%016x-01" % (rng.getrandbits(128) or 1, rng.getrandbits(64) or 1)
 
@@ -445,7 +445,7 @@ def e424_muestreo(seed: int = 4242, traces: int = 100000) -> dict:
             "almacenadas cabeza": sum(head.values()), "almacenadas cola": sum(tail.values()), "enrutado": routing}
 
 
-# ---------------------------------------------------------------- SE-497
+# ---------------------------------------------------------------- SE-P41-C005
 @cache
 def e425_trafico() -> dict:
     # tráfico por minuto: 5 por segundo de noche, 100 de día, 30 días
@@ -504,7 +504,7 @@ def e425_composicion(seed: int = 4252, months: int = 20000) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- SE-498
+# ---------------------------------------------------------------- SE-P41-C006
 BURN = [(14.4, 60, 5), (6.0, 360, 30)]
 
 

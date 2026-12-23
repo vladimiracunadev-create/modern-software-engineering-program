@@ -1,4 +1,4 @@
-"""Figures for SE-037 to SE-042 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P03-C001 to SE-P03-C006 (values measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -11,7 +11,7 @@ def _note(f: Fig, y: float, text: str = OBS) -> None:
     f.text(f.width / 2, y, text, 12, "middle", 400, "#5c1f14")
 
 
-# ---------------------------------------------------------------- SE-037
+# ---------------------------------------------------------------- SE-P03-C001
 def se037_fases() -> Fig:
     f = Fig(940, 430, "Una petición HTTPS a example.com descompuesta en fases (mediana de cinco)",
             "Barras con una medición real: resolver el nombre tarda unos 9 ms desde caché, el handshake TCP unos 131 ms, TLS unos 146 ms y la espera de la respuesta unos 144 ms; el total ronda 430 ms. "
@@ -49,7 +49,7 @@ def se037_fugas() -> Fig:
                 note_kind="coral", left_w=260, mid_w=260, row_h=76, heads=("Observación", "Qué capa parece responder", "Qué ocurre en realidad"))
 
 
-# ---------------------------------------------------------------- SE-038
+# ---------------------------------------------------------------- SE-P03-C002
 def se038_trama() -> Fig:
     f = Fig(960, 450, "Una trama Ethernet y de dónde sale el límite de 1472 bytes",
             "Una trama Ethernet de 1518 bytes: 14 de cabecera, 1500 de carga útil (MTU) y 4 de verificación. Dentro de la carga, 20 bytes de IPv4, 8 de ICMP y 1472 de datos. "
@@ -102,7 +102,7 @@ def se038_siguiente_salto() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-039
+# ---------------------------------------------------------------- SE-P03-C003
 def se039_subredes() -> Fig:
     return grouped_bars("Aritmética de subredes calculada con ipaddress",
                         "Barras horizontales en escala logarítmica con el número de direcciones calculado con ipaddress: 254 hosts en 192.0.2.0/24, 62 en 192.0.2.64/26 y 18 446 744 073 709 551 616 direcciones en un /64 de IPv6.",
@@ -153,7 +153,7 @@ def se039_entrega() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-040
+# ---------------------------------------------------------------- SE-P03-C004
 def se040_estados() -> Fig:
     f = Fig(960, 430, "Estados TCP observados con ss durante una conexión local",
             "Cuatro momentos observados en Linux: solo LISTEN; luego ESTAB en ambos extremos; cuando el cliente cierra primero, el servidor queda en CLOSE-WAIT y el cliente en FIN-WAIT-2; "
@@ -207,7 +207,7 @@ def se040_rechazo() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-041
+# ---------------------------------------------------------------- SE-P03-C005
 def se041_resolucion() -> Fig:
     f = Fig(940, 440, "Cuánto tarda resolver un nombre: primera consulta, caché y fallo",
             "Barras con una medición real de getaddrinfo: example.com tarda 35,9 ms en la primera consulta y 0,5 ms en la segunda en Windows, y 14,3 ms y 8,2 ms en Linux (WSL2); un nombre inexistente tarda 11,7 y 9,4 ms.")
@@ -243,19 +243,19 @@ def se041_distintas() -> Fig:
 
 
 FIGURES = {
-    "se-037-fases-de-una-peticion.svg": se037_fases,
-    "se-037-modelos-y-evidencia.svg": se037_modelos,
-    "se-037-fugas-de-capa.svg": se037_fugas,
-    "se-038-trama-y-mtu.svg": se038_trama,
-    "se-038-mtu-medidos.svg": se038_mtu,
-    "se-038-siguiente-salto.svg": se038_siguiente_salto,
-    "se-039-subredes-calculadas.svg": se039_subredes,
-    "se-039-clasificacion-de-direcciones.svg": se039_clasificacion,
-    "se-039-decision-de-entrega.svg": se039_entrega,
-    "se-040-estados-tcp-observados.svg": se040_estados,
-    "se-040-fronteras-tcp-udp.svg": se040_fronteras,
-    "se-040-rechazo-silencio-nagle.svg": se040_rechazo,
-    "se-041-resolucion-medida.svg": se041_resolucion,
-    "se-041-registros-y-ttl.svg": se041_registros,
-    "se-041-mismo-nombre-otro-entorno.svg": se041_distintas,
+    "se-p03-c001-fases-de-una-peticion.svg": se037_fases,
+    "se-p03-c001-modelos-y-evidencia.svg": se037_modelos,
+    "se-p03-c001-fugas-de-capa.svg": se037_fugas,
+    "se-p03-c002-trama-y-mtu.svg": se038_trama,
+    "se-p03-c002-mtu-medidos.svg": se038_mtu,
+    "se-p03-c002-siguiente-salto.svg": se038_siguiente_salto,
+    "se-p03-c003-subredes-calculadas.svg": se039_subredes,
+    "se-p03-c003-clasificacion-de-direcciones.svg": se039_clasificacion,
+    "se-p03-c003-decision-de-entrega.svg": se039_entrega,
+    "se-p03-c004-estados-tcp-observados.svg": se040_estados,
+    "se-p03-c004-fronteras-tcp-udp.svg": se040_fronteras,
+    "se-p03-c004-rechazo-silencio-nagle.svg": se040_rechazo,
+    "se-p03-c005-resolucion-medida.svg": se041_resolucion,
+    "se-p03-c005-registros-y-ttl.svg": se041_registros,
+    "se-p03-c005-mismo-nombre-otro-entorno.svg": se041_distintas,
 }

@@ -2,12 +2,12 @@
 
 ## Definición
 
-La **compactación** es conservar solo el último mensaje de cada clave, de modo que el log reconstruya un estado y no una historia (`SE-375`). El término tiene otros sentidos en el programa, y la entrada los distingue:
+La **compactación** es conservar solo el último mensaje de cada clave, de modo que el log reconstruya un estado y no una historia (`SE-P31-C003`). El término tiene otros sentidos en el programa, y la entrada los distingue:
 
-- En `SE-368` (datos): reescribir muchos archivos pequeños en pocos grandes.
-- En `SE-580` y `SE-593` (agentes): sustituir parte del contexto o del historial por un resumen más corto.
+- En `SE-P30-C008` (datos): reescribir muchos archivos pequeños en pocos grandes.
+- En `SE-P48-C004` y `SE-P49-C005` (agentes): sustituir parte del contexto o del historial por un resumen más corto.
 
-Esta entrada desarrolla el sentido de `SE-375`, el del log de mensajes; los otros comparten la idea de reducir volumen a cambio de detalle, pero son mecanismos distintos.
+Esta entrada desarrolla el sentido de `SE-P31-C003`, el del log de mensajes; los otros comparten la idea de reducir volumen a cambio de detalle, pero son mecanismos distintos.
 
 ## Por qué importa
 
@@ -15,9 +15,9 @@ Un log no puede crecer sin límite. Elegir cómo recortarlo es decidir si el log
 
 ## Cómo funciona
 
-`SE-375` contrapone dos políticas. La **retención** descarta mensajes por antigüedad o tamaño: sirve para eventos que pierden valor, pero no para reconstruir un estado, porque una clave que no cambió dentro de la ventana desaparece. La **compactación** conserva el último valor de cada clave (más un marcador de borrado para las claves eliminadas): permite reconstruir el estado completo con mucho menos espacio, pero pierde la historia intermedia.
+`SE-P31-C003` contrapone dos políticas. La **retención** descarta mensajes por antigüedad o tamaño: sirve para eventos que pierden valor, pero no para reconstruir un estado, porque una clave que no cambió dentro de la ventana desaparece. La **compactación** conserva el último valor de cada clave (más un marcador de borrado para las claves eliminadas): permite reconstruir el estado completo con mucho menos espacio, pero pierde la historia intermedia.
 
-En el experimento de `SE-375`, la compactación guarda 1 999 entradas, cincuenta veces menos que el log completo, y reconstruye exactamente el mismo estado; renuncia a la historia: no se sabe qué valor tenía una clave hace un mes. La clase añade un criterio de retención: lo que permita los usos legítimos (reprocesar tras un defecto, incorporar un consumidor nuevo o auditar), recordando que cada día extra es almacenamiento y datos personales conservados. Si el consumidor necesita el último estado, la compactación es más barata y más segura que una retención larga.
+En el experimento de `SE-P31-C003`, la compactación guarda 1 999 entradas, cincuenta veces menos que el log completo, y reconstruye exactamente el mismo estado; renuncia a la historia: no se sabe qué valor tenía una clave hace un mes. La clase añade un criterio de retención: lo que permita los usos legítimos (reprocesar tras un defecto, incorporar un consumidor nuevo o auditar), recordando que cada día extra es almacenamiento y datos personales conservados. Si el consumidor necesita el último estado, la compactación es más barata y más segura que una retención larga.
 
 ## Ejemplo
 
@@ -33,4 +33,4 @@ Un tópico guarda cada cambio de la dirección de entrega de los estudiantes, co
 
 ## Límites y cuándo no aplica
 
-No sirve cuando el valor está en la secuencia de hechos (auditoría, reproducción de un proceso) ni cuando las claves no identifican el estado que se quiere reconstruir. El experimento de `SE-375` usa datos sintéticos; los factores de reducción dependen de cuántas veces cambia cada clave. En los sentidos de `SE-580` y `SE-593`, el resumen pierde detalle que luego no se puede recuperar.
+No sirve cuando el valor está en la secuencia de hechos (auditoría, reproducción de un proceso) ni cuando las claves no identifican el estado que se quiere reconstruir. El experimento de `SE-P31-C003` usa datos sintéticos; los factores de reducción dependen de cuántas veces cambia cada clave. En los sentidos de `SE-P48-C004` y `SE-P49-C005`, el resumen pierde detalle que luego no se puede recuperar.

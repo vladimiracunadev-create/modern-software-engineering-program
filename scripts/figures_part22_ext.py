@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-268: sobrecarga con prioridades fijas frente a plazo más cercano (simulación con semilla fija)."""
+"""Figura de ampliación de SE-P22-C004: sobrecarga con prioridades fijas frente a plazo más cercano (simulación con semilla fija)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -17,4 +17,4 @@ def se268_sobrecarga() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-FIGURES = {"se-268-sobrecarga-prioridades-fijas-y-edf.svg": se268_sobrecarga}
+FIGURES = {"se-p22-c004-sobrecarga-prioridades-fijas-y-edf.svg": se268_sobrecarga}

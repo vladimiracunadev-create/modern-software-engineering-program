@@ -54,11 +54,11 @@ Al finalizar podrás defender un diseño con sus cambios previsibles medidos, su
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan análisis de código y simulaciones ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, el código analizado es de ejemplo (salvo en `SE-306`, que usa cuatro archivos de scripts de este repositorio fijados por el commit `4dafaa63`) y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas salvo el final de línea de la consola de Windows, sin diferencias en ninguna cifra. Ninguno mide tiempos de ejecución. Todo el código usa solo la biblioteca estándar y, en `SE-306`, `git`.
+Las figuras y los ejemplos de esta parte usan análisis de código y simulaciones ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, el código analizado es de ejemplo (salvo en `SE-P25-C006`, que usa cuatro archivos de scripts de este repositorio fijados por el commit `4dafaa63`) y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas salvo el final de línea de la consola de Windows, sin diferencias en ninguna cifra. Ninguno mide tiempos de ejecución. Todo el código usa solo la biblioteca estándar y, en `SE-P25-C006`, `git`.
 
-Los experimentos son: LCOM4 de una clase de envíos y de su separación, sitios de edición de treinta clientes según lean un campo, usen un getter o pidan comportamiento, y el primer ciclo de veinte módulos con dependencias al azar (`SE-301`); las funciones modificadas al añadir reglas en una cadena y en un registro, las subclases que rompen el contrato de una tarifa frente a ejemplos y azar, y los clientes afectados por una interfaz ancha con el costo de una abstracción (`SE-302`); un contador por herencia y por composición con dos bases, los 24 órdenes de cuatro recargos y 3000 jerarquías con herencia múltiple (`SE-303`); órdenes aleatorios de pruebas con un singleton, observadores que fallan y se dan de baja, y la similitud sintáctica de cinco patrones (`SE-304`); la detección de impurezas con tres niveles de prueba, una cola con cuatro políticas en un escenario estable y uno saturado, y todas las intercalaciones de dos hilos (`SE-305`); los umbrales de olores sobre 65 funciones, la duplicación frente a los parámetros y la envidia de características (`SE-306`); 19 mutantes de una función de tarifa, su cobertura de líneas y el tamaño del paso de un refactor (`SE-307`); los módulos tocados por decisión, el reloj real e inyectado en una semana y la reconstrucción de solicitudes sin identificador (`SE-308`); la misma regla en dos formas, la cobertura por pares de 4 a 12 opciones y la complejidad ciclomática y cognitiva (`SE-309`); cuatro políticas de pago de deuda frente al interés, refactorizar ahora o al primer cambio y la elección de archivos (`SE-310`); un refactor de cuatro pasos contra un maestro dorado de 3000 entradas, los mutantes que mata según su tamaño y los arcos que alcanza (`SE-311`); y doce cambios de una función pública frente a un verificador de firmas, la ventana de deprecación de 500 clientes y los contratos de ocho consumidores (`SE-312`).
+Los experimentos son: LCOM4 de una clase de envíos y de su separación, sitios de edición de treinta clientes según lean un campo, usen un getter o pidan comportamiento, y el primer ciclo de veinte módulos con dependencias al azar (`SE-P25-C001`); las funciones modificadas al añadir reglas en una cadena y en un registro, las subclases que rompen el contrato de una tarifa frente a ejemplos y azar, y los clientes afectados por una interfaz ancha con el costo de una abstracción (`SE-P25-C002`); un contador por herencia y por composición con dos bases, los 24 órdenes de cuatro recargos y 3000 jerarquías con herencia múltiple (`SE-P25-C003`); órdenes aleatorios de pruebas con un singleton, observadores que fallan y se dan de baja, y la similitud sintáctica de cinco patrones (`SE-P25-C004`); la detección de impurezas con tres niveles de prueba, una cola con cuatro políticas en un escenario estable y uno saturado, y todas las intercalaciones de dos hilos (`SE-P25-C005`); los umbrales de olores sobre 65 funciones, la duplicación frente a los parámetros y la envidia de características (`SE-P25-C006`); 19 mutantes de una función de tarifa, su cobertura de líneas y el tamaño del paso de un refactor (`SE-P25-C007`); los módulos tocados por decisión, el reloj real e inyectado en una semana y la reconstrucción de solicitudes sin identificador (`SE-P25-C008`); la misma regla en dos formas, la cobertura por pares de 4 a 12 opciones y la complejidad ciclomática y cognitiva (`SE-P25-C009`); cuatro políticas de pago de deuda frente al interés, refactorizar ahora o al primer cambio y la elección de archivos (`SE-P25-C010`); un refactor de cuatro pasos contra un maestro dorado de 3000 entradas, los mutantes que mata según su tamaño y los arcos que alcanza (`SE-P25-C011`); y doce cambios de una función pública frente a un verificador de firmas, la ventana de deprecación de 500 clientes y los contratos de ocho consumidores (`SE-P25-C012`).
 
-Los parámetros (las clases y los treinta clientes, los grafos de veinte módulos, el contrato de `Tarifa` y sus cuatro subclases, las probabilidades de fallo de los observadores, la cola exponencial de 70 y 100 llegadas por segundo contra 80, las doce funciones de pureza, las etiquetas del detector de envidia, los 19 y los 39 mutantes, la probabilidad de 0,03 de defecto por paso, las matrices de conocimiento de los módulos, la duración media de 75 ms de una solicitud, el interés por unidad de deuda, la fricción de 3 puntos, la relación entre complejidad y cambios, el 10 % de valores no booleanos, los ocho consumidores y los porcentajes de clientes diligentes, reactivos y abandonados) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas de los detectores (olores, envidia, firma, pureza) se escribieron mirando los mismos ejemplos que las evalúan: su exactitud real es desconocida. La complejidad cognitiva es una implementación simplificada del autor. Los generadores de números pseudoaleatorios de Python se usaron solo para simular. No se midió ningún proyecto de producción, no se ejecutó ningún hilo, no se usó ningún reloj de sistema ni ningún sistema de registros, no se contrastaron los mutantes con defectos reales y no se consultó a ningún consumidor real. Esta parte no tiene laboratorio propio en `labs/`; el proyecto `SE-312` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
+Los parámetros (las clases y los treinta clientes, los grafos de veinte módulos, el contrato de `Tarifa` y sus cuatro subclases, las probabilidades de fallo de los observadores, la cola exponencial de 70 y 100 llegadas por segundo contra 80, las doce funciones de pureza, las etiquetas del detector de envidia, los 19 y los 39 mutantes, la probabilidad de 0,03 de defecto por paso, las matrices de conocimiento de los módulos, la duración media de 75 ms de una solicitud, el interés por unidad de deuda, la fricción de 3 puntos, la relación entre complejidad y cambios, el 10 % de valores no booleanos, los ocho consumidores y los porcentajes de clientes diligentes, reactivos y abandonados) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas de los detectores (olores, envidia, firma, pureza) se escribieron mirando los mismos ejemplos que las evalúan: su exactitud real es desconocida. La complejidad cognitiva es una implementación simplificada del autor. Los generadores de números pseudoaleatorios de Python se usaron solo para simular. No se midió ningún proyecto de producción, no se ejecutó ningún hilo, no se usó ningún reloj de sistema ni ningún sistema de registros, no se contrastaron los mutantes con defectos reales y no se consultó a ningún consumidor real. Esta parte no tiene laboratorio propio en `labs/`; el proyecto `SE-P25-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes.
 
 ## Guía razonada clase por clase
 
@@ -66,81 +66,81 @@ El componente `tarifas` mantiene su cálculo estable mientras cambian las decisi
 
 ### Bloque 1 — Reparto y reutilización
 
-#### SE-301 — Cohesión, acoplamiento y encapsulación
+#### SE-P25-C001 — Cohesión, acoplamiento y encapsulación
 
 Un diseño se juzga por cuántos lugares toca un cambio. La clase calcula el LCOM4 de una clase mezclada y de sus tres partes, cuenta los sitios que edita un cambio de unidad según el acceso al dato y mide cuándo aparece el primer ciclo de dependencias si nadie decide su sentido.
 
-El estudiante separa `Envio` y registra la decisión que esconde cada módulo. `SE-302` examina los principios que guían esas separaciones.
+El estudiante separa `Envio` y registra la decisión que esconde cada módulo. `SE-P25-C002` examina los principios que guían esas separaciones.
 
-#### SE-302 — SOLID y sus límites
+#### SE-P25-C002 — SOLID y sus límites
 
 Cada principio responde a un tipo de cambio y deja de pagar donde ese cambio no ocurre. La clase mide las funciones que modifica una regla nueva en una cadena y en un registro, detecta con una prueba de contrato las subclases que rompen la sustitución y calcula el costo de lectura de una abstracción sin segundo uso.
 
-El estudiante decide qué principio aplica a `tarifas` y cuál no. `SE-303` compara los mecanismos de reutilización.
+El estudiante decide qué principio aplica a `tarifas` y cuál no. `SE-P25-C003` compara los mecanismos de reutilización.
 
-#### SE-303 — Composición, herencia y delegación
+#### SE-P25-C003 — Composición, herencia y delegación
 
 Reutilizar tiene tres formas y cada una promete cosas distintas cuando la base cambia. La clase reproduce una clase base frágil, enumera los órdenes de cuatro decoradores y mide qué fracción de jerarquías con herencia múltiple se puede crear y cuántas dependen del orden de las bases.
 
-El estudiante decide, opción por opción, cómo se reutiliza. `SE-304` nombra los patrones que combinan estos mecanismos.
+El estudiante decide, opción por opción, cómo se reutiliza. `SE-P25-C004` nombra los patrones que combinan estos mecanismos.
 
 ### Bloque 2 — Patrones y estado
 
-#### SE-304 — Patrones creacionales, estructurales y conductuales
+#### SE-P25-C004 — Patrones creacionales, estructurales y conductuales
 
 Un patrón es vocabulario de un problema, no una plantilla. La clase ejecuta una suite en orden aleatorio con un singleton y con inyección, mide las notificaciones que se pierden con observadores que fallan y calcula cuán parecidas son, por su estructura, cinco implementaciones de patrones distintos.
 
-El estudiante documenta, por patrón, el problema, el cambio esperado y la prueba que lo vuelve visible. `SE-305` pregunta dónde vive el estado.
+El estudiante documenta, por patrón, el problema, el cambio esperado y la prueba que lo vuelve visible. `SE-P25-C005` pregunta dónde vive el estado.
 
-#### SE-305 — Patrones funcionales, reactivos y concurrentes
+#### SE-P25-C005 — Patrones funcionales, reactivos y concurrentes
 
 Decidir el dueño del estado decide qué puede salir mal. La clase detecta impurezas con tres niveles de prueba, compara cuatro políticas de una cola con un productor más rápido y enumera las intercalaciones de dos hilos que incrementan un contador.
 
-El estudiante asigna un dueño y una protección a cada dato de `tarifas`. `SE-306` pasa de los mecanismos a los síntomas.
+El estudiante asigna un dueño y una protección a cada dato de `tarifas`. `SE-P25-C006` pasa de los mecanismos a los síntomas.
 
 ### Bloque 3 — Corregir lo existente
 
-#### SE-306 — Code smells y diagnóstico contextual
+#### SE-P25-C006 — Code smells y diagnóstico contextual
 
 Un olor es una sospecha que se confirma con contexto. La clase mide cuatro reglas sobre 65 funciones de un repositorio fijado por commit, simula el costo de mantener dos copias frente a unirlas y evalúa un detector de envidia de características contra el criterio de una persona.
 
-El estudiante entrega una tabla de diagnóstico con la decisión de tratar o dejar cada olor. `SE-307` ejecuta los tratamientos con seguridad.
+El estudiante entrega una tabla de diagnóstico con la decisión de tratar o dejar cada olor. `SE-P25-C007` ejecuta los tratamientos con seguridad.
 
-#### SE-307 — Refactorización segura apoyada por pruebas
+#### SE-P25-C007 — Refactorización segura apoyada por pruebas
 
 Una red de pruebas se mide por lo que detecta, no por lo que ejecuta. La clase genera mutantes de una función con `ast`, contrasta cobertura de líneas con mutantes muertos y simula el costo de localizar un defecto según el tamaño del paso.
 
-El estudiante entrega la red de `tarifas` con bordes derivados y el plan de pasos. `SE-308` diseña desde el principio para el cambio.
+El estudiante entrega la red de `tarifas` con bordes derivados y el plan de pasos. `SE-P25-C008` diseña desde el principio para el cambio.
 
 ### Bloque 4 — Diseñar y valorar
 
-#### SE-308 — Diseño para cambio, prueba y operación
+#### SE-P25-C008 — Diseño para cambio, prueba y operación
 
 Una misma decisión afecta a quien cambia, prueba y opera. La clase cuenta los módulos que toca una decisión en dos descomposiciones, ejecuta una prueba que depende del reloj en cada minuto de una semana y mide cuánto se degrada la reconstrucción de solicitudes sin identificador.
 
-El estudiante lista las decisiones ocultas, las dependencias inyectadas y los datos registrados. `SE-309` separa la complejidad que el problema exige.
+El estudiante lista las decisiones ocultas, las dependencias inyectadas y los datos registrados. `SE-P25-C009` separa la complejidad que el problema exige.
 
-#### SE-309 — Complejidad accidental y esencial
+#### SE-P25-C009 — Complejidad accidental y esencial
 
 Parte de la complejidad es el problema y no se quita. La clase escribe una regla de 96 casos en una tabla y en condicionales anidados, cubre los pares de doce opciones con nueve configuraciones y compara la complejidad ciclomática con una medida cognitiva simplificada.
 
-El estudiante clasifica la complejidad de `tarifas` como esencial o accidental. `SE-310` pone precio a lo que queda.
+El estudiante clasifica la complejidad de `tarifas` como esencial o accidental. `SE-P25-C010` pone precio a lo que queda.
 
-#### SE-310 — Deuda técnica, interés y opciones
+#### SE-P25-C010 — Deuda técnica, interés y opciones
 
 La deuda cobra interés solo cuando se trabaja en ella. La clase simula cuatro políticas de pago según el interés, compara refactorizar ahora, al primer cambio o nunca según la frecuencia de cambio y mide qué criterio de elección de archivos evita más interés.
 
-El estudiante entrega un registro de deuda con interés estimado y decisión. `SE-311` aplica la refactorización a una función heredada.
+El estudiante entrega un registro de deuda con interés estimado y decisión. `SE-P25-C011` aplica la refactorización a una función heredada.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-311 — Taller: refactorizar sin alterar comportamiento
+#### SE-P25-C011 — Taller: refactorizar sin alterar comportamiento
 
 Sin especificación, el oráculo es lo que el código hace hoy. El taller registra un maestro dorado de 3000 entradas, ejecuta un refactor de cuatro pasos que cambia el comportamiento en dos de ellos y mide los mutantes y los caminos que alcanza el maestro según su tamaño.
 
-El estudiante entrega el refactor con una decisión por rareza heredada. `SE-312` evoluciona el componente hacia sus usuarios.
+El estudiante entrega el refactor con una decisión por rareza heredada. `SE-P25-C012` evoluciona el componente hacia sus usuarios.
 
-#### SE-312 — Proyecto: evolución compatible de un componente
+#### SE-P25-C012 — Proyecto: evolución compatible de un componente
 
 Compatible es lo que no rompe a quien usa, no lo que no cambia la firma. El proyecto compara un verificador de firmas con ocho consumidores, estima la ventana de deprecación de 500 clientes y mide quién detecta los cambios de una respuesta de doce campos. La Parte 27 pasa a la arquitectura.
 
@@ -150,22 +150,22 @@ El estudiante entrega el paquete de evolución con sus fases y la lista de lo qu
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-301](../../classes/part-25-diseno-patrones-y-refactorizacion/se-301-cohesion-acoplamiento-y-encapsulacion/) | Cohesión, acoplamiento y encapsulación | ¿Cuántos lugares toca este cambio? | `design-log.md` con LCOM4, sitios y ciclos |
-| [SE-302](../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/) | SOLID y sus límites | ¿Qué cambio justifica este principio? | `solid-log.md` con contrato y medidas |
-| [SE-303](../../classes/part-25-diseno-patrones-y-refactorizacion/se-303-composicion-herencia-y-delegacion/) | Composición, herencia y delegación | ¿Qué detalle de la base conoce mi subclase? | `reuse-log.md` con orden y bases |
-| [SE-304](../../classes/part-25-diseno-patrones-y-refactorizacion/se-304-patrones-creacionales-estructurales-y-conductuales/) | Patrones de diseño | ¿Qué problema resuelve este patrón y cómo lo pruebo? | `patterns-log.md` con problema y prueba |
-| [SE-305](../../classes/part-25-diseno-patrones-y-refactorizacion/se-305-patrones-funcionales-reactivos-y-concurrentes/) | Patrones funcionales, reactivos y concurrentes | ¿Quién es dueño de este dato? | `state-log.md` con dueños y políticas |
-| [SE-306](../../classes/part-25-diseno-patrones-y-refactorizacion/se-306-code-smells-y-diagnostico-contextual/) | Code smells y diagnóstico contextual | ¿Este olor es un problema aquí? | `smells-log.md` con diagnóstico |
-| [SE-307](../../classes/part-25-diseno-patrones-y-refactorizacion/se-307-refactorizacion-segura-apoyada-por-pruebas/) | Refactorización segura | ¿Qué prueba fallaría si cambio el comportamiento? | `refactor-log.md` con mutación y pasos |
-| [SE-308](../../classes/part-25-diseno-patrones-y-refactorizacion/se-308-diseno-para-cambio-prueba-y-operacion/) | Diseño para cambio, prueba y operación | ¿Qué decisión escondo, inyecto y registro? | `design-for-change-log.md` con decisiones |
-| [SE-309](../../classes/part-25-diseno-patrones-y-refactorizacion/se-309-complejidad-accidental-y-esencial/) | Complejidad accidental y esencial | ¿Cuánta de esta complejidad es del problema? | `complexity-log.md` con formas y pares |
-| [SE-310](../../classes/part-25-diseno-patrones-y-refactorizacion/se-310-deuda-tecnica-interes-y-opciones/) | Deuda técnica, interés y opciones | ¿Cuánto cuesta no pagar esta deuda? | `debt-log.md` con interés y decisión |
-| [SE-311](../../classes/part-25-diseno-patrones-y-refactorizacion/se-311-taller-refactorizar-sin-alterar-comportamiento/) | Taller: refactorizar sin alterar comportamiento | ¿Qué rarezas heredadas conservo? | `workshop-log.md` con maestro y decisiones |
-| [SE-312](../../classes/part-25-diseno-patrones-y-refactorizacion/se-312-proyecto-evolucion-compatible-de-un-componente/) | Proyecto: evolución compatible de un componente | ¿A quién rompe este cambio y cómo lo sé? | `evolution-package-log.md`, verificador y plan |
+| [SE-P25-C001](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c001-cohesion-acoplamiento-y-encapsulacion/) | Cohesión, acoplamiento y encapsulación | ¿Cuántos lugares toca este cambio? | `design-log.md` con LCOM4, sitios y ciclos |
+| [SE-P25-C002](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/) | SOLID y sus límites | ¿Qué cambio justifica este principio? | `solid-log.md` con contrato y medidas |
+| [SE-P25-C003](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/) | Composición, herencia y delegación | ¿Qué detalle de la base conoce mi subclase? | `reuse-log.md` con orden y bases |
+| [SE-P25-C004](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c004-patrones-creacionales-estructurales-y-conductuales/) | Patrones de diseño | ¿Qué problema resuelve este patrón y cómo lo pruebo? | `patterns-log.md` con problema y prueba |
+| [SE-P25-C005](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c005-patrones-funcionales-reactivos-y-concurrentes/) | Patrones funcionales, reactivos y concurrentes | ¿Quién es dueño de este dato? | `state-log.md` con dueños y políticas |
+| [SE-P25-C006](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/) | Code smells y diagnóstico contextual | ¿Este olor es un problema aquí? | `smells-log.md` con diagnóstico |
+| [SE-P25-C007](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/) | Refactorización segura | ¿Qué prueba fallaría si cambio el comportamiento? | `refactor-log.md` con mutación y pasos |
+| [SE-P25-C008](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c008-diseno-para-cambio-prueba-y-operacion/) | Diseño para cambio, prueba y operación | ¿Qué decisión escondo, inyecto y registro? | `design-for-change-log.md` con decisiones |
+| [SE-P25-C009](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c009-complejidad-accidental-y-esencial/) | Complejidad accidental y esencial | ¿Cuánta de esta complejidad es del problema? | `complexity-log.md` con formas y pares |
+| [SE-P25-C010](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c010-deuda-tecnica-interes-y-opciones/) | Deuda técnica, interés y opciones | ¿Cuánto cuesta no pagar esta deuda? | `debt-log.md` con interés y decisión |
+| [SE-P25-C011](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c011-taller-refactorizar-sin-alterar-comportamiento/) | Taller: refactorizar sin alterar comportamiento | ¿Qué rarezas heredadas conservo? | `workshop-log.md` con maestro y decisiones |
+| [SE-P25-C012](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c012-proyecto-evolucion-compatible-de-un-componente/) | Proyecto: evolución compatible de un componente | ¿A quién rompe este cambio y cómo lo sé? | `evolution-package-log.md`, verificador y plan |
 
 ## Proyecto integrador
 
-El proyecto **SE-312** entrega un paquete de evolución con un verificador de compatibilidad por firma y su comparación con ocho consumidores, los contratos de esos consumidores, la ventana de deprecación estimada con sus supuestos, el plan por fases (ampliar, migrar, contraer) de cuatro cambios del componente `tarifas` y la lista de lo que ni el verificador, ni los contratos ni el modelo de migración ven. Se acompaña de los límites declarados: qué parte del paquete no se contrastó con consumidores reales ni con una infraestructura de despliegue.
+El proyecto **SE-P25-C012** entrega un paquete de evolución con un verificador de compatibilidad por firma y su comparación con ocho consumidores, los contratos de esos consumidores, la ventana de deprecación estimada con sus supuestos, el plan por fases (ampliar, migrar, contraer) de cuatro cambios del componente `tarifas` y la lista de lo que ni el verificador, ni los contratos ni el modelo de migración ven. Se acompaña de los límites declarados: qué parte del paquete no se contrastó con consumidores reales ni con una infraestructura de despliegue.
 
 ## Criterios de salida
 

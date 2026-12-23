@@ -55,9 +55,9 @@ Al finalizar podrás defender un dispositivo con sus plazos de peor caso, su pre
 
 Las figuras y los ejemplos de esta parte usan simulaciones ejecutadas con CPython 3.12.9 en Windows 11 y repetidas con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos** y las semillas están fijadas: las salidas de los doce experimentos fueron idénticas en ambos sistemas salvo la codificación de los acentos en la consola de Windows, sin diferencias en ninguna cifra. Ninguno mide tiempos de ejecución. Todo el código usa solo la biblioteca estándar.
 
-Los experimentos son: latencia de un botón sondeado y por interrupción, un acumulador de 16 bits que desborda y los mutantes de un antirrebote (`SE-265`); la eficiencia de I²C y SPI, los errores no detectados por paridad, suma y CRC-8 y el sobremuestreo de un convertidor de 10 bits (`SE-266`); la vida de una pila según el periodo y el reposo, el desgaste de una flash con tres políticas y la zona muerta de un filtro de enteros (`SE-267`); la planificabilidad de conjuntos de tareas con análisis exacto, los plazos incumplidos con tiempos de ejecución variables y una inversión de prioridad con y sin herencia (`SE-268`); las diez posiciones de una interrupción, las lecturas partidas de 16 bits y un búfer circular (`SE-269`); tres niveles de garantía de entrega, una cola de almacenar y reenviar y una tormenta de reconexión (`SE-270`); los cortes de energía de una actualización, el tamaño de una actualización diferencial y un despliegue por etapas (`SE-271`); el alcance de una clave extraída con HMAC real, las ventanas de tiempo y las semillas débiles (`SE-272`); cinco estrategias de reporte, una decisión con plazo local o en la nube y las codificaciones de la carga (`SE-273`); la votación dos de tres con causa común, el plazo de un temporizador de vigilancia y la vuelta de un contador de 32 bits (`SE-274`); una campaña de inyección de fallos, los cortes de la escritura de una configuración y la estabilidad de un AMFE (`SE-275`); y un mes de mil dispositivos, un validador de paquetes con 200 mutaciones y un despliegue a mil dispositivos (`SE-276`).
+Los experimentos son: latencia de un botón sondeado y por interrupción, un acumulador de 16 bits que desborda y los mutantes de un antirrebote (`SE-P22-C001`); la eficiencia de I²C y SPI, los errores no detectados por paridad, suma y CRC-8 y el sobremuestreo de un convertidor de 10 bits (`SE-P22-C002`); la vida de una pila según el periodo y el reposo, el desgaste de una flash con tres políticas y la zona muerta de un filtro de enteros (`SE-P22-C003`); la planificabilidad de conjuntos de tareas con análisis exacto, los plazos incumplidos con tiempos de ejecución variables y una inversión de prioridad con y sin herencia (`SE-P22-C004`); las diez posiciones de una interrupción, las lecturas partidas de 16 bits y un búfer circular (`SE-P22-C005`); tres niveles de garantía de entrega, una cola de almacenar y reenviar y una tormenta de reconexión (`SE-P22-C006`); los cortes de energía de una actualización, el tamaño de una actualización diferencial y un despliegue por etapas (`SE-P22-C007`); el alcance de una clave extraída con HMAC real, las ventanas de tiempo y las semillas débiles (`SE-P22-C008`); cinco estrategias de reporte, una decisión con plazo local o en la nube y las codificaciones de la carga (`SE-P22-C009`); la votación dos de tres con causa común, el plazo de un temporizador de vigilancia y la vuelta de un contador de 32 bits (`SE-P22-C010`); una campaña de inyección de fallos, los cortes de la escritura de una configuración y la estabilidad de un AMFE (`SE-P22-C011`); y un mes de mil dispositivos, un validador de paquetes con 200 mutaciones y un despliegue a mil dispositivos (`SE-P22-C012`).
 
-Los parámetros (el bucle de 10 a 50 ms, las lecturas con ruido gaussiano, los conjuntos de tareas generados al azar y los tiempos lognormales, las corrientes de 15 y 80 mA, los 10 000 borrados por sector, la pérdida independiente por paquete, las desconexiones geométricas de media 30 minutos, el colapso del servidor sobre 1,5 veces su capacidad, la flota de 10 000 dispositivos, el desfase gaussiano del reloj, la señal de temperatura con ocho picos, p = 0,1 por sensor, un cuelgue al mes, los seis tipos de fallo, las puntuaciones sintéticas del AMFE, el 3 % de fallo de una versión y el 90 % de informe y de reparación) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas de los dos validadores se ajustaron con los mismos casos que las evalúan: su exactitud real es desconocida. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún microcontrolador, compilador de firmware, sistema operativo de tiempo real, agente MQTT, cargador de arranque, pasarela, sensor ni red; no se midió consumo ni peor caso de ejecución, no se atacó ningún chip y no se hizo un análisis de seguridad funcional. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-276` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes. La ampliación de `SE-268` simula prioridades fijas frente a EDF con 300 conjuntos de cinco tareas por celda de utilización.
+Los parámetros (el bucle de 10 a 50 ms, las lecturas con ruido gaussiano, los conjuntos de tareas generados al azar y los tiempos lognormales, las corrientes de 15 y 80 mA, los 10 000 borrados por sector, la pérdida independiente por paquete, las desconexiones geométricas de media 30 minutos, el colapso del servidor sobre 1,5 veces su capacidad, la flota de 10 000 dispositivos, el desfase gaussiano del reloj, la señal de temperatura con ocho picos, p = 0,1 por sensor, un cuelgue al mes, los seis tipos de fallo, las puntuaciones sintéticas del AMFE, el 3 % de fallo de una versión y el 90 % de informe y de reparación) son supuestos del autor, no datos de un producto, una institución ni de personas reales. Las reglas léxicas de los dos validadores se ajustaron con los mismos casos que las evalúan: su exactitud real es desconocida. Los generadores de números pseudoaleatorios de Python se usaron solo para simular; no son criptográficos. No se usó ningún microcontrolador, compilador de firmware, sistema operativo de tiempo real, agente MQTT, cargador de arranque, pasarela, sensor ni red; no se midió consumo ni peor caso de ejecución, no se atacó ningún chip y no se hizo un análisis de seguridad funcional. Esta parte no tiene laboratorio propio en `labs/`; el proyecto integrador `SE-P22-C012` define el paquete y la evidencia. Cada clase termina con un puente hacia el trabajo con agentes. La ampliación de `SE-P22-C004` simula prioridades fijas frente a EDF con 300 conjuntos de cinco tareas por celda de utilización.
 
 ## Guía razonada clase por clase
 
@@ -65,81 +65,81 @@ El nodo ambiental mantiene un firmware, un presupuesto y un paquete estables mie
 
 ### Bloque 1 — Del hardware al firmware
 
-#### SE-265 — Hardware, firmware y software embebido
+#### SE-P22-C001 — Hardware, firmware y software embebido
 
 La arquitectura del firmware decide qué garantiza sobre la respuesta a un evento y qué parte puede probarse sin el dispositivo. La clase mide la latencia de un botón sondeado frente a uno atendido por interrupción, calcula cuándo un acumulador de 16 bits desborda y mide qué mutantes de un antirrebote matan unos ejemplos y unas secuencias con rebotes.
 
-El estudiante separa la lógica del acceso al hardware y escribe las condiciones de rango del nodo. `SE-266` baja a los periféricos y los buses.
+El estudiante separa la lógica del acceso al hardware y escribe las condiciones de rango del nodo. `SE-P22-C002` baja a los periféricos y los buses.
 
-#### SE-266 — Microcontroladores, periféricos y buses
+#### SE-P22-C002 — Microcontroladores, periféricos y buses
 
 Leer un dato cuesta ciclos, puede corromperse y tiene una resolución que depende del ruido. La clase calcula la eficiencia de I²C y de SPI, mide los errores que dejan pasar la paridad, la suma y el CRC-8 y mide cuánto mejora el sobremuestreo con y sin ruido.
 
-El estudiante elige un bus, un código de control y un factor de sobremuestreo con sus supuestos. `SE-267` traduce esas decisiones en energía y memoria.
+El estudiante elige un bus, un código de control y un factor de sobremuestreo con sus supuestos. `SE-P22-C003` traduce esas decisiones en energía y memoria.
 
-#### SE-267 — Restricciones de memoria, energía y cómputo
+#### SE-P22-C003 — Restricciones de memoria, energía y cómputo
 
 La energía, la memoria no volátil y la precisión numérica son tres recursos escasos con tres mecanismos de agotamiento distintos. La clase calcula la vida de una pila según el periodo y el reposo, simula el desgaste de una flash con tres políticas de reparto y mide la zona muerta de un filtro de enteros con truncado y con redondeo.
 
-El estudiante entrega un presupuesto con sus supuestos. `SE-268` añade los plazos que el firmware debe cumplir.
+El estudiante entrega un presupuesto con sus supuestos. `SE-P22-C004` añade los plazos que el firmware debe cumplir.
 
 ### Bloque 2 — Tiempo y concurrencia
 
-#### SE-268 — Sistemas de tiempo real y deadlines
+#### SE-P22-C004 — Sistemas de tiempo real y deadlines
 
 Un plazo se cumple con el peor caso, no con la media. La clase mide qué fracción de conjuntos de tareas es planificable por prioridades fijas, cuántos plazos incumple una tarea con tiempo de ejecución variable y cuánto retrasa una inversión de prioridad a la tarea más importante, con y sin herencia. La ampliación compara prioridades fijas con el plazo más cercano primero (EDF) y mide cuántas tareas pierden plazos cuando el procesador no alcanza; explica además qué agrega un sistema operativo de tiempo real.
 
-El estudiante entrega el análisis de plazos del nodo con su peor caso declarado. `SE-269` entra en cómo las tareas y las interrupciones comparten estado.
+El estudiante entrega el análisis de plazos del nodo con su peor caso declarado. `SE-P22-C005` entra en cómo las tareas y las interrupciones comparten estado.
 
-#### SE-269 — Interrupciones, concurrencia y estado compartido
+#### SE-P22-C005 — Interrupciones, concurrencia y estado compartido
 
 Una interrupción corre entre dos instrucciones cualesquiera. La clase enumera las diez posiciones en que pierde un incremento, mide la frecuencia y el tamaño de una lectura partida de 16 bits y dimensiona un búfer circular por la parada más larga del consumidor.
 
-El estudiante escribe la regla de datos compartidos del nodo. `SE-270` saca esos datos del dispositivo.
+El estudiante escribe la regla de datos compartidos del nodo. `SE-P22-C006` saca esos datos del dispositivo.
 
 ### Bloque 3 — El dispositivo en una red
 
-#### SE-270 — Protocolos IoT y conectividad intermitente
+#### SE-P22-C006 — Protocolos IoT y conectividad intermitente
 
 La red se corta y cada garantía de entrega compra paquetes. La clase simula tres niveles de calidad de servicio sobre un enlace con pérdidas, dimensiona una cola de almacenar y reenviar y compara tres políticas de reintento tras una caída de 5000 dispositivos.
 
-El estudiante entrega la política de comunicación del nodo. `SE-271` usa ese canal para actualizar el firmware.
+El estudiante entrega la política de comunicación del nodo. `SE-P22-C007` usa ese canal para actualizar el firmware.
 
-#### SE-271 — Actualizaciones OTA y recuperación
+#### SE-P22-C007 — Actualizaciones OTA y recuperación
 
 Una actualización es una secuencia de pasos que puede cortarse en cualquiera. La clase enumera los puntos de corte de cuatro estrategias, compara dos métodos de actualización diferencial y simula un despliegue por etapas de una versión defectuosa.
 
-El estudiante entrega el plan de actualización con ranuras, reversión, etapas y criterio de parada. `SE-272` pregunta cómo el dispositivo sabe que el código es legítimo.
+El estudiante entrega el plan de actualización con ranuras, reversión, etapas y criterio de parada. `SE-P22-C008` pregunta cómo el dispositivo sabe que el código es legítimo.
 
-#### SE-272 — Identidad de dispositivo y gestión de claves
+#### SE-P22-C008 — Identidad de dispositivo y gestión de claves
 
 La seguridad de una clave depende de cuántos dispositivos la comparten, de qué impide reproducir un mensaje y de cómo se generó. La clase mide el alcance de una extracción con HMAC real en tres esquemas, los rechazos de una ventana de tiempo según el desfase del reloj y las claves repetidas y recuperables con una semilla débil.
 
-El estudiante entrega la política de identidad del nodo. `SE-273` mueve parte del procesamiento al borde.
+El estudiante entrega la política de identidad del nodo. `SE-P22-C009` mueve parte del procesamiento al borde.
 
 ### Bloque 4 — Arquitectura y vida útil
 
-#### SE-273 — Edge, gateways y procesamiento local
+#### SE-P22-C009 — Edge, gateways y procesamiento local
 
 Cada decisión vive donde su plazo y su dato se cumplen. La clase compara cinco estrategias de reporte de una señal con ocho eventos, mide el cumplimiento de un plazo de 100 ms para una decisión local y para otra en la nube y compara los bytes por muestra de JSON y de binario con y sin compresión.
 
-El estudiante asigna cada decisión al dispositivo, la pasarela o la nube. `SE-274` pregunta qué ocurre con la seguridad y la vida útil.
+El estudiante asigna cada decisión al dispositivo, la pasarela o la nube. `SE-P22-C010` pregunta qué ocurre con la seguridad y la vida útil.
 
-#### SE-274 — Safety, seguridad y vida útil prolongada
+#### SE-P22-C010 — Safety, seguridad y vida útil prolongada
 
 Un dispositivo que dura años cruza fechas y fallos que el desarrollo olvida. La clase calcula cuánto reduce una votación dos de tres el fallo según la causa común, el plazo de un temporizador de vigilancia por sus reinicios falsos y la vuelta de un contador de 32 bits con dos comparaciones.
 
-El estudiante entrega el análisis de peligros del nodo. `SE-275` los pone a prueba con fallos deliberados.
+El estudiante entrega el análisis de peligros del nodo. `SE-P22-C011` los pone a prueba con fallos deliberados.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-275 — Taller: modelar fallos físicos y digitales
+#### SE-P22-C011 — Taller: modelar fallos físicos y digitales
 
 Una defensa se mide inyectando el fallo que debe ver. El taller detecta 600 fallos de seis tipos con cinco conjuntos de comprobaciones, enumera los cortes de la escritura de una configuración y mide cuán estable es el orden de un AMFE si dos personas puntúan distinto.
 
-El estudiante entrega el modelo de fallos del nodo con lo que queda sin cubrir. `SE-276` lo integra.
+El estudiante entrega el modelo de fallos del nodo con lo que queda sin cubrir. `SE-P22-C012` lo integra.
 
-#### SE-276 — Proyecto: dispositivo simulado operable y actualizable
+#### SE-P22-C012 — Proyecto: dispositivo simulado operable y actualizable
 
 Un dispositivo es operable cuando otra persona puede mantenerlo sin su autor. El proyecto simula un mes de mil dispositivos con cuatro configuraciones, valida un paquete con 200 mutaciones y separa en un despliegue a mil dispositivos el efecto de las etapas del de la reversión. La Parte 24 pasa a los dominios especializados.
 
@@ -149,22 +149,22 @@ El estudiante entrega el paquete, el validador, la simulación y la lista de lo 
 
 | Clase | Capacidad que construye | Pregunta que resuelve | Evidencia acumulativa |
 |---|---|---|---|
-| [SE-265](../../classes/part-22-embedded-iot-y-tiempo-real/se-265-hardware-firmware-y-software-embebido/) | Hardware, firmware y software embebido | ¿Qué garantiza el firmware sobre un evento? | `embedded-log.md` con latencia, rango y mutantes |
-| [SE-266](../../classes/part-22-embedded-iot-y-tiempo-real/se-266-microcontroladores-perifericos-y-buses/) | Microcontroladores, periféricos y buses | ¿Cuánto cuesta y qué errores deja pasar cada lectura? | `bus-log.md` con eficiencia, códigos y ADC |
-| [SE-267](../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/) | Restricciones de memoria, energía y cómputo | ¿Qué recurso se agota primero? | `budget-log.md` con presupuesto y supuestos |
-| [SE-268](../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/) | Sistemas de tiempo real y deadlines | ¿Cumple cada tarea su plazo con el peor caso? | `rt-log.md` con análisis de plazos |
-| [SE-269](../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/) | Interrupciones, concurrencia y estado compartido | ¿Qué pasa si una interrupción cae aquí? | `isr-log.md` con regla de datos compartidos |
-| [SE-270](../../classes/part-22-embedded-iot-y-tiempo-real/se-270-protocolos-iot-y-conectividad-intermitente/) | Protocolos IoT y conectividad intermitente | ¿Qué garantía necesita cada mensaje y qué hace el nodo sin red? | `net-log.md` con política de comunicación |
-| [SE-271](../../classes/part-22-embedded-iot-y-tiempo-real/se-271-actualizaciones-ota-y-recuperacion/) | Actualizaciones OTA y recuperación | ¿En qué paso un corte me deja sin dispositivo? | `ota-log.md` con plan de actualización |
-| [SE-272](../../classes/part-22-embedded-iot-y-tiempo-real/se-272-identidad-de-dispositivo-y-gestion-de-claves/) | Identidad de dispositivo y gestión de claves | ¿Qué pasa si se extrae una clave? | `identity-log.md` con política de identidad |
-| [SE-273](../../classes/part-22-embedded-iot-y-tiempo-real/se-273-edge-gateways-y-procesamiento-local/) | Edge, gateways y procesamiento local | ¿Qué se decide dónde y qué viaja? | `edge-log.md` con asignación por niveles |
-| [SE-274](../../classes/part-22-embedded-iot-y-tiempo-real/se-274-safety-seguridad-y-vida-util-prolongada/) | Safety, seguridad y vida útil | ¿Qué falla, qué lo cubre y qué lo rompe? | `safety-log.md` con análisis de peligros |
-| [SE-275](../../classes/part-22-embedded-iot-y-tiempo-real/se-275-taller-modelar-fallos-fisicos-y-digitales/) | Taller: modelar fallos físicos y digitales | ¿Qué fallo no ve ninguna defensa? | `fault-model-log.md` con inyección y cobertura |
-| [SE-276](../../classes/part-22-embedded-iot-y-tiempo-real/se-276-proyecto-dispositivo-simulado-operable-y-actualizable/) | Proyecto: dispositivo operable y actualizable | ¿Puede otra persona operarlo sin su autor? | `device-package-log.md`, validador y simulación |
+| [SE-P22-C001](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c001-hardware-firmware-y-software-embebido/) | Hardware, firmware y software embebido | ¿Qué garantiza el firmware sobre un evento? | `embedded-log.md` con latencia, rango y mutantes |
+| [SE-P22-C002](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c002-microcontroladores-perifericos-y-buses/) | Microcontroladores, periféricos y buses | ¿Cuánto cuesta y qué errores deja pasar cada lectura? | `bus-log.md` con eficiencia, códigos y ADC |
+| [SE-P22-C003](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c003-restricciones-de-memoria-energia-y-computo/) | Restricciones de memoria, energía y cómputo | ¿Qué recurso se agota primero? | `budget-log.md` con presupuesto y supuestos |
+| [SE-P22-C004](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/) | Sistemas de tiempo real y deadlines | ¿Cumple cada tarea su plazo con el peor caso? | `rt-log.md` con análisis de plazos |
+| [SE-P22-C005](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/) | Interrupciones, concurrencia y estado compartido | ¿Qué pasa si una interrupción cae aquí? | `isr-log.md` con regla de datos compartidos |
+| [SE-P22-C006](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c006-protocolos-iot-y-conectividad-intermitente/) | Protocolos IoT y conectividad intermitente | ¿Qué garantía necesita cada mensaje y qué hace el nodo sin red? | `net-log.md` con política de comunicación |
+| [SE-P22-C007](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/) | Actualizaciones OTA y recuperación | ¿En qué paso un corte me deja sin dispositivo? | `ota-log.md` con plan de actualización |
+| [SE-P22-C008](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c008-identidad-de-dispositivo-y-gestion-de-claves/) | Identidad de dispositivo y gestión de claves | ¿Qué pasa si se extrae una clave? | `identity-log.md` con política de identidad |
+| [SE-P22-C009](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c009-edge-gateways-y-procesamiento-local/) | Edge, gateways y procesamiento local | ¿Qué se decide dónde y qué viaja? | `edge-log.md` con asignación por niveles |
+| [SE-P22-C010](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c010-safety-seguridad-y-vida-util-prolongada/) | Safety, seguridad y vida útil | ¿Qué falla, qué lo cubre y qué lo rompe? | `safety-log.md` con análisis de peligros |
+| [SE-P22-C011](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/) | Taller: modelar fallos físicos y digitales | ¿Qué fallo no ve ninguna defensa? | `fault-model-log.md` con inyección y cobertura |
+| [SE-P22-C012](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c012-proyecto-dispositivo-simulado-operable-y-actualizable/) | Proyecto: dispositivo operable y actualizable | ¿Puede otra persona operarlo sin su autor? | `device-package-log.md`, validador y simulación |
 
 ## Proyecto integrador
 
-El proyecto **SE-276** entrega un paquete de dispositivo con nueve secciones (identidad, versiones y reversión, claves, umbrales, reintentos, despliegue, vigilancia, responsable y revisión), un validador de forma con sus mutaciones, la simulación de un mes de una flota con cuatro configuraciones, la separación de las etapas y la reversión en un despliegue y la lista de decisiones de sentido que el validador no ve. Se acompaña de los límites declarados: qué parte del paquete no se comprobó con hardware ni con un cargador real.
+El proyecto **SE-P22-C012** entrega un paquete de dispositivo con nueve secciones (identidad, versiones y reversión, claves, umbrales, reintentos, despliegue, vigilancia, responsable y revisión), un validador de forma con sus mutaciones, la simulación de un mes de una flota con cuatro configuraciones, la separación de las etapas y la reversión en un despliegue y la lista de decisiones de sentido que el validador no ve. Se acompaña de los límites declarados: qué parte del paquete no se comprobó con hardware ni con un cargador real.
 
 ## Criterios de salida
 

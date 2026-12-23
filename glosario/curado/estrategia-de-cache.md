@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **estrategia de caché** es la regla que decide, para cada petición, si se responde desde la caché, desde la red o desde ambas. Es el sentido de `SE-237` (PWA, caché, offline y sincronización), donde se aplica a un *service worker*. No hay una estrategia correcta: cada una intercambia obsolescencia por velocidad y disponibilidad.
+Una **estrategia de caché** es la regla que decide, para cada petición, si se responde desde la caché, desde la red o desde ambas. Es el sentido de `SE-P19-C009` (PWA, caché, offline y sincronización), donde se aplica a un *service worker*. No hay una estrategia correcta: cada una intercambia obsolescencia por velocidad y disponibilidad.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ La estrategia decide qué ve la persona cuando la red es lenta o está caída, y
 
 ## Cómo funciona
 
-`SE-237` describe cuatro estrategias:
+`SE-P19-C009` describe cuatro estrategias:
 
 - **Solo red:** lo más fresco; no funciona sin conexión.
 - **Caché primero:** responde al instante y puede servir contenido viejo indefinidamente.
@@ -21,7 +21,7 @@ La elección es **por tipo de recurso**: el esqueleto de la aplicación (HTML, C
 
 ## Ejemplo
 
-La aplicación de entregas de `SE-237` precarga el esqueleto con una revisión por huella y lo sirve con caché primero; la lista de entregas usa revalidar en segundo plano; las calificaciones, red primero con tiempo de espera corto. El script del service worker se sirve con `no-cache`, la versión nueva avisa a la persona («hay una versión nueva») y se conserva una generación anterior.
+La aplicación de entregas de `SE-P19-C009` precarga el esqueleto con una revisión por huella y lo sirve con caché primero; la lista de entregas usa revalidar en segundo plano; las calificaciones, red primero con tiempo de espera corto. El script del service worker se sirve con `no-cache`, la versión nueva avisa a la persona («hay una versión nueva») y se conserva una generación anterior.
 
 ## Errores y confusiones comunes
 

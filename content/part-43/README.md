@@ -60,9 +60,9 @@ y ejecutar una migración incremental de seis fases con su verificación, el cos
 
 ## Evidencia medida y límites
 
-Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las simulaciones (capacidad, historial de cambios, rotación, dependencias, estrategias de corte, lotes, doble escritura, ventanas de observación, economía, ruido y migración por fases) son de tiempo virtual o de recuento: las salidas de los experimentos con semilla fueron idénticas en ambos sistemas, cifra por cifra. Hay excepciones intencionales. Las **ejecuciones reales** de código (cuatro comportamientos del intérprete, la reescritura con `ast`, el relleno y los costos con SQLite, los formatos de archivo y la construcción de bytecode y de archivos comprimidos) dieron los mismos recuentos y veredictos en los dos sistemas, salvo la versión del intérprete y de SQLite, que se declara. Los **tiempos de reloj** (la costura de `SE-519` y los costos de esquema de `SE-523`) difieren entre sistemas y entre ejecuciones y solo se interpretan como razones, y las huellas de la construcción de `SE-527` difieren entre sistemas porque incluyen rutas y versiones del intérprete.
+Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las simulaciones (capacidad, historial de cambios, rotación, dependencias, estrategias de corte, lotes, doble escritura, ventanas de observación, economía, ruido y migración por fases) son de tiempo virtual o de recuento: las salidas de los experimentos con semilla fueron idénticas en ambos sistemas, cifra por cifra. Hay excepciones intencionales. Las **ejecuciones reales** de código (cuatro comportamientos del intérprete, la reescritura con `ast`, el relleno y los costos con SQLite, los formatos de archivo y la construcción de bytecode y de archivos comprimidos) dieron los mismos recuentos y veredictos en los dos sistemas, salvo la versión del intérprete y de SQLite, que se declara. Los **tiempos de reloj** (la costura de `SE-P43-C003` y los costos de esquema de `SE-P43-C007`) difieren entre sistemas y entre ejecuciones y solo se interpretan como razones, y las huellas de la construcción de `SE-P43-C011` difieren entre sistemas porque incluyen rutas y versiones del intérprete.
 
-Los experimentos son: la clasificación de 600 solicitudes, 24 meses de capacidad y la probabilidad de llegar a una fecha (`SE-517`); puntos calientes en un historial de 4 000 commits, archivos huérfanos con una rotación del 2 % mensual y dos técnicas de detección de código muerto (`SE-518`); cobertura de líneas frente a doce mutantes, ocho procesos con semilla de hash distinta y el costo de una costura (`SE-519`); cuatro cadencias de actualización, la exposición a 31 avisos y el radio de impacto en 200 grafos (`SE-520`); tres estrategias de corte, el tamaño de muestra de la sombra y 5 000 registros traducidos (`SE-521`); cuatro cambios silenciosos, tres métodos de reescritura sobre 400 fragmentos y tres políticas de versiones (`SE-522`); cinco tamaños de lote, cuatro estrategias de relleno y el costo de los cambios de esquema (`SE-523`); tres formas de escribir en dos almacenes, el costo de detectar y una matriz de compatibilidad (`SE-524`); seis ventanas de observación, una retención por reglas y tres formatos de archivo (`SE-525`); tres opciones con 20 000 escenarios, su sensibilidad y el horizonte (`SE-526`); cinco configuraciones de pruebas inestables, cinco construcciones y la incertidumbre de una línea base (`SE-527`); y una migración de seis fases con el costo de volver y el reposo (`SE-528`).
+Los experimentos son: la clasificación de 600 solicitudes, 24 meses de capacidad y la probabilidad de llegar a una fecha (`SE-P43-C001`); puntos calientes en un historial de 4 000 commits, archivos huérfanos con una rotación del 2 % mensual y dos técnicas de detección de código muerto (`SE-P43-C002`); cobertura de líneas frente a doce mutantes, ocho procesos con semilla de hash distinta y el costo de una costura (`SE-P43-C003`); cuatro cadencias de actualización, la exposición a 31 avisos y el radio de impacto en 200 grafos (`SE-P43-C004`); tres estrategias de corte, el tamaño de muestra de la sombra y 5 000 registros traducidos (`SE-P43-C005`); cuatro cambios silenciosos, tres métodos de reescritura sobre 400 fragmentos y tres políticas de versiones (`SE-P43-C006`); cinco tamaños de lote, cuatro estrategias de relleno y el costo de los cambios de esquema (`SE-P43-C007`); tres formas de escribir en dos almacenes, el costo de detectar y una matriz de compatibilidad (`SE-P43-C008`); seis ventanas de observación, una retención por reglas y tres formatos de archivo (`SE-P43-C009`); tres opciones con 20 000 escenarios, su sensibilidad y el horizonte (`SE-P43-C010`); cinco configuraciones de pruebas inestables, cinco construcciones y la incertidumbre de una línea base (`SE-P43-C011`); y una migración de seis fases con el costo de volver y el reposo (`SE-P43-C012`).
 
 Los parámetros (la realimentación entre deuda e incidencias, el historial y la rotación, los doce mutantes, el 12 % de versiones incompatibles, el 10 % de rutas con regresión, el calendario de cierre, el calendario de versiones, los costos por fila y por lote, la tasa de fallo de la segunda escritura, la mezcla de consumidores, los plazos de retención, los siete parámetros económicos, el 5 % de inestabilidad y las 60 escrituras diarias) son supuestos del autor, y los resultados dependen de ellos. Que en la simulación económica evolucionar gane en la mayoría de los escenarios es una consecuencia de esos supuestos, no un hallazgo sobre reescrituras reales.
 
@@ -74,81 +74,81 @@ El módulo de calificaciones mantiene un contrato, una cartera y un paquete esta
 
 ### Bloque 1 — Entender el sistema y fijar su comportamiento
 
-#### SE-517 — Mantenimiento correctivo, adaptativo y perfectivo
+#### SE-P43-C001 — Mantenimiento correctivo, adaptativo y perfectivo
 
 Si solo se corrige lo urgente, lo urgente crece. La clase reparte 24 meses de capacidad con y sin una reserva del 20 % para trabajo preventivo, clasifica 600 solicitudes y mide el acuerdo entre dos revisoras, y calcula la probabilidad de llegar a una fecha impuesta según el margen.
 
-El estudiante entrega la cartera clasificada con una política de reserva. `SE-518` pregunta dónde está el riesgo y qué conocimiento se perdió.
+El estudiante entrega la cartera clasificada con una política de reserva. `SE-P43-C002` pregunta dónde está el riesgo y qué conocimiento se perdió.
 
-#### SE-518 — Arqueología de código y recuperación de conocimiento
+#### SE-P43-C002 — Arqueología de código y recuperación de conocimiento
 
 El historial responde lo que el código no responde, y cada técnica de detección se equivoca por una razón distinta. La clase compara tres criterios para elegir puntos calientes, estima los archivos huérfanos con la salida de autores y mide el análisis por nombre y la traza de ejecución para encontrar código muerto.
 
-El estudiante entrega un mapa de riesgo con entrevistas por hacer. `SE-519` fija el comportamiento de esos puntos calientes.
+El estudiante entrega un mapa de riesgo con entrevistas por hacer. `SE-P43-C003` fija el comportamiento de esos puntos calientes.
 
-#### SE-519 — Pruebas de caracterización y seams
+#### SE-P43-C003 — Pruebas de caracterización y seams
 
 Una prueba de caracterización fija lo que el sistema hace, no lo que debería hacer, y la cobertura no mide cuánto detecta. La clase mide líneas cubiertas frente a mutantes detectados para seis conjuntos de entradas, muestra ocho salidas distintas del mismo programa por el orden de un conjunto y mide el costo de ejecutar sin una costura.
 
-El estudiante entrega la prueba de caracterización de una función con su costura. `SE-520` mide el riesgo que acumulan las dependencias.
+El estudiante entrega la prueba de caracterización de una función con su costura. `SE-P43-C004` mide el riesgo que acumulan las dependencias.
 
 ### Bloque 2 — Reducir el riesgo acumulado y sustituir por partes
 
-#### SE-520 — Dependencias obsoletas y riesgo acumulado
+#### SE-P43-C004 — Dependencias obsoletas y riesgo acumulado
 
 Esperar para actualizar no es neutro: el salto cuesta más que la suma de los pasos. La clase simula cuatro cadencias de actualización, calcula la exposición a 31 avisos según la política y mide el radio de impacto de actualizar un paquete en 200 grafos.
 
-El estudiante entrega el inventario y la política de actualización. `SE-521` reemplaza el módulo por partes.
+El estudiante entrega el inventario y la política de actualización. `SE-P43-C005` reemplaza el módulo por partes.
 
-#### SE-521 — Strangler, branch by abstraction y anticorruption
+#### SE-P43-C005 — Strangler, branch by abstraction y anticorruption
 
 Un reemplazo incremental compra daño por paso menor con tiempo. La clase compara un corte único, uno escalonado y uno con sombra previa, calcula cuántas peticiones comparar y cuándo aparece el tráfico raro, y evalúa una capa anticorrupción sobre 5 000 registros.
 
-El estudiante entrega el plan de rebanadas con su sombra y su capa. `SE-522` mueve la plataforma bajo el código.
+El estudiante entrega el plan de rebanadas con su sombra y su capa. `SE-P43-C006` mueve la plataforma bajo el código.
 
 ### Bloque 3 — Mover la plataforma y los datos
 
-#### SE-522 — Migraciones de runtime, lenguaje y framework
+#### SE-P43-C006 — Migraciones de runtime, lenguaje y framework
 
 Lo más peligroso de una migración no hace ruido. La clase mide cuatro comportamientos que cambian sin excepción, compara tres formas de reescribir una llamada obsoleta y tres políticas de seguimiento de versiones frente a un calendario de soporte.
 
-El estudiante entrega el catálogo de diferencias con sus sondas. `SE-523` migra los datos.
+El estudiante entrega el catálogo de diferencias con sus sondas. `SE-P43-C007` migra los datos.
 
-#### SE-523 — Migraciones de datos sin interrupción
+#### SE-P43-C007 — Migraciones de datos sin interrupción
 
 Un relleno que lee y luego escribe puede pisar una escritura concurrente con recuentos iguales. La clase simula cinco tamaños de lote, ejecuta cuatro estrategias de relleno sobre SQLite y mide lo instantáneo y lo que reconstruye.
 
-El estudiante entrega el plan de fases con un relleno condicional verificado. `SE-524` examina la coexistencia.
+El estudiante entrega el plan de fases con un relleno condicional verificado. `SE-P43-C008` examina la coexistencia.
 
-#### SE-524 — Compatibilidad, coexistencia y doble escritura
+#### SE-P43-C008 — Compatibilidad, coexistencia y doble escritura
 
 Escribir en dos sitios no es atómico y tolerar un formato no es conservar el dato. La clase compara tres formas de escribir dos veces, el costo de detectar la divergencia y una matriz de compatibilidad entre lectores estrictos y tolerantes.
 
-El estudiante entrega el diseño de coexistencia con su reconciliación y su contrato. `SE-525` retira el sistema antiguo.
+El estudiante entrega el diseño de coexistencia con su reconciliación y su contrato. `SE-P43-C009` retira el sistema antiguo.
 
 ### Bloque 4 — Retirar y decidir
 
-#### SE-525 — Retiro, archivado y disposición de sistemas
+#### SE-P43-C009 — Retiro, archivado y disposición de sistemas
 
 «Nadie lo usa» depende de la ventana con que se mire. La clase mide qué consumidores rompe cada ventana, compara un corte único de retención con reglas por tipo y archiva 100 000 filas en tres formatos con una suma de verificación.
 
-El estudiante entrega la secuencia de retiro con su archivo verificado. `SE-526` pregunta si todo esto vale la pena frente a reescribir.
+El estudiante entrega la secuencia de retiro con su archivo verificado. `SE-P43-C010` pregunta si todo esto vale la pena frente a reescribir.
 
-#### SE-526 — Economía de reescribir frente a evolucionar
+#### SE-P43-C010 — Economía de reescribir frente a evolucionar
 
 La decisión se toma con parámetros inciertos y se revisa cuando se miden. La clase simula tres opciones en 20 000 escenarios, mueve siete parámetros para ver cuál domina y busca el horizonte de equilibrio.
 
-El estudiante entrega el modelo con su sensibilidad y una decisión reversible. `SE-527` prepara el terreno.
+El estudiante entrega el modelo con su sensibilidad y una decisión reversible. `SE-P43-C011` prepara el terreno.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-527 — Taller: estabilizar antes de modernizar
+#### SE-P43-C011 — Taller: estabilizar antes de modernizar
 
 Sin una base estable, un rojo no significa nada. El taller mide el ruido de las pruebas inestables y lo que esconden los reintentos, compara dos construcciones del mismo código y calcula cuántos cambios hacen creíble una línea base.
 
-El estudiante entrega la puerta de entrada con su evidencia. `SE-528` la cruza.
+El estudiante entrega la puerta de entrada con su evidencia. `SE-P43-C012` la cruza.
 
-#### SE-528 — Proyecto: migración incremental reversible
+#### SE-P43-C012 — Proyecto: migración incremental reversible
 
 La reversibilidad es una propiedad de cada fase, no del conjunto. El proyecto ejecuta una migración de seis fases sobre 5 000 filas, mide las filas que difieren en cada fase, cuánto cuesta volver atrás según los días y qué reposo hace falta antes de contraer.
 
@@ -158,18 +158,18 @@ El estudiante entrega un paquete con plan, ejecutor, verificación, ensayo de vu
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-517](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-517-mantenimiento-correctivo-adaptativo-y-perfectivo/) | Mantenimiento correctivo, adaptativo y perfectivo | Entrega la cartera clasificada con una política de reserva |
-| [SE-518](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-518-arqueologia-de-codigo-y-recuperacion-de-conocimiento/) | Arqueología de código y recuperación de conocimiento | Entrega un mapa de riesgo con entrevistas por hacer |
-| [SE-519](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-519-pruebas-de-caracterizacion-y-seams/) | Pruebas de caracterización y seams | Entrega la prueba de caracterización de una función con su costura |
-| [SE-520](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-520-dependencias-obsoletas-y-riesgo-acumulado/) | Dependencias obsoletas y riesgo acumulado | Entrega el inventario y la política de actualización |
-| [SE-521](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-521-strangler-branch-by-abstraction-y-anticorruption/) | Strangler, branch by abstraction y anticorruption | Entrega el plan de rebanadas con su sombra y su capa |
-| [SE-522](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-522-migraciones-de-runtime-lenguaje-y-framework/) | Migraciones de runtime, lenguaje y framework | Entrega el catálogo de diferencias con sus sondas |
-| [SE-523](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-523-migraciones-de-datos-sin-interrupcion/) | Migraciones de datos sin interrupción | Entrega el plan de fases con un relleno condicional verificado |
-| [SE-524](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-524-compatibilidad-coexistencia-y-doble-escritura/) | Compatibilidad, coexistencia y doble escritura | Entrega el diseño de coexistencia con su reconciliación y su contrato |
-| [SE-525](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-525-retiro-archivado-y-disposicion-de-sistemas/) | Retiro, archivado y disposición de sistemas | Entrega la secuencia de retiro con su archivo verificado |
-| [SE-526](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-526-economia-de-reescribir-frente-a-evolucionar/) | Economía de reescribir frente a evolucionar | Entrega el modelo con su sensibilidad y una decisión reversible |
-| [SE-527](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-527-taller-estabilizar-antes-de-modernizar/) | Taller: estabilizar antes de modernizar | Entrega la puerta de entrada con su evidencia |
-| [SE-528](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/) | Proyecto: migración incremental reversible | Entrega un paquete con plan, ejecutor, verificación, ensayo de vuelta y `LIMITES.md` |
+| [SE-P43-C001](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c001-mantenimiento-correctivo-adaptativo-y-perfectivo/) | Mantenimiento correctivo, adaptativo y perfectivo | Entrega la cartera clasificada con una política de reserva |
+| [SE-P43-C002](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c002-arqueologia-de-codigo-y-recuperacion-de-conocimiento/) | Arqueología de código y recuperación de conocimiento | Entrega un mapa de riesgo con entrevistas por hacer |
+| [SE-P43-C003](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c003-pruebas-de-caracterizacion-y-seams/) | Pruebas de caracterización y seams | Entrega la prueba de caracterización de una función con su costura |
+| [SE-P43-C004](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/) | Dependencias obsoletas y riesgo acumulado | Entrega el inventario y la política de actualización |
+| [SE-P43-C005](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c005-strangler-branch-by-abstraction-y-anticorruption/) | Strangler, branch by abstraction y anticorruption | Entrega el plan de rebanadas con su sombra y su capa |
+| [SE-P43-C006](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c006-migraciones-de-runtime-lenguaje-y-framework/) | Migraciones de runtime, lenguaje y framework | Entrega el catálogo de diferencias con sus sondas |
+| [SE-P43-C007](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c007-migraciones-de-datos-sin-interrupcion/) | Migraciones de datos sin interrupción | Entrega el plan de fases con un relleno condicional verificado |
+| [SE-P43-C008](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c008-compatibilidad-coexistencia-y-doble-escritura/) | Compatibilidad, coexistencia y doble escritura | Entrega el diseño de coexistencia con su reconciliación y su contrato |
+| [SE-P43-C009](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c009-retiro-archivado-y-disposicion-de-sistemas/) | Retiro, archivado y disposición de sistemas | Entrega la secuencia de retiro con su archivo verificado |
+| [SE-P43-C010](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c010-economia-de-reescribir-frente-a-evolucionar/) | Economía de reescribir frente a evolucionar | Entrega el modelo con su sensibilidad y una decisión reversible |
+| [SE-P43-C011](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c011-taller-estabilizar-antes-de-modernizar/) | Taller: estabilizar antes de modernizar | Entrega la puerta de entrada con su evidencia |
+| [SE-P43-C012](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/) | Proyecto: migración incremental reversible | Entrega un paquete con plan, ejecutor, verificación, ensayo de vuelta y `LIMITES.md` |
 
 ## Fuentes
 

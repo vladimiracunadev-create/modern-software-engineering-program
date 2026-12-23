@@ -1,4 +1,4 @@
-"""Figures for SE-409 to SE-414 (SaaS products: delivery and revenue loop, tenant isolation, provisioning, subscriptions, metering, entitlements; sqlite3 and simulations with fixed seed 34 on Windows 11, CPython 3.12.9; no language model was invoked)."""
+"""Figures for SE-P34-C001 to SE-P34-C006 (SaaS products: delivery and revenue loop, tenant isolation, provisioning, subscriptions, metering, entitlements; sqlite3 and simulations with fixed seed 34 on Windows 11, CPython 3.12.9; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars, timeline
@@ -9,7 +9,7 @@ EJEC = "Código ejecutado de verdad en Windows 11 con CPython 3.12.9 y sqlite3; 
 MODELO = "Modelo con parámetros del autor y semilla fija 34; muestra un mecanismo, no mide un producto ni un proveedor reales."
 
 
-# ---------------------------------------------------------------- SE-409
+# ---------------------------------------------------------------- SE-P34-C001
 def se409_bucle_de_ingresos() -> Fig:
     return flow(
         "El bucle de un producto SaaS: cada vuelta de la entrega depende de la facturación y de la operación",
@@ -55,7 +55,7 @@ def se409_recuperacion_de_adquisicion() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-410
+# ---------------------------------------------------------------- SE-P34-C002
 def se410_latencia_de_los_otros() -> Fig:
     return percentile_intervals(
         "Latencia de los clientes que no hacen ruido mientras uno envía una ráfaga: tres políticas sobre la misma carga",
@@ -89,7 +89,7 @@ def se410_ruta_de_la_peticion() -> Fig:
         note_kind="teal", box_h=110, foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-411
+# ---------------------------------------------------------------- SE-P34-C003
 def se411_costo_de_alta() -> Fig:
     return grouped_bars(
         "Tiempo de dar de alta un cliente: una fila de inquilino frente a un esquema propio de 12 tablas",
@@ -126,7 +126,7 @@ def se411_duracion_del_alta() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-412
+# ---------------------------------------------------------------- SE-P34-C004
 def se412_estados_de_la_suscripcion() -> Fig:
     return flow(
         "Los estados de una suscripción y lo que dispara cada cambio de uno a otro",
@@ -163,7 +163,7 @@ def se412_prorrateo() -> Fig:
         note_kind="teal", foot=MODELO)
 
 
-# ---------------------------------------------------------------- SE-413
+# ---------------------------------------------------------------- SE-P34-C005
 def se413_medicion_con_y_sin_identificador() -> Fig:
     return grouped_bars(
         "Unidades de uso del mismo mes: la verdad, la suma sin identificador de evento y la suma con identificador",
@@ -208,7 +208,7 @@ def se413_tuberia_de_uso() -> Fig:
         note_kind="teal", box_h=96, foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-414
+# ---------------------------------------------------------------- SE-P34-C006
 def se414_decision_de_derecho() -> Fig:
     return flow(
         "El orden de preguntas de un motor de derechos: de la cuenta al consumo",
@@ -226,7 +226,7 @@ def se414_limites_por_plan() -> Fig:
         "Límites de tres planes de ejemplo en tres recursos, en escala logarítmica",
         "Barras agrupadas en escala logarítmica con tres planes y tres recursos: usuarios 3, 25 y 1000; proyectos 2, 50 y 5000; llamadas de API por mes 1000, 100000 y 5000000 para los planes gratis, equipo y empresa.",
         cats, series, unit="Límite del plan (escala logarítmica)", log=True, decimals=0, plot_h=290,
-        note="Los límites crecen por órdenes de magnitud, no de a poco: cada plan es otro tipo de cliente. Un límite sin consumo medido (SE-413) no se puede hacer cumplir, y un consumo sin límite no cambia nada. Los números son de un plan inventado.",
+        note="Los límites crecen por órdenes de magnitud, no de a poco: cada plan es otro tipo de cliente. Un límite sin consumo medido (SE-P34-C005) no se puede hacer cumplir, y un consumo sin límite no cambia nada. Los números son de un plan inventado.",
         note_kind="gold", foot=MODELO)
 
 
@@ -243,22 +243,22 @@ def se414_ciclo_de_una_bandera() -> Fig:
 
 
 FIGURES = {
-    "se-409-bucle-de-ingresos.svg": se409_bucle_de_ingresos,
-    "se-409-costo-por-cliente.svg": se409_costo_por_cliente,
-    "se-409-recuperacion-de-adquisicion.svg": se409_recuperacion_de_adquisicion,
-    "se-410-latencia-de-los-otros.svg": se410_latencia_de_los_otros,
-    "se-410-costo-por-modelo.svg": se410_costo_por_modelo,
-    "se-410-ruta-de-la-peticion.svg": se410_ruta_de_la_peticion,
-    "se-411-costo-de-alta.svg": se411_costo_de_alta,
-    "se-411-saga-con-compensacion.svg": se411_saga_con_compensacion,
-    "se-411-duracion-del-alta.svg": se411_duracion_del_alta,
-    "se-412-estados-de-la-suscripcion.svg": se412_estados_de_la_suscripcion,
-    "se-412-recuperacion-de-cobros.svg": se412_recuperacion_de_cobros,
-    "se-412-prorrateo.svg": se412_prorrateo,
-    "se-413-medicion-con-y-sin-identificador.svg": se413_medicion_con_y_sin_identificador,
-    "se-413-tramos-y-volumen.svg": se413_tramos_y_volumen,
-    "se-413-tuberia-de-uso.svg": se413_tuberia_de_uso,
-    "se-414-decision-de-derecho.svg": se414_decision_de_derecho,
-    "se-414-limites-por-plan.svg": se414_limites_por_plan,
-    "se-414-ciclo-de-una-bandera.svg": se414_ciclo_de_una_bandera,
+    "se-p34-c001-bucle-de-ingresos.svg": se409_bucle_de_ingresos,
+    "se-p34-c001-costo-por-cliente.svg": se409_costo_por_cliente,
+    "se-p34-c001-recuperacion-de-adquisicion.svg": se409_recuperacion_de_adquisicion,
+    "se-p34-c002-latencia-de-los-otros.svg": se410_latencia_de_los_otros,
+    "se-p34-c002-costo-por-modelo.svg": se410_costo_por_modelo,
+    "se-p34-c002-ruta-de-la-peticion.svg": se410_ruta_de_la_peticion,
+    "se-p34-c003-costo-de-alta.svg": se411_costo_de_alta,
+    "se-p34-c003-saga-con-compensacion.svg": se411_saga_con_compensacion,
+    "se-p34-c003-duracion-del-alta.svg": se411_duracion_del_alta,
+    "se-p34-c004-estados-de-la-suscripcion.svg": se412_estados_de_la_suscripcion,
+    "se-p34-c004-recuperacion-de-cobros.svg": se412_recuperacion_de_cobros,
+    "se-p34-c004-prorrateo.svg": se412_prorrateo,
+    "se-p34-c005-medicion-con-y-sin-identificador.svg": se413_medicion_con_y_sin_identificador,
+    "se-p34-c005-tramos-y-volumen.svg": se413_tramos_y_volumen,
+    "se-p34-c005-tuberia-de-uso.svg": se413_tuberia_de_uso,
+    "se-p34-c006-decision-de-derecho.svg": se414_decision_de_derecho,
+    "se-p34-c006-limites-por-plan.svg": se414_limites_por_plan,
+    "se-p34-c006-ciclo-de-una-bandera.svg": se414_ciclo_de_una_bandera,
 }

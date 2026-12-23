@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **tabla de decisión** es una enumeración de combinaciones de condiciones con la acción de cada una, que permite comprobar completitud y consistencia (SE-146). Es una técnica de especificación para reglas que dependen de varias condiciones.
+Una **tabla de decisión** es una enumeración de combinaciones de condiciones con la acción de cada una, que permite comprobar completitud y consistencia (SE-P12-C002). Es una técnica de especificación para reglas que dependen de varias condiciones.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Muestra huecos y contradicciones que el texto corrido oculta. Cuando una regla d
 
 ## Cómo funciona
 
-Se listan las condiciones (columnas de entrada) y las acciones; cada fila es una combinación de valores de las condiciones con la acción resultante. SE-146 destaca dos propiedades que la tabla permite comprobar:
+Se listan las condiciones (columnas de entrada) y las acciones; cada fila es una combinación de valores de las condiciones con la acción resultante. SE-P12-C002 destaca dos propiedades que la tabla permite comprobar:
 
 - **Completitud**: ninguna combinación queda sin acción.
 - **Consistencia**: ninguna combinación recibe acciones contradictorias.
@@ -30,7 +30,7 @@ Condiciones: **A** = entrega dentro de gracia; **B** = prórroga concedida. Acci
 | no | sí | descuento reducido |
 | no | no | descuento |
 
-Cuatro filas cubren las dos condiciones binarias. Si alguien añade una tercera condición («¿pasó el tope?»), la tabla crece a ocho filas y aparecen combinaciones que la prosa no había considerado. (Tabla ilustrativa, no la de SE-146.)
+Cuatro filas cubren las dos condiciones binarias. Si alguien añade una tercera condición («¿pasó el tope?»), la tabla crece a ocho filas y aparecen combinaciones que la prosa no había considerado. (Tabla ilustrativa, no la de SE-P12-C002.)
 
 ## Errores y confusiones comunes
 

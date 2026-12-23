@@ -1,4 +1,4 @@
-"""Figures for SE-517 to SE-522 (modernization of a legacy grading module: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P43-C001 to SE-P43-C006 (modernization of a legacy grading module: synthetic data with fixed seeds, plus runs of real CPython/SQLite code on Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_flow_rows import chain_rows
@@ -10,7 +10,7 @@ SINT = "Datos sintéticos con semilla fija; Windows y Ubuntu (WSL2) dan cifras i
 EJEC = "Código ejecutado de verdad en Windows 11 y Ubuntu (WSL2) con datos sintéticos; los recuentos son idénticos en ambos."
 REAL = "Medido en Windows 11 (CPython 3.12.9) y Ubuntu bajo WSL2 (3.12.3); los tiempos de reloj cambian de equipo en equipo."
 
-# ---------------------------------------------------------------- SE-517
+# ---------------------------------------------------------------- SE-P43-C001
 def se433_capacidad_devorada() -> Fig:
     return line_chart(
         "Un equipo de 100 unidades al mes: el trabajo correctivo se come lo demás si no hay reserva preventiva",
@@ -21,7 +21,7 @@ def se433_capacidad_devorada() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-517
+# ---------------------------------------------------------------- SE-P43-C001
 def se433_clasificar_es_un_juicio() -> Fig:
     return stacked_bars(
         "600 solicitudes sintéticas: aciertos de un clasificador por palabras clave según sean claras o ambiguas",
@@ -33,7 +33,7 @@ def se433_clasificar_es_un_juicio() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-517
+# ---------------------------------------------------------------- SE-P43-C001
 def se433_fecha_impuesta() -> Fig:
     items = [('3 meses', 24.6, 'coral', '24,6 %'), ('4 meses (mediana)', 44.0, 'coral', '44,0 %'), ('6 meses', 71.6, 'gold', '71,6 %'), ('8 meses', 85.3, 'teal', '85,3 %'), ('12 meses', 95.6, 'teal', '95,6 %')]
     return bars('Probabilidad de terminar a tiempo una adaptación obligatoria de mediana cuatro meses, según el margen',
@@ -41,7 +41,7 @@ def se433_fecha_impuesta() -> Fig:
                 items, 6.0, 'Empezar con un margen igual a la mediana llega a tiempo menos de la mitad de las veces. La duración (mediana 4 meses, dispersión 0,5, 15 % de dependencias ocultas que la duplican) es un supuesto del autor.',
                 label_w=190, width=940, note_kind='gold', foot=SINT)
 
-# ---------------------------------------------------------------- SE-518
+# ---------------------------------------------------------------- SE-P43-C002
 def se434_puntos_calientes() -> Fig:
     return grouped_bars(
         "Tres criterios para elegir 30 de 300 archivos en un historial sintético de 4 000 commits",
@@ -53,7 +53,7 @@ def se434_puntos_calientes() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-518
+# ---------------------------------------------------------------- SE-P43-C002
 def se434_conocimiento_que_se_va() -> Fig:
     return line_chart(
         "Archivos huérfanos de 300 con 12 personas y una rotación del 2 % mensual (200 simulaciones)",
@@ -64,7 +64,7 @@ def se434_conocimiento_que_se_va() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-518
+# ---------------------------------------------------------------- SE-P43-C002
 def se434_codigo_muerto() -> Fig:
     return stacked_bars(
         "Dos técnicas para encontrar código muerto en un módulo de 60 funciones con 20 realmente muertas",
@@ -76,7 +76,7 @@ def se434_codigo_muerto() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-519
+# ---------------------------------------------------------------- SE-P43-C003
 def se435_cobertura_no_es_detector() -> Fig:
     return grouped_bars(
         "Entradas para caracterizar nota_final: líneas cubiertas (de 18) y mutantes detectados (de 12)",
@@ -88,7 +88,7 @@ def se435_cobertura_no_es_detector() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-519
+# ---------------------------------------------------------------- SE-P43-C003
 def se435_orden_de_un_conjunto() -> Fig:
     rows = [
         [("Semilla de hash 1", "plain"), ("pedro, marta, sofia, tomas, luis, ana", "gold"), ("Una salida", "coral")],
@@ -105,7 +105,7 @@ def se435_orden_de_un_conjunto() -> Fig:
         note_kind="coral", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-519
+# ---------------------------------------------------------------- SE-P43-C003
 def se435_costura_y_tiempo() -> Fig:
     return grouped_bars(
         "300 pruebas de nota_final con una dependencia de 2 ms y con una costura que la sustituye",
@@ -117,7 +117,7 @@ def se435_costura_y_tiempo() -> Fig:
         note_kind="gold", foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-520
+# ---------------------------------------------------------------- SE-P43-C004
 def se436_costo_de_esperar() -> Fig:
     return percentile_intervals(
         "Esfuerzo total de actualizar una dependencia con 12 % de versiones incompatibles en 48 versiones (2 000 historias)",
@@ -128,7 +128,7 @@ def se436_costo_de_esperar() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-520
+# ---------------------------------------------------------------- SE-P43-C004
 def se436_ventana_de_exposicion() -> Fig:
     return percentile_intervals(
         "Exposición a avisos de seguridad en 40 dependencias y 31 avisos durante un año, según la política",
@@ -139,7 +139,7 @@ def se436_ventana_de_exposicion() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-520
+# ---------------------------------------------------------------- SE-P43-C004
 def se436_radio_de_impacto() -> Fig:
     return percentile_intervals(
         "Paquetes arrastrados al actualizar uno, en 200 grafos sintéticos de 60 paquetes",
@@ -150,7 +150,7 @@ def se436_radio_de_impacto() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-521
+# ---------------------------------------------------------------- SE-P43-C005
 def se437_exposicion_por_estrategia() -> Fig:
     return percentile_intervals(
         "Peticiones afectadas al migrar 40 rutas con 100 000 peticiones diarias y 10 % de rutas con regresión (2 000 historias)",
@@ -161,7 +161,7 @@ def se437_exposicion_por_estrategia() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-521
+# ---------------------------------------------------------------- SE-P43-C005
 def se437_sombra_y_clases_raras() -> Fig:
     return line_chart(
         "Comparación en sombra: peticiones necesarias para detectar una diferencia según su tasa",
@@ -173,7 +173,7 @@ def se437_sombra_y_clases_raras() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-521
+# ---------------------------------------------------------------- SE-P43-C005
 def se437_traduccion_anticorrupcion() -> Fig:
     return grouped_bars(
         "5 000 registros sintéticos del modelo antiguo: traducción ingenua frente a una capa anticorrupción",
@@ -186,7 +186,7 @@ def se437_traduccion_anticorrupcion() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-522
+# ---------------------------------------------------------------- SE-P43-C006
 def se438_cuatro_cambios_silenciosos() -> Fig:
     return grouped_bars(
         "Cuatro operaciones que siguen ejecutándose con otro resultado, medidas en CPython",
@@ -199,7 +199,7 @@ def se438_cuatro_cambios_silenciosos() -> Fig:
         note_kind="coral", foot=REAL)
 
 
-# ---------------------------------------------------------------- SE-522
+# ---------------------------------------------------------------- SE-P43-C006
 def se438_reescritura_por_estructura() -> Fig:
     return grouped_bars(
         "Reescribir la llamada leer_nota en 400 fragmentos (148 llamadas reales): reescrituras indebidas por método",
@@ -211,7 +211,7 @@ def se438_reescritura_por_estructura() -> Fig:
         note_kind="gold", foot=EJEC)
 
 
-# ---------------------------------------------------------------- SE-522
+# ---------------------------------------------------------------- SE-P43-C006
 def se438_tren_de_versiones() -> Fig:
     return percentile_intervals(
         "Tiempo sin soporte según la política de seguimiento de versiones: una versión al año, tres años de soporte, diez años (1 000 historias)",
@@ -223,22 +223,22 @@ def se438_tren_de_versiones() -> Fig:
 
 
 FIGURES = {
-    "se-517-capacidad-devorada.svg": se433_capacidad_devorada,
-    "se-517-clasificar-es-un-juicio.svg": se433_clasificar_es_un_juicio,
-    "se-517-fecha-impuesta.svg": se433_fecha_impuesta,
-    "se-518-puntos-calientes.svg": se434_puntos_calientes,
-    "se-518-conocimiento-que-se-va.svg": se434_conocimiento_que_se_va,
-    "se-518-codigo-muerto.svg": se434_codigo_muerto,
-    "se-519-cobertura-no-es-detector.svg": se435_cobertura_no_es_detector,
-    "se-519-orden-de-un-conjunto.svg": se435_orden_de_un_conjunto,
-    "se-519-costura-y-tiempo.svg": se435_costura_y_tiempo,
-    "se-520-costo-de-esperar.svg": se436_costo_de_esperar,
-    "se-520-ventana-de-exposicion.svg": se436_ventana_de_exposicion,
-    "se-520-radio-de-impacto.svg": se436_radio_de_impacto,
-    "se-521-exposicion-por-estrategia.svg": se437_exposicion_por_estrategia,
-    "se-521-sombra-y-clases-raras.svg": se437_sombra_y_clases_raras,
-    "se-521-traduccion-anticorrupcion.svg": se437_traduccion_anticorrupcion,
-    "se-522-cuatro-cambios-silenciosos.svg": se438_cuatro_cambios_silenciosos,
-    "se-522-reescritura-por-estructura.svg": se438_reescritura_por_estructura,
-    "se-522-tren-de-versiones.svg": se438_tren_de_versiones,
+    "se-p43-c001-capacidad-devorada.svg": se433_capacidad_devorada,
+    "se-p43-c001-clasificar-es-un-juicio.svg": se433_clasificar_es_un_juicio,
+    "se-p43-c001-fecha-impuesta.svg": se433_fecha_impuesta,
+    "se-p43-c002-puntos-calientes.svg": se434_puntos_calientes,
+    "se-p43-c002-conocimiento-que-se-va.svg": se434_conocimiento_que_se_va,
+    "se-p43-c002-codigo-muerto.svg": se434_codigo_muerto,
+    "se-p43-c003-cobertura-no-es-detector.svg": se435_cobertura_no_es_detector,
+    "se-p43-c003-orden-de-un-conjunto.svg": se435_orden_de_un_conjunto,
+    "se-p43-c003-costura-y-tiempo.svg": se435_costura_y_tiempo,
+    "se-p43-c004-costo-de-esperar.svg": se436_costo_de_esperar,
+    "se-p43-c004-ventana-de-exposicion.svg": se436_ventana_de_exposicion,
+    "se-p43-c004-radio-de-impacto.svg": se436_radio_de_impacto,
+    "se-p43-c005-exposicion-por-estrategia.svg": se437_exposicion_por_estrategia,
+    "se-p43-c005-sombra-y-clases-raras.svg": se437_sombra_y_clases_raras,
+    "se-p43-c005-traduccion-anticorrupcion.svg": se437_traduccion_anticorrupcion,
+    "se-p43-c006-cuatro-cambios-silenciosos.svg": se438_cuatro_cambios_silenciosos,
+    "se-p43-c006-reescritura-por-estructura.svg": se438_reescritura_por_estructura,
+    "se-p43-c006-tren-de-versiones.svg": se438_tren_de_versiones,
 }

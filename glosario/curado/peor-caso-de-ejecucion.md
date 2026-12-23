@@ -2,11 +2,11 @@
 
 ## Definición
 
-El **peor caso de ejecución** (*WCET*, *worst-case execution time*) es la cota superior del tiempo de cómputo de una tarea sobre todas las entradas y estados posibles. Es el sentido de `SE-268` (sistemas de tiempo real y deadlines); `SE-451` lo llama el insumo más difícil de obtener para planificar. No es el tiempo promedio ni el mayor observado en pruebas: es un límite que ninguna ejecución posible debe superar.
+El **peor caso de ejecución** (*WCET*, *worst-case execution time*) es la cota superior del tiempo de cómputo de una tarea sobre todas las entradas y estados posibles. Es el sentido de `SE-P22-C004` (sistemas de tiempo real y deadlines); `SE-P37-C007` lo llama el insumo más difícil de obtener para planificar. No es el tiempo promedio ni el mayor observado en pruebas: es un límite que ninguna ejecución posible debe superar.
 
 ## Por qué importa
 
-El análisis de planificación (si las tareas cumplen sus plazos) usa el peor caso, no el medio. Con la media, un plazo se incumple con una frecuencia que depende de la variabilidad. `SE-268` lo dice: si un trabajo se pasa de su periodo, retrasa al siguiente y la sobrecarga se encadena; por eso la utilización media no basta, importa la cola de la distribución.
+El análisis de planificación (si las tareas cumplen sus plazos) usa el peor caso, no el medio. Con la media, un plazo se incumple con una frecuencia que depende de la variabilidad. `SE-P22-C004` lo dice: si un trabajo se pasa de su periodo, retrasa al siguiente y la sobrecarga se encadena; por eso la utilización media no basta, importa la cola de la distribución.
 
 ## Cómo funciona
 
@@ -19,7 +19,7 @@ Las fuentes de incertidumbre son cachés, ramas poco frecuentes y esperas de per
 
 ## Ejemplo
 
-El laboratorio de `SE-268` ordena 8 elementos con salida anticipada: 56 pasos de mediana, 80 pasos como máximo observado en 1000 entradas al azar y 84 pasos en el peor caso real (entrada en orden inverso), que 1000 entradas aleatorias no generan. La marca de agua observada queda 4,8 % por debajo del peor caso real. Moraleja: el máximo observado subestima el WCET cuando el peor caso es raro.
+El laboratorio de `SE-P22-C004` ordena 8 elementos con salida anticipada: 56 pasos de mediana, 80 pasos como máximo observado en 1000 entradas al azar y 84 pasos en el peor caso real (entrada en orden inverso), que 1000 entradas aleatorias no generan. La marca de agua observada queda 4,8 % por debajo del peor caso real. Moraleja: el máximo observado subestima el WCET cuando el peor caso es raro.
 
 ## Errores y confusiones comunes
 

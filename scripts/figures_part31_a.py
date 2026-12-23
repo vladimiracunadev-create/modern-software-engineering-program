@@ -1,4 +1,4 @@
-"""Figures for SE-373 to SE-378 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P31-C001 to SE-P31-C006 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -9,7 +9,7 @@ from figure_kit import Fig, dumbbell, grouped_bars, line_chart, stacked_bars
 SINT = "Datos sintéticos con semilla fija; CPython 3.12 en Windows y Ubuntu (WSL2); cifras idénticas salvo donde se indica."
 
 
-# ---------------------------------------------------------------- SE-373
+# ---------------------------------------------------------------- SE-P31-C001
 def se325_cadena() -> Fig:
     ks = [1, 2, 3, 4, 5]
     return line_chart(
@@ -51,7 +51,7 @@ def se325_caida() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-374
+# ---------------------------------------------------------------- SE-P31-C002
 def se326_contenido() -> Fig:
     return grouped_bars(
         "Notificación mínima (78 B) frente a estado completo en el evento (246 B), 1 000 eventos",
@@ -91,7 +91,7 @@ def se326_sobre() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-375
+# ---------------------------------------------------------------- SE-P31-C003
 def se327_estructuras() -> Fig:
     title = "Cola de trabajo, tópico con suscripciones y log con desplazamientos frente a un mismo flujo de 3 000 mensajes"
     f = Fig(940, 476, title,
@@ -142,7 +142,7 @@ def se327_retencion() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-376
+# ---------------------------------------------------------------- SE-P31-C004
 def se328_semanticas() -> Fig:
     return grouped_bars(
         "Tres semánticas con 2 % de mensajes perdidos, 5 % de acuses perdidos y 2 % de caídas (20 000 mensajes)",
@@ -180,7 +180,7 @@ def se328_ventana() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-377
+# ---------------------------------------------------------------- SE-P31-C005
 def se329_doble() -> Fig:
     title = "Escribir en la base y publicar un evento con 3 % de caídas entre los dos pasos (1 000 entregas)"
     f = Fig(940, 436, title,
@@ -248,7 +248,7 @@ def se329_saga() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-378
+# ---------------------------------------------------------------- SE-P31-C006
 def se330_cambios() -> Fig:
     return grouped_bars(
         "Réplica tras 2 000 operaciones sobre 10 000 filas (origen: 10 195 filas)",
@@ -285,22 +285,22 @@ def se330_orden() -> Fig:
 
 
 FIGURES = {
-    "se-373-disponibilidad-en-cadena.svg": se325_cadena,
-    "se-373-reintentos-apilados.svg": se325_reintentos,
-    "se-373-cola-tras-una-caida.svg": se325_caida,
-    "se-374-lo-que-lleva-el-mensaje.svg": se326_contenido,
-    "se-374-comando-o-evento.svg": se326_destinatarios,
-    "se-374-campos-del-sobre.svg": se326_sobre,
-    "se-375-cola-topico-y-log.svg": se327_estructuras,
-    "se-375-particiones-y-carga.svg": se327_particiones,
-    "se-375-retencion-y-compactacion.svg": se327_retencion,
-    "se-376-perdida-y-duplicados.svg": se328_semanticas,
-    "se-376-orden-de-llegada.svg": se328_orden,
-    "se-376-ventana-de-deduplicacion.svg": se328_ventana,
-    "se-377-doble-escritura.svg": se329_doble,
-    "se-377-relevo-del-outbox.svg": se329_relevo,
-    "se-377-orden-de-pasos-de-una-saga.svg": se329_saga,
-    "se-378-detectar-cambios.svg": se330_cambios,
-    "se-378-costo-de-sincronizar.svg": se330_costo,
-    "se-378-orden-y-repeticion.svg": se330_orden,
+    "se-p31-c001-disponibilidad-en-cadena.svg": se325_cadena,
+    "se-p31-c001-reintentos-apilados.svg": se325_reintentos,
+    "se-p31-c001-cola-tras-una-caida.svg": se325_caida,
+    "se-p31-c002-lo-que-lleva-el-mensaje.svg": se326_contenido,
+    "se-p31-c002-comando-o-evento.svg": se326_destinatarios,
+    "se-p31-c002-campos-del-sobre.svg": se326_sobre,
+    "se-p31-c003-cola-topico-y-log.svg": se327_estructuras,
+    "se-p31-c003-particiones-y-carga.svg": se327_particiones,
+    "se-p31-c003-retencion-y-compactacion.svg": se327_retencion,
+    "se-p31-c004-perdida-y-duplicados.svg": se328_semanticas,
+    "se-p31-c004-orden-de-llegada.svg": se328_orden,
+    "se-p31-c004-ventana-de-deduplicacion.svg": se328_ventana,
+    "se-p31-c005-doble-escritura.svg": se329_doble,
+    "se-p31-c005-relevo-del-outbox.svg": se329_relevo,
+    "se-p31-c005-orden-de-pasos-de-una-saga.svg": se329_saga,
+    "se-p31-c006-detectar-cambios.svg": se330_cambios,
+    "se-p31-c006-costo-de-sincronizar.svg": se330_costo,
+    "se-p31-c006-orden-y-repeticion.svg": se330_orden,
 }

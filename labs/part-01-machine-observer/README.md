@@ -1,6 +1,6 @@
 # Laboratorio de la Parte 01 — observar un programa por capas
 
-Este laboratorio acompaña `SE-013`–`SE-024`. No simula una CPU ni pretende medir
+Este laboratorio acompaña `SE-P01-C001`–`SE-P01-C012`. No simula una CPU ni pretende medir
 energía: ofrece un programa pequeño y verificable que permite observar, con límites
 explícitos, representación, traducción, runtime, memoria, proceso y tiempo.
 
@@ -17,18 +17,18 @@ producir el mismo resumen funcional antes de comparar recursos o tiempos.
 
 | Clase | Observación o evidencia en el laboratorio |
 | --- | --- |
-| `SE-013` | `platform`, implementación, arquitectura expuesta y orden de bytes |
-| `SE-014` | serialización big-endian de la secuencia y round trip |
-| `SE-015` | puntos de código, UTF-8 y normalización NFC/NFD |
-| `SE-016` | suma monetaria en centavos y promedio temporal aproximado |
-| `SE-017` | bytecode de CPython separado de una ISA física |
-| `SE-018` | pico de asignaciones Python de materialización y streaming |
-| `SE-019` | tiempo de pared y CPU del proceso, sin atribuirlos al scheduler |
-| `SE-020` | AST y bytecode versionados de la función analizada |
-| `SE-021` | objetos rastreados por `tracemalloc`, no RSS ni memoria nativa |
-| `SE-022` | muestras crudas, unidad funcional y prohibición de inferir energía |
-| `SE-023` | dossier que separa observado, inferido y no medido |
-| `SE-024` | informe reproducible con hashes, entorno y revisión |
+| `SE-P01-C001` | `platform`, implementación, arquitectura expuesta y orden de bytes |
+| `SE-P01-C002` | serialización big-endian de la secuencia y round trip |
+| `SE-P01-C003` | puntos de código, UTF-8 y normalización NFC/NFD |
+| `SE-P01-C004` | suma monetaria en centavos y promedio temporal aproximado |
+| `SE-P01-C005` | bytecode de CPython separado de una ISA física |
+| `SE-P01-C006` | pico de asignaciones Python de materialización y streaming |
+| `SE-P01-C007` | tiempo de pared y CPU del proceso, sin atribuirlos al scheduler |
+| `SE-P01-C008` | AST y bytecode versionados de la función analizada |
+| `SE-P01-C009` | objetos rastreados por `tracemalloc`, no RSS ni memoria nativa |
+| `SE-P01-C010` | muestras crudas, unidad funcional y prohibición de inferir energía |
+| `SE-P01-C011` | dossier que separa observado, inferido y no medido |
+| `SE-P01-C012` | informe reproducible con hashes, entorno y revisión |
 
 ## Entorno y ejecución
 

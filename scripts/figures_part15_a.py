@@ -1,4 +1,4 @@
-"""Figures for SE-181 to SE-186 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P15-C001 to SE-P15-C006 (synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Simulación sintética con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-181
+# ---------------------------------------------------------------- SE-P15-C001
 def se181_intervalo() -> Fig:
     items = [
         ("Retroalimentación tras cada pieza (40 ciclos)", 62.0, "gold", "62,0"),
@@ -47,7 +47,7 @@ def se181_volatilidad() -> Fig:
         note="El cruce está entre 0 % y 5 % de malentendidos con estos supuestos. Con requisitos estables y cambios baratos, planificar de una vez cuesta menos; la clase no defiende un modelo, sino la relación entre volatilidad y sobrecoste del ciclo.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-182
+# ---------------------------------------------------------------- SE-P15-C002
 def se182_feedback() -> Fig:
     items = [
         ("Sin retroalimentación", 12.3, "coral", "12,3 %"),
@@ -85,7 +85,7 @@ def se182_ramas() -> Fig:
                 label_w=360, width=960, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-183
+# ---------------------------------------------------------------- SE-P15-C003
 def se183_urgente() -> Fig:
     items = [
         ("Scrum sin cambiar el alcance del sprint (P85: 10,5)", 7.04, "coral", "7,04 días"),
@@ -121,7 +121,7 @@ def se183_tiempo_fijo() -> Fig:
                 label_w=470, width=1030, note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-184
+# ---------------------------------------------------------------- SE-P15-C004
 def se184_espera() -> Fig:
     return line_chart(
         "Espera en cola según la utilización de una persona (en servicios medios)",
@@ -162,7 +162,7 @@ def se184_variabilidad() -> Fig:
                 label_w=450, width=1000, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-185
+# ---------------------------------------------------------------- SE-P15-C005
 def se185_suma() -> Fig:
     items = [
         ("Dispersión σ = 0,2", 31.9, "gold", "31,9 %"),
@@ -201,7 +201,7 @@ def se185_tallas() -> Fig:
         note="Las tallas contiguas se solapan: la talla ordena en media pero no predice cada elemento. Sumadas, las incertidumbres individuales se compensan y las tallas sirven para planificar un conjunto, no para prometer un elemento.", note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-186
+# ---------------------------------------------------------------- SE-P15-C006
 def se186_convergencia() -> Fig:
     return line_chart(
         "Cinco capas de tareas: el plazo se aleja del camino crítico de 10 días calculado con medianas",
@@ -236,22 +236,22 @@ def se186_orden() -> Fig:
 
 
 FIGURES = {
-    "se-181-intervalo-de-retroalimentacion.svg": se181_intervalo,
-    "se-181-valor-si-se-corta-el-proyecto.svg": se181_corte,
-    "se-181-volatilidad-y-modelo.svg": se181_volatilidad,
-    "se-182-aprendizaje-con-retroalimentacion.svg": se182_feedback,
-    "se-182-ceremonia-y-longitud-del-ciclo.svg": se182_ceremonia,
-    "se-182-vida-de-la-rama-y-conflictos.svg": se182_ramas,
-    "se-183-espera-de-un-urgente.svg": se183_urgente,
-    "se-183-reglas-de-compromiso.svg": se183_compromiso,
-    "se-183-alcance-fijo-o-tiempo-fijo.svg": se183_tiempo_fijo,
-    "se-184-espera-segun-utilizacion.svg": se184_espera,
-    "se-184-limite-de-trabajo-y-plazo.svg": se184_little,
-    "se-184-variabilidad-y-lotes.svg": se184_variabilidad,
-    "se-185-suma-de-medianas.svg": se185_suma,
-    "se-185-cobertura-de-intervalos.svg": se185_cobertura,
-    "se-185-solape-entre-tallas.svg": se185_tallas,
-    "se-186-convergencia-de-caminos.svg": se186_convergencia,
-    "se-186-dependencias-externas.svg": se186_dependencias,
-    "se-186-orden-de-entrega.svg": se186_orden,
+    "se-p15-c001-intervalo-de-retroalimentacion.svg": se181_intervalo,
+    "se-p15-c001-valor-si-se-corta-el-proyecto.svg": se181_corte,
+    "se-p15-c001-volatilidad-y-modelo.svg": se181_volatilidad,
+    "se-p15-c002-aprendizaje-con-retroalimentacion.svg": se182_feedback,
+    "se-p15-c002-ceremonia-y-longitud-del-ciclo.svg": se182_ceremonia,
+    "se-p15-c002-vida-de-la-rama-y-conflictos.svg": se182_ramas,
+    "se-p15-c003-espera-de-un-urgente.svg": se183_urgente,
+    "se-p15-c003-reglas-de-compromiso.svg": se183_compromiso,
+    "se-p15-c003-alcance-fijo-o-tiempo-fijo.svg": se183_tiempo_fijo,
+    "se-p15-c004-espera-segun-utilizacion.svg": se184_espera,
+    "se-p15-c004-limite-de-trabajo-y-plazo.svg": se184_little,
+    "se-p15-c004-variabilidad-y-lotes.svg": se184_variabilidad,
+    "se-p15-c005-suma-de-medianas.svg": se185_suma,
+    "se-p15-c005-cobertura-de-intervalos.svg": se185_cobertura,
+    "se-p15-c005-solape-entre-tallas.svg": se185_tallas,
+    "se-p15-c006-convergencia-de-caminos.svg": se186_convergencia,
+    "se-p15-c006-dependencias-externas.svg": se186_dependencias,
+    "se-p15-c006-orden-de-entrega.svg": se186_orden,
 }

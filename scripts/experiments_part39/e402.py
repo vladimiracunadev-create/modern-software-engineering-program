@@ -1,4 +1,4 @@
-"""SE-474: versionado y compatibilidad. Comparador de API pública con ast frente a 14 tipos de cambio; etiquetado de versiones por autores simulados; resolución de rangos."""
+"""SE-P39-C006: versionado y compatibilidad. Comparador de API pública con ast frente a 14 tipos de cambio; etiquetado de versiones por autores simulados; resolución de rangos."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import ast, random, itertools, collections

@@ -1,4 +1,4 @@
-"""Figures for SE-301 to SE-306 (code analysis and synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
+"""Figures for SE-P25-C001 to SE-P25-C006 (code analysis and synthetic simulations, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_kit import Fig, dumbbell, grouped_bars, heatmap, line_chart, percentile_intervals, scatter, stacked_bars
@@ -7,7 +7,7 @@ from figures_part07_a import bars
 SINT = "Medición sobre código de ejemplo y simulación con semilla fija; salidas idénticas en Windows y Ubuntu (WSL2)."
 
 
-# ---------------------------------------------------------------- SE-301
+# ---------------------------------------------------------------- SE-P25-C001
 def se289_lcom() -> Fig:
     return grouped_bars(
         "Métodos y grupos desconectados (LCOM4) de una clase de envíos y de su separación",
@@ -43,7 +43,7 @@ def se289_ciclos() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-302
+# ---------------------------------------------------------------- SE-P25-C002
 def se290_reglas() -> Fig:
     return line_chart(
         "Complejidad de la función de descuento al añadir reglas: cadena if/elif frente a registro",
@@ -79,7 +79,7 @@ def se290_interfaces() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-303
+# ---------------------------------------------------------------- SE-P25-C003
 def se291_base() -> Fig:
     return grouped_bars(
         "Contador de elementos agregados: lotes con cuenta errónea según el diseño y la base",
@@ -117,7 +117,7 @@ def se291_mro() -> Fig:
                 label_w=470, width=1010, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-304
+# ---------------------------------------------------------------- SE-P25-C004
 def se292_singleton() -> Fig:
     items = [
         ("Singleton sin reinicio", 99.8, "coral", "99,8 % de los órdenes fallan"),
@@ -159,7 +159,7 @@ def se292_estructura() -> Fig:
         note_kind="teal", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-305
+# ---------------------------------------------------------------- SE-P25-C005
 def se293_impureza() -> Fig:
     return grouped_bars(
         "Impurezas detectadas, de 8, según el nivel de la prueba",
@@ -194,7 +194,7 @@ def se293_hilos() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-306
+# ---------------------------------------------------------------- SE-P25-C006
 def se294_umbrales() -> Fig:
     return grouped_bars(
         "Funciones señaladas por cada regla de olores sobre 65 funciones del propio repositorio (commit 4dafaa63)",
@@ -236,22 +236,22 @@ def se294_envidia() -> Fig:
 
 
 FIGURES = {
-    "se-301-cohesion-lcom4.svg": se289_lcom,
-    "se-301-sitios-de-edicion.svg": se289_sitios,
-    "se-301-primer-ciclo-de-dependencias.svg": se289_ciclos,
-    "se-302-anadir-reglas-sin-modificar.svg": se290_reglas,
-    "se-302-violaciones-de-liskov.svg": se290_liskov,
-    "se-302-interfaz-ancha-e-indireccion.svg": se290_interfaces,
-    "se-303-clase-base-fragil.svg": se291_base,
-    "se-303-orden-de-decoradores.svg": se291_decoradores,
-    "se-303-herencia-multiple-al-azar.svg": se291_mro,
-    "se-304-singleton-y-orden-de-pruebas.svg": se292_singleton,
-    "se-304-aislamiento-de-observadores.svg": se292_observadores,
-    "se-304-patrones-con-la-misma-estructura.svg": se292_estructura,
-    "se-305-deteccion-de-impureza.svg": se293_impureza,
-    "se-305-contrapresion.svg": se293_cola,
-    "se-305-intercalaciones-de-dos-hilos.svg": se293_hilos,
-    "se-306-umbrales-sobre-codigo-real.svg": se294_umbrales,
-    "se-306-duplicacion-frente-a-parametros.svg": se294_duplicacion,
-    "se-306-envidia-de-caracteristicas.svg": se294_envidia,
+    "se-p25-c001-cohesion-lcom4.svg": se289_lcom,
+    "se-p25-c001-sitios-de-edicion.svg": se289_sitios,
+    "se-p25-c001-primer-ciclo-de-dependencias.svg": se289_ciclos,
+    "se-p25-c002-anadir-reglas-sin-modificar.svg": se290_reglas,
+    "se-p25-c002-violaciones-de-liskov.svg": se290_liskov,
+    "se-p25-c002-interfaz-ancha-e-indireccion.svg": se290_interfaces,
+    "se-p25-c003-clase-base-fragil.svg": se291_base,
+    "se-p25-c003-orden-de-decoradores.svg": se291_decoradores,
+    "se-p25-c003-herencia-multiple-al-azar.svg": se291_mro,
+    "se-p25-c004-singleton-y-orden-de-pruebas.svg": se292_singleton,
+    "se-p25-c004-aislamiento-de-observadores.svg": se292_observadores,
+    "se-p25-c004-patrones-con-la-misma-estructura.svg": se292_estructura,
+    "se-p25-c005-deteccion-de-impureza.svg": se293_impureza,
+    "se-p25-c005-contrapresion.svg": se293_cola,
+    "se-p25-c005-intercalaciones-de-dos-hilos.svg": se293_hilos,
+    "se-p25-c006-umbrales-sobre-codigo-real.svg": se294_umbrales,
+    "se-p25-c006-duplicacion-frente-a-parametros.svg": se294_duplicacion,
+    "se-p25-c006-envidia-de-caracteristicas.svg": se294_envidia,
 }

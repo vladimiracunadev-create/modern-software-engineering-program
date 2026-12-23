@@ -54,7 +54,7 @@
 
 ### La apuesta, enunciada como hipótesis
 
-El curso propone leer la apuesta de Shopify como tres hipótesis comprobables ([SE-124](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-124-hipotesis-supuestos-y-preguntas-criticas/README.md)): (1) los emprendedores pagarán una suscripción y una comisión por tener la infraestructura de comercio ya hecha; (2) un ecosistema de aplicaciones y de pagos integrados aumenta lo que cada comerciante gasta en la plataforma; (3) una sola base de código multi-inquilino se puede operar con fiabilidad suficiente para ventas de gran volumen. Cada una tiene un criterio de fracaso: que los comerciantes se vayan al crecer, que el ingreso de pagos no cubra su coste o que un fallo común tumbe a todos. Esta formulación es del curso; Shopify no publica sus hipótesis internas.
+El curso propone leer la apuesta de Shopify como tres hipótesis comprobables ([SE-P10-C004](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c004-hipotesis-supuestos-y-preguntas-criticas/README.md)): (1) los emprendedores pagarán una suscripción y una comisión por tener la infraestructura de comercio ya hecha; (2) un ecosistema de aplicaciones y de pagos integrados aumenta lo que cada comerciante gasta en la plataforma; (3) una sola base de código multi-inquilino se puede operar con fiabilidad suficiente para ventas de gran volumen. Cada una tiene un criterio de fracaso: que los comerciantes se vayan al crecer, que el ingreso de pagos no cubra su coste o que un fallo común tumbe a todos. Esta formulación es del curso; Shopify no publica sus hipótesis internas.
 
 ## Mercado, usuarios y casos de uso
 
@@ -114,7 +114,7 @@ Se recorre el servicio primero con un comerciante que abre su tienda y luego con
 
 **Comprador.** **[Documentado]** que al pagar se reserva inventario durante una breve ventana de varios minutos y se descuenta al confirmar el pago, y que el sistema prioriza la corrección: ni vender de más ni rechazar de menos [H7]. El caso límite es el último artículo disputado por dos compradores: el post explica por qué esa decisión debe ser atómica.
 
-**Desarrollador de aplicaciones.** **[Documentado]** que en 2012 Shopify publicó buenas prácticas para webhooks: espera 10 segundos la respuesta a cada entrega y, si falla, reintenta varias veces durante las 48 horas siguientes [H10]. El caso límite es la entrega repetida o tardía de un evento: con reintentos, un consumidor que no sea idempotente ([SE-379](../../classes/part-31-integracion-eventos-y-mensajeria/se-379-webhooks-polling-y-suscripciones/README.md)) procesa dos veces el mismo hecho (inferencia del curso a partir de la política de reintentos).
+**Desarrollador de aplicaciones.** **[Documentado]** que en 2012 Shopify publicó buenas prácticas para webhooks: espera 10 segundos la respuesta a cada entrega y, si falla, reintenta varias veces durante las 48 horas siguientes [H10]. El caso límite es la entrega repetida o tardía de un evento: con reintentos, un consumidor que no sea idempotente ([SE-P31-C007](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c007-webhooks-polling-y-suscripciones/README.md)) procesa dos veces el mismo hecho (inferencia del curso a partir de la política de reintentos).
 
 **Marca grande con una venta relámpago.** **[Documentado]** que en el BFCM de 2021 una sola venta relámpago generó carga suficiente para usar más de 20 % de la capacidad total de cómputo en su pico [H6]. El caso límite es que un inquilino consuma una fracción enorme de una plataforma compartida; la respuesta documentada incluye pruebas de carga desde julio y aislamiento por pods [H8], [H2].
 
@@ -221,7 +221,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Documentado [H2].** En 2015 ya no era posible seguir comprando un servidor de base de datos mayor, así que fragmentaron la base de datos; ganaron escala y perdieron resiliencia, porque el código recorría todos los fragmentos y si uno caía, esa acción dejaba de funcionar en toda la plataforma. En 2016 reorganizaron la arquitectura de ejecución: un **pod** es un conjunto de tiendas que viven en almacenes totalmente aislados; cada unidad de trabajo (petición web o trabajo diferido) se asigna a un solo pod, así que atender una petición solo requiere un pod activo y añadir un pod no interfiere con los demás. Cada pod tiene un par de centros de datos, uno activo y otro de recuperación; la herramienta Pod Mover mueve un pod a su centro de recuperación en un minuto sin perder peticiones ni trabajos, de modo que evacuar un centro de datos entero es evacuar pod por pod. El post de 2018 del stack agrega que un pod es una instancia aislada con su propio MySQL, Redis y Memcached, que puede crearse en cualquier región, que Shopify tenía más de cien y que, desde entonces, no habían tenido una caída mayor que afectara a todo Shopify [H4].
 
-**Por qué es una buena decisión (análisis propio).** Es la aplicación a una plataforma multi-inquilino de la idea de radio de impacto ([SE-344](../../classes/part-28-estilos-arquitectonicos/se-344-arquitectura-celular-y-radio-de-impacto/README.md)) y de aislamiento de vecinos ruidosos ([SE-410](../../classes/part-34-saas-y-plataformas-de-producto/se-410-aislamiento-multi-inquilino-y-vecino-ruidoso/README.md)): el fallo de un recurso afecta a un pod, no a todos. La partición por tienda funciona porque, como dice el post del stack, los comerciantes están aislados entre sí y el negocio no asume datos compartidos entre clientes: «habría sido más difícil» si los asumiera [H4].
+**Por qué es una buena decisión (análisis propio).** Es la aplicación a una plataforma multi-inquilino de la idea de radio de impacto ([SE-P28-C008](../../classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/README.md)) y de aislamiento de vecinos ruidosos ([SE-P34-C002](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c002-aislamiento-multi-inquilino-y-vecino-ruidoso/README.md)): el fallo de un recurso afecta a un pod, no a todos. La partición por tienda funciona porque, como dice el post del stack, los comerciantes están aislados entre sí y el negocio no asume datos compartidos entre clientes: «habría sido más difícil» si los asumiera [H4].
 
 ### 6.5 El incidente que motivó el aislamiento
 
@@ -229,7 +229,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Cómo leer la figura.** Cada caja es una etapa; las coral son fallos y las teal, respuestas. **Dónde deja de valer.** Las fechas de la fragmentación difieren entre posts (2014 en el del stack, 2015 en el de pods).
 
-**Documentado [H4].** La fragmentación compró capacidad de base de datos, pero dejó un punto único de fallo enorme: todos los fragmentos usaban un solo Redis, y su caída tumbó a todo Shopify (la llamaron «Redismageddon»). La lección que el propio post extrae es evitar cualquier recurso compartido por toda la plataforma; de ahí que cada pod tenga su Redis. Es un caso de manual de fallo en común ([SE-389](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md)).
+**Documentado [H4].** La fragmentación compró capacidad de base de datos, pero dejó un punto único de fallo enorme: todos los fragmentos usaban un solo Redis, y su caída tumbó a todo Shopify (la llamaron «Redismageddon»). La lección que el propio post extrae es evitar cualquier recurso compartido por toda la plataforma; de ahí que cada pod tenga su Redis. Es un caso de manual de fallo en común ([SE-P32-C005](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md)).
 
 ### 6.6 Mover tiendas entre fragmentos
 
@@ -247,7 +247,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Documentado [H5].** El monolito central tenía más de 2,8 millones de líneas de Ruby y 500 000 confirmaciones; Shopify fundó hace más de tres años un equipo para hacerlo modular con componentes: unidades pequeñas e independientes con contratos. La visión: onboarding de personas solo a las partes relevantes, ejecutar las pruebas solo sobre los componentes afectados y cambiar un componente libremente si respeta sus contratos. El balance de 2020: casi todos los detalles cambiaron pero las ideas se mantienen; las excepciones se asignan automáticamente a componentes; cada componente tiene un equipo dueño y eso facilita tareas globales como actualizar Rails, tanto que el monolito corre sobre revisiones no publicadas de Rails. La lección central: un cambio de arquitectura en un sistema que sus propios desarrolladores modifican es en gran parte un problema de personas (modelo de comportamiento de Fogg: capacidad, motivación y señal) y los patrones forzados de interfaz de componentes no aumentaron la capacidad ni la motivación.
 
-**Qué enseña.** Un monolito bien delimitado ([SE-327](../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md)) puede ser una respuesta razonable frente a los costes de los microservicios ([SE-340](../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md)): Shopify lo dice explícitamente en 2018: los cientos de aplicaciones «no son microservicios, sino aplicaciones específicas de dominio» [H4]. El 10-K de 2025 no cambia esa elección.
+**Qué enseña.** Un monolito bien delimitado ([SE-P27-C003](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/README.md)) puede ser una respuesta razonable frente a los costes de los microservicios ([SE-P28-C004](../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md)): Shopify lo dice explícitamente en 2018: los cientos de aplicaciones «no son microservicios, sino aplicaciones específicas de dominio» [H4]. El 10-K de 2025 no cambia esa elección.
 
 ### 6.8 Picos de carga: BFCM
 
@@ -265,7 +265,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Cómo leer la figura.** Cada columna agrupa consejos con un mismo objetivo. **Dónde deja de valer.** Son recomendaciones de un ingeniero, no política oficial.
 
-**Documentado [H8].** El post lista diez consejos: bajar los timeouts (el cliente HTTP de Ruby tiene 60 segundos por defecto para abrir, escribir y leer; propone empezar con uno para abrir y cinco para leer), instalar circuit breakers, entender la capacidad, monitorear, usar claves de idempotencia, ser consistente, incorporar a las personas, responder a incidentes y organizar el equipo. Explica la idempotencia con un cálculo: a la escala de Shopify, algo que ocurre una vez entre un millón ocurre muchas veces al día, y un cobro doble genera un posible contracargo para el comerciante. Las clases de timeouts ([SE-438](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-438-timeouts-retries-backoff-y-jitter/README.md)), circuit breakers ([SE-439](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md)) y pagos ([SE-417](../../classes/part-34-saas-y-plataformas-de-producto/se-417-pagos-idempotencia-y-conciliacion/README.md)) lo desarrollan.
+**Documentado [H8].** El post lista diez consejos: bajar los timeouts (el cliente HTTP de Ruby tiene 60 segundos por defecto para abrir, escribir y leer; propone empezar con uno para abrir y cinco para leer), instalar circuit breakers, entender la capacidad, monitorear, usar claves de idempotencia, ser consistente, incorporar a las personas, responder a incidentes y organizar el equipo. Explica la idempotencia con un cálculo: a la escala de Shopify, algo que ocurre una vez entre un millón ocurre muchas veces al día, y un cobro doble genera un posible contracargo para el comerciante. Las clases de timeouts ([SE-P36-C006](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c006-timeouts-retries-backoff-y-jitter/README.md)), circuit breakers ([SE-P36-C007](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md)) y pagos ([SE-P34-C009](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c009-pagos-idempotencia-y-conciliacion/README.md)) lo desarrollan.
 
 ### 6.10 Inventario: Redis frente a MySQL
 
@@ -273,7 +273,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Cómo leer la figura.** La fila superior es el diseño anterior y la inferior el nuevo. **Dónde deja de valer.** El post dice que el cuello de botella real no era el que medían.
 
-**Documentado [H7].** La protección contra sobreventa tiene dos operaciones: reservar (al iniciar el pago, una retención corta) y reclamar (al confirmar el pago, descuento permanente del libro de inventario, que es la fuente de verdad). Redis servía las reservas con una clave de cantidad (DECR al reservar, INCR al liberar), pero reservas y libro vivían en dos sistemas distintos. Los intentos de hacerlo en MySQL con una fila y una columna de cantidad fallaban por contención; con MySQL 8 y SKIP LOCKED se pasó a una fila por unidad. Esto muestra el criterio de ingeniería: priorizar corrección y ACID entre reservas y libro frente a la comodidad de Redis. La clase de comercio electrónico ([SE-418](../../classes/part-34-saas-y-plataformas-de-producto/se-418-comercio-electronico-carrito-inventario-pagos-y-devoluciones/README.md)) trata ese dominio.
+**Documentado [H7].** La protección contra sobreventa tiene dos operaciones: reservar (al iniciar el pago, una retención corta) y reclamar (al confirmar el pago, descuento permanente del libro de inventario, que es la fuente de verdad). Redis servía las reservas con una clave de cantidad (DECR al reservar, INCR al liberar), pero reservas y libro vivían en dos sistemas distintos. Los intentos de hacerlo en MySQL con una fila y una columna de cantidad fallaban por contención; con MySQL 8 y SKIP LOCKED se pasó a una fila por unidad. Esto muestra el criterio de ingeniería: priorizar corrección y ACID entre reservas y libro frente a la comodidad de Redis. La clase de comercio electrónico ([SE-P34-C010](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c010-comercio-electronico-carrito-inventario-pagos-y-devoluciones/README.md)) trata ese dominio.
 
 ### 6.11 Datos analíticos: captura de cambios
 
@@ -281,7 +281,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 **Cómo leer la figura.** La fila superior es el sistema anterior y la inferior, la migración. **Dónde deja de valer.** Es un post de 2021 sobre una migración en curso.
 
-**Documentado [H9].** Shopify migraba de una herramienta de captura de cambios basada en consultas (Longboat) a un registro inmutable de solo añadir, con Kafka Connect y Debezium; el almacén de datos creció hasta ser un lago con varios sistemas y consumidores, y la plataforma de analítica para comerciantes exigía ingestión más rápida y consultas de baja latencia. El diseño publica un tema por tabla lógica, lo que aísla a los consumidores de la fragmentación de origen ([SE-378](../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md)).
+**Documentado [H9].** Shopify migraba de una herramienta de captura de cambios basada en consultas (Longboat) a un registro inmutable de solo añadir, con Kafka Connect y Debezium; el almacén de datos creció hasta ser un lago con varios sistemas y consumidores, y la plataforma de analítica para comerciantes exigía ingestión más rápida y consultas de baja latencia. El diseño publica un tema por tabla lógica, lo que aísla a los consumidores de la fragmentación de origen ([SE-P31-C006](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md)).
 
 ### 6.12 Seguridad, abuso y cumplimiento
 
@@ -289,7 +289,7 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 ### 6.13 Observabilidad y operación
 
-**Documentado.** Todos los roles técnicos comparten monitoreo y respuesta a incidentes, con escalamiento lateral para traer la habilidad necesaria [H4]; las excepciones se asignan automáticamente a componentes con dueño [H5]; ServicesDB abre incidencias cuando un servicio incumple su lista de comprobación [H4]. **Mecanismo.** La responsabilidad compartida entre producción y producto es el punto de partida de las clases de operación y de gestión de incidentes ([SE-500](../../classes/part-41-observabilidad-sre-e-incidentes/se-500-gestion-de-incidentes-y-comunicacion/README.md)).
+**Documentado.** Todos los roles técnicos comparten monitoreo y respuesta a incidentes, con escalamiento lateral para traer la habilidad necesaria [H4]; las excepciones se asignan automáticamente a componentes con dueño [H5]; ServicesDB abre incidencias cuando un servicio incumple su lista de comprobación [H4]. **Mecanismo.** La responsabilidad compartida entre producción y producto es el punto de partida de las clases de operación y de gestión de incidentes ([SE-P41-C008](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c008-gestion-de-incidentes-y-comunicacion/README.md)).
 
 ### 6.14 Evolución y alternativas descartadas (análisis propio)
 
@@ -360,22 +360,22 @@ Se recorre como un mapa con zoom creciente. Lo que sigue sale de ocho posts del 
 
 El caso muestra, en una plataforma real, mecanismos que el curso desarrolla con ejemplos controlados. Cada enlace dice qué ilustra el caso:
 
-- [SE-342](../../classes/part-28-estilos-arquitectonicos/se-342-multi-tenancy-y-aislamiento/README.md): multi-tenancy y aislamiento. Pods como unidad de aislamiento entre comerciantes.
-- [SE-410](../../classes/part-34-saas-y-plataformas-de-producto/se-410-aislamiento-multi-inquilino-y-vecino-ruidoso/README.md): aislamiento multi-inquilino y vecino ruidoso. La venta relámpago que usa 20 % de la capacidad.
-- [SE-344](../../classes/part-28-estilos-arquitectonicos/se-344-arquitectura-celular-y-radio-de-impacto/README.md): arquitectura celular y radio de impacto. El pod como celda.
-- [SE-355](../../classes/part-29-datos-persistencia-y-recuperacion/se-355-replicacion-particion-y-distribucion/README.md): replicación, partición y distribución. Fragmentación y equilibrio de tiendas.
-- [SE-327](../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md): monolito modular. Componentes con dueño y contratos.
-- [SE-340](../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md): microservicios y sus costes. Por qué Shopify no los adoptó.
-- [SE-417](../../classes/part-34-saas-y-plataformas-de-producto/se-417-pagos-idempotencia-y-conciliacion/README.md): pagos, idempotencia y conciliación. Claves de idempotencia en cobros y reembolsos.
-- [SE-418](../../classes/part-34-saas-y-plataformas-de-producto/se-418-comercio-electronico-carrito-inventario-pagos-y-devoluciones/README.md): comercio electrónico, carrito, inventario y pagos. Reservas y libro de inventario.
-- [SE-246](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md): idempotencia, reintentos y deduplicación. Webhooks y pagos.
-- [SE-438](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-438-timeouts-retries-backoff-y-jitter/README.md): timeouts, retries y jitter. Los valores de espera recomendados.
-- [SE-439](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-439-circuit-breakers-bulkheads-y-degradacion/README.md): circuit breakers y degradación. Evitar llamadas a servicios caídos.
-- [SE-435](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-435-carga-estres-picos-y-endurance/README.md): carga, estrés, picos y resistencia. Pruebas de carga previas a BFCM.
-- [SE-378](../../classes/part-31-integracion-eventos-y-mensajeria/se-378-cdc-etl-elt-y-sincronizacion/README.md): CDC, ETL y sincronización. Debezium y Kafka Connect.
-- [SE-412](../../classes/part-34-saas-y-plataformas-de-producto/se-412-suscripciones-ciclos-de-facturacion-y-dunning/README.md): suscripciones y facturación. La línea de suscripción del ingreso.
-- [SE-133](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-133-modelos-de-negocio-y-sostenibilidad/README.md): modelos de negocio y sostenibilidad. Suscripción más comisión.
-- [SE-405](../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md): multi-cloud y portabilidad. La dependencia de un proveedor de nube.
+- [SE-P28-C006](../../classes/part-28-estilos-arquitectonicos/se-p28-c006-multi-tenancy-y-aislamiento/README.md): multi-tenancy y aislamiento. Pods como unidad de aislamiento entre comerciantes.
+- [SE-P34-C002](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c002-aislamiento-multi-inquilino-y-vecino-ruidoso/README.md): aislamiento multi-inquilino y vecino ruidoso. La venta relámpago que usa 20 % de la capacidad.
+- [SE-P28-C008](../../classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/README.md): arquitectura celular y radio de impacto. El pod como celda.
+- [SE-P29-C007](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md): replicación, partición y distribución. Fragmentación y equilibrio de tiendas.
+- [SE-P27-C003](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c003-monolito-modular-monolith-y-servicios/README.md): monolito modular. Componentes con dueño y contratos.
+- [SE-P28-C004](../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md): microservicios y sus costes. Por qué Shopify no los adoptó.
+- [SE-P34-C009](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c009-pagos-idempotencia-y-conciliacion/README.md): pagos, idempotencia y conciliación. Claves de idempotencia en cobros y reembolsos.
+- [SE-P34-C010](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c010-comercio-electronico-carrito-inventario-pagos-y-devoluciones/README.md): comercio electrónico, carrito, inventario y pagos. Reservas y libro de inventario.
+- [SE-P20-C006](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md): idempotencia, reintentos y deduplicación. Webhooks y pagos.
+- [SE-P36-C006](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c006-timeouts-retries-backoff-y-jitter/README.md): timeouts, retries y jitter. Los valores de espera recomendados.
+- [SE-P36-C007](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md): circuit breakers y degradación. Evitar llamadas a servicios caídos.
+- [SE-P36-C003](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c003-carga-estres-picos-y-endurance/README.md): carga, estrés, picos y resistencia. Pruebas de carga previas a BFCM.
+- [SE-P31-C006](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md): CDC, ETL y sincronización. Debezium y Kafka Connect.
+- [SE-P34-C004](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md): suscripciones y facturación. La línea de suscripción del ingreso.
+- [SE-P11-C001](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c001-modelos-de-negocio-y-sostenibilidad/README.md): modelos de negocio y sostenibilidad. Suscripción más comisión.
+- [SE-P33-C009](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c009-multi-cloud-hibrido-y-portabilidad-real/README.md): multi-cloud y portabilidad. La dependencia de un proveedor de nube.
 
 ### Preguntas de discusión
 

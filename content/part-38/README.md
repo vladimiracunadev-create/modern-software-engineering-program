@@ -46,79 +46,79 @@ medir defensas de SQL por contexto contra SQLite real, codificadores por context
 
 ## Bloques y progresión
 
-1. **Pensar como atacante:** `SE-457` modela amenazas.
-2. **Identidad y acceso:** `SE-458` y `SE-459` prueban quién eres y qué puedes hacer.
-3. **Entradas y claves:** `SE-460` a `SE-462` separan dato de instrucción, usan la criptografía por contrato y gestionan secretos.
-4. **Datos, proceso y respuesta:** `SE-463` a `SE-466` cubren privacidad, desarrollo seguro, vulnerabilidades y evidencia.
-5. **Aplicar e integrar:** `SE-467` y `SE-468` rompen controles aparentes y entregan un paquete verificable.
+1. **Pensar como atacante:** `SE-P38-C001` modela amenazas.
+2. **Identidad y acceso:** `SE-P38-C002` y `SE-P38-C003` prueban quién eres y qué puedes hacer.
+3. **Entradas y claves:** `SE-P38-C004` a `SE-P38-C006` separan dato de instrucción, usan la criptografía por contrato y gestionan secretos.
+4. **Datos, proceso y respuesta:** `SE-P38-C007` a `SE-P38-C010` cubren privacidad, desarrollo seguro, vulnerabilidades y evidencia.
+5. **Aplicar e integrar:** `SE-P38-C011` y `SE-P38-C012` rompen controles aparentes y entregan un paquete verificable.
 
 ## Evidencia medida y límites
 
-Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las salidas deterministas fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones intencionales: las **lecturas de reloj** (tiempo por hash de `SE-458` y expresión regular de `SE-464`) cambian en cada equipo; y las **sondas de portabilidad** de `SE-468` difieren entre sistemas por diseño.
+Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las salidas deterministas fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones intencionales: las **lecturas de reloj** (tiempo por hash de `SE-P38-C002` y expresión regular de `SE-P38-C008`) cambian en cada equipo; y las **sondas de portabilidad** de `SE-P38-C012` difieren entre sistemas por diseño.
 
-Los experimentos son: grafo de ataque, coincidencia de revisores y deriva del modelo (`SE-457`); costo de adivinar, relleno de credenciales y sesión predecible (`SE-458`); trece mutantes de autorización, identificadores adivinables y acumulación de permisos (`SE-459`); defensas de SQL, contextos de salida y orden de validación (`SE-460`); nonce repetido, comparación temprana y colisión de nonces (`SE-461`); escáner de secretos, rotación y radio de una fuga (`SE-462`); unicidad, ruido y seudónimos (`SE-463`); mutantes del validador, reglas de `ast` y expresión regular (`SE-464`); puntajes CVSS, priorización y triaje (`SE-465`); embudo de cobertura, muestreo y registro encadenado (`SE-466`); cuatro controles aparentes (`SE-467`); y validador y huella de paquete (`SE-468`).
+Los experimentos son: grafo de ataque, coincidencia de revisores y deriva del modelo (`SE-P38-C001`); costo de adivinar, relleno de credenciales y sesión predecible (`SE-P38-C002`); trece mutantes de autorización, identificadores adivinables y acumulación de permisos (`SE-P38-C003`); defensas de SQL, contextos de salida y orden de validación (`SE-P38-C004`); nonce repetido, comparación temprana y colisión de nonces (`SE-P38-C005`); escáner de secretos, rotación y radio de una fuga (`SE-P38-C006`); unicidad, ruido y seudónimos (`SE-P38-C007`); mutantes del validador, reglas de `ast` y expresión regular (`SE-P38-C008`); puntajes CVSS, priorización y triaje (`SE-P38-C009`); embudo de cobertura, muestreo y registro encadenado (`SE-P38-C010`); cuatro controles aparentes (`SE-P38-C011`); y validador y huella de paquete (`SE-P38-C012`).
 
 Los parámetros (costos de aristas, ruido de revisores, distribución de contraseñas, reutilización del 2 %, adopción del 30 %, 13 defectos de autorización, 36 cargas SQL, 60 secretos plantados, 20 instancias, 5 000 estudiantes, 3 000 vulnerabilidades, 6 reportes por semana, 40 requisitos, 5 000 cargas de rutas y 14 mutaciones del paquete) son **supuestos del autor**, no mediciones. Cada clase los lista.
 
-Lo que **no se hizo**: no se atacó ningún sistema, cuenta, servicio ni persona reales ni se usó dato personal real; no se usó ninguna herramienta de pruebas de intrusión, de análisis comercial, gestor de secretos ni servicio de claves; el cifrado de `SE-461` es una construcción didáctica que no debe usarse en producción; no se interpretó ninguna ley (la clase **no** da asesoría legal) ni se evaluó conformidad con ninguna norma; los escáneres, reglas, validadores y mutantes se escribieron conociendo los casos que los evalúan, de modo que sus porcentajes marcan una frontera y no una tasa; no se probó macOS. La parte no tiene laboratorio en `labs/` y su contenido sigue pendiente de revisión humana independiente. La ampliación de `SE-458` simula 20 000 robos de credencial por diseño y tipo de robo.
+Lo que **no se hizo**: no se atacó ningún sistema, cuenta, servicio ni persona reales ni se usó dato personal real; no se usó ninguna herramienta de pruebas de intrusión, de análisis comercial, gestor de secretos ni servicio de claves; el cifrado de `SE-P38-C005` es una construcción didáctica que no debe usarse en producción; no se interpretó ninguna ley (la clase **no** da asesoría legal) ni se evaluó conformidad con ninguna norma; los escáneres, reglas, validadores y mutantes se escribieron conociendo los casos que los evalúan, de modo que sus porcentajes marcan una frontera y no una tasa; no se probó macOS. La parte no tiene laboratorio en `labs/` y su contenido sigue pendiente de revisión humana independiente. La ampliación de `SE-P38-C002` simula 20 000 robos de credencial por diseño y tipo de robo.
 
 ## Guía razonada clase por clase
 
 ### Bloque 1 — Pensar como atacante
 
-#### SE-457 — Principios de seguridad y modelos de amenaza
+#### SE-P38-C001 — Principios de seguridad y modelos de amenaza
 
-El camino más barato decide el riesgo, no el defecto más grave. La clase construye un grafo de ataque, compara dos revisores y simula la deriva del modelo. El estudiante entrega un modelo con fronteras, grafo y política de revisión. `SE-458` pregunta cómo se prueba quién llama.
+El camino más barato decide el riesgo, no el defecto más grave. La clase construye un grafo de ataque, compara dos revisores y simula la deriva del modelo. El estudiante entrega un modelo con fronteras, grafo y política de revisión. `SE-P38-C002` pregunta cómo se prueba quién llama.
 
 ### Bloque 2 — Identidad y acceso
 
-#### SE-458 — Identidad, autenticación y sesiones
+#### SE-P38-C002 — Identidad, autenticación y sesiones
 
-El costo por candidato y el origen del identificador deciden. Mide funciones de derivación, cinco defensas contra el relleno y una sesión predecible. Entrega una política de autenticación y sesión. `SE-459` pregunta qué puede hacer quien ya está autenticado. La ampliación aplica la confianza cero a la identidad: compara cuatro diseños de credencial y muestra que la vida corta y el atado a la clave frenan la copia filtrada pero no el equipo comprometido.
+El costo por candidato y el origen del identificador deciden. Mide funciones de derivación, cinco defensas contra el relleno y una sesión predecible. Entrega una política de autenticación y sesión. `SE-P38-C003` pregunta qué puede hacer quien ya está autenticado. La ampliación aplica la confianza cero a la identidad: compara cuatro diseños de credencial y muestra que la vida corta y el atado a la clave frenan la copia filtrada pero no el equipo comprometido.
 
-#### SE-459 — Autorización, recursos y mínimo privilegio
+#### SE-P38-C003 — Autorización, recursos y mínimo privilegio
 
-La política es una función de rol, relación y estado. Mide trece mutantes con cuatro matrices, identificadores adivinables y la acumulación de permisos. Entrega la política y su matriz. `SE-460` pregunta qué ocurre si la entrada se interpreta como código.
+La política es una función de rol, relación y estado. Mide trece mutantes con cuatro matrices, identificadores adivinables y la acumulación de permisos. Entrega la política y su matriz. `SE-P38-C004` pregunta qué ocurre si la entrada se interpreta como código.
 
 ### Bloque 3 — Entradas y claves
 
-#### SE-460 — Validación, codificación y clases de inyección
+#### SE-P38-C004 — Validación, codificación y clases de inyección
 
-Cada defensa es de un contexto. Mide SQL real por contexto, ocho cargas en cinco contextos de salida y tres órdenes de validación. Entrega el inventario de intérpretes. `SE-461` pasa a la criptografía.
+Cada defensa es de un contexto. Mide SQL real por contexto, ocho cargas en cinco contextos de salida y tres órdenes de validación. Entrega el inventario de intérpretes. `SE-P38-C005` pasa a la criptografía.
 
-#### SE-461 — Criptografía aplicada y gestión de claves
+#### SE-P38-C005 — Criptografía aplicada y gestión de claves
 
-La seguridad es la del uso. Muestra un nonce repetido, una comparación que filtra y la colisión de nonces. Entrega el contrato de uso y la política de claves. `SE-462` pregunta dónde viven los secretos.
+La seguridad es la del uso. Muestra un nonce repetido, una comparación que filtra y la colisión de nonces. Entrega el contrato de uso y la política de claves. `SE-P38-C006` pregunta dónde viven los secretos.
 
-#### SE-462 — Secretos, configuración y separación de ambientes
+#### SE-P38-C006 — Secretos, configuración y separación de ambientes
 
-Un secreto tiene ciclo de vida y radio. Evalúa escáneres, rotaciones con doble validez y esquemas de credenciales. Entrega el inventario y el protocolo de rotación. `SE-463` pasa a los datos de personas.
+Un secreto tiene ciclo de vida y radio. Evalúa escáneres, rotaciones con doble validez y esquemas de credenciales. Entrega el inventario y el protocolo de rotación. `SE-P38-C007` pasa a los datos de personas.
 
 ### Bloque 4 — Datos, proceso y respuesta
 
-#### SE-463 — Privacidad por diseño y minimización
+#### SE-P38-C007 — Privacidad por diseño y minimización
 
-El nombre no es el identificador, la combinación lo es. Mide unicidad, promedio de consultas con ruido y reidentificación de seudónimos. Entrega el inventario con finalidad y plazo. `SE-464` pasa al proceso.
+El nombre no es el identificador, la combinación lo es. Mide unicidad, promedio de consultas con ruido y reidentificación de seudónimos. Entrega el inventario con finalidad y plazo. `SE-P38-C008` pasa al proceso.
 
-#### SE-464 — Secure SDLC, abuso y pruebas negativas
+#### SE-P38-C008 — Secure SDLC, abuso y pruebas negativas
 
-Una suite se mide por los defectos que mata. Mide mutantes de un validador, reglas de `ast` y una expresión regular catastrófica. Entrega el catálogo de abusos. `SE-465` pregunta qué hacer ante un hallazgo externo.
+Una suite se mide por los defectos que mata. Mide mutantes de un validador, reglas de `ast` y una expresión regular catastrófica. Entrega el catálogo de abusos. `SE-P38-C009` pregunta qué hacer ante un hallazgo externo.
 
-#### SE-465 — Vulnerabilidades, divulgación y respuesta
+#### SE-P38-C009 — Vulnerabilidades, divulgación y respuesta
 
-El puntaje describe, no decide. Mide CVSS con tres lecturas, estrategias de priorización y un triaje con horario. Entrega la política de recepción y respuesta. `SE-466` pregunta cómo demostrarlo.
+El puntaje describe, no decide. Mide CVSS con tres lecturas, estrategias de priorización y un triaje con horario. Entrega la política de recepción y respuesta. `SE-P38-C010` pregunta cómo demostrarlo.
 
-#### SE-466 — Cumplimiento, evidencia y límites legales
+#### SE-P38-C010 — Cumplimiento, evidencia y límites legales
 
-«Cubierto» depende de lo que se exija. Mide un embudo de cobertura, tamaños de muestra y un registro encadenado con ancla. Entrega la matriz de trazabilidad. `SE-467` pone a prueba controles que parecen funcionar.
+«Cubierto» depende de lo que se exija. Mide un embudo de cobertura, tamaños de muestra y un registro encadenado con ancla. Entrega la matriz de trazabilidad. `SE-P38-C011` pone a prueba controles que parecen funcionar.
 
 ### Bloque 5 — Aplicar e integrar
 
-#### SE-467 — Taller: explotar y reparar un control aparente
+#### SE-P38-C011 — Taller: explotar y reparar un control aparente
 
-Un control que confía en un dato del atacante no controla. Rompe y repara cuatro controles con regresión. `SE-468` los integra.
+Un control que confía en un dato del atacante no controla. Rompe y repara cuatro controles con regresión. `SE-P38-C012` los integra.
 
-#### SE-468 — Proyecto: producto con seguridad verificable
+#### SE-P38-C012 — Proyecto: producto con seguridad verificable
 
 Un paquete completo no es un paquete verdadero. Mide tres validadores frente a 210 mutaciones y la huella entre dos sistemas. Entrega el paquete con `LIMITES.md`. La Parte 39 pasa a build, release y cadena de suministro.
 
@@ -126,18 +126,18 @@ Un paquete completo no es un paquete verdadero. Mide tres validadores frente a 2
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-457](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/) | Principios de seguridad y modelos de amenaza | Entrega un modelo con fronteras, grafo y política de revisión |
-| [SE-458](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-458-identidad-autenticacion-y-sesiones/) | Identidad, autenticación y sesiones | Entrega una política de autenticación y sesión |
-| [SE-459](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-459-autorizacion-recursos-y-minimo-privilegio/) | Autorización, recursos y mínimo privilegio | Entrega la política y su matriz |
-| [SE-460](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-460-validacion-codificacion-y-clases-de-inyeccion/) | Validación, codificación y clases de inyección | Entrega el inventario de intérpretes |
-| [SE-461](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-461-criptografia-aplicada-y-gestion-de-claves/) | Criptografía aplicada y gestión de claves | Entrega el contrato de uso y la política de claves |
-| [SE-462](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-462-secretos-configuracion-y-separacion-de-ambientes/) | Secretos, configuración y separación de ambientes | Entrega el inventario y el protocolo de rotación |
-| [SE-463](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-463-privacidad-por-diseno-y-minimizacion/) | Privacidad por diseño y minimización | Entrega el inventario con finalidad y plazo |
-| [SE-464](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/) | Secure SDLC, abuso y pruebas negativas | Entrega el catálogo de abusos |
-| [SE-465](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-465-vulnerabilidades-divulgacion-y-respuesta/) | Vulnerabilidades, divulgación y respuesta | Entrega la política de recepción y respuesta |
-| [SE-466](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-466-cumplimiento-evidencia-y-limites-legales/) | Cumplimiento, evidencia y límites legales | Entrega la matriz de trazabilidad |
-| [SE-467](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-467-taller-explotar-y-reparar-un-control-aparente/) | Taller: explotar y reparar un control aparente | Rompe y repara cuatro controles con regresión |
-| [SE-468](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-468-proyecto-producto-con-seguridad-verificable/) | Proyecto: producto con seguridad verificable | Entrega el paquete con `LIMITES.md` |
+| [SE-P38-C001](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/) | Principios de seguridad y modelos de amenaza | Entrega un modelo con fronteras, grafo y política de revisión |
+| [SE-P38-C002](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c002-identidad-autenticacion-y-sesiones/) | Identidad, autenticación y sesiones | Entrega una política de autenticación y sesión |
+| [SE-P38-C003](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c003-autorizacion-recursos-y-minimo-privilegio/) | Autorización, recursos y mínimo privilegio | Entrega la política y su matriz |
+| [SE-P38-C004](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c004-validacion-codificacion-y-clases-de-inyeccion/) | Validación, codificación y clases de inyección | Entrega el inventario de intérpretes |
+| [SE-P38-C005](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c005-criptografia-aplicada-y-gestion-de-claves/) | Criptografía aplicada y gestión de claves | Entrega el contrato de uso y la política de claves |
+| [SE-P38-C006](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c006-secretos-configuracion-y-separacion-de-ambientes/) | Secretos, configuración y separación de ambientes | Entrega el inventario y el protocolo de rotación |
+| [SE-P38-C007](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c007-privacidad-por-diseno-y-minimizacion/) | Privacidad por diseño y minimización | Entrega el inventario con finalidad y plazo |
+| [SE-P38-C008](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/) | Secure SDLC, abuso y pruebas negativas | Entrega el catálogo de abusos |
+| [SE-P38-C009](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c009-vulnerabilidades-divulgacion-y-respuesta/) | Vulnerabilidades, divulgación y respuesta | Entrega la política de recepción y respuesta |
+| [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/) | Cumplimiento, evidencia y límites legales | Entrega la matriz de trazabilidad |
+| [SE-P38-C011](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-taller-explotar-y-reparar-un-control-aparente/) | Taller: explotar y reparar un control aparente | Rompe y repara cuatro controles con regresión |
+| [SE-P38-C012](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/) | Proyecto: producto con seguridad verificable | Entrega el paquete con `LIMITES.md` |
 
 ## Fuentes
 

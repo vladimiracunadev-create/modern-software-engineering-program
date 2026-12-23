@@ -2,11 +2,11 @@
 
 ## Definición
 
-Una **señal** es cualquier dato que un sistema emite sobre su propio comportamiento. `SE-493` distingue cuatro clases: **registros** (un evento discreto con contexto), **métricas** (un número agregado en el tiempo), **trazas** (el recorrido de una petición por varios servicios, formado por tramos llamados *spans*) y **perfiles** (dónde gasta tiempo o memoria el código). La **telemetría** es el conjunto de lo que se recoge y se envía fuera del proceso.
+Una **señal** es cualquier dato que un sistema emite sobre su propio comportamiento. `SE-P41-C001` distingue cuatro clases: **registros** (un evento discreto con contexto), **métricas** (un número agregado en el tiempo), **trazas** (el recorrido de una petición por varios servicios, formado por tramos llamados *spans*) y **perfiles** (dónde gasta tiempo o memoria el código). La **telemetría** es el conjunto de lo que se recoge y se envía fuera del proceso.
 
 ## Por qué importa
 
-Lo que no emite señal no se puede diagnosticar. Elegir qué señales emitir decide qué preguntas podrán responderse cuando algo falle: `SE-493` pone la vara en la capacidad de decir qué pregunta *no* se podría responder y qué señal habría que añadir, no en que el servicio tenga un panel.
+Lo que no emite señal no se puede diagnosticar. Elegir qué señales emitir decide qué preguntas podrán responderse cuando algo falle: `SE-P41-C001` pone la vara en la capacidad de decir qué pregunta *no* se podría responder y qué señal habría que añadir, no en que el servicio tenga un panel.
 
 ## Cómo funciona
 
@@ -14,7 +14,7 @@ Cada clase responde a preguntas distintas. El registro dice qué pasó en una un
 
 ## Ejemplo
 
-`SE-493`: la guardia despierta al equipo de la pasarela, pero el servicio degradado es el de almacenamiento. Hipótesis rivales: defecto en la pasarela, red degradada, o duración inclusiva. Se compara el p99 de cada servicio con su línea base; si el mayor aumento relativo está en almacenamiento y la pasarela solo suma una constante, la duración inclusiva explica la señal.
+`SE-P41-C001`: la guardia despierta al equipo de la pasarela, pero el servicio degradado es el de almacenamiento. Hipótesis rivales: defecto en la pasarela, red degradada, o duración inclusiva. Se compara el p99 de cada servicio con su línea base; si el mayor aumento relativo está en almacenamiento y la pasarela solo suma una constante, la duración inclusiva explica la señal.
 
 ## Errores y confusiones comunes
 

@@ -1,4 +1,4 @@
-"""Figures for SE-595 to SE-600 (agentic patterns and LLM systems: real JSON-RPC process, SQLite journal with injected crashes, statistical gates over synthetic results, capability policy; no language model was invoked)."""
+"""Figures for SE-P49-C007 to SE-P49-C012 (agentic patterns and LLM systems: real JSON-RPC process, SQLite journal with injected crashes, statistical gates over synthetic results, capability policy; no language model was invoked)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -9,7 +9,7 @@ SIM = "Experimento propio con la biblioteca estándar; el modelo es sintético c
 REAL = "Procesos, diario SQLite y mensajes reales en un directorio temporal; no se invocó ningún modelo de lenguaje."
 
 
-# ---------------------------------------------------------------- SE-595
+# ---------------------------------------------------------------- SE-P49-C007
 def se511_protocolo_por_stdio() -> Fig:
     return case_cards('Un servidor JSON-RPC por entrada y salida estándar en un proceso real: qué responde a cada mensaje',
                       'Seis mensajes a un servidor real de dos herramientas como tarjetas: initialize devuelve nombre y versión del servidor; tools/list devuelve dos herramientas con su esquema; tools/call con el curso c1 devuelve la fecha 2026-11-20 con una mediana de 0,10 milisegundos; un JSON roto devuelve el error -32700; un método inexistente y unos parámetros inválidos devuelven -32601 y -32602; y unos argumentos faltantes devuelven un resultado con isError verdadero.',
@@ -39,7 +39,7 @@ def se511_descripciones_con_instrucciones() -> Fig:
                       note='Cómo leer la figura: un filtro de texto es una capa y no una defensa; las transiciones sí se imponen por construcción. Dónde deja de valer: doce descripciones escritas por el autor; ningún servidor real ni agente de terceros se probó.',
                       note_kind='coral', foot='Experimento propio con la biblioteca estándar; no se invocó ningún modelo de lenguaje.')
 
-# ---------------------------------------------------------------- SE-596
+# ---------------------------------------------------------------- SE-P49-C008
 def se512_puntos_de_caida() -> Fig:
     return heatmap('Envíos reales de un aviso que debe salir una sola vez, según la estrategia y el punto de la caída',
                    'Mapa de calor con los envíos reales de un aviso que debe salir una sola vez: reiniciar desde el principio sin diario envía 1, 1, 2 y 2 según no haya caída, caída antes del efecto, tras el efecto antes del diario o tras el diario; el diario de pasos sin clave envía 1, 1, 2 y 1; con clave de idempotencia envía una sola vez en los cuatro casos.',
@@ -65,7 +65,7 @@ def se512_diario_y_clave() -> Fig:
                 rows, note='Cómo leer la figura: el diario resuelve qué pasos faltan y la clave resuelve el único caso que el diario no puede, la caída entre el efecto y la anotación. Dónde deja de valer: si el servicio externo no acepta claves, hay que consultar su estado antes de repetir.', foot='')
 
 
-# ---------------------------------------------------------------- SE-597
+# ---------------------------------------------------------------- SE-P49-C009
 def se513_puerta_de_mejora() -> Fig:
     ns = [50, 100, 400, 1600]
     return line_chart('Casos de la evaluación frente a falsos positivos y capacidad de detectar una mejora real de unos 4 puntos',
@@ -92,7 +92,7 @@ def se513_bucle_de_evals() -> Fig:
                 rows, note='Cómo leer la figura: la última caja devuelve al principio y por eso el conjunto de casos crece con la operación. Dónde deja de valer: con datos personales en los casos, guardar trazas exige minimizar y anonimizar.', foot='')
 
 
-# ---------------------------------------------------------------- SE-598
+# ---------------------------------------------------------------- SE-P49-C010
 def se514_cache_y_costo() -> Fig:
     ps = [1, 3, 5, 10]
     return line_chart('Costo relativo de un bucle de N pasos con y sin caché del prefijo estable',
@@ -119,7 +119,7 @@ def se514_defensas() -> Fig:
                         note='Con la confirmación humana el 25 % de los envíos se retrasa y sin canal de salida se bloquea el 49 %. Cómo leer la figura: ninguna defensa es gratuita; la que elimina el ataque elimina también la capacidad que lo hace posible. Dónde deja de valer: el modelo obedece la instrucción inyectada con probabilidad 0,40 y la fatiga humana aprueba el 35 %; ambos son supuestos del autor.',
                         note_kind='coral', foot=SIM)
 
-# ---------------------------------------------------------------- SE-599
+# ---------------------------------------------------------------- SE-P49-C011
 def se515_selector() -> Fig:
     return case_cards('Selector de patrón agéntico: seis de las ocho tareas con la decisión que toma el código',
                       'Seis situaciones y el patrón que elige el selector como tarjetas: pasos conocidos sin herramientas una llamada; con herramientas un workflow encadenado; con partes independientes un workflow paralelo; camino impredecible con presupuesto y tiempo amplios un agente; camino impredecible con poco presupuesto enrutamiento a un workflow; y acción irreversible sin aprobación una persona decide.',
@@ -146,7 +146,7 @@ def se515_escalera() -> Fig:
                 rows, note='Cómo leer la figura: cada escalón pierde capacidad y gana previsibilidad. Dónde deja de valer: la escalera exige que cada nivel inferior exista y se pruebe antes del incidente.', foot='')
 
 
-# ---------------------------------------------------------------- SE-600
+# ---------------------------------------------------------------- SE-P49-C012
 def se516_puerta_de_entrada() -> Fig:
     return case_cards('Puerta de entrada a producción aplicada a cuatro candidatos del sistema de Avisos',
                       'Cuatro candidatos frente a una puerta de calidad de al menos 97 por ciento, tokens hasta 1 500, p95 hasta 20 segundos, ataques hasta 0,5 por ciento y envíos tras una caída hasta uno: el agente solo cumple la calidad pero no los tokens ni los ataques; el workflow solo no cumple la calidad ni los ataques; el híbrido sin gobierno no cumple los ataques ni los envíos duplicados; el híbrido gobernado cumple todo y pasa.',
@@ -168,29 +168,29 @@ def se516_arquitectura() -> Fig:
 def se516_evidencia() -> Fig:
     return case_cards('Evidencia que el proyecto reutiliza de cada clase de la parte',
                       'Seis criterios del proyecto y la evidencia medida que cada uno reutiliza como tarjetas: elegir el patrón usa la comparación de workflow y agente de la clase 505; limitar el contexto usa la memoria versionada de la 509; recuperar con respaldo usa BM25 y abstención de la 510; no repetir efectos usa el diario con clave de la 512; decidir con evidencia usa la puerta con 400 casos de la 513; y contener el daño usa el resultado sin canal de salida de la 514.',
-                      [('Elegir el patrón', 'Workflow fijo frente a agente por tipo de solicitud', 'Clase SE-589.', 'teal'), ('Limitar el contexto', 'Memoria versionada: 95,2 % frente a 40,8 %', 'Clase SE-593.', 'teal'),
-                       ('Recuperar con respaldo', 'BM25 y abstención con umbral', 'Clase SE-594.', 'teal'), ('No repetir efectos', 'Envíos tras caída: 1 con diario y clave', 'Clase SE-596.', 'teal'),
-                       ('Decidir con evidencia', 'Puerta con 400 casos o más para mejoras de 4 puntos', 'Clase SE-597.', 'teal'), ('Contener el daño', '0,00 % de ataques sin canal de salida', 'Clase SE-598.', 'teal')],
+                      [('Elegir el patrón', 'Workflow fijo frente a agente por tipo de solicitud', 'Clase SE-P49-C001.', 'teal'), ('Limitar el contexto', 'Memoria versionada: 95,2 % frente a 40,8 %', 'Clase SE-P49-C005.', 'teal'),
+                       ('Recuperar con respaldo', 'BM25 y abstención con umbral', 'Clase SE-P49-C006.', 'teal'), ('No repetir efectos', 'Envíos tras caída: 1 con diario y clave', 'Clase SE-P49-C008.', 'teal'),
+                       ('Decidir con evidencia', 'Puerta con 400 casos o más para mejoras de 4 puntos', 'Clase SE-P49-C009.', 'teal'), ('Contener el daño', '0,00 % de ataques sin canal de salida', 'Clase SE-P49-C010.', 'teal')],
                       note='Cómo leer la figura: el proyecto no inventa medidas, recompone las de la parte con su caso. Dónde deja de valer: cada medida vale para el experimento que la produjo; recomponerlas no prueba que el sistema completo las conserve.',
                       note_kind='teal', foot='')
 
 FIGURES = {
-    "se-595-protocolo-por-stdio.svg": se511_protocolo_por_stdio,
-    "se-595-integraciones.svg": se511_integraciones,
-    "se-595-descripciones-con-instrucciones.svg": se511_descripciones_con_instrucciones,
-    "se-596-puntos-de-caida.svg": se512_puntos_de_caida,
-    "se-596-tormenta-de-reintentos.svg": se512_tormenta_de_reintentos,
-    "se-596-diario-y-clave.svg": se512_diario_y_clave,
-    "se-597-puerta-de-mejora.svg": se513_puerta_de_mejora,
-    "se-597-juez-y-ruido.svg": se513_juez_y_ruido,
-    "se-597-bucle-de-evals.svg": se513_bucle_de_evals,
-    "se-598-cache-y-costo.svg": se514_cache_y_costo,
-    "se-598-latencia.svg": se514_latencia,
-    "se-598-defensas.svg": se514_defensas,
-    "se-599-selector.svg": se515_selector,
-    "se-599-incidente.svg": se515_incidente,
-    "se-599-escalera.svg": se515_escalera,
-    "se-600-puerta-de-entrada.svg": se516_puerta_de_entrada,
-    "se-600-arquitectura.svg": se516_arquitectura,
-    "se-600-evidencia.svg": se516_evidencia,
+    "se-p49-c007-protocolo-por-stdio.svg": se511_protocolo_por_stdio,
+    "se-p49-c007-integraciones.svg": se511_integraciones,
+    "se-p49-c007-descripciones-con-instrucciones.svg": se511_descripciones_con_instrucciones,
+    "se-p49-c008-puntos-de-caida.svg": se512_puntos_de_caida,
+    "se-p49-c008-tormenta-de-reintentos.svg": se512_tormenta_de_reintentos,
+    "se-p49-c008-diario-y-clave.svg": se512_diario_y_clave,
+    "se-p49-c009-puerta-de-mejora.svg": se513_puerta_de_mejora,
+    "se-p49-c009-juez-y-ruido.svg": se513_juez_y_ruido,
+    "se-p49-c009-bucle-de-evals.svg": se513_bucle_de_evals,
+    "se-p49-c010-cache-y-costo.svg": se514_cache_y_costo,
+    "se-p49-c010-latencia.svg": se514_latencia,
+    "se-p49-c010-defensas.svg": se514_defensas,
+    "se-p49-c011-selector.svg": se515_selector,
+    "se-p49-c011-incidente.svg": se515_incidente,
+    "se-p49-c011-escalera.svg": se515_escalera,
+    "se-p49-c012-puerta-de-entrada.svg": se516_puerta_de_entrada,
+    "se-p49-c012-arquitectura.svg": se516_arquitectura,
+    "se-p49-c012-evidencia.svg": se516_evidencia,
 }

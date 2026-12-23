@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **invariante del flujo** es una propiedad que debe cumplirse sin importar las fallas, por ejemplo que cada entrega tenga exactamente una calificación (`SE-384`). Es la afirmación contra la cual se comprueba un flujo de integración: sin ella, «el flujo funciona» no es algo que se pueda verificar.
+Una **invariante del flujo** es una propiedad que debe cumplirse sin importar las fallas, por ejemplo que cada entrega tenga exactamente una calificación (`SE-P31-C012`). Es la afirmación contra la cual se comprueba un flujo de integración: sin ella, «el flujo funciona» no es algo que se pueda verificar.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un flujo basado en mensajes puede perder, duplicar, retrasar o reordenar. Si no 
 
 ## Cómo funciona
 
-`SE-384` enumera cinco invariantes del flujo de la plataforma de entregas:
+`SE-P31-C012` enumera cinco invariantes del flujo de la plataforma de entregas:
 
 1. **Cada entrega recibida tiene exactamente una calificación** (ni cero ni dos).
 2. **Cada calificación publicada produce como mucho un aviso**, y eventualmente uno.
@@ -24,7 +24,7 @@ La comprobación se hace con **inyección de fallas**: se provocan caídas, dupl
 
 ## Ejemplo
 
-Se inyecta una caída del consumidor a mitad de un lote y reentregas duplicadas. Se comprueba entonces la invariante 1 contando, por cada entrega, cuántas calificaciones hay: debe ser exactamente una. Si aparece una segunda, falta idempotencia en el consumidor. Si hay cero, falta el outbox o la recuperación. Procedimiento de `SE-384`.
+Se inyecta una caída del consumidor a mitad de un lote y reentregas duplicadas. Se comprueba entonces la invariante 1 contando, por cada entrega, cuántas calificaciones hay: debe ser exactamente una. Si aparece una segunda, falta idempotencia en el consumidor. Si hay cero, falta el outbox o la recuperación. Procedimiento de `SE-P31-C012`.
 
 ## Errores y confusiones comunes
 
@@ -35,4 +35,4 @@ Se inyecta una caída del consumidor a mitad de un lote y reentregas duplicadas.
 
 ## Límites y cuándo no aplica
 
-`SE-384` aclara que sus experimentos usan datos sintéticos, sin corredor, red ni concurrencia: el paquete es un texto sintético, el validador se ajustó con los mismos casos que lo evalúan, y las fallas inyectadas y sus tasas son del autor. Las cinco invariantes son las de ese flujo; otro sistema tendrá otras. Una invariante comprobada bajo las fallas que se probaron no garantiza las que no se probaron.
+`SE-P31-C012` aclara que sus experimentos usan datos sintéticos, sin corredor, red ni concurrencia: el paquete es un texto sintético, el validador se ajustó con los mismos casos que lo evalúan, y las fallas inyectadas y sus tasas son del autor. Las cinco invariantes son las de ese flujo; otro sistema tendrá otras. Una invariante comprobada bajo las fallas que se probaron no garantiza las que no se probaron.

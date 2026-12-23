@@ -1,4 +1,4 @@
-"""Figura de ampliación de SE-562: qué detecta un verificador de la ficha de un sistema de IA (datos sintéticos, semilla fija)."""
+"""Figura de ampliación de SE-P46-C010: qué detecta un verificador de la ficha de un sistema de IA (datos sintéticos, semilla fija)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars
@@ -17,4 +17,4 @@ def se466_ficha() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-FIGURES = {"se-562-verificador-de-la-ficha-de-un-sistema-de-ia.svg": se466_ficha}
+FIGURES = {"se-p46-c010-verificador-de-la-ficha-de-un-sistema-de-ia.svg": se466_ficha}

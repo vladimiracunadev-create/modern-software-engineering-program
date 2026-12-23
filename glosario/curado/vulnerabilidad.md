@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **vulnerabilidad** es una debilidad en un sistema que una persona atacante puede aprovechar para vulnerar una propiedad de seguridad (`SE-465`): confidencialidad, integridad o disponibilidad.
+Una **vulnerabilidad** es una debilidad en un sistema que una persona atacante puede aprovechar para vulnerar una propiedad de seguridad (`SE-P38-C009`): confidencialidad, integridad o disponibilidad.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ La palabra se usa para todo, desde un error teórico hasta una brecha explotada;
 
 ## Cómo funciona
 
-`SE-465` trata la gestión: un canal de reporte con responsable y plazo (por ejemplo, un archivo `security.txt`, un buzón con suplentes y acuse automático) y una evaluación que no se reduce al puntaje CVSS. CVSS describe la gravedad técnica de un defecto en abstracto; el riesgo depende además de la exposición, de si hay explotación conocida y del activo afectado. Por eso la clase pide dejar el vector a la vista, calcular el puntaje ambiental y adjuntar evidencia de explotación.
+`SE-P38-C009` trata la gestión: un canal de reporte con responsable y plazo (por ejemplo, un archivo `security.txt`, un buzón con suplentes y acuse automático) y una evaluación que no se reduce al puntaje CVSS. CVSS describe la gravedad técnica de un defecto en abstracto; el riesgo depende además de la exposición, de si hay explotación conocida y del activo afectado. Por eso la clase pide dejar el vector a la vista, calcular el puntaje ambiental y adjuntar evidencia de explotación.
 
 ## Ejemplo
 

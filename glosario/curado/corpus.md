@@ -2,7 +2,7 @@
 
 ## Definición
 
-En pruebas con *fuzzing*, el **corpus** es el conjunto de entradas que un fuzzer conserva y muta (`SE-426`). (En recuperación de información, «corpus» designa el conjunto de documentos indexados; aquí es el de las pruebas.)
+En pruebas con *fuzzing*, el **corpus** es el conjunto de entradas que un fuzzer conserva y muta (`SE-P35-C006`). (En recuperación de información, «corpus» designa el conjunto de documentos indexados; aquí es el de las pruebas.)
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ El corpus es la memoria del fuzzer: cada entrada que descubre nuevo comportamien
 
 ## Cómo funciona
 
-Un fuzzer genera variantes de las entradas del corpus y conserva las que alcanzan código nuevo o provocan fallos. Su trabajo termina en una entrada que falla; lo útil después es **reducirla**, entender la causa y fijarla como prueba. `SE-426` insiste en que una entrada hallada y no convertida en prueba reaparece la próxima vez que alguien cambie el código: la entrada mínima se guarda como caso de regresión, el defecto se corrige y el fuzzer sigue con la entrada original en su corpus.
+Un fuzzer genera variantes de las entradas del corpus y conserva las que alcanzan código nuevo o provocan fallos. Su trabajo termina en una entrada que falla; lo útil después es **reducirla**, entender la causa y fijarla como prueba. `SE-P35-C006` insiste en que una entrada hallada y no convertida en prueba reaparece la próxima vez que alguien cambie el código: la entrada mínima se guarda como caso de regresión, el defecto se corrige y el fuzzer sigue con la entrada original en su corpus.
 
 ## Ejemplo
 

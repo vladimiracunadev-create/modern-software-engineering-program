@@ -1,4 +1,4 @@
-"""SE-475: feature flags y entrega progresiva. Segmentación por huella (real, hashlib), consistencia, combinatoria y deuda de banderas (semilla fija)."""
+"""SE-P39-C007: feature flags y entrega progresiva. Segmentación por huella (real, hashlib), consistencia, combinatoria y deuda de banderas (semilla fija)."""
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
 import hashlib, random, itertools, statistics, math, collections

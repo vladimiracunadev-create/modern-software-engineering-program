@@ -2,11 +2,11 @@
 
 ## Definición
 
-Una **poda** es el descarte de una rama completa del espacio de búsqueda sin explorarla; es **segura** cuando se puede demostrar que esa rama **no contiene ninguna solución válida ni mejor que la ya encontrada**. En `SE-092`: una poda descarta ramas que no pueden mejorar o satisfacer, y debe derivarse de una **cota o restricción necesaria**. La seguridad es la condición que separa una poda de una apuesta: la primera no cambia el resultado del algoritmo, solo su costo.
+Una **poda** es el descarte de una rama completa del espacio de búsqueda sin explorarla; es **segura** cuando se puede demostrar que esa rama **no contiene ninguna solución válida ni mejor que la ya encontrada**. En `SE-P07-C008`: una poda descarta ramas que no pueden mejorar o satisfacer, y debe derivarse de una **cota o restricción necesaria**. La seguridad es la condición que separa una poda de una apuesta: la primera no cambia el resultado del algoritmo, solo su costo.
 
 ## Por qué importa
 
-La búsqueda exhaustiva crece de forma exponencial; sin poda, muchos problemas son inviables, y con una poda mal hecha, el algoritmo termina rápido y devuelve una respuesta incorrecta sin avisar. La decisión que cambia es qué se permite eliminar: solo lo que se puede **justificar**. `SE-092` marca la frontera: una **heurística que parece improbable no es una poda correcta**. Puede usarse para **ordenar** la exploración (probar primero lo prometedor) pero no para **eliminar** sin prueba.
+La búsqueda exhaustiva crece de forma exponencial; sin poda, muchos problemas son inviables, y con una poda mal hecha, el algoritmo termina rápido y devuelve una respuesta incorrecta sin avisar. La decisión que cambia es qué se permite eliminar: solo lo que se puede **justificar**. `SE-P07-C008` marca la frontera: una **heurística que parece improbable no es una poda correcta**. Puede usarse para **ordenar** la exploración (probar primero lo prometedor) pero no para **eliminar** sin prueba.
 
 ## Cómo funciona
 
@@ -17,7 +17,7 @@ Hay dos clases de razonamiento que dan podas seguras:
 
 La heurística, en cambio, es una apuesta («esta rama parece mala»): puede acelerar, pero no ofrece garantía. Usada para ordenar (explorar primero lo mejor) mejora el rendimiento sin riesgo, porque todas las ramas se acaban explorando si hace falta. Usada para eliminar, cambia el resultado.
 
-Para validar, `SE-092` pide **contrastar el conteo de soluciones con la enumeración completa** en un `n` pequeño: si la versión con poda encuentra menos soluciones que la fuerza bruta, la poda eliminó una rama válida.
+Para validar, `SE-P07-C008` pide **contrastar el conteo de soluciones con la enumeración completa** en un `n` pequeño: si la versión con poda encuentra menos soluciones que la fuerza bruta, la poda eliminó una rama válida.
 
 ## Ejemplo
 
@@ -47,4 +47,4 @@ La poda es segura solo por la hipótesis «costos ≥ 0»: con un costo negativo
 
 ## Límites y cuándo no aplica
 
-La exploración exacta puede seguir siendo intratable aunque se pode (`SE-092`): una buena poda reduce el árbol, no cambia su naturaleza exponencial en el peor caso. Si solo se necesita una buena solución y no la óptima, una heurística declarada como tal es honesta y suficiente. Y la poda exige conocer propiedades del problema (monotonía, cotas), que no siempre existen.
+La exploración exacta puede seguir siendo intratable aunque se pode (`SE-P07-C008`): una buena poda reduce el árbol, no cambia su naturaleza exponencial en el peor caso. Si solo se necesita una buena solución y no la óptima, una heurística declarada como tal es honesta y suficiente. Y la poda exige conocer propiedades del problema (monotonía, cotas), que no siempre existen.

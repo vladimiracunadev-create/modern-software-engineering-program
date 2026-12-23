@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **propietario de código** es la persona o el equipo responsable de una ruta del repositorio y a quien se pide revisión cuando cambia (SE-199). Se declara en un archivo `CODEOWNERS` que asocia patrones de ruta con personas o equipos. No debe confundirse con el propietario de un campo de datos ni con la propiedad de archivos en el sentido de permisos del sistema operativo.
+Un **propietario de código** es la persona o el equipo responsable de una ruta del repositorio y a quien se pide revisión cuando cambia (SE-P16-C007). Se declara en un archivo `CODEOWNERS` que asocia patrones de ruta con personas o equipos. No debe confundirse con el propietario de un campo de datos ni con la propiedad de archivos en el sentido de permisos del sistema operativo.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Decide quién debe ver cada cambio. Sin propietarios declarados, la revisión de
 
 ## Cómo funciona
 
-Un archivo CODEOWNERS contiene reglas de la forma «patrón de ruta → propietarios». Cuando un pull request toca una ruta, la plataforma **pide revisión** a los propietarios correspondientes y, si la **protección de rama** lo exige, **requiere su aprobación** antes de fusionar. SE-199 subraya que un propietario es **una responsabilidad, no un privilegio**: debe ser alguien que pueda revisar y que exista (una cuenta o equipo real, activo).
+Un archivo CODEOWNERS contiene reglas de la forma «patrón de ruta → propietarios». Cuando un pull request toca una ruta, la plataforma **pide revisión** a los propietarios correspondientes y, si la **protección de rama** lo exige, **requiere su aprobación** antes de fusionar. SE-P16-C007 subraya que un propietario es **una responsabilidad, no un privilegio**: debe ser alguien que pueda revisar y que exista (una cuenta o equipo real, activo).
 
 Dos propiedades del archivo causan fallos clásicos. Primera, **el orden importa**: cuando varias reglas coinciden con una ruta, gana la última, de modo que lo específico va después de lo general. Si una regla posterior más amplia cubre la ruta, el PR no pide revisión a quien debería. Segunda, **las rutas sin regla no tienen propietario**: la solución es una regla `*` al principio que asigne un propietario por defecto, de modo que ninguna ruta quede sin dueño.
 
@@ -38,4 +38,4 @@ Un PR que toca `migraciones/0007.sql` pide revisión a `@equipo-datos`; uno que 
 
 ## Límites y cuándo no aplica
 
-SE-199 declara que su modelo de coincidencia simplifica el de una plataforma real y que las rutas y equipos son del autor. Si hay un único propietario para todo, el archivo no aporta. Con muy poca gente, exigir aprobación de propietarios puede bloquear el flujo; se combina con relevos y con un indicador de cuántas personas conocen cada ruta.
+SE-P16-C007 declara que su modelo de coincidencia simplifica el de una plataforma real y que las rutas y equipos son del autor. Si hay un único propietario para todo, el archivo no aporta. Con muy poca gente, exigir aprobación de propietarios puede bloquear el flujo; se combina con relevos y con un indicador de cuántas personas conocen cada ruta.

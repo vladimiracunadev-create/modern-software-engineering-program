@@ -1,4 +1,4 @@
-"""Experimentos de ampliación de SE-401 (confianza cero) y SE-404 (software verde).
+"""Experimentos de ampliación de SE-P33-C005 (confianza cero) y SE-P33-C008 (software verde).
 
 Uso: python scripts/experiments_part33_ext.py   (imprime una línea JSON por experimento)
 

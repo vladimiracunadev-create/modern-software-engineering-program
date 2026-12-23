@@ -1,4 +1,4 @@
-"""Figures for SE-085 to SE-090 (values measured or computed with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
+"""Figures for SE-P07-C001 to SE-P07-C006 (values measured or computed with CPython 3.12.9 on Windows 11; Linux 3.12.3 where noted)."""
 from __future__ import annotations
 
 import math
@@ -52,7 +52,7 @@ def bars(title: str, desc: str, items, scale: float, note: str = "", label_w: fl
     return f
 
 
-# ---------------------------------------------------------------- SE-085
+# ---------------------------------------------------------------- SE-P07-C001
 def se085_pop0() -> Fig:
     items = []
     for n, a, b in ((10000, 12.01, 0.68), (20000, 45.12, 1.55), (40000, 233.54, 3.08), (80000, 998.65, 5.92)):
@@ -84,7 +84,7 @@ def se085_vistas() -> Fig:
                         note_kind="coral", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-086
+# ---------------------------------------------------------------- SE-P07-C002
 def se086_prioridad() -> Fig:
     ns = [2000, 4000, 8000, 16000]
     return line_chart("Tres maneras de implementar una cola de prioridad",
@@ -120,7 +120,7 @@ def se086_comparaciones() -> Fig:
                         note_kind="teal", foot="Comparaciones contadas con __lt__ sobre datos aleatorios con semilla fija; no dependen del equipo.")
 
 
-# ---------------------------------------------------------------- SE-087
+# ---------------------------------------------------------------- SE-P07-C003
 def se087_colisiones() -> Fig:
     items = []
     for n, bad, good in ((500, 16.01, 0.39), (1000, 60.44, 0.27), (2000, 227.72, 0.53), (4000, 960.27, 3.48)):
@@ -159,7 +159,7 @@ def se087_clave_mutada() -> Fig:
     return f
 
 
-# ---------------------------------------------------------------- SE-088
+# ---------------------------------------------------------------- SE-P07-C004
 def se088_altura() -> Fig:
     return grouped_bars("Altura de un árbol según el orden de inserción",
                         "Barras agrupadas en escala logarítmica con la altura de un árbol binario de búsqueda para 255, 1000 y 4000 claves: con claves ordenadas la altura es n, con claves aleatorias 17, 26 y 30 y con un árbol AVL 8, 10 y 12, igual a log2 n.",
@@ -191,7 +191,7 @@ def se088_profundidad() -> Fig:
                       note_kind="gold", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-089
+# ---------------------------------------------------------------- SE-P07-C005
 def se089_bfs_dfs() -> Fig:
     return grouped_bars("Rejilla: BFS encuentra el camino más corto, DFS encuentra uno cualquiera",
                         "Barras agrupadas en escala logarítmica con el largo del camino hallado en rejillas de 20, 40 y 80 de lado: la búsqueda en anchura devuelve 38, 78 y 158 pasos, que son los óptimos, y la búsqueda en profundidad 190, 780 y 3160, cinco, diez y veinte veces más largos.",
@@ -224,7 +224,7 @@ def se089_pesos() -> Fig:
                       note_kind="coral", foot="Cuentas deterministas; no dependen del equipo.")
 
 
-# ---------------------------------------------------------------- SE-090
+# ---------------------------------------------------------------- SE-P07-C006
 def se090_comparaciones() -> Fig:
     return heatmap("Comparaciones contadas con 800 elementos",
                    "Mapa de calor con las comparaciones de cuatro algoritmos de ordenación con 800 elementos según la entrada: sorted usa 6655 con datos aleatorios y 799 con ordenados o invertidos; inserción 157 960, 799 y 319 600; mezcla 6695, 3728 y 4048; quicksort con el primer elemento como pivote 16 284, 639 200 y 639 200; las celdas oscuras son las cuadráticas.",
@@ -257,22 +257,22 @@ def se090_trampas() -> Fig:
 
 
 FIGURES = {
-    "se-085-pop0-frente-a-deque.svg": se085_pop0,
-    "se-085-capacidad-y-reserva.svg": se085_capacidad,
-    "se-085-vistas-copias-y-recorridos.svg": se085_vistas,
-    "se-086-colas-de-prioridad.svg": se086_prioridad,
-    "se-086-empates-y-estabilidad.svg": se086_empates,
-    "se-086-comparaciones-del-monticulo.svg": se086_comparaciones,
-    "se-087-colisiones-y-pertenencia.svg": se087_colisiones,
-    "se-087-hash-e-igualdad.svg": se087_sorpresas,
-    "se-087-clave-mutada.svg": se087_clave_mutada,
-    "se-088-altura-segun-el-orden.svg": se088_altura,
-    "se-088-prefijos-trie-y-bisect.svg": se088_prefijos,
-    "se-088-profundidad-y-balanceo.svg": se088_profundidad,
-    "se-089-bfs-frente-a-dfs.svg": se089_bfs_dfs,
-    "se-089-representacion-del-grafo.svg": se089_representacion,
-    "se-089-pesos-negativos-y-visitados.svg": se089_pesos,
-    "se-090-comparaciones-por-algoritmo.svg": se090_comparaciones,
-    "se-090-timsort-y-seleccion.svg": se090_timsort,
-    "se-090-trampas-del-orden.svg": se090_trampas,
+    "se-p07-c001-pop0-frente-a-deque.svg": se085_pop0,
+    "se-p07-c001-capacidad-y-reserva.svg": se085_capacidad,
+    "se-p07-c001-vistas-copias-y-recorridos.svg": se085_vistas,
+    "se-p07-c002-colas-de-prioridad.svg": se086_prioridad,
+    "se-p07-c002-empates-y-estabilidad.svg": se086_empates,
+    "se-p07-c002-comparaciones-del-monticulo.svg": se086_comparaciones,
+    "se-p07-c003-colisiones-y-pertenencia.svg": se087_colisiones,
+    "se-p07-c003-hash-e-igualdad.svg": se087_sorpresas,
+    "se-p07-c003-clave-mutada.svg": se087_clave_mutada,
+    "se-p07-c004-altura-segun-el-orden.svg": se088_altura,
+    "se-p07-c004-prefijos-trie-y-bisect.svg": se088_prefijos,
+    "se-p07-c004-profundidad-y-balanceo.svg": se088_profundidad,
+    "se-p07-c005-bfs-frente-a-dfs.svg": se089_bfs_dfs,
+    "se-p07-c005-representacion-del-grafo.svg": se089_representacion,
+    "se-p07-c005-pesos-negativos-y-visitados.svg": se089_pesos,
+    "se-p07-c006-comparaciones-por-algoritmo.svg": se090_comparaciones,
+    "se-p07-c006-timsort-y-seleccion.svg": se090_timsort,
+    "se-p07-c006-trampas-del-orden.svg": se090_trampas,
 }

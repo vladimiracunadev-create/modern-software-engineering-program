@@ -1,4 +1,4 @@
-"""Experimentos de las clases SE-313 a SE-318 (Parte 26): patrones de diseño y empresariales.
+"""Experimentos de las clases SE-P26-C001 a SE-P26-C006 (Parte 26): patrones de diseño y empresariales.
 
 Uso: python scripts/experiments_part26_a.py [517|518|519|520|521|522]
 
@@ -55,7 +55,7 @@ def max_function_cc(src: str) -> int:
     return max((cyclomatic(f) for f in ast.walk(tree) if isinstance(f, ast.FunctionDef)), default=0)
 
 
-# ----------------------------------------------------------------------------- SE-313
+# ----------------------------------------------------------------------------- SE-P26-C001
 def gen_ifchain(n: int) -> str:
     lines = ["def fee(kind, amount):"]
     for i in range(n):
@@ -76,7 +76,7 @@ def gen_strategy(n: int) -> str:
 
 
 def e517() -> None:
-    print("SE-313 · Criterios para usar un catálogo de patrones (ast, determinista)")
+    print("SE-P26-C001 · Criterios para usar un catálogo de patrones (ast, determinista)")
     print("  n variantes | nodos if/elif | nodos Strategy | CC máx if/elif | CC máx Strategy")
     rows = []
     for n in (2, 3, 4, 6, 8, 12):
@@ -103,7 +103,7 @@ def e517() -> None:
     print("  regla de uso medida: el patrón no gana en tamaño de código en ningún n; gana en complejidad por función y en no tocar lo existente")
 
 
-# ----------------------------------------------------------------------------- SE-314
+# ----------------------------------------------------------------------------- SE-P26-C002
 class ConfigSingleton:
     _inst = None
 
@@ -177,7 +177,7 @@ class Aviso:
 
 
 def e518() -> None:
-    print("SE-314 · GoF creacionales (determinista)")
+    print("SE-P26-C002 · GoF creacionales (determinista)")
     orders = list(itertools.permutations(range(4)))
     bad = 0
     for order in orders:
@@ -245,7 +245,7 @@ def e518() -> None:
     print(f"  Factory con registro: de 5 canales pedidos, {fallos_tempranos} se rechazan al crear (no al enviar)")
 
 
-# ----------------------------------------------------------------------------- SE-315
+# ----------------------------------------------------------------------------- SE-P26-C003
 class Clock:
     def __init__(self):
         self.t = 0.0
@@ -329,7 +329,7 @@ def run_stack(order: str, n=3000, seed=519, per_attempt=80.0, attempts=3):
 
 
 def e519() -> None:
-    print("SE-315 · GoF estructurales (simulación con semilla 519)")
+    print("SE-P26-C003 · GoF estructurales (simulación con semilla 519)")
     for order in ("retry_fuera", "timeout_fuera"):
         ok, p50, p99, calls = run_stack(order)
         print(f"  {order:>14}: éxito {ok * 100:.1f} %, p50 {p50:.0f} ms, p99 {p99:.0f} ms, llamadas al backend por petición {calls:.2f}")
@@ -423,7 +423,7 @@ def e519() -> None:
     print(f"  Proxy perezoso: 1000 proxies creados, objetos pesados construidos al usar solo 37: {len(construidos)}")
 
 
-# ----------------------------------------------------------------------------- SE-316
+# ----------------------------------------------------------------------------- SE-P26-C004
 class Alerta:
     """Aviso con banderas booleanas: el diseño que el patrón State sustituye."""
 
@@ -462,7 +462,7 @@ def ilegal_flags(a: Alerta) -> bool:
 
 
 def e520() -> None:
-    print("SE-316 · GoF conductuales (semilla 520)")
+    print("SE-P26-C004 · GoF conductuales (semilla 520)")
     rng = random.Random(520)
     ilegales_flags = rechazos_state = 0
     n = 10000
@@ -606,7 +606,7 @@ def e520() -> None:
     print(f"  Template Method: esqueleto fijo, pasos variables: Doble(4)={Doble().ejecutar(4)}, Cuadrado(4)={Cuadrado().ejecutar(4)}; validar y formatear escritos una vez")
 
 
-# ----------------------------------------------------------------------------- SE-317
+# ----------------------------------------------------------------------------- SE-P26-C005
 DESIGN_A = textwrap.dedent('''
     class Producto:
         def __init__(self, precio): self.precio = precio
@@ -668,7 +668,7 @@ def totales(src: str):
 
 
 def e521() -> None:
-    print("SE-317 · GRASP y asignación de responsabilidades (ast, determinista)")
+    print("SE-P26-C005 · GRASP y asignación de responsabilidades (ast, determinista)")
     for nombre, src in (("A (la lógica vive en quien la usa)", DESIGN_A), ("B (Experto en información)", DESIGN_B)):
         print(f"  Diseño {nombre}: clases que leen el precio de un colaborador de su colaborador: {chains_outside_self(src)}; resultados (Checkout, Factura): {totales(src)}")
     # el mismo cambio de regla (descuento de 10 % si la cantidad es ≥ 3) hecho en UN solo lugar, el más obvio
@@ -686,7 +686,7 @@ def e521() -> None:
     print(f"  Fabricación pura: total_puro([(10, 2), (5, 3)]) = {total_puro([(10, 2), (5, 3)])}, probada sin base, sin reloj y sin dobles")
 
 
-# ----------------------------------------------------------------------------- SE-318
+# ----------------------------------------------------------------------------- SE-P26-C006
 def crear_bd(n_cursos=20, n_entregas=200):
     con = sqlite3.connect(":memory:")
     con.executescript("""
@@ -713,7 +713,7 @@ class Contador:
 
 
 def e522() -> None:
-    print("SE-318 · Repository, Unit of Work y Active Record (sqlite3 en memoria)")
+    print("SE-P26-C006 · Repository, Unit of Work y Active Record (sqlite3 en memoria)")
     con = crear_bd()
     c = Contador(con)
     filas = con.execute("SELECT id, curso_id, titulo FROM entrega").fetchall()

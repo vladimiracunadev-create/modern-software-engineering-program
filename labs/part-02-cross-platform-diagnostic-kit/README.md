@@ -1,6 +1,6 @@
 # Laboratorio de la Parte 02 — kit de diagnóstico multiplataforma
 
-Este laboratorio integra `SE-025`–`SE-036` mediante una herramienta local pequeña,
+Este laboratorio integra `SE-P02-C001`–`SE-P02-C012` mediante una herramienta local pequeña,
 auditable y deliberadamente limitada. Enseña a distinguir observación, diagnóstico y
 reparación sin convertir una práctica educativa en un agente con autoridad sobre el
 equipo.
@@ -15,12 +15,12 @@ instala paquetes, eleva privilegios o cambia configuración del sistema.
 
 | Clases | Capacidad | Evidencia |
 | --- | --- | --- |
-| `SE-025`–`SE-026` | plataforma, arquitectura, separador, sensibilidad de nombres y enlaces | reporte y `capabilities.json` |
-| `SE-027`–`SE-028` | autoridad limitada, ciclo de vida y códigos de salida | negativas de ownership y códigos 0/2/3 |
-| `SE-029`–`SE-030` | contrato común invocable desde Bash y PowerShell | dos adaptadores mínimos |
-| `SE-031` | precedencia y redacción | argumento > entorno > archivo > default; centinela oculto |
-| `SE-032`–`SE-034` | runtime, procedencia declarada y límites del entorno | versión de Python y matriz CI |
-| `SE-035`–`SE-036` | fallo, diagnóstico, reparación, regresión y limpieza | diez pruebas y secuencia reproducible |
+| `SE-P02-C001`–`SE-P02-C002` | plataforma, arquitectura, separador, sensibilidad de nombres y enlaces | reporte y `capabilities.json` |
+| `SE-P02-C003`–`SE-P02-C004` | autoridad limitada, ciclo de vida y códigos de salida | negativas de ownership y códigos 0/2/3 |
+| `SE-P02-C005`–`SE-P02-C006` | contrato común invocable desde Bash y PowerShell | dos adaptadores mínimos |
+| `SE-P02-C007` | precedencia y redacción | argumento > entorno > archivo > default; centinela oculto |
+| `SE-P02-C008`–`SE-P02-C010` | runtime, procedencia declarada y límites del entorno | versión de Python y matriz CI |
+| `SE-P02-C011`–`SE-P02-C012` | fallo, diagnóstico, reparación, regresión y limpieza | diez pruebas y secuencia reproducible |
 
 La detección de case sensitivity y enlaces crea recursos sintéticos dentro de un
 directorio temporal hijo y los elimina inmediatamente. Un resultado negativo significa

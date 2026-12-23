@@ -1,4 +1,4 @@
-"""Experimento de ampliación de SE-458 (confianza cero): ventana de exposición de una credencial robada.
+"""Experimento de ampliación de SE-P38-C002 (confianza cero): ventana de exposición de una credencial robada.
 
 Modelo sintético con semilla fija, solo biblioteca estándar.
 Uso: python scripts/experiments_part38_ext.py   (imprime una línea JSON)

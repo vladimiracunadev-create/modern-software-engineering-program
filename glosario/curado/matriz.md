@@ -2,7 +2,7 @@
 
 ## Definición
 
-En integración continua, una **matriz** genera un job por cada combinación de valores de varios factores, como sistema operativo, versión del lenguaje y base de datos (`SE-482`).
+En integración continua, una **matriz** genera un job por cada combinación de valores de varios factores, como sistema operativo, versión del lenguaje y base de datos (`SE-P40-C002`).
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ El número de combinaciones es el producto de los niveles: tres sistemas, cuatro
 
 ## Cómo funciona
 
-`SE-482` apoya la decisión en evidencia empírica del NIST: la mayoría de los defectos de configuración dependen de pocos factores a la vez, por lo que la **cobertura de parejas** (cada par de valores aparece al menos una vez) reduce muchísimo el número de jobs sin perder casi detección. Se combinan exclusiones con motivo.
+`SE-P40-C002` apoya la decisión en evidencia empírica del NIST: la mayoría de los defectos de configuración dependen de pocos factores a la vez, por lo que la **cobertura de parejas** (cada par de valores aparece al menos una vez) reduce muchísimo el número de jobs sin perder casi detección. Se combinan exclusiones con motivo.
 
 ## Ejemplo
 

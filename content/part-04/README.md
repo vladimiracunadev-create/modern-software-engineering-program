@@ -51,7 +51,7 @@ sin fingir que todo problema admite una solución óptima o barata.
 
 ### Bloque 1 — Representar el problema y sus obligaciones
 
-#### SE-049 — Descomposición, abstracción y reconocimiento de patrones
+#### SE-P04-C001 — Descomposición, abstracción y reconocimiento de patrones
 
 La petición «diagnostica la petición observable de extremo a extremo» mezcla resultados, síntomas, actores y restricciones. La
 clase descompone por responsabilidades y dependencias, abstrae solo lo que no cambia la
@@ -61,9 +61,9 @@ fallo.
 
 El estudiante produce un árbol de preguntas y contratos de entrada/salida para el modelo de decisión diagnóstica,
 acompañado por un caso que no encaja en el patrón elegido. Esa frontera transforma
-palabras ambiguas en proposiciones que `SE-050` podrá evaluar mediante lógica explícita.
+palabras ambiguas en proposiciones que `SE-P04-C002` podrá evaluar mediante lógica explícita.
 
-#### SE-050 — Lógica proposicional, predicados e inferencia
+#### SE-P04-C002 — Lógica proposicional, predicados e inferencia
 
 Una regla como «si DNS responde, hay red» oculta cuantificadores, alcance y premisas. La
 clase separa proposición, predicado, implicación, equivalencia, necesidad y suficiencia;
@@ -72,10 +72,10 @@ diagnóstico convincente pero inválido.
 
 El modelo de decisión diagnóstica expresa reglas con premisas observables y conclusión limitada. El estudiante
 registra qué evidencia vuelve verdadera cada premisa y cuándo la conclusión no se
-sigue. `SE-051` necesita organizar esas entidades y relaciones sin reducirlas a una
+sigue. `SE-P04-C003` necesita organizar esas entidades y relaciones sin reducirlas a una
 lista lineal.
 
-#### SE-051 — Conjuntos, relaciones, funciones y grafos
+#### SE-P04-C003 — Conjuntos, relaciones, funciones y grafos
 
 Conjuntos responden pertenencia, relaciones conectan elementos, funciones exigen una
 salida determinada por entrada y grafos representan caminos o dependencias. La clase
@@ -84,10 +84,10 @@ disfrazarse de función ni una jerarquía de grafo arbitrario.
 
 El estudiante modela pruebas, síntomas y dependencias del modelo de decisión diagnóstica, identifica nodos y
 aristas con significado y construye consultas pequeñas. El grafo hace visibles ciclos y
-rutas, pero todavía no garantiza que una ejecución preserve propiedades; `SE-052`
+rutas, pero todavía no garantiza que una ejecución preserve propiedades; `SE-P04-C004`
 convierte esas obligaciones en precondiciones, invariantes y poscondiciones.
 
-#### SE-052 — Invariantes, precondiciones y poscondiciones
+#### SE-P04-C004 — Invariantes, precondiciones y poscondiciones
 
 Un algoritmo puede producir una salida plausible mientras viola autorización, pierde
 un caso o corrompe el estado intermedio. La clase distingue lo exigido antes, lo que debe
@@ -96,12 +96,12 @@ conceptos del dominio, no sobre detalles accidentales de una implementación.
 
 El modelo de decisión diagnóstica incorpora invariantes como «solo recomendar pruebas autorizadas» y «cada descarte
 conserva una causa». El estudiante intenta romperlos con ejemplos límite y registra qué
-entrada queda fuera del contrato. `SE-053` mostrará cómo sostener una propiedad cuando
+entrada queda fuera del contrato. `SE-P04-C005` mostrará cómo sostener una propiedad cuando
 el problema y la solución se definen de manera recursiva.
 
 ### Bloque 2 — Demostrar progreso y estimar costo
 
-#### SE-053 — Recursión, inducción y razonamiento estructural
+#### SE-P04-C005 — Recursión, inducción y razonamiento estructural
 
 Una estructura anidada invita a una función recursiva, pero semejanza sintáctica no
 demuestra corrección ni terminación. La clase identifica caso base, reducción y medida
@@ -110,10 +110,10 @@ estructura iterativa explícita.
 
 El estudiante recorre el árbol de hipótesis del modelo de decisión diagnóstica, conserva visitados cuando aparecen
 ciclos y justifica la propiedad por tamaño o estructura. La traza revela progreso y
-profundidad. `SE-054` generaliza ese razonamiento a algoritmos con estados e invariantes
+profundidad. `SE-P04-C006` generaliza ese razonamiento a algoritmos con estados e invariantes
 de bucle.
 
-#### SE-054 — Algoritmos, corrección y terminación
+#### SE-P04-C006 — Algoritmos, corrección y terminación
 
 Un procedimiento termina y puede estar equivocado; también puede preservar una
 propiedad y no avanzar. La clase separa corrección parcial de terminación, formula
@@ -122,10 +122,10 @@ entradas inválidas y resultados incompletos.
 
 El modelo de decisión diagnóstica recibe un algoritmo que selecciona la próxima prueba. El estudiante argumenta
 inicialización, preservación y salida, y construye un caso donde una estrategia ingenua
-cicla. Saber que termina no dice si será utilizable con miles de hipótesis; `SE-055`
+cicla. Saber que termina no dice si será utilizable con miles de hipótesis; `SE-P04-C007`
 estudia crecimiento temporal y espacial.
 
-#### SE-055 — Complejidad temporal y espacial
+#### SE-P04-C007 — Complejidad temporal y espacial
 
 La clase explica costo por operación dominante y tamaño relevante, distingue cotas
 asintóticas de tiempos medidos y recuerda que ocultar memoria auxiliar puede trasladar
@@ -134,10 +134,10 @@ real forman parte de la decisión.
 
 El estudiante cuenta expansiones del modelo de decisión diagnóstica en grafos dispersos y densos, estima tiempo y
 memoria y comprueba tendencias sin atribuirlas a una máquina universal. Cuando el costo
-exacto excede el presupuesto, `SE-056` introduce heurísticas y aproximaciones con una
+exacto excede el presupuesto, `SE-P04-C008` introduce heurísticas y aproximaciones con una
 declaración honesta de calidad.
 
-#### SE-056 — Heurísticas, aproximación y límites computacionales
+#### SE-P04-C008 — Heurísticas, aproximación y límites computacionales
 
 Una heurística orienta búsqueda pero no promete óptimo; un algoritmo de aproximación
 puede ofrecer una cota bajo condiciones precisas. La clase evita llamar «inteligente» a
@@ -146,12 +146,12 @@ del presupuesto disponible.
 
 El modelo de decisión diagnóstica prioriza hipótesis por costo, poder discriminante y riesgo. El estudiante compara
 la decisión con una referencia pequeña donde el óptimo sí es calculable y declara cuándo
-la garantía desaparece. `SE-057` necesita representar cómo cambian hipótesis y pruebas a
+la garantía desaparece. `SE-P04-C009` necesita representar cómo cambian hipótesis y pruebas a
 lo largo del tiempo.
 
 ### Bloque 3 — Modelar cambio y diagnosticar sistemáticamente
 
-#### SE-057 — Modelado de estado, transiciones y eventos
+#### SE-P04-C009 — Modelado de estado, transiciones y eventos
 
 Estado resume información relevante; evento informa que algo ocurrió; transición cambia
 el estado si se cumple una guarda. La clase separa esos papeles y detecta estados
@@ -160,9 +160,9 @@ que el modelo cubra concurrencia o pérdida.
 
 El estudiante modela el ciclo de una hipótesis en el modelo de decisión diagnóstica —propuesta, comprobada,
 descartada o inconclusa— y ensaya secuencias normales y fuera de orden. Ese historial
-permite que `SE-058` organice la investigación por predicciones y primera divergencia.
+permite que `SE-P04-C010` organice la investigación por predicciones y primera divergencia.
 
-#### SE-058 — Resolución sistemática y registro de hipótesis
+#### SE-P04-C010 — Resolución sistemática y registro de hipótesis
 
 Probar comandos hasta que el síntoma desaparezca produce una reparación sin explicación.
 La clase construye hipótesis rivales, predicciones discriminantes, costo de prueba y
@@ -171,10 +171,10 @@ observado dejan de coincidir.
 
 El modelo de decisión diagnóstica conserva hechos, interpretaciones, alternativas y próxima prueba. El estudiante
 debe poder explicar por qué una observación aumenta o reduce plausibilidad sin convertir
-ausencia de evidencia en refutación. `SE-059` aplica todo el marco a una solicitud que
+ausencia de evidencia en refutación. `SE-P04-C011` aplica todo el marco a una solicitud que
 aún no viene limpia ni formalizada.
 
-#### SE-059 — Taller: descomponer un problema ambiguo
+#### SE-P04-C011 — Taller: descomponer un problema ambiguo
 
 El taller entrega síntomas contradictorios, intereses distintos y datos incompletos.
 Antes de diseñar un algoritmo, el estudiante negocia vocabulario, resultado, frontera,
@@ -183,10 +183,10 @@ contraejemplo que revele qué información perdería cada una.
 
 La entrega incluye mapa del problema, reglas, invariantes, estados, estrategia y plan de
 validación, con decisiones pendientes claramente marcadas. Una revisión adversarial
-intenta encontrar ambigüedad o no terminación. `SE-060` convierte esa investigación en
+intenta encontrar ambigüedad o no terminación. `SE-P04-C012` convierte esa investigación en
 una especificación implementable y verificable.
 
-#### SE-060 — Proyecto: especificación y solución contrastable
+#### SE-P04-C012 — Proyecto: especificación y solución contrastable
 
 El proyecto final define el modelo de decisión diagnóstica sin depender de la explicación oral de quien lo diseñó.
 La especificación cubre entradas, salidas, errores, propiedades, algoritmo, presupuesto
@@ -201,18 +201,18 @@ programa modular, probado y mantenible.
 
 | Clase | Núcleo | Aporte acumulativo al modelo de decisión diagnóstica |
 |---|---|---|
-| [SE-049](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-049-descomposicion-abstraccion-y-reconocimiento-de-patrones/) | Descomposición, abstracción y reconocimiento de patrones | Separa el problema en resultados y contratos |
-| [SE-050](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-050-logica-proposicional-predicados-e-inferencia/) | Lógica proposicional, predicados e inferencia | Hace explícitas premisas e inferencias |
-| [SE-051](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-051-conjuntos-relaciones-funciones-y-grafos/) | Conjuntos, relaciones, funciones y grafos | Elige estructuras para pertenencia, relación y camino |
-| [SE-052](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-052-invariantes-precondiciones-y-poscondiciones/) | Invariantes, precondiciones y poscondiciones | Protege propiedades antes, durante y después |
-| [SE-053](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-053-recursion-induccion-y-razonamiento-estructural/) | Recursión, inducción y razonamiento estructural | Razona sobre repetición estructural |
-| [SE-054](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-054-algoritmos-correccion-y-terminacion/) | Algoritmos, corrección y terminación | Demuestra resultado y terminación |
-| [SE-055](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-055-complejidad-temporal-y-espacial/) | Complejidad temporal y espacial | Predice crecimiento de recursos |
-| [SE-056](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-056-heuristicas-aproximacion-y-limites-computacionales/) | Heurísticas, aproximación y límites computacionales | Declara calidad cuando no puede optimizar |
-| [SE-057](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-057-modelado-de-estado-transiciones-y-eventos/) | Modelado de estado, transiciones y eventos | Modela eventos, guardas y progreso |
-| [SE-058](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-058-resolucion-sistematica-y-registro-de-hipotesis/) | Resolución sistemática y registro de hipótesis | Ordena hipótesis y pruebas |
-| [SE-059](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-059-taller-descomponer-un-problema-ambiguo/) | Taller: descomponer un problema ambiguo | Reduce una petición ambigua |
-| [SE-060](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-060-proyecto-especificacion-y-solucion-contrastable/) | Proyecto: especificación y solución contrastable | Entrega una especificación contrastable |
+| [SE-P04-C001](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c001-descomposicion-abstraccion-y-reconocimiento-de-patrones/) | Descomposición, abstracción y reconocimiento de patrones | Separa el problema en resultados y contratos |
+| [SE-P04-C002](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c002-logica-proposicional-predicados-e-inferencia/) | Lógica proposicional, predicados e inferencia | Hace explícitas premisas e inferencias |
+| [SE-P04-C003](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c003-conjuntos-relaciones-funciones-y-grafos/) | Conjuntos, relaciones, funciones y grafos | Elige estructuras para pertenencia, relación y camino |
+| [SE-P04-C004](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c004-invariantes-precondiciones-y-poscondiciones/) | Invariantes, precondiciones y poscondiciones | Protege propiedades antes, durante y después |
+| [SE-P04-C005](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c005-recursion-induccion-y-razonamiento-estructural/) | Recursión, inducción y razonamiento estructural | Razona sobre repetición estructural |
+| [SE-P04-C006](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c006-algoritmos-correccion-y-terminacion/) | Algoritmos, corrección y terminación | Demuestra resultado y terminación |
+| [SE-P04-C007](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c007-complejidad-temporal-y-espacial/) | Complejidad temporal y espacial | Predice crecimiento de recursos |
+| [SE-P04-C008](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c008-heuristicas-aproximacion-y-limites-computacionales/) | Heurísticas, aproximación y límites computacionales | Declara calidad cuando no puede optimizar |
+| [SE-P04-C009](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c009-modelado-de-estado-transiciones-y-eventos/) | Modelado de estado, transiciones y eventos | Modela eventos, guardas y progreso |
+| [SE-P04-C010](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c010-resolucion-sistematica-y-registro-de-hipotesis/) | Resolución sistemática y registro de hipótesis | Ordena hipótesis y pruebas |
+| [SE-P04-C011](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/) | Taller: descomponer un problema ambiguo | Reduce una petición ambigua |
+| [SE-P04-C012](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c012-proyecto-especificacion-y-solucion-contrastable/) | Proyecto: especificación y solución contrastable | Entrega una especificación contrastable |
 
 ## Hilo pedagógico
 

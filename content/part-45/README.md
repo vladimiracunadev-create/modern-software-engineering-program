@@ -8,7 +8,7 @@ La Parte 47 enseñó a especificar, delegar y detener a un agente. La pregunta c
 
 ## Antes del recorrido clase por clase
 
-Esta parte no enseña una herramienta ni defiende una escuela. Enseña a leer una metodología como un **oráculo con un costo y un punto ciego**: qué cosa decide que el resultado es correcto, qué defectos no ve y cuándo se ejecuta. Compara cinco oráculos sobre el mismo núcleo y 18 defectos sembrados (`SE-541`), reconstruye el ciclo rojo-verde-refactor paso a paso (`SE-542`), mide el costo de acoplar las pruebas a la implementación en dos estilos (`SE-543`), ejecuta escenarios en lenguaje de negocio (`SE-544`) y compara conjuntos de ejemplos de aceptación (`SE-545`), mide una palabra con tres sentidos y una traducción entre contextos (`SE-546`), compara tres detectores de cambios de un proveedor (`SE-547`), comprueba la deriva entre una especificación y su código (`SE-548`), simula la puerta de una evaluación con ruido (`SE-549`) y evalúa un historial de Git contra un flujo para agentes (`SE-550`). Después aplica cinco metodologías al mismo cambio (`SE-551`) y escribe una política de equipo (`SE-552`).
+Esta parte no enseña una herramienta ni defiende una escuela. Enseña a leer una metodología como un **oráculo con un costo y un punto ciego**: qué cosa decide que el resultado es correcto, qué defectos no ve y cuándo se ejecuta. Compara cinco oráculos sobre el mismo núcleo y 18 defectos sembrados (`SE-P45-C001`), reconstruye el ciclo rojo-verde-refactor paso a paso (`SE-P45-C002`), mide el costo de acoplar las pruebas a la implementación en dos estilos (`SE-P45-C003`), ejecuta escenarios en lenguaje de negocio (`SE-P45-C004`) y compara conjuntos de ejemplos de aceptación (`SE-P45-C005`), mide una palabra con tres sentidos y una traducción entre contextos (`SE-P45-C006`), compara tres detectores de cambios de un proveedor (`SE-P45-C007`), comprueba la deriva entre una especificación y su código (`SE-P45-C008`), simula la puerta de una evaluación con ruido (`SE-P45-C009`) y evalúa un historial de Git contra un flujo para agentes (`SE-P45-C010`). Después aplica cinco metodologías al mismo cambio (`SE-P45-C011`) y escribe una política de equipo (`SE-P45-C012`).
 
 ```mermaid
 flowchart LR
@@ -43,12 +43,12 @@ Podrás aplicar cinco metodologías al mismo cambio con los mismos mutantes, rec
 - [Parte 12 — Ingeniería de requisitos](../../classes/part-12-ingenieria-de-requisitos/): criterios de aceptación y ambigüedad.
 - [Parte 13 — Especificaciones, contratos y modelos](../../classes/part-13-especificaciones-contratos-y-modelos/): ejemplos de especificación y contratos de API.
 - [Parte 25 — Diseño, patrones y refactorización](../../classes/part-25-diseno-patrones-y-refactorizacion/): costuras, inyección de dependencias y refactor con red de seguridad.
-- [Parte 27 — Arquitectura de software y dominio](../../classes/part-27-arquitectura-de-software-y-dominio/): DDD estratégico y táctico (`SE-329`).
+- [Parte 27 — Arquitectura de software y dominio](../../classes/part-27-arquitectura-de-software-y-dominio/): DDD estratégico y táctico (`SE-P27-C005`).
 - [Parte 35 — Estrategia y técnicas de prueba](../../classes/part-35-estrategia-y-tecnicas-de-prueba/): análisis de valores límite, dobles de prueba y mutación.
 - [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): riesgo y escenarios de calidad.
 - [Parte 46 — Desarrollo de software asistido por IA](../../classes/part-46-desarrollo-de-software-asistido-por-ia/): evaluaciones de asistentes.
 - [Parte 47 — SPEC, agentes y ciclo de vida agentic](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/): especificación durable, agentes y ciclo agentic.
-- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar, y la clase `SE-550` además requiere Git instalado.
+- Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar, y la clase `SE-P45-C010` además requiere Git instalado.
 
 ## Bloques y progresión
 
@@ -61,11 +61,11 @@ Podrás aplicar cinco metodologías al mismo cambio con los mismos mutantes, rec
 
 Las figuras y los ejemplos de esta parte usan experimentos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2; los recuentos son idénticos en ambos sistemas y los tiempos de reloj varían entre equipos. **No se invocó ningún modelo de lenguaje, no se ejecutó ninguna herramienta de agentes de terceros (Gentle AI, Spec Kit, Kiro, OpenSpec, Tessl, Pact, Cucumber) y no se evaluó ningún producto real.** Lo que se ejecutó es código propio de la parte, con la biblioteca estándar.
 
-Los experimentos son: un núcleo de 20 líneas con 20 variantes (18 que cambian el comportamiento y 2 equivalentes) y cinco oráculos, de los que el caso feliz mata 7, las ocho pruebas de ejemplo 15, los escenarios 17, el contrato 13 y el modelo de referencia 18 de 18 (`SE-541`); un ciclo de ocho versiones sucesivas con la curva de mutantes muertos 1, 6, 8, 9, 9, 11, 14 y 15 y tres pruebas guiadas por los sobrevivientes que llevan a 18 de 18 (`SE-542`); dos suites sobre el mismo servicio con cuatro refactores, un cambio de contrato y seis defectos (`SE-543`); nueve escenarios con 32 pasos y 10 definiciones de paso, que matan 15 de 18 (`SE-544`); cuatro conjuntos de ejemplos de 5, 12, 20 y 144 casos que matan 10, 11, 8 y 17 de 18 (`SE-545`); un recuento léxico de 4 249 frases sobre «entrega» en las Partes 00–22, 24–25, 27, 29, 31–33, 35–36, 38–41, 43–44 y 46–47 y una traducción de ocho entregas (`SE-546`).
+Los experimentos son: un núcleo de 20 líneas con 20 variantes (18 que cambian el comportamiento y 2 equivalentes) y cinco oráculos, de los que el caso feliz mata 7, las ocho pruebas de ejemplo 15, los escenarios 17, el contrato 13 y el modelo de referencia 18 de 18 (`SE-P45-C001`); un ciclo de ocho versiones sucesivas con la curva de mutantes muertos 1, 6, 8, 9, 9, 11, 14 y 15 y tres pruebas guiadas por los sobrevivientes que llevan a 18 de 18 (`SE-P45-C002`); dos suites sobre el mismo servicio con cuatro refactores, un cambio de contrato y seis defectos (`SE-P45-C003`); nueve escenarios con 32 pasos y 10 definiciones de paso, que matan 15 de 18 (`SE-P45-C004`); cuatro conjuntos de ejemplos de 5, 12, 20 y 144 casos que matan 10, 11, 8 y 17 de 18 (`SE-P45-C005`); un recuento léxico de 4 249 frases sobre «entrega» en las Partes 00–22, 24–25, 27, 29, 31–33, 35–36, 38–41, 43–44 y 46–47 y una traducción de ocho entregas (`SE-P45-C006`).
 
-Siguen una ejecución con y sin `-O` en dos procesos reales y doce cambios de un proveedor evaluados con tres detectores (`SE-547`); un generador de código desde una especificación y diez derivas inyectadas, de las que se detectan 9 (`SE-548`); una simulación con 4 000 repeticiones por celda de una puerta de evaluación con 20 a 1 600 casos y 1 o 3 repeticiones (`SE-549`); dos historiales de Git reales creados en un directorio temporal y evaluados con tres reglas (`SE-550`); la comparación de cinco metodologías sobre siete silencios mal hechos (`SE-551`); y una simulación de cinco políticas sobre 300 cambios sintéticos (`SE-552`).
+Siguen una ejecución con y sin `-O` en dos procesos reales y doce cambios de un proveedor evaluados con tres detectores (`SE-P45-C007`); un generador de código desde una especificación y diez derivas inyectadas, de las que se detectan 9 (`SE-P45-C008`); una simulación con 4 000 repeticiones por celda de una puerta de evaluación con 20 a 1 600 casos y 1 o 3 repeticiones (`SE-P45-C009`); dos historiales de Git reales creados en un directorio temporal y evaluados con tres reglas (`SE-P45-C010`); la comparación de cinco metodologías sobre siete silencios mal hechos (`SE-P45-C011`); y una simulación de cinco políticas sobre 300 cambios sintéticos (`SE-P45-C012`).
 
-Los parámetros (los 20 mutantes, los artefactos de cada metodología, los escenarios, los doce cambios del proveedor, las diez derivas, las probabilidades de acierto de la evaluación, los dos historiales de Git, los costos y las probabilidades de la simulación de políticas) son construcciones del autor. Ninguna cifra es una tasa de defectos real, y la simulación de `SE-549` y la de `SE-552` son modelos con supuestos declarados: solo las tasas de detección de la segunda proceden de un experimento real. La clasificación de «entrega» de `SE-546` usa reglas léxicas burdas que dejan sin sentido reconocible el 83 % de las frases.
+Los parámetros (los 20 mutantes, los artefactos de cada metodología, los escenarios, los doce cambios del proveedor, las diez derivas, las probabilidades de acierto de la evaluación, los dos historiales de Git, los costos y las probabilidades de la simulación de políticas) son construcciones del autor. Ninguna cifra es una tasa de defectos real, y la simulación de `SE-P45-C009` y la de `SE-P45-C012` son modelos con supuestos declarados: solo las tasas de detección de la segunda proceden de un experimento real. La clasificación de «entrega» de `SE-P45-C006` usa reglas léxicas burdas que dejan sin sentido reconocible el 83 % de las frases.
 
 Lo que **no se hizo**: no se midió ningún equipo, productividad, esfuerzo humano ni mantenimiento; no se evaluó el efecto de ninguna metodología en la calidad del diseño; no se comparó ODD con SDD más allá de su documentación; no se ejecutó Gentle AI ni ninguna herramienta; y la afirmación de que TDD mejora el diseño no se midió ni se defiende. Las afirmaciones sobre metodologías se atribuyen a sus fuentes y se tratan como descripciones, no como resultados. Una revisión editorial humana independiente de la parte sigue pendiente.
 
@@ -75,79 +75,79 @@ Lo que **no se hizo**: no se midió ningún equipo, productividad, esfuerzo huma
 
 ### Bloque 1 — Elegir y construir con pruebas
 
-#### SE-541 — Mapa de metodologías: qué decide cada una y cómo elegir
+#### SE-P45-C001 — Mapa de metodologías: qué decide cada una y cómo elegir
 
 Una metodología es un oráculo con un costo y un punto ciego. La clase ejecuta cinco oráculos sobre 18 defectos sembrados, mira qué deja vivo cada uno y muestra que las parejas de naturaleza distinta cubren lo que uno solo no ve.
 
-El estudiante entrega el mapa de las ocho metodologías con pregunta, oráculo y punto ciego. `SE-542` reconstruye el ciclo de TDD.
+El estudiante entrega el mapa de las ocho metodologías con pregunta, oráculo y punto ciego. `SE-P45-C002` reconstruye el ciclo de TDD.
 
-#### SE-542 — TDD: ciclo rojo-verde-refactor y diseño emergente
+#### SE-P45-C002 — TDD: ciclo rojo-verde-refactor y diseño emergente
 
 Una prueba que nunca falló no tiene información. La clase reconstruye ocho pasos, comprueba el rojo y el verde de cada uno, mide la curva de mutantes muertos y usa los tres sobrevivientes para escribir las pruebas que faltan.
 
-El estudiante entrega el registro del ciclo con la evidencia de cada rojo. `SE-543` compara los dos estilos de prueba.
+El estudiante entrega el registro del ciclo con la evidencia de cada rojo. `SE-P45-C003` compara los dos estilos de prueba.
 
-#### SE-543 — TDD en la práctica: escuelas de Londres y clásica, y sus límites
+#### SE-P45-C003 — TDD en la práctica: escuelas de Londres y clásica, y sus límites
 
 La diferencia entre estilos aparece cuando el interior cambia sin cambiar el resultado. La clase aplica cuatro refactores, un cambio de contrato y seis defectos a dos suites del mismo servicio.
 
-El estudiante entrega las dos suites y una regla de doble por colaborador. `SE-544` pasa de las pruebas a la conversación.
+El estudiante entrega las dos suites y una regla de doble por colaborador. `SE-P45-C004` pasa de las pruebas a la conversación.
 
 ### Bloque 2 — Acordar el qué y con qué palabras
 
-#### SE-544 — BDD: ejemplos, conversación y lenguaje compartido
+#### SE-P45-C004 — BDD: ejemplos, conversación y lenguaje compartido
 
 BDD es descubrimiento, formulación y automatización; la herramienta es solo la tercera. La clase ejecuta nueve escenarios, mide la contribución de cada uno y encuentra los que no afirman nada.
 
-El estudiante entrega una sesión de descubrimiento y sus escenarios medidos. `SE-545` trata qué ejemplos elegir.
+El estudiante entrega una sesión de descubrimiento y sus escenarios medidos. `SE-P45-C005` trata qué ejemplos elegir.
 
-#### SE-545 — ATDD y Specification by Example: aceptación ejecutable
+#### SE-P45-C005 — ATDD y Specification by Example: aceptación ejecutable
 
 Más ejemplos no es mejor si no varían las dimensiones del problema. La clase compara cuatro conjuntos de ejemplos y explica por qué uno de 144 deja vivo un mutante que un ejemplo bien elegido mataría.
 
-El estudiante entrega la tabla de dimensiones de una regla suya y un conjunto de ejemplos medido. `SE-546` trata las palabras de esos ejemplos.
+El estudiante entrega la tabla de dimensiones de una regla suya y un conjunto de ejemplos medido. `SE-P45-C006` trata las palabras de esos ejemplos.
 
-#### SE-546 — DDD como lenguaje ubicuo y contexto para agentes
+#### SE-P45-C006 — DDD como lenguaje ubicuo y contexto para agentes
 
 Una palabra con varios sentidos sin frontera produce errores silenciosos. La clase cuenta los sentidos de «entrega» en el corpus del programa y prueba que sin traducción entre contextos el servicio no envía ningún aviso.
 
-El estudiante entrega un glosario, un mapa de contextos y la prueba de la frontera. `SE-547` trata lo que se promete en cada frontera.
+El estudiante entrega un glosario, un mapa de contextos y la prueba de la frontera. `SE-P45-C007` trata lo que se promete en cada frontera.
 
 ### Bloque 3 — Prometer, mantener y medir
 
-#### SE-547 — Diseño por contrato y pruebas de contrato como oráculo
+#### SE-P45-C007 — Diseño por contrato y pruebas de contrato como oráculo
 
 Una aserción puede desaparecer en producción y una alerta falsa enseña a ignorar. La clase ejecuta una precondición con y sin `-O` y compara tres detectores de cambios de un proveedor sobre doce cambios.
 
-El estudiante entrega el contrato mínimo de un consumidor suyo. `SE-548` lleva la idea de contrato a la especificación.
+El estudiante entrega el contrato mínimo de un consumidor suyo. `SE-P45-C008` lleva la idea de contrato a la especificación.
 
-#### SE-548 — SDD: spec-first, spec-anchored y spec-as-source
+#### SE-P45-C008 — SDD: spec-first, spec-anchored y spec-as-source
 
 La deriva se desplaza hacia lo que la máquina no sabe comprobar. La clase genera código desde una especificación y mide qué derivas ve un comprobador mecánico y cuál no.
 
-El estudiante entrega una especificación legible por máquina con su comprobador. `SE-549` pasa a los componentes probabilísticos.
+El estudiante entrega una especificación legible por máquina con su comprobador. `SE-P45-C009` pasa a los componentes probabilísticos.
 
-#### SE-549 — EDD: evaluaciones como especificación y puerta de release
+#### SE-P45-C009 — EDD: evaluaciones como especificación y puerta de release
 
 Una evaluación es un instrumento con ruido. La clase simula una puerta con 20 a 1 600 casos y 1 o 3 repeticiones y muestra que con 100 casos y una corrida más de una de cada cuatro regresiones de 5 puntos pasa.
 
-El estudiante entrega una puerta con umbral, margen y zona de duda. `SE-550` trata un flujo de trabajo para agentes.
+El estudiante entrega una puerta con umbral, margen y zona de duda. `SE-P45-C010` trata un flujo de trabajo para agentes.
 
-#### SE-550 — ODD: desarrollo orgánico y su contraste con SDD
+#### SE-P45-C010 — ODD: desarrollo orgánico y su contraste con SDD
 
 Un flujo documentado no es evidencia de efectividad; su forma sí se puede comprobar. La clase evalúa dos historiales de Git reales contra tres reglas y contrasta ODD con SDD con sus evidencias declaradas.
 
-El estudiante entrega un documento de tarea y un comprobador de dos reglas. `SE-551` compara las metodologías sobre un cambio.
+El estudiante entrega un documento de tarea y un comprobador de dos reglas. `SE-P45-C011` compara las metodologías sobre un cambio.
 
 ### Bloque 4 — Aplicar e integrar
 
-#### SE-551 — Taller: un mismo cambio con cinco metodologías
+#### SE-P45-C011 — Taller: un mismo cambio con cinco metodologías
 
 El mismo cambio con cinco artefactos y la misma medida. El modelo ejecutable mata los siete silencios mal hechos y el contrato tres; lo que importa es qué deja vivo cada uno y por qué.
 
-El estudiante entrega la comparación de sus cinco artefactos y una combinación justificada. `SE-552` la convierte en política.
+El estudiante entrega la comparación de sus cinco artefactos y una combinación justificada. `SE-P45-C012` la convierte en política.
 
-#### SE-552 — Proyecto: política metodológica de equipo con evidencia
+#### SE-P45-C012 — Proyecto: política metodológica de equipo con evidencia
 
 Una política asigna menos evidencia a lo de bajo riesgo y más a lo de alto, y reconoce los cambios sin reglas deterministas. La clase simula cinco políticas sobre 300 cambios y escribe la del equipo con excepciones y revisión.
 
@@ -157,18 +157,18 @@ El estudiante entrega la política con su clasificación, su tabla de evidencia 
 
 | Clase | Núcleo profesional | Aporte acumulativo |
 |---|---|---|
-| [SE-541](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-541-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/) | Mapa de metodologías: qué decide cada una y cómo elegir | Entrega el mapa de las ocho metodologías con pregunta, oráculo y punto ciego |
-| [SE-542](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-542-tdd-ciclo-rojo-verde-refactor-y-diseno-emergente/) | TDD: ciclo rojo-verde-refactor y diseño emergente | Entrega el registro del ciclo con la evidencia de cada rojo |
-| [SE-543](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-543-tdd-en-la-practica-escuelas-de-londres-y-clasica-y-sus-limites/) | TDD en la práctica: escuelas de Londres y clásica, y sus límites | Entrega las dos suites y una regla de doble por colaborador |
-| [SE-544](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-544-bdd-ejemplos-conversacion-y-lenguaje-compartido/) | BDD: ejemplos, conversación y lenguaje compartido | Entrega una sesión de descubrimiento y sus escenarios medidos |
-| [SE-545](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-545-atdd-y-specification-by-example-aceptacion-ejecutable/) | ATDD y Specification by Example: aceptación ejecutable | Entrega la tabla de dimensiones de una regla suya y un conjunto de ejemplos medido |
-| [SE-546](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/) | DDD como lenguaje ubicuo y contexto para agentes | Entrega un glosario, un mapa de contextos y la prueba de la frontera |
-| [SE-547](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-547-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/) | Diseño por contrato y pruebas de contrato como oráculo | Entrega el contrato mínimo de un consumidor suyo |
-| [SE-548](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/) | SDD: spec-first, spec-anchored y spec-as-source | Entrega una especificación legible por máquina con su comprobador |
-| [SE-549](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-549-edd-evaluaciones-como-especificacion-y-puerta-de-release/) | EDD: evaluaciones como especificación y puerta de release | Entrega una puerta con umbral, margen y zona de duda |
-| [SE-550](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-550-odd-desarrollo-organico-y-su-contraste-con-sdd/) | ODD: desarrollo orgánico y su contraste con SDD | Entrega un documento de tarea y un comprobador de dos reglas |
-| [SE-551](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-551-taller-un-mismo-cambio-con-cinco-metodologias/) | Taller: un mismo cambio con cinco metodologías | Entrega la comparación de sus cinco artefactos y una combinación justificada |
-| [SE-552](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-552-proyecto-politica-metodologica-de-equipo-con-evidencia/) | Proyecto: política metodológica de equipo con evidencia | Entrega la política con su clasificación, su tabla de evidencia y su métrica de revisión |
+| [SE-P45-C001](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/) | Mapa de metodologías: qué decide cada una y cómo elegir | Entrega el mapa de las ocho metodologías con pregunta, oráculo y punto ciego |
+| [SE-P45-C002](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c002-tdd-ciclo-rojo-verde-refactor-y-diseno-emergente/) | TDD: ciclo rojo-verde-refactor y diseño emergente | Entrega el registro del ciclo con la evidencia de cada rojo |
+| [SE-P45-C003](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c003-tdd-en-la-practica-escuelas-de-londres-y-clasica-y-sus-limites/) | TDD en la práctica: escuelas de Londres y clásica, y sus límites | Entrega las dos suites y una regla de doble por colaborador |
+| [SE-P45-C004](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c004-bdd-ejemplos-conversacion-y-lenguaje-compartido/) | BDD: ejemplos, conversación y lenguaje compartido | Entrega una sesión de descubrimiento y sus escenarios medidos |
+| [SE-P45-C005](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c005-atdd-y-specification-by-example-aceptacion-ejecutable/) | ATDD y Specification by Example: aceptación ejecutable | Entrega la tabla de dimensiones de una regla suya y un conjunto de ejemplos medido |
+| [SE-P45-C006](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/) | DDD como lenguaje ubicuo y contexto para agentes | Entrega un glosario, un mapa de contextos y la prueba de la frontera |
+| [SE-P45-C007](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c007-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/) | Diseño por contrato y pruebas de contrato como oráculo | Entrega el contrato mínimo de un consumidor suyo |
+| [SE-P45-C008](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c008-sdd-spec-first-spec-anchored-y-spec-as-source/) | SDD: spec-first, spec-anchored y spec-as-source | Entrega una especificación legible por máquina con su comprobador |
+| [SE-P45-C009](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c009-edd-evaluaciones-como-especificacion-y-puerta-de-release/) | EDD: evaluaciones como especificación y puerta de release | Entrega una puerta con umbral, margen y zona de duda |
+| [SE-P45-C010](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c010-odd-desarrollo-organico-y-su-contraste-con-sdd/) | ODD: desarrollo orgánico y su contraste con SDD | Entrega un documento de tarea y un comprobador de dos reglas |
+| [SE-P45-C011](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c011-taller-un-mismo-cambio-con-cinco-metodologias/) | Taller: un mismo cambio con cinco metodologías | Entrega la comparación de sus cinco artefactos y una combinación justificada |
+| [SE-P45-C012](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c012-proyecto-politica-metodologica-de-equipo-con-evidencia/) | Proyecto: política metodológica de equipo con evidencia | Entrega la política con su clasificación, su tabla de evidencia y su métrica de revisión |
 
 ## Fuentes
 

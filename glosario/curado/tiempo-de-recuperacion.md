@@ -2,7 +2,7 @@
 
 ## Definición
 
-En las métricas de entrega, el **tiempo de recuperación** es el tiempo que tarda en restaurarse el servicio tras un despliegue fallido (`SE-490`). No se debe confundir con el MTTR de la ingeniería de fiabilidad en general ni con los objetivos de recuperación de desastres (RTO), de otra clase.
+En las métricas de entrega, el **tiempo de recuperación** es el tiempo que tarda en restaurarse el servicio tras un despliegue fallido (`SE-P40-C010`). No se debe confundir con el MTTR de la ingeniería de fiabilidad en general ni con los objetivos de recuperación de desastres (RTO), de otra clase.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Es una de las métricas de DORA y mide cuánto dura el daño cuando un cambio fa
 
 ## Cómo funciona
 
-La guía de DORA agrupa las métricas en dos dimensiones. El **rendimiento** describe la velocidad con que los cambios llegan a producción: plazo de los cambios (desde la confirmación hasta producción), frecuencia de despliegue y tiempo de recuperación. La **inestabilidad** describe la calidad: la tasa de fallos de los cambios y la tasa de retrabajo. `SE-490` insiste en que cada definición se escriba y versione, porque dos equipos con definiciones distintas reportan números no comparables.
+La guía de DORA agrupa las métricas en dos dimensiones. El **rendimiento** describe la velocidad con que los cambios llegan a producción: plazo de los cambios (desde la confirmación hasta producción), frecuencia de despliegue y tiempo de recuperación. La **inestabilidad** describe la calidad: la tasa de fallos de los cambios y la tasa de retrabajo. `SE-P40-C010` insiste en que cada definición se escriba y versione, porque dos equipos con definiciones distintas reportan números no comparables.
 
 ## Ejemplo
 

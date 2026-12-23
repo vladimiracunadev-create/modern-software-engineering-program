@@ -2,7 +2,7 @@
 
 ## Definición
 
-El **costo por resultado útil** es el costo total de operar el servicio dividido por los resultados útiles logrados, por ejemplo entregas aceptadas, y no por las solicitudes recibidas. Es el sentido de `SE-140` (FinOps de producto). Une el gasto con el valor entregado en una sola razón.
+El **costo por resultado útil** es el costo total de operar el servicio dividido por los resultados útiles logrados, por ejemplo entregas aceptadas, y no por las solicitudes recibidas. Es el sentido de `SE-P11-C008` (FinOps de producto). Une el gasto con el valor entregado en una sola razón.
 
 ## Por qué importa
 
@@ -12,7 +12,7 @@ Cambia qué se optimiza. El costo por solicitud mezcla fallas y reintentos: una 
 
 El numerador es el costo total de operar el servicio en un periodo (infraestructura, soporte, el reparto del costo compartido). El denominador es el número de resultados que cumplen el criterio de «útil», definido antes de medir. La diferencia con el costo por solicitud importa cuando hay reintentos: cada intento cuesta y solo uno produce resultado, de modo que una tasa de fallas mayor eleva el costo por resultado aunque la infraestructura no cambie.
 
-Esto enlaza con la tasa de aceptación de `SE-139`: si la aceptación baja, el denominador baja y el costo por resultado sube. `SE-140` pide medir ambas juntas. El reparto del costo compartido entre centros es una regla explícita, y cambiar una sola regla de reparto modifica la cuota de cada centro, por lo que debe quedar escrita. `SE-141` usa estos costos para comparar iniciativas y `SE-144` los integra en el caso de viabilidad.
+Esto enlaza con la tasa de aceptación de `SE-P11-C007`: si la aceptación baja, el denominador baja y el costo por resultado sube. `SE-P11-C008` pide medir ambas juntas. El reparto del costo compartido entre centros es una regla explícita, y cambiar una sola regla de reparto modifica la cuota de cada centro, por lo que debe quedar escrita. `SE-P11-C009` usa estos costos para comparar iniciativas y `SE-P11-C012` los integra en el caso de viabilidad.
 
 ## Ejemplo
 
@@ -20,7 +20,7 @@ En la plataforma de entregas, un mes con el mismo gasto de infraestructura pasa 
 
 ## Errores y confusiones comunes
 
-- **El costo por resultado sube sin que cambie la infraestructura.** Subieron las fallas y reintentos; medir la tasa de aceptación junto con el costo (`SE-140`).
+- **El costo por resultado sube sin que cambie la infraestructura.** Subieron las fallas y reintentos; medir la tasa de aceptación junto con el costo (`SE-P11-C008`).
 - **Dividir por solicitudes.** Premia el volumen, no el valor.
 - **Definir «útil» después de ver los datos.** Permite ajustar el resultado a la conclusión.
 - **Repartir el costo compartido sin regla escrita.** Las cuotas se vuelven discutibles.

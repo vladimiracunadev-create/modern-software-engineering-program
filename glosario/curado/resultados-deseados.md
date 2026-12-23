@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **resultado deseado** es el enunciado de lo que la persona quiere lograr, con dirección de mejora, métrica, objeto y contexto, independiente de cómo se logre (SE-125). Es la forma en que la propuesta de valor se vuelve medible: describe el progreso buscado sin nombrar la solución.
+Un **resultado deseado** es el enunciado de lo que la persona quiere lograr, con dirección de mejora, métrica, objeto y contexto, independiente de cómo se logre (SE-P10-C005). Es la forma en que la propuesta de valor se vuelve medible: describe el progreso buscado sin nombrar la solución.
 
 ## Por qué importa
 
@@ -10,7 +10,7 @@ Un resultado deseado medible permite saber si hubo progreso sin depender de la s
 
 ## Cómo funciona
 
-SE-125 da la estructura de cuatro partes: una **dirección** (minimizar, aumentar), una **métrica** (tiempo, probabilidad, número de), un **objeto** y un **contexto**. Ejemplo de la clase: «minimizar la probabilidad de perder el trabajo cuando se corta la conexión a pocas horas del plazo». Dirección: minimizar; métrica: probabilidad; objeto: perder el trabajo; contexto: corte de conexión cerca del plazo. Es medible sin decir si la solución es guardado automático, historial o recibo.
+SE-P10-C005 da la estructura de cuatro partes: una **dirección** (minimizar, aumentar), una **métrica** (tiempo, probabilidad, número de), un **objeto** y un **contexto**. Ejemplo de la clase: «minimizar la probabilidad de perder el trabajo cuando se corta la conexión a pocas horas del plazo». Dirección: minimizar; métrica: probabilidad; objeto: perder el trabajo; contexto: corte de conexión cerca del plazo. Es medible sin decir si la solución es guardado automático, historial o recibo.
 
 La lista típica de un trabajo reúne **decenas de resultados** posibles; no todos importan igual. Se valoran con una encuesta que pregunta cuán importante es cada uno y cuán satisfecho está quien responde con lo que usa hoy, y se priorizan los **importantes y mal atendidos**. La clase señala que con muestras pequeñas el ranking puede cambiar entre encuestas por ruido; por eso se reporta la **estabilidad del ranking**.
 
@@ -18,7 +18,7 @@ La regla de la plataforma: ninguna función entra al plan si no mueve al menos u
 
 ## Ejemplo
 
-Resultado: «Minimizar el tiempo que tarda un docente en saber quiénes no han entregado, al revisar un lote desde el móvil». Indicador: minutos desde que abre el lote hasta tener la lista, medido en una prueba con docentes. Plazo para notarse: el primer ciclo de revisión tras el cambio. Una función (panel, lista exportable) se evalúa por cuánto reduce ese tiempo. (Ejemplo ilustrativo en el formato de SE-125.)
+Resultado: «Minimizar el tiempo que tarda un docente en saber quiénes no han entregado, al revisar un lote desde el móvil». Indicador: minutos desde que abre el lote hasta tener la lista, medido en una prueba con docentes. Plazo para notarse: el primer ciclo de revisión tras el cambio. Una función (panel, lista exportable) se evalúa por cuánto reduce ese tiempo. (Ejemplo ilustrativo en el formato de SE-P10-C005.)
 
 ## Errores y confusiones comunes
 

@@ -18,7 +18,7 @@ conteos actuales. La fuente editable está en `scripts/build_program_blueprint.p
 | --- | ---: | --- |
 | Etapas | 8 | especificadas |
 | Partes | 51 desarrolladas | calculadas desde `content/part-NN/` (ver `STATUS.md`) |
-| Clases | 629 desarrolladas | al 2026-12-23, `SE-P00-C001`–`SE-P51-C012` más la ampliación del bloque 20 (52 bloques con numeración local, ADR-009), a falta de revisión editorial humana independiente |
+| Clases | 633 desarrolladas | al 2026-12-23, `SE-P00-C001`–`SE-P51-C012` más la ampliación del bloque 20 (52 bloques con numeración local, ADR-009), a falta de revisión editorial humana independiente |
 | Clases por parte | 12 | 10 núcleo + taller + proyecto |
 | Horas estimadas | 2.754 de las partes desarrolladas | 54 por parte; sujetas a validación al construir contenido |
 
@@ -26,7 +26,7 @@ Las cifras no significan que las clases estén escritas. Las afirmaciones sobre 
 clase —contenido desarrollado, práctica ejecutada, pruebas realizadas, integración u
 operación— solo se publican cuando existe la evidencia correspondiente.
 
-El alcance vigente es de 629 posiciones de clase en 52 partes ([`ADR-004`](adr/ADR-004-expand-to-540-class-scope.md) llevó el alcance a 540,
+El alcance vigente es de 633 posiciones de clase en 52 partes ([`ADR-004`](adr/ADR-004-expand-to-540-class-scope.md) llevó el alcance a 540,
 [`ADR-006`](adr/ADR-006-extend-program-parts-45-48-and-roles.md) a 588 y
 [`ADR-007`](adr/ADR-007-pedagogical-renumbering-and-new-parts.md) ordenó las partes en secuencia pedagógica y
 reservó la 34 y la 42, y [`ADR-008`](adr/ADR-008-enterprise-solutions-and-statistical-architecture-expansion.md) añadió la Parte 51); 480 fue la línea base original
@@ -182,7 +182,7 @@ cierran con un bloque «Glosario» que enlaza sus conceptos a las entradas, de m
 
 ## Criterio de término de la expansión
 
-La expansión no termina al crear carpetas. Requiere las 629 clases completas, fuentes
+La expansión no termina al crear carpetas. Requiere las 633 clases completas, fuentes
 resueltas, ejercicios, entornos documentados, proyectos integrados, portal navegable,
 validación automática, accesibilidad y una declaración verificable de lo ejecutado.
 

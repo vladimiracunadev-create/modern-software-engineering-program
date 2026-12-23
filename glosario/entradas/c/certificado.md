@@ -1,6 +1,6 @@
 # Certificado
 
-[↑ Glosario](../../README.md) · [← Certificación de origen](./certificacion-de-origen.md) · [Chaining →](./chaining.md)
+[↑ Glosario](../../README.md) · [← Certificación de origen](./certificacion-de-origen.md) · [Ch →](./ch.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Certificación de origen](./certificacion-de-origen.md) · [Chaining →](./chaining.md)
+[↑ Glosario](../../README.md) · [← Certificación de origen](./certificacion-de-origen.md) · [Ch →](./ch.md)

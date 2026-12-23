@@ -1,6 +1,6 @@
 # Cargas adversarias
 
-[↑ Glosario](../../README.md) · [← Carga útil](./carga-util.md) · [Carrera de datos →](./carrera-de-datos.md)
+[↑ Glosario](../../README.md) · [← Carga útil](./carga-util.md) · [Carrera →](./carrera.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Carga útil](./carga-util.md) · [Carrera de datos →](./carrera-de-datos.md)
+[↑ Glosario](../../README.md) · [← Carga útil](./carga-util.md) · [Carrera →](./carrera.md)

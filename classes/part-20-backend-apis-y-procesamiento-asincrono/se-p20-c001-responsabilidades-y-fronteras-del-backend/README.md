@@ -30,7 +30,7 @@ Esta clase abre la **[Parte 20](../README.md) sobre el backend de la plataforma 
 
 ## Prerrequisitos
 
-- Haber completado `SE-P19-C012` o poder explicar qué evidencia entregó y qué quedó abierto.
+- Haber completado `SE-P19-C016` o poder explicar qué evidencia entregó y qué quedó abierto.
 - Python 3.11 o posterior y un terminal; los experimentos usan solo la biblioteca estándar (`random`, `sqlite3`, `threading`, `http.server`).
 - Leer una tabla de percentiles (p50, p95, p99) y distinguir mediana de media.
 - Trabajar con entregas, notas y archivos sintéticos: ningún experimento necesita datos reales.

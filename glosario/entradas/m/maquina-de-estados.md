@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **máquina de estados** es un modelo con un conjunto finito de estados, un estado inicial y transiciones etiquetadas con eventos o acciones, que describe cómo reacciona un sistema a su entorno. [SE-P13-C005](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c005-maquinas-de-estado-y-model-checking-introductorio/README.md) la presenta como técnica de especificación; [SE-P19-C011](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-taller-construir-un-flujo-web-resiliente/README.md) la usa para el comportamiento de la interfaz; [SE-P34-C004](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md) la aplica al ciclo de vida de una suscripción (vigente, vencida, cancelada, etc.).
+Una **máquina de estados** es un modelo con un conjunto finito de estados, un estado inicial y transiciones etiquetadas con eventos o acciones, que describe cómo reacciona un sistema a su entorno. [SE-P13-C005](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c005-maquinas-de-estado-y-model-checking-introductorio/README.md) la presenta como técnica de especificación; [SE-P19-C015](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c015-taller-construir-un-flujo-web-resiliente/README.md) la usa para el comportamiento de la interfaz; [SE-P34-C004](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md) la aplica al ciclo de vida de una suscripción (vigente, vencida, cancelada, etc.).
 
 ## Por qué importa
 
@@ -44,7 +44,7 @@ Una suscripción con estados `prueba`, `activa`, `en_mora`, `cancelada`. Transic
 **Se define o se desarrolla en:**
 
 - [SE-P13-C005 — Máquinas de estado y model checking introductorio](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c005-maquinas-de-estado-y-model-checking-introductorio/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
-- [SE-P19-C011 — Taller: construir un flujo web resiliente](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-taller-construir-un-flujo-web-resiliente/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
+- [SE-P19-C015 — Taller: construir un flujo web resiliente](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c015-taller-construir-un-flujo-web-resiliente/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 - [SE-P34-C004 — Suscripciones, ciclos de facturación y dunning](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md) — [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md), SaaS y plataformas de producto.
 
 **También se usa en** (20 clases más lo mencionan; las que más):

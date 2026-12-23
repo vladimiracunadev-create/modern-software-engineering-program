@@ -53,7 +53,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md).
+[SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md).
 
 ## Sinónimos y traducción
 

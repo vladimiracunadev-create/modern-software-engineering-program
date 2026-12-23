@@ -255,7 +255,7 @@ El selector se probó con ocho tareas escritas por el autor, y la simulación us
 | Sonda | Llamada ocasional para saber si el servicio se recuperó |
 | Cobertura de un nivel | Fracción de solicitudes que puede atender |
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Cobertura de un nivel](../../../glosario/entradas/c/cobertura-de-un-nivel.md) · [Degradación](../../../glosario/entradas/d/degradacion.md) · [Escalera de degradación](../../../glosario/entradas/e/escalera-de-degradacion.md) · [Interruptor de circuito](../../../glosario/entradas/i/interruptor-de-circuito.md) · [Selector de patrón](../../../glosario/entradas/s/selector-de-patron.md) · [Sonda](../../../glosario/entradas/s/sonda.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Cobertura de un nivel](../../../glosario/entradas/c/cobertura-de-un-nivel.md) · [Degradación](../../../glosario/entradas/d/degradacion.md) · [Escalera de degradación](../../../glosario/entradas/e/escalera-de-degradacion.md) · [Interruptor de circuito](../../../glosario/entradas/i/interruptor-de-circuito.md) · [Selector](../../../glosario/entradas/s/selector.md) · [Selector de patrón](../../../glosario/entradas/s/selector-de-patron.md) · [Sonda](../../../glosario/entradas/s/sonda.md).
 
 ---
 

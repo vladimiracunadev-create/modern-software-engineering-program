@@ -52,7 +52,7 @@ No resuelve la invalidación: saber cuándo un dato cacheado dejó de ser válid
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P19-C012](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline/README.md), [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md).
+[SE-P19-C016](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c016-proyecto-aplicacion-web-accesible-y-offline/README.md), [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md).
 
 ## Sinónimos y traducción
 

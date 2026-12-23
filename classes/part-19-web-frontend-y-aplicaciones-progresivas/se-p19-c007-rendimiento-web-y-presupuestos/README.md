@@ -186,7 +186,7 @@ Entrega `perf-log.md` con la tabla de compresión, el modelo de cascada con sus 
 
 ## Caso conductor
 
-La aplicación de entregas con conectividad irregular fija en esta clase el presupuesto de la página de entrega y el orden de los recursos. Ese presupuesto es el que `SE-P19-C009` usa para decidir qué precarga el service worker, `SE-P19-C010` para los metadatos de la página y `SE-P19-C011` para el taller de integración. Cambia después una sola decisión, el nivel de gzip de 6 a 9, y calcula cuánto ahorra y cuánto cuesta en tiempo de construcción.
+La aplicación de entregas con conectividad irregular fija en esta clase el presupuesto de la página de entrega y el orden de los recursos. Ese presupuesto es el que `SE-P19-C009` usa para decidir qué precarga el service worker, `SE-P19-C010` para los metadatos de la página y `SE-P19-C015` para el taller de integración. Cambia después una sola decisión, el nivel de gzip de 6 a 9, y calcula cuánto ahorra y cuánto cuesta en tiempo de construcción.
 
 ## Preguntas frecuentes
 

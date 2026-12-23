@@ -1,6 +1,6 @@
 # Espera exponencial con aleatoriedad
 
-[↑ Glosario](../../README.md) · [← Espera](./espera.md) · [Espía →](./espia.md)
+[↑ Glosario](../../README.md) · [← Espera automática](./espera-automatica.md) · [Espera por condición →](./espera-por-condicion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Espera](./espera.md) · [Espía →](./espia.md)
+[↑ Glosario](../../README.md) · [← Espera automática](./espera-automatica.md) · [Espera por condición →](./espera-por-condicion.md)

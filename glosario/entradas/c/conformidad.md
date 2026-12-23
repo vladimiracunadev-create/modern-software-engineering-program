@@ -12,7 +12,7 @@ Definición de trabajo de [SE-P51-C010 — Gobierno de arquitectura: excepciones
 
 El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
 
-- En [SE-P20-C012 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md): Grado en que la implementación cumple lo que el contrato declara.
+- En [SE-P20-C017 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md): Grado en que la implementación cumple lo que el contrato declara.
 
 ## Por qué importa
 
@@ -38,7 +38,7 @@ El gobierno saca tres acciones concretas: renovar o cerrar X01 de inmediato (rie
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **El contrato y el código divergen** — causa: no hay comprobación de conformidad. Corrección: comparador en la integración continua con esquema cerrado. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md))
+- **El contrato y el código divergen** — causa: no hay comprobación de conformidad. Corrección: comparador en la integración continua con esquema cerrado. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md))
 
 ## Límites y cuándo no aplica
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P20-C011](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-taller-reparar-una-api-insegura-e-inconsistente/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-taller-reparar-una-api-insegura-e-inconsistente/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Contrato](./contrato.md), [Burn rate](../b/burn-rate.md), [Comité de revisión de arquitectura](./comite-de-revision-de-arquitectura.md), [Costo de salida](./costo-de-salida.md), [Estándar interno](../e/estandar-interno.md), [Excepción](../e/excepcion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -56,7 +56,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C012 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C017 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P51-C010 — Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c010-gobierno-de-arquitectura-excepciones-portafolio-y-construir-comprar-o-reutilizar/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (22 clases más lo mencionan; las que más):

@@ -1,6 +1,6 @@
 # ArchiMate
 
-[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo de bloqueo →](./archivo-de-bloqueo.md)
+[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo barril →](./archivo-barril.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo de bloqueo →](./archivo-de-bloqueo.md)
+[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo barril →](./archivo-barril.md)

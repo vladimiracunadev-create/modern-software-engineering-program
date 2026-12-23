@@ -8,21 +8,21 @@
 
 Plazo durante el cual una versión recibe parches después de publicarse la siguiente.
 
-Definición de trabajo de [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md).
+Definición de trabajo de [SE-P20-C013 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md), existe con este propósito: la clase existe para que cambies una API sin romper a quienes ya la usan, y para que retires una versión sin sorprender a nadie.
+La clase donde se define, [SE-P20-C013 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md), existe con este propósito: la clase existe para que cambies una API sin romper a quienes ya la usan, y para que retires una versión sin sorprender a nadie.
 
 ## Cómo funciona
 
-Según [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md):
+Según [SE-P20-C013 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md):
 
 Cada versión viva exige parches de seguridad, una matriz de pruebas, documentación y conocimiento en el equipo. Sin política de retiro, las versiones se acumulan; con una política explícita (por ejemplo, un plazo de soporte tras la sucesora), el número de versiones simultáneas se acota. La política también es una promesa a los clientes: tienen un plazo conocido para migrar.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P20-C013 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md):
 
 La plataforma publica la versión 2 en `/v2/entregas` con `ponderacion`, el estado `devuelta` y `curso` obligatorio, y mantiene la 1 con soporte de doce meses. Todo lo que se añade en la 1 se limita a campos opcionales y está documentado como «los clientes deben ignorar lo desconocido». Las respuestas de la 1 llevan `Deprecation`, `Sunset` y el enlace a la guía; un panel muestra el volumen por cliente; los tres clientes que más tráfico generan reciben contacto directo; hay dos apagados temporales anunciados.
 
@@ -30,13 +30,13 @@ La plataforma publica la versión 2 en `/v2/entregas` con `ponderacion`, el esta
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Hay siete versiones vivas** — causa: sin política de retiro. Corrección: plazo de soporte tras la sucesora, publicado. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md))
+- **Hay siete versiones vivas** — causa: sin política de retiro. Corrección: plazo de soporte tras la sucesora, publicado. ([SE-P20-C013](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Sin política de retiro, las versiones se acumulan; con una política explícita (por ejemplo, un plazo de soporte tras la sucesora), el número de versiones simultáneas se acota. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md))
+- Sin política de retiro, las versiones se acumulan; con una política explícita (por ejemplo, un plazo de soporte tras la sucesora), el número de versiones simultáneas se acota. ([SE-P20-C013](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md))
 
 ## Relación con otros conceptos
 
@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C013 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 ## Sinónimos y traducción
 

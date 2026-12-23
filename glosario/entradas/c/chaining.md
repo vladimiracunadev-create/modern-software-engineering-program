@@ -1,6 +1,6 @@
 # Chaining
 
-[↑ Glosario](../../README.md) · [← Certificado](./certificado.md) · [Chaos & Resilience Engineer →](./chaos-resilience-engineer.md)
+[↑ Glosario](../../README.md) · [← Ch](./ch.md) · [Chaos & Resilience Engineer →](./chaos-resilience-engineer.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Certificado](./certificado.md) · [Chaos & Resilience Engineer →](./chaos-resilience-engineer.md)
+[↑ Glosario](../../README.md) · [← Ch](./ch.md) · [Chaos & Resilience Engineer →](./chaos-resilience-engineer.md)

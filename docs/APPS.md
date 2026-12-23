@@ -97,7 +97,7 @@ fallo clásico es un artefacto que compila y se instala vacío. Por eso
 
 - todos los ficheros de `site/` están dentro con el mismo SHA-256 (nada falta ni cambió; en el
   APK se excluye `.nojekyll`, que Android no empaqueta);
-- los 6 anexos y las clases (`SE-Pnn-Cnnn`, derivadas de `content/part-NN/SE-Pnn-Cnnn.md`; 612 en la versión publicada y 629 tras la regeneración), cada una con
+- los 6 anexos y las clases (`SE-Pnn-Cnnn`, derivadas de `content/part-NN/SE-Pnn-Cnnn.md`; 612 en la versión publicada y 633 tras la regeneración), cada una con
   contenido real, los 32 casos y los 2.743 conceptos del glosario;
 - los `.exe`, abiertos con `--self-check`, cuentan lo mismo y devuelven la misma huella;
 - el instalador se instala en silencio y se desinstala; el MSI se extrae con `msiexec /a`;

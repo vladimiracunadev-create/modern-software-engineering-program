@@ -1,6 +1,6 @@
 # ELT
 
-[↑ Glosario](../../README.md) · [← Elicitación](./elicitacion.md) · [Embedded & IoT Engineer →](./embedded-iot-engineer.md)
+[↑ Glosario](../../README.md) · [← Eliminación de código no usado](./eliminacion-de-codigo-no-usado.md) · [Embedded & IoT Engineer →](./embedded-iot-engineer.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Elicitación](./elicitacion.md) · [Embedded & IoT Engineer →](./embedded-iot-engineer.md)
+[↑ Glosario](../../README.md) · [← Eliminación de código no usado](./eliminacion-de-codigo-no-usado.md) · [Embedded & IoT Engineer →](./embedded-iot-engineer.md)

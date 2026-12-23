@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← G](g.md) · [I →](i.md)
 
-67 entradas que empiezan por H.
+68 entradas que empiezan por H.
 
 - [Habilidad](../entradas/h/habilidad.md) — concepto · apoyo · [SE-P47-C006](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c006-skills-plugins-hooks-y-entornos-aislados/README.md). Una habilidad (*skill*) es un conjunto de instrucciones, a veces con scripts y documentos de apoyo, empaquetado con una descripción, que el agente carga cuando la tarea lo…
 - [Hallazgo](../entradas/h/hallazgo.md) — concepto · troncal · [SE-P02-C012](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c012-proyecto-kit-de-diagnostico-multiplataforma/README.md). Un hallazgo es la observación de un incumplimiento con su criterio, lugar, reproducción, afectados, gravedad y evidencia ([SE-P14-C011](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c011-taller-auditar-y-reparar-un-flujo-excluyente/README.md)). Otros usos en el programa: la coincidencia de una regla…
@@ -13,6 +13,7 @@
 - [Harness](../entradas/h/harness.md) — concepto · apoyo · [SE-P48-C001](../../classes/part-48-harness-y-agentic-engineering/se-p48-c001-anatomia-de-un-harness-modelo-contexto-herramientas-y-bucles/README.md). El harness (arnés) es todo lo que rodea al modelo en un agente: instrucciones, contexto, herramientas, permisos, bucle, parada, verificación y registro. Es la definición de [SE-P48-C001](../../classes/part-48-harness-y-agentic-engineering/se-p48-c001-anatomia-de-un-harness-modelo-contexto-herramientas-y-bucles/README.md), que…
 - [Harness gobernado](../entradas/h/harness-gobernado.md) — concepto · apoyo · [SE-P48-C012](../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md). Harness con controles explícitos, probados con escenarios y con límites declarados.
 - [Hash consistente](../entradas/h/hash-consistente.md) — concepto · apoyo · [SE-P29-C007](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md). Función de reparto en un círculo en la que cambiar el número de nodos mueve solo una fracción de las claves.
+- [Hash de contenido](../entradas/h/hash-de-contenido.md) — concepto · apoyo · [SE-P19-C012](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking/README.md). Resumen del contenido de un archivo que se usa en su nombre para que cambie solo si cambia el contenido.
 - [Hash por encuentro](../entradas/h/hash-por-encuentro.md) — concepto · apoyo · [SE-P28-C008](../../classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/README.md). Función de asignación que elige el elemento de mayor puntaje por clave y elemento.
 - [Hashable](../entradas/h/hashable.md) — concepto · apoyo · [SE-P05-C006](../../classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/README.md). Valor con hash estable utilizable como clave.
 - [Hazard](../entradas/h/hazard.md) — concepto · apoyo · [SE-P01-C005](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c005-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md). Hazard es una condición que impide avanzar sin control.

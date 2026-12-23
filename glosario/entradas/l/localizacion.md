@@ -1,6 +1,6 @@
 # Localización
 
-[↑ Glosario](../../README.md) · [← Localidad](./localidad.md) · [Lockfile →](./lockfile.md)
+[↑ Glosario](../../README.md) · [← Localidad](./localidad.md) · [Localizador por rol →](./localizador-por-rol.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Localidad](./localidad.md) · [Lockfile →](./lockfile.md)
+[↑ Glosario](../../README.md) · [← Localidad](./localidad.md) · [Localizador por rol →](./localizador-por-rol.md)

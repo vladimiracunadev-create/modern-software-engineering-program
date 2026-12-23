@@ -1,6 +1,6 @@
 # Aislamiento del sistema operativo
 
-[↑ Glosario](../../README.md) · [← Aislamiento de datos](./aislamiento-de-datos.md) · [Ajuste →](./ajuste.md)
+[↑ Glosario](../../README.md) · [← Aislamiento de fallos](./aislamiento-de-fallos.md) · [Ajuste →](./ajuste.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md)
 
@@ -74,4 +74,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Aislamiento de datos](./aislamiento-de-datos.md) · [Ajuste →](./ajuste.md)
+[↑ Glosario](../../README.md) · [← Aislamiento de fallos](./aislamiento-de-fallos.md) · [Ajuste →](./ajuste.md)

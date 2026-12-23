@@ -8,25 +8,25 @@
 
 Entrega la página N pidiendo saltar las N × tamaño filas anteriores.
 
-Definición de trabajo de [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md).
+Definición de trabajo de [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md).
 
 ## Por qué importa
 
-En [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md), el tema «Costo del `offset`» importa porque el tiempo de una página depende de lo profunda que sea y el servidor paga por filas que nadie recibe.
+En [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md), el tema «Costo del `offset`» importa porque el tiempo de una página depende de lo profunda que sea y el servidor paga por filas que nadie recibe.
 
 ## Cómo funciona
 
-Según [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md):
+Según [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md):
 
 `LIMIT 50 OFFSET 199950` pide las filas 199 951 a 200 000, pero la base de datos no puede saltar directamente a la fila 199 951: debe recorrer y descartar las 199 950 anteriores. El trabajo por página crece de forma lineal con la profundidad, y se paga por filas que el cliente nunca recibe. Un cursor por clave evita ese descarte: la condición `WHERE (creada, id) > (?, ?)` usa un índice para situarse directamente después de la última fila entregada y lee solo las 50 siguientes. Su costo no depende de la profundidad.
 
-Según [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md):
+Según [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md):
 
 Entonces `offset` es el contrato correcto y hay que asumir su costo; es razonable en listas pequeñas o con profundidad máxima declarada. Para listas grandes, la API ofrece filtros más precisos o un orden que permita al cliente acotar, no un salto arbitrario.
 
 ## Ejemplo
 
-Ejemplo de [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md) (sección «Preguntas frecuentes»):
 
 Entonces `offset` es el contrato correcto y hay que asumir su costo; es razonable en listas pequeñas o con profundidad máxima declarada. Para listas grandes, la API ofrece filtros más precisos o un orden que permita al cliente acotar, no un salto arbitrario.
 
@@ -34,14 +34,14 @@ Entonces `offset` es el contrato correcto y hay que asumir su costo; es razonabl
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Las últimas páginas tardan cada vez más** — causa: `offset` sobre tablas grandes. Corrección: cursor por clave con un índice que sirva al orden. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md))
-- **Una fila aparece dos veces** — causa: altas durante un recorrido por `offset`. Corrección: cursor por clave, o instantánea si se exige. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md))
+- **Las últimas páginas tardan cada vez más** — causa: `offset` sobre tablas grandes. Corrección: cursor por clave con un índice que sirva al orden. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
+- **Una fila aparece dos veces** — causa: altas durante un recorrido por `offset`. Corrección: cursor por clave, o instantánea si se exige. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- `LIMIT 50 OFFSET 199950` pide las filas 199 951 a 200 000, pero la base de datos no puede saltar directamente a la fila 199 951: debe recorrer y descartar las 199 950 anteriores. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md))
+- `LIMIT 50 OFFSET 199950` pide las filas 199 951 a 200 000, pero la base de datos no puede saltar directamente a la fila 199 951: debe recorrer y descartar las 199 950 anteriores. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
 
 ## Relación con otros conceptos
 
@@ -53,7 +53,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
 

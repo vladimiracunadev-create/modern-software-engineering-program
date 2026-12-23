@@ -1,8 +1,8 @@
 # Archivo de bloqueo
 
-[↑ Glosario](../../README.md) · [← ArchiMate](./archimate.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
+[↑ Glosario](../../README.md) · [← Archivo barril](./archivo-barril.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
 
 ## Definición
 
@@ -15,6 +15,8 @@ El manifiesto suele declarar **rangos** («cualquier versión compatible con 2.3
 ## Cómo funciona
 
 El bloqueo registra la **clausura** completa (directas y transitivas) con versión exacta y huella. Instalar desde él exige las huellas y rechaza cualquier archivo distinto. Las actualizaciones llegan como cambios revisables del bloqueo, que muestran la diferencia de versiones y de huellas. Además es la base para el inventario (SBOM) y para saber si un aviso de vulnerabilidad afecta.
+
+En el frontend el mismo mecanismo decide qué código llega al navegador: un empaquetador resuelve los módulos desde el bloqueo, y dos versiones distintas de una misma biblioteca pueden terminar duplicadas en el resultado si los rangos no coinciden ([SE-P19-C012](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking/README.md)). Por eso la revisión de un cambio del bloqueo incluye mirar cuántas copias de cada pieza quedan y cuánto pesan, no solo si las pruebas pasan. El archivo se versiona junto al código y se trata como código: se revisa, se fusiona y se puede revertir.
 
 ## Ejemplo
 
@@ -30,14 +32,15 @@ En una biblioteca que otros consumen, el bloqueo no se distribuye con ella: mand
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P39-C002](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c002-artefactos-repositorios-y-promocion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Documento](../d/documento.md), [Huella](../h/huella.md), [Versión](../v/version.md), [Clausura transitiva](../c/clausura-transitiva.md), [Dependencia atrasada](../d/dependencia-atrasada.md).
+- **Prerrequisito:** las clases previas [SE-P19-C002](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c002-javascript-dom-y-eventos-del-navegador/README.md), [SE-P19-C007](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Dependencia](../d/dependencia.md), [Documento](../d/documento.md), [Huella](../h/huella.md), [Versión](../v/version.md), [Archivo barril](./archivo-barril.md), [Clausura transitiva](../c/clausura-transitiva.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P19-C012 — Compilación y empaquetado: módulos, bundlers y tree-shaking](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 - [SE-P39-C003 — Dependencias directas, transitivas y vendorización](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
 - [SE-P43-C004 — Dependencias obsoletas y riesgo acumulado](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 
@@ -61,4 +64,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← ArchiMate](./archimate.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
+[↑ Glosario](../../README.md) · [← Archivo barril](./archivo-barril.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)

@@ -1,6 +1,6 @@
 # Pirámide de pruebas
 
-[↑ Glosario](../../README.md) · [← Pipeline](./pipeline.md) · [Pivote →](./pivote.md)
+[↑ Glosario](../../README.md) · [← Pipeline](./pipeline.md) · [Pista →](./pista.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -8,27 +8,27 @@
 
 Idea de equilibrar muchas pruebas rápidas de bajo nivel con pocas lentas de alto nivel.
 
-Definición de trabajo de [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md).
+Definición de trabajo de [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md), existe con este propósito: la clase existe para que dejes de medir una suite de pruebas por cuántas pruebas tiene o cuántas líneas ejecuta, y empieces a medirla por los defectos que detecta.
+La clase donde se define, [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md), existe con este propósito: la clase existe para que dejes de medir una suite de pruebas por cuántas pruebas tiene o cuántas líneas ejecuta, y empieces a medirla por los defectos que detecta.
 
 ## Cómo funciona
 
-Según [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md):
+Según [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md):
 
 Las pruebas rápidas y numerosas de bajo nivel (el manejador sin red) se combinan con pocas pruebas de integración y de extremo a extremo, más lentas y frágiles, según la idea de la pirámide de pruebas; las de contrato cubren las fronteras entre servicios sin levantar todo el sistema. La proporción depende del costo de cada tipo en el servicio concreto y se decide con datos: qué defectos escaparon a producción y qué prueba los habría detectado.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md):
 
 La plataforma organiza sus pruebas de API en cuatro capas: ejemplos que documentan el uso, bordes escritos para cada regla de validación, propiedades que comprueban que ninguna entrada inválida devuelve 2xx y que toda válida se puede repetir con 409, y una comprobación del esquema de cada respuesta contra el contrato. Una vez por trimestre, y antes de un cambio grande, se introducen defectos en el manejador y se mira cuáles sobreviven. Cada prueba construye sus datos y se ejecuta en un orden aleatorio en la integración continua.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md)) son:
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md)) son:
 
 - **La suite pasa y el defecto llega a producción** — causa: se mide cobertura, no detección. Corrección: introducir defectos y revisar los supervivientes.
 - **Un límite se desplaza sin que falle nada** — causa: faltan pruebas de borde. Corrección: probar el valor límite y el siguiente.
@@ -37,7 +37,7 @@ Ningún error de las clases nombra este término; estos son los errores frecuent
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Las pruebas rápidas y numerosas de bajo nivel (el manejador sin red) se combinan con pocas pruebas de integración y de extremo a extremo, más lentas y frágiles, según la idea de la pirámide de pruebas; las de contrato cubren las fronteras entre servicios sin levantar todo el sistema. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md))
+- Las pruebas rápidas y numerosas de bajo nivel (el manejador sin red) se combinan con pocas pruebas de integración y de extremo a extremo, más lentas y frágiles, según la idea de la pirámide de pruebas; las de contrato cubren las fronteras entre servicios sin levantar todo el sistema. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md))
 
 ## Relación con otros conceptos
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Pipeline](./pipeline.md) · [Pivote →](./pivote.md)
+[↑ Glosario](../../README.md) · [← Pipeline](./pipeline.md) · [Pista →](./pista.md)

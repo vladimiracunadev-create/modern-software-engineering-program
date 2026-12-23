@@ -1,6 +1,6 @@
 # Espía
 
-[↑ Glosario](../../README.md) · [← Espera exponencial con aleatoriedad](./espera-exponencial-con-aleatoriedad.md) · [Espiral de la muerte →](./espiral-de-la-muerte.md)
+[↑ Glosario](../../README.md) · [← Espera por condición](./espera-por-condicion.md) · [Espiral de la muerte →](./espiral-de-la-muerte.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -74,4 +74,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Espera exponencial con aleatoriedad](./espera-exponencial-con-aleatoriedad.md) · [Espiral de la muerte →](./espiral-de-la-muerte.md)
+[↑ Glosario](../../README.md) · [← Espera por condición](./espera-por-condicion.md) · [Espiral de la muerte →](./espiral-de-la-muerte.md)

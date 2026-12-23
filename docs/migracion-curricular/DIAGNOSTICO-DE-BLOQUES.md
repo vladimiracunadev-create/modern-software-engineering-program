@@ -15,8 +15,9 @@
    figuras y práctica reproducible), un bloque por commit y solo con validación estructural y cualitativa. Hasta entonces la
    propuesta figura aquí y en el [ROADMAP](../../ROADMAP.md), no en los conteos.
 
-Reglas de numeración (ADR-009): la clase nueva recibe el siguiente número local libre y un `uid` permanente; el taller y el proyecto
-siguen cerrando el bloque cambiando solo su `position`. Ningún código existente se renumera.
+Reglas de numeración (ADR-009, con la enmienda del 2026-12-23): el código local es el número de la clase en el orden pedagógico del bloque, sin
+huecos. Al insertar clases, el taller y el proyecto siguen cerrando el bloque y sus códigos pasan a los últimos números
+(`scripts/renumber_block.py`); el `uid` permanente y los alias `SE-nnn` no cambian.
 
 ## Resultado esperado por etapa
 
@@ -70,7 +71,7 @@ siguen cerrando el bloque cambiando solo su `position`. Ningún código existent
 | Bloque | Hoy | Falta | Propuesta (nuevas clases) | Quedaría |
 | --- | ---: | --- | --- | ---: |
 | 18 CLI, TUI, servicios y automatización | 12 | Supervisión de servicios y distribución multiplataforma | Servicios de larga vida: señales, systemd y supervisión; Distribución y empaquetado multiplataforma de herramientas | 14 |
-| 19 Web, frontend y aplicaciones progresivas | 12 | CSS de layout, construcción, pruebas, componentes | Layout moderno y diseño adaptable; Compilación y empaquetado: módulos, bundlers y tree-shaking; Pruebas de frontend: componente, visual y de extremo a extremo; Web Components, microfrontends y límites | 16 |
+| 19 Web, frontend y aplicaciones progresivas ✅ | 12 → **16 (ampliado el 2026-12-23)** | CSS de layout, construcción, pruebas, componentes | Layout moderno y diseño adaptable; Compilación y empaquetado: módulos, bundlers y tree-shaking; Pruebas de frontend: componente, visual y de extremo a extremo; Web Components, microfrontends y límites | 16 |
 | 20 Backend, APIs y procesamiento asíncrono ✅ | 12 → **17 (ampliado el 2026-12-23)** | OAuth2 y OIDC a fondo, paginación, versionado, webhooks, pruebas de API | OAuth 2 y OpenID Connect a fondo; Paginación, filtros y diseño de consultas; Versionado y retiro de APIs; Webhooks y eventos salientes; Pruebas de API | 17 |
 | 21 Software móvil, escritorio y multiplataforma | 12 | Arquitectura de interfaz, notificaciones, pruebas en dispositivo | Arquitecturas de interfaz: MVVM y flujo unidireccional; Notificaciones y trabajo en segundo plano; Pruebas en dispositivos y calidad de tiendas | 15 |
 | 22 Embedded, IoT y tiempo real | 12 | Depuración de hardware, radio y bajo consumo | Depuración de hardware: JTAG, analizador lógico y trazas; Conectividad de bajo consumo: BLE, LoRa y Matter; Diseño de energía y modos de suspensión | 15 |

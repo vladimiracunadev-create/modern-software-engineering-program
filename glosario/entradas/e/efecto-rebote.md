@@ -1,6 +1,6 @@
 # Efecto rebote
 
-[↑ Glosario](../../README.md) · [← Efecto por costo](./efecto-por-costo.md) · [Efecto sistémico →](./efecto-sistemico.md)
+[↑ Glosario](../../README.md) · [← Efecto por costo](./efecto-por-costo.md) · [Efecto secundario →](./efecto-secundario.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Efecto por costo](./efecto-por-costo.md) · [Efecto sistémico →](./efecto-sistemico.md)
+[↑ Glosario](../../README.md) · [← Efecto por costo](./efecto-por-costo.md) · [Efecto secundario →](./efecto-secundario.md)

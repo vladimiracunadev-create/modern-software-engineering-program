@@ -125,3 +125,19 @@ Esta decisión cambió la **identidad y la numeración**, no el **dimensionado p
    autores, estándares). No se estudió cómo resolvieron los glosarios los repositorios hermanos de Derecho y Psicología; hacerlo es la base para rehacerlas.
 3. **Visuales.** Las vistas del glosario, el mapa de bloques, las rutas por rol y las comparaciones aún no tienen figuras SVG.
 4. **PDF y aplicaciones.** No se regeneraron; los lanzamientos vigentes describen 612 clases y 47 guías.
+
+## Enmienda del 2026-12-23: códigos consecutivos en el orden pedagógico
+
+Al ampliar los bloques 19 y 20 se dio a las clases nuevas «el siguiente número libre» y el taller y el proyecto pasaron a
+`position` 15 y 16, de modo que la lectura saltaba de `C010` a `C013`. Eso contradice el modelo de ordenamiento de esta ADR
+(«el número visible se deriva de esa lista») y obliga a explicar un salto sin sentido pedagógico. Queda establecido:
+
+- el código visible de una clase es su número en el orden pedagógico del bloque, sin huecos: `SE-Pnn-Cnnn` con `nnn = position`;
+- al insertar clases, las siguientes del bloque (en la práctica, el taller y el proyecto que cierran) cambian de código; lo hace
+  `scripts/renumber_block.py`, que actualiza el manifiesto, renombra archivos y figuras y reescribe las citas escritas a mano;
+- el `uid` y los alias `SE-nnn` no cambian; los códigos locales anteriores a la enmienda solo existieron durante un día y no
+  se registran como alias.
+
+Mapa aplicado el 2026-12-23: bloque 19, `C013`→`C011`, `C014`→`C012`, `C015`→`C013`, `C016`→`C014`, taller `C011`→`C015`,
+proyecto `C012`→`C016`; bloque 20, `C013`→`C011`, `C014`→`C012`, `C015`→`C013`, `C016`→`C014`, `C017`→`C015`, taller
+`C011`→`C016`, proyecto `C012`→`C017`.

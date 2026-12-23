@@ -10,6 +10,10 @@ Ancho a partir del cual cambia una regla de maquetación.
 
 Definición de trabajo de [SE-P14-C008 — Responsive, adaptativo y preferencias del usuario](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c008-responsive-adaptativo-y-preferencias-del-usuario/README.md).
 
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P19-C011 — Layout moderno y diseño adaptable](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-layout-moderno-y-diseno-adaptable/README.md): Ancho de ventana en que una consulta de medios cambia el diseño.
+
 ## Por qué importa
 
 En [SE-P14-C008 — Responsive, adaptativo y preferencias del usuario](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c008-responsive-adaptativo-y-preferencias-del-usuario/README.md), el tema «Puntos de corte y diseño intrínseco» importa porque decide dónde cambia el diseño y por qué.
@@ -35,6 +39,7 @@ En la plataforma, la maquetación usa una rejilla que envuelve con un mínimo po
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
 - **Una tarjeta se corta en teléfonos pequeños** — causa: puntos de corte por dispositivo tipo. Corrección: rejilla con mínimo por columna y barrido de anchos en las pruebas. ([SE-P14-C008](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c008-responsive-adaptativo-y-preferencias-del-usuario/README.md))
+- **Tarjetas gigantes justo antes de un corte** — causa: `1fr` o 100 % sin tope entre dos puntos de corte. Corrección: rango con `minmax(min, max)` o `max-width`. ([SE-P19-C011](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-layout-moderno-y-diseno-adaptable/README.md))
 
 ## Límites y cuándo no aplica
 
@@ -46,7 +51,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P14-C007](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c007-diseno-visual-tipografia-color-y-contraste/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Regla](../r/regla.md), [Característica de preferencia](../c/caracteristica-de-preferencia.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Diseño responsive](../d/diseno-responsive.md), [Srcset](../s/srcset.md).
+- **Ver también:** [Regla](../r/regla.md), [Ventana](../v/ventana.md), [Auto-fit](../a/auto-fit.md), [Característica de preferencia](../c/caracteristica-de-preferencia.md), [Ch](../c/ch.md), [Clamp()](../c/clamp.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -54,6 +59,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-P14-C008 — Responsive, adaptativo y preferencias del usuario](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c008-responsive-adaptativo-y-preferencias-del-usuario/README.md) — [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md), Experiencia, accesibilidad e internacionalización.
+- [SE-P19-C011 — Layout moderno y diseño adaptable](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-layout-moderno-y-diseno-adaptable/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 
 **También se usa en** (5 clases más lo mencionan; las que más):
 

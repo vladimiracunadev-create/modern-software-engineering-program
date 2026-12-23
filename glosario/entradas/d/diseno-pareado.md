@@ -1,6 +1,6 @@
 # Diseño pareado
 
-[↑ Glosario](../../README.md) · [← Diseño desde consumidor](./diseno-desde-consumidor.md) · [Diseño responsive →](./diseno-responsive.md)
+[↑ Glosario](../../README.md) · [← Diseño intrínseco](./diseno-intrinseco.md) · [Diseño responsive →](./diseno-responsive.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Diseño desde consumidor](./diseno-desde-consumidor.md) · [Diseño responsive →](./diseno-responsive.md)
+[↑ Glosario](../../README.md) · [← Diseño intrínseco](./diseno-intrinseco.md) · [Diseño responsive →](./diseno-responsive.md)

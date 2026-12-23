@@ -1,6 +1,6 @@
 # Prueba de contrato
 
-[↑ Glosario](../../README.md) · [← Prueba de carga](./prueba-de-carga.md) · [Prueba de contrato dirigida por el consumidor →](./prueba-de-contrato-dirigida-por-el-consumidor.md)
+[↑ Glosario](../../README.md) · [← Prueba de componente](./prueba-de-componente.md) · [Prueba de contrato dirigida por el consumidor →](./prueba-de-contrato-dirigida-por-el-consumidor.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md)
 
@@ -41,7 +41,7 @@ La prueba de contrato comprueba lo que el contrato dice: si el contrato omite un
 **Se define o se desarrolla en:**
 
 - [SE-P18-C012 — Proyecto: herramienta operable multiplataforma](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c012-proyecto-herramienta-operable-multiplataforma/README.md) — [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md), CLI, TUI, servicios y automatización.
-- [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P25-C002 — SOLID y sus límites](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c002-solid-y-sus-limites/README.md) — [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md), Diseño, patrones y refactorización.
 - [SE-P26-C003 — GoF estructurales: Adapter, Decorator, Facade, Proxy y Composite](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c003-gof-estructurales-adapter-decorator-facade-proxy-y-composite/README.md) — [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md), Patrones de diseño, empresariales y de resiliencia.
 - [SE-P27-C004 — Capas, hexagonal, clean y ports and adapters](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba de carga](./prueba-de-carga.md) · [Prueba de contrato dirigida por el consumidor →](./prueba-de-contrato-dirigida-por-el-consumidor.md)
+[↑ Glosario](../../README.md) · [← Prueba de componente](./prueba-de-componente.md) · [Prueba de contrato dirigida por el consumidor →](./prueba-de-contrato-dirigida-por-el-consumidor.md)

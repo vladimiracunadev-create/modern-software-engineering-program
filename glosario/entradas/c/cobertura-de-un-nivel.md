@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P49-C001](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c001-workflows-frente-a-agentes-cuando-no-usar-un-agente/README.md), [SE-P49-C010](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c010-costo-latencia-y-seguridad-en-sistemas-con-llm/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Degradación](../d/degradacion.md), [Escalera de degradación](../e/escalera-de-degradacion.md), [Interruptor de circuito](../i/interruptor-de-circuito.md), [Selector de patrón](../s/selector-de-patron.md), [Sonda](../s/sonda.md).
+- **Ver también:** [Degradación](../d/degradacion.md), [Escalera de degradación](../e/escalera-de-degradacion.md), [Interruptor de circuito](../i/interruptor-de-circuito.md), [Selector](../s/selector.md), [Selector de patrón](../s/selector-de-patron.md), [Sonda](../s/sonda.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

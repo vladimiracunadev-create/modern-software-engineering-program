@@ -1,6 +1,6 @@
 # Tamaño y potencia
 
-[↑ Glosario](../../README.md) · [← Tamaño del mercado](./tamano-del-mercado.md) · [Tapado →](./tapado.md)
+[↑ Glosario](../../README.md) · [← Tamaño mínimo automático](./tamano-minimo-automatico.md) · [Tapado →](./tapado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tamaño del mercado](./tamano-del-mercado.md) · [Tapado →](./tapado.md)
+[↑ Glosario](../../README.md) · [← Tamaño mínimo automático](./tamano-minimo-automatico.md) · [Tapado →](./tapado.md)

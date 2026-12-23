@@ -2621,6 +2621,50 @@
     },
     {
       "id": "SE-P19-C011",
+      "title": "Layout moderno y diseño adaptable",
+      "part": "19",
+      "part_title": "Web, frontend y aplicaciones progresivas",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P19-C011.html"
+    },
+    {
+      "id": "SE-P19-C012",
+      "title": "Compilación y empaquetado: módulos, bundlers y tree-shaking",
+      "part": "19",
+      "part_title": "Web, frontend y aplicaciones progresivas",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P19-C012.html"
+    },
+    {
+      "id": "SE-P19-C013",
+      "title": "Pruebas de frontend: componente, visual y de extremo a extremo",
+      "part": "19",
+      "part_title": "Web, frontend y aplicaciones progresivas",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P19-C013.html"
+    },
+    {
+      "id": "SE-P19-C014",
+      "title": "Web Components, microfrontends y límites",
+      "part": "19",
+      "part_title": "Web, frontend y aplicaciones progresivas",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P19-C014.html"
+    },
+    {
+      "id": "SE-P19-C015",
       "title": "Taller: construir un flujo web resiliente",
       "part": "19",
       "part_title": "Web, frontend y aplicaciones progresivas",
@@ -2628,10 +2672,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": 4,
-      "url": "classes/SE-P19-C011.html"
+      "url": "classes/SE-P19-C015.html"
     },
     {
-      "id": "SE-P19-C012",
+      "id": "SE-P19-C016",
       "title": "Proyecto: aplicación web accesible y offline",
       "part": "19",
       "part_title": "Web, frontend y aplicaciones progresivas",
@@ -2639,7 +2683,7 @@
       "kind": "project",
       "hours": 8,
       "phase": 4,
-      "url": "classes/SE-P19-C012.html"
+      "url": "classes/SE-P19-C016.html"
     },
     {
       "id": "SE-P20-C001",
@@ -2752,8 +2796,30 @@
       "url": "classes/SE-P20-C010.html"
     },
     {
-      "id": "SE-P20-C013",
+      "id": "SE-P20-C011",
       "title": "OAuth 2 y OpenID Connect a fondo",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C011.html"
+    },
+    {
+      "id": "SE-P20-C012",
+      "title": "Paginación, filtros y diseño de consultas",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C012.html"
+    },
+    {
+      "id": "SE-P20-C013",
+      "title": "Versionado y retiro de APIs",
       "part": "20",
       "part_title": "Backend, APIs y procesamiento asíncrono",
       "stage": "D",
@@ -2764,7 +2830,7 @@
     },
     {
       "id": "SE-P20-C014",
-      "title": "Paginación, filtros y diseño de consultas",
+      "title": "Webhooks y eventos salientes",
       "part": "20",
       "part_title": "Backend, APIs y procesamiento asíncrono",
       "stage": "D",
@@ -2775,7 +2841,7 @@
     },
     {
       "id": "SE-P20-C015",
-      "title": "Versionado y retiro de APIs",
+      "title": "Pruebas de API",
       "part": "20",
       "part_title": "Backend, APIs y procesamiento asíncrono",
       "stage": "D",
@@ -2786,28 +2852,6 @@
     },
     {
       "id": "SE-P20-C016",
-      "title": "Webhooks y eventos salientes",
-      "part": "20",
-      "part_title": "Backend, APIs y procesamiento asíncrono",
-      "stage": "D",
-      "kind": "class",
-      "hours": 4,
-      "phase": "futura",
-      "url": "classes/SE-P20-C016.html"
-    },
-    {
-      "id": "SE-P20-C017",
-      "title": "Pruebas de API",
-      "part": "20",
-      "part_title": "Backend, APIs y procesamiento asíncrono",
-      "stage": "D",
-      "kind": "class",
-      "hours": 4,
-      "phase": "futura",
-      "url": "classes/SE-P20-C017.html"
-    },
-    {
-      "id": "SE-P20-C011",
       "title": "Taller: reparar una API insegura e inconsistente",
       "part": "20",
       "part_title": "Backend, APIs y procesamiento asíncrono",
@@ -2815,10 +2859,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": 4,
-      "url": "classes/SE-P20-C011.html"
+      "url": "classes/SE-P20-C016.html"
     },
     {
-      "id": "SE-P20-C012",
+      "id": "SE-P20-C017",
       "title": "Proyecto: servicio contractual operable",
       "part": "20",
       "part_title": "Backend, APIs y procesamiento asíncrono",
@@ -2826,7 +2870,7 @@
       "kind": "project",
       "hours": 8,
       "phase": 4,
-      "url": "classes/SE-P20-C012.html"
+      "url": "classes/SE-P20-C017.html"
     },
     {
       "id": "SE-P21-C001",

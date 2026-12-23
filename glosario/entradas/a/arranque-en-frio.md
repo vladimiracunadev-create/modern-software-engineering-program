@@ -36,7 +36,7 @@ Con tráfico sostenido y alto el costo de arranque se amortiza y deja de ser rel
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Entorno](../e/entorno.md), [Estado](../e/estado.md), [Latencia](../l/latencia.md), [Problemas](../p/problemas.md), [Borde de la red](../b/borde-de-la-red.md), [Difusión por rumor](../d/difusion-por-rumor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

@@ -246,7 +246,7 @@ La definición de «imposible», las secuencias y los oyentes son del autor; no 
 | Command | Acción como objeto que se puede encolar y deshacer |
 | Propiedad | Afirmación sobre toda una clase de entradas |
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Command](../../../glosario/entradas/c/command.md) · [Observer](../../../glosario/entradas/o/observer.md) · [Propiedad](../../../glosario/entradas/p/propiedad.md) · [Referencia débil](../../../glosario/entradas/r/referencia-debil.md) · [State](../../../glosario/entradas/s/state.md) · [Strategy](../../../glosario/entradas/s/strategy.md) · [Template Method](../../../glosario/entradas/t/template-method.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Aislamiento de fallos](../../../glosario/entradas/a/aislamiento-de-fallos.md) · [Command](../../../glosario/entradas/c/command.md) · [Observer](../../../glosario/entradas/o/observer.md) · [Propiedad](../../../glosario/entradas/p/propiedad.md) · [Referencia débil](../../../glosario/entradas/r/referencia-debil.md) · [State](../../../glosario/entradas/s/state.md) · [Strategy](../../../glosario/entradas/s/strategy.md) · [Template Method](../../../glosario/entradas/t/template-method.md).
 
 ---
 

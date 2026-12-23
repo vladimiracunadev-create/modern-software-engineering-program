@@ -10,7 +10,8 @@ Uso:
     python scripts/manifest_add_class.py --block 20 --title "OAuth 2 y OpenID Connect a fondo" \\
         --requires SE-P20-C005 [--hours 4] [--position 11]
 
-Con ``--dry-run`` solo imprime la entrada. Después hay que escribir ``content/part-NN/<código>.md`` y regenerar
+Con ``--dry-run`` solo imprime la entrada. Después hay que ejecutar ``scripts/renumber_block.py --block NN --apply`` (deja los códigos consecutivos en el orden pedagógico;
+el código que imprime esta herramienta es provisional), escribir ``content/part-NN/<código definitivo>.md`` y regenerar
 (``build_program_blueprint.py``, ``build_phase2.py``, ``build_phase3.py``, ``build_phase4.py``…): ninguna clase existe
 como publicada hasta que su contenido está en el repositorio.
 """
@@ -90,7 +91,7 @@ def main() -> int:
     print(json.dumps(entry, ensure_ascii=False))
     if not args.dry_run:
         MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-        print(f"MANIFEST_UPDATED: {code} en el bloque {block['id']}, posición {position}")
+        print(f"MANIFEST_UPDATED: {code} (provisional) en el bloque {block['id']}, posición {position}; ahora: python scripts/renumber_block.py --block {block['id']} --apply")
     return 0
 
 

@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Concurrencia](./concurrencia.md), [Mecanismo](../m/mecanismo.md), [Primera divergencia](../p/primera-divergencia.md), [Reducción por dimensiones](../r/reduccion-por-dimensiones.md), [Reproducción determinista](../r/reproduccion-determinista.md), [Una variable por experimento](../u/una-variable-por-experimento.md).
+- **Ver también:** [Carrera](./carrera.md), [Concurrencia](./concurrencia.md), [Mecanismo](../m/mecanismo.md), [Primera divergencia](../p/primera-divergencia.md), [Reducción por dimensiones](../r/reduccion-por-dimensiones.md), [Reproducción determinista](../r/reproduccion-determinista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

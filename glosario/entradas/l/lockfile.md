@@ -1,6 +1,6 @@
 # Lockfile
 
-[↑ Glosario](../../README.md) · [← Localización](./localizacion.md) · [Log →](./log.md)
+[↑ Glosario](../../README.md) · [← Localizador por rol](./localizador-por-rol.md) · [Log →](./log.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Localización](./localizacion.md) · [Log →](./log.md)
+[↑ Glosario](../../README.md) · [← Localizador por rol](./localizador-por-rol.md) · [Log →](./log.md)

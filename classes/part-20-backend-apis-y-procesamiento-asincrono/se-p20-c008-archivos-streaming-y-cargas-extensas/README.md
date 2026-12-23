@@ -6,7 +6,7 @@
 
 **Punto profesional.** La clase existe para que trates los archivos como flujos y no como bloques en memoria, midas cuánta memoria retiene cada diseño de lectura, reanudes una subida interrumpida repitiendo lo mínimo, detectes un archivo truncado y pongas límites a nombres, tamaños y descompresión. Un archivo es la entrada más grande y menos fiable que recibe un backend.
 
-**Por qué aparece aquí.** Se sitúa después de **Jobs, colas y procesamiento diferido** y antes de **Caching, rate limiting y protección**: `SE-P20-C007` dejó el trabajo diferido con garantías; el archivo es el trabajo más pesado de la plataforma y el que mejor muestra por qué conviene no cargar todo a la vez. Los límites que se fijan aquí (tamaño, ritmo, descompresión) alimentan la protección de `SE-P20-C009` y el taller de `SE-P20-C011`, donde el límite de cuerpo es uno de los defectos.
+**Por qué aparece aquí.** Se sitúa después de **Jobs, colas y procesamiento diferido** y antes de **Caching, rate limiting y protección**: `SE-P20-C007` dejó el trabajo diferido con garantías; el archivo es el trabajo más pesado de la plataforma y el que mejor muestra por qué conviene no cargar todo a la vez. Los límites que se fijan aquí (tamaño, ritmo, descompresión) alimentan la protección de `SE-P20-C009` y el taller de `SE-P20-C016`, donde el límite de cuerpo es uno de los defectos.
 
 **Error conceptual que debe corregir.** Creer que subir un archivo es «leer el cuerpo de la solicitud y guardarlo». Leerlo entero retiene tanta memoria como su tamaño por cada subida simultánea; confiar en el nombre que envía el cliente permite escribir fuera del directorio; y aceptar un archivo comprimido sin límite de salida permite que unos pocos kilobytes ocupen gigabytes.
 

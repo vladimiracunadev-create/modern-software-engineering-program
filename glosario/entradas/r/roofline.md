@@ -1,6 +1,6 @@
 # Roofline
 
-[↑ Glosario](../../README.md) · [← Rol](./rol.md) · [Rotación →](./rotacion.md)
+[↑ Glosario](../../README.md) · [← Ronda de red](./ronda-de-red.md) · [Rotación →](./rotacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Rol](./rol.md) · [Rotación →](./rotacion.md)
+[↑ Glosario](../../README.md) · [← Ronda de red](./ronda-de-red.md) · [Rotación →](./rotacion.md)

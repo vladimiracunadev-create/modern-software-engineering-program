@@ -1,6 +1,6 @@
 # SHA de commit
 
-[↑ Glosario](../../README.md) · [← Severidad](./severidad.md) · [Shell →](./shell.md)
+[↑ Glosario](../../README.md) · [← Severidad](./severidad.md) · [Shadow DOM →](./shadow-dom.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Severidad](./severidad.md) · [Shell →](./shell.md)
+[↑ Glosario](../../README.md) · [← Severidad](./severidad.md) · [Shadow DOM →](./shadow-dom.md)

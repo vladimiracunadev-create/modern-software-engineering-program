@@ -1,6 +1,6 @@
 # Flujo vertical
 
-[↑ Glosario](../../README.md) · [← Flujo manual](./flujo-manual.md) · [Flujos calientes y fríos →](./flujos-calientes-y-frios.md)
+[↑ Glosario](../../README.md) · [← Flujo normal](./flujo-normal.md) · [Flujos calientes y fríos →](./flujos-calientes-y-frios.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Flujo manual](./flujo-manual.md) · [Flujos calientes y fríos →](./flujos-calientes-y-frios.md)
+[↑ Glosario](../../README.md) · [← Flujo normal](./flujo-normal.md) · [Flujos calientes y fríos →](./flujos-calientes-y-frios.md)

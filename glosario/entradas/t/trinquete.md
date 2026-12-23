@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P27-C007](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Medida](../m/medida.md), [Regla](../r/regla.md), [Valor](../v/valor.md), [Alarma perdida](../a/alarma-perdida.md), [Erosión arquitectónica](../e/erosion-arquitectonica.md), [Falsa alarma](../f/falsa-alarma.md).
+- **Ver también:** [Medida](../m/medida.md), [Regla](../r/regla.md), [Tolerancia](./tolerancia.md), [Valor](../v/valor.md), [Alarma perdida](../a/alarma-perdida.md), [Erosión arquitectónica](../e/erosion-arquitectonica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -8,25 +8,25 @@
 
 Mutante que ninguna prueba de la suite detecta.
 
-Definición de trabajo de [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md).
+Definición de trabajo de [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md).
 
 ## Por qué importa
 
-La clase donde se define, [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md), existe con este propósito: la clase existe para que dejes de medir una suite de pruebas por cuántas pruebas tiene o cuántas líneas ejecuta, y empieces a medirla por los defectos que detecta.
+La clase donde se define, [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md), existe con este propósito: la clase existe para que dejes de medir una suite de pruebas por cuántas pruebas tiene o cuántas líneas ejecuta, y empieces a medirla por los defectos que detecta.
 
 ## Cómo funciona
 
-Según [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md):
+Según [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md):
 
 **Cómo leer la figura.** Cada barra es una suite y su longitud, los defectos detectados de catorce. El único superviviente de las propiedades, aceptar un curso inexistente, es un **mutante equivalente**: la comprobación de matrícula, que va después, ya devuelve 404 para un curso que no existe, así que el comportamiento observable no cambia. Las propiedades logran 13 porque generan combinaciones que los ejemplos no escribieron, y la unión de bordes y contrato llega a la misma cifra con mucho menos trabajo de ejecución. **Dónde deja de valer:** catorce defectos escritos por el autor sobre un manejador de 38 líneas no son una muestra de los defectos reales; la ordenación de las suites es robusta a estos defectos, no a otros.
 
-Según [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md):
+Según [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md):
 
 No hay un número universal. La puntuación sirve para encontrar comprobaciones que faltan, no como umbral de aprobación; un servicio con riesgos altos puede exigir revisar cada superviviente y uno de bajo riesgo, aceptar varios.
 
 ## Ejemplo
 
-Ejemplo de [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md) (sección «Preguntas frecuentes»):
+Ejemplo de [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md) (sección «Preguntas frecuentes»):
 
 No hay un número universal. La puntuación sirve para encontrar comprobaciones que faltan, no como umbral de aprobación; un servicio con riesgos altos puede exigir revisar cada superviviente y uno de bajo riesgo, aceptar varios.
 
@@ -34,15 +34,15 @@ No hay un número universal. La puntuación sirve para encontrar comprobaciones 
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **La suite pasa y el defecto llega a producción** — causa: se mide cobertura, no detección. Corrección: introducir defectos y revisar los supervivientes. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md))
-- **Se persigue un superviviente imposible** — causa: mutante equivalente. Corrección: demostrar la equivalencia y, si procede, quitar la comprobación sobrante. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md))
+- **La suite pasa y el defecto llega a producción** — causa: se mide cobertura, no detección. Corrección: introducir defectos y revisar los supervivientes. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md))
+- **Se persigue un superviviente imposible** — causa: mutante equivalente. Corrección: demostrar la equivalencia y, si procede, quitar la comprobación sobrante. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- El único superviviente de las propiedades, aceptar un curso inexistente, es un **mutante equivalente**: la comprobación de matrícula, que va después, ya devuelve 404 para un curso que no existe, así que el comportamiento observable no cambia. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md))
-- La puntuación sirve para encontrar comprobaciones que faltan, no como umbral de aprobación; un servicio con riesgos altos puede exigir revisar cada superviviente y uno de bajo riesgo, aceptar varios. ([SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md))
+- El único superviviente de las propiedades, aceptar un curso inexistente, es un **mutante equivalente**: la comprobación de matrícula, que va después, ya devuelve 404 para un curso que no existe, así que el comportamiento observable no cambia. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md))
+- La puntuación sirve para encontrar comprobaciones que faltan, no como umbral de aprobación; un servicio con riesgos altos puede exigir revisar cada superviviente y uno de bajo riesgo, aceptar varios. ([SE-P20-C015](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md))
 
 ## Relación con otros conceptos
 
@@ -54,7 +54,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C017 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C015 — Pruebas de API](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 **También se usa en** (11 clases más lo mencionan; las que más):
 

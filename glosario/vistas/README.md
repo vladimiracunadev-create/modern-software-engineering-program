@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-El glosario es una sola base de 2835 conceptos con treinta formas de consultarla. Ninguna vista copia las entradas: todas enlazan las mismas páginas del glosario, que a su vez enlazan las clases donde se enseña cada término.
+El glosario es una sola base de 2872 conceptos con treinta formas de consultarla. Ninguna vista copia las entradas: todas enlazan las mismas páginas del glosario, que a su vez enlazan las clases donde se enseña cada término.
 
 | N.º | Vista | Contenido |
 |---:|---|---|
@@ -31,14 +31,14 @@ El glosario es una sola base de 2835 conceptos con treinta formas de consultarla
 | 19 | [Tecnologías y herramientas](tecnologias-y-herramientas.md) | 14 conceptos |
 | 20 | [Vocabulario profesional](vocabulario-profesional.md) | 335 conceptos |
 | 21 | [Métricas e indicadores](metricas-e-indicadores.md) | 101 conceptos |
-| 22 | [Errores técnicos frecuentes](errores-tecnicos-frecuentes.md) | 89 conceptos |
-| 23 | [Fórmulas y matemática aplicada](formulas-y-matematica-aplicada.md) | 67 conceptos |
+| 22 | [Errores técnicos frecuentes](errores-tecnicos-frecuentes.md) | 92 conceptos |
+| 23 | [Fórmulas y matemática aplicada](formulas-y-matematica-aplicada.md) | 69 conceptos |
 | 24 | [Inteligencia artificial](inteligencia-artificial.md) | 233 conceptos |
-| 25 | [Seguridad y privacidad](seguridad-y-privacidad.md) | 108 conceptos |
+| 25 | [Seguridad y privacidad](seguridad-y-privacidad.md) | 107 conceptos |
 | 26 | [Cloud y operabilidad](cloud-y-operabilidad.md) | 214 conceptos |
 | 27 | [Sistemas distribuidos](sistemas-distribuidos.md) | 126 conceptos |
 | 28 | [Producto y negocio](producto-y-negocio.md) | 435 conceptos |
-| 29 | [Infraestructura](infraestructura.md) | 370 conceptos |
-| 30 | [Datos y bases de datos](datos-y-bases-de-datos.md) | 128 conceptos |
+| 29 | [Infraestructura](infraestructura.md) | 371 conceptos |
+| 30 | [Datos y bases de datos](datos-y-bases-de-datos.md) | 129 conceptos |
 
 Las comparaciones se editan en `glosario/comparaciones.json`; el resto de vistas se regeneran con `python scripts/build_glossary.py`.

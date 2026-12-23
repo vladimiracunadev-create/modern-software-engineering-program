@@ -6,7 +6,7 @@
 
 **Punto profesional.** La clase existe para que diseñes una operación que se pueda repetir sin duplicar su efecto, midas cuántos duplicados produce un reintento tras perder la respuesta, elijas una política de reintento que no agrave una caída y fijes cuánto tiempo recuerda el servicio una clave. El servidor no puede distinguir un reintento de una solicitud nueva sin ayuda del contrato.
 
-**Por qué aparece aquí.** Se sitúa después de **Autenticación, autorización y contexto** y antes de **Jobs, colas y procesamiento diferido**: `SE-P20-C005` ató cada solicitud a una identidad; esta clase ata cada intento a una intención. Sus mecanismos (clave de idempotencia con restricción única, retroceso con jitter y ventana de la clave) alimentan el trabajo diferido de `SE-P20-C007`, donde las entregas al menos una vez hacen inevitable el duplicado, y el taller de `SE-P20-C011`.
+**Por qué aparece aquí.** Se sitúa después de **Autenticación, autorización y contexto** y antes de **Jobs, colas y procesamiento diferido**: `SE-P20-C005` ató cada solicitud a una identidad; esta clase ata cada intento a una intención. Sus mecanismos (clave de idempotencia con restricción única, retroceso con jitter y ventana de la clave) alimentan el trabajo diferido de `SE-P20-C007`, donde las entregas al menos una vez hacen inevitable el duplicado, y el taller de `SE-P20-C016`.
 
 **Error conceptual que debe corregir.** Creer que reintentar es siempre seguro porque «la operación ya falló». Un tiempo agotado no dice que la operación no ocurrió: el servidor pudo confirmar y perder la respuesta, y el reintento crea un segundo efecto.
 

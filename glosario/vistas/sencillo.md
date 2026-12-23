@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Los 587 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
+Los 592 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
 
 Criterio de pertenencia (determinista y reproducible): el concepto es troncal (varias clases lo definen o es tema y sección a la vez) y no es una guía de rol. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -37,6 +37,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [API pública](../entradas/a/api-publica.md) — Todo lo que tu software promete a otros: nombres, formas de uso y comportamiento. Cambiarlo puede romper a quien depende de ello.
 - [Árbol de búsqueda](../entradas/a/arbol-de-busqueda.md) — Una forma de guardar datos ordenados en ramas, de modo que cada decisión descarta la mitad y buscar es rápido.
 - [Árbol de utilidad](../entradas/a/arbol-de-utilidad.md) — Una lista ordenada de situaciones de calidad (rapidez, seguridad…) con su importancia y su dificultad, para decidir qué proteger primero.
+- [Archivo de bloqueo](../entradas/a/archivo-de-bloqueo.md) — El archivo que anota las versiones exactas de todo lo que instalaste, para que otra persona, o tú mañana, instale exactamente lo mismo.
 - [Arranque en frío](../entradas/a/arranque-en-frio.md) — La demora cuando no hay nada listo y hay que preparar un entorno desde cero para atender una petición.
 - [Artefacto e instalación](../entradas/a/artefacto-e-instalacion.md) — Comprobar un paquete como lo recibirá quien lo use: construirlo, instalarlo limpio y ver que funciona.
 - [Atomicidad](../entradas/a/atomicidad.md) — Una operación se hace entera o no se hace; nadie ve un resultado a medias.
@@ -191,6 +192,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Dispersión](../entradas/d/dispersion.md) — Un poco de azar sumado a la espera de un reintento para que todos los clientes no vuelvan a la vez.
 - [Disponibilidad compuesta](../entradas/d/disponibilidad-compuesta.md) — La disponibilidad de un sistema que depende de varias piezas, calculada combinando la de cada una.
 - [Disponibilidad en cadena](../entradas/d/disponibilidad-en-cadena.md) — La probabilidad de que una operación salga bien cuando necesita que varias dependencias respondan: casi siempre baja.
+- [División de código](../entradas/d/division-de-codigo.md) — Cortar el código de una aplicación en varios archivos para cargar solo el que hace falta ahora y dejar el resto para cuando se pida.
 - [Doble de prueba](../entradas/d/doble-de-prueba.md) — Un sustituto de una pieza real que se usa en las pruebas para que sean más rápidas, aisladas y repetibles.
 - [Documentación ejecutable](../entradas/d/documentacion-ejecutable.md) — Documentación cuyos ejemplos se ejecutan y comprueban solos, para que no se queden desactualizados.
 - [Dominio](../entradas/d/dominio.md) — El área del mundo que el software representa, o también el nombre de una zona de internet.
@@ -266,6 +268,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Flujo](../entradas/f/flujo.md) — Una secuencia de datos que se procesan de uno en uno a medida que llegan.
 - [Formatter](../entradas/f/formatter.md) — Una herramienta que ordena el aspecto del código (sangrías, espacios) con reglas fijas, para no discutirlo.
 - [Fragmentación](../entradas/f/fragmentacion.md) — Dividir documentos en trozos del tamaño justo para buscarlos y entregárselos a un modelo.
+- [Fragmento](../entradas/f/fragmento.md) — Un trozo de algo más grande: un pedazo de texto que se entrega a un sistema, o uno de los archivos en que se corta una aplicación para cargarla por partes.
 - [Frontera](../entradas/f/frontera.md) — El punto donde cambian quién manda, qué significan las cosas, el rendimiento o el dueño.
 - [Frontera entre capas](../entradas/f/frontera-entre-capas.md) — El punto donde el código compartido habla con el de una plataforma; cada cruce cuesta.
 - [Fronteras entre modelos](../entradas/f/fronteras-entre-modelos.md) — Los puntos de un programa donde se mezclan estilos distintos (objetos, funciones, eventos) y hay que traducir.
@@ -405,6 +408,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Necesidades](../entradas/n/necesidades.md) — El resultado que una persona busca, dicho desde su punto de vista y sin nombrar la solución.
 - [Negociación por intereses](../entradas/n/negociacion-por-intereses.md) — Negociar a partir de las razones detrás de cada posición, no de las posiciones mismas.
 - [Nodo completo](../entradas/n/nodo-completo.md) — Un nodo de un árbol de métricas con nombre, fórmula, responsable y la decisión que informa.
+- [Nombre accesible](../entradas/n/nombre-accesible.md) — El texto con el que un lector de pantalla anuncia un control, calculado a partir de su etiqueta o su contenido; si falta, la persona oye solo «botón».
 - [Normalización](../entradas/n/normalizacion.md) — Llevar los datos a una forma estándar para poder compararlos o guardarlos sin duplicados.
 - [Normalización Unicode](../entradas/n/normalizacion-unicode.md) — Convertir un texto a una forma canónica para que letras que se ven iguales se comparen como iguales.
 
@@ -512,6 +516,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Reducción por dimensiones](../entradas/r/reduccion-por-dimensiones.md) — Quitar una variable a la vez de un fallo para encontrar el caso más pequeño que lo sigue provocando.
 - [Refactorización](../entradas/r/refactorizacion.md) — Mejorar la estructura interna del código sin cambiar lo que hace por fuera.
 - [Referencia](../entradas/r/referencia.md) — Una descripción completa y neutral de cómo funciona algo, para consultar, no para aprender desde cero.
+- [Reflujo](../entradas/r/reflujo.md) — Que el contenido se reacomode al ancho que hay, sin obligar a desplazarse a los lados además de hacia abajo, aunque se amplíe mucho el texto.
 - [Reformular como problema](../entradas/r/reformular-como-problema.md) — Pasar de un pedido a un enunciado claro: quién, qué intenta lograr, qué se lo impide y con qué consecuencia.
 - [Registro de auditoría](../entradas/r/registro-de-auditoria.md) — El historial de quién hizo qué, sobre qué y cuándo, que no se puede alterar.
 - [Registro de cambios](../entradas/r/registro-de-cambios.md) — El documento para personas que cuenta qué cambió en cada versión.

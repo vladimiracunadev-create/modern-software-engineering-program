@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Amenazas, controles, criptografía, identidad y privacidad. 108 conceptos.
+Amenazas, controles, criptografía, identidad y privacidad. 107 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 38 o 39 o el nombre contiene un término de seguridad. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -18,7 +18,6 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 - [Amenaza a validez](../entradas/a/amenaza-a-validez.md) — concepto · apoyo · [SE-P01-C012](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c012-proyecto-informe-reproducible-de-comportamiento-y-recursos/README.md). Mecanismo que ofrece otra explicación.
 - [Amenazas y requisitos de seguridad](../entradas/a/amenazas-y-requisitos-de-seguridad.md) — concepto · apoyo · [SE-P12-C008](../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md). Hipótesis de ataque enumeradas por elemento del sistema y los requisitos que las mitigan o las aceptan.
 - [Ancla externa](../entradas/a/ancla-externa.md) — concepto · apoyo · [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md). Huella de un registro publicada fuera del alcance de quien puede escribir en él.
-- [Archivo de bloqueo](../entradas/a/archivo-de-bloqueo.md) — concepto · apoyo · [SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md). Un archivo de bloqueo (*lockfile*) es el documento que fija la versión exacta y la huella de cada pieza de la clausura de dependencias ([SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md)); en [SE-P43-C004](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) es…
 - [Atestación](../entradas/a/atestacion.md) — concepto · apoyo · [SE-P39-C004](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md). Afirmación sobre un artefacto, ligada a su huella y normalmente firmada.
 - [Auto-actualización](../entradas/a/auto-actualizacion.md) — concepto · apoyo · [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md). Mecanismo por el cual la aplicación consulta, descarga e instala su propia versión nueva.
 

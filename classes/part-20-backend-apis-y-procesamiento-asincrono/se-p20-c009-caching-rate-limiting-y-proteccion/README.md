@@ -6,7 +6,7 @@
 
 **Punto profesional.** La clase existe para que decidas qué se guarda en caché y por cuánto tiempo, midas qué compras en aciertos y qué pagas en lecturas obsoletas, evites que una clave caliente que expira haga caer el origen y elijas un limitador de tasa sabiendo qué deja pasar en el borde de su ventana. Proteger el servicio es aceptar menos para poder responder bien.
 
-**Por qué aparece aquí.** Se sitúa después de **Archivos, streaming y cargas extensas** y antes de **Health, readiness y shutdown ordenado**: `SE-P20-C008` limitó lo que puede entrar por archivo; esta clase limita cuánto y con qué frecuencia. La caché y el limitador son la primera defensa de capacidad que combina con la cola de `SE-P20-C007` y con los sondeos de `SE-P20-C010`, y el taller de `SE-P20-C011` reutilizará sus límites como parte de la reparación.
+**Por qué aparece aquí.** Se sitúa después de **Archivos, streaming y cargas extensas** y antes de **Health, readiness y shutdown ordenado**: `SE-P20-C008` limitó lo que puede entrar por archivo; esta clase limita cuánto y con qué frecuencia. La caché y el limitador son la primera defensa de capacidad que combina con la cola de `SE-P20-C007` y con los sondeos de `SE-P20-C010`, y el taller de `SE-P20-C016` reutilizará sus límites como parte de la reparación.
 
 **Error conceptual que debe corregir.** Creer que una caché con TTL largo es «solo más rápida» y que un límite de «100 por 10 segundos» permite exactamente 100 por 10 segundos. El TTL largo sirve datos obsoletos; la ventana fija permite el doble del límite en dos segundos; y una clave que expira con cientos de lectores simultáneos los manda todos al origen.
 

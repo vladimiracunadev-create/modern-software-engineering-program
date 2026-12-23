@@ -8,25 +8,25 @@
 
 JWT dirigido al cliente que informa de quién inició sesión.
 
-Definición de trabajo de [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md).
+Definición de trabajo de [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md).
 
 ## Por qué importa
 
-En [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md), el tema «OpenID Connect» importa porque separa «quién inició sesión» (id_token, para el cliente) de «qué se puede hacer» (access token, para la API).
+En [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md), el tema «OpenID Connect» importa porque separa «quién inició sesión» (id_token, para el cliente) de «qué se puede hacer» (access token, para la API).
 
 ## Cómo funciona
 
-Según [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md):
+Según [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md):
 
 OAuth 2 no define cómo saber quién inició sesión: define cómo obtener permiso para llamar a una API. **OpenID Connect** añade una capa de identidad: cuando el cliente pide el alcance `openid`, recibe además un **`id_token`**, un JWT dirigido *al cliente* con `iss` (emisor), `sub` (sujeto), `aud` (el `client_id` del cliente), `exp`, `iat` y, si el cliente lo pidió, el `nonce` que envió. El cliente debe comprobar firma, emisor, audiencia, vigencia y `nonce` (el `nonce` impide repetir un token de otra sesión). La distinción práctica es esta: el `id_token` es para el cliente; la API solo debe aceptar access tokens cuya **audiencia sea ella**. Una API que acepta un `id_token` como credencial permite que un token emitido para otra aplicación abra sus recursos.
 
-Según [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md):
+Según [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md):
 
 La plataforma de entregas adopta el flujo de código con PKCE para la aplicación móvil y la de una sola página, redirects registrados que se comparan por cadena exacta, `state` por sesión, `nonce` en el `id_token` y una API que solo acepta access tokens con su audiencia y el alcance necesario. Los refresh tokens se rotan con detección de reutilización y se revocan al cerrar sesión. Compara este diseño con el original en tres casos: el enlace de un correo que inicia un flujo con el código de otra persona, un integrador que registra una dirección con otro dominio parecido y un access token de la aplicación web usado contra la API de notas.
 
 ## Ejemplo
 
-Ejemplo de [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md) (sección «Ejemplo profesional»):
 
 La plataforma de entregas adopta el flujo de código con PKCE para la aplicación móvil y la de una sola página, redirects registrados que se comparan por cadena exacta, `state` por sesión, `nonce` en el `id_token` y una API que solo acepta access tokens con su audiencia y el alcance necesario. Los refresh tokens se rotan con detección de reutilización y se revocan al cerrar sesión.
 
@@ -34,13 +34,13 @@ La plataforma de entregas adopta el flujo de código con PKCE para la aplicació
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Un token de otra app abre la API** — causa: la API no comprueba la audiencia o acepta `id_token`. Corrección: exigir audiencia propia y tipo de token. ([SE-P20-C013](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md))
+- **Un token de otra app abre la API** — causa: la API no comprueba la audiencia o acepta `id_token`. Corrección: exigir audiencia propia y tipo de token. ([SE-P20-C011](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- La distinción práctica es esta: el `id_token` es para el cliente; la API solo debe aceptar access tokens cuya **audiencia sea ella**. ([SE-P20-C013](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md))
+- La distinción práctica es esta: el `id_token` es para el cliente; la API solo debe aceptar access tokens cuya **audiencia sea ella**. ([SE-P20-C011](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md))
 
 ## Relación con otros conceptos
 
@@ -52,7 +52,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C011 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 ## Sinónimos y traducción
 

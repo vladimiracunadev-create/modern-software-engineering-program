@@ -53,7 +53,7 @@ Declarar límites no sustituye a hacer el trabajo: un informe honesto de un trab
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P19-C012](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline/README.md).
+[SE-P19-C016](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c016-proyecto-aplicacion-web-accesible-y-offline/README.md).
 
 ## Sinónimos y traducción
 

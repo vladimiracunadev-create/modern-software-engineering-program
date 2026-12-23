@@ -1,6 +1,6 @@
 # Contrato compatible
 
-[↑ Glosario](../../README.md) · [← Contrato](./contrato.md) · [Contrato de arquitectura →](./contrato-de-arquitectura.md)
+[↑ Glosario](../../README.md) · [← Contrato](./contrato.md) · [Contrato de API →](./contrato-de-api.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Contrato](./contrato.md) · [Contrato de arquitectura →](./contrato-de-arquitectura.md)
+[↑ Glosario](../../README.md) · [← Contrato](./contrato.md) · [Contrato de API →](./contrato-de-api.md)

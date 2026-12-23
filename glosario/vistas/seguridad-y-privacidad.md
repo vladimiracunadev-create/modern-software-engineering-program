@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Amenazas, controles, criptografía, identidad y privacidad. 109 conceptos.
+Amenazas, controles, criptografía, identidad y privacidad. 108 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 38 o 39 o el nombre contiene un término de seguridad. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -119,7 +119,6 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 ## N
 
 - [No verificable](../entradas/n/no-verificable.md) — concepto · apoyo · [SE-P39-C011](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md). Afirmación sobre la cual ninguna comprobación disponible puede decidir.
-- [Nonce](../entradas/n/nonce.md) — concepto · apoyo · [SE-P38-C005](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c005-criptografia-aplicada-y-gestion-de-claves/README.md). Valor que no debe repetirse con la misma clave; no es secreto.
 - [Normalizar](../entradas/n/normalizar.md) — concepto · apoyo · [SE-P39-C001](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c001-build-reproducible-y-hermetico/README.md). Fijar o eliminar toda información del entorno (hora, orden, ruta, usuario) que el formato incrusta.
 
 ## O

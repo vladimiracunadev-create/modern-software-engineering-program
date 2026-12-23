@@ -31,7 +31,7 @@ Un corpus pobre limita lo que se explora; el *fuzzing* encuentra fallos, no demu
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md), [SE-P35-C005](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c005-pruebas-basadas-en-propiedades-y-modelos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](./conjunto.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Conjunto](./conjunto.md), [Defectos introducidos](../d/defectos-introducidos.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

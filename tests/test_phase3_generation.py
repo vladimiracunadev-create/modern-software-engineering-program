@@ -17,6 +17,8 @@ class PhaseThreeGenerationTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.program = json.loads((ROOT / "curriculum.yaml").read_text(encoding="utf-8"))
         cls.lessons = [lesson for part in cls.program["parts"] for lesson in part["lessons"]]
+        # Las clases de la ampliación no llevan contratos de fase 3 ni 4: se prueban en otra parte.
+        cls.contract = [lesson for lesson in cls.lessons if ps.is_contract_class(lesson["id"])]
 
     def test_curriculum_has_no_class_workflow_states(self) -> None:
         self.assertTrue(all("status" not in item for item in self.lessons))
@@ -71,7 +73,7 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             part_page.index("SE-P00-C001 — Software, sistemas y productos"),
             part_page.index("Resumen visual del recorrido"),
         )
-        self.assertEqual(12, part_page.count('class="route-number"'))
+        self.assertEqual(len(ps.class_ids(0)), part_page.count('class="route-number"'))
         part_labels = {
             "01": "analizador local de eventos",
             "02": "kit de diagnóstico multiplataforma",
@@ -96,11 +98,11 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             for lesson in part["lessons"]:
                 self.assertIn(f"{lesson['id']} —", guide, lesson["id"])
                 self.assertIn(f'<h4 id="{lesson["id"].lower()}-', part_page, lesson["id"])
-        for index, lesson in enumerate(self.lessons[:120]):
+        for lesson in [item for item in self.contract if int(item["id"][4:6]) < 10]:
             readme = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
             page = (ROOT / "site/classes" / f"{lesson['id']}.html").read_text(encoding="utf-8")
             self.assertIn("## Antes de empezar", readme, lesson["id"])
-            part_number = index // 12
+            part_number = int(lesson["id"][4:6])
             expected_case = "Campus Abierto" if part_number == 0 else part_labels[f"{part_number:02d}"]
             self.assertIn(expected_case, readme, lesson["id"])
             self.assertIn("## Errores comunes y cómo corregirlos", readme, lesson["id"])
@@ -128,7 +130,7 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         workflow = (ROOT / ".github/workflows/validate.yml").read_text(encoding="utf-8")
         self.assertIn("labs/part-01-machine-observer/tests", workflow)
         lab_url = "labs/part-01-machine-observer"
-        for lesson in self.lessons[12:24]:
+        for lesson in [item for item in self.lessons if item["id"].startswith("SE-P01-")]:
             text = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
             self.assertIn(lab_url, text, lesson["id"])
         developed_page = (ROOT / "site/classes/SE-P01-C012.html").read_text(encoding="utf-8")

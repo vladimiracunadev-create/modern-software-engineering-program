@@ -1,6 +1,6 @@
 # Identificador de correlación
 
-[↑ Glosario](../../README.md) · [← Identificabilidad](./identificabilidad.md) · [Identificador de sesión →](./identificador-de-sesion.md)
+[↑ Glosario](../../README.md) · [← Identificabilidad](./identificabilidad.md) · [Identificador de evento →](./identificador-de-evento.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Identificabilidad](./identificabilidad.md) · [Identificador de sesión →](./identificador-de-sesion.md)
+[↑ Glosario](../../README.md) · [← Identificabilidad](./identificabilidad.md) · [Identificador de evento →](./identificador-de-evento.md)

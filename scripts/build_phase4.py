@@ -60,6 +60,8 @@ def expected_files(program: dict) -> dict[Path, str]:
         if part["id"] not in shared.PROFILES or part["id"] not in shared.TEACHING:
             raise ValueError(f"Missing phase 4 teaching profile for part {part['id']}")
         for lesson in part["lessons"]:
+            if ps.class_phase(lesson["id"]) != 4:
+                continue
             _, _, previous, following = entries[lesson["id"]]
             directory = ROOT / lesson["path"]
             if lesson["id"] in shared.PUBLISHED_EDITORIAL_IDS:
@@ -76,9 +78,9 @@ def expected_files(program: dict) -> dict[Path, str]:
     # editorial íntegro en content/: se publican (README y página del portal) sin actividad
     # ni rúbrica, porque los contratos de actividad cubren solo las fases 3 y 4.
     for part in program["parts"]:
-        if ps.part_phase(int(part["id"])) is not None:
-            continue
         for lesson in part["lessons"]:
+            if ps.class_phase(lesson["id"]) is not None:
+                continue
             if not (ROOT / "content" / f"part-{part['id']}" / f"{lesson['id']}.md").is_file():
                 continue
             _, _, previous, following = entries[lesson["id"]]

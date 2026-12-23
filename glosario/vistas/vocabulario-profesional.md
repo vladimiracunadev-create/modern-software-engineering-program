@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Términos del trabajo cotidiano de un equipo de ingeniería. 334 conceptos.
+Términos del trabajo cotidiano de un equipo de ingeniería. 335 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el nombre o una variante contiene un término de práctica profesional; o el concepto nace en los bloques 00, 15, 17 o 44. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -77,6 +77,7 @@ Criterio de pertenencia (determinista y reproducible): el nombre o una variante 
 - [Contingencia](../entradas/c/contingencia.md) — concepto · apoyo · [SE-P00-C008](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c008-restricciones-riesgos-y-compromisos-entre-atributos/README.md). Responde si el evento ocurre.
 - [Contrato](../entradas/c/contrato.md) — concepto · troncal · [SE-P00-C011](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md). Un contrato es la descripción verificable de lo que una pieza de software promete a quienes la usan y de lo que espera de ellos. Es una de…
 - [Contrato compatible](../entradas/c/contrato-compatible.md) — concepto · apoyo · [SE-P28-C004](../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md). Cambio que no obliga a los consumidores existentes a modificarse.
+- [Contrato de API](../entradas/c/contrato-de-api.md) — concepto · apoyo · [SE-P20-C015](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md). Descripción de qué se puede pedir y qué se devuelve, con sus formas y errores.
 - [Contrato de arquitectura](../entradas/c/contrato-de-arquitectura.md) — concepto · apoyo · [SE-P51-C003](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c003-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md). Acuerdo entre gobierno e implementación sobre qué debe cumplirse y qué desvíos se aceptan.
 - [Contrato de bootstrap](../entradas/c/contrato-de-bootstrap.md) — concepto · troncal · [SE-P08-C012](../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md). El contrato de bootstrap es, en [SE-P08-C012](../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), una guía que parte de un host soportado y termina en una prueba verde: describe cómo pasar de una máquina con…
 - [Contrato de comparación](../entradas/c/contrato-de-comparacion.md) — concepto · troncal · [SE-P07-C006](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md). El contrato de comparación es el conjunto de propiedades que una relación de orden debe cumplir para que ordenar tenga sentido. [SE-P07-C006](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md) lo enuncia así: ordenar requiere una…

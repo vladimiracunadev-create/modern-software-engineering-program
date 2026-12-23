@@ -2752,6 +2752,61 @@
       "url": "classes/SE-P20-C010.html"
     },
     {
+      "id": "SE-P20-C013",
+      "title": "OAuth 2 y OpenID Connect a fondo",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C013.html"
+    },
+    {
+      "id": "SE-P20-C014",
+      "title": "Paginación, filtros y diseño de consultas",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C014.html"
+    },
+    {
+      "id": "SE-P20-C015",
+      "title": "Versionado y retiro de APIs",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C015.html"
+    },
+    {
+      "id": "SE-P20-C016",
+      "title": "Webhooks y eventos salientes",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C016.html"
+    },
+    {
+      "id": "SE-P20-C017",
+      "title": "Pruebas de API",
+      "part": "20",
+      "part_title": "Backend, APIs y procesamiento asíncrono",
+      "stage": "D",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P20-C017.html"
+    },
+    {
       "id": "SE-P20-C011",
       "title": "Taller: reparar una API insegura e inconsistente",
       "part": "20",

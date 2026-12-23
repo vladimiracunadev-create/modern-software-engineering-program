@@ -1,6 +1,6 @@
 # CLI
 
-[↑ Glosario](../../README.md) · [← Clave sustituta](./clave-sustituta.md) · [Cloud Architect →](./cloud-architect.md)
+[↑ Glosario](../../README.md) · [← Clave sustituta](./clave-sustituta.md) · [Cliente público →](./cliente-publico.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Clave sustituta](./clave-sustituta.md) · [Cloud Architect →](./cloud-architect.md)
+[↑ Glosario](../../README.md) · [← Clave sustituta](./clave-sustituta.md) · [Cliente público →](./cliente-publico.md)

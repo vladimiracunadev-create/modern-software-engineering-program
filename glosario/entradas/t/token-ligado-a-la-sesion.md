@@ -1,6 +1,6 @@
 # Token ligado a la sesión
 
-[↑ Glosario](../../README.md) · [← Token de diseño](./token-de-diseno.md) · [Tope de concurrencia →](./tope-de-concurrencia.md)
+[↑ Glosario](../../README.md) · [← Token de diseño](./token-de-diseno.md) · [Token opaco →](./token-opaco.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Token de diseño](./token-de-diseno.md) · [Tope de concurrencia →](./tope-de-concurrencia.md)
+[↑ Glosario](../../README.md) · [← Token de diseño](./token-de-diseno.md) · [Token opaco →](./token-opaco.md)

@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C001](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c001-integracion-sincrona-y-asincrona/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evento](../e/evento.md), [Comando](../c/comando.md), [Documento](../d/documento.md), [Sobre](../s/sobre.md).
+- **Ver también:** [Emisor](../e/emisor.md), [Evento](../e/evento.md), [Comando](../c/comando.md), [Documento](../d/documento.md), [Sobre](../s/sobre.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

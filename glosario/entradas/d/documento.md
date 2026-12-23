@@ -41,7 +41,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C001](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estado](../e/estado.md), [Ciclo](../c/ciclo.md), [Comando](../c/comando.md), [Consulta recursiva](../c/consulta-recursiva.md), [Documento embebido](./documento-embebido.md), [Evento](../e/evento.md).
+- **Ver también:** [Estado](../e/estado.md), [Receptor](../r/receptor.md), [Ciclo](../c/ciclo.md), [Comando](../c/comando.md), [Consulta recursiva](../c/consulta-recursiva.md), [Documento embebido](./documento-embebido.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

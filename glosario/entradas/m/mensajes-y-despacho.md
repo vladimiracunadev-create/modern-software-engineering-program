@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Estado](../e/estado.md), [Método](./metodo.md), [Tipo](../t/tipo.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md), [Objetos de valor y entidades](../o/objetos-de-valor-y-entidades.md).
+- **Ver también:** [Estado](../e/estado.md), [Método](./metodo.md), [Receptor](../r/receptor.md), [Tipo](../t/tipo.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

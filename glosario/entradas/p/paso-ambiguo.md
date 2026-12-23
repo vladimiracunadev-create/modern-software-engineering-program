@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Escenario](../e/escenario.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Ejemplo como especificación](../e/ejemplo-como-especificacion.md), [Given-When-Then](../g/given-when-then.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Escenario](../e/escenario.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Defectos introducidos](../d/defectos-introducidos.md), [Ejemplo como especificación](../e/ejemplo-como-especificacion.md), [Given-When-Then](../g/given-when-then.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

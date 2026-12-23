@@ -40,7 +40,7 @@ La clave debe conservarse un tiempo acotado y declarado: el servidor no puede re
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P14-C002](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c002-arquitectura-de-informacion-y-navegacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Intención](../i/intencion.md), [Operación](../o/operacion.md), [Reintentos](../r/reintentos.md), [Affordance percibida](../a/affordance-percibida.md), [Entrega al menos una vez / como máximo una vez](../e/entrega-al-menos-una-vez-como-maximo-una-vez.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Intención](../i/intencion.md), [Operación](../o/operacion.md), [Receptor](../r/receptor.md), [Affordance percibida](../a/affordance-percibida.md), [Entrega al menos una vez / como máximo una vez](../e/entrega-al-menos-una-vez-como-maximo-una-vez.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -59,7 +59,7 @@ La clave debe conservarse un tiempo acotado y declarado: el servidor no puede re
 - [SE-P47-C011 — Taller: detener, recuperar y evaluar un agente](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
 - [SE-P49-C008 — Ejecución durable, reintentos e idempotencia](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c008-ejecucion-durable-reintentos-e-idempotencia/README.md) — [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md), Patrones agénticos y sistemas con LLM.
 
-**También se usa en** (32 clases más lo mencionan; las que más):
+**También se usa en** (33 clases más lo mencionan; las que más):
 
 [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md), [SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md), [SE-P19-C011](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-taller-construir-un-flujo-web-resiliente/README.md), [SE-P36-C006](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c006-timeouts-retries-backoff-y-jitter/README.md), [SE-P31-C011](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c011-taller-provocar-y-contener-mensajes-duplicados/README.md), [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P34-C010](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c010-comercio-electronico-carrito-inventario-pagos-y-devoluciones/README.md), [SE-P03-C012](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c012-proyecto-servicio-observable-y-tolerante-a-fallos-de-red/README.md).
 

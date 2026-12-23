@@ -54,7 +54,7 @@ def main() -> int:
     for part in program["parts"]:
         for lesson in part["lessons"]:
             directory = ROOT / lesson["path"]
-            if ps.part_phase(int(part["id"])) != 3:
+            if ps.class_phase(lesson["id"]) != 3:
                 continue
             draft_count += 1
             readme = directory / "README.md"
@@ -145,7 +145,7 @@ def main() -> int:
         audited_classes = pedagogical_audit.get("classes", [])
         if any("maturity" in item or "approval" in item for item in audited_classes):
             failures.append(f"class state leaked into pedagogical audit: part-{part_number:02d}")
-        if len(audited_classes) != 12:
+        if len(audited_classes) != len(ps.contract_class_ids(part_number)):
             failures.append(f"invalid pedagogical class count: part-{part_number:02d}")
 
     audit = (ROOT / "docs/PHASE3-CONTENT-AUDIT.md").read_text(encoding="utf-8")

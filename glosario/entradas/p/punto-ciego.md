@@ -43,7 +43,7 @@ El punto ciego se conoce solo cuando se encuentra: no existe un método para lis
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md), [SE-P30-C001](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c001-del-dato-operacional-al-analitico/README.md), [SE-P30-C011](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c011-taller-reparar-un-pipeline-defectuoso/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Oráculo](../o/oraculo.md), [Regla](../r/regla.md), [Cobertura](../c/cobertura.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Evidencia de ejecución](../e/evidencia-de-ejecucion.md).
+- **Ver también:** [Oráculo](../o/oraculo.md), [Regla](../r/regla.md), [Cobertura](../c/cobertura.md), [Control](../c/control.md), [Defectos introducidos](../d/defectos-introducidos.md), [Evidencia](../e/evidencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

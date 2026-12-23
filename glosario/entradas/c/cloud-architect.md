@@ -1,6 +1,6 @@
 # Cloud Architect
 
-[↑ Glosario](../../README.md) · [← CLI](./cli.md) · [Cloud Engineer →](./cloud-engineer.md)
+[↑ Glosario](../../README.md) · [← Cliente público](./cliente-publico.md) · [Cloud Engineer →](./cloud-engineer.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← CLI](./cli.md) · [Cloud Engineer →](./cloud-engineer.md)
+[↑ Glosario](../../README.md) · [← Cliente público](./cliente-publico.md) · [Cloud Engineer →](./cloud-engineer.md)

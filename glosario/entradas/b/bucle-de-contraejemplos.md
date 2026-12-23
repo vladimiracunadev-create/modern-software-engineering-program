@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C010](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c010-especificaciones-ejecutables-y-pruebas-contractuales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Mutante superviviente](../m/mutante-superviviente.md), [Variante defectuosa](../v/variante-defectuosa.md), [Regla](../r/regla.md), [Cláusula completa](../c/clausula-completa.md), [Decisión humana abierta](../d/decision-humana-abierta.md), [Revisor de coherencia](../r/revisor-de-coherencia.md).
+- **Ver también:** [Defectos introducidos](../d/defectos-introducidos.md), [Mutante superviviente](../m/mutante-superviviente.md), [Regla](../r/regla.md), [Superviviente](../s/superviviente.md), [Cláusula completa](../c/clausula-completa.md), [Decisión humana abierta](../d/decision-humana-abierta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

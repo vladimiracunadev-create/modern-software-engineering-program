@@ -53,7 +53,7 @@ Para reglas con muchas combinaciones, una tabla de decisión es más compacta qu
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Contextos](../c/contextos.md), [Resultado](../r/resultado.md), [Cobertura combinatoria](../c/cobertura-combinatoria.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Ejemplo como especificación](../e/ejemplo-como-especificacion.md).
+- **Ver también:** [Contextos](../c/contextos.md), [Resultado](../r/resultado.md), [Cobertura combinatoria](../c/cobertura-combinatoria.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Defectos introducidos](../d/defectos-introducidos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

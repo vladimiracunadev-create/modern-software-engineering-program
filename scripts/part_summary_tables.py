@@ -2,7 +2,7 @@
 
 Esquema canónico de un README de parte desarrollada:
 
-1. ``## Guía razonada clase por clase``: explica las 12 clases, sin enlaces sueltos;
+1. ``## Guía razonada clase por clase``: explica todas las clases del bloque, sin enlaces sueltos;
 2. ``## Resumen operativo del recorrido``: una tabla con una fila por clase, enlace
    a la clase, su título como núcleo profesional y su aporte acumulativo.
 

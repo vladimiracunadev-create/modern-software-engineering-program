@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](../c/condicion.md), [Token](../t/token.md), [Audiencia](../a/audiencia.md), [Credencial efímera](../c/credencial-efimera.md), [Identidad federada](../i/identidad-federada.md), [Sujeto](../s/sujeto.md).
+- **Ver también:** [Condición](../c/condicion.md), [Receptor](./receptor.md), [Token](../t/token.md), [Audiencia](../a/audiencia.md), [Credencial efímera](../c/credencial-efimera.md), [Identidad federada](../i/identidad-federada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

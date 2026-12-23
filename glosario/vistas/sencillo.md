@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Los 584 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
+Los 587 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
 
 Criterio de pertenencia (determinista y reproducible): el concepto es troncal (varias clases lo definen o es tema y sección a la vez) y no es una guía de rol. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -23,6 +23,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [ADR](../entradas/a/adr.md) — Una nota corta que deja escrito qué se decidió en el diseño, por qué y qué alternativas se descartaron, para no volver a discutirlo.
 - [Afirmación refutable](../entradas/a/afirmacion-refutable.md) — Una afirmación tan concreta (qué, cuánto y en quién) que un resultado podría demostrar que es falsa.
 - [Agrupar por necesidad](../entradas/a/agrupar-por-necesidad.md) — Juntar pedidos distintos que en el fondo buscan lo mismo, para resolver la necesidad y no cada pedido por separado.
+- [Aislamiento](../entradas/a/aislamiento.md) — Que una cosa funcione sin depender de lo que dejó otra: una prueba que no se rompe por lo que hizo la anterior, o los datos de un cliente que nadie más puede ver.
 - [Alcance](../entradas/a/alcance.md) — Hasta dónde llega algo: lo que se va a hacer, lo que cubre una regla o lo que alcanza una variable en el código.
 - [Almacén de características](../entradas/a/almacen-de-caracteristicas.md) — Un lugar donde se guardan los datos de entrada de un modelo de IA para usar los mismos al entrenar y al responder.
 - [Alternativas existentes](../entradas/a/alternativas-existentes.md) — Todo lo que la gente hace hoy para resolver su problema, incluso no hacer nada. Ese es el verdadero competidor.
@@ -158,6 +159,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 
 - [Decisión de entrega](../entradas/d/decision-de-entrega.md) — El juicio explícito, con criterios y defectos conocidos a la vista, de si se puede construir sobre un documento.
 - [Decisión humana abierta](../entradas/d/decision-humana-abierta.md) — Un punto que el sistema no puede cerrar solo y que debe decidir una persona con autoridad, dejando constancia.
+- [Defectos introducidos](../entradas/d/defectos-introducidos.md) — Fallos pequeños que se ponen a propósito en un programa para comprobar si las pruebas los detectan; si ninguna prueba falla, esa prueba no vigila lo que creías.
 - [Defensa por profundidad](../entradas/d/defensa-por-profundidad.md) — Hacer preguntas cada vez más específicas sobre un mismo trabajo hasta ver hasta dónde llega de verdad el conocimiento.
 - [Definición de listo](../entradas/d/definicion-de-listo.md) — El acuerdo sobre qué información debe tener una tarea antes de empezar a construirla.
 - [Definición de terminado](../entradas/d/definicion-de-terminado.md) — La lista de comprobaciones que un trabajo debe pasar para considerarse realmente terminado y usable.
@@ -577,6 +579,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Selección parcial](../entradas/s/seleccion-parcial.md) — Obtener solo una parte del orden, como los k mayores, sin ordenar toda la colección.
 - [Selectividad](../entradas/s/selectividad.md) — La fracción de filas que deja pasar una condición; si deja pocas, un índice ayuda.
 - [Semántica antes que sintaxis](../entradas/s/semantica-antes-que-sintaxis.md) — Para comparar dos soluciones, primero comprobar que hacen lo mismo, y recién después compararlas por cómo se ven.
+- [Semánticas de entrega](../entradas/s/semanticas-de-entrega.md) — Lo que se promete sobre cuántas veces llega un mensaje: como máximo una vez (puede perderse), al menos una vez (puede repetirse) o exactamente una vez (muy difícil de lograr).
 - [Semilla](../entradas/s/semilla.md) — El valor inicial de un generador de azar que permite repetir exactamente la misma secuencia.
 - [Semver](../entradas/s/semver.md) — Una convención para numerar versiones (mayor.menor.parche) que indica si un cambio rompe o no la compatibilidad.
 - [Sensibilidad](../entradas/s/sensibilidad.md) — Cuánto cambia el resultado de un modelo al mover un supuesto mientras los demás quedan fijos.

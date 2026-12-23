@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P46-C005](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c005-prototipado-scaffolding-y-exploracion-de-alternativas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Fuente de verdad](../f/fuente-de-verdad.md), [Cuarentena](../c/cuarentena.md), [Documentación ejecutable](../d/documentacion-ejecutable.md), [Migración](../m/migracion.md), [Prueba de caracterización](./prueba-de-caracterizacion.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Fuente de verdad](../f/fuente-de-verdad.md), [Cuarentena](../c/cuarentena.md), [Defectos introducidos](../d/defectos-introducidos.md), [Documentación ejecutable](../d/documentacion-ejecutable.md), [Migración](../m/migracion.md), [Prueba de caracterización](./prueba-de-caracterizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

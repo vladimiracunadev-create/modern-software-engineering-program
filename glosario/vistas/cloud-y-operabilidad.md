@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Nube, despliegue, observabilidad y respuesta a incidentes. 213 conceptos.
+Nube, despliegue, observabilidad y respuesta a incidentes. 214 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 33, 36, 40, 41 o 42 o el nombre contiene un término de operación. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -271,6 +271,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 - [Tapado](../entradas/t/tapado.md) — concepto · apoyo · [SE-P42-C008](../../classes/part-42-ingenieria-del-caos/se-p42-c008-caos-continuo-automatizacion-en-ci-cd-y-en-produccion/README.md). Regresión que no se manifiesta porque otra protección la compensa.
 - [Tasa de fallos de los cambios](../entradas/t/tasa-de-fallos-de-los-cambios.md) — métrica · apoyo · [SE-P40-C010](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c010-metricas-dora-y-mejora-sin-gaming/README.md). Fracción de los despliegues que requieren una intervención inmediata tras ejecutarse.
 - [Telemetría](../entradas/t/telemetria.md) — concepto · apoyo · [SE-P18-C010](../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c010-telemetria-opt-in-y-privacidad-en-herramientas/README.md). Datos de uso o de funcionamiento enviados por una herramienta a quien la mantiene.
+- [Telemetría de versión](../entradas/t/telemetria-de-version.md) — concepto · apoyo · [SE-P20-C015](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md). Recuento de solicitudes por versión y por cliente.
 - [Tiempo de recuperación](../entradas/t/tiempo-de-recuperacion.md) — concepto · apoyo · [SE-P40-C010](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c010-metricas-dora-y-mejora-sin-gaming/README.md). En las métricas de entrega, el tiempo de recuperación es el tiempo que tarda en restaurarse el servicio tras un despliegue fallido ([SE-P40-C010](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c010-metricas-dora-y-mejora-sin-gaming/README.md)). No se debe confundir con…
 - [Tóxico](../entradas/t/toxico.md) — concepto · apoyo · [SE-P42-C005](../../classes/part-42-ingenieria-del-caos/se-p42-c005-caos-en-kubernetes-y-en-plataformas-cloud/README.md). Alteración configurable de una conexión (latencia, corte, límite de datos, pérdida) que el proxy aplica en una dirección.
 - [Traza](../entradas/t/traza.md) — concepto · troncal · [SE-P02-C009](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c009-logs-del-sistema-y-diagnostico-de-fallos/README.md). Una traza es el registro ordenado del recorrido de algo por un sistema. El programa la usa con matices según el contexto:

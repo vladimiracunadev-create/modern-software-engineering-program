@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Clase de cambio](../c/clase-de-cambio.md), [Excepción](../e/excepcion.md), [Práctica](./practica.md), [Revisión](../r/revision.md), [Impacto escapado](../i/impacto-escapado.md), [Impacto evitado por hora](../i/impacto-evitado-por-hora.md).
+- **Ver también:** [Clase de cambio](../c/clase-de-cambio.md), [Excepción](../e/excepcion.md), [Práctica](./practica.md), [Revisión](../r/revision.md), [Defectos introducidos](../d/defectos-introducidos.md), [Impacto escapado](../i/impacto-escapado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

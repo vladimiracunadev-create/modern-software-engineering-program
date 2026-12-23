@@ -158,7 +158,7 @@ La costura convierte 771 ms en 0,34 ms por 300 pruebas. Con una consulta real de
 
 - **[prueba de caracterización](../../../glosario/entradas/p/prueba-de-caracterizacion.md):** prueba que fija el comportamiento actual de un código, sea o no el correcto, para detectar cambios no deseados.
 - **[maestro dorado](../../../glosario/entradas/m/maestro-dorado.md):** conjunto de entradas con las salidas registradas del código actual, usado como expectativa.
-- **[mutante](../../../glosario/entradas/v/variante-defectuosa.md):** copia del código con un cambio pequeño introducido a propósito para comprobar si la suite lo detecta.
+- **[mutante](../../../glosario/entradas/d/defectos-introducidos.md):** copia del código con un cambio pequeño introducido a propósito para comprobar si la suite lo detecta.
 - **[costura (seam)](../../../glosario/entradas/c/costura.md):** lugar donde puede alterarse el comportamiento de un programa sin editar el código en ese lugar.
 - **[no determinismo](../../../glosario/entradas/n/no-determinismo.md):** dependencia de la salida de factores distintos de la entrada, como el orden de un conjunto, el reloj o el azar.
 
@@ -301,11 +301,11 @@ Se ejecutaron tres experimentos en Windows y Ubuntu (WSL2): las cifras de cobert
 
 - **[prueba de caracterización](../../../glosario/entradas/p/prueba-de-caracterizacion.md):** prueba que fija el comportamiento actual de un código, sea o no el correcto, para detectar cambios no deseados.
 - **[maestro dorado](../../../glosario/entradas/m/maestro-dorado.md):** conjunto de entradas con las salidas registradas del código actual, usado como expectativa.
-- **[mutante](../../../glosario/entradas/v/variante-defectuosa.md):** copia del código con un cambio pequeño introducido a propósito para comprobar si la suite lo detecta.
+- **[mutante](../../../glosario/entradas/d/defectos-introducidos.md):** copia del código con un cambio pequeño introducido a propósito para comprobar si la suite lo detecta.
 - **[costura (seam)](../../../glosario/entradas/c/costura.md):** lugar donde puede alterarse el comportamiento de un programa sin editar el código en ese lugar.
 - **[no determinismo](../../../glosario/entradas/n/no-determinismo.md):** dependencia de la salida de factores distintos de la entrada, como el orden de un conjunto, el reloj o el azar.
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Costura](../../../glosario/entradas/c/costura.md) · [Fuentes de no determinismo](../../../glosario/entradas/f/fuentes-de-no-determinismo.md) · [Maestro dorado](../../../glosario/entradas/m/maestro-dorado.md) · [No determinismo](../../../glosario/entradas/n/no-determinismo.md) · [Prueba de caracterización](../../../glosario/entradas/p/prueba-de-caracterizacion.md) · [Variante defectuosa](../../../glosario/entradas/v/variante-defectuosa.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Costura](../../../glosario/entradas/c/costura.md) · [Defectos introducidos](../../../glosario/entradas/d/defectos-introducidos.md) · [Fuentes de no determinismo](../../../glosario/entradas/f/fuentes-de-no-determinismo.md) · [Maestro dorado](../../../glosario/entradas/m/maestro-dorado.md) · [No determinismo](../../../glosario/entradas/n/no-determinismo.md) · [Prueba de caracterización](../../../glosario/entradas/p/prueba-de-caracterizacion.md).
 
 ---
 

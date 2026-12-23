@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](../c/conjunto.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md), [Refactorización](./refactorizacion.md), [Valor de borde](../v/valor-de-borde.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Conjunto](../c/conjunto.md), [Defectos introducidos](../d/defectos-introducidos.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md), [Refactorización](./refactorizacion.md), [Valor de borde](../v/valor-de-borde.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

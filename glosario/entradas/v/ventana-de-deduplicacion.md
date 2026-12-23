@@ -47,7 +47,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C003](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c003-brokers-colas-topics-y-logs-distribuidos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Repetición](../r/repeticion.md), [A lo sumo una vez](../a/a-lo-sumo-una-vez.md), [Al menos una vez](../a/al-menos-una-vez.md), [Arranque en frío](../a/arranque-en-frio.md), [Consumidor idempotente](../c/consumidor-idempotente.md), [Ejecución gestionada](../e/ejecucion-gestionada.md).
+- **Ver también:** [Receptor](../r/receptor.md), [Repetición](../r/repeticion.md), [A lo sumo una vez](../a/a-lo-sumo-una-vez.md), [Al menos una vez](../a/al-menos-una-vez.md), [Arranque en frío](../a/arranque-en-frio.md), [Consumidor idempotente](../c/consumidor-idempotente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

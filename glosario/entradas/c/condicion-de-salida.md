@@ -41,7 +41,7 @@ La señal no decide por sí sola: es el disparador de una revisión, no una orde
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Patrón](../p/patron.md), [Señal](../s/senal.md), [Consecuencia](./consecuencia.md), [Costo estructural](./costo-estructural.md), [Entradas de frontera](../e/entradas-de-frontera.md), [Fuerza](../f/fuerza.md).
+- **Ver también:** [Patrón](../p/patron.md), [Señal](../s/senal.md), [Consecuencia](./consecuencia.md), [Costo estructural](./costo-estructural.md), [Defectos introducidos](../d/defectos-introducidos.md), [Entradas de frontera](../e/entradas-de-frontera.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

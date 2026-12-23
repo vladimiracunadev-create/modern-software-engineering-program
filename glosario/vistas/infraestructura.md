@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Máquinas, redes, sistemas operativos, plataformas y runtimes. 368 conceptos.
+Máquinas, redes, sistemas operativos, plataformas y runtimes. 370 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 02, 03, 22, 23, 33 o 40 o el nombre contiene un término de infraestructura. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -103,7 +103,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 - [Credencial efímera](../entradas/c/credencial-efimera.md) — concepto · apoyo · [SE-P40-C004](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/README.md). Credencial que expira por sí sola en minutos u horas.
 - [Criptografía poscuántica](../entradas/c/criptografia-poscuantica.md) — concepto · apoyo · [SE-P23-C009](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c009-criptografia-poscuantica-y-migracion/README.md). Algoritmos clásicos que se creen resistentes a ordenadores cuánticos.
 - [Criterio de parada](../entradas/c/criterio-de-parada.md) — concepto · apoyo · [SE-P22-C007](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md). Condición que termina el bucle.
-- [Cursor](../entradas/c/cursor.md) — concepto · apoyo · [SE-P03-C009](../../classes/part-03-redes-internet-y-protocolos/se-p03-c009-sockets-conexiones-persistentes-y-tiempo-real/README.md). Posición reanudable dentro de una secuencia de eventos.
+- [Cursor](../entradas/c/cursor.md) — concepto · apoyo · [SE-P03-C009](../../classes/part-03-redes-internet-y-protocolos/se-p03-c009-sockets-conexiones-persistentes-y-tiempo-real/README.md). Valor que identifica el punto del que continúa un recorrido.
 
 ## D
 
@@ -165,6 +165,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 
 ## F
 
+- [Falsificación de solicitudes del lado del servidor](../entradas/f/falsificacion-de-solicitudes-del-lado-del-servidor.md) — concepto · apoyo · [SE-P20-C016](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md). Ataque que hace que un servidor llame a direcciones elegidas por el atacante.
 - [Falso sentido de aislamiento](../entradas/f/falso-sentido-de-aislamiento.md) — concepto · apoyo · [SE-P23-C011](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md). Creer que algo contiene lo que no se ha probado.
 - [Fijar por SHA](../entradas/f/fijar-por-sha.md) — concepto · apoyo · [SE-P40-C011](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c011-taller-endurecer-un-pipeline-vulnerable/README.md). Referenciar una acción por el identificador completo de un contenido en lugar de una etiqueta que puede moverse.
 - [Firmware](../entradas/f/firmware.md) — concepto · apoyo · [SE-P01-C001](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c001-arquitectura-basica-de-un-computador-moderno/README.md). Programa almacenado en la memoria no volátil de un dispositivo que controla su hardware y se actualiza con procedimientos propios.
@@ -385,6 +386,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 - [Sellado](../entradas/s/sellado.md) — concepto · apoyo · [SE-P23-C007](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c007-hardware-seguro-tee-y-atestacion/README.md). Derivación de una clave atada a una medición concreta.
 - [Separación de funciones](../entradas/s/separacion-de-funciones.md) — concepto · troncal · [SE-P33-C007](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md). La separación de funciones es el principio de que ninguna persona complete sola una actividad crítica ([SE-P33-C007](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). Es un control de NIST: quien propone un cambio no es…
 - [Servicio](../entradas/s/servicio.md) — concepto · troncal · [SE-P02-C004](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md). Servicio tiene dos sentidos en el programa:
+- [Servidor de autorización](../entradas/s/servidor-de-autorizacion.md) — concepto · apoyo · [SE-P20-C013](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md). Componente que autentica a la persona y emite códigos y tokens.
 - [Servidor MCP](../entradas/s/servidor-mcp.md) — concepto · apoyo · [SE-P47-C007](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c007-mcp-recursos-prompts-tools-y-confianza/README.md). Programa que expone herramientas, recursos o plantillas de petición a un agente mediante el protocolo.
 - [Shell](../entradas/s/shell.md) — concepto · apoyo · [SE-P02-C005](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c005-terminales-shells-y-composicion-de-comandos/README.md). Lenguaje que analiza órdenes y coordina procesos.
 - [SIMT](../entradas/s/simt.md) — sigla · apoyo · [SE-P23-C004](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c004-gpu-y-aceleradores-modelo-de-ejecucion/README.md). Modelo en el que un mismo programa lo ejecutan muchos hilos sobre datos distintos.

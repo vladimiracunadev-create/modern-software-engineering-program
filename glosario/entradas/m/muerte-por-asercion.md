@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** [Variante defectuosa](../v/variante-defectuosa.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Prerrequisito:** [Defectos introducidos](../d/defectos-introducidos.md), [Defectos introducidos](../d/defectos-introducidos.md).
 - **Ver también:** [Valor](../v/valor.md), [Muerte por excepción](./muerte-por-excepcion.md), [Paquete de evidencia](../p/paquete-de-evidencia.md), [Prueba frágil](../p/prueba-fragil.md), [Rojo, verde, refactor](../r/rojo-verde-refactor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

@@ -1,6 +1,6 @@
 # Identificador de sesión
 
-[↑ Glosario](../../README.md) · [← Identificador de correlación](./identificador-de-correlacion.md) · [Identificadores y expresiones spdx →](./identificadores-y-expresiones-spdx.md)
+[↑ Glosario](../../README.md) · [← Identificador de evento](./identificador-de-evento.md) · [Identificadores y expresiones spdx →](./identificadores-y-expresiones-spdx.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Identificador de correlación](./identificador-de-correlacion.md) · [Identificadores y expresiones spdx →](./identificadores-y-expresiones-spdx.md)
+[↑ Glosario](../../README.md) · [← Identificador de evento](./identificador-de-evento.md) · [Identificadores y expresiones spdx →](./identificadores-y-expresiones-spdx.md)

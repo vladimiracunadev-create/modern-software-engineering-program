@@ -38,7 +38,7 @@ Guardar identificadores consume espacio y exige una política de retención; pas
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C006](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c006-esquemas-de-datos-y-validacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Contrato de interfaz](./contrato-de-interfaz.md), [Evento](../e/evento.md), [Evento de dominio](../e/evento-de-dominio.md), [GraphQL](../g/graphql.md), [Instantánea](../i/instantanea.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Receptor](../r/receptor.md), [Contrato de interfaz](./contrato-de-interfaz.md), [Evento](../e/evento.md), [Evento de dominio](../e/evento-de-dominio.md), [GraphQL](../g/graphql.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

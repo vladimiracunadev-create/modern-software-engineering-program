@@ -39,7 +39,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md), [SE-P35-C011](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c011-taller-demostrar-que-una-prueba-detecta-defectos/README.md), [SE-P37-C001](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-P37-C009](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c009-verificacion-formal-y-model-checking-tla-spark-y-alloy/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Resultado](../r/resultado.md), [Cobertura de condiciones](./cobertura-de-condiciones.md), [HIL](../h/hil.md), [MC/DC](../m/mc-dc.md), [Par de independencia](../p/par-de-independencia.md), [SIL](../s/sil.md).
+- **Ver también:** [Resultado](../r/resultado.md), [Cobertura de condiciones](./cobertura-de-condiciones.md), [Defectos introducidos](../d/defectos-introducidos.md), [HIL](../h/hil.md), [MC/DC](../m/mc-dc.md), [Par de independencia](../p/par-de-independencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

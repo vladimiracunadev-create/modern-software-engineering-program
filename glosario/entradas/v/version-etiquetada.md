@@ -1,6 +1,6 @@
 # Versión etiquetada
 
-[↑ Glosario](../../README.md) · [← Versión de esquema](./version-de-esquema.md) · [Versión mínima soportada →](./version-minima-soportada.md)
+[↑ Glosario](../../README.md) · [← Versión de esquema](./version-de-esquema.md) · [Versión mayor →](./version-mayor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Versión de esquema](./version-de-esquema.md) · [Versión mínima soportada →](./version-minima-soportada.md)
+[↑ Glosario](../../README.md) · [← Versión de esquema](./version-de-esquema.md) · [Versión mayor →](./version-mayor.md)

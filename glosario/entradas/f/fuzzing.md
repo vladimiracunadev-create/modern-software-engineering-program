@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md), [SE-P35-C005](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c005-pruebas-basadas-en-propiedades-y-modelos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Generación](../g/generacion.md), [Análisis estático](../a/analisis-estatico.md), [Caso de abuso](../c/caso-de-abuso.md), [Corpus](../c/corpus.md), [Mutante equivalente](../m/mutante-equivalente.md), [Puntuación de mutación](../p/puntuacion-de-mutacion.md).
+- **Ver también:** [Generación](../g/generacion.md), [Análisis estático](../a/analisis-estatico.md), [Caso de abuso](../c/caso-de-abuso.md), [Corpus](../c/corpus.md), [Defectos introducidos](../d/defectos-introducidos.md), [Mutante equivalente](../m/mutante-equivalente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

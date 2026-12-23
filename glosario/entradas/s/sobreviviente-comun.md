@@ -38,7 +38,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** [Variante defectuosa](../v/variante-defectuosa.md).
+- **Prerrequisito:** [Defectos introducidos](../d/defectos-introducidos.md).
 - **Ver también:** [Artefacto de verificación](../a/artefacto-de-verificacion.md), [Combinación de prácticas](../c/combinacion-de-practicas.md), [Dimensión no variada](../d/dimension-no-variada.md), [Mutante del silencio](../m/mutante-del-silencio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

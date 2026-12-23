@@ -1,6 +1,6 @@
 # Callbacks, promesas y corrutinas
 
-[↑ Glosario](../../README.md) · [← Calificador](./calificador.md) · [Cambio compatible →](./cambio-compatible.md)
+[↑ Glosario](../../README.md) · [← Calificador](./calificador.md) · [Cambio aditivo →](./cambio-aditivo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Calificador](./calificador.md) · [Cambio compatible →](./cambio-compatible.md)
+[↑ Glosario](../../README.md) · [← Calificador](./calificador.md) · [Cambio aditivo →](./cambio-aditivo.md)

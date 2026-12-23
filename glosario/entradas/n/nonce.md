@@ -2,13 +2,17 @@
 
 [↑ Glosario](../../README.md) · [← Nombre accesible](./nombre-accesible.md) · [Normalización →](./normalizacion.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
+> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
 ## Definición
 
 Valor que no debe repetirse con la misma clave; no es secreto.
 
 Definición de trabajo de [SE-P38-C005 — Criptografía aplicada y gestión de claves](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c005-criptografia-aplicada-y-gestion-de-claves/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md): Valor que liga un `id_token` a una sesión concreta del cliente.
 
 ## Por qué importa
 
@@ -45,14 +49,15 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P38-C004](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c004-validacion-codificacion-y-clases-de-inyeccion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Secreto](../s/secreto.md), [Valor](../v/valor.md), [Cifrado autenticado](../c/cifrado-autenticado.md), [Cifrado de sobre](../c/cifrado-de-sobre.md), [Código de autenticación de mensaje](../c/codigo-de-autenticacion-de-mensaje.md), [Comparación de tiempo constante](../c/comparacion-de-tiempo-constante.md).
+- **Prerrequisito:** [Token](../t/token.md).
+- **Ver también:** [Id_token](../i/id-token.md), [Secreto](../s/secreto.md), [Valor](../v/valor.md), [Audiencia](../a/audiencia.md), [Cifrado autenticado](../c/cifrado-autenticado.md), [Cifrado de sobre](../c/cifrado-de-sobre.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P38-C005 — Criptografía aplicada y gestión de claves](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c005-criptografia-aplicada-y-gestion-de-claves/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 **También se usa en** (3 clases más lo mencionan; las que más):

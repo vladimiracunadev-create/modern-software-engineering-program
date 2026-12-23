@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P18-C001](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c001-diseno-de-interfaces-de-linea-de-comandos/README.md), [SE-P18-C011](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c011-taller-endurecer-una-automatizacion-fragil/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Documento](../d/documento.md), [Herramientas](../h/herramientas.md), [Decisión humana abierta](../d/decision-humana-abierta.md), [Prueba de contrato](../p/prueba-de-contrato.md), [Tabla de diferencias](../t/tabla-de-diferencias.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Documento](../d/documento.md), [Herramientas](../h/herramientas.md), [Decisión humana abierta](../d/decision-humana-abierta.md), [Defectos introducidos](../d/defectos-introducidos.md), [Prueba de contrato](../p/prueba-de-contrato.md), [Tabla de diferencias](../t/tabla-de-diferencias.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

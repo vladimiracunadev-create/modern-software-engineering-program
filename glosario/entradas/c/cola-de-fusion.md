@@ -1,6 +1,6 @@
 # Cola de fusión
 
-[↑ Glosario](../../README.md) · [← Cola de cartas muertas](./cola-de-cartas-muertas.md) · [Cola de integración →](./cola-de-integracion.md)
+[↑ Glosario](../../README.md) · [← Cola de errores](./cola-de-errores.md) · [Cola de integración →](./cola-de-integracion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md)
 
@@ -74,4 +74,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cola de cartas muertas](./cola-de-cartas-muertas.md) · [Cola de integración →](./cola-de-integracion.md)
+[↑ Glosario](../../README.md) · [← Cola de errores](./cola-de-errores.md) · [Cola de integración →](./cola-de-integracion.md)

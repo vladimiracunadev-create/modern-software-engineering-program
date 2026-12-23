@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-P26-C010](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c010-antipatrones-y-deuda-de-diseno/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Variante](../v/variante.md), [Condición de salida](../c/condicion-de-salida.md), [Entradas de frontera](../e/entradas-de-frontera.md), [Maestro dorado](../m/maestro-dorado.md), [Prueba de caracterización](../p/prueba-de-caracterizacion.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Variante](../v/variante.md), [Condición de salida](../c/condicion-de-salida.md), [Defectos introducidos](../d/defectos-introducidos.md), [Entradas de frontera](../e/entradas-de-frontera.md), [Maestro dorado](../m/maestro-dorado.md), [Prueba de caracterización](../p/prueba-de-caracterizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

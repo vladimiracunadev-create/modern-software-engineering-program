@@ -1,6 +1,6 @@
 # Contrato de arquitectura
 
-[↑ Glosario](../../README.md) · [← Contrato compatible](./contrato-compatible.md) · [Contrato de bootstrap →](./contrato-de-bootstrap.md)
+[↑ Glosario](../../README.md) · [← Contrato de API](./contrato-de-api.md) · [Contrato de bootstrap →](./contrato-de-bootstrap.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -56,4 +56,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Contrato compatible](./contrato-compatible.md) · [Contrato de bootstrap →](./contrato-de-bootstrap.md)
+[↑ Glosario](../../README.md) · [← Contrato de API](./contrato-de-api.md) · [Contrato de bootstrap →](./contrato-de-bootstrap.md)

@@ -1,6 +1,6 @@
 # Tope de concurrencia
 
-[↑ Glosario](../../README.md) · [← Token ligado a la sesión](./token-ligado-a-la-sesion.md) · [Tope de iteraciones →](./tope-de-iteraciones.md)
+[↑ Glosario](../../README.md) · [← Token restringido al emisor](./token-restringido-al-emisor.md) · [Tope de iteraciones →](./tope-de-iteraciones.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -56,4 +56,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Token ligado a la sesión](./token-ligado-a-la-sesion.md) · [Tope de iteraciones →](./tope-de-iteraciones.md)
+[↑ Glosario](../../README.md) · [← Token restringido al emisor](./token-restringido-al-emisor.md) · [Tope de iteraciones →](./tope-de-iteraciones.md)

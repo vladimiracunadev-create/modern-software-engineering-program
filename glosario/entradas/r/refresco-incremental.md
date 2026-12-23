@@ -1,6 +1,6 @@
 # Refresco incremental
 
-[↑ Glosario](../../README.md) · [← Reformular como problema](./reformular-como-problema.md) · [Regeneración incremental →](./regeneracion-incremental.md)
+[↑ Glosario](../../README.md) · [← Reformular como problema](./reformular-como-problema.md) · [Refresh token →](./refresh-token.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reformular como problema](./reformular-como-problema.md) · [Regeneración incremental →](./regeneracion-incremental.md)
+[↑ Glosario](../../README.md) · [← Reformular como problema](./reformular-como-problema.md) · [Refresh token →](./refresh-token.md)

@@ -1,6 +1,6 @@
 # Defensa en profundidad
 
-[↑ Glosario](../../README.md) · [← Defecto sembrado](./defecto-sembrado.md) · [Defensa por profundidad →](./defensa-por-profundidad.md)
+[↑ Glosario](../../README.md) · [← Defectos introducidos](./defectos-introducidos.md) · [Defensa por profundidad →](./defensa-por-profundidad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -64,4 +64,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Defecto sembrado](./defecto-sembrado.md) · [Defensa por profundidad →](./defensa-por-profundidad.md)
+[↑ Glosario](../../README.md) · [← Defectos introducidos](./defectos-introducidos.md) · [Defensa por profundidad →](./defensa-por-profundidad.md)

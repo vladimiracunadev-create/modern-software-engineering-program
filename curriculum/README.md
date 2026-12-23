@@ -3,7 +3,7 @@
 > [!WARNING]
 > Este índice de 260 horas se conserva como antecedente de la versión 0.1. La
 > arquitectura vigente está en [`../curriculum.yaml`](../curriculum.yaml): 52 partes
-> desarrolladas (624 clases y 2.808 horas estimadas). Estos documentos se migrarán sin
+> desarrolladas (629 clases y 2.826 horas estimadas). Estos documentos se migrarán sin
 > perder su historia en las fases de construcción.
 
 Duración histórica sugerida: **260 horas** más práctica autónoma.

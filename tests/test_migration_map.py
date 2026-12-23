@@ -21,7 +21,8 @@ class MigrationMapTests(unittest.TestCase):
 
     def test_every_developed_class_is_mapped_once_without_collisions(self) -> None:
         self.assertEqual([], self.result["problems"])
-        self.assertEqual(ps.developed_class_count(), len(self.rows))
+        legacy = [c for n in ps.developed_parts() for c in ps.class_ids(n) if ps.is_legacy_class(c)]
+        self.assertEqual(len(legacy), len(self.rows))
 
     def test_new_id_comes_from_the_block_position_not_from_a_global_total(self) -> None:
         for r in self.rows:

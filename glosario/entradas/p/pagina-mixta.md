@@ -1,6 +1,6 @@
 # Página mixta
 
-[↑ Glosario](../../README.md) · [← Página huérfana](./pagina-huerfana.md) · [Paquete →](./paquete.md)
+[↑ Glosario](../../README.md) · [← Página huérfana](./pagina-huerfana.md) · [Paginación por clave →](./paginacion-por-clave.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Página huérfana](./pagina-huerfana.md) · [Paquete →](./paquete.md)
+[↑ Glosario](../../README.md) · [← Página huérfana](./pagina-huerfana.md) · [Paginación por clave →](./paginacion-por-clave.md)

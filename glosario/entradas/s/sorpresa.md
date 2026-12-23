@@ -1,6 +1,6 @@
 # Sorpresa
 
-[↑ Glosario](../../README.md) · [← Sondeo de vida](./sondeo-de-vida.md) · [SOUP →](./soup.md)
+[↑ Glosario](../../README.md) · [← Soporte tras la sucesora](./soporte-tras-la-sucesora.md) · [SOUP →](./soup.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md)
 
@@ -68,4 +68,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Sondeo de vida](./sondeo-de-vida.md) · [SOUP →](./soup.md)
+[↑ Glosario](../../README.md) · [← Soporte tras la sucesora](./soporte-tras-la-sucesora.md) · [SOUP →](./soup.md)

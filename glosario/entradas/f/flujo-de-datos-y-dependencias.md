@@ -1,6 +1,6 @@
 # Flujo de datos y dependencias
 
-[↑ Glosario](../../README.md) · [← Flujo automatizado](./flujo-automatizado.md) · [Flujo huérfano →](./flujo-huerfano.md)
+[↑ Glosario](../../README.md) · [← Flujo de código de autorización](./flujo-de-codigo-de-autorizacion.md) · [Flujo huérfano →](./flujo-huerfano.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Flujo automatizado](./flujo-automatizado.md) · [Flujo huérfano →](./flujo-huerfano.md)
+[↑ Glosario](../../README.md) · [← Flujo de código de autorización](./flujo-de-codigo-de-autorizacion.md) · [Flujo huérfano →](./flujo-huerfano.md)

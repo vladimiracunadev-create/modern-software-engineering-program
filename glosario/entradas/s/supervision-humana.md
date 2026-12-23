@@ -1,6 +1,6 @@
 # Supervisión humana
 
-[↑ Glosario](../../README.md) · [← Superficie de ataque](./superficie-de-ataque.md) · [Suposición →](./suposicion.md)
+[↑ Glosario](../../README.md) · [← Superficie de ataque](./superficie-de-ataque.md) · [Superviviente →](./superviviente.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Superficie de ataque](./superficie-de-ataque.md) · [Suposición →](./suposicion.md)
+[↑ Glosario](../../README.md) · [← Superficie de ataque](./superficie-de-ataque.md) · [Superviviente →](./superviviente.md)

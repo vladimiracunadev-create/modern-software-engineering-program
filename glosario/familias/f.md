@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← Diseño, arquitectura, datos e integración](e.md) · [Operación, evolución y liderazgo →](g.md)
 
-231 conceptos cuya primera aparición está en las partes de la etapa F. Cada sección es una parte; los conceptos troncales van primero.
+230 conceptos cuya primera aparición está en las partes de la etapa F. Cada sección es una parte; los conceptos troncales van primero.
 
 ## Parte 35 — Estrategia y técnicas de prueba
 
@@ -145,7 +145,7 @@
 
 ## Parte 38 — Seguridad, privacidad y cumplimiento
 
-39 conceptos.
+38 conceptos.
 
 - [Activo](../entradas/a/activo.md) — concepto · apoyo · [SE-P38-C001](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md). En seguridad, un activo es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día…
 - [Ancla externa](../entradas/a/ancla-externa.md) — concepto · apoyo · [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md). Huella de un registro publicada fuera del alcance de quien puede escribir en él.
@@ -172,7 +172,6 @@
 - [Matriz de autorización](../entradas/m/matriz-de-autorizacion.md) — concepto · apoyo · [SE-P38-C003](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c003-autorizacion-recursos-y-minimo-privilegio/README.md). Enumeración de combinaciones de rol, acción, relación con el recurso y estado, cada una con su resultado esperado.
 - [Minimización de datos](../entradas/m/minimizacion-de-datos.md) — concepto · apoyo · [SE-P38-C007](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c007-privacidad-por-diseno-y-minimizacion/README.md). Principio de recoger y conservar solo los datos adecuados, pertinentes y necesarios para una finalidad declarada.
 - [Muestreo de auditoría](../entradas/m/muestreo-de-auditoria.md) — concepto · apoyo · [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md). Selección de un subconjunto de eventos o registros para inferir la tasa de defectos de la población completa.
-- [Nonce](../entradas/n/nonce.md) — concepto · apoyo · [SE-P38-C005](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c005-criptografia-aplicada-y-gestion-de-claves/README.md). Valor que no debe repetirse con la misma clave; no es secreto.
 - [Paridad entre ambientes](../entradas/p/paridad-entre-ambientes.md) — concepto · apoyo · [SE-P38-C006](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c006-secretos-configuracion-y-separacion-de-ambientes/README.md). Igualdad de código, imagen y estructura entre desarrollo, pruebas y producción, con diferencias solo en configuración y credenciales.
 - [Presupuesto de privacidad](../entradas/p/presupuesto-de-privacidad.md) — concepto · apoyo · [SE-P38-C007](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c007-privacidad-por-diseno-y-minimizacion/README.md). Cantidad acumulada de pérdida de privacidad que consumen las respuestas con ruido de un mismo conjunto de datos.
 - [Radio de una filtración](../entradas/r/radio-de-una-filtracion.md) — concepto · apoyo · [SE-P38-C006](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c006-secretos-configuracion-y-separacion-de-ambientes/README.md). Conjunto de recursos y datos que quien obtiene un secreto puede alcanzar con él.

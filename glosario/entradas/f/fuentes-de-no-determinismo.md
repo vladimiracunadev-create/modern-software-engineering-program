@@ -48,7 +48,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C007](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c007-dobles-virtualizacion-y-entornos-de-prueba/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Constructor de datos](../c/constructor-de-datos.md), [Costura](../c/costura.md), [Dependencia del orden](../d/dependencia-del-orden.md), [Determinismo](../d/determinismo.md), [Fixture](./fixture.md), [Maestro dorado](../m/maestro-dorado.md).
+- **Ver también:** [Constructor de datos](../c/constructor-de-datos.md), [Costura](../c/costura.md), [Defectos introducidos](../d/defectos-introducidos.md), [Dependencia del orden](../d/dependencia-del-orden.md), [Determinismo](../d/determinismo.md), [Fixture](./fixture.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

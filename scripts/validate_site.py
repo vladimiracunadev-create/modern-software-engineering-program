@@ -107,7 +107,7 @@ def main() -> int:
     expected_classes = ps.developed_class_count()
     if len(catalog.get("classes", [])) != expected_classes:
         failures.append(f"site catalog does not contain {expected_classes} developed classes")
-    phase3 = [c["id"] for n in ps.PHASE3_PARTS for c in cm.block_classes(f"{n:02d}")]
+    phase3 = [code for n in ps.PHASE3_PARTS for code in ps.contract_class_ids(n)]
     foundation = {c["id"] for n in range(0, 6) for c in cm.block_classes(f"{n:02d}")}
     for code in phase3:
         draft = (SITE / "classes" / f"{code}.html").read_text(encoding="utf-8")

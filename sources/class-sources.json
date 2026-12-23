@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "verified_on": "2026-10-02",
-  "class_count": 624,
+  "class_count": 629,
   "classes": {
     "SE-P00-C001": {
       "source_ids": [
@@ -2203,6 +2203,41 @@
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
     "SE-P20-C010": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C013": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C014": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C015": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C016": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C017": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"

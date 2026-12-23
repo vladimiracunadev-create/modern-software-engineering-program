@@ -315,7 +315,7 @@ def exp_paginacion() -> dict:
     def planes(d: sqlite3.Connection, medir: bool) -> dict:
         out = {}
         for c in combos:
-            consulta = "select * from entregas " + sqls[c] + " limit 50"
+            consulta = "select * from entregas " + sqls[c] + " limit 50"  # nosec B608 - fragmentos fijos del propio experimento, sin entrada externa
             plan = " | ".join(r[3] for r in d.execute("explain query plan " + consulta))
             if "SEARCH" in plan:
                 tipo = "busca por índice"

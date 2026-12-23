@@ -39,7 +39,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P41-C012](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P41-C016](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c016-proyecto-operacion-observable-y-recuperable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Kappa de Cohen](../k/kappa-de-cohen.md), [Mantenimiento adaptativo](./mantenimiento-adaptativo.md), [Mantenimiento perfectivo](./mantenimiento-perfectivo.md), [Mantenimiento preventivo](./mantenimiento-preventivo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -51,7 +51,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-P43-C002](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c002-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md), [SE-P41-C012](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md), [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md), [SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md).
+[SE-P43-C002](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c002-arqueologia-de-codigo-y-recuperacion-de-conocimiento/README.md), [SE-P41-C016](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c016-proyecto-operacion-observable-y-recuperable/README.md), [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md), [SE-P44-C009](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md).
 
 ## Sinónimos y traducción
 

@@ -1,6 +1,6 @@
 # Fallo espurio
 
-[↑ Glosario](../../README.md) · [← Falla inyectada](./falla-inyectada.md) · [Fallo inyectado →](./fallo-inyectado.md)
+[↑ Glosario](../../README.md) · [← Fallar rápido](./fallar-rapido.md) · [Fallo inyectado →](./fallo-inyectado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -49,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C002](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md), [SE-P35-C003](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c003-integracion-componentes-y-contratos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Producto](../p/producto.md), [Aserción semántica](../a/asercion-semantica.md), [Condición de carrera](../c/condicion-de-carrera.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Cuarentena](../c/cuarentena.md), [Instantánea](../i/instantanea.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Producto](../p/producto.md), [Aserción semántica](../a/asercion-semantica.md), [Condición de carrera](../c/condicion-de-carrera.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Cuarentena](../c/cuarentena.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -79,4 +79,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Falla inyectada](./falla-inyectada.md) · [Fallo inyectado →](./fallo-inyectado.md)
+[↑ Glosario](../../README.md) · [← Fallar rápido](./fallar-rapido.md) · [Fallo inyectado →](./fallo-inyectado.md)

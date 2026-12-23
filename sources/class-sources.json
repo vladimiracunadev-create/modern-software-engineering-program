@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "verified_on": "2026-10-02",
-  "class_count": 633,
+  "class_count": 654,
   "classes": {
     "SE-P00-C001": {
       "source_ids": [
@@ -824,6 +824,46 @@
       "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
     },
     "SE-P05-C012": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "PYTHON-3",
+        "RUST-BOOK"
+      ],
+      "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
+    },
+    "SE-P05-C013": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "PYTHON-3",
+        "RUST-BOOK"
+      ],
+      "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
+    },
+    "SE-P05-C014": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "PYTHON-3",
+        "RUST-BOOK"
+      ],
+      "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
+    },
+    "SE-P05-C015": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "PYTHON-3",
+        "RUST-BOOK"
+      ],
+      "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
+    },
+    "SE-P05-C016": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "PYTHON-3",
+        "RUST-BOOK"
+      ],
+      "note": "Fuentes base complementadas por sources/phase3.json y vinculadas en la guía."
+    },
+    "SE-P05-C017": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "PYTHON-3",
@@ -4290,6 +4330,34 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
+    "SE-P29-C013": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P29-C014": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P29-C015": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P29-C016": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
     "SE-P30-C001": {
       "source_ids": [
         "ISO-25010-2023",
@@ -5016,6 +5084,34 @@
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
     "SE-P32-C012": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P32-C013": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P32-C014": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P32-C015": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P32-C016": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"
@@ -6234,6 +6330,34 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
+    "SE-P38-C013": {
+      "source_ids": [
+        "NIST-SSDF-800-218",
+        "OWASP-ASVS"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P38-C014": {
+      "source_ids": [
+        "NIST-SSDF-800-218",
+        "OWASP-ASVS"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P38-C015": {
+      "source_ids": [
+        "NIST-SSDF-800-218",
+        "OWASP-ASVS"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P38-C016": {
+      "source_ids": [
+        "NIST-SSDF-800-218",
+        "OWASP-ASVS"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
     "SE-P39-C001": {
       "source_ids": [
         "NIST-SSDF-800-218",
@@ -6480,6 +6604,34 @@
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
     "SE-P41-C012": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P41-C013": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P41-C014": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P41-C015": {
+      "source_ids": [
+        "IEEE-SWEBOK-4A",
+        "ISO-25010-2023"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P41-C016": {
       "source_ids": [
         "IEEE-SWEBOK-4A",
         "ISO-25010-2023"

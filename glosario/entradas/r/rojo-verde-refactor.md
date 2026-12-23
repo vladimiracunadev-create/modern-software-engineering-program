@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C002](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c002-pruebas-unitarias-y-diseno-testable/README.md), [SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md), [SE-P35-C007](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c007-dobles-virtualizacion-y-entornos-de-prueba/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Muerte por aserción](../m/muerte-por-asercion.md), [Muerte por excepción](../m/muerte-por-excepcion.md), [Paquete de evidencia](../p/paquete-de-evidencia.md), [Prueba frágil](../p/prueba-fragil.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Muerte por aserción](../m/muerte-por-asercion.md), [Muerte por excepción](../m/muerte-por-excepcion.md), [Paquete de evidencia](../p/paquete-de-evidencia.md), [Prueba frágil](../p/prueba-fragil.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

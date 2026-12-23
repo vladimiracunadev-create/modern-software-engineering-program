@@ -1,6 +1,6 @@
 # MTU
 
-[↑ Glosario](../../README.md) · [← MSB/LSB](./msb-lsb.md) · [Muerte por aserción →](./muerte-por-asercion.md)
+[↑ Glosario](../../README.md) · [← MTTD](./mttd.md) · [Muerte por aserción →](./muerte-por-asercion.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← MSB/LSB](./msb-lsb.md) · [Muerte por aserción →](./muerte-por-asercion.md)
+[↑ Glosario](../../README.md) · [← MTTD](./mttd.md) · [Muerte por aserción →](./muerte-por-asercion.md)

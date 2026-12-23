@@ -1,6 +1,6 @@
 # M/M/1
 
-[↑ Glosario](../../README.md) · [← LSB](../l/lsb.md) · [MAD →](./mad.md)
+[↑ Glosario](../../README.md) · [← LSN](../l/lsn.md) · [MAD →](./mad.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -64,4 +64,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← LSB](../l/lsb.md) · [MAD →](./mad.md)
+[↑ Glosario](../../README.md) · [← LSN](../l/lsn.md) · [MAD →](./mad.md)

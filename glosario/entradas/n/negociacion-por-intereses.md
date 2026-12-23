@@ -1,6 +1,6 @@
 # Negociación por intereses
 
-[↑ Glosario](../../README.md) · [← Negación y mundo cerrado](./negacion-y-mundo-cerrado.md) · [Nibble →](./nibble.md)
+[↑ Glosario](../../README.md) · [← Negación y mundo cerrado](./negacion-y-mundo-cerrado.md) · [Nemesis →](./nemesis.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Negación y mundo cerrado](./negacion-y-mundo-cerrado.md) · [Nibble →](./nibble.md)
+[↑ Glosario](../../README.md) · [← Negación y mundo cerrado](./negacion-y-mundo-cerrado.md) · [Nemesis →](./nemesis.md)

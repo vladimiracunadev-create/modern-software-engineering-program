@@ -38,7 +38,7 @@ Supone que el futuro se parece al pasado; si el equipo, el producto o el proceso
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P15-C010](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Modelo](../m/modelo.md), [Plazo](./plazo.md), [Proceso](./proceso.md), [Resultado](../r/resultado.md), [Calibración](../c/calibracion.md), [Colchón de proyecto](../c/colchon-de-proyecto.md).
+- **Ver también:** [Historia](../h/historia.md), [Modelo](../m/modelo.md), [Plazo](./plazo.md), [Proceso](./proceso.md), [Calibración](../c/calibracion.md), [Colchón de proyecto](../c/colchon-de-proyecto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

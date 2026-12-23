@@ -1,6 +1,6 @@
 # Deliberate practice
 
-[↑ Glosario](../../README.md) · [← Delegación de eventos](./delegacion-de-eventos.md) · [Denegación por defecto →](./denegacion-por-defecto.md)
+[↑ Glosario](../../README.md) · [← Delegación de eventos](./delegacion-de-eventos.md) · [Delta de delta →](./delta-de-delta.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Delegación de eventos](./delegacion-de-eventos.md) · [Denegación por defecto →](./denegacion-por-defecto.md)
+[↑ Glosario](../../README.md) · [← Delegación de eventos](./delegacion-de-eventos.md) · [Delta de delta →](./delta-de-delta.md)

@@ -1,6 +1,6 @@
 # Muerte por excepción
 
-[↑ Glosario](../../README.md) · [← Muerte por aserción](./muerte-por-asercion.md) · [Muestreo →](./muestreo.md)
+[↑ Glosario](../../README.md) · [← Muerte por aserción](./muerte-por-asercion.md) · [Muestra →](./muestra.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -62,4 +62,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Muerte por aserción](./muerte-por-asercion.md) · [Muestreo →](./muestreo.md)
+[↑ Glosario](../../README.md) · [← Muerte por aserción](./muerte-por-asercion.md) · [Muestra →](./muestra.md)

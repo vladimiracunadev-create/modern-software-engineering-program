@@ -38,7 +38,7 @@ La puntuación solo compara baterías sobre el mismo conjunto de variantes: no m
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P47-C002](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Defectos introducidos](../d/defectos-introducidos.md), [Defecto sembrado](../d/defecto-sembrado.md), [Producto](../p/producto.md), [Puerta](../p/puerta.md), [Cobertura del verificador](../c/cobertura-del-verificador.md), [Condición de parada](../c/condicion-de-parada.md).
+- **Ver también:** [Defectos introducidos](../d/defectos-introducidos.md), [Defecto sembrado](../d/defecto-sembrado.md), [Defecto](../d/defecto.md), [Producto](../p/producto.md), [Cobertura del verificador](../c/cobertura-del-verificador.md), [Condición de parada](../c/condicion-de-parada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

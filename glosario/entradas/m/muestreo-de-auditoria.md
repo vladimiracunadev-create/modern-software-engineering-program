@@ -1,6 +1,6 @@
 # Muestreo de auditoría
 
-[↑ Glosario](../../README.md) · [← Muestreo](./muestreo.md) · [Muestreo de cola →](./muestreo-de-cola.md)
+[↑ Glosario](../../README.md) · [← Muestreo](./muestreo.md) · [Muestreo de cabeza →](./muestreo-de-cabeza.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
 
@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P38-C009](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c009-vulnerabilidades-divulgacion-y-respuesta/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evento](../e/evento.md), [Registro](../r/registro.md), [Ancla externa](../a/ancla-externa.md), [Evidencia](../e/evidencia.md), [Registro de solo anexado](../r/registro-de-solo-anexado.md), [Trazabilidad](../t/trazabilidad.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Evento](../e/evento.md), [Registro](../r/registro.md), [Ancla externa](../a/ancla-externa.md), [Evidencia](../e/evidencia.md), [Registro de solo anexado](../r/registro-de-solo-anexado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Muestreo](./muestreo.md) · [Muestreo de cola →](./muestreo-de-cola.md)
+[↑ Glosario](../../README.md) · [← Muestreo](./muestreo.md) · [Muestreo de cabeza →](./muestreo-de-cabeza.md)

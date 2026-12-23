@@ -1,6 +1,6 @@
 # Blue-green
 
-[↑ Glosario](../../README.md) · [← Bloqueo del estado](./bloqueo-del-estado.md) · [BM25 →](./bm25.md)
+[↑ Glosario](../../README.md) · [← Bloqueo mutuo](./bloqueo-mutuo.md) · [BM25 →](./bm25.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -78,4 +78,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Bloqueo del estado](./bloqueo-del-estado.md) · [BM25 →](./bm25.md)
+[↑ Glosario](../../README.md) · [← Bloqueo mutuo](./bloqueo-mutuo.md) · [BM25 →](./bm25.md)

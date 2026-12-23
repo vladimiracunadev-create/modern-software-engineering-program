@@ -1,0 +1,38 @@
+asociativa|Una operación en la que da igual cómo agrupes los pasos al combinar tres cosas: combinar primero las dos primeras o las dos últimas da el mismo resultado.
+candidato|El nodo que, tras no oír a ningún líder durante un rato, pide a los demás que voten por él para pasar a mandar.
+coincidencia-de-registros|La garantía de que, si dos copias de un registro tienen la misma entrada en la misma posición, todo lo anterior a esa posición también es igual en las dos.
+conmutativa|Una operación en la que el orden no importa: combinar A con B da lo mismo que combinar B con A.
+convergencia|Que todas las copias de un dato acaben mostrando el mismo valor una vez que se han dicho todo lo que tenían que decirse.
+convergencia-fuerte-eventual|La promesa de que dos copias que han recibido las mismas actualizaciones, en el orden que sea, muestran el mismo valor sin tener que ponerse de acuerdo antes.
+crdt|Un tipo de dato diseñado para que cada copia se pueda modificar por su cuenta y todas acaben en el mismo valor al intercambiar sus estados, sin coordinarse antes.
+cupo|Una parte de un recurso limitado que se reparte de antemano a cada copia, para que cada una pueda gastar su parte sin consultar a las demás.
+entrada-comprometida|Una anotación del registro que ya guardó la mayoría de los nodos, de modo que no se puede perder y es seguro contárselo al cliente.
+idempotente|Una operación que, si se repite una o mil veces, deja el mismo resultado que si se hubiera hecho una sola vez.
+invariante-no-local|Una regla que afecta al conjunto de todas las copias, como «el saldo no puede ser negativo», y que ninguna copia puede garantizar mirando solo lo suyo.
+latido|Un mensaje corto y periódico con el que el líder avisa de que sigue vivo para que nadie convoque una elección.
+lider-obsoleto|Un nodo que sigue creyendo que manda cuando otro ya fue elegido con un término mayor, y que por eso no logra que se confirme nada.
+maquina-de-estados-replicada|Un servicio que se copia en varios nodos y que, al aplicar las mismas órdenes en el mismo orden, queda igual en todos ellos.
+or-set|Un conjunto replicado donde cada alta lleva una etiqueta única y una baja solo borra las etiquetas que había visto, de modo que un alta simultánea no se pierde.
+quorum|La cantidad mínima de nodos, normalmente la mayoría, cuyo acuerdo hace falta para decidir algo; dos mayorías cualesquiera siempre comparten algún nodo.
+replica|Una copia de los datos o del servicio en otra máquina, que sirve para resistir fallos o para repartir la carga.
+seguidor|Un nodo que copia lo que le manda el líder y vota cuando hay elecciones, sin tomar decisiones por su cuenta.
+termino|Un número que solo crece y marca cada época de mando: un nodo con término mayor tiene razón sobre uno con término menor.
+union|La operación que mezcla dos copias en una sola quedándose con lo que tienen en común y lo que tiene cada una, sin perder nada de ninguna.
+preparado|El estado de quien ya prometió que puede confirmar su parte y la dejó guardada, pero todavía no sabe si el resto también puede, así que no puede decidir por su cuenta.
+en-duda|El estado de un participante que prometió confirmar y espera la decisión final: ni puede confirmar ni puede deshacer hasta saberla.
+terminacion-cooperativa|El intento de los participantes en duda de preguntarse entre ellos qué sabe cada uno para resolver la decisión sin esperar a que vuelva el coordinador.
+acuerdo-de-compromiso|El problema de lograr que varias partes, cada una con su propio almacén, terminen todas confirmando o todas descartando la misma operación.
+presuncion-de-aborto|La regla por la que, si el coordinador no encuentra anotada una decisión de confirmar, se entiende que la operación se descartó.
+coreografia|Una forma de coordinar una saga en la que no manda nadie: cada servicio reacciona a los avisos de los otros y publica el suyo.
+orquestacion|Una forma de coordinar varios pasos en la que un único responsable decide qué paso va después y qué se deshace si algo falla.
+outbox|Una tabla donde se anota, en la misma transacción que el cambio, el mensaje que hay que enviar, para que el aviso no se pierda ni se envíe sin que el cambio exista.
+historia|La lista de lo que hizo cada cliente con su hora de inicio, su hora de fin y lo que recibió, que es lo único que un verificador mira de un sistema.
+linealizable|Que todas las operaciones parecen haber ocurrido una detrás de otra, en un orden que respeta el tiempo real y en el que cada lectura ve la última escritura.
+operacion-indeterminada|Una operación cuyo cliente no recibió respuesta, de modo que pudo haberse aplicado o no y el verificador debe admitir las dos posibilidades.
+memoria-de-estados-visitados|Una lista de las situaciones que la búsqueda ya probó y no llevaron a ninguna parte, para no volver a explorarlas.
+nemesis|El componente de una prueba que provoca fallos a propósito, como cortar la red o parar un nodo, mientras los clientes siguen trabajando.
+punto-de-linealizacion|El instante, entre el comienzo y el final de una operación, en el que se considera que ocurrió de golpe.
+tiempo-real|El orden de los relojes de verdad: si una operación terminó antes de que otra empezara, la primera tiene que ir antes en cualquier orden aceptable.
+consistencia-secuencial|Que todos ven las operaciones en un mismo orden que respeta el de cada cliente, aunque ese orden no coincida con el del reloj.
+historia-minima|La historia más corta que sigue mostrando el fallo, obtenida quitando operaciones que no hacen falta para reproducirlo.
+prueba-de-leyes|Una comprobación que aplica una operación a muchos casos al azar para ver si cumple propiedades como conmutar, asociar y repetir sin cambiar el resultado.

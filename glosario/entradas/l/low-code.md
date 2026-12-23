@@ -1,6 +1,6 @@
 # Low-code
 
-[↑ Glosario](../../README.md) · [← Lote dinámico](./lote-dinamico.md) · [LPT →](./lpt.md)
+[↑ Glosario](../../README.md) · [← Lote prudente](./lote-prudente.md) · [LPT →](./lpt.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Lote dinámico](./lote-dinamico.md) · [LPT →](./lpt.md)
+[↑ Glosario](../../README.md) · [← Lote prudente](./lote-prudente.md) · [LPT →](./lpt.md)

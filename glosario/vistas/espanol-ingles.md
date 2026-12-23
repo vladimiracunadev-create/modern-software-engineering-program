@@ -31,6 +31,7 @@ Criterio de pertenencia (determinista y reproducible): el término inglés es un
 - [Constructor de datos](../entradas/c/constructor-de-datos.md) → **builder**
 - [Control](../entradas/c/control.md) → **gate**
 - [Costura](../entradas/c/costura.md) → **seam**
+- [Cupo](../entradas/c/cupo.md) → **escrow**
 - [Custodia](../entradas/c/custodia.md) → **escrow**
 - [Derecho](../entradas/d/derecho.md) → **entitlement**
 - [Descarte de carga](../entradas/d/descarte-de-carga.md) → **load shedding**

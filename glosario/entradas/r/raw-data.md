@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Observación](../o/observacion.md).
-- **Ver también:** [Amenaza a validez](../a/amenaza-a-validez.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Procedencia](../p/procedencia.md), [Variable independiente](../v/variable-independiente.md), [Variable respuesta](../v/variable-respuesta.md).
+- **Ver también:** [Resumen](./resumen.md), [Amenaza a validez](../a/amenaza-a-validez.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Procedencia](../p/procedencia.md), [Variable independiente](../v/variable-independiente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

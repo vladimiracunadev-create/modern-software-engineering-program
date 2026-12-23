@@ -1,6 +1,6 @@
 # LSB
 
-[↑ Glosario](../../README.md) · [← LRU](./lru.md) · [M/M/1 →](../m/m-m-1.md)
+[↑ Glosario](../../README.md) · [← LRU](./lru.md) · [LSN →](./lsn.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← LRU](./lru.md) · [M/M/1 →](../m/m-m-1.md)
+[↑ Glosario](../../README.md) · [← LRU](./lru.md) · [LSN →](./lsn.md)

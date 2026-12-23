@@ -1,6 +1,6 @@
 # Copyright y licencia
 
-[↑ Glosario](../../README.md) · [← Copyleft](./copyleft.md) · [Corpus →](./corpus.md)
+[↑ Glosario](../../README.md) · [← Copyleft](./copyleft.md) · [Coreografía →](./coreografia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Copyleft](./copyleft.md) · [Corpus →](./corpus.md)
+[↑ Glosario](../../README.md) · [← Copyleft](./copyleft.md) · [Coreografía →](./coreografia.md)

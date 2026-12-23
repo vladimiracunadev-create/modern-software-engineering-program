@@ -14,6 +14,8 @@ En entrega, confundir etiqueta con huella permite que «la misma versión» sea 
 
 **Sentido de datos.** La etiqueta tiene una fuente (de dónde sale la verdad), una ventana (en qué intervalo se observa) y un retraso (cuánto tarda en conocerse).
 
+**Sentido de observabilidad.** En métricas, una etiqueta (o atributo) es un par clave-valor que parte una medición en series distintas. Cada combinación de valores crea una serie nueva, de modo que una etiqueta con muchos valores posibles, como un identificador de estudiante, multiplica el volumen almacenado (`SE-P41-C012`). Allí se mide cuánto crece el costo al añadirla y qué incidentes dejan de verse si se la elimina para ahorrar; la decisión correcta es un presupuesto de cardinalidad, no una prohibición general.
+
 ## Ejemplo
 
 `SE-P39-C002`: el repositorio de la API de entregas acepta etiquetas de versión una sola vez; integración y preproducción prueban contra la huella, y el despliegue recibe la huella y la configuración por separado.

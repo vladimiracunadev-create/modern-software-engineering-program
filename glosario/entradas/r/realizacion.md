@@ -1,6 +1,6 @@
 # Realización
 
-[↑ Glosario](../../README.md) · [← README](./readme.md) · [Rebanada →](./rebanada.md)
+[↑ Glosario](../../README.md) · [← README](./readme.md) · [Reasignación de DNS →](./reasignacion-de-dns.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← README](./readme.md) · [Rebanada →](./rebanada.md)
+[↑ Glosario](../../README.md) · [← README](./readme.md) · [Reasignación de DNS →](./reasignacion-de-dns.md)

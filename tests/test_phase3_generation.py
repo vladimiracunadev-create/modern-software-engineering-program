@@ -28,7 +28,7 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         self.assertEqual({"first_class": "SE-P00-C001", "last_class": "SE-P14-C012", "classes": 180}, target)
 
     def test_phase_three_drafts_have_activity_and_rubric(self) -> None:
-        for lesson in self.lessons:
+        for lesson in self.contract:
             if int(lesson["id"][4:6]) > 14:
                 continue
             directory = ROOT / lesson["path"]
@@ -262,12 +262,12 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         self.assertIn("labs/part-05-diagnostic-cli/tests", workflow)
         self.assertIn("ports/diagnostic_core.rs", workflow)
         lab_url = "labs/part-05-diagnostic-cli"
-        for lesson in self.lessons[60:72]:
+        for lesson in [x for x in self.contract if x["id"].startswith("SE-P05-")]:
             text = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-P05-C012.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P05-C017.html").read_text(encoding="utf-8")
         draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/05.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)

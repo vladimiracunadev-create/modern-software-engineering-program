@@ -1,6 +1,6 @@
 # Muestreo y saturación
 
-[↑ Glosario](../../README.md) · [← Muestreo de cola](./muestreo-de-cola.md) · [Multi-cloud →](./multi-cloud.md)
+[↑ Glosario](../../README.md) · [← Muestreo selectivo](./muestreo-selectivo.md) · [Multi-cloud →](./multi-cloud.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Muestreo de cola](./muestreo-de-cola.md) · [Multi-cloud →](./multi-cloud.md)
+[↑ Glosario](../../README.md) · [← Muestreo selectivo](./muestreo-selectivo.md) · [Multi-cloud →](./multi-cloud.md)

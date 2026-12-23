@@ -1,0 +1,42 @@
+alias|Un segundo nombre, o un lugar dentro de una lista, que apunta al mismo objeto: si cambias el objeto por uno, lo ves por el otro.
+bitacora-de-depuracion|El cuaderno donde anotas qué falla, qué crees que lo causa y qué probaste, para no repetir intentos ni engañarte con casualidades.
+cache|Un lugar donde guardas resultados ya calculados para no repetir el trabajo, con un tamaño máximo para que no crezca sin fin.
+centinela|Un objeto único que se usa como señal especial, por ejemplo «no hay valor», y se reconoce porque es ese mismo objeto y no porque se parezca a otro.
+contador-de-referencias|El número que lleva cada objeto de cuántos nombres o listas lo están usando; cuando llega a cero, Python lo libera.
+copia-profunda|Una copia que duplica también todo lo que hay dentro, de modo que cambiar la copia nunca toca el original.
+copia-superficial|Una copia que crea un contenedor nuevo pero reutiliza lo que hay dentro, así que lo anidado sigue compartido con el original.
+defecto|La diferencia entre lo que el programa hace y lo que se esperaba que hiciera.
+fallar-rapido|Detener el trabajo en cuanto aparece un dato inválido, para que el error se vea donde nació y no más adelante.
+hipotesis-refutable|Una explicación del fallo acompañada de algo que puedes observar y que, si ocurre, demuestra que estaba equivocada.
+identidad|Lo que hace que un objeto sea ese objeto y no otro igual: dos cosas pueden valer lo mismo y ser objetos distintos.
+programacion-defensiva|Escribir el programa para que rechace o aísle los datos rotos en la entrada, en lugar de seguir adelante con ellos.
+recolector-ciclico|La parte de Python que busca objetos que solo se apuntan entre sí, sin que nadie más los use, y los libera.
+referencia-debil|Una forma de apuntar a un objeto sin mantenerlo vivo: si nadie más lo usa, desaparece y la referencia queda vacía.
+reproduccion-minima|La entrada más pequeña con la que el fallo sigue ocurriendo, sin nada que no haga falta.
+validar-en-la-frontera|Comprobar los datos justo cuando entran al programa, antes de que lleguen al resto del código.
+punto-de-codigo|El número que Unicode da a cada carácter; una letra con acento puede ser un solo número o dos.
+instante|Un punto único del tiempo, igual para todo el mundo, sin importar en qué zona se mire el reloj.
+hora-local-ambigua-o-inexistente|Una hora del reloj que ocurre dos veces o ninguna porque el reloj se atrasó o se adelantó por el cambio de hora.
+marca-combinante|Un carácter que se dibuja encima del anterior, como el acento suelto que se suma a una letra.
+nfc-y-nfd|Dos maneras estándar de escribir las letras con acento: en un solo carácter o en una letra más su acento aparte.
+casefold|Una conversión a minúsculas más completa que lower(), pensada para comparar textos sin distinguir mayúsculas.
+desfase|La diferencia en horas respecto de la hora universal (UTC) que acompaña a una fecha para saber qué instante es.
+fold|Un indicador que dice si una hora repetida es la primera vez o la segunda que ocurre.
+tipo-producto|Un tipo que reúne varios datos a la vez, como un registro con nombre, costo y permiso.
+tipo-suma|Un tipo que es una cosa o la otra o la otra, cada una con sus propios datos, y nunca dos a la vez.
+exhaustividad|Que una comprobación por casos cubre todos los casos posibles, sin dejar ninguno sin tratar.
+estado-imposible|Una combinación de datos que el programa permite escribir pero que no tiene sentido en la realidad.
+borrado-de-tipos|Que los tipos escritos como list[int] se pierden al ejecutar: Python ya no sabe de qué eran.
+variante|Cada uno de los casos posibles de un tipo que es «una cosa u otra».
+union-de-tipos|Un tipo que acepta valores de uno u otro tipo, escrito como A | B.
+verificador-estatico|Una herramienta que lee tus anotaciones de tipos y avisa de errores sin ejecutar el programa.
+dataclass-congelada|Un registro cuyos campos no se pueden cambiar después de crearlo.
+generico|Algo escrito para funcionar con cualquier tipo, indicando el tipo concreto al usarlo.
+carrera-de-datos|Un error en que el resultado cambia según el orden en que dos hilos hacen sus pasos sobre el mismo dato.
+bloqueo-mutuo|Cuando dos hilos esperan cada uno algo que tiene el otro y ninguno puede seguir.
+presion-hacia-atras|Que quien produce trabajo tenga que esperar cuando quien lo recibe no da abasto, en vez de acumularlo.
+planificador|La parte del sistema que decide qué hilo o tarea se ejecuta ahora.
+paralelismo|Ejecutar de verdad varias tareas al mismo tiempo, en distintos núcleos del procesador.
+cerrojo|Un objeto que deja pasar a un solo hilo a la vez a una parte del código; los demás esperan.
+corrutina|Una función que puede pausarse en un punto de espera y continuar después, mientras otra trabaja.
+gil|El candado interno de Python (CPython) que deja que un solo hilo ejecute código de Python a la vez.

@@ -31,7 +31,7 @@ En el experimento, los defectos son un nivel por factor elegido al azar, algo mu
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P40-C001](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c001-integracion-continua-y-feedback-temprano/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Combinación](../c/combinacion.md), [Generación](../g/generacion.md), [Valor](../v/valor.md), [Camino crítico](../c/camino-critico.md), [Clave de caché](../c/clave-de-cache.md), [Cobertura de parejas](../c/cobertura-de-parejas.md).
+- **Ver también:** [Combinación](../c/combinacion.md), [Generación](../g/generacion.md), [Valor](../v/valor.md), [Caché](../c/cache.md), [Camino crítico](../c/camino-critico.md), [Clave de caché](../c/clave-de-cache.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -40,7 +40,7 @@ En el experimento, los defectos son un nivel por factor elegido al azar, algo mu
 
 - [SE-P40-C002 — Pipelines, jobs, matrices y cachés](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c002-pipelines-jobs-matrices-y-caches/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
-**También se usa en** (133 clases más lo mencionan; las que más):
+**También se usa en** (134 clases más lo mencionan; las que más):
 
 [SE-P28-C001](../../../classes/part-28-estilos-arquitectonicos/se-p28-c001-estilos-como-respuestas-a-fuerzas-de-calidad/README.md), [SE-P12-C007](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md), [SE-P51-C001](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c001-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md), [SE-P38-C003](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c003-autorizacion-recursos-y-minimo-privilegio/README.md), [SE-P44-C006](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c006-gestion-de-riesgos-y-decisiones-ejecutivas/README.md), [SE-P23-C011](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md), [SE-P33-C001](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md), [SE-P27-C009](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c009-trade-offs-adr-y-evaluacion-de-alternativas/README.md).
 

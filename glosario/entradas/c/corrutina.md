@@ -2,13 +2,17 @@
 
 [↑ Glosario](../../README.md) · [← Corriente media](./corriente-media.md) · [Corte →](./corte.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md)
+> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
 ## Definición
 
 Función que puede suspenderse en un `await` y reanudarse después, gestionada por un bucle de eventos.
 
 Definición de trabajo de [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P05-C015 — Concurrencia elemental](../../../classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/README.md): Función que puede suspenderse en un `await` y reanudarse después.
 
 ## Por qué importa
 
@@ -45,14 +49,15 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evento](../e/evento.md), [Función](../f/funcion.md), [Concurrencia](./concurrencia.md), [GIL](../g/gil.md), [Ley de Amdahl](../l/ley-de-amdahl.md), [Paralelismo](../p/paralelismo.md).
+- **Prerrequisito:** las clases previas [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md), [SE-P05-C006](../../../classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/README.md), [SE-P05-C011](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Evento](../e/evento.md), [Función](../f/funcion.md), [Bloqueo mutuo](../b/bloqueo-mutuo.md), [Carrera de datos](./carrera-de-datos.md), [Cerrojo](./cerrojo.md), [Concurrencia](./concurrencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P05-C015 — Concurrencia elemental](../../../classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
 - [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
 **También se usa en** (13 clases más lo mencionan; las que más):
@@ -68,10 +73,10 @@ El programa no registra sinónimos ni traducciones distintas de la forma del tí
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
 - [Python: asyncio](https://docs.python.org/3/library/asyncio.html) — bucle de eventos y corrutinas; autoridad: documentación de Python.
+- [Python: asyncio, corrutinas y tareas](https://docs.python.org/3/library/asyncio-task.html) — ejecución cooperativa y `sleep(0)`; autoridad: Python Software Foundation.
 - [Python: desarrollo con asyncio](https://docs.python.org/3/library/asyncio-dev.html) — modo de depuración y código bloqueante; autoridad: documentación de Python.
 - [Python: glosario](https://docs.python.org/3/glossary.html) — definición del bloqueo global del intérprete; autoridad: documentación de Python.
 - [Python: concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) — ejecutores de hilos y procesos; autoridad: documentación de Python.
-- [Amdahl, «Validity of the single processor approach…»](https://doi.org/10.1145/1465482.1465560) — límite de aceleración; autoridad: artículo original (1967).
 
 ---
 

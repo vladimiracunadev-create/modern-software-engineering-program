@@ -5,8 +5,8 @@ incorporarse. No es un prompt ni un conjunto de instrucciones para agentes. Las 
 de contribución viven en `AGENTS.md`, `CONTRIBUTING.md` y
 `docs/PEDAGOGICAL-STANDARD.md`; aquí se describe el producto educativo.
 
-El programa vigente es de 633 posiciones de clase en 52 partes (ADR-007), todas
-desarrolladas (`SE-P00-C001`–`SE-P51-C012`, más la ampliación de bloques de ADR-009 que empezó con `SE-P20-C011`–`SE-P20-C015` y `SE-P19-C011`–`SE-P19-C014`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
+El programa vigente es de 654 posiciones de clase en 52 partes (ADR-007), todas
+desarrolladas (`SE-P00-C001`–`SE-P51-C012`, más la ampliación de bloques de ADR-009 que alcanza ya a los bloques 05, 19, 20, 29, 32, 38 y 41 (30 clases nuevas: los bloques 05 y 20 con cinco y los demás con cuatro); la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
 cualquier ampliación debe resolver una brecha real y respetar la
 prioridad **calidad > profundidad > coherencia > cantidad**.
 
@@ -18,17 +18,17 @@ de verdad sobre el producto educativo y su secuencia.
 
 ## Estado verificable de partida
 
-- La arquitectura curricular define 8 etapas, 52 partes y 633 posiciones de clase, de
+- La arquitectura curricular define 8 etapas, 52 partes y 654 posiciones de clase, de
   `SE-P00-C001` a `SE-P51-C012`, en secuencia pedagógica (la inteligencia artificial al final). Qué
   partes están desarrolladas lo decide el contenido real (`content/part-NN/`), no este
   documento: el estado vigente y sus contadores se generan en [`STATUS.md`](STATUS.md) y
   `catalog.json` (ver
   [`docs/adr/ADR-005-publish-parts-40-44-from-content.md`](docs/adr/ADR-005-publish-parts-40-44-from-content.md)).
-- Al 2026-12-22 las 52 partes desarrolladas contienen 633 clases profundizadas con
+- Al 2026-12-22 las 52 partes desarrolladas contienen 654 clases profundizadas con
   explicación, práctica, figuras interpretadas, experimentos reproducibles, fuentes y
   navegación, con laboratorios ejecutables en las Partes 01–05 y experimentos reproducibles
   en las Partes 23, 26, 28, 30, 34, 37–39, 41–42 y 43–50; falta una revisión editorial humana
-  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 633
+  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 654
   posiciones; las Partes 34 y 42 (`SE-P34-C001`–`SE-P34-C012` y `SE-P42-C001`–`SE-P42-C012`) se incorporaron
   después de reservarlas por ADR-007; la Parte 51 (`SE-P51-C001`–`SE-P51-C012`) se añadió al final por
   ADR-008 sin renumerar nada.
@@ -80,7 +80,7 @@ se demuestra aprendizaje.
 | 02 · Sistemas operativos, terminal y automatización base (`SE-P02-C001`–`SE-P02-C012`) | Sistemas de archivos, identidad y permisos, procesos, shells, configuración, paquetes, logs, virtualización y diagnóstico multiplataforma. | Kit idempotente de preparación y reparación con pruebas de error, limpieza y recuperación. |
 | 03 · Redes, Internet y protocolos (`SE-P03-C001`–`SE-P03-C012`) | TCP/IP, direccionamiento, transporte, DNS, HTTP, TLS, proxies, balanceo, CDN, sockets y captura de tráfico. | Servicio observable cuya petición se rastrea de extremo a extremo y se somete a latencia, pérdida, DNS y certificado inválido. |
 | 04 · Pensamiento computacional y resolución de problemas (`SE-P04-C001`–`SE-P04-C012`) | Abstracción, lógica, relaciones, invariantes, inducción, corrección, complejidad, heurísticas, estado e investigación de hipótesis. | Especificación contrastable de un problema ambiguo, solución razonada y contraejemplos que delimitan su validez. |
-| 05 · Fundamentos de programación (`SE-P05-C001`–`SE-P05-C012`) | Tipos, control, iteración, funciones, errores, colecciones, E/S, módulos, diseño por ejemplos, legibilidad y transferencia entre lenguajes. | Herramienta CLI modular con pruebas, manejo de errores, formatos estables y comparación de dos implementaciones. |
+| 05 · Fundamentos de programación (`SE-P05-C001`–`SE-P05-C017`) | Tipos, control, iteración, funciones, errores, colecciones, E/S, módulos, diseño por ejemplos, legibilidad y transferencia entre lenguajes. | Herramienta CLI modular con pruebas, manejo de errores, formatos estables y comparación de dos implementaciones. |
 | 06 · Paradigmas de programación (`SE-P06-C001`–`SE-P06-C012`) | Imperativo, procedural, objetos, funcional, declarativo, lógico, eventos, reactivo, concurrencia y criterios para combinarlos. | Una misma regla de negocio implementada y probada bajo varios paradigmas; informe sobre semántica y trade-offs. |
 | 07 · Estructuras de datos y algoritmos (`SE-P07-C001`–`SE-P07-C012`) | Secuencias, colas, mapas, árboles, grafos, búsqueda, ordenamiento, programación dinámica, backtracking, índices y medición empírica. | Biblioteca probada con benchmarks reproducibles y selección de estructura justificada por carga y restricciones. |
 | 08 · Entornos, herramientas y depuración (`SE-P08-C001`–`SE-P08-C012`) | Editores, depuradores, profiling, logs, trazas, inspección de memoria, reproducibilidad, diagnóstico remoto y método de investigación. | Expediente de un bug difícil con hipótesis descartadas, causa raíz, prueba de regresión y mediciones antes/después. |
@@ -104,19 +104,19 @@ se demuestra aprendizaje.
 | 26 · Patrones de diseño, empresariales y de resiliencia (`SE-P26-C001`–`SE-P26-C012`) | Criterios de catálogo, GoF en tres clases, GRASP, Repository, Unit of Work y Active Record, Enterprise Integration Patterns, patrones de resiliencia y antipatrones. | Refactorización con patrones medida en coste y catálogo de patrones de un sistema real con sus antipatrones. |
 | 27 · Arquitectura de software y dominio (`SE-P27-C001`–`SE-P27-C012`) | Layered, hexagonal, clean/onion, monolito modular, DDD, SOA, microservicios, event-driven, serverless, edge y evolución. | Arquitectura derivada de atributos de calidad, con escenarios de fallo, límites, ADR y estrategia de evolución. |
 | 28 · Estilos arquitectónicos (`SE-P28-C001`–`SE-P28-C012`) | Estilos como respuestas a fuerzas, microkernel, pipes and filters, microservicios y sus costes, BFF, gateway y mesh, multi-tenancy, data mesh, arquitectura celular, 12-factor y migración entre estilos. | Decisión arquitectónica defendida con escenarios de calidad y ADR, con el estilo descartado y su coste explícito. |
-| 29 · Datos, persistencia y recuperación (`SE-P29-C001`–`SE-P29-C012`) | OLTP/OLAP, modelado, transacciones, índices, caché, partición, réplica, CDC, contratos, migración, backup y restore. | Sistema de datos con migración compatible, medición de consultas, calidad de datos y restauración ensayada contra RPO/RTO. |
+| 29 · Datos, persistencia y recuperación (`SE-P29-C001`–`SE-P29-C016`) | OLTP/OLAP, modelado, transacciones, índices, caché, partición, réplica, CDC, contratos, migración, backup y restore. | Sistema de datos con migración compatible, medición de consultas, calidad de datos y restauración ensayada contra RPO/RTO. |
 | 30 · Ingeniería de datos y plataformas de datos (`SE-P30-C001`–`SE-P30-C012`) | Del dato operacional al analítico, ingesta batch y streaming, modelado analítico, transformación y orquestación idempotente con backfills, calidad y observabilidad de datos, contratos y evolución de esquemas, linaje, catálogo y metadatos, warehouse, lake y lakehouse con formatos columnares, gobierno, privacidad y retención, y costo y operación de plataformas de datos. | Plataforma de datos mínima gobernada con contratos, linaje y un backfill reconciliado; un pipeline defectuoso se repara con evidencia. |
 | 31 · Integración, eventos y mensajería (`SE-P31-C001`–`SE-P31-C012`) | Colas, streams, logs, entrega, orden, esquemas, outbox/inbox, sagas, CQRS, event sourcing y compatibilidad entre productores. | Flujo asíncrono sometido a duplicación, retraso, reordenamiento y poison messages, con reconciliación demostrada. |
-| 32 · Concurrencia y sistemas distribuidos (`SE-P32-C001`–`SE-P32-C012`) | Memoria y coordinación, relojes, fallos parciales, consistencia, CAP/PACELC, consenso, elección, replicación, retries y discovery. | Laboratorio de fallos que mide comportamiento ante partición, latencia y reinicio y explica qué garantías conserva o pierde. |
+| 32 · Concurrencia y sistemas distribuidos (`SE-P32-C001`–`SE-P32-C016`) | Memoria y coordinación, relojes, fallos parciales, consistencia, CAP/PACELC, consenso, elección, replicación, retries y discovery. | Laboratorio de fallos que mide comportamiento ante partición, latencia y reinicio y explica qué garantías conserva o pierde. |
 | 33 · Cloud, plataforma e infraestructura (`SE-P33-C001`–`SE-P33-C012`) | Modelos cloud, IAM, redes, cómputo, storage, containers, Kubernetes, IaC, GitOps, multi-entorno, costes y arquitectura cloud-native. | Entorno reproducible con mínimo privilegio, políticas, costes estimados, destrucción segura y recuperación documentada. |
 | 34 · SaaS y plataformas de producto (`SE-P34-C001`–`SE-P34-C012`) | Qué distingue a un producto SaaS, aislamiento multi-inquilino, aprovisionamiento, suscripciones y dunning, medición de uso, planes y derechos, precios y empaquetado, marketplaces, pagos con idempotencia y conciliación, comercio electrónico, SLA y operación, y un producto SaaS mínimo con evidencia. | Expediente reproducible de un producto SaaS mínimo con aislamiento, facturación por uso, derechos y pruebas que detectan defectos sembrados. |
 | 35 · Estrategia y técnicas de prueba (`SE-P35-C001`–`SE-P35-C012`) | Unitarias, integración, sistema, aceptación, E2E, contrato, property-based, mutation, fuzzing, snapshots y selección de qué no probar. | Estrategia de riesgo con suites ejecutables, oráculos claros, datos controlados y análisis explícito de falsos positivos y huecos. |
 | 36 · Calidad, rendimiento y resiliencia (`SE-P36-C001`–`SE-P36-C012`) | ISO 25010/SQuaRE, deuda, análisis estático, métricas y límites, profiling, carga, percentiles, capacidad, degradación, DR y chaos. | Informe de calidad y game day con baseline, cuello de botella, mejora medida, recuperación y deuda residual priorizada. |
 | 37 · Sistemas críticos, tiempo real y normas de seguridad (`SE-P37-C001`–`SE-P37-C012`) | Riesgo y seguridad funcional (HARA, FMEA, FTA, STPA), IEC 61508, ISO 26262, DO-178C, DO-254 y ARP4754, IEC 62304, casos de seguridad y trazabilidad, RTOS y planificación de tiempo real, codificación segura (MISRA, CERT), verificación formal y model checking (TLA+, SPARK, Alloy), y verificación con MC/DC, HIL y SIL. | Paquete de aseguramiento de un controlador con análisis de peligros, trazabilidad, verificación y caso de seguridad; análisis de un fallo real frente a las normas. |
-| 38 · Seguridad, privacidad y cumplimiento (`SE-P38-C001`–`SE-P38-C012`) | Threat modeling, secure design/coding, secretos, IAM, OWASP, SAST/DAST/SCA, privacidad, respuesta y trazabilidad regulatoria. | Cadena LEY/REGULACIÓN → REQUISITO → CONTROL → IMPLEMENTACIÓN → PRUEBA → EVIDENCIA → AUDITORÍA aplicada a un caso. |
+| 38 · Seguridad, privacidad y cumplimiento (`SE-P38-C001`–`SE-P38-C016`) | Threat modeling, secure design/coding, secretos, IAM, OWASP, SAST/DAST/SCA, privacidad, respuesta y trazabilidad regulatoria. | Cadena LEY/REGULACIÓN → REQUISITO → CONTROL → IMPLEMENTACIÓN → PRUEBA → EVIDENCIA → AUDITORÍA aplicada a un caso. |
 | 39 · Build, release y cadena de suministro (`SE-P39-C001`–`SE-P39-C012`) | Builds reproducibles, artefactos, repositorios, SBOM, provenance, signing, SLSA, OpenSSF, pinning, typosquatting y releases. | Release reconstruible y verificable con inventario, firma, procedencia y simulación de dependencia comprometida. |
 | 40 · CI/CD, IaC y platform engineering (`SE-P40-C001`–`SE-P40-C012`) | Pipelines, quality gates, ambientes, progressive delivery, canary, blue/green, rollback, IDP, portales, golden paths, DevEx y DORA/SPACE. | Camino autoservicio medido como producto, con despliegue progresivo, rollback probado y evaluación del riesgo de métricas. |
-| 41 · Observabilidad, SRE e incidentes (`SE-P41-C001`–`SE-P41-C012`) | SLI/SLO/SLA, error budgets, toil, logs, métricas, traces, OpenTelemetry, alertas, runbooks, incident command y postmortems. | Incidente simulado: DETECTAR → CONTENER → DIAGNOSTICAR → RECUPERAR → ANALIZAR → APRENDER, con timeline y acciones verificables. |
+| 41 · Observabilidad, SRE e incidentes (`SE-P41-C001`–`SE-P41-C016`) | SLI/SLO/SLA, error budgets, toil, logs, métricas, traces, OpenTelemetry, alertas, runbooks, incident command y postmortems. | Incidente simulado: DETECTAR → CONTENER → DIAGNOSTICAR → RECUPERAR → ANALIZAR → APRENDER, con timeline y acciones verificables. |
 | 42 · Ingeniería del caos (`SE-P42-C001`–`SE-P42-C012`) | Principios y estado estable, experimentos de fallo con radio de impacto, inyección de fallos de red, recursos, nodos, Kubernetes y datos, game days, caos continuo en CI/CD, gobernanza y criterio de aborto, aprendizaje de los hallazgos, taller de experimento acotado y proyecto de programa de caos con evidencia y remediación. | Programa de caos de un servicio con validador, huella, remediación e informe de límites. |
 | 43 · Mantenimiento y modernización legacy (`SE-P43-C001`–`SE-P43-C012`) | Arqueología, ingeniería inversa, caracterización, dependencias, deuda, strangler, branch by abstraction, ACL, migraciones, EOL y retiro. | Modernización incremental de un sistema ajeno con mapa de dependencias, compatibilidad, rollout, archivo y borrado seguro. |
 | 44 · Gestión, liderazgo y práctica profesional (`SE-P44-C001`–`SE-P44-C012`) | Rutas técnicas y de gestión, mentoring, reviews, negociación, priorización, Conway, Team Topologies, carga cognitiva, ownership y crisis. | Propuesta técnica defendida ante intereses en conflicto, plan organizacional y retrospectiva de una decisión bajo incertidumbre. |
@@ -181,7 +181,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 
 ## Fases de implementación
 
-1. **Consolidar la base:** preservar las 633 clases desarrolladas, eliminar metadatos editoriales
+1. **Consolidar la base:** preservar las 654 clases desarrolladas, eliminar metadatos editoriales
    que no enseñan, sincronizar índices y mantener validadores estructurales.
 2. **Profundizar por partes:** trabajar una parte completa, revisar cada tema anunciado,
    ejecutar sus prácticas y publicar contenido íntegro; un commit por parte.
@@ -233,7 +233,7 @@ personales y privacidad. Su registro canónico es
 [`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
 [`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,
 criterios de aceptación, límites, al menos cuatro figuras SVG interpretadas y fuentes verificables por anexo.
-No crea partes ni clases y no altera los conteos curriculares de 52 partes y 633 clases.
+No crea partes ni clases y no altera los conteos curriculares de 52 partes y 654 clases.
 
 ## Casos de estudio
 
@@ -268,7 +268,7 @@ Android, tar.gz y deb de Linux y dmg y zip de macOS, construidos con [`scripts/b
 
 ## Criterio de término del programa
 
-El programa no está terminado porque existan 633 posiciones o cualquier otra cifra. Está
+El programa no está terminado porque existan 654 posiciones o cualquier otra cifra. Está
 terminado cuando cada tema prometido se desarrolla, cada práctica relevante se puede
 reproducir, las fuentes respaldan afirmaciones, los proyectos integran el ciclo de vida,
 las rutas son transitables, el portal publica el contenido completo y las validaciones
@@ -288,5 +288,5 @@ Registrado el 2026-12-23, después de fusionar la numeración local por bloque. 
    (hoy todos los bloques tienen 12 clases por herencia, no por criterio pedagógico).
 2. **Rehacer los glosarios** a partir del estudio de los glosarios de los repositorios de Derecho y Psicología (solo lectura).
 3. **Figuras SVG** para el glosario y las vistas, el mapa de bloques, las rutas por rol y las comparaciones.
-4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (633 clases, 61 guías, 2872 conceptos).
+4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (654 clases, 61 guías, 2996 conceptos).
 5. **Revisión humana experta** de las 14 guías de arquitectura y de las 30 comparaciones.

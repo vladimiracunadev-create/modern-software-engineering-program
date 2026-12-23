@@ -12,36 +12,28 @@ Definición de trabajo de [SE-P20-C012 — Paginación, filtros y diseño de con
 
 ## Por qué importa
 
-En [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md), el tema «Costo del `offset`» importa porque el tiempo de una página depende de lo profunda que sea y el servidor paga por filas que nadie recibe.
+La clase donde se define, [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md), existe con este propósito: la clase existe para que diseñes cómo una API entrega listas grandes: qué filtros y qué órdenes ofrece, cómo recuerda dónde iba el cliente y qué consulta ejecuta cada combinación.
 
 ## Cómo funciona
 
-Según [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md):
-
-`LIMIT 50 OFFSET 199950` pide las filas 199 951 a 200 000, pero la base de datos no puede saltar directamente a la fila 199 951: debe recorrer y descartar las 199 950 anteriores. El trabajo por página crece de forma lineal con la profundidad, y se paga por filas que el cliente nunca recibe. Un cursor por clave evita ese descarte: la condición `WHERE (creada, id) > (?, ?)` usa un índice para situarse directamente después de la última fila entregada y lee solo las 50 siguientes. Su costo no depende de la profundidad.
-
-Según [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md):
-
-Entonces `offset` es el contrato correcto y hay que asumir su costo; es razonable en listas pequeñas o con profundidad máxima declarada. Para listas grandes, la API ofrece filtros más precisos o un orden que permita al cliente acotar, no un salto arbitrario.
+[SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para la plataforma de entregas. No convierten términos con una historia técnica más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final.
 
 ## Ejemplo
 
-Ejemplo de [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md) (sección «Preguntas frecuentes»):
+Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md):
 
-Entonces `offset` es el contrato correcto y hay que asumir su costo; es razonable en listas pequeñas o con profundidad máxima declarada. Para listas grandes, la API ofrece filtros más precisos o un orden que permita al cliente acotar, no un salto arbitrario.
+La plataforma ofrece `GET /entregas?curso=&estado=&orden=creada&limite=50&cursor=`. El servidor valida `orden` contra `creada`, rechaza el resto con un 400 que enumera los valores válidos, limita `limite` a 100, construye `ORDER BY creada DESC, id DESC` y devuelve el cursor como un token firmado que incluye el filtro y el orden. El panel nunca pide el total (un `COUNT(*)` con filtro puede costar tanto como recorrer los resultados; no se midió en esta clase) y usa «hay más» como señal.
 
 ## Errores y confusiones comunes
 
-Errores que las clases asocian con este término (síntoma → causa → corrección):
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md)) son:
 
-- **Las últimas páginas tardan cada vez más** — causa: `offset` sobre tablas grandes. Corrección: cursor por clave con un índice que sirva al orden. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
-- **Una fila aparece dos veces** — causa: altas durante un recorrido por `offset`. Corrección: cursor por clave, o instantánea si se exige. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
+- **Las últimas páginas tardan cada vez más** — causa: `offset` sobre tablas grandes. Corrección: cursor por clave con un índice que sirva al orden.
+- **Una fila aparece dos veces** — causa: altas durante un recorrido por `offset`. Corrección: cursor por clave, o instantánea si se exige.
 
 ## Límites y cuándo no aplica
 
-Lo que las clases dicen sobre dónde deja de valer este término:
-
-- `LIMIT 50 OFFSET 199950` pide las filas 199 951 a 200 000, pero la base de datos no puede saltar directamente a la fila 199 951: debe recorrer y descartar las 199 950 anteriores. ([SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md))
+Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md)) son: Las definiciones son operativas para la plataforma de entregas. No convierten términos con una historia técnica más amplia en sinónimos y deben contrastarse con la documentación primaria enlazada al final. Se ejecutaron cuatro experimentos con datos sintéticos en Windows y Ubuntu (WSL2): los recuentos y los pasos son idénticos y los tiempos de cada equipo. No se midió ninguna base de datos de producción, un motor distinto de SQLite ni una instantánea transaccional. La siguiente clase pregunta qué ocurre cuando el contrato de esta lista cambia mientras hay clientes que ya la consumen.
 
 ## Relación con otros conceptos
 
@@ -55,9 +47,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-P20-C012 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
-**También se usa en** (6 clases más lo mencionan; las que más):
+**También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md), [SE-P03-C011](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md), [SE-P22-C011](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/README.md), [SE-P03-C010](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c010-captura-medicion-y-diagnostico-de-trafico/README.md), [SE-P31-C003](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c003-brokers-colas-topics-y-logs-distribuidos/README.md).
+[SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion/README.md).
 
 ## Sinónimos y traducción
 
@@ -67,10 +59,10 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
-- [Use The Index, Luke: paginar sin offset](https://use-the-index-luke.com/no-offset) — método de búsqueda por clave frente al `offset`; autoridad: Markus Winand (material didáctico de referencia, no una norma).
 - [SQLite: The SQLite Query Planner](https://www.sqlite.org/queryplanner.html) — búsqueda por índice, recorrido y orden aparte; autoridad: SQLite.
 - [SQLite: Query Optimizer Overview](https://www.sqlite.org/optoverview.html) — uso de índices y de `ORDER BY`; autoridad: SQLite.
 - [SQLite: Row Values](https://www.sqlite.org/rowvalue.html) — comparación `(a, b) > (?, ?)`; autoridad: SQLite.
+- [Use The Index, Luke: paginar sin offset](https://use-the-index-luke.com/no-offset) — método de búsqueda por clave frente al `offset`; autoridad: Markus Winand (material didáctico de referencia, no una norma).
 - [Google AIP-158: Pagination](https://google.aip.dev/158) — token de página opaco, tamaño máximo y respuestas con menos filas; autoridad: Google (guía de diseño de API, no un estándar).
 
 ---

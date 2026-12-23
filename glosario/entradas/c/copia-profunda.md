@@ -2,19 +2,27 @@
 
 [↑ Glosario](../../README.md) · [← Copia consistente](./copia-consistente.md) · [Copia superficial →](./copia-superficial.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
+> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
 ## Definición
 
-Copia recursiva que no comparte componentes mutables.
+Copia recursiva que también duplica lo anidado y recuerda lo ya copiado.
 
-Definición de trabajo de [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md).
+Definición de trabajo de [SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md): Copia recursiva que no comparte componentes mutables.
 
 ## Por qué importa
 
-En [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md), el tema «Prototype y copia profunda» importa porque la copia superficial comparte referencias y contamina
+La clase donde se define, [SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md), existe con este propósito: la clase existe para que dejes de pensar que una variable «contiene» un valor y empieces a pensar que un nombre *apunta* a un objeto que otros nombres, listas y funciones también pueden alcanzar.
 
 ## Cómo funciona
+
+Según [SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md):
+
+Hay tres cosas que un programador llama «copiar». La **asignación** no copia: añade un nombre. La **copia superficial** (`list(x)`, `x[:]`, `dict(x)`, `x.copy()`, `copy.copy(x)`) crea un contenedor nuevo cuyos elementos son *las mismas referencias*; por eso separa los elementos de primer nivel pero comparte todo lo que estos contienen. La **copia profunda** (`copy.deepcopy(x)`) copia recursivamente y recuerda lo ya copiado (un `memo`), de modo que maneja ciclos y no duplica un objeto alcanzado por dos caminos.
 
 Según [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md):
 
@@ -22,30 +30,34 @@ El Prototype crea objetos copiando uno configurado; en Python, `copy.copy` y `co
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md):
+Ejemplo de [SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md) (sección «Ejemplo mínimo»):
 
-*Escenario ilustrativo: las cifras de este ejemplo son supuestos de la narración, no mediciones.*
+Resultado: `3 3 2`. El diccionario `superficial` es otro objeto, pero su clave `"pruebas"` apunta a la misma lista que la de `plan`; solo la copia profunda tiene su propia lista. Es el defecto del informe de diferencias vacío, reducido a seis líneas.
 
 ## Errores y confusiones comunes
 
-Las clases no registran errores específicos de este término.
+Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md)) son:
+
+- **Todas las filas de una matriz cambian a la vez** — causa: `[[0]*n]*n` repite una referencia. Corrección: comprensión con una fila nueva por vuelta.
+- **La copia cambia cuando cambia el original** — causa: copia superficial con lista anidada. Corrección: `copy.deepcopy` o estructuras inmutables.
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- **Dónde deja de valer:** los tiempos son de un equipo y de un objeto trivial; con un objeto grande, la copia profunda puede dominar el costo. ([SE-P26-C002](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md))
+- La **copia profunda** (`copy.deepcopy(x)`) copia recursivamente y recuerda lo ya copiado (un `memo`), de modo que maneja ciclos y no duplica un objeto alcanzado por dos caminos. ([SE-P05-C011](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Componente](./componente.md), [Builder](../b/builder.md), [Copia superficial](./copia-superficial.md), [Factory](../f/factory.md), [Registro](../r/registro.md), [Singleton](../s/singleton.md).
+- **Prerrequisito:** las clases previas [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md), [SE-P05-C006](../../../classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Componente](./componente.md), [Alias](../a/alias.md), [Builder](../b/builder.md), [Caché](./cache.md), [Centinela](./centinela.md), [Contador de referencias](./contador-de-referencias.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
 - [SE-P26-C002 — GoF creacionales: Factory, Builder, Singleton y Prototype](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md) — [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md), Patrones de diseño, empresariales y de resiliencia.
 
 **También se usa en** (6 clases más lo mencionan; las que más):
@@ -58,7 +70,13 @@ El programa no registra sinónimos ni traducciones distintas de la forma del tí
 
 ## Fuentes
 
-Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes» de cada clase).
+Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
+
+- [Python: modelo de datos (objetos, valores y tipos)](https://docs.python.org/3/reference/datamodel.html) — identidad, tipo y valor; reutilización de inmutables; liberación dependiente de la implementación; autoridad: Python Software Foundation.
+- [Python: módulo gc](https://docs.python.org/3/library/gc.html) — recolector de ciclos, activación y recolección manual; autoridad: Python Software Foundation.
+- [Python: módulo weakref](https://docs.python.org/3/library/weakref.html) — referencias débiles y `WeakValueDictionary`; autoridad: Python Software Foundation.
+- [Python: módulo copy](https://docs.python.org/3/library/copy.html) — copia superficial y profunda y su tratamiento de ciclos; autoridad: Python Software Foundation.
+- [Python: preguntas frecuentes de programación](https://docs.python.org/3/faq/programming.html) — alias, argumentos mutables por defecto y listas multiplicadas; autoridad: Python Software Foundation.
 
 ---
 

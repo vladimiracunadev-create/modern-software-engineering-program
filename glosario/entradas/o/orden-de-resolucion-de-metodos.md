@@ -1,6 +1,6 @@
 # Orden de resolución de métodos
 
-[↑ Glosario](../../README.md) · [← Orden de foco](./orden-de-foco.md) · [Orden e iteración →](./orden-e-iteracion.md)
+[↑ Glosario](../../README.md) · [← Orden de foco](./orden-de-foco.md) · [Orden de volatilidad →](./orden-de-volatilidad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Orden de foco](./orden-de-foco.md) · [Orden e iteración →](./orden-e-iteracion.md)
+[↑ Glosario](../../README.md) · [← Orden de foco](./orden-de-foco.md) · [Orden de volatilidad →](./orden-de-volatilidad.md)

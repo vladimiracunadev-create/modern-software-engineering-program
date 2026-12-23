@@ -1,6 +1,6 @@
 # Tiempo hasta detectar
 
-[↑ Glosario](../../README.md) · [← Tiempo del evento](./tiempo-del-evento.md) · [Tiempo, plazos y zonas →](./tiempo-plazos-y-zonas.md)
+[↑ Glosario](../../README.md) · [← Tiempo del evento](./tiempo-del-evento.md) · [Tiempo real →](./tiempo-real.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tiempo del evento](./tiempo-del-evento.md) · [Tiempo, plazos y zonas →](./tiempo-plazos-y-zonas.md)
+[↑ Glosario](../../README.md) · [← Tiempo del evento](./tiempo-del-evento.md) · [Tiempo real →](./tiempo-real.md)

@@ -1,6 +1,6 @@
 # Retraso de detección
 
-[↑ Glosario](../../README.md) · [← Retorno](./retorno.md) · [Retraso de etiquetas →](./retraso-de-etiquetas.md)
+[↑ Glosario](../../README.md) · [← Retorno neto](./retorno-neto.md) · [Retraso de etiquetas →](./retraso-de-etiquetas.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Retorno](./retorno.md) · [Retraso de etiquetas →](./retraso-de-etiquetas.md)
+[↑ Glosario](../../README.md) · [← Retorno neto](./retorno-neto.md) · [Retraso de etiquetas →](./retraso-de-etiquetas.md)

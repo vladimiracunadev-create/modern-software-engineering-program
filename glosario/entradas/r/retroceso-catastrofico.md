@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C005](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c005-maquinas-de-estado-y-model-checking-introductorio/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Expresión](../e/expresion.md), [Esquema abierto](../e/esquema-abierto.md), [Esquema cerrado](../e/esquema-cerrado.md), [Esquema de datos](../e/esquema-de-datos.md), [Regla entre campos](./regla-entre-campos.md).
+- **Ver también:** [División](../d/division.md), [Expresión](../e/expresion.md), [Esquema abierto](../e/esquema-abierto.md), [Esquema cerrado](../e/esquema-cerrado.md), [Esquema de datos](../e/esquema-de-datos.md), [Regla entre campos](./regla-entre-campos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

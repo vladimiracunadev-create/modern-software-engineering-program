@@ -1,6 +1,6 @@
 # Lista dinámica y capacidad
 
-[↑ Glosario](../../README.md) · [← Lista de permitidos](./lista-de-permitidos.md) · [Lista y matriz de adyacencia →](./lista-y-matriz-de-adyacencia.md)
+[↑ Glosario](../../README.md) · [← Lista de publicación](./lista-de-publicacion.md) · [Lista y matriz de adyacencia →](./lista-y-matriz-de-adyacencia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Lista de permitidos](./lista-de-permitidos.md) · [Lista y matriz de adyacencia →](./lista-y-matriz-de-adyacencia.md)
+[↑ Glosario](../../README.md) · [← Lista de publicación](./lista-de-publicacion.md) · [Lista y matriz de adyacencia →](./lista-y-matriz-de-adyacencia.md)

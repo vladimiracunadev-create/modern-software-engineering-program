@@ -1,6 +1,6 @@
 # Oráculo
 
-[↑ Glosario](../../README.md) · [← Option value](./option-value.md) · [Oráculo y propiedades →](./oraculo-y-propiedades.md)
+[↑ Glosario](../../README.md) · [← OR-Set](./or-set.md) · [Oráculo y propiedades →](./oraculo-y-propiedades.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Option value](./option-value.md) · [Oráculo y propiedades →](./oraculo-y-propiedades.md)
+[↑ Glosario](../../README.md) · [← OR-Set](./or-set.md) · [Oráculo y propiedades →](./oraculo-y-propiedades.md)

@@ -1,6 +1,6 @@
 # Estabilidad de segmentos
 
-[↑ Glosario](../../README.md) · [← Estabilidad](./estabilidad.md) · [Estadísticas por grupo →](./estadisticas-por-grupo.md)
+[↑ Glosario](../../README.md) · [← Estabilidad](./estabilidad.md) · [Estadística de índice →](./estadistica-de-indice.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Estabilidad](./estabilidad.md) · [Estadísticas por grupo →](./estadisticas-por-grupo.md)
+[↑ Glosario](../../README.md) · [← Estabilidad](./estabilidad.md) · [Estadística de índice →](./estadistica-de-indice.md)

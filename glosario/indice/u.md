@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← T](t.md) · [V →](v.md)
 
-16 entradas que empiezan por U.
+19 entradas que empiezan por U.
 
 - [ULP](../entradas/u/ulp.md) — sigla · apoyo · [SE-P01-C004](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c004-enteros-coma-flotante-precision-y-errores-numericos/README.md). Distancia local entre valores flotantes consecutivos.
 - [Última escritura gana](../entradas/u/ultima-escritura-gana.md) — concepto · apoyo · [SE-P19-C009](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md). Política de conflicto que conserva la edición con la marca de tiempo mayor y descarta las demás.
@@ -14,7 +14,10 @@
 - [Unidad funcional](../entradas/u/unidad-funcional.md) — concepto · apoyo · [SE-P01-C010](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md). Resultado respecto del cual se normaliza impacto.
 - [Unidad menor](../entradas/u/unidad-menor.md) — concepto · apoyo · [SE-P24-C006](../../classes/part-24-software-especializado-y-dominios/se-p24-c006-fintech-contabilidad-e-invariantes-monetarias/README.md). La unidad mínima de una moneda en que se expresan los importes enteros, por ejemplo el céntimo.
 - [Unificación](../entradas/u/unificacion.md) — concepto · troncal · [SE-P06-C006](../../classes/part-06-paradigmas-de-programacion/se-p06-c006-programacion-logica-y-resolucion/README.md). La unificación es el mecanismo central de la programación lógica: dados dos términos, busca una sustitución de variables que los haga idénticos ([SE-P06-C006](../../classes/part-06-paradigmas-de-programacion/se-p06-c006-programacion-logica-y-resolucion/README.md)). Si existe, los términos *unifican*…
+- [Unión](../entradas/u/union.md) — concepto · apoyo · [SE-P32-C012](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md). Función que combina dos estados de un CRDT.
+- [Unión de tipos](../entradas/u/union-de-tipos.md) — concepto · apoyo · [SE-P05-C014](../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md). Tipo cuyos valores son de uno de varios tipos, escrito `A | B`.
 - [Unión etiquetada](../entradas/u/union-etiquetada.md) — concepto · apoyo · [SE-P14-C004](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c004-estados-vacios-carga-error-y-recuperacion/README.md). Tipo cuyo valor es exactamente uno de varios casos con nombre.
+- [Unión por bucles anidados](../entradas/u/union-por-bucles-anidados.md) — concepto · apoyo · [SE-P29-C012](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion/README.md). Algoritmo que recorre una tabla por cada fila de la otra.
 - [Unión puntual en el tiempo](../entradas/u/union-puntual-en-el-tiempo.md) — concepto · apoyo · [SE-P50-C002](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c002-datos-de-entrenamiento-etiquetas-y-feature-stores/README.md). Unión que asigna a cada evento el último valor conocido en su instante.
 - [Unit of Work](../entradas/u/unit-of-work.md) — concepto · apoyo · [SE-P26-C006](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c006-repository-unit-of-work-y-active-record/README.md). Agrupación de los cambios de una operación de negocio en una transacción.
 - [URL canónica](../entradas/u/url-canonica.md) — concepto · apoyo · [SE-P19-C006](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c006-navegacion-routing-y-urls-durables/README.md). URL preferida de un conjunto de duplicados, declarada con `rel="canonical"` o con una redirección.

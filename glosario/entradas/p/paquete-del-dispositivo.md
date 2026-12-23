@@ -46,7 +46,7 @@ Es un documento sobre un dispositivo *simulado*: no demuestra que un dispositivo
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P22-C011](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c011-taller-modelar-fallos-fisicos-y-digitales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dispositivo](../d/dispositivo.md), [Documento](../d/documento.md), [Reintentos](../r/reintentos.md), [Responsabilidad](../r/responsabilidad.md), [Gemelo simulado](../g/gemelo-simulado.md), [Operabilidad](../o/operabilidad.md).
+- **Ver también:** [Dispositivo](../d/dispositivo.md), [Documento](../d/documento.md), [Identidad](../i/identidad.md), [Reintentos](../r/reintentos.md), [Gemelo simulado](../g/gemelo-simulado.md), [Operabilidad](../o/operabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

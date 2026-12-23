@@ -1,6 +1,6 @@
 # Índice secundario
 
-[↑ Glosario](../../README.md) · [← Índice de rejilla](./indice-de-rejilla.md) · [Índices ordenados y consultas de rango →](./indices-ordenados-y-consultas-de-rango.md)
+[↑ Glosario](../../README.md) · [← Índice que cubre](./indice-que-cubre.md) · [Índices ordenados y consultas de rango →](./indices-ordenados-y-consultas-de-rango.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Índice de rejilla](./indice-de-rejilla.md) · [Índices ordenados y consultas de rango →](./indices-ordenados-y-consultas-de-rango.md)
+[↑ Glosario](../../README.md) · [← Índice que cubre](./indice-que-cubre.md) · [Índices ordenados y consultas de rango →](./indices-ordenados-y-consultas-de-rango.md)

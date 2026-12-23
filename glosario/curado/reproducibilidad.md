@@ -12,7 +12,7 @@ Un resultado que no se puede reproducir no se puede auditar, depurar ni confiar 
 
 La reproducibilidad exige controlar las fuentes de variación. `SE-P36-C012` clasifica ocho artefactos comparados: idénticos, diferentes por un defecto de escritura (corregible), diferentes por su naturaleza (por ejemplo, una fecha de generación) y diferentes por diseño. Al pasar de dos ejecuciones en el mismo sistema a Windows frente a Ubuntu, la parte idéntica se reduce: el entorno es una fuente de variación. La parte roja (defectos de escritura) se puede corregir, por ejemplo con escritura determinista.
 
-`SE-P41-C012` indica prácticas concretas: serializar con claves ordenadas y UTF-8 y declarar las versiones, para que la huella no cambie entre sistemas por codificación, orden o versión no declarados. La causa de las diferencias suele ser un valor por defecto del entorno que nadie fijó.
+`SE-P41-C016` indica prácticas concretas: serializar con claves ordenadas y UTF-8 y declarar las versiones, para que la huella no cambie entre sistemas por codificación, orden o versión no declarados. La causa de las diferencias suele ser un valor por defecto del entorno que nadie fijó.
 
 ## Ejemplo
 
@@ -27,8 +27,8 @@ Sin `sort_keys` ni codificación explícita, la huella puede variar con el orden
 
 ## Errores y confusiones comunes
 
-- **La huella cambia entre sistemas.** Causa: codificación, orden o versión no declarados; corrección: serializar con claves ordenadas y UTF-8 y declarar las versiones (`SE-P41-C012`).
-- **El validador da 0 problemas y el ejercicio falla.** Causa: solo comprueba existencia y forma; corrección: añadir coincidencias de significado verificables (`SE-P41-C012`).
+- **La huella cambia entre sistemas.** Causa: codificación, orden o versión no declarados; corrección: serializar con claves ordenadas y UTF-8 y declarar las versiones (`SE-P41-C016`).
+- **El validador da 0 problemas y el ejercicio falla.** Causa: solo comprueba existencia y forma; corrección: añadir coincidencias de significado verificables (`SE-P41-C016`).
 - **Confundirla con repetición o replicación.** `SE-P24-C001` los separa: repetir, reproducir y replicar fallan por razones distintas.
 
 ## Límites y cuándo no aplica

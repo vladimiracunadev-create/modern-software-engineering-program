@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P51-C004](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c004-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Componente](../c/componente.md), [Contenedor](../c/contenedor.md), [Diagrama de estados](./diagrama-de-estados.md), [Relación](../r/relacion.md), [UML](../u/uml.md).
+- **Ver también:** [Muestra](../m/muestra.md), [Componente](../c/componente.md), [Contenedor](../c/contenedor.md), [Diagrama de estados](./diagrama-de-estados.md), [Relación](../r/relacion.md), [UML](../u/uml.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

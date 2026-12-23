@@ -31,7 +31,7 @@ Recupera lo aprendido en la [Parte 32](../../part-32-concurrencia-y-sistemas-dis
 
 ## Prerrequisitos
 
-- Haber completado `SE-P32-C012` o poder explicar cómo se degrada un servicio distribuido cuando falla una dependencia.
+- Haber completado `SE-P32-C016` o poder explicar cómo se degrada un servicio distribuido cuando falla una dependencia.
 - Python 3.11 o posterior; los experimentos usan solo la biblioteca estándar (`random`, `math`, `statistics`) y no necesitan una cuenta en ningún proveedor.
 - Saber qué es un parche de seguridad y qué es un grupo de seguridad o un permiso de acceso a un recurso.
 

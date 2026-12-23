@@ -41,7 +41,7 @@ El primer tramo (que el proveedor publique una corrección) escapa al control de
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Seguridad](../s/seguridad.md), [Versión](./version.md), [Vulnerabilidad](./vulnerabilidad.md), [Archivo de bloqueo](../a/archivo-de-bloqueo.md), [Dependencia atrasada](../d/dependencia-atrasada.md), [Dependencia sin soporte](../d/dependencia-sin-soporte.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

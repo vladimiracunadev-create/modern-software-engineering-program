@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Conjunto](../c/conjunto.md), [Caso base](../c/caso-base.md), [Contrato](../c/contrato.md), [Control](../c/control.md), [Efecto](../e/efecto.md), [Invariante de bucle](../i/invariante-de-bucle.md).
+- **Ver también:** [Conjunto](../c/conjunto.md), [Identidad](../i/identidad.md), [Caso base](../c/caso-base.md), [Contrato](../c/contrato.md), [Control](../c/control.md), [Efecto](../e/efecto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Saturación
 
-[↑ Glosario](../../README.md) · [← Sandbox](./sandbox.md) · [SBOM →](./sbom.md)
+[↑ Glosario](../../README.md) · [← Sargable](./sargable.md) · [SBOM →](./sbom.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Sandbox](./sandbox.md) · [SBOM →](./sbom.md)
+[↑ Glosario](../../README.md) · [← Sargable](./sargable.md) · [SBOM →](./sbom.md)

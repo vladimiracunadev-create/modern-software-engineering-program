@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **ley de Little** afirma que, en un sistema estable, el número medio de elementos dentro del sistema es igual a la tasa media de llegadas por el tiempo medio que cada elemento pasa dentro: **L = λ · W**. Es la formulación de `SE-P15-C004`, `SE-P20-C007`, `SE-P26-C009`, `SE-P32-C012` y `SE-P36-C004`, que la aplican a tableros de trabajo, colas de peticiones y concurrencia de servicios. Es una identidad, no un modelo: no necesita suponer distribuciones de llegada, de servicio ni orden de atención.
+La **ley de Little** afirma que, en un sistema estable, el número medio de elementos dentro del sistema es igual a la tasa media de llegadas por el tiempo medio que cada elemento pasa dentro: **L = λ · W**. Es la formulación de `SE-P15-C004`, `SE-P20-C007`, `SE-P26-C009`, `SE-P32-C016` y `SE-P36-C004`, que la aplican a tableros de trabajo, colas de peticiones y concurrencia de servicios. Es una identidad, no un modelo: no necesita suponer distribuciones de llegada, de servicio ni orden de atención.
 
 ## Por qué importa
 

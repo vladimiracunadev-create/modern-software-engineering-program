@@ -1,6 +1,6 @@
 # Invariantes alrededor de transiciones
 
-[↑ Glosario](../../README.md) · [← Invariante del flujo](./invariante-del-flujo.md) · [Invariantes y pruebas de propiedades →](./invariantes-y-pruebas-de-propiedades.md)
+[↑ Glosario](../../README.md) · [← Invariante no local](./invariante-no-local.md) · [Invariantes y pruebas de propiedades →](./invariantes-y-pruebas-de-propiedades.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Invariante del flujo](./invariante-del-flujo.md) · [Invariantes y pruebas de propiedades →](./invariantes-y-pruebas-de-propiedades.md)
+[↑ Glosario](../../README.md) · [← Invariante no local](./invariante-no-local.md) · [Invariantes y pruebas de propiedades →](./invariantes-y-pruebas-de-propiedades.md)

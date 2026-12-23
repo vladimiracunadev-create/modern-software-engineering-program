@@ -41,7 +41,7 @@ La vista lógica solo dice qué dependencias están permitidas, no cuánto se us
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P27-C001](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Módulo](../m/modulo.md), [Vista](./vista.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md), [Vista arquitectónica](./vista-arquitectonica.md).
+- **Ver también:** [Dependencia](../d/dependencia.md), [Módulo](../m/modulo.md), [Muestra](../m/muestra.md), [Vista](./vista.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

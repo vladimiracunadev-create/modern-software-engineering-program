@@ -39,7 +39,7 @@ Las cifras son de simulaciones de las clases con datos sintéticos. La potencia 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Hipótesis](../h/hipotesis.md).
-- **Ver también:** [Efecto](../e/efecto.md), [Ventana](../v/ventana.md), [Benchmark](../b/benchmark.md), [Capacidad de mejora](../c/capacidad-de-mejora.md), [Cuello de botella](../c/cuello-de-botella.md), [Intervención sobre el sistema](../i/intervencion-sobre-el-sistema.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Muestra](../m/muestra.md), [Ventana](../v/ventana.md), [Benchmark](../b/benchmark.md), [Capacidad de mejora](../c/capacidad-de-mejora.md), [Cuello de botella](../c/cuello-de-botella.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

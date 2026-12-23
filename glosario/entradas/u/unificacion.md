@@ -1,6 +1,6 @@
 # Unificación
 
-[↑ Glosario](../../README.md) · [← Unidad menor](./unidad-menor.md) · [Unión etiquetada →](./union-etiquetada.md)
+[↑ Glosario](../../README.md) · [← Unidad menor](./unidad-menor.md) · [Unión →](./union.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -78,4 +78,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Unidad menor](./unidad-menor.md) · [Unión etiquetada →](./union-etiquetada.md)
+[↑ Glosario](../../README.md) · [← Unidad menor](./unidad-menor.md) · [Unión →](./union.md)

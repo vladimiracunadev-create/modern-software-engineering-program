@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P33-C006](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md), [SE-P33-C007](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md), [SE-P33-C010](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Entorno](../e/entorno.md), [Etiqueta](../e/etiqueta.md), [Recurso](../r/recurso.md), [Orden topológico inverso](../o/orden-topologico-inverso.md), [Prueba de destrucción](../p/prueba-de-destruccion.md), [Recurso huérfano](../r/recurso-huerfano.md).
+- **Ver también:** [Búsqueda](./busqueda.md), [Entorno](../e/entorno.md), [Etiqueta](../e/etiqueta.md), [Recurso](../r/recurso.md), [Orden topológico inverso](../o/orden-topologico-inverso.md), [Prueba de destrucción](../p/prueba-de-destruccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

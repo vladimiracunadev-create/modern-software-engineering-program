@@ -1,6 +1,6 @@
 # Outbox transaccional
 
-[↑ Glosario](../../README.md) · [← Oscilación por supuesto](./oscilacion-por-supuesto.md) · [Overflow →](./overflow.md)
+[↑ Glosario](../../README.md) · [← Outbox](./outbox.md) · [Overflow →](./overflow.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Oscilación por supuesto](./oscilacion-por-supuesto.md) · [Overflow →](./overflow.md)
+[↑ Glosario](../../README.md) · [← Outbox](./outbox.md) · [Overflow →](./overflow.md)

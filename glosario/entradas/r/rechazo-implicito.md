@@ -1,6 +1,6 @@
 # Rechazo implícito
 
-[↑ Glosario](../../README.md) · [← Receptor idempotente](./receptor-idempotente.md) · [Recomendación condicionada →](./recomendacion-condicionada.md)
+[↑ Glosario](../../README.md) · [← Receptor idempotente](./receptor-idempotente.md) · [Recolector →](./recolector.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -57,4 +57,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Receptor idempotente](./receptor-idempotente.md) · [Recomendación condicionada →](./recomendacion-condicionada.md)
+[↑ Glosario](../../README.md) · [← Receptor idempotente](./receptor-idempotente.md) · [Recolector →](./recolector.md)

@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← Operación, evolución y liderazgo](g.md) · [Rutas por rol →](r.md)
 
-283 conceptos cuya primera aparición está en las partes de la etapa H. Cada sección es una parte; los conceptos troncales van primero.
+277 conceptos cuya primera aparición está en las partes de la etapa H. Cada sección es una parte; los conceptos troncales van primero.
 
 ## Parte 45 — Metodologías de desarrollo: de TDD a ODD
 
@@ -62,9 +62,8 @@
 
 ## Parte 46 — Desarrollo de software asistido por IA
 
-46 conceptos.
+45 conceptos.
 
-- [BM25](../entradas/b/bm25.md) — sigla · troncal · [SE-P46-C003](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c003-contexto-archivos-memoria-y-recuperacion/README.md). BM25 es una función de puntuación léxica para recuperar documentos: puntúa cada documento por las palabras de la consulta que contiene, ponderando la rareza de cada palabra y…
 - [Andamiaje](../entradas/a/andamiaje.md) — concepto · apoyo · [SE-P46-C005](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c005-prototipado-scaffolding-y-exploracion-de-alternativas/README.md). Estructura repetitiva generada alrededor del código de dominio.
 - [Autocompletado](../entradas/a/autocompletado.md) — concepto · apoyo · [SE-P46-C004](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c004-autocompletado-chat-edicion-y-generacion/README.md). Sugerencia de continuación mientras se escribe, aceptada o rechazada en el momento.
 - [Bitácora encadenada](../entradas/b/bitacora-encadenada.md) — concepto · apoyo · [SE-P46-C012](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c012-proyecto-cambio-real-con-trazabilidad-y-revision-humana/README.md). Registro en que cada entrada incluye el resumen criptográfico de la anterior.
@@ -113,7 +112,7 @@
 
 ## Parte 47 — SPEC, agentes y ciclo de vida agentic
 
-44 conceptos.
+43 conceptos.
 
 - [Variante defectuosa](../entradas/v/variante-defectuosa.md) — concepto · troncal · [SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md). Una variante defectuosa es una copia del código (o de un programa, de un manifiesto o de un producto) con un cambio pequeño introducido a propósito, cuyo objetivo…
 - [Acción compensable](../entradas/a/accion-compensable.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto puede contrarrestarse con otra acción, sin restaurar el estado exacto.
@@ -134,7 +133,6 @@
 - [Constitución](../entradas/c/constitucion.md) — concepto · apoyo · [SE-P47-C002](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c002-constitucion-specify-clarify-plan-y-tasks/README.md). Conjunto corto de principios obligatorios y comprobables contra los que se evalúa cada fase posterior del proceso.
 - [Contenido no confiable](../entradas/c/contenido-no-confiable.md) — concepto · apoyo · [SE-P47-C010](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c010-seguridad-agentic-prompt-injection-y-auditoria/README.md). Texto que proviene de una fuente que quien opera el agente no controla.
 - [Contrato de delegación](../entradas/c/contrato-de-delegacion.md) — concepto · apoyo · [SE-P47-C008](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c008-delegacion-subagentes-y-sistemas-multiagente/README.md). Especificación de objetivo, límites, formato de salida, condiciones de parada y declaración de lo no hecho que recibe un subagente.
-- [Convergencia](../entradas/c/convergencia.md) — concepto · apoyo · [SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md). La convergencia es el estado en que un verificador independiente no encuentra ningún criterio de la especificación sin cumplir ([SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md)). Es la única condición de parada «feliz» de…
 - [Descripciones no confiables](../entradas/d/descripciones-no-confiables.md) — concepto · apoyo · [SE-P47-C007](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c007-mcp-recursos-prompts-tools-y-confianza/README.md). Son texto que el modelo lee como instrucciones potenciales.
 - [Evaluación de idea](../entradas/e/evaluacion-de-idea.md) — concepto · apoyo · [SE-P47-C004](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c004-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md). Recolección de evidencia para decidir si una idea merece seguir, aclararse o detenerse.
 - [Fatiga de aprobación](../entradas/f/fatiga-de-aprobacion.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Pérdida de atención de quien aprueba cuando las solicitudes son muchas y casi siempre inocuas.
@@ -162,7 +160,7 @@
 
 ## Parte 48 — Harness y agentic engineering
 
-39 conceptos.
+38 conceptos.
 
 - [Escalada](../entradas/e/escalada.md) — concepto · troncal · [SE-P48-C005](../../classes/part-48-harness-y-agentic-engineering/se-p48-c005-loops-de-agentes-y-criterios-de-parada/README.md). En el trabajo con agentes, la escalada es la entrega de la tarea a una persona con la evidencia necesaria. [SE-P48-C005](../../classes/part-48-harness-y-agentic-engineering/se-p48-c005-loops-de-agentes-y-criterios-de-parada/README.md) la define así y [SE-P48-C012](../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) precisa que…
 - [Tarea de regresión](../entradas/t/tarea-de-regresion.md) — concepto · troncal · [SE-P48-C009](../../classes/part-48-harness-y-agentic-engineering/se-p48-c009-observabilidad-y-evals-del-propio-harness/README.md). Una tarea de regresión es una tarea de evaluación derivada de un fallo ya diagnosticado, que protege contra su reaparición. [SE-P48-C009](../../classes/part-48-harness-y-agentic-engineering/se-p48-c009-observabilidad-y-evals-del-propio-harness/README.md) la define como tarea derivada de un…
@@ -186,7 +184,6 @@
 - [Graduador](../entradas/g/graduador.md) — concepto · apoyo · [SE-P48-C009](../../classes/part-48-harness-y-agentic-engineering/se-p48-c009-observabilidad-y-evals-del-propio-harness/README.md). Programa o regla que decide si una tarea se resolvió.
 - [Harness](../entradas/h/harness.md) — concepto · apoyo · [SE-P48-C001](../../classes/part-48-harness-y-agentic-engineering/se-p48-c001-anatomia-de-un-harness-modelo-contexto-herramientas-y-bucles/README.md). El harness (arnés) es todo lo que rodea al modelo en un agente: instrucciones, contexto, herramientas, permisos, bucle, parada, verificación y registro. Es la definición de [SE-P48-C001](../../classes/part-48-harness-y-agentic-engineering/se-p48-c001-anatomia-de-un-harness-modelo-contexto-herramientas-y-bucles/README.md), que…
 - [Harness gobernado](../entradas/h/harness-gobernado.md) — concepto · apoyo · [SE-P48-C012](../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md). Harness con controles explícitos, probados con escenarios y con límites declarados.
-- [Hipótesis refutable](../entradas/h/hipotesis-refutable.md) — concepto · apoyo · [SE-P48-C011](../../classes/part-48-harness-y-agentic-engineering/se-p48-c011-taller-diagnosticar-el-fallo-de-un-harness/README.md). Explicación que predice un resultado concreto al cambiar una pieza.
 - [Hook](../entradas/h/hook.md) — concepto · apoyo · [SE-P48-C002](../../classes/part-48-harness-y-agentic-engineering/se-p48-c002-instrucciones-de-repositorio-y-cumplimiento-determinista/README.md). Comando que el harness ejecuta en un punto del ciclo y que puede bloquear una acción.
 - [Integrador](../entradas/i/integrador.md) — concepto · apoyo · [SE-P48-C008](../../classes/part-48-harness-y-agentic-engineering/se-p48-c008-multiagente-y-coordinacion-dentro-del-harness/README.md). Quien fusiona las ramas y ejecuta la verificación.
 - [Matriz de confusión](../entradas/m/matriz-de-confusion.md) — concepto · apoyo · [SE-P48-C011](../../classes/part-48-harness-y-agentic-engineering/se-p48-c011-taller-diagnosticar-el-fallo-de-un-harness/README.md). Tabla de diagnóstico real frente a diagnóstico propuesto.
@@ -206,7 +203,7 @@
 
 ## Parte 49 — Patrones agénticos y sistemas con LLM
 
-51 conceptos.
+50 conceptos.
 
 - [Comparación pareada](../entradas/c/comparacion-pareada.md) — concepto · troncal · [SE-P49-C009](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/README.md). Una comparación pareada compara dos versiones de un sistema sobre *los mismos casos*, de modo que cada caso aporta un par de resultados. [SE-P49-C009](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/README.md) la usa para decidir…
 - [A2A](../entradas/a/a2a.md) — sigla · apoyo · [SE-P49-C007](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c007-interoperabilidad-entre-agentes-mcp-y-a2a/README.md). Protocolo para que agentes se descubran y colaboren mediante tareas.
@@ -217,7 +214,6 @@
 - [Caché de prefijo](../entradas/c/cache-de-prefijo.md) — concepto · apoyo · [SE-P49-C010](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c010-costo-latencia-y-seguridad-en-sistemas-con-llm/README.md). Reutilización del procesamiento de un prefijo estable del prompt entre llamadas.
 - [Caducidad](../entradas/c/caducidad.md) — concepto · apoyo · [SE-P49-C005](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c005-memoria-y-gestion-de-estado-de-agentes/README.md). La caducidad es el momento a partir del cual un registro deja de valer o se borra. En [SE-P49-C005](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c005-memoria-y-gestion-de-estado-de-agentes/README.md) se aplica a la memoria de un agente; en…
 - [Calificador](../entradas/c/calificador.md) — concepto · apoyo · [SE-P49-C009](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/README.md). Componente que decide si una respuesta es correcta: código, persona o modelo.
-- [Candidato](../entradas/c/candidato.md) — concepto · apoyo · [SE-P49-C012](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c012-proyecto-sistema-con-llm-evaluado-y-operable/README.md). En la evaluación de sistemas con modelos, un candidato es una configuración del sistema que se somete a la puerta ([SE-P49-C012](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c012-proyecto-sistema-con-llm-evaluado-y-operable/README.md)).
 - [Cobertura con umbral](../entradas/c/cobertura-con-umbral.md) — métrica · apoyo · [SE-P49-C002](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c002-encadenado-enrutamiento-y-paralelizacion/README.md). Fracción de solicitudes que el enrutador acepta por su confianza.
 - [Cobertura de un nivel](../entradas/c/cobertura-de-un-nivel.md) — métrica · apoyo · [SE-P49-C011](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c011-taller-elegir-y-degradar-un-patron-agentico/README.md). Fracción de solicitudes que puede atender.
 - [Contexto de trabajo](../entradas/c/contexto-de-trabajo.md) — concepto · apoyo · [SE-P49-C005](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c005-memoria-y-gestion-de-estado-de-agentes/README.md). El texto que se envía al modelo en una llamada.
@@ -262,7 +258,7 @@
 
 ## Parte 50 — Machine learning en producción y MLOps
 
-52 conceptos.
+50 conceptos.
 
 - [Deriva de concepto](../entradas/d/deriva-de-concepto.md) — concepto · troncal · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). La deriva de concepto (*concept drift*) es el cambio de la relación entre las entradas de un modelo y la etiqueta que debe predecir. Es la definición de…
 - [Deriva de covariables](../entradas/d/deriva-de-covariables.md) — concepto · troncal · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). La deriva de covariables (*covariate shift*) es el cambio de la distribución de las entradas de un modelo sin que cambie su relación con la etiqueta. [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md) la…
@@ -276,7 +272,6 @@
 - [Característica](../entradas/c/caracteristica.md) — concepto · apoyo · [SE-P50-C002](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c002-datos-de-entrenamiento-etiquetas-y-feature-stores/README.md). En aprendizaje automático, una característica (*feature*) es una variable de entrada calculada a partir de eventos anteriores a la decisión ([SE-P50-C002](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c002-datos-de-entrenamiento-etiquetas-y-feature-stores/README.md)). Las características son lo que el modelo…
 - [Característica autodeclarada](../entradas/c/caracteristica-autodeclarada.md) — concepto · apoyo · [SE-P50-C009](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c009-seguridad-y-robustez-de-sistemas-de-ml/README.md). Entrada que el usuario controla.
 - [Cómputo de entrenamiento](../entradas/c/computo-de-entrenamiento.md) — concepto · apoyo · [SE-P50-C005](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c005-ajuste-fino-adaptacion-y-costo/README.md). Número de operaciones de coma flotante necesarias para entrenar.
-- [Corrida](../entradas/c/corrida.md) — concepto · apoyo · [SE-P50-C003](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c003-experimentos-y-entrenamiento-reproducible/README.md). Una corrida (de entrenamiento) es una ejecución de entrenamiento con datos, configuración, semilla y entorno determinados ([SE-P50-C003](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c003-experimentos-y-entrenamiento-reproducible/README.md)).
 - [Cuantización](../entradas/c/cuantizacion.md) — concepto · apoyo · [SE-P50-C006](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c006-servir-modelos-latencia-lotes-y-gpu/README.md). Representación de pesos con menos bits.
 - [ECE](../entradas/e/ece.md) — sigla · apoyo · [SE-P50-C004](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c004-evaluacion-sesgos-y-validacion-de-modelos/README.md). Error de calibración esperado, promedio ponderado de la distancia entre ambas por tramos.
 - [Ejecución en sombra](../entradas/e/ejecucion-en-sombra.md) — concepto · apoyo · [SE-P50-C007](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c007-despliegue-seguro-de-modelos-shadow-canary-y-rollback/README.md). El candidato calcula con tráfico real sin que sus decisiones se usen.
@@ -307,7 +302,6 @@
 - [Registro de modelos](../entradas/r/registro-de-modelos.md) — concepto · apoyo · [SE-P50-C003](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c003-experimentos-y-entrenamiento-reproducible/README.md). Sistema que liga cada modelo con su corrida, su versión y su estado.
 - [Respaldo](../entradas/r/respaldo.md) — concepto · apoyo · [SE-P50-C011](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c011-taller-degradar-y-recuperar-un-modelo/README.md). Alternativa simple que se usa cuando el modelo no sirve.
 - [Retraso de etiquetas](../entradas/r/retraso-de-etiquetas.md) — concepto · apoyo · [SE-P50-C008](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c008-monitoreo-deriva-y-reentrenamiento/README.md). Fija la latencia de la señal que más importa.
-- [Segmento](../entradas/s/segmento.md) — concepto · apoyo · [SE-P50-C007](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c007-despliegue-seguro-de-modelos-shadow-canary-y-rollback/README.md). En monitoreo y despliegue de modelos, un segmento es una subpoblación definida de antemano que se vigila por separado ([SE-P50-C007](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c007-despliegue-seguro-de-modelos-shadow-canary-y-rollback/README.md)).
 - [Sesgo entre entrenamiento y servicio](../entradas/s/sesgo-entre-entrenamiento-y-servicio.md) — concepto · apoyo · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). Diferencia entre cómo se calcula o se distribuye una característica en cada entorno.
 - [Sistema de aprendizaje automático](../entradas/s/sistema-de-aprendizaje-automatico.md) — concepto · apoyo · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). Conjunto de datos, código, modelo e infraestructura que decide en producción.
 - [Sistema de gestión de IA](../entradas/s/sistema-de-gestion-de-ia.md) — concepto · apoyo · [SE-P50-C010](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c010-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md). Conjunto de políticas, procesos y responsables que una organización mantiene para gestionar la IA.

@@ -1,6 +1,6 @@
 # Resultados deseados
 
-[↑ Glosario](../../README.md) · [← Resultado explícito](./resultado-explicito.md) · [Resumen con pérdida →](./resumen-con-perdida.md)
+[↑ Glosario](../../README.md) · [← Resultado explícito](./resultado-explicito.md) · [Resumen →](./resumen.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Resultado explícito](./resultado-explicito.md) · [Resumen con pérdida →](./resumen-con-perdida.md)
+[↑ Glosario](../../README.md) · [← Resultado explícito](./resultado-explicito.md) · [Resumen →](./resumen.md)

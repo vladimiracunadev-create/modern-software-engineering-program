@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P41-C012](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P41-C016](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c016-proyecto-operacion-observable-y-recuperable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Atributo](../a/atributo.md), [Capacidad](../c/capacidad.md), [Rendimiento](../r/rendimiento.md), [Kappa de Cohen](../k/kappa-de-cohen.md), [Mantenimiento adaptativo](./mantenimiento-adaptativo.md), [Mantenimiento correctivo](./mantenimiento-correctivo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

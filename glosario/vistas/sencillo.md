@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Los 592 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
+Los 616 conceptos troncales (los que estructuran una parte) con su definición en una frase, explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.
 
 Criterio de pertenencia (determinista y reproducible): el concepto es troncal (varias clases lo definen o es tema y sección a la vez) y no es una guía de rol. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -22,6 +22,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Adopción](../entradas/a/adopcion.md) — De las personas a quienes iba dirigido el producto, cuántas empezaron a usarlo dentro de un plazo.
 - [ADR](../entradas/a/adr.md) — Una nota corta que deja escrito qué se decidió en el diseño, por qué y qué alternativas se descartaron, para no volver a discutirlo.
 - [Afirmación refutable](../entradas/a/afirmacion-refutable.md) — Una afirmación tan concreta (qué, cuánto y en quién) que un resultado podría demostrar que es falsa.
+- [Agregación](../entradas/a/agregacion.md) — Resumir muchas medidas en una sola por cada tramo de tiempo, por ejemplo guardar un promedio por minuto en vez de una medida cada quince segundos.
 - [Agrupar por necesidad](../entradas/a/agrupar-por-necesidad.md) — Juntar pedidos distintos que en el fondo buscan lo mismo, para resolver la necesidad y no cada pedido por separado.
 - [Aislamiento](../entradas/a/aislamiento.md) — Que una cosa funcione sin depender de lo que dejó otra: una prueba que no se rompe por lo que hizo la anterior, o los datos de un cliente que nadie más puede ver.
 - [Alcance](../entradas/a/alcance.md) — Hasta dónde llega algo: lo que se va a hacer, lo que cubre una regla o lo que alcanza una variable en el código.
@@ -40,6 +41,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Archivo de bloqueo](../entradas/a/archivo-de-bloqueo.md) — El archivo que anota las versiones exactas de todo lo que instalaste, para que otra persona, o tú mañana, instale exactamente lo mismo.
 - [Arranque en frío](../entradas/a/arranque-en-frio.md) — La demora cuando no hay nada listo y hay que preparar un entorno desde cero para atender una petición.
 - [Artefacto e instalación](../entradas/a/artefacto-e-instalacion.md) — Comprobar un paquete como lo recibirá quien lo use: construirlo, instalarlo limpio y ver que funciona.
+- [Asignación masiva](../entradas/a/asignacion-masiva.md) — Fallo en el que el servidor copia a un objeto todos los campos que le llegan, y así alguien puede cambiar un dato que no debía poder tocar, como su propio rol.
 - [Atomicidad](../entradas/a/atomicidad.md) — Una operación se hace entera o no se hace; nadie ve un resultado a medias.
 - [Atributos de calidad](../entradas/a/atributos-de-calidad.md) — Las cualidades del sistema que no son qué hace sino cómo lo hace: rapidez, fiabilidad, seguridad, facilidad de uso.
 - [Audiencia](../entradas/a/audiencia.md) — El grupo de personas para quien escribes, descrito por lo que sabe, lo que quiere lograr y el tiempo que tiene.
@@ -76,8 +78,10 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Capacidad](../entradas/c/capacidad.md) — Palabra con varios sentidos: lo que un sistema puede atender, lo que un equipo puede entregar o lo que una organización sabe hacer.
 - [Capacidad de mejora](../entradas/c/capacidad-de-mejora.md) — El tiempo que el equipo reserva en cada ciclo para mejorar su propia forma de trabajar.
 - [Captura de cambios](../entradas/c/captura-de-cambios.md) — Leer el registro de cambios de una base de datos para enviar cada alta, modificación o baja a otro sistema.
+- [Cardinalidad](../entradas/c/cardinalidad.md) — Cuántos valores distintos puede tomar una etiqueta; cuantos más, más series crea una métrica y más cuesta guardarla.
 - [Carga cognitiva](../entradas/c/carga-cognitiva.md) — El esfuerzo mental que tiene que hacer un equipo para recordar cosas que no son su trabajo principal.
 - [Cargas adversarias](../entradas/c/cargas-adversarias.md) — Entradas elegidas a propósito para sacar el peor comportamiento de un algoritmo, no al azar.
+- [Carrera de datos](../entradas/c/carrera-de-datos.md) — Un error en que el resultado cambia según el orden en que dos hilos hacen sus pasos sobre el mismo dato.
 - [Causa común](../entradas/c/causa-comun.md) — Un solo evento que estropea a la vez varias piezas que se creían independientes.
 - [Ciclo de trabajo](../entradas/c/ciclo-de-trabajo.md) — La fracción del tiempo que un dispositivo permanece despierto; el resto duerme para ahorrar batería.
 - [Circuit breaker](../entradas/c/circuit-breaker.md) — Un cortacorriente para llamadas: si un servicio falla seguido, deja de llamarlo un rato y lo vuelve a probar después.
@@ -121,6 +125,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Conflicto](../entradas/c/conflicto.md) — Dos objetivos o restricciones incompatibles que se resuelven decidiendo, no ignorándolos.
 - [Conflicto semántico](../entradas/c/conflicto-semantico.md) — Dos cambios que se unen sin error de texto pero que juntos no tienen sentido o rompen el programa.
 - [Construcción reproducible](../entradas/c/construccion-reproducible.md) — Construir el mismo código con las mismas herramientas y obtener el mismo resultado, bit a bit.
+- [Consulta parametrizada](../entradas/c/consulta-parametrizada.md) — Consulta que se envía a la base de datos con la estructura por un lado y los valores por otro, de modo que un valor nunca puede convertirse en parte de la orden.
 - [Consumidor idempotente](../entradas/c/consumidor-idempotente.md) — Quien recibe mensajes y, aunque le llegue el mismo dos veces, deja el mismo resultado.
 - [Contención](../entradas/c/contencion.md) — Tiempo que las tareas pasan esperando un candado porque otra lo tiene.
 - [Contenedor](../entradas/c/contenedor.md) — Un proceso aislado que ve solo su parte del sistema y tiene recursos limitados, pero comparte el núcleo de la máquina.
@@ -178,6 +183,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Descomposición exacta](../entradas/d/descomposicion-exacta.md) — Repartir el cambio de una métrica entre sus factores de modo que la suma cuadre siempre, sin depender del orden.
 - [Descomposición por responsabilidad](../entradas/d/descomposicion-por-responsabilidad.md) — Dividir un programa según las razones por las que cada parte puede cambiar, no según su tamaño o su tecnología.
 - [Descubrimiento](../entradas/d/descubrimiento.md) — La forma en que una aplicación averigua qué extensiones o proveedores hay disponibles y qué ofrecen.
+- [Desfase de reloj](../entradas/d/desfase-de-reloj.md) — La diferencia entre la hora de dos relojes; si pides restaurar a «las 12:00» con un reloj adelantado, puedes incluir justo el error que querías evitar.
 - [Despliegue por etapas](../entradas/d/despliegue-por-etapas.md) — Publicar una versión a fracciones crecientes de los equipos o usuarios, con una regla para detenerla.
 - [Despliegue progresivo](../entradas/d/despliegue-progresivo.md) — Mostrar un cambio a más y más gente poco a poco, midiendo entre etapas para frenar si algo sale mal.
 - [Detector de fallos](../entradas/d/detector-de-fallos.md) — Una pieza que sospecha que otra máquina cayó porque dejó de recibir sus señales de vida; puede equivocarse.
@@ -231,6 +237,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Estabilidad](../entradas/e/estabilidad.md) — Un ordenamiento es estable si los elementos iguales conservan el orden que tenían entre sí.
 - [Estabilidad de segmentos](../entradas/e/estabilidad-de-segmentos.md) — Cuánto se repite un agrupamiento al volver a calcularlo con otra muestra o semilla.
 - [Estado](../entradas/e/estado.md) — Lo que un sistema recuerda en un momento dado, o la situación en que está una entidad.
+- [Estado imposible](../entradas/e/estado-imposible.md) — Una combinación de datos que el programa permite escribir pero que no tiene sentido en la realidad.
 - [Estado seguro](../entradas/e/estado-seguro.md) — La situación en que, ante una falla, el sistema hace el menor daño posible, definida de antemano.
 - [Estados e invariantes](../entradas/e/estados-e-invariantes.md) — Las situaciones por las que pasa algo (borrador, enviada, revisada) y lo que siempre debe cumplirse en cada una.
 - [Estampida](../entradas/e/estampida.md) — El golpe de consultas a la base de datos cuando muchas entradas de la caché expiran o faltan a la vez.
@@ -241,6 +248,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Estructura del paquete](../entradas/e/estructura-del-paquete.md) — La forma declarada de un paquete de trabajo: qué contiene y cómo se enlazan sus piezas.
 - [Estructuras enlazadas](../entradas/e/estructuras-enlazadas.md) — Datos guardados en nodos sueltos conectados por referencias, en vez de en un bloque continuo.
 - [Estructuras persistentes](../entradas/e/estructuras-persistentes.md) — Estructuras que, al modificarlas, crean una versión nueva sin perder la anterior y comparten lo que no cambió.
+- [Etiqueta](../entradas/e/etiqueta.md) — Un nombre y un valor que distinguen una serie de otra (por ejemplo, curso=MAT120); cada combinación distinta de etiquetas crea una serie nueva.
 - [Evaluación](../entradas/e/evaluacion.md) — Un conjunto de casos con un criterio para medir la calidad de un componente, sobre todo en sistemas con IA.
 - [Evento](../entradas/e/evento.md) — Un mensaje que cuenta algo que ya ocurrió, no se puede cambiar y no sabe quién lo va a leer.
 - [Evento privilegiado](../entradas/e/evento-privilegiado.md) — Un evento que activa un proceso automático con permisos o secretos aunque lo origine alguien sin confianza.
@@ -248,6 +256,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Evidencia de cumplimiento](../entradas/e/evidencia-de-cumplimiento.md) — Los registros fechados que demuestran que se cumple una obligación.
 - [Evidencia trazable](../entradas/e/evidencia-trazable.md) — El vínculo verificable entre una afirmación y los registros que existen y la respaldan.
 - [Excepción](../entradas/e/excepcion.md) — Una situación fuera de lo normal que se señala en el código, o una regla que se salta con permiso y registro.
+- [Exhaustividad](../entradas/e/exhaustividad.md) — Que una comprobación por casos cubre todos los casos posibles, sin dejar ninguno sin tratar.
 - [Expandir y contraer](../entradas/e/expandir-y-contraer.md) — Cambiar algo incompatible en etapas compatibles: añadir lo nuevo, migrar a todos y quitar lo viejo.
 - [Experimento de demanda](../entradas/e/experimento-de-demanda.md) — Una prueba que mide si la gente hace algo que le cuesta (pagar, registrarse), no solo si dice que le interesa.
 - [Explicación](../entradas/e/explicacion.md) — Una página que da contexto y razones para comprender un tema, sin pasos ni listas de órdenes.
@@ -310,6 +319,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 
 - [IaaS](../entradas/i/iaas.md) — Alquilar máquinas, red y almacenamiento virtuales y encargarte tú de instalar y operar todo lo demás.
 - [Idempotencia](../entradas/i/idempotencia.md) — Hacer la operación una vez o varias veces deja el mismo resultado. Permite reintentar sin miedo.
+- [Idempotente](../entradas/i/idempotente.md) — Una operación que, si se repite una o mil veces, deja el mismo resultado que si se hubiera hecho una sola vez.
 - [Identidad de una versión](../entradas/i/identidad-de-una-version.md) — Un identificador estable (etiqueta, commit o hash) que dice exactamente qué versión es.
 - [Identificabilidad](../entradas/i/identificabilidad.md) — Qué tan posible es reconocer a una persona dentro de un conjunto de datos, sola o combinando datos.
 - [Identificador de correlación](../entradas/i/identificador-de-correlacion.md) — Un código que acompaña a una operación para poder unir todos los registros que dejó en distintos lugares.
@@ -318,6 +328,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Incertidumbre residual](../entradas/i/incertidumbre-residual.md) — El rango de valores reales que todavía son compatibles con lo observado, expresado como intervalo.
 - [Incompletitud](../entradas/i/incompletitud.md) — Falta decir qué debe hacer el sistema en una situación que sí puede ocurrir.
 - [Índice como proyección](../entradas/i/indice-como-proyeccion.md) — Un índice es una copia ordenada de parte de los datos que acelera las búsquedas, pero cuesta mantenerla al día.
+- [Índice que cubre](../entradas/i/indice-que-cubre.md) — Un índice que ya contiene todas las columnas que pide la consulta, así que el motor responde sin ir a leer la tabla.
 - [Inferencia](../entradas/i/inferencia.md) — Una conclusión que sacas a partir de lo que observaste y de lo que supones.
 - [Informe de decisión](../entradas/i/informe-de-decision.md) — El documento que cierra una comparación: qué se midió, qué se encontró, qué se decide y qué queda pendiente.
 - [Informe de límites](../entradas/i/informe-de-limites.md) — La parte de un entregable que dice lo que se hizo, lo que no y lo que ninguna comprobación automática detecta.
@@ -362,6 +373,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Límite declarado](../entradas/l/limite-declarado.md) — Decir de forma explícita lo que un trabajo no cubre ni demuestra.
 - [Línea base](../entradas/l/linea-base.md) — Una versión acordada de los requisitos que sirve de referencia y solo cambia con una decisión formal.
 - [Linter](../entradas/l/linter.md) — Una herramienta que revisa el código sin ejecutarlo y avisa de usos sospechosos o que rompen las convenciones.
+- [Lista de permitidos](../entradas/l/lista-de-permitidos.md) — Lista cerrada de lo único que se acepta; todo lo que no esté en ella se rechaza, en lugar de intentar listar todo lo que está prohibido.
 - [Lockfile](../entradas/l/lockfile.md) — Un archivo que fija exactamente qué versiones de las dependencias se instalaron, para repetir la instalación.
 - [Lote](../entradas/l/lote.md) — Un grupo de elementos que se procesan juntos en una etapa.
 
@@ -409,6 +421,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Negociación por intereses](../entradas/n/negociacion-por-intereses.md) — Negociar a partir de las razones detrás de cada posición, no de las posiciones mismas.
 - [Nodo completo](../entradas/n/nodo-completo.md) — Un nodo de un árbol de métricas con nombre, fórmula, responsable y la decisión que informa.
 - [Nombre accesible](../entradas/n/nombre-accesible.md) — El texto con el que un lector de pantalla anuncia un control, calculado a partir de su etiqueta o su contenido; si falta, la persona oye solo «botón».
+- [Nonce](../entradas/n/nonce.md) — Un valor al azar que se usa una sola vez para que un documento firmado de una sesión anterior no sirva en la sesión de hoy.
 - [Normalización](../entradas/n/normalizacion.md) — Llevar los datos a una forma estándar para poder compararlos o guardarlos sin duplicados.
 - [Normalización Unicode](../entradas/n/normalizacion-unicode.md) — Convertir un texto a una forma canónica para que letras que se ven iguales se comparen como iguales.
 
@@ -426,12 +439,15 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Operaciones idempotentes](../entradas/o/operaciones-idempotentes.md) — Operaciones cuyo efecto es el mismo si se aplican una o varias veces.
 - [Oportunidades](../entradas/o/oportunidades.md) — Un problema o necesidad con tamaño estimado, consecuencia medible y una ventana en la que vale la pena actuar.
 - [Oráculo](../entradas/o/oraculo.md) — El mecanismo que decide si el resultado de una prueba es el correcto.
+- [Orden de volatilidad](../entradas/o/orden-de-volatilidad.md) — Regla de recoger primero las pruebas que antes desaparecen, como la memoria, y después las que duran más, como el disco.
 - [Orden e iteración](../entradas/o/orden-e-iteracion.md) — En qué orden entrega sus elementos una colección al recorrerla y qué garantías da sobre ello.
 - [Outbox transaccional](../entradas/o/outbox-transaccional.md) — Guardar los mensajes a enviar en la misma base de datos y transacción que el cambio, para no perder ni duplicar.
 
 ## P
 
 - [PaaS](../entradas/p/paas.md) — Alquilar un entorno ya gestionado donde subes tu código sin administrar el sistema operativo.
+- [Página](../entradas/p/pagina.md) — El bloque de tamaño fijo (por ejemplo 4 096 bytes) con el que una base lee y escribe en disco; aunque cambies un solo dato, se reescribe la página entera.
+- [Paginación por clave](../entradas/p/paginacion-por-clave.md) — Entregar una lista por trozos diciendo «dame lo que viene después de este elemento», en vez de «sáltate tantos»; el costo no sube a medida que avanzas.
 - [Paquete de evidencia](../entradas/p/paquete-de-evidencia.md) — El conjunto de datos que prueba cómo se construyó, verificó y aprobó una versión.
 - [Paquete del dispositivo](../entradas/p/paquete-del-dispositivo.md) — Un documento que reúne las decisiones clave de un dispositivo: identidad, versiones, reversión, claves y límites.
 - [Paridad de entornos](../entradas/p/paridad-de-entornos.md) — Qué tan parecidos son los entornos (desarrollo, pruebas, producción) en versiones y configuración.
@@ -443,8 +459,10 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Perfil como hipótesis](../entradas/p/perfil-como-hipotesis.md) — Leer un perfil de rendimiento como una pista de dónde mirar, no como la prueba de la causa.
 - [Perfil de operaciones](../entradas/p/perfil-de-operaciones.md) — La descripción de qué operaciones hará un programa sobre una estructura y con qué frecuencia.
 - [Pipeline](../entradas/p/pipeline.md) — Una cadena donde la salida de cada etapa es la entrada de la siguiente.
+- [PKCE](../entradas/p/pkce.md) — Un truco del inicio de sesión que impide que alguien que vio el código de paso lo use: la aplicación guarda un secreto de un solo uso que solo ella conoce y lo demuestra al canjear el código.
 - [Plan](../entradas/p/plan.md) — El cálculo previo de las acciones necesarias para llevar lo que existe a lo que se declaró, antes de aplicarlas.
 - [Plan de ejecución](../entradas/p/plan-de-ejecucion.md) — La secuencia de pasos que la base de datos elige para resolver una consulta.
+- [Planificador](../entradas/p/planificador.md) — La parte del sistema que decide qué hilo o tarea se ejecuta ahora.
 - [Plataforma](../entradas/p/plataforma.md) — Capacidades, reglas e interfaces con su operación, para que otros construyan encima.
 - [Plataforma mínima](../entradas/p/plataforma-minima.md) — El conjunto acotado de capacidades que una plataforma puede ofrecer y sostener con evidencia.
 - [Poda segura](../entradas/p/poda-segura.md) — Descartar una rama completa de búsqueda sin explorarla, habiendo demostrado que no puede contener la mejor solución.
@@ -533,6 +551,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Reintentos](../entradas/r/reintentos.md) — Repetir una llamada que falló esperando que la falla fuera pasajera.
 - [Relación](../entradas/r/relacion.md) — Un conjunto de pares que conecta elementos de dos conjuntos.
 - [Release candidate](../entradas/r/release-candidate.md) — Una versión que podría publicarse tal cual si no aparece ningún problema en las últimas pruebas.
+- [Relevo](../entradas/r/relevo.md) — El traspaso de la guardia de una persona a otra, junto con lo que está abierto y lo que ya se probó.
 - [Relleno por lotes](../entradas/r/relleno-por-lotes.md) — Actualizar muchas filas en pedazos pequeños y repetibles para no bloquear la base de datos.
 - [Rendimiento](../entradas/r/rendimiento.md) — La cantidad de trabajo atendido por unidad de tiempo, como peticiones por segundo.
 - [Replicación asíncrona](../entradas/r/replicacion-asincrona.md) — Copiar los datos a otras máquinas sin esperar su confirmación; es rápido, pero una caída puede perder lo último.
@@ -563,6 +582,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Revisión por pares](../entradas/r/revision-por-pares.md) — Una lectura estructurada hecha por personas con criterios distintos para encontrar defectos antes de publicar.
 - [Revocación](../entradas/r/revocacion.md) — Retirar algo que se había concedido, como un permiso, una clave o un certificado.
 - [Riesgo](../entradas/r/riesgo.md) — Un evento incierto que, si ocurre, afecta lo que se persigue.
+- [Rotación](../entradas/r/rotacion.md) — El orden en que las personas del equipo se turnan para estar de guardia.
 - [Rúbrica de investigabilidad](../entradas/r/rubrica-de-investigabilidad.md) — Criterios con los que dos personas deciden de forma independiente si un problema se puede investigar.
 - [Runbook](../entradas/r/runbook.md) — Un procedimiento paso a paso para una situación conocida, que se puede seguir sin conocer el sistema.
 - [Runtime](../entradas/r/runtime.md) — Todo lo que ayuda a ejecutar un programa mientras corre: memoria, bibliotecas, planificación.
@@ -589,6 +609,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Semver](../entradas/s/semver.md) — Una convención para numerar versiones (mayor.menor.parche) que indica si un cambio rompe o no la compatibilidad.
 - [Sensibilidad](../entradas/s/sensibilidad.md) — Cuánto cambia el resultado de un modelo al mover un supuesto mientras los demás quedan fijos.
 - [Separación de funciones](../entradas/s/separacion-de-funciones.md) — Que ninguna persona pueda completar sola una actividad crítica de principio a fin.
+- [Serie temporal](../entradas/s/serie-temporal.md) — La secuencia de valores medidos a lo largo del tiempo para una combinación concreta de etiquetas de una métrica.
 - [Servicio](../entradas/s/servicio.md) — Un programa que atiende a otros programas, o una prestación que se ofrece a clientes.
 - [Sesgo de escritura](../entradas/s/sesgo-de-escritura.md) — Dos transacciones leen lo mismo y escriben cosas distintas que juntas rompen una regla, sin que ninguna lo note.
 - [Sesgo de versiones](../entradas/s/sesgo-de-versiones.md) — Conviven versiones distintas en uso porque hay clientes que tardan mucho en actualizarse.
@@ -603,6 +624,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Spec-as-source](../entradas/s/spec-as-source.md) — La especificación como único documento que se edita; el código se genera a partir de ella.
 - [Spec-first](../entradas/s/spec-first.md) — Escribir la especificación antes de implementar y usarla como guía, sin mantenerla después.
 - [Squash](../entradas/s/squash.md) — Unir todos los cambios de una rama en un solo commit al integrarla.
+- [SSRF](../entradas/s/ssrf.md) — Fallo en el que el servidor, con su acceso a la red interna, es engañado para pedir una dirección que la persona que lo usa no podría alcanzar por sí misma.
 - [Subida reanudable](../entradas/s/subida-reanudable.md) — Una subida de archivo que, si se corta, puede continuar desde donde quedó en vez de empezar otra vez.
 - [Subproblemas superpuestos](../entradas/s/subproblemas-superpuestos.md) — Cuando al resolver un problema los mismos subproblemas aparecen una y otra vez, conviene guardar sus resultados.
 - [Subtipado conductual](../entradas/s/subtipado-conductual.md) — Que una subclase pueda reemplazar a su clase base sin romper lo que el resto del programa espera.
@@ -625,6 +647,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Time to first success](../entradas/t/time-to-first-success.md) — El tiempo que tarda una persona nueva en lograr su primer resultado funcionando.
 - [Timeout](../entradas/t/timeout.md) — El tiempo máximo que se espera una respuesta antes de rendirse.
 - [Tipos de evidencia](../entradas/t/tipos-de-evidencia.md) — Una clasificación de la evidencia según su origen: lo que dijeron, lo que hicieron, lo que comprometieron o lo que quedó registrado.
+- [Tolerancia de reloj](../entradas/t/tolerancia-de-reloj.md) — Margen de segundos que se acepta entre el reloj de quien emitió un mensaje y el de quien lo recibe; si es grande, un mensaje robado sirve durante más tiempo.
 - [Trabajador](../entradas/t/trabajador.md) — Un proceso o hilo que toma trabajos de una cola y los ejecuta.
 - [Trabajos por hacer](../entradas/t/trabajos-por-hacer.md) — El progreso que una persona intenta lograr en una circunstancia concreta, más allá del producto que usa.
 - [Transacción](../entradas/t/transaccion.md) — Un conjunto de operaciones que se aplican enteras o no se aplican.
@@ -648,6 +671,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto es troncal (v
 - [Valor](../entradas/v/valor.md) — Un dato concreto que el programa puede manejar: un número, un texto, una lista.
 - [Valor del aprendizaje](../entradas/v/valor-del-aprendizaje.md) — Cuánto mejora una decisión gracias a lo que se averigua antes de tomarla.
 - [Valor presente con incertidumbre](../entradas/v/valor-presente-con-incertidumbre.md) — El valor presente neto expresado como un rango de resultados posibles, no como una sola cifra.
+- [Variante](../entradas/v/variante.md) — Cada uno de los casos posibles de un tipo que es «una cosa u otra».
 - [Variante defectuosa](../entradas/v/variante-defectuosa.md) — Una copia del código con un defecto puesto a propósito para comprobar si algo lo detecta.
 - [Vecino ruidoso](../entradas/v/vecino-ruidoso.md) — Un cliente cuya carga empeora el servicio de otros que comparten los mismos recursos.
 - [Vendorización](../entradas/v/vendorizacion.md) — Copiar el código de una dependencia dentro del propio repositorio para no depender de que siga disponible.

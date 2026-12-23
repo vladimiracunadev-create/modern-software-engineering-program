@@ -1,6 +1,6 @@
 # Prueba de integración
 
-[↑ Glosario](../../README.md) · [← Prueba de frontera](./prueba-de-frontera.md) · [Prueba de pares →](./prueba-de-pares.md)
+[↑ Glosario](../../README.md) · [← Prueba de frontera](./prueba-de-frontera.md) · [Prueba de leyes →](./prueba-de-leyes.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba de frontera](./prueba-de-frontera.md) · [Prueba de pares →](./prueba-de-pares.md)
+[↑ Glosario](../../README.md) · [← Prueba de frontera](./prueba-de-frontera.md) · [Prueba de leyes →](./prueba-de-leyes.md)

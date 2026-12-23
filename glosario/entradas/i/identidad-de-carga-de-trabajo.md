@@ -1,6 +1,6 @@
 # Identidad de carga de trabajo
 
-[↑ Glosario](../../README.md) · [← Idempotente](./idempotente.md) · [Identidad de una versión →](./identidad-de-una-version.md)
+[↑ Glosario](../../README.md) · [← Identidad](./identidad.md) · [Identidad de una versión →](./identidad-de-una-version.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P23-C006](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c006-contenedores-microvm-y-sandboxes/README.md), [SE-P23-C007](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c007-hardware-seguro-tee-y-atestacion/README.md), [SE-P33-C005](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/README.md), [SE-P38-C002](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c002-identidad-autenticacion-y-sesiones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Servicio](../s/servicio.md), [Audiencia](../a/audiencia.md), [Confianza cero](../c/confianza-cero.md), [Credencial de vida corta](../c/credencial-de-vida-corta.md), [Postura del dispositivo](../p/postura-del-dispositivo.md), [Punto de decisión (PDP) y de aplicación](../p/punto-de-decision-pdp-y-de-aplicacion.md).
+- **Ver también:** [Identidad](./identidad.md), [Servicio](../s/servicio.md), [Audiencia](../a/audiencia.md), [Confianza cero](../c/confianza-cero.md), [Credencial de vida corta](../c/credencial-de-vida-corta.md), [Postura del dispositivo](../p/postura-del-dispositivo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Idempotente](./idempotente.md) · [Identidad de una versión →](./identidad-de-una-version.md)
+[↑ Glosario](../../README.md) · [← Identidad](./identidad.md) · [Identidad de una versión →](./identidad-de-una-version.md)

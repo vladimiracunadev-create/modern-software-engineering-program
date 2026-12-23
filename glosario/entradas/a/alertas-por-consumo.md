@@ -1,6 +1,6 @@
 # Alertas por consumo
 
-[↑ Glosario](../../README.md) · [← Alerta de varias ventanas](./alerta-de-varias-ventanas.md) · [Algoritmo →](./algoritmo.md)
+[↑ Glosario](../../README.md) · [← Alerta ruidosa](./alerta-ruidosa.md) · [Algoritmo →](./algoritmo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Alerta de varias ventanas](./alerta-de-varias-ventanas.md) · [Algoritmo →](./algoritmo.md)
+[↑ Glosario](../../README.md) · [← Alerta ruidosa](./alerta-ruidosa.md) · [Algoritmo →](./algoritmo.md)

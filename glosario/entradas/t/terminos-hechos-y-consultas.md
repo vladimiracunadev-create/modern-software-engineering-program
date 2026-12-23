@@ -1,6 +1,6 @@
 # Términos, hechos y consultas
 
-[↑ Glosario](../../README.md) · [← Terminal](./terminal.md) · [Texto alternativo →](./texto-alternativo.md)
+[↑ Glosario](../../README.md) · [← Término](./termino.md) · [Texto alternativo →](./texto-alternativo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Relación](../r/relacion.md), [Negación y mundo cerrado](../n/negacion-y-mundo-cerrado.md), [Resolución y backtracking](../r/resolucion-y-backtracking.md), [Restricciones y explicación](../r/restricciones-y-explicacion.md), [Unificación](../u/unificacion.md).
+- **Ver también:** [Relación](../r/relacion.md), [Término](./termino.md), [Negación y mundo cerrado](../n/negacion-y-mundo-cerrado.md), [Resolución y backtracking](../r/resolucion-y-backtracking.md), [Restricciones y explicación](../r/restricciones-y-explicacion.md), [Unificación](../u/unificacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Terminal](./terminal.md) · [Texto alternativo →](./texto-alternativo.md)
+[↑ Glosario](../../README.md) · [← Término](./termino.md) · [Texto alternativo →](./texto-alternativo.md)

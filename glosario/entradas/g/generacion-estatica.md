@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P19-C002](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c002-javascript-dom-y-eventos-del-navegador/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Producción](../p/produccion.md), [Servicio](../s/servicio.md), [Hidratación](../h/hidratacion.md), [Regeneración incremental](../r/regeneracion-incremental.md), [Renderizado en cliente](../r/renderizado-en-cliente.md), [Renderizado en servidor](../r/renderizado-en-servidor.md).
+- **Ver también:** [Caché](../c/cache.md), [Producción](../p/produccion.md), [Servicio](../s/servicio.md), [Hidratación](../h/hidratacion.md), [Regeneración incremental](../r/regeneracion-incremental.md), [Renderizado en cliente](../r/renderizado-en-cliente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

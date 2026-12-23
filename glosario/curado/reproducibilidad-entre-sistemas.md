@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define `SE-P36-C012` para informes de calidad y `SE-P38-C012` la aplica a las huellas de contenido; el sentido es el mismo en ambas.
+Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define `SE-P36-C012` para informes de calidad y `SE-P38-C016` la aplica a las huellas de contenido; el sentido es el mismo en ambas.
 
 ## Por qué importa
 
@@ -20,7 +20,7 @@ Un resultado que solo se obtiene en una máquina no es verificable por nadie má
 
 Algunas variaciones son **defectos de escritura** y se corrigen (abrir con `newline=""` y `encoding="utf-8"`, fijar el terminador). Otras son **legítimas** (el reloj) y se excluyen del hash o se declaran.
 
-`SE-P38-C012` extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
+`SE-P38-C016` extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
 
 ## Ejemplo
 

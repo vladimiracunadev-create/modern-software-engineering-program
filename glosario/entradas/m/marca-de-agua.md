@@ -1,6 +1,6 @@
 # Marca de agua
 
-[↑ Glosario](../../README.md) · [← Máquina virtual](./maquina-virtual.md) · [Marcador de sustitución →](./marcador-de-sustitucion.md)
+[↑ Glosario](../../README.md) · [← Marca combinante](./marca-combinante.md) · [Marcador de sustitución →](./marcador-de-sustitucion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Máquina virtual](./maquina-virtual.md) · [Marcador de sustitución →](./marcador-de-sustitucion.md)
+[↑ Glosario](../../README.md) · [← Marca combinante](./marca-combinante.md) · [Marcador de sustitución →](./marcador-de-sustitucion.md)

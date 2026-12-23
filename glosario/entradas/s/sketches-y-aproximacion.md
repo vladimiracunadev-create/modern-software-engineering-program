@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Cardinalidad](../c/cardinalidad.md), [Estructura](../e/estructura.md), [Bloom filter](../b/bloom-filter.md), [Estructuras persistentes](../e/estructuras-persistentes.md), [Índice como proyección](../i/indice-como-proyeccion.md), [Índices ordenados y consultas de rango](../i/indices-ordenados-y-consultas-de-rango.md).
+- **Ver también:** [Cardinalidad](../c/cardinalidad.md), [Estructura](../e/estructura.md), [Resumen](../r/resumen.md), [Bloom filter](../b/bloom-filter.md), [Estructuras persistentes](../e/estructuras-persistentes.md), [Índice como proyección](../i/indice-como-proyeccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

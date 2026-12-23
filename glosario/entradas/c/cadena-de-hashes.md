@@ -1,6 +1,6 @@
 # Cadena de hashes
 
-[↑ Glosario](../../README.md) · [← Cache-aside](./cache-aside.md) · [Cadena de huellas →](./cadena-de-huellas.md)
+[↑ Glosario](../../README.md) · [← Cadena de custodia](./cadena-de-custodia.md) · [Cadena de huellas →](./cadena-de-huellas.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md)
 
@@ -56,9 +56,9 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 - [SE-P16-C010 — Firmas, procedencia y protección del repositorio](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c010-firmas-procedencia-y-proteccion-del-repositorio/README.md) — [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md), Git, colaboración y código abierto.
 - [SE-P24-C008 — Blockchain, consenso y contratos inteligentes](../../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
 
-**También se usa en** (1 clases más lo mencionan; las que más):
+**También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md).
+[SE-P12-C008](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c008-requisitos-regulatorios-de-datos-y-seguridad/README.md), [SE-P38-C014](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c014-respuesta-a-incidentes-de-seguridad-y-analisis-forense/README.md).
 
 ## Sinónimos y traducción
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cache-aside](./cache-aside.md) · [Cadena de huellas →](./cadena-de-huellas.md)
+[↑ Glosario](../../README.md) · [← Cadena de custodia](./cadena-de-custodia.md) · [Cadena de huellas →](./cadena-de-huellas.md)

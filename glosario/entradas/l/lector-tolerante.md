@@ -40,7 +40,7 @@ La tolerancia solo cubre campos añadidos; renombrar o cambiar tipos rompe igual
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C007](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c007-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Valor por defecto](../v/valor-por-defecto.md), [Valor](../v/valor.md), [Cambio aditivo](../c/cambio-aditivo.md), [Cambio compatible](../c/cambio-compatible.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md).
+- **Ver también:** [Valor por defecto](../v/valor-por-defecto.md), [Defecto](../d/defecto.md), [Valor](../v/valor.md), [Cambio aditivo](../c/cambio-aditivo.md), [Cambio compatible](../c/cambio-compatible.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

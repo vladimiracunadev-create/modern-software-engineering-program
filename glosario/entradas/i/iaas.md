@@ -35,7 +35,7 @@ Una organización migra su servidor de aplicaciones a una máquina virtual de un
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Sistema operativo](../s/sistema-operativo.md), [Servicio](../s/servicio.md), [Sobre](../s/sobre.md), [PaaS](../p/paas.md), [Responsabilidad compartida](../r/responsabilidad-compartida.md), [SaaS](../s/saas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

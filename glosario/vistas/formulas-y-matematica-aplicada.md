@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Leyes, fórmulas y conceptos cuantitativos. 69 conceptos.
+Leyes, fórmulas y conceptos cuantitativos. 71 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el nombre o una variante nombra una ley, una fórmula o un concepto cuantitativo. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -97,6 +97,7 @@ Criterio de pertenencia (determinista y reproducible): el nombre o una variante 
 - [Percentil 85](../entradas/p/percentil-85.md) — métrica · apoyo · [SE-P44-C005](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c005-estimacion-organizacional-y-compromisos/README.md). Valor que se supera el 15 % de las veces en un conjunto de resultados.
 - [Percentil 95](../entradas/p/percentil-95.md) — métrica · apoyo · [SE-P49-C010](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c010-costo-latencia-y-seguridad-en-sistemas-con-llm/README.md). Valor por debajo del cual queda el 95 % de las observaciones.
 - [PFD media](../entradas/p/pfd-media.md) — concepto · apoyo · [SE-P37-C002](../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c002-iec-61508-y-niveles-de-integridad-de-seguridad/README.md). Probabilidad media de que la función no actúe cuando se la pide (baja demanda).
+- [Política de presupuesto de error](../entradas/p/politica-de-presupuesto-de-error.md) — métrica · apoyo · [SE-P41-C013](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c013-trabajo-repetitivo-automatizacion-y-politica-de-presupuesto-de-error/README.md). Reglas escritas que ligan lo que queda del presupuesto con las acciones sobre los despliegues.
 - [Presupuesto de complejidad](../entradas/p/presupuesto-de-complejidad.md) — concepto · apoyo · [SE-P23-C003](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c003-ebpf-observabilidad-red-y-seguridad-en-el-kernel/README.md). Límite de instrucciones que el verificador explora.
 - [Presupuesto de error](../entradas/p/presupuesto-de-error.md) — métrica · troncal · [SE-P20-C017](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md). El presupuesto de error es la cantidad de fallo que un SLO permite en su ventana: uno menos el objetivo. [SE-P41-C005](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) lo formula así, [SE-P20-C017](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) como la fracción…
 
@@ -112,6 +113,7 @@ Criterio de pertenencia (determinista y reproducible): el nombre o una variante 
 
 ## T
 
+- [Tabla hash](../entradas/t/tabla-hash.md) — concepto · apoyo · [SE-P29-C012](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion/README.md). Estructura que permite sondear una clave en un número casi constante de operaciones.
 - [Tasa interna de retorno](../entradas/t/tasa-interna-de-retorno.md) — métrica · apoyo · [SE-P44-C009](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c009-economia-del-software-y-costo-total/README.md). Tasa de descuento que hace nulo el valor presente neto de un proyecto.
 
 ## V

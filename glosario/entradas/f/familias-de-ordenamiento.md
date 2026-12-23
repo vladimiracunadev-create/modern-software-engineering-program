@@ -51,7 +51,7 @@ Las cotas de `O(n log n)` valen para ordenamiento **por comparación**; para cla
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Compromiso](../c/compromiso.md), [Pivote](../p/pivote.md), [Búsqueda lineal y binaria](../b/busqueda-lineal-y-binaria.md), [Contrato de comparación](../c/contrato-de-comparacion.md), [Estabilidad](../e/estabilidad.md), [Selección parcial](../s/seleccion-parcial.md).
+- **Ver también:** [Compromiso](../c/compromiso.md), [Pivote](../p/pivote.md), [Unión](../u/union.md), [Búsqueda lineal y binaria](../b/busqueda-lineal-y-binaria.md), [Contrato de comparación](../c/contrato-de-comparacion.md), [Estabilidad](../e/estabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

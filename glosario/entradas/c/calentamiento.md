@@ -41,7 +41,7 @@ La curva lineal de calentamiento de la clase es un supuesto: las cachés reales 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P20-C007](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c007-jobs-colas-y-procesamiento-diferido/README.md), [SE-P20-C009](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](./conjunto.md), [Instancia](../i/instancia.md), [Módulo](../m/modulo.md), [Benchmark](../b/benchmark.md), [Cascada de reinicios](./cascada-de-reinicios.md), [Drenaje](../d/drenaje.md).
+- **Ver también:** [Caché](./cache.md), [Conjunto](./conjunto.md), [Instancia](../i/instancia.md), [Módulo](../m/modulo.md), [Benchmark](../b/benchmark.md), [Cascada de reinicios](./cascada-de-reinicios.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

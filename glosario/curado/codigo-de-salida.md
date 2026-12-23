@@ -16,7 +16,7 @@ Al terminar, el proceso entrega un entero al padre (`SE-P02-C004`, `SE-P02-C005`
 - una prueba por cada valor;
 - reservar los detalles para otro canal: el código no transporta el detalle, que viaja por stderr o por JSON estructurado.
 
-Por eso la separación habitual es: stdout para el resultado, stderr para diagnóstico y el código para la categoría. `SE-P05-C012` lo aplica en una herramienta de línea de comandos probada, y `SE-P48-C007` lo usa como contrato de las compuertas de validación.
+Por eso la separación habitual es: stdout para el resultado, stderr para diagnóstico y el código para la categoría. `SE-P05-C017` lo aplica en una herramienta de línea de comandos probada, y `SE-P48-C007` lo usa como contrato de las compuertas de validación.
 
 ## Ejemplo
 

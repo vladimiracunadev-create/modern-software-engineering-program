@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Cómo se mide el producto, el servicio y el equipo. 101 conceptos.
+Cómo se mide el producto, el servicio y el equipo. 107 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «métrica» o el nombre contiene un término de medición. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -66,6 +66,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 ## E
 
 - [Efecto por costo](../entradas/e/efecto-por-costo.md) — concepto · apoyo · [SE-P11-C011](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c011-taller-disenar-un-arbol-de-metricas/README.md). Cambio esperado de la raíz al mejorar una hoja dividido por lo que cuesta lograrlo.
+- [Estadística de índice](../entradas/e/estadistica-de-indice.md) — métrica · apoyo · [SE-P29-C012](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion/README.md). Número de filas y media de filas por valor que el motor guarda tras `ANALYZE`.
 
 ## F
 
@@ -84,6 +85,8 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - [Índice como proyección](../entradas/i/indice-como-proyeccion.md) — métrica · troncal · [SE-P07-C009](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md). Decir que un índice es una proyección es afirmar, con [SE-P07-C009](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c009-indices-probabilisticas-y-estructuras-persistentes/README.md), que todo índice duplica una vista derivada de los datos y por eso puede quedar desincronizado. El…
 - [Índice compuesto](../entradas/i/indice-compuesto.md) — métrica · apoyo · [SE-P20-C012](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas/README.md). Índice sobre varias columnas ordenado por la primera, luego por la segunda, y así sucesivamente.
 - [Índice de rejilla](../entradas/i/indice-de-rejilla.md) — métrica · apoyo · [SE-P24-C009](../../classes/part-24-software-especializado-y-dominios/se-p24-c009-sistemas-geoespaciales-y-temporales/README.md). Estructura que guarda los puntos por celda de un reticulado para limitar los candidatos de una consulta espacial.
+- [Índice invertido](../entradas/i/indice-invertido.md) — métrica · apoyo · [SE-P29-C013](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c013-series-temporales-y-busqueda/README.md). Correspondencia de cada término con la lista ordenada de documentos que lo contienen.
+- [Índice que cubre](../entradas/i/indice-que-cubre.md) — métrica · troncal · [SE-P29-C012](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion/README.md). Índice que contiene todas las columnas que pide la consulta.
 - [Índice secundario](../entradas/i/indice-secundario.md) — métrica · apoyo · [SE-P29-C002](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c002-relacional-documental-clave-valor-grafos-y-series/README.md). Estructura adicional que permite buscar por un atributo distinto de la clave.
 
 ## L
@@ -106,6 +109,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - [Métrica norte](../entradas/m/metrica-norte.md) — métrica · troncal · [SE-P11-C007](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md). La métrica norte (*north star metric*) es la medida única de resultado que resume el valor entregado y orienta las decisiones del equipo ([SE-P11-C007](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c007-north-star-guardrails-y-metricas-contrarias/README.md)). Es la cifra que…
 - [Modelo de costo y pregunta](../entradas/m/modelo-de-costo-y-pregunta.md) — concepto · apoyo · [SE-P07-C010](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c010-complejidad-empirica-benchmarks-y-perfiles/README.md). Antes de medir se formula qué operación, tamaño, distribución y recurso importan.
 - [MRR](../entradas/m/mrr.md) — sigla · apoyo · [SE-P34-C001](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/README.md). Suma de lo que los clientes activos pagan por mes, normalizado a un mes.
+- [MTTD](../entradas/m/mttd.md) — sigla · apoyo · [SE-P38-C014](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c014-respuesta-a-incidentes-de-seguridad-y-analisis-forense/README.md). Tiempo medio hasta detectar un incidente desde que empieza.
 - [Muestreo y saturación](../entradas/m/muestreo-y-saturacion.md) — métrica · apoyo · [SE-P10-C003](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md). Elección de a quién entrevistar y criterio de cuándo parar, ligado a la probabilidad de encontrar los temas que importan.
 
 ## P
@@ -115,6 +119,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - [Percentil 75](../entradas/p/percentil-75.md) — métrica · apoyo · [SE-P19-C007](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md). Valor por debajo del cual está el 75 % de las visitas; se usa para evaluar métricas de experiencia.
 - [Percentil 85](../entradas/p/percentil-85.md) — métrica · apoyo · [SE-P44-C005](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c005-estimacion-organizacional-y-compromisos/README.md). Valor que se supera el 15 % de las veces en un conjunto de resultados.
 - [Percentil 95](../entradas/p/percentil-95.md) — métrica · apoyo · [SE-P49-C010](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c010-costo-latencia-y-seguridad-en-sistemas-con-llm/README.md). Valor por debajo del cual queda el 95 % de las observaciones.
+- [Política de presupuesto de error](../entradas/p/politica-de-presupuesto-de-error.md) — métrica · apoyo · [SE-P41-C013](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c013-trabajo-repetitivo-automatizacion-y-politica-de-presupuesto-de-error/README.md). Reglas escritas que ligan lo que queda del presupuesto con las acciones sobre los despliegues.
 - [Presupuesto de error](../entradas/p/presupuesto-de-error.md) — métrica · troncal · [SE-P20-C017](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md). El presupuesto de error es la cantidad de fallo que un SLO permite en su ventana: uno menos el objetivo. [SE-P41-C005](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) lo formula así, [SE-P20-C017](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) como la fracción…
 - [Presupuesto de rendimiento](../entradas/p/presupuesto-de-rendimiento.md) — métrica · troncal · [SE-P19-C007](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md). Un presupuesto de rendimiento es un límite medible sobre una magnitud de la experiencia, con dueño y una acción al superarse. [SE-P19-C007](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md) (rendimiento web y presupuestos) lo define…
 - [Punto de equilibrio de costo](../entradas/p/punto-de-equilibrio-de-costo.md) — concepto · apoyo · [SE-P27-C007](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c007-arquitecturas-serverless-edge-y-peer-to-peer/README.md). Tráfico en el que dos modelos de precio cuestan lo mismo.
@@ -127,6 +132,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - [Rendimiento](../entradas/r/rendimiento.md) — métrica · troncal · [SE-P15-C009](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c009-metricas-de-flujo-calidad-y-resultados/README.md). En este sentido, el rendimiento (*throughput*) es la cantidad de trabajo atendido por unidad de tiempo: peticiones por segundo en un servicio ([SE-P50-C006](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c006-servir-modelos-latencia-lotes-y-gpu/README.md)) o elementos terminados por unidad…
 - [Reparto de costo compartido](../entradas/r/reparto-de-costo-compartido.md) — concepto · apoyo · [SE-P11-C008](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c008-finops-de-producto-y-costo-por-resultado/README.md). Regla que asigna entre usuarios un costo común (igual, proporcional, marginal).
 - [Retorno](../entradas/r/retorno.md) — concepto · apoyo · [SE-P05-C004](../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md). Valor entregado al llamador.
+- [Retorno neto](../entradas/r/retorno-neto.md) — concepto · apoyo · [SE-P41-C013](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c013-trabajo-repetitivo-automatizacion-y-politica-de-presupuesto-de-error/README.md). Horas semanales que ahorra una automatización menos las que cuesta mantenerla.
 
 ## S
 

@@ -1,4 +1,4 @@
-"""Figures for SE-P29-C007 to SE-P29-C012 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P29-C007 to SE-P29-C016 (synthetic data, fixed seeds, SQLite 3.45; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -164,7 +164,7 @@ def se322_unicidad() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P29-C011
+# ---------------------------------------------------------------- SE-P29-C015
 def se323_analizador() -> Fig:
     nombres = ["Añadir columna NOT NULL sin valor por defecto", "Quitar una columna", "Renombrar una columna", "UPDATE sin WHERE",
                "Crear un índice que bloquea escrituras", "Sin plan de reversión", "Sin tiempo máximo de espera de bloqueo",
@@ -208,7 +208,7 @@ def se323_cortes() -> Fig:
         note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P29-C012
+# ---------------------------------------------------------------- SE-P29-C016
 def se324_validador() -> Fig:
     nombres = ["Campo del respaldo ausente", "Migración sin down", "RPO objetivo menor que el intervalo de copia", "Copia en el mismo volumen que los datos",
                "Prueba de restauración vencida (más de 90 días)", "Retención mayor que el plazo legal", "Responsable colectivo",
@@ -266,10 +266,10 @@ FIGURES = {
     "se-p29-c010-restos-tras-borrar.svg": se322_restos,
     "se-p29-c010-retencion-y-datos-vencidos.svg": se322_retencion,
     "se-p29-c010-personas-unicas.svg": se322_unicidad,
-    "se-p29-c011-analizador-de-migraciones.svg": se323_analizador,
-    "se-p29-c011-ensayo-en-datos-reales.svg": se323_ensayo,
-    "se-p29-c011-cortes-durante-una-migracion.svg": se323_cortes,
-    "se-p29-c012-validador-del-paquete-de-datos.svg": se324_validador,
-    "se-p29-c012-un-mes-con-dos-incidentes.svg": se324_mes,
-    "se-p29-c012-coste-de-retener-respaldos.svg": se324_retencion,
+    "se-p29-c015-analizador-de-migraciones.svg": se323_analizador,
+    "se-p29-c015-ensayo-en-datos-reales.svg": se323_ensayo,
+    "se-p29-c015-cortes-durante-una-migracion.svg": se323_cortes,
+    "se-p29-c016-validador-del-paquete-de-datos.svg": se324_validador,
+    "se-p29-c016-un-mes-con-dos-incidentes.svg": se324_mes,
+    "se-p29-c016-coste-de-retener-respaldos.svg": se324_retencion,
 }

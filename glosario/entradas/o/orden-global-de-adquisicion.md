@@ -39,7 +39,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C003](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c003-transacciones-aislamiento-y-concurrencia/README.md), [SE-P32-C001](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Espera](../e/espera.md), [Regla](../r/regla.md), [Carrera de datos](../c/carrera-de-datos.md), [Contención](../c/contencion.md), [Interbloqueo](../i/interbloqueo.md), [Sección crítica](../s/seccion-critica.md).
+- **Ver también:** [Cerrojo](../c/cerrojo.md), [Espera](../e/espera.md), [Regla](../r/regla.md), [Carrera de datos](../c/carrera-de-datos.md), [Contención](../c/contencion.md), [Interbloqueo](../i/interbloqueo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

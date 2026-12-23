@@ -1,6 +1,6 @@
 # Entrada de directorio
 
-[↑ Glosario](../../README.md) · [← Entorno virtual](./entorno-virtual.md) · [Entrada de portafolio comprobable →](./entrada-de-portafolio-comprobable.md)
+[↑ Glosario](../../README.md) · [← Entrada comprometida](./entrada-comprometida.md) · [Entrada de portafolio comprobable →](./entrada-de-portafolio-comprobable.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -62,4 +62,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Entorno virtual](./entorno-virtual.md) · [Entrada de portafolio comprobable →](./entrada-de-portafolio-comprobable.md)
+[↑ Glosario](../../README.md) · [← Entrada comprometida](./entrada-comprometida.md) · [Entrada de portafolio comprobable →](./entrada-de-portafolio-comprobable.md)

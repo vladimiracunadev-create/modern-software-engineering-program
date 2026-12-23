@@ -5,6 +5,13 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
+## 2026-12-23 — Ampliación de los bloques 05, 29, 32, 38 y 41 (ola 1)
+
+- 21 clases nuevas: bloque 05, `SE-P05-C011`–`SE-P05-C015` (memoria y referencias, depuración, texto y fechas, tipos algebraicos, concurrencia elemental); bloque 29, `SE-P29-C011`–`SE-P29-C014` (almacenamiento interno, planes de ejecución, series temporales y búsqueda, recuperación a un punto en el tiempo); bloque 32, `SE-P32-C011`–`SE-P32-C014` (Raft, CRDT, 2PC, linealizabilidad); bloque 38, `SE-P38-C011`–`SE-P38-C014` (OWASP Top 10, SAML y OIDC, nube, respuesta a incidentes); bloque 41, `SE-P41-C011`–`SE-P41-C014` (OpenTelemetry, costo, toil y presupuesto de error, guardias);
+- cada bloque tiene un experimento determinista (`scripts/experiments_partNN_amp.py`, datos sintéticos, recuentos idénticos en Windows y Ubuntu), figuras con sus cifras y definiciones sencillas en el glosario;
+- los códigos son consecutivos en el orden pedagógico: el taller y el proyecto pasan a ser los últimos de cada bloque (05: `C016` y `C017`; 29, 32, 38 y 41: `C015` y `C016`);
+- 654 clases y 2.926 horas.
+
 ## 2026-12-23 — Ampliación del bloque 19: cuatro clases nuevas (`SE-P19-C011`–`SE-P19-C014`)
 
 - el programa pasa a 633 clases y 2.842 horas estimadas; el bloque 19 (Web, frontend y aplicaciones progresivas) tiene ahora 16 clases en lugar de 12: layout moderno y diseño adaptable, compilación y empaquetado, pruebas de frontend y Web Components con microfrontends;

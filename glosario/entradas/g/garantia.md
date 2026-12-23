@@ -6,7 +6,7 @@
 
 ## Definición
 
-Una **garantía** es un compromiso verificable sobre el comportamiento de una operación bajo condiciones y fallos declarados ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md)). Una garantía bien escrita dice qué operación, bajo qué fallo y con qué límite. No es un adjetivo («confiable») ni una intención: es una afirmación que se puede comprobar y que puede cumplirse o violarse.
+Una **garantía** es un compromiso verificable sobre el comportamiento de una operación bajo condiciones y fallos declarados ([SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md)). Una garantía bien escrita dice qué operación, bajo qué fallo y con qué límite. No es un adjetivo («confiable») ni una intención: es una afirmación que se puede comprobar y que puede cumplirse o violarse.
 
 ## Por qué importa
 
@@ -16,11 +16,11 @@ Quien usa una operación decide en función de lo que cree garantizado. Si cree 
 
 Una garantía tiene tres partes: la **operación** (guardar una entrega), el **fallo** o condición declarados (caída del nodo, red particionada) y el **límite** (en cuánto tiempo, con qué orden, a quién).
 
-En redes ([SE-P03-C004](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c004-tcp-udp-quic-y-decisiones-de-transporte/README.md)) se ve la ausencia de garantías como diseño: UDP preserva fronteras de datagrama y aporta comprobación mínima, pero no promete entrega, orden, unicidad ni control de congestión para la aplicación. Eso es adecuado cuando importa la actualidad y perder una muestra es mejor que acumular retraso (voz, vídeo, telemetría de alta frecuencia), o cuando la aplicación necesita sus propias reglas; quien lo elige asume orden, duplicados, pérdida y congestión, y QUIC ofrece esas garantías sobre UDP. En [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md), la garantía de un sistema de entregas distingue estados («recibida» y «guardada») porque el acuse en el momento de encolar no garantiza persistencia.
+En redes ([SE-P03-C004](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c004-tcp-udp-quic-y-decisiones-de-transporte/README.md)) se ve la ausencia de garantías como diseño: UDP preserva fronteras de datagrama y aporta comprobación mínima, pero no promete entrega, orden, unicidad ni control de congestión para la aplicación. Eso es adecuado cuando importa la actualidad y perder una muestra es mejor que acumular retraso (voz, vídeo, telemetría de alta frecuencia), o cuando la aplicación necesita sus propias reglas; quien lo elige asume orden, duplicados, pérdida y congestión, y QUIC ofrece esas garantías sobre UDP. En [SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md), la garantía de un sistema de entregas distingue estados («recibida» y «guardada») porque el acuse en el momento de encolar no garantiza persistencia.
 
 ## Ejemplo
 
-[SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md): un estudiante tiene acuse pero no entrega porque el acuse se emitió al encolar sin distinguir estados. La garantía corregida: «recibida» significa encolada; «guardada» significa persistida con réplica. Ilustración:
+[SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md): un estudiante tiene acuse pero no entrega porque el acuse se emitió al encolar sin distinguir estados. La garantía corregida: «recibida» significa encolada; «guardada» significa persistida con réplica. Ilustración:
 
 ```text
 Garantía: tras responder "guardada", la entrega sobrevive a la caída de un nodo y es legible en ≤ 5 s.
@@ -28,7 +28,7 @@ Garantía: tras responder "guardada", la entrega sobrevive a la caída de un nod
 
 ## Errores y confusiones comunes
 
-- **Acuse sin estados.** Causa: se emite el acuse al encolar sin distinguir qué se cumplió; corrección: estados «recibida» y «guardada» en la garantía ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md)).
+- **Acuse sin estados.** Causa: se emite el acuse al encolar sin distinguir qué se cumplió; corrección: estados «recibida» y «guardada» en la garantía ([SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md)).
 - **Confundir política con garantía.** Round robin, menor carga o hashing son políticas de selección, no garantías de igualdad ([SE-P03-C008](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c008-proxies-balanceadores-gateways-y-cdn/README.md)).
 - **Asumir garantías que el protocolo no da.** Esperar orden o entrega de UDP.
 
@@ -58,9 +58,9 @@ Una garantía solo vale bajo las condiciones declaradas: fuera de ellas no se pr
 - [SE-P03-C010 — Captura, medición y diagnóstico de tráfico](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c010-captura-medicion-y-diagnostico-de-trafico/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
 - [SE-P03-C011 — Taller: seguir una petición de extremo a extremo](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c011-taller-seguir-una-peticion-de-extremo-a-extremo/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
 - [SE-P03-C012 — Proyecto: servicio observable y tolerante a fallos de red](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c012-proyecto-servicio-observable-y-tolerante-a-fallos-de-red/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
-- [SE-P32-C012 — Proyecto: servicio distribuido con degradación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
+- [SE-P32-C016 — Proyecto: servicio distribuido con degradación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
-**También se usa en** (159 clases más lo mencionan; las que más):
+**También se usa en** (164 clases más lo mencionan; las que más):
 
 [SE-P26-C007](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c007-enterprise-integration-patterns-como-lenguaje-comun/README.md), [SE-P22-C006](../../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c006-protocolos-iot-y-conectividad-intermitente/README.md), [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md), [SE-P32-C008](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/README.md), [SE-P04-C008](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c008-heuristicas-aproximacion-y-limites-computacionales/README.md), [SE-P13-C007](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c007-openapi-asyncapi-graphql-y-contratos-de-eventos/README.md), [SE-P27-C006](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c006-event-driven-cqrs-y-event-sourcing/README.md), [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md).
 

@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P27-C004](../../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c004-capas-hexagonal-clean-y-ports-and-adapters/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Atributo](../a/atributo.md), [Objeto](./objeto.md), [Regla](../r/regla.md), [Agregado](../a/agregado.md), [Contexto delimitado](../c/contexto-delimitado.md), [Invariante](../i/invariante.md).
+- **Ver también:** [Atributo](../a/atributo.md), [Identidad](../i/identidad.md), [Objeto](./objeto.md), [Regla](../r/regla.md), [Agregado](../a/agregado.md), [Contexto delimitado](../c/contexto-delimitado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

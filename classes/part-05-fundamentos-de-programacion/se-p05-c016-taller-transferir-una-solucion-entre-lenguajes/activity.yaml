@@ -1,0 +1,31 @@
+{
+  "$schema": "https://vladimiracunadev-create.github.io/modern-software-engineering-program/schemas/rubric.schema.json",
+  "schema_version": 1,
+  "class_id": "SE-P05-C016",
+  "mode": "studio",
+  "environment": "Python 3.11+, editor, terminal y Git",
+  "duration_hours": 6,
+  "steps": [
+    "compile-rust-port",
+    "run-shared-fixtures",
+    "compare-types-ownership",
+    "compare-error-contract",
+    "avoid-literal-translation",
+    "declare-unported-scope"
+  ],
+  "outputs": [
+    "diagnostic_core.rs",
+    "contract-cases.tsv",
+    "transfer-comparison.md"
+  ],
+  "safety": {
+    "real_personal_data": false,
+    "production_access": false,
+    "secrets": false
+  },
+  "source_ids": [
+    "PYTHON",
+    "RUST",
+    "SWEBOK-4A"
+  ]
+}

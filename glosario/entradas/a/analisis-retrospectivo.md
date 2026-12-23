@@ -1,6 +1,6 @@
 # Análisis retrospectivo
 
-[↑ Glosario](../../README.md) · [← Análisis estático y límites](./analisis-estatico-y-limites.md) · [Ancho de banda →](./ancho-de-banda.md)
+[↑ Glosario](../../README.md) · [← Análisis posterior](./analisis-posterior.md) · [Ancho de banda →](./ancho-de-banda.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -56,4 +56,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Análisis estático y límites](./analisis-estatico-y-limites.md) · [Ancho de banda →](./ancho-de-banda.md)
+[↑ Glosario](../../README.md) · [← Análisis posterior](./analisis-posterior.md) · [Ancho de banda →](./ancho-de-banda.md)

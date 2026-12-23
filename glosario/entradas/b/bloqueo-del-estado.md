@@ -1,6 +1,6 @@
 # Bloqueo del estado
 
-[↑ Glosario](../../README.md) · [← Bloqueo](./bloqueo.md) · [Blue-green →](./blue-green.md)
+[↑ Glosario](../../README.md) · [← Bloqueo de acceso público](./bloqueo-de-acceso-publico.md) · [Bloqueo mutuo →](./bloqueo-mutuo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Bloqueo](./bloqueo.md) · [Blue-green →](./blue-green.md)
+[↑ Glosario](../../README.md) · [← Bloqueo de acceso público](./bloqueo-de-acceso-publico.md) · [Bloqueo mutuo →](./bloqueo-mutuo.md)

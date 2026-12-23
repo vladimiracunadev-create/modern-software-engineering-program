@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C006](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c006-mutacion-fuzzing-y-generacion-de-casos/README.md), [SE-P36-C002](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md), [SE-P37-C001](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-P37-C007](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c007-rtos-y-planificacion-de-tiempo-real/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](../c/conjunto.md), [Regla](../r/regla.md), [Aserción](../a/asercion.md), [Cota de bucle](../c/cota-de-bucle.md), [Desviación](../d/desviacion.md), [Envoltorio de enteros](./envoltorio-de-enteros.md).
+- **Ver también:** [Conjunto](../c/conjunto.md), [Defecto](../d/defecto.md), [Regla](../r/regla.md), [Aserción](../a/asercion.md), [Cota de bucle](../c/cota-de-bucle.md), [Desviación](../d/desviacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

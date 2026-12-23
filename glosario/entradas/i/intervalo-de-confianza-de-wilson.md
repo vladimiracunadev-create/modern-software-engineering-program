@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P47-C010](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c010-seguridad-agentic-prompt-injection-y-auditoria/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Rango](../r/rango.md), [Acierto en tres de tres](../a/acierto-en-tres-de-tres.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Condición de parada](../c/condicion-de-parada.md), [Punto de control](../p/punto-de-control.md), [Transacción única](../t/transaccion-unica.md).
+- **Ver también:** [Muestra](../m/muestra.md), [Rango](../r/rango.md), [Acierto en tres de tres](../a/acierto-en-tres-de-tres.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Condición de parada](../c/condicion-de-parada.md), [Punto de control](../p/punto-de-control.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

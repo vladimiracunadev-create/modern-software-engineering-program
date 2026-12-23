@@ -2,7 +2,7 @@
 
 [↑ Glosario](../../README.md) · [← Saturación](./saturacion.md) · [SDD →](./sdd.md)
 
-> **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
+> **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
 
 ## Definición
 
@@ -33,14 +33,15 @@ Cada componente se identifica con un identificador y una versión ([SE-P39-C004]
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P39-C003](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Artefacto](../a/artefacto.md), [Componente](../c/componente.md), [Huella](../h/huella.md), [Versión](../v/version.md), [Atestación](../a/atestacion.md), [Package URL](../p/package-url.md).
+- **Prerrequisito:** las clases previas [SE-P38-C003](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c003-autorizacion-recursos-y-minimo-privilegio/README.md), [SE-P38-C004](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c004-validacion-codificacion-y-clases-de-inyeccion/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Dependencia transitiva](../d/dependencia-transitiva.md), [Artefacto](../a/artefacto.md), [Componente](../c/componente.md), [Dependencia](../d/dependencia.md), [Alcanzabilidad](../a/alcanzabilidad.md), [Archivo de bloqueo](../a/archivo-de-bloqueo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P38-C011 — OWASP Top 10 a fondo](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 - [SE-P39-C004 — SBOM, procedencia y atestaciones](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
 
 **También se usa en** (19 clases más lo mencionan; las que más):

@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Versión](../v/version.md), [Comprobación automática](../c/comprobacion-automatica.md), [Pila de PR](../p/pila-de-pr.md), [Pull request](../p/pull-request.md), [Triaje por riesgo](../t/triaje-por-riesgo.md).
+- **Ver también:** [Muestra](../m/muestra.md), [Versión](../v/version.md), [Comprobación automática](../c/comprobacion-automatica.md), [Pila de PR](../p/pila-de-pr.md), [Pull request](../p/pull-request.md), [Triaje por riesgo](../t/triaje-por-riesgo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

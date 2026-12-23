@@ -1,6 +1,6 @@
 # Archivo generado
 
-[↑ Glosario](../../README.md) · [← Archivo de relevo](./archivo-de-relevo.md) · [Archivo huérfano →](./archivo-huerfano.md)
+[↑ Glosario](../../README.md) · [← Archivo de transacciones](./archivo-de-transacciones.md) · [Archivo huérfano →](./archivo-huerfano.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Archivo de relevo](./archivo-de-relevo.md) · [Archivo huérfano →](./archivo-huerfano.md)
+[↑ Glosario](../../README.md) · [← Archivo de transacciones](./archivo-de-transacciones.md) · [Archivo huérfano →](./archivo-huerfano.md)

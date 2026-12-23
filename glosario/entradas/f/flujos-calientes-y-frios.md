@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Flujo](./flujo.md), [Origen](../o/origen.md), [Reproducción](../r/reproduccion.md), [Backpressure y pérdida](../b/backpressure-y-perdida.md), [Errores, reintentos y cancelación](../e/errores-reintentos-y-cancelacion.md), [Observable y contrato de notificaciones](../o/observable-y-contrato-de-notificaciones.md).
+- **Ver también:** [Flujo](./flujo.md), [Historia](../h/historia.md), [Origen](../o/origen.md), [Reproducción](../r/reproduccion.md), [Backpressure y pérdida](../b/backpressure-y-perdida.md), [Errores, reintentos y cancelación](../e/errores-reintentos-y-cancelacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P32-C005](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c005-fallos-parciales-y-modelos-de-red/README.md), [SE-P32-C007](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c007-consenso-eleccion-y-coordinacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Clave de idempotencia](../c/clave-de-idempotencia.md), [Efecto único](../e/efecto-unico.md), [Idempotencia](../i/idempotencia.md), [Operaciones idempotentes](../o/operaciones-idempotentes.md), [Tarea determinista](../t/tarea-determinista.md).
+- **Ver también:** [Resumen](../r/resumen.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Efecto único](../e/efecto-unico.md), [Idempotencia](../i/idempotencia.md), [Operaciones idempotentes](../o/operaciones-idempotentes.md), [Tarea determinista](../t/tarea-determinista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

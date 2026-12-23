@@ -1,6 +1,6 @@
 # Objetivo de punto de recuperación
 
-[↑ Glosario](../../README.md) · [← Objetivo de nivel de servicio](./objetivo-de-nivel-de-servicio.md) · [Objetivo de seguridad →](./objetivo-de-seguridad.md)
+[↑ Glosario](../../README.md) · [← Objetivo de nivel de servicio](./objetivo-de-nivel-de-servicio.md) · [Objetivo de recuperación →](./objetivo-de-recuperacion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -36,7 +36,7 @@ Un RPO es un compromiso que se debe comprobar: una copia que nunca se restauró 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C008](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c008-caches-y-consistencia-entre-capas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Intervalo](../i/intervalo.md), [Medida](../m/medida.md), [Restauración](../r/restauracion.md), [Trabajo](../t/trabajo.md), [Balanceo de carga](../b/balanceo-de-carga.md), [Copia consistente](../c/copia-consistente.md).
+- **Ver también:** [Intervalo](../i/intervalo.md), [Medida](../m/medida.md), [Restauración](../r/restauracion.md), [Trabajo](../t/trabajo.md), [Archivo de transacciones](../a/archivo-de-transacciones.md), [Copia base](../c/copia-base.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -44,6 +44,7 @@ Un RPO es un compromiso que se debe comprobar: una copia que nunca se restauró 
 **Se define o se desarrolla en:**
 
 - [SE-P29-C009 — Backups, restauración y pruebas de recuperación](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c009-backups-restauracion-y-pruebas-de-recuperacion/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
+- [SE-P29-C014 — Recuperación a un punto en el tiempo](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c014-recuperacion-a-un-punto-en-el-tiempo/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 - [SE-P32-C009 — Replicación, sharding y balanceo](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 - [SE-P36-C008 — Disponibilidad, durabilidad y recuperación](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c008-disponibilidad-durabilidad-y-recuperacion/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
 - [SE-P47-C012 — Proyecto final: producto operable construido desde SPEC](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
@@ -54,18 +55,18 @@ Un RPO es un compromiso que se debe comprobar: una copia que nunca se restauró 
 
 ## Sinónimos y traducción
 
-**Sinónimos, siglas y variantes que usa el programa:** «RPO».
+**Sinónimos, siglas y variantes que usa el programa:** «RPO», «punto de recuperación».
 
 ## Fuentes
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
-- [Mitzenmacher, «The power of two choices…»](https://doi.org/10.1109/71.963420) — dos opciones al azar; autoridad: artículo original (2001).
-- [Karger et al., «Consistent hashing and random trees»](https://doi.org/10.1145/258533.258660) — hash consistente; autoridad: artículo original (1997).
-- [PostgreSQL: servidores en espera](https://www.postgresql.org/docs/current/warm-standby.html) — replicación síncrona y asíncrona; autoridad: documentación oficial de PostgreSQL.
-- [DeCandia et al., «Dynamo»](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) — hash consistente y cuórums configurables; autoridad: artículo de los autores (2007).
-- [Chang et al., «Bigtable»](https://doi.org/10.1145/1365815.1365816) — reparto por rango; autoridad: artículo de los autores (2008).
+- [PostgreSQL: archivado continuo y recuperación a un punto en el tiempo](https://www.postgresql.org/docs/current/continuous-archiving.html) — copia base más archivo y objetivos de recuperación; autoridad: PostgreSQL Global Development Group.
+- [PostgreSQL: WAL — introducción](https://www.postgresql.org/docs/current/wal-intro.html) — el registro anticipado reconstruye el estado; autoridad: PostgreSQL Global Development Group.
+- [PostgreSQL: configuración del WAL](https://www.postgresql.org/docs/current/runtime-config-wal.html) — `archive_timeout` y archivado; autoridad: PostgreSQL Global Development Group.
+- [SQLite: API de copia en línea](https://www.sqlite.org/backup.html) — copia consistente de una base en uso; autoridad: proyecto SQLite.
+- [SQLite: registro de escritura anticipada](https://www.sqlite.org/wal.html) — marcos y puntos de control; autoridad: proyecto SQLite.
 
 ---
 
-[↑ Glosario](../../README.md) · [← Objetivo de nivel de servicio](./objetivo-de-nivel-de-servicio.md) · [Objetivo de seguridad →](./objetivo-de-seguridad.md)
+[↑ Glosario](../../README.md) · [← Objetivo de nivel de servicio](./objetivo-de-nivel-de-servicio.md) · [Objetivo de recuperación →](./objetivo-de-recuperacion.md)

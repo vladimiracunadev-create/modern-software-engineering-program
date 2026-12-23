@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P11-C010](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c010-decisiones-reversibles-e-irreversibles/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Raíz](../r/raiz.md), [Árbol de métricas](../a/arbol-de-metricas.md), [Descomposición exacta](../d/descomposicion-exacta.md), [Mutación](../m/mutacion.md), [Nodo completo](../n/nodo-completo.md).
+- **Ver también:** [Hoja](../h/hoja.md), [Raíz](../r/raiz.md), [Árbol de métricas](../a/arbol-de-metricas.md), [Descomposición exacta](../d/descomposicion-exacta.md), [Mutación](../m/mutacion.md), [Nodo completo](../n/nodo-completo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

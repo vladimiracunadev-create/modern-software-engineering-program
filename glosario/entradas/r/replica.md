@@ -6,47 +6,53 @@
 
 ## Definición
 
-Copia de un dato que un dispositivo edita de forma independiente y se reconcilia después con las demás.
+Copia de un dato que acepta operaciones locales.
 
-Definición de trabajo de [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md).
+Definición de trabajo de [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md): Copia de un dato que un dispositivo edita de forma independiente y se reconcilia después con las demás.
 
 ## Por qué importa
 
-La clase donde se define, [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md), existe con este propósito: la clase existe para que diseñes el cliente para trabajar sin conexión como caso normal, elijas una estructura de datos y una política de conflicto sabiendo qué intención sacrifica cada una, y hagas que reintentar sea seguro con operaciones idempotentes.
+En [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md), el tema «Contadores G y PN» importa porque muestran cómo repartir el estado por réplica evita sobrescribir.
 
 ## Cómo funciona
 
-Según [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md):
+Según [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md):
 
-Un conjunto con marcas únicas conserva una alta aunque otra copia haya borrado un elemento previo que no vio, y se dice que gana la alta. Un conjunto en el que la baja es definitiva impide volver a añadir un elemento borrado. Un registro de último escritor gana según una marca de tiempo. Un contador por réplica suma las partes de cada una. Shapiro y colaboradores formalizan las condiciones para que las copias converjan; la convergencia no garantiza que el resultado sea lo que la persona quería.
+Las réplicas convergen cuando, al recibir los mismos mensajes, acaban en el mismo estado. Es una propiedad de acuerdo, no de contenido. Un registro con último-escritor-gana converge siempre porque la regla «gana la marca más alta» es determinista; por eso es tan popular. Su causa de pérdida es mecánica: en un contador, la operación «incrementar» se implementa como leer el valor, sumar uno y escribir el resultado con una marca nueva. Dos réplicas que parten de 7 escriben las dos 8; una gana y la otra se descarta, aunque había dos incrementos. El efecto no depende de que los mensajes se pierdan, sino de que concurran. El límite: con una sola réplica que escribe, la regla no pierde nada.
 
-Según [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md):
+Según [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md):
 
-El equipo del cliente documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número. Cada operación lleva un identificador y el servidor recuerda los de las últimas dos semanas.
+La plataforma separa sus datos replicados en tres grupos: contadores de uso (entregas recibidas, visitas) como contadores G; etiquetas y listas de seguimiento como OR-Set, con una poda programada cuando todas las réplicas confirman haber visto una baja; y las notas y el saldo de créditos, que tienen invariantes no locales, como datos coordinados con un registro por consenso (`SE-P32-C011`). Cada tipo declara su `merge`, sus tres pruebas de leyes y qué intención protege. Compara esta organización con la original en tres casos: dos incrementos concurrentes, una baja concurrente con un alta y un retiro que alcanzaba en cada réplica pero no en el total.
 
 ## Ejemplo
 
-Ejemplo de [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) (sección «Ejemplo profesional»):
+Ejemplo de [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md) (sección «Ejemplo mínimo»):
 
-El equipo del cliente documenta una política de conflicto por tipo de dato. Los comentarios son un conjunto con marcas únicas: nunca se pierde uno añadido, a costa de que una baja concurrente a un alta no gane. El título del borrador usa último escritor con un contador por réplica para decidir y guarda la versión descartada 30 días con un aviso. El contador de revisiones se calcula a partir del registro de operaciones, no se sincroniza como número. Cada operación lleva un identificador y el servidor recuerda los de las últimas dos semanas.
+El fragmento implementa un contador G y un OR-Set de pocas líneas. Antes de ejecutarlo, predice qué valor ve cada réplica del contador tras recibir dos veces el mismo estado y si el elemento «p» sobrevive a una baja concurrente con un alta.
 
 ## Errores y confusiones comunes
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
+- **Faltan incrementos aunque las réplicas coinciden** — causa: se confunde convergencia con conservación. Corrección: un componente por réplica y unión por máximo. ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md))
+- **Dos réplicas difieren con marcas iguales** — causa: desempate que depende del orden de llegada. Corrección: desempate determinista (identificador de réplica o valor). ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md))
 - **Un comentario añadido sin conexión desaparece** — causa: se copió el estado de la última réplica en llegar. Corrección: fusionar operaciones y usar una estructura que conserve altas. ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md))
-- **Un contador cuenta la mitad de los cambios** — causa: se sincroniza el valor con «el último gana». Corrección: contador por réplica o recalcular del registro de operaciones. ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Se comparan un conjunto con marcas únicas (la baja elimina solo las marcas vistas), un conjunto con baja definitiva y un registro de último escritor gana, con el reloj de una réplica adelantado 0, 10 o 40 pasos. ([SE-P21-C008](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md))
+- El límite: con una sola réplica que escribe, la regla no pierde nada. ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md))
+- Resuelve los datos cuyas operaciones se pueden combinar sin importar el orden; no protege invariantes que dependan de varias réplicas, como el saldo no negativo del experimento (587 de 1 000 ejecuciones terminaron negativas con un contador PN). ([SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md))
 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md), [SE-P21-C007](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c007-actualizaciones-tiendas-y-distribucion-empresarial/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dispositivo](../d/dispositivo.md), [Conflicto](../c/conflicto.md), [Idempotencia](../i/idempotencia.md), [Offline-first](../o/offline-first.md), [Operaciones idempotentes](../o/operaciones-idempotentes.md), [Reloj lógico](./reloj-logico.md).
+- **Ver también:** [Dispositivo](../d/dispositivo.md), [Locale](../l/locale.md), [Operación](../o/operacion.md), [Asociativa](../a/asociativa.md), [Conflicto](../c/conflicto.md), [Conmutativa](../c/conmutativa.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -54,8 +60,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-P21-C008 — Offline-first y resolución de conflictos](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c008-offline-first-y-resolucion-de-conflictos/README.md) — [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md), Software móvil, escritorio y multiplataforma.
+- [SE-P32-C012 — CRDT y replicación sin coordinación](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
-**También se usa en** (56 clases más lo mencionan; las que más):
+**También se usa en** (63 clases más lo mencionan; las que más):
 
 [SE-P36-C008](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c008-disponibilidad-durabilidad-y-recuperacion/README.md), [SE-P32-C006](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c006-consistencia-disponibilidad-y-particiones/README.md), [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md), [SE-P42-C006](../../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md), [SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md), [SE-P41-C010](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c010-continuidad-disaster-recovery-y-ejercicios/README.md), [SE-P33-C003](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c003-orquestacion-y-scheduling/README.md), [SE-P40-C007](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c007-gitops-y-reconciliacion/README.md).
 
@@ -69,11 +76,11 @@ El programa no registra sinónimos ni traducciones distintas de la forma del tí
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
+- [Shapiro, M., Preguiça, N., Baquero, C. y Zawirski, M., «Conflict-free Replicated Data Types» (informe de investigación RR-7687, 2011, en HAL)](https://inria.hal.science/inria-00555588) — definición de CRDT, convergencia fuerte eventual, variantes por estado y por operaciones; autoridad: autores del concepto, repositorio HAL de Inria.
+- [crdt.tech](https://crdt.tech/) — bibliografía e implementaciones sobre CRDT; autoridad: sitio de la comunidad (no es una norma).
+- [Jepsen: Consistency Models](https://jepsen.io/consistency) — mapa de modelos de consistencia; autoridad: proyecto Jepsen.
+- [Python: random](https://docs.python.org/3/library/random.html) — generador con semilla usado en el experimento; autoridad: Python Software Foundation.
 - [Shapiro et al., «Conflict-Free Replicated Data Types» (SSS 2011)](https://doi.org/10.1007/978-3-642-24550-3_29) — tipos de datos replicados que convergen; autoridad: Lecture Notes in Computer Science.
-- [Lamport, «Time, clocks, and the ordering of events in a distributed system» (CACM, 1978)](https://doi.org/10.1145/359545.359563) — relojes lógicos y orden causal; autoridad: Communications of the ACM.
-- [Kleppmann et al., «Local-first software» (Onward! 2019)](https://doi.org/10.1145/3359591.3359737) — propuesta de aplicaciones con datos locales primero; autoridad: ACM SIGPLAN Onward!.
-- [Ink & Switch, «Local-first software»](https://www.inkandswitch.com/local-first/) — versión extendida del ensayo con siete ideales; autoridad: Ink & Switch.
-- [IETF, «RFC 9110: HTTP Semantics» (métodos idempotentes)](https://www.rfc-editor.org/rfc/rfc9110) — definición de idempotencia de los métodos HTTP; autoridad: IETF.
 
 ---
 

@@ -1,6 +1,6 @@
 # Crédito de nivel de servicio
 
-[↑ Glosario](../../README.md) · [← Credencial efímera](./credencial-efimera.md) · [Crédito de servicio →](./credito-de-servicio.md)
+[↑ Glosario](../../README.md) · [← Credencial temporal](./credencial-temporal.md) · [Crédito de servicio →](./credito-de-servicio.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Credencial efímera](./credencial-efimera.md) · [Crédito de servicio →](./credito-de-servicio.md)
+[↑ Glosario](../../README.md) · [← Credencial temporal](./credencial-temporal.md) · [Crédito de servicio →](./credito-de-servicio.md)

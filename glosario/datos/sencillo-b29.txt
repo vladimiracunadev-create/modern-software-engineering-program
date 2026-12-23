@@ -1,0 +1,39 @@
+amplificacion-de-escritura|Cuántos bytes escribe de verdad el disco por cada byte que tú entregas; si guardas 100 bytes y el sistema reescribe una página de 4 096, la amplificación es de unas 40 veces.
+amplificacion-de-espacio|Cuánto ocupan los datos guardados comparados con los datos que siguen vivos; si guardas 1,7 copias por cada dato útil, la amplificación es de 1,7.
+busqueda|Una forma de acceder a una tabla en la que el motor entra directo por un índice a las filas que le interesan en lugar de revisarlas todas.
+confirmacion-de-grupo|Esperar a que varias operaciones estén listas y sincronizarlas con el disco de una sola vez, para avisar a todas a la vez de que quedaron guardadas.
+corrida|Un archivo ordenado que no se vuelve a modificar y que guarda un lote de datos; una base que solo añade acumula varias corridas y las fusiona de vez en cuando.
+desplazamiento|La cláusula que descarta las primeras filas de un resultado para mostrar una página posterior; el motor igual tiene que leerlas antes de saltarlas.
+division|Repartir una página que se llenó en dos páginas, subiendo una marca al nivel superior para saber cuál contiene qué.
+estadistica-de-indice|El resumen que el motor guarda de un índice (cuántas filas y cuántas por valor de media) para decidir cómo buscar sin mirar los datos reales.
+fanout|Cuántos hijos puede tener un nodo del árbol; cuantos más caben, menos niveles necesita el árbol y menos páginas lee una búsqueda.
+filtro-de-bloom|Una tabla pequeña que responde «seguro que no está» o «quizá esté»; sirve para no abrir archivos que no pueden contener lo que buscas.
+hoja|El último nivel de un árbol de búsqueda, donde viven los registros y ya no hay más ramas.
+indice-que-cubre|Un índice que ya contiene todas las columnas que pide la consulta, así que el motor responde sin ir a leer la tabla.
+memtabla|Una tabla ordenada en memoria donde se anotan las escrituras nuevas antes de volcarlas de una vez a disco.
+optimizador|La parte del motor que compara varias formas de contestar una consulta y elige la que estima más barata.
+pagina|El bloque de tamaño fijo (por ejemplo 4 096 bytes) con el que una base lee y escribe en disco; aunque cambies un solo dato, se reescribe la página entera.
+recorrido|Una forma de acceder a una tabla en la que el motor lee todas las filas, una tras otra, aunque solo necesite unas pocas.
+registro-anticipado|Un cuaderno donde el sistema anota cada cambio antes de hacerlo; si hay un corte, lee el cuaderno y rehace lo que faltaba.
+sargable|Una condición escrita de forma que el motor puede usar el índice, normalmente comparando la columna tal cual con un valor y sin calcular nada sobre ella.
+suma-de-comprobacion|Un número calculado a partir de unos datos que, al recalcularlo, te avisa si alguien los cortó o los cambió por accidente.
+tabla-hash|Una tabla que encuentra un valor casi de inmediato porque calcula dónde debería estar en lugar de revisar uno por uno.
+union-por-bucles-anidados|Unir dos tablas recorriendo la segunda entera por cada fila de la primera; con tablas grandes, el número de comparaciones se dispara.
+delta-de-delta|La diferencia entre dos intervalos seguidos; si una medida llega siempre cada 10 segundos, vale cero y casi no ocupa espacio.
+resumen|Una serie con menos puntos que se calcula agrupando los originales, por ejemplo un valor por minuto en lugar de uno cada diez segundos.
+indice-invertido|Una lista que, para cada palabra, dice en qué documentos aparece; así buscas la palabra sin leer todos los textos.
+raiz|La parte de una palabra que queda al quitar finales como «s» o «ó», para encontrar «entrega», «entregas» y «entregó» juntas.
+muestra|Una medida con su momento: el valor que tenía algo a una hora concreta.
+etiqueta|Un nombre y un valor que distinguen una serie de otra (por ejemplo, curso=MAT120); cada combinación distinta de etiquetas crea una serie nueva.
+retencion-escalonada|Guardar los datos detallados poco tiempo y versiones resumidas durante más tiempo, para que lo antiguo ocupe menos.
+token|Cada palabra o trozo en que se parte un texto para poder indexarlo y buscarlo.
+lista-de-publicacion|La lista ordenada de documentos que contienen una palabra, que el índice invertido guarda para cada término.
+recuperacion-y-precision|Dos preguntas sobre una búsqueda: cuántos de los documentos buenos encontró, y cuántos de los que devolvió eran buenos.
+copia-base|Una imagen completa de la base tomada en un momento, desde la que se parte para rehacer los cambios posteriores.
+archivo-de-transacciones|La colección ordenada de los cambios confirmados después de una copia, guardada aparte para poder repetirlos.
+lsn|El número que identifica cada cambio registrado y crece con cada uno; sirve para decir «hasta aquí» sin depender de la hora.
+objetivo-de-recuperacion|El punto hasta el que se repiten los cambios al restaurar, dado por un número de transacción o por una hora.
+punto-de-recuperacion|Cuánto trabajo aceptas perder como máximo si algo falla, expresado en transacciones o en tiempo.
+desfase-de-reloj|La diferencia entre la hora de dos relojes; si pides restaurar a «las 12:00» con un reloj adelantado, puedes incluir justo el error que querías evitar.
+segmento|Un tramo del archivo de transacciones que se envía a otro lugar cuando se llena o vence un plazo.
+recuperacion-a-un-punto-en-el-tiempo|Restaurar una copia y repetir los cambios posteriores solo hasta el instante elegido, por ejemplo justo antes de un borrado accidental.

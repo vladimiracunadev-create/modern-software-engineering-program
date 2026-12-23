@@ -1,6 +1,6 @@
 # Seguimiento de cambios
 
-[↑ Glosario](../../README.md) · [← Segregación](./segregacion.md) · [Seguridad →](./seguridad.md)
+[↑ Glosario](../../README.md) · [← Seguidor](./seguidor.md) · [Seguridad →](./seguridad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Segregación](./segregacion.md) · [Seguridad →](./seguridad.md)
+[↑ Glosario](../../README.md) · [← Seguidor](./seguidor.md) · [Seguridad →](./seguridad.md)

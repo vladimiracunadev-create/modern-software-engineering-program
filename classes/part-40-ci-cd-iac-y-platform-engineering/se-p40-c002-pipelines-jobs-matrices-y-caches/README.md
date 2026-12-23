@@ -306,7 +306,7 @@ Se ejecutaron tres experimentos con datos sintéticos en Windows y Ubuntu (WSL2)
 - **[cobertura de parejas](../../../glosario/entradas/c/cobertura-de-parejas.md):** conjunto de combinaciones en el que cada pareja de niveles de dos factores aparece al menos una vez.
 - **[clave de caché](../../../glosario/entradas/c/clave-de-cache.md):** identificador que decide cuándo una entrada guardada se considera la misma entrada.
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Camino crítico](../../../glosario/entradas/c/camino-critico.md) · [Clave de caché](../../../glosario/entradas/c/clave-de-cache.md) · [Cobertura de parejas](../../../glosario/entradas/c/cobertura-de-parejas.md) · [Job](../../../glosario/entradas/j/job.md) · [Matriz](../../../glosario/entradas/m/matriz.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Caché](../../../glosario/entradas/c/cache.md) · [Camino crítico](../../../glosario/entradas/c/camino-critico.md) · [Clave de caché](../../../glosario/entradas/c/clave-de-cache.md) · [Cobertura de parejas](../../../glosario/entradas/c/cobertura-de-parejas.md) · [Job](../../../glosario/entradas/j/job.md) · [Matriz](../../../glosario/entradas/m/matriz.md).
 
 ---
 

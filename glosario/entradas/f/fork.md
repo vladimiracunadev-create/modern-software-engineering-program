@@ -1,6 +1,6 @@
 # Fork
 
-[↑ Glosario](../../README.md) · [← Flujos estándar](./flujos-estandar.md) · [Formato columnar →](./formato-columnar.md)
+[↑ Glosario](../../README.md) · [← Fold](./fold.md) · [Formato columnar →](./formato-columnar.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Flujos estándar](./flujos-estandar.md) · [Formato columnar →](./formato-columnar.md)
+[↑ Glosario](../../README.md) · [← Fold](./fold.md) · [Formato columnar →](./formato-columnar.md)

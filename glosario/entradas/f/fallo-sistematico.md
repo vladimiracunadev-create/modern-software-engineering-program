@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P36-C008](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c008-disponibilidad-durabilidad-y-recuperacion/README.md), [SE-P37-C001](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](../c/condicion.md), [Β](../c/concepto.md), [Arquitectura MooN](../a/arquitectura-moon.md), [Causa común](../c/causa-comun.md), [Función de seguridad](./funcion-de-seguridad.md), [Nivel de integridad](../n/nivel-de-integridad.md).
+- **Ver también:** [Condición](../c/condicion.md), [Defecto](../d/defecto.md), [Β](../c/concepto.md), [Arquitectura MooN](../a/arquitectura-moon.md), [Causa común](../c/causa-comun.md), [Función de seguridad](./funcion-de-seguridad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

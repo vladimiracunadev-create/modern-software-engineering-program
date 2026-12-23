@@ -23,6 +23,7 @@ Criterio de pertenencia (determinista y reproducible): el término inglés es un
 - **edge** → [Borde de la red](../entradas/b/borde-de-la-red.md)
 - **Engine** → [Motor](../entradas/m/motor.md)
 - **entitlement** → [Derecho](../entradas/d/derecho.md)
+- **escrow** → [Cupo](../entradas/c/cupo.md)
 - **escrow** → [Custodia](../entradas/c/custodia.md)
 - **eval** → [Evaluación](../entradas/e/evaluacion.md)
 - **fence** → [Valla](../entradas/v/valla.md)

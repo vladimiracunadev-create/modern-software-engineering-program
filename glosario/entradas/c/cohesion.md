@@ -1,6 +1,6 @@
 # Cohesión
 
-[↑ Glosario](../../README.md) · [← Coeficiente de variación](./coeficiente-de-variacion.md) · [Cola de cartas muertas →](./cola-de-cartas-muertas.md)
+[↑ Glosario](../../README.md) · [← Coeficiente de variación](./coeficiente-de-variacion.md) · [Coincidencia de registros →](./coincidencia-de-registros.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Coeficiente de variación](./coeficiente-de-variacion.md) · [Cola de cartas muertas →](./cola-de-cartas-muertas.md)
+[↑ Glosario](../../README.md) · [← Coeficiente de variación](./coeficiente-de-variacion.md) · [Coincidencia de registros →](./coincidencia-de-registros.md)

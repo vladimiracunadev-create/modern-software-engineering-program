@@ -1,6 +1,6 @@
 # Sandbox
 
-[↑ Glosario](../../README.md) · [← SAN](./san.md) · [Saturación →](./saturacion.md)
+[↑ Glosario](../../README.md) · [← SAN](./san.md) · [Sargable →](./sargable.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← SAN](./san.md) · [Saturación →](./saturacion.md)
+[↑ Glosario](../../README.md) · [← SAN](./san.md) · [Sargable →](./sargable.md)

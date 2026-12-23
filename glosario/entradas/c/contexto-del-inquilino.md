@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Clave de caché](./clave-de-cache.md).
-- **Ver también:** [Registro](../r/registro.md), [Cola justa](./cola-justa.md), [Cubo de fichas](./cubo-de-fichas.md), [Cuota](./cuota.md), [Radio de impacto](../r/radio-de-impacto.md), [Silo, puente, pool](../s/silo-puente-pool.md).
+- **Ver también:** [Caché](./cache.md), [Registro](../r/registro.md), [Cola justa](./cola-justa.md), [Cubo de fichas](./cubo-de-fichas.md), [Cuota](./cuota.md), [Radio de impacto](../r/radio-de-impacto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -47,7 +47,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P40-C001](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c001-integracion-continua-y-feedback-temprano/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Entorno aislado](../e/entorno-aislado.md), [Entorno](../e/entorno.md), [Trabajo](../t/trabajo.md), [Camino crítico](../c/camino-critico.md), [Clave de caché](../c/clave-de-cache.md), [Cobertura de parejas](../c/cobertura-de-parejas.md).
+- **Ver también:** [Entorno aislado](../e/entorno-aislado.md), [Entorno](../e/entorno.md), [Trabajo](../t/trabajo.md), [Caché](../c/cache.md), [Camino crítico](../c/camino-critico.md), [Clave de caché](../c/clave-de-cache.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

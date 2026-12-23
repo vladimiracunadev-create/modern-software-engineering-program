@@ -1,6 +1,6 @@
 # Kernel
 
-[↑ Glosario](../../README.md) · [← Kappa ponderado](./kappa-ponderado.md) · [Keyset →](./keyset.md)
+[↑ Glosario](../../README.md) · [← Kappa ponderado](./kappa-ponderado.md) · [KS →](./ks.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Kappa ponderado](./kappa-ponderado.md) · [Keyset →](./keyset.md)
+[↑ Glosario](../../README.md) · [← Kappa ponderado](./kappa-ponderado.md) · [KS →](./ks.md)

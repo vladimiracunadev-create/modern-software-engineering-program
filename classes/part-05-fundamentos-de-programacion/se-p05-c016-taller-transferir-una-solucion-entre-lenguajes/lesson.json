@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "SE-P05-C016",
+  "title": "Taller: transferir una solución entre lenguajes",
+  "stage": "B",
+  "part": "05",
+  "kind": "studio",
+  "owner": "suite",
+  "estimated_hours": 6,
+  "source_ids": [
+    "IEEE-SWEBOK-4A",
+    "PYTHON-3",
+    "RUST-BOOK"
+  ],
+  "path": "classes/part-05-fundamentos-de-programacion/se-p05-c016-taller-transferir-una-solucion-entre-lenguajes"
+}

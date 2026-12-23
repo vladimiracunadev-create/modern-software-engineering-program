@@ -1,6 +1,6 @@
 # Terminal
 
-[↑ Glosario](../../README.md) · [← Terminación en falso](./terminacion-en-falso.md) · [Términos, hechos y consultas →](./terminos-hechos-y-consultas.md)
+[↑ Glosario](../../README.md) · [← Terminación en falso](./terminacion-en-falso.md) · [Término →](./termino.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -83,4 +83,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Terminación en falso](./terminacion-en-falso.md) · [Términos, hechos y consultas →](./terminos-hechos-y-consultas.md)
+[↑ Glosario](../../README.md) · [← Terminación en falso](./terminacion-en-falso.md) · [Término →](./termino.md)

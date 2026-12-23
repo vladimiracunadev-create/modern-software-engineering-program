@@ -2,13 +2,17 @@
 
 [↑ Glosario](../../README.md) · [← Par de independencia](./par-de-independencia.md) · [Parámetro →](./parametro.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md)
+> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
 ## Definición
 
 Ejecución simultánea de varias tareas en unidades de cálculo distintas.
 
 Definición de trabajo de [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P05-C015 — Concurrencia elemental](../../../classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/README.md): Ejecutar varias tareas a la vez en distintos núcleos.
 
 ## Por qué importa
 
@@ -19,6 +23,10 @@ En [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/pa
 Según [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md):
 
 La **concurrencia** es una propiedad de la estructura de un programa: varias tareas están en curso, cada una puede avanzar sin esperar a que otra termine. El **paralelismo** es una propiedad de la ejecución: dos tareas avanzan en el mismo instante porque hay dos unidades de cálculo. Un programa puede ser concurrente sin ser paralelo (un solo núcleo que alterna entre tareas) y puede ser paralelo sin ser concurrente en sentido interesante (cuatro núcleos que ejecutan cuatro copias independientes de lo mismo). La distinción importa porque cada una tiene un costo distinto: la concurrencia exige razonar sobre intercalaciones y estado compartido (`SE-P32-C002`), el paralelismo exige repartir datos y reunir resultados.
+
+Según [SE-P05-C015 — Concurrencia elemental](../../../classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/README.md):
+
+**Concurrencia** es tener varias tareas en curso que se entrelazan; **paralelismo** es ejecutarlas a la vez en varios núcleos. Un programa concurrente puede no ser paralelo. La elección del modelo depende de en qué se gasta el tiempo. Si la tarea **espera** (red, disco, un temporizador), los hilos o las tareas cooperativas bastan: mientras una espera, otra avanza. Si la tarea **calcula**, en CPython el bloqueo global del intérprete (GIL) permite que un solo hilo ejecute bytecode a la vez, así que más hilos no aceleran el cálculo de Python puro; se usan procesos (`concurrent.futures.ProcessPoolExecutor`) o extensiones que liberan el GIL. PEP 703 describe una compilación opcional sin GIL; no se usó aquí.
 
 ## Ejemplo
 
@@ -39,14 +47,15 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Tarea](../t/tarea.md), [Concurrencia](../c/concurrencia.md), [Corrutina](../c/corrutina.md), [GIL](../g/gil.md), [Ley de Amdahl](../l/ley-de-amdahl.md).
+- **Prerrequisito:** las clases previas [SE-P05-C004](../../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md), [SE-P05-C006](../../../classes/part-05-fundamentos-de-programacion/se-p05-c006-colecciones-y-transformacion-de-datos/README.md), [SE-P05-C011](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Núcleo](../n/nucleo.md), [Tarea](../t/tarea.md), [Bloqueo mutuo](../b/bloqueo-mutuo.md), [Carrera de datos](../c/carrera-de-datos.md), [Cerrojo](../c/cerrojo.md), [Concurrencia](../c/concurrencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P05-C015 — Concurrencia elemental](../../../classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
 - [SE-P32-C001 — Concurrencia, paralelismo y asincronía](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
 **También se usa en** (23 clases más lo mencionan; las que más):

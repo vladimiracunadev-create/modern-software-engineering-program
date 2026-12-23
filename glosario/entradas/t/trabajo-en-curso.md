@@ -1,6 +1,6 @@
 # Trabajo en curso
 
-[↑ Glosario](../../README.md) · [← Trabajo diferido](./trabajo-diferido.md) · [Trabajo venenoso →](./trabajo-venenoso.md)
+[↑ Glosario](../../README.md) · [← Trabajo diferido](./trabajo-diferido.md) · [Trabajo repetitivo →](./trabajo-repetitivo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -60,4 +60,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Trabajo diferido](./trabajo-diferido.md) · [Trabajo venenoso →](./trabajo-venenoso.md)
+[↑ Glosario](../../README.md) · [← Trabajo diferido](./trabajo-diferido.md) · [Trabajo repetitivo →](./trabajo-repetitivo.md)

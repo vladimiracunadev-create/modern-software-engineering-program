@@ -5,7 +5,7 @@
 **Excepción** tiene dos sentidos que el programa mantiene separados:
 
 - **En el código** (`SE-P05-C005`): un objeto que señala una interrupción anormal del flujo.
-- **En gobernanza** (`SE-P45-C012`, `SE-P38-C012`): un cambio o incumplimiento que no sigue la política, aceptado con **dueño, razón y fecha de vencimiento**. `SE-P34-C006` la usa para un cambio de un derecho a un cliente, con vencimiento y autorización.
+- **En gobernanza** (`SE-P45-C012`, `SE-P38-C016`): un cambio o incumplimiento que no sigue la política, aceptado con **dueño, razón y fecha de vencimiento**. `SE-P34-C006` la usa para un cambio de un derecho a un cliente, con vencimiento y autorización.
 
 ## Por qué importa
 
@@ -26,7 +26,7 @@ except socket.gaierror as e:
     raise ErrorDeDiagnostico("fallo de resolución") from e   # conserva la causa
 ```
 
-En gobernanza (`SE-P38-C012`): «incumplimiento aceptado: cifrado en reposo del bucket X, dueño: plataforma, razón: migración en curso, vence: 2026-06-30».
+En gobernanza (`SE-P38-C016`): «incumplimiento aceptado: cifrado en reposo del bucket X, dueño: plataforma, razón: migración en curso, vence: 2026-06-30».
 
 ## Errores y confusiones comunes
 

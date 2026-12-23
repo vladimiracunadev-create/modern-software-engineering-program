@@ -1,6 +1,6 @@
 # Deriva de concepto
 
-[↑ Glosario](../../README.md) · [← Deriva arquitectónica](./deriva-arquitectonica.md) · [Deriva de covariables →](./deriva-de-covariables.md)
+[↑ Glosario](../../README.md) · [← Deriva arquitectónica](./deriva-arquitectonica.md) · [Deriva de configuración →](./deriva-de-configuracion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Deriva arquitectónica](./deriva-arquitectonica.md) · [Deriva de covariables →](./deriva-de-covariables.md)
+[↑ Glosario](../../README.md) · [← Deriva arquitectónica](./deriva-arquitectonica.md) · [Deriva de configuración →](./deriva-de-configuracion.md)

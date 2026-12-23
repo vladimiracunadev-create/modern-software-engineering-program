@@ -1,6 +1,6 @@
 # Evidencia trazable
 
-[↑ Glosario](../../README.md) · [← Evidencia obsoleta](./evidencia-obsoleta.md) · [Evidencia y umbral →](./evidencia-y-umbral.md)
+[↑ Glosario](../../README.md) · [← Evidencia obsoleta](./evidencia-obsoleta.md) · [Evidencia volátil →](./evidencia-volatil.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evidencia obsoleta](./evidencia-obsoleta.md) · [Evidencia y umbral →](./evidencia-y-umbral.md)
+[↑ Glosario](../../README.md) · [← Evidencia obsoleta](./evidencia-obsoleta.md) · [Evidencia volátil →](./evidencia-volatil.md)

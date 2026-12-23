@@ -1,6 +1,6 @@
 # Censura
 
-[↑ Glosario](../../README.md) · [← Celda](./celda.md) · [Ceremonia ritual →](./ceremonia-ritual.md)
+[↑ Glosario](../../README.md) · [← Celda](./celda.md) · [Centinela →](./centinela.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Celda](./celda.md) · [Ceremonia ritual →](./ceremonia-ritual.md)
+[↑ Glosario](../../README.md) · [← Celda](./celda.md) · [Centinela →](./centinela.md)

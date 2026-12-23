@@ -1,6 +1,6 @@
 # Prototipo y pregunta
 
-[↑ Glosario](../../README.md) · [← Prototipo evolutivo](./prototipo-evolutivo.md) · [Proveedor de PowerShell →](./proveedor-de-powershell.md)
+[↑ Glosario](../../README.md) · [← Prototipo evolutivo](./prototipo-evolutivo.md) · [Proveedor de identidad →](./proveedor-de-identidad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prototipo evolutivo](./prototipo-evolutivo.md) · [Proveedor de PowerShell →](./proveedor-de-powershell.md)
+[↑ Glosario](../../README.md) · [← Prototipo evolutivo](./prototipo-evolutivo.md) · [Proveedor de identidad →](./proveedor-de-identidad.md)

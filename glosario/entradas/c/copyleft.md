@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C008](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c008-contribucion-gobernanza-y-comunidades-abiertas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](./condicion.md), [Certificación de origen](./certificacion-de-origen.md), [Dependencia transitiva](../d/dependencia-transitiva.md), [Expresión de licencia](../e/expresion-de-licencia.md), [Huella de texto](../h/huella-de-texto.md), [Licencia de software](../l/licencia-de-software.md).
+- **Ver también:** [Condición](./condicion.md), [Término](../t/termino.md), [Certificación de origen](./certificacion-de-origen.md), [Dependencia transitiva](../d/dependencia-transitiva.md), [Expresión de licencia](../e/expresion-de-licencia.md), [Huella de texto](../h/huella-de-texto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -41,7 +41,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C016](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c016-proyecto-capa-de-datos-recuperable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Componente](../c/componente.md), [Dependencia](../d/dependencia.md), [Operación](../o/operacion.md), [Amplificación de reintentos](./amplificacion-de-reintentos.md), [Backlog](../b/backlog.md), [Disponibilidad en cadena](../d/disponibilidad-en-cadena.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

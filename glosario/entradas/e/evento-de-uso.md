@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Inquilino](../i/inquilino.md).
-- **Ver también:** [Hecho](../h/hecho.md), [Registro](../r/registro.md), [Ajuste](../a/ajuste.md), [Deduplicación](../d/deduplicacion.md), [Métrica facturable](../m/metrica-facturable.md), [Tiempo de ocurrencia / de procesamiento](../t/tiempo-de-ocurrencia-de-procesamiento.md).
+- **Ver también:** [Hecho](../h/hecho.md), [Identidad](../i/identidad.md), [Registro](../r/registro.md), [Ajuste](../a/ajuste.md), [Deduplicación](../d/deduplicacion.md), [Métrica facturable](../m/metrica-facturable.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

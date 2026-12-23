@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P20-C008](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Valor](../v/valor.md), [429](../0-9/429.md), [Camino crítico](./camino-critico.md), [Cobertura de parejas](./cobertura-de-parejas.md), [Cubeta de fichas](./cubeta-de-fichas.md), [Degradación elegante](../d/degradacion-elegante.md).
+- **Ver también:** [Valor](../v/valor.md), [429](../0-9/429.md), [Caché](./cache.md), [Camino crítico](./camino-critico.md), [Cobertura de parejas](./cobertura-de-parejas.md), [Cubeta de fichas](./cubeta-de-fichas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

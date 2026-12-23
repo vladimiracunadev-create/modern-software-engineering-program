@@ -1,6 +1,6 @@
 # Punto de extensión
 
-[↑ Glosario](../../README.md) · [← Punto de equilibrio de costo](./punto-de-equilibrio-de-costo.md) · [Punto de no retorno →](./punto-de-no-retorno.md)
+[↑ Glosario](../../README.md) · [← Punto de equilibrio de costo](./punto-de-equilibrio-de-costo.md) · [Punto de linealización →](./punto-de-linealizacion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -89,4 +89,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Punto de equilibrio de costo](./punto-de-equilibrio-de-costo.md) · [Punto de no retorno →](./punto-de-no-retorno.md)
+[↑ Glosario](../../README.md) · [← Punto de equilibrio de costo](./punto-de-equilibrio-de-costo.md) · [Punto de linealización →](./punto-de-linealizacion.md)

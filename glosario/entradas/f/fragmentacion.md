@@ -36,7 +36,7 @@ Si la fuente cabe entera en el contexto y la tarea la necesita, fragmentar es in
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P17-C009](../../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c009-busqueda-glosarios-y-arquitectura-de-conocimiento/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Documento](../d/documento.md), [Archivo de instrucciones para agentes](../a/archivo-de-instrucciones-para-agentes.md), [BM25](../b/bm25.md), [Fragmento](./fragmento.md), [Inyección indirecta](../i/inyeccion-indirecta.md), [Memoria persistente](../m/memoria-persistente.md).
+- **Ver también:** [División](../d/division.md), [Documento](../d/documento.md), [Archivo de instrucciones para agentes](../a/archivo-de-instrucciones-para-agentes.md), [BM25](../b/bm25.md), [Fragmento](./fragmento.md), [Inyección indirecta](../i/inyeccion-indirecta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

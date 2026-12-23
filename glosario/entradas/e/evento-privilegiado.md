@@ -1,6 +1,6 @@
 # Evento privilegiado
 
-[↑ Glosario](../../README.md) · [← Evento de uso](./evento-de-uso.md) · [Evento tardío →](./evento-tardio.md)
+[↑ Glosario](../../README.md) · [← Evento de uso](./evento-de-uso.md) · [Evento relevante →](./evento-relevante.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evento de uso](./evento-de-uso.md) · [Evento tardío →](./evento-tardio.md)
+[↑ Glosario](../../README.md) · [← Evento de uso](./evento-de-uso.md) · [Evento relevante →](./evento-relevante.md)

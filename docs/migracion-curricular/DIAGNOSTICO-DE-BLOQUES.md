@@ -47,7 +47,7 @@ huecos. Al insertar clases, el taller y el proyecto siguen cerrando el bloque y 
 
 | Bloque | Hoy | Falta | Propuesta (nuevas clases) | Quedaría |
 | --- | ---: | --- | --- | ---: |
-| 05 Fundamentos de programación | 12 | Memoria y referencias, depuración básica, texto y fechas, tipos y concurrencia elemental | Memoria, referencias y ciclo de vida de los valores; Depuración y programación defensiva; Texto, expresiones regulares, fechas y zonas horarias; Tipos algebraicos y genéricos; Concurrencia elemental | 17 |
+| 05 Fundamentos de programación ✅ | 12 → **17 (ampliado el 2026-12-23)** | Memoria y referencias, depuración básica, texto y fechas, tipos y concurrencia elemental | Memoria, referencias y ciclo de vida de los valores; Depuración y programación defensiva; Texto, expresiones regulares, fechas y zonas horarias; Tipos algebraicos y genéricos; Concurrencia elemental | 17 |
 | 06 Paradigmas de programación | 12 | No hay sistemas de tipos ni genericidad como tema propio | Sistemas de tipos: estáticos, dinámicos y graduales; Programación genérica y polimorfismo; Metaprogramación, macros y lenguajes de dominio | 15 |
 | 07 Estructuras de datos y algoritmos | 12 | Texto, grafos avanzados, estructuras concurrentes, algoritmos aleatorizados | Cadenas y búsqueda de texto; Grafos avanzados: caminos mínimos y flujos; Estructuras concurrentes y sin bloqueos; Algoritmos aleatorizados y aproximados | 16 |
 | 08 Entornos, herramientas y depuración | 12 | Hooks y automatización local, trazado del sistema | Hooks, tareas y automatización del entorno local; Trazado del sistema: strace, dtrace y eBPF para desarrolladores | 14 |
@@ -86,10 +86,10 @@ huecos. Al insertar clases, el taller y el proyecto siguen cerrando el bloque y 
 | 26 Patrones de diseño, empresariales y de resiliencia | 12 | Patrones de interfaz y de concurrencia | Patrones de interfaz: MVC, MVP y MVVM; Patrones de concurrencia: reactor, proactor y pools; Configuración y plugins como patrón | 15 |
 | 27 Arquitectura de software y dominio | 12 | Documentar la arquitectura, seguridad arquitectónica | Documentar arquitectura: C4 y arc42; Seguridad arquitectónica y amenazas; Arquitectura de datos y APIs | 15 |
 | 28 Estilos arquitectónicos | 12 | SOA, funciones como estilo, arquitecturas para IA | SOA, ESB y por qué se abandonaron; Arquitectura basada en funciones y eventos; Arquitecturas para inferencia y sistemas de IA | 15 |
-| 29 Datos, persistencia y recuperación | 12 | Almacenamiento interno, planes de ejecución, series temporales, PITR | Almacenamiento interno: B-trees, LSM y WAL; Optimización de consultas y planes de ejecución; Series temporales y búsqueda; Recuperación a un punto en el tiempo | 16 |
+| 29 Datos, persistencia y recuperación ✅ | 12 → **16 (ampliado el 2026-12-23)** | Almacenamiento interno, planes de ejecución, series temporales, PITR | Almacenamiento interno: B-trees, LSM y WAL; Optimización de consultas y planes de ejecución; Series temporales y búsqueda; Recuperación a un punto en el tiempo | 16 |
 | 30 Ingeniería de datos y plataformas de datos | 12 | Orquestación, streaming con estado, datos para ML | Orquestación de flujos de datos; Procesamiento de flujos con estado; Datos para ML: conjuntos, versionado y etiquetas | 15 |
 | 31 Integración, eventos y mensajería | 12 | gRPC y APIs federadas, log distribuido a fondo, event sourcing práctico, mensajería IoT | gRPC y federación de APIs; Kafka a fondo: particiones, offsets y compactación; Event sourcing en la práctica; MQTT y mensajería para dispositivos | 16 |
-| 32 Concurrencia y sistemas distribuidos | 12 | Consenso práctico, CRDT, transacciones distribuidas, linealizabilidad | Raft en la práctica; CRDT y replicación sin coordinación; Transacciones distribuidas y 2PC; Comprobar linealizabilidad: el método Jepsen | 16 |
+| 32 Concurrencia y sistemas distribuidos ✅ | 12 → **16 (ampliado el 2026-12-23)** | Consenso práctico, CRDT, transacciones distribuidas, linealizabilidad | Raft en la práctica; CRDT y replicación sin coordinación; Transacciones distribuidas y 2PC; Comprobar linealizabilidad: el método Jepsen | 16 |
 | 33 Cloud, plataforma e infraestructura | 12 | Kubernetes a fondo, redes, costos | Kubernetes a fondo: control, recursos y red; Seguridad en Kubernetes; FinOps y optimización de costos en cloud | 15 |
 | 34 SaaS y plataformas de producto | 12 | Crecimiento y cumplimiento del producto | Onboarding y crecimiento guiado por producto; Cumplimiento SaaS: SOC 2 y controles | 14 |
 | 51 Arquitectura empresarial y de soluciones | 12 | Datos empresariales, gestión del cambio, contratación de arquitectura | Arquitectura de datos empresarial; Hoja de ruta y gestión del cambio de arquitectura; Arquitectura y proveedores: evaluación y contratación | 15 |
@@ -101,7 +101,7 @@ huecos. Al insertar clases, el taller y el proyecto siguen cerrando el bloque y 
 | 35 Estrategia y técnicas de prueba | 12 | Pruebas de accesibilidad, seguridad, producción y de datos | Pruebas de seguridad: SAST, DAST y fuzzing dirigido; Pruebas en producción y observación de lanzamientos; Pruebas de datos y de sistemas con ML | 15 |
 | 36 Calidad, rendimiento y resiliencia | 12 | Capacidad, eficiencia energética | Planificación de capacidad; Software eficiente en energía: medir y reducir | 14 |
 | 37 Sistemas críticos, tiempo real y normas de seguridad | 12 | Ciberseguridad industrial, ferrocarril y espacio | Ciberseguridad industrial: IEC 62443; Ferrocarril: EN 50128 y EN 50657; Espacio: ECSS y software de vuelo | 15 |
-| 38 Seguridad, privacidad y cumplimiento | 12 | Seguridad web a fondo, identidades federadas, nube, respuesta a incidentes | OWASP Top 10 a fondo; Identidad federada: SAML y OIDC; Seguridad en la nube; Respuesta a incidentes de seguridad y análisis forense | 16 |
+| 38 Seguridad, privacidad y cumplimiento ✅ | 12 → **16 (ampliado el 2026-12-23)** | Seguridad web a fondo, identidades federadas, nube, respuesta a incidentes | OWASP Top 10 a fondo; Identidad federada: SAML y OIDC; Seguridad en la nube; Respuesta a incidentes de seguridad y análisis forense | 16 |
 | 39 Build, release y cadena de suministro | 12 | Bazel y Nix, gestión automática de dependencias | Compilaciones reproducibles con Nix y Bazel; Actualización automática de dependencias y su riesgo | 14 |
 | 40 CI/CD, IaC y platform engineering | 12 | Monorepos en CI, plataforma como producto | Pipelines para monorepos; Plataforma como producto interno | 14 |
 
@@ -109,7 +109,7 @@ huecos. Al insertar clases, el taller y el proyecto siguen cerrando el bloque y 
 
 | Bloque | Hoy | Falta | Propuesta (nuevas clases) | Quedaría |
 | --- | ---: | --- | --- | ---: |
-| 41 Observabilidad, SRE e incidentes | 12 | OpenTelemetry práctico, costo de observabilidad, trabajo repetitivo, guardias | OpenTelemetry en la práctica; Costo y capacidad de la observabilidad; Trabajo repetitivo, automatización y política de presupuesto de error; Guardias y salud del equipo | 16 |
+| 41 Observabilidad, SRE e incidentes ✅ | 12 → **16 (ampliado el 2026-12-23)** | OpenTelemetry práctico, costo de observabilidad, trabajo repetitivo, guardias | OpenTelemetry en la práctica; Costo y capacidad de la observabilidad; Trabajo repetitivo, automatización y política de presupuesto de error; Guardias y salud del equipo | 16 |
 | 42 Ingeniería del caos | 12 | El bloque es específico y completo; se conserva | — | 12 |
 | 43 Mantenimiento y modernización legacy | 12 | Mainframes y COBOL, seis estrategias de migración a la nube | Sistemas de mainframe y COBOL: entender antes de tocar; Las seis erres de la migración a la nube | 14 |
 | 44 Gestión, liderazgo y práctica profesional | 12 | Gestión de proyectos y contratos, cultura de ingeniería, negociación | Gestión de proyectos y contratos; Cultura de ingeniería y gestión del cambio; Negociación y gestión de interesados | 15 |

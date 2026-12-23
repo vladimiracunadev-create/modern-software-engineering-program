@@ -1,6 +1,6 @@
 # Credencial efímera
 
-[↑ Glosario](../../README.md) · [← Credencial de vida corta](./credencial-de-vida-corta.md) · [Crédito de nivel de servicio →](./credito-de-nivel-de-servicio.md)
+[↑ Glosario](../../README.md) · [← Credencial de vida corta](./credencial-de-vida-corta.md) · [Credencial temporal →](./credencial-temporal.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Credencial de vida corta](./credencial-de-vida-corta.md) · [Crédito de nivel de servicio →](./credito-de-nivel-de-servicio.md)
+[↑ Glosario](../../README.md) · [← Credencial de vida corta](./credencial-de-vida-corta.md) · [Credencial temporal →](./credencial-temporal.md)

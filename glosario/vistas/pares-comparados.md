@@ -477,7 +477,7 @@
 | Concepto | Definición | Cuándo usarlo | Cuándo no |
 |---|---|---|---|
 | [Orquestación](../entradas/o/orquestacion.md) | Un coordinador central indica qué paso sigue y gestiona las compensaciones. | Cuando el flujo es complejo y se necesita visibilidad de su estado. | Si el coordinador se convierte en un punto único de lógica de todo el dominio. |
-| Coreografía | Cada servicio reacciona a eventos y emite los suyos, sin coordinador. | Para flujos cortos con pocos participantes y mínimo acoplamiento. | Cuando el flujo crece y nadie puede ver el estado de extremo a extremo. |
+| [Coreografía](../entradas/c/coreografia.md) | Cada servicio reacciona a eventos y emite los suyos, sin coordinador. | Para flujos cortos con pocos participantes y mínimo acoplamiento. | Cuando el flujo crece y nadie puede ver el estado de extremo a extremo. |
 
 **Diferencia fundamental.** La orquestación centraliza la decisión del siguiente paso; la coreografía la distribuye entre los participantes. La primera facilita la observabilidad y la segunda reduce el acoplamiento a un coordinador.
 
@@ -551,7 +551,7 @@
 | Concepto | Definición | Cuándo usarlo | Cuándo no |
 |---|---|---|---|
 | [Deuda técnica](../entradas/d/deuda-tecnica.md) | Decisión de diseño o implementación que ahorra esfuerzo hoy a cambio de un costo creciente de cambio mañana. | Como metáfora para decidir cuándo pagar, mantener o aceptar el interés. | Como etiqueta de cualquier código feo o de errores sin consecuencia de diseño. |
-| Defecto | Comportamiento del software que no cumple lo esperado. | Para registrar y corregir fallos observables. | Mezclarlo con deuda: un defecto se corrige; la deuda se gestiona con una decisión. |
+| [Defecto](../entradas/d/defecto.md) | Comportamiento del software que no cumple lo esperado. | Para registrar y corregir fallos observables. | Mezclarlo con deuda: un defecto se corrige; la deuda se gestiona con una decisión. |
 
 **Diferencia fundamental.** El defecto es una desviación del comportamiento esperado; la deuda es un costo futuro de cambio. Una puede causar el otro, pero tienen tratamiento distinto.
 

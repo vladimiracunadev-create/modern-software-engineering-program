@@ -49,7 +49,7 @@ Reducir el TTL antes de una migración reduce la persistencia futura, pero no in
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C004](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c004-tcp-udp-quic-y-decisiones-de-transporte/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Autorización](../a/autorizacion.md), [Recurso](../r/recurso.md), [Valor](./valor.md), [429](../0-9/429.md), [Alcance](../a/alcance.md), [Autoritativo](../a/autoritativo.md).
+- **Ver también:** [Autorización](../a/autorizacion.md), [Caché](../c/cache.md), [Recurso](../r/recurso.md), [Valor](./valor.md), [429](../0-9/429.md), [Alcance](../a/alcance.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

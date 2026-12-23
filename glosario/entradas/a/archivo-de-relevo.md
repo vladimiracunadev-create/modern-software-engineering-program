@@ -1,6 +1,6 @@
 # Archivo de relevo
 
-[↑ Glosario](../../README.md) · [← Archivo de límites](./archivo-de-limites.md) · [Archivo generado →](./archivo-generado.md)
+[↑ Glosario](../../README.md) · [← Archivo de límites](./archivo-de-limites.md) · [Archivo de transacciones →](./archivo-de-transacciones.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md)
 
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Archivo de límites](./archivo-de-limites.md) · [Archivo generado →](./archivo-generado.md)
+[↑ Glosario](../../README.md) · [← Archivo de límites](./archivo-de-limites.md) · [Archivo de transacciones →](./archivo-de-transacciones.md)

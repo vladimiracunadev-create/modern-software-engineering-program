@@ -36,7 +36,7 @@ El análisis solo ve lo que está enlazado: dependencias implícitas (comportami
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C006](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c006-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Evaluación](../e/evaluacion.md), [Relación](../r/relacion.md), [Requisito](../r/requisito.md), [Alcance de un cambio](./alcance-de-un-cambio.md), [Enlace frente a evidencia](../e/enlace-frente-a-evidencia.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Evaluación](../e/evaluacion.md), [Recorrido](../r/recorrido.md), [Relación](../r/relacion.md), [Alcance de un cambio](./alcance-de-un-cambio.md), [Enlace frente a evidencia](../e/enlace-frente-a-evidencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

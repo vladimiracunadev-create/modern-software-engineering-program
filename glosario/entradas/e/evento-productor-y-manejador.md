@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Evento](./evento.md), [Instante](../i/instante.md), [Tipo](../t/tipo.md), [Bucle de eventos y cola](../b/bucle-de-eventos-y-cola.md), [Callbacks, promesas y corrutinas](../c/callbacks-promesas-y-corrutinas.md), [Cancelación y ciclo de vida](../c/cancelacion-y-ciclo-de-vida.md).
+- **Ver también:** [Evento](./evento.md), [Identidad](../i/identidad.md), [Instante](../i/instante.md), [Tipo](../t/tipo.md), [Bucle de eventos y cola](../b/bucle-de-eventos-y-cola.md), [Callbacks, promesas y corrutinas](../c/callbacks-promesas-y-corrutinas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

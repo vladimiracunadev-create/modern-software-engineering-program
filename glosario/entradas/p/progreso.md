@@ -1,6 +1,6 @@
 # Progreso
 
-[↑ Glosario](../../README.md) · [← Programa de experimentos](./programa-de-experimentos.md) · [Promesa declarada →](./promesa-declarada.md)
+[↑ Glosario](../../README.md) · [← Programación defensiva](./programacion-defensiva.md) · [Promesa declarada →](./promesa-declarada.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Programa de experimentos](./programa-de-experimentos.md) · [Promesa declarada →](./promesa-declarada.md)
+[↑ Glosario](../../README.md) · [← Programación defensiva](./programacion-defensiva.md) · [Promesa declarada →](./promesa-declarada.md)

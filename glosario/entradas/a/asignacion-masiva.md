@@ -2,7 +2,7 @@
 
 [↑ Glosario](../../README.md) · [← Asignación aleatoria](./asignacion-aleatoria.md) · [Asignación, aliasing y mutación →](./asignacion-aliasing-y-mutacion.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
 ## Definición
 
@@ -12,6 +12,7 @@ Definición de trabajo de [SE-P20-C016 — Taller: reparar una API insegura e in
 
 El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
 
+- En [SE-P38-C011 — OWASP Top 10 a fondo](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md): Defecto por el que el servidor copia a un objeto todos los campos que recibe, incluidos los que no debían poder cambiarse.
 - En [SE-P20-C004 — Validación, errores y contratos consistentes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c004-validacion-errores-y-contratos-consistentes/README.md): Vulnerabilidad por la que el servicio acepta campos que el cliente no debería poder fijar.
 
 ## Por qué importa
@@ -23,6 +24,10 @@ En [SE-P20-C016 — Taller: reparar una API insegura e inconsistente](../../../c
 Según [SE-P20-C016 — Taller: reparar una API insegura e inconsistente](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-taller-reparar-una-api-insegura-e-inconsistente/README.md):
 
 Dos defectos son de autorización. **D1** no comprueba el dueño de la entrega: cualquier usuario autenticado lee cualquier identificador (`SE-P20-C005`). **D2** acepta en el `PATCH` campos que el cliente no debe fijar (`nota`, `owner`): asignación masiva, que `SE-P20-C004` previene con un esquema cerrado. Un tercero, **D10**, acepta un token sin verificar su firma. Los tres comparten el síntoma de que nada falla con usuarios bien intencionados.
+
+Según [SE-P38-C011 — OWASP Top 10 a fondo](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md):
+
+La aplicación del experimento tiene cuatro personas, doce documentos con dueño y tres rutas de administración. La **versión vulnerable** comprueba que hay una sesión y nada más: cualquier persona autenticada puede leer, editar o borrar el documento de otra, entrar en una ruta de administración cuya dirección «no está enlazada» y enviar en su perfil un campo `rol` que el servidor copia sin mirar (asignación masiva). La causa es que la decisión de acceso se tomó en la identidad (¿quién eres?) y no en el par persona-recurso (¿esto es tuyo?). La **versión corregida** comprueba en el servidor, en cada operación, que la persona sea la dueña o administradora, protege las rutas de administración por rol y copia solo una lista de campos permitidos.
 
 ## Ejemplo
 
@@ -46,7 +51,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P20-C003](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c003-rpc-graphql-y-seleccion-de-interfaz/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Servicio](../s/servicio.md), [Vulnerabilidad](../v/vulnerabilidad.md), [Camino feliz](../c/camino-feliz.md), [Consulta parametrizada](../c/consulta-parametrizada.md), [Defecto dormido](../d/defecto-dormido.md), [Deriva del contrato](../d/deriva-del-contrato.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Objeto](../o/objeto.md), [Servicio](../s/servicio.md), [Vulnerabilidad](../v/vulnerabilidad.md), [Camino feliz](../c/camino-feliz.md), [Consulta parametrizada](../c/consulta-parametrizada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -55,6 +60,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-P20-C004 — Validación, errores y contratos consistentes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c004-validacion-errores-y-contratos-consistentes/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P20-C016 — Taller: reparar una API insegura e inconsistente](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-taller-reparar-una-api-insegura-e-inconsistente/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P38-C011 — OWASP Top 10 a fondo](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 ## Sinónimos y traducción
 

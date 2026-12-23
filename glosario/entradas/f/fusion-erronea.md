@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P24-C006](../../../classes/part-24-software-especializado-y-dominios/se-p24-c006-fintech-contabilidad-e-invariantes-monetarias/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Cuasi-identificador](../c/cuasi-identificador.md), [Fatiga de alarmas](./fatiga-de-alarmas.md), [K-anonimato](../k/k-anonimato.md), [Seudonimización](../s/seudonimizacion.md).
+- **Ver también:** [Unión](../u/union.md), [Cuasi-identificador](../c/cuasi-identificador.md), [Fatiga de alarmas](./fatiga-de-alarmas.md), [K-anonimato](../k/k-anonimato.md), [Seudonimización](../s/seudonimizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Preocupación
 
-[↑ Glosario](../../README.md) · [← Preguntas sobre el pasado](./preguntas-sobre-el-pasado.md) · [Prerelease y metadata →](./prerelease-y-metadata.md)
+[↑ Glosario](../../README.md) · [← Preguntas sobre el pasado](./preguntas-sobre-el-pasado.md) · [Preparado →](./preparado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -67,4 +67,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Preguntas sobre el pasado](./preguntas-sobre-el-pasado.md) · [Prerelease y metadata →](./prerelease-y-metadata.md)
+[↑ Glosario](../../README.md) · [← Preguntas sobre el pasado](./preguntas-sobre-el-pasado.md) · [Preparado →](./preparado.md)

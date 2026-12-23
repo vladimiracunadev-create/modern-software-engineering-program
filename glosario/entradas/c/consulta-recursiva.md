@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C001](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Resultado](../r/resultado.md), [Ciclo](./ciclo.md), [Documento](../d/documento.md), [Documento embebido](../d/documento-embebido.md), [Grafo](../g/grafo.md), [Índice secundario](../i/indice-secundario.md).
+- **Ver también:** [Resultado](../r/resultado.md), [Término](../t/termino.md), [Ciclo](./ciclo.md), [Documento](../d/documento.md), [Documento embebido](../d/documento-embebido.md), [Grafo](../g/grafo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

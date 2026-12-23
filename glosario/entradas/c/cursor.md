@@ -1,6 +1,6 @@
 # Cursor
 
-[↑ Glosario](../../README.md) · [← Cuota](./cuota.md) · [Custodia →](./custodia.md)
+[↑ Glosario](../../README.md) · [← Cupo](./cupo.md) · [Custodia →](./custodia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
 
@@ -52,7 +52,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C008](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c008-proxies-balanceadores-gateways-y-cdn/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evento](../e/evento.md), [Secuencia](../s/secuencia.md), [Valor](../v/valor.md), [Alcance](../a/alcance.md), [Backpressure](../b/backpressure.md), [Desempate](../d/desempate.md).
+- **Ver también:** [Evento](../e/evento.md), [Recorrido](../r/recorrido.md), [Secuencia](../s/secuencia.md), [Valor](../v/valor.md), [Alcance](../a/alcance.md), [Backpressure](../b/backpressure.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -84,4 +84,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cuota](./cuota.md) · [Custodia →](./custodia.md)
+[↑ Glosario](../../README.md) · [← Cupo](./cupo.md) · [Custodia →](./custodia.md)

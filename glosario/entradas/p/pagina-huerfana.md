@@ -1,6 +1,6 @@
 # Página huérfana
 
-[↑ Glosario](../../README.md) · [← Página](./pagina.md) · [Página mixta →](./pagina-mixta.md)
+[↑ Glosario](../../README.md) · [← Página accionable](./pagina-accionable.md) · [Página mixta →](./pagina-mixta.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Página](./pagina.md) · [Página mixta →](./pagina-mixta.md)
+[↑ Glosario](../../README.md) · [← Página accionable](./pagina-accionable.md) · [Página mixta →](./pagina-mixta.md)

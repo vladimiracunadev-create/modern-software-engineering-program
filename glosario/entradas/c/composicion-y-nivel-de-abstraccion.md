@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Dominio](../d/dominio.md), [Función](../f/funcion.md), [Descomposición por responsabilidad](../d/descomposicion-por-responsabilidad.md), [Efectos en los bordes](../e/efectos-en-los-bordes.md), [Flujo de datos y dependencias](../f/flujo-de-datos-y-dependencias.md), [Procedimiento y contrato](../p/procedimiento-y-contrato.md).
+- **Ver también:** [Dominio](../d/dominio.md), [Función](../f/funcion.md), [Historia](../h/historia.md), [Descomposición por responsabilidad](../d/descomposicion-por-responsabilidad.md), [Efectos en los bordes](../e/efectos-en-los-bordes.md), [Flujo de datos y dependencias](../f/flujo-de-datos-y-dependencias.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

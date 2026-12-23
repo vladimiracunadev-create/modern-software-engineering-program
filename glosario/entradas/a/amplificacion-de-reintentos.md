@@ -1,6 +1,6 @@
 # Amplificación de reintentos
 
-[↑ Glosario](../../README.md) · [← Ampliar, migrar y contraer](./ampliar-migrar-y-contraer.md) · [Amplificación por reintentos →](./amplificacion-por-reintentos.md)
+[↑ Glosario](../../README.md) · [← Amplificación de espacio](./amplificacion-de-espacio.md) · [Amplificación por reintentos →](./amplificacion-por-reintentos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
 
@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P29-C012](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P29-C016](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c016-proyecto-capa-de-datos-recuperable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Capa](../c/capa.md), [Servicio](../s/servicio.md), [Sobre](../s/sobre.md), [Acoplamiento temporal](./acoplamiento-temporal.md), [Backlog](../b/backlog.md), [Disponibilidad en cadena](../d/disponibilidad-en-cadena.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ampliar, migrar y contraer](./ampliar-migrar-y-contraer.md) · [Amplificación por reintentos →](./amplificacion-por-reintentos.md)
+[↑ Glosario](../../README.md) · [← Amplificación de espacio](./amplificacion-de-espacio.md) · [Amplificación por reintentos →](./amplificacion-por-reintentos.md)

@@ -1,6 +1,6 @@
 # Menor privilegio
 
-[↑ Glosario](../../README.md) · [← Memoria virtual](./memoria-virtual.md) · [Mensaje accionable →](./mensaje-accionable.md)
+[↑ Glosario](../../README.md) · [← Memtabla](./memtabla.md) · [Mensaje accionable →](./mensaje-accionable.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md)
 
@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P33-C004](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c004-serverless-y-ejecucion-gestionada/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Permiso](../p/permiso.md), [Tarea](../t/tarea.md), [Confianza cero](../c/confianza-cero.md), [Entropía de Shannon](../e/entropia-de-shannon.md), [Escalada de privilegios](../e/escalada-de-privilegios.md), [Política de permisos](../p/politica-de-permisos.md).
+- **Ver también:** [Identidad](../i/identidad.md), [Permiso](../p/permiso.md), [Tarea](../t/tarea.md), [Confianza cero](../c/confianza-cero.md), [Entropía de Shannon](../e/entropia-de-shannon.md), [Escalada de privilegios](../e/escalada-de-privilegios.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Memoria virtual](./memoria-virtual.md) · [Mensaje accionable →](./mensaje-accionable.md)
+[↑ Glosario](../../README.md) · [← Memtabla](./memtabla.md) · [Mensaje accionable →](./mensaje-accionable.md)

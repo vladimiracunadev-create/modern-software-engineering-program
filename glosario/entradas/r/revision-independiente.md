@@ -6,7 +6,7 @@
 
 ## Definición
 
-La **revisión independiente** es una evaluación hecha sin autoría directa ni incentivo dominante ([SE-P00-C005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md)). [SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) la concreta como el examen de un paquete por una persona que no lo produjo, y [SE-P37-C012](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) como la revisión por alguien que no desarrolló el sistema. «Independiente» no significa desconocedora ni neutral: significa menos comprometida con la autoría.
+La **revisión independiente** es una evaluación hecha sin autoría directa ni incentivo dominante ([SE-P00-C005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md)). [SE-P38-C016](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) la concreta como el examen de un paquete por una persona que no lo produjo, y [SE-P37-C012](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) como la revisión por alguien que no desarrolló el sistema. «Independiente» no significa desconocedora ni neutral: significa menos comprometida con la autoría.
 
 ## Por qué importa
 
@@ -20,7 +20,7 @@ Quien construye algo ve lo que quiso hacer, no necesariamente lo que hizo. Una p
 - No significa desconocimiento ni neutralidad absoluta: aporta una perspectiva menos comprometida con la autoría.
 - En equipos pequeños, si la misma persona propone y revisa, se **limita el alcance**, se buscan criterios automatizados o revisión externa y se **registra la limitación**.
 
-En sistemas críticos ([SE-P37-C012](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md)), la revisión independiente de un caso de seguridad es parte de la práctica: la persona externa aporta escenarios de uso que el equipo desconoce (véase *evidencia*, donde un comité plantea qué ocurre con una carga térmica no considerada). En cumplimiento ([SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md)), el paquete de evidencia lo examina alguien que no lo produjo, para que «cumple» no sea la palabra del mismo equipo que lo declara.
+En sistemas críticos ([SE-P37-C012](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md)), la revisión independiente de un caso de seguridad es parte de la práctica: la persona externa aporta escenarios de uso que el equipo desconoce (véase *evidencia*, donde un comité plantea qué ocurre con una carga térmica no considerada). En cumplimiento ([SE-P38-C016](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md)), el paquete de evidencia lo examina alguien que no lo produjo, para que «cumple» no sea la palabra del mismo equipo que lo declara.
 
 La cantidad de personas no es lo importante: se necesitan las necesarias para cubrir competencia, autoridad y revisión independiente, no un número fijo; más personas sin interfaz clara añaden espera.
 
@@ -54,7 +54,7 @@ Para cambios de bajo impacto y fácilmente reversibles, una revisión independie
 
 - [SE-P00-C005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
 - [SE-P37-C012 — Proyecto: paquete de aseguramiento de un controlador](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c012-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
-- [SE-P38-C012 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P38-C016 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 **También se usa en** (7 clases más lo mencionan; las que más):
 

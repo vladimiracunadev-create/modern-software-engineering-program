@@ -1,6 +1,6 @@
 # Portabilidad
 
-[↑ Glosario](../../README.md) · [← Política metodológica](./politica-metodologica.md) · [Portafolio →](./portafolio.md)
+[↑ Glosario](../../README.md) · [← Política metodológica](./politica-metodologica.md) · [Portador →](./portador.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -79,4 +79,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Política metodológica](./politica-metodologica.md) · [Portafolio →](./portafolio.md)
+[↑ Glosario](../../README.md) · [← Política metodológica](./politica-metodologica.md) · [Portador →](./portador.md)

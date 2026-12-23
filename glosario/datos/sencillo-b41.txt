@@ -1,0 +1,24 @@
+agregacion|Resumir muchas medidas en una sola por cada tramo de tiempo, por ejemplo guardar un promedio por minuto en vez de una medida cada quince segundos.
+cardinalidad|Cuántos valores distintos puede tomar una etiqueta; cuantos más, más series crea una métrica y más cuesta guardarla.
+enlace-de-span|Una referencia de un paso de una traza a otro con el que no tiene relación de padre a hijo, útil cuando un solo proceso atiende mensajes de varias peticiones.
+evento-relevante|Un registro que sirve de prueba de un problema concreto; si el muestreo lo descarta, el problema deja de poder demostrarse.
+muestreo-de-cabeza|Decidir al empezar una petición si se guarda su traza, sin saber todavía si saldrá bien o mal.
+muestreo-de-cola|Decidir si se guarda una traza cuando ya terminó y se sabe si hubo error o lentitud, a cambio de retener los datos hasta entonces.
+muestreo-selectivo|Descartar registros con una probabilidad que depende de su tipo, por ejemplo guardar todos los errores y solo una pequeña parte de los éxitos.
+portador|El lugar donde viaja la información de la traza entre dos programas, como una cabecera de una petición o un campo de un mensaje.
+propagador|La pieza que escribe la información de la traza en un mensaje al enviarlo y la lee al recibirlo, para que la traza no se rompa.
+recolector|Un programa aparte que recibe la telemetría de los servicios, la procesa y la reenvía al lugar donde se guarda.
+serie-temporal|La secuencia de valores medidos a lo largo del tiempo para una combinación concreta de etiquetas de una métrica.
+span|Un paso de una traza: un trabajo con nombre, hora de inicio y duración que forma parte del recorrido de una petición.
+trabajo-repetitivo|Tarea operativa manual que se repite, no deja nada duradero y crece con el servicio, y que por eso conviene automatizar si compensa.
+retorno-neto|Las horas por semana que ahorra automatizar una tarea menos las que cuesta mantener la automatización.
+plazo-de-recuperacion|Cuántas semanas tarda una automatización en devolver, con el tiempo que ahorra, las horas que costó construirla.
+politica-de-presupuesto-de-error|Reglas escritas que dicen qué hacer con los despliegues según cuánto presupuesto de error queda, y quién puede autorizar excepciones.
+lote-prudente|Un despliegue más pequeño y más revisado que se usa cuando el presupuesto de error ya está a medio gastar.
+congelamiento|Detener los despliegues que no sean urgentes mientras el presupuesto de error está agotado.
+pagina-accionable|Un aviso que despierta a alguien porque exige una acción humana urgente que nada más puede hacer.
+alerta-ruidosa|Un aviso que despierta a alguien aunque no pida ninguna acción, o que se resuelve solo.
+noche-interrumpida|Una noche de la guardia en la que llegó al menos un aviso y alguien tuvo que atenderlo.
+secundario|La segunda persona de una guardia, que recibe los avisos que la primera no alcanza a atender.
+relevo|El traspaso de la guardia de una persona a otra, junto con lo que está abierto y lo que ya se probó.
+rotacion|El orden en que las personas del equipo se turnan para estar de guardia.

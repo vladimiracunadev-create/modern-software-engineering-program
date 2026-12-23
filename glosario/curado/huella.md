@@ -6,7 +6,7 @@ Una **huella** es un valor derivado del contenido de un archivo, un resultado, u
 
 ## Por qué importa
 
-Permite responder «¿es el mismo contenido?» sin comparar el contenido entero y sin confiar en la memoria de nadie. Sirve para detectar un archivo truncado o corrupto (`SE-P20-C008`), para fijar una dependencia por su contenido y no solo por su nombre (`SE-P39-C001`), para saber si dos ejecuciones produjeron lo mismo (`SE-P41-C012`, `SE-P42-C012`), y para detectar que una herramienta aprobada cambió (`SE-P47-C007`). La clave de su utilidad es una condición: la huella solo prueba **identidad de contenido**, no autoría.
+Permite responder «¿es el mismo contenido?» sin comparar el contenido entero y sin confiar en la memoria de nadie. Sirve para detectar un archivo truncado o corrupto (`SE-P20-C008`), para fijar una dependencia por su contenido y no solo por su nombre (`SE-P39-C001`), para saber si dos ejecuciones produjeron lo mismo (`SE-P41-C016`, `SE-P42-C012`), y para detectar que una herramienta aprobada cambió (`SE-P47-C007`). La clave de su utilidad es una condición: la huella solo prueba **identidad de contenido**, no autoría.
 
 ## Cómo funciona
 
@@ -16,7 +16,7 @@ Los usos en el programa, cada uno con su variante:
 
 - **Integridad de lo recibido** (`SE-P20-C008`): el cliente envía la huella al principio o al final y el servidor la compara con la del contenido recibido; para calcularla no hace falta tener el archivo entero en memoria, se actualiza trozo a trozo.
 - **Builds reproducibles** (`SE-P39-C001`): las dependencias se fijan por huella; si dos extracciones del repositorio dan huellas distintas, la causa suelen ser saltos de línea convertidos, fechas o rutas incrustadas.
-- **Resultados comparables** (`SE-P41-C012`, `SE-P42-C012`): el resumen de un resultado serializado de forma determinista permite comparar ejecuciones.
+- **Resultados comparables** (`SE-P41-C016`, `SE-P42-C012`): el resumen de un resultado serializado de forma determinista permite comparar ejecuciones.
 - **Herramientas aprobadas** (`SE-P47-C007`): una huella del nombre, la descripción y el esquema de una herramienta detecta cualquier cambio, incluso de un carácter invisible, y obliga a una nueva aprobación.
 - **Experimentos** (`SE-P50-C003`): el registro de una corrida guarda la huella de los datos, de las etiquetas y de la configuración.
 
@@ -33,4 +33,4 @@ En `SE-P50-C003`, regenerar los datos con la misma semilla produjo la misma huel
 
 ## Límites y cuándo no aplica
 
-Una huella no prueba el origen: `SE-P18-C009` separa explícitamente integridad y origen y exige una firma para lo segundo. Es sensible a detalles de formato (saltos de línea convertidos por el control de versiones, orden de campos, fechas), de ahí que `SE-P41-C012` serialice de forma determinista antes de resumir y que `SE-P39-C001` pida fijar la normalización de la fuente. Y el algoritmo importa: `SE-P18-C009` muestra que CRC32, con 32 bits, no protege frente a una alteración deliberada.
+Una huella no prueba el origen: `SE-P18-C009` separa explícitamente integridad y origen y exige una firma para lo segundo. Es sensible a detalles de formato (saltos de línea convertidos por el control de versiones, orden de campos, fechas), de ahí que `SE-P41-C016` serialice de forma determinista antes de resumir y que `SE-P39-C001` pida fijar la normalización de la fuente. Y el algoritmo importa: `SE-P18-C009` muestra que CRC32, con 32 bits, no protege frente a una alteración deliberada.

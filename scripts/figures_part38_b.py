@@ -1,4 +1,4 @@
-"""Figures for SE-P38-C007 to SE-P38-C012 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
+"""Figures for SE-P38-C007 to SE-P38-C016 (synthetic data, fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3)."""
 from __future__ import annotations
 
 from figure_cases import case_cards
@@ -138,7 +138,7 @@ def se394_cadena() -> Fig:
                         note="La cadena detecta lo que rompe un eslabón y no lo que lo reconstruye bien: quien puede escribir puede recalcular. Hace falta un ancla fuera del alcance del atacante (un tercero, un sellado de tiempo, un registro de transparencia). El ancla debe publicarse antes del ataque; un ancla posterior no detecta nada.",
                         note_kind="teal", foot=SINT)
 
-# ---------------------------------------------------------------- SE-P38-C011
+# ---------------------------------------------------------------- SE-P38-C015
 def se395_rutas() -> Fig:
     return grouped_bars("5 000 cargas al azar (puntos, barras, %2e, %2f): cuántas salen de la raíz según el control",
                         "Barras agrupadas con las cargas de 5 000 que salen de la raíz según el control: quitar una vez la secuencia punto punto barra deja salir 2072 con rutas POSIX y 2154 con rutas de Windows, quitarla en bucle 1106 y 1181, y decodificar, resolver y comprobar el prefijo 0 y 0.",
@@ -169,7 +169,7 @@ def se395_limitador() -> Fig:
                       note="En ambos casos el control confía en un dato que controla el atacante: la cabecera y el encabezado del token. Con el control reparado solo cambia quién decide (la conexión, el servidor). Detrás de un proxy la reparación exige configurar qué proxies son de confianza.",
                       note_kind="coral", foot=SINT)
 
-# ---------------------------------------------------------------- SE-P38-C012
+# ---------------------------------------------------------------- SE-P38-C016
 def se396_validador() -> Fig:
     items = [
         ("Solo presencia de la evidencia", 15, "coral", "15 de 210"),
@@ -215,10 +215,10 @@ FIGURES = {
     "se-p38-c010-embudo-de-cobertura.svg": se394_embudo,
     "se-p38-c010-muestreo-de-auditoria.svg": se394_muestreo,
     "se-p38-c010-registro-con-cadena.svg": se394_cadena,
-    "se-p38-c011-filtro-de-rutas.svg": se395_rutas,
-    "se-p38-c011-defensa-csrf.svg": se395_csrf,
-    "se-p38-c011-limitador-y-token.svg": se395_limitador,
-    "se-p38-c012-validador-de-paquete.svg": se396_validador,
-    "se-p38-c012-huella-entre-sistemas.svg": se396_portabilidad,
-    "se-p38-c012-mutaciones-por-operador.svg": se396_operadores,
+    "se-p38-c015-filtro-de-rutas.svg": se395_rutas,
+    "se-p38-c015-defensa-csrf.svg": se395_csrf,
+    "se-p38-c015-limitador-y-token.svg": se395_limitador,
+    "se-p38-c016-validador-de-paquete.svg": se396_validador,
+    "se-p38-c016-huella-entre-sistemas.svg": se396_portabilidad,
+    "se-p38-c016-mutaciones-por-operador.svg": se396_operadores,
 }

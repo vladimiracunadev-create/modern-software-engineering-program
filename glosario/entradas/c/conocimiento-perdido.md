@@ -1,6 +1,6 @@
 # Conocimiento perdido
 
-[↑ Glosario](../../README.md) · [← Conjunto curado](./conjunto-curado.md) · [Conocimiento tácito y supuestos →](./conocimiento-tacito-y-supuestos.md)
+[↑ Glosario](../../README.md) · [← Conmutativa](./conmutativa.md) · [Conocimiento tácito y supuestos →](./conocimiento-tacito-y-supuestos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Conjunto curado](./conjunto-curado.md) · [Conocimiento tácito y supuestos →](./conocimiento-tacito-y-supuestos.md)
+[↑ Glosario](../../README.md) · [← Conmutativa](./conmutativa.md) · [Conocimiento tácito y supuestos →](./conocimiento-tacito-y-supuestos.md)

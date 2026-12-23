@@ -1,6 +1,6 @@
 # Borde de la red
 
-[↑ Glosario](../../README.md) · [← Borde](./borde.md) · [BPF_PROG_TEST_RUN →](./bpf-prog-test-run.md)
+[↑ Glosario](../../README.md) · [← Borde](./borde.md) · [Borrado de tipos →](./borrado-de-tipos.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md)
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Borde](./borde.md) · [BPF_PROG_TEST_RUN →](./bpf-prog-test-run.md)
+[↑ Glosario](../../README.md) · [← Borde](./borde.md) · [Borrado de tipos →](./borrado-de-tipos.md)

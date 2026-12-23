@@ -1,6 +1,6 @@
 # Ceremonia ritual
 
-[↑ Glosario](../../README.md) · [← Censura](./censura.md) · [Certificación de origen →](./certificacion-de-origen.md)
+[↑ Glosario](../../README.md) · [← Centinela](./centinela.md) · [Cerrojo →](./cerrojo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Censura](./censura.md) · [Certificación de origen →](./certificacion-de-origen.md)
+[↑ Glosario](../../README.md) · [← Centinela](./centinela.md) · [Cerrojo →](./cerrojo.md)

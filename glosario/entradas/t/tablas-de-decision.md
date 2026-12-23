@@ -1,6 +1,6 @@
 # Tablas de decisión
 
-[↑ Glosario](../../README.md) · [← Tabla de diferencias](./tabla-de-diferencias.md) · [Táctica →](./tactica.md)
+[↑ Glosario](../../README.md) · [← Tabla hash](./tabla-hash.md) · [Táctica →](./tactica.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -79,4 +79,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tabla de diferencias](./tabla-de-diferencias.md) · [Táctica →](./tactica.md)
+[↑ Glosario](../../README.md) · [← Tabla hash](./tabla-hash.md) · [Táctica →](./tactica.md)

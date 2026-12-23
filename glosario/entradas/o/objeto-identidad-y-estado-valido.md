@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Ciclo de vida](../c/ciclo-de-vida.md), [Ciclo](../c/ciclo.md), [Estado](../e/estado.md), [Objeto](./objeto.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md).
+- **Ver también:** [Ciclo de vida](../c/ciclo-de-vida.md), [Ciclo](../c/ciclo.md), [Estado](../e/estado.md), [Identidad](../i/identidad.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

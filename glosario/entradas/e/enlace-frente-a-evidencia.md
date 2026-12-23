@@ -1,6 +1,6 @@
 # Enlace frente a evidencia
 
-[↑ Glosario](../../README.md) · [← Enlace de salto](./enlace-de-salto.md) · [Enlace profundo →](./enlace-profundo.md)
+[↑ Glosario](../../README.md) · [← Enlace de span](./enlace-de-span.md) · [Enlace profundo →](./enlace-profundo.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Enlace de salto](./enlace-de-salto.md) · [Enlace profundo →](./enlace-profundo.md)
+[↑ Glosario](../../README.md) · [← Enlace de span](./enlace-de-span.md) · [Enlace profundo →](./enlace-profundo.md)

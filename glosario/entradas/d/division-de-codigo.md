@@ -1,6 +1,6 @@
 # División de código
 
-[↑ Glosario](../../README.md) · [← Divide y vencerás](./divide-y-venceras.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)
+[↑ Glosario](../../README.md) · [← División](./division.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Divide y vencerás](./divide-y-venceras.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)
+[↑ Glosario](../../README.md) · [← División](./division.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)

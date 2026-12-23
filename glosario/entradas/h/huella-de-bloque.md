@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md), [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md), [SE-P21-C006](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c006-interaccion-tactil-teclado-mouse-y-accesibilidad/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Byte](../b/byte.md), [Huella](./huella.md), [Adopción](../a/adopcion.md), [Canal de distribución](../c/canal-de-distribucion.md), [Lanzamiento por fases](../l/lanzamiento-por-fases.md), [Versión mínima soportada](../v/version-minima-soportada.md).
+- **Ver también:** [Byte](../b/byte.md), [Huella](./huella.md), [Resumen](../r/resumen.md), [Adopción](../a/adopcion.md), [Canal de distribución](../c/canal-de-distribucion.md), [Lanzamiento por fases](../l/lanzamiento-por-fases.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

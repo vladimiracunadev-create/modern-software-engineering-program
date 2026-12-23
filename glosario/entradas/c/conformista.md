@@ -1,6 +1,6 @@
 # Conformista
 
-[↑ Glosario](../../README.md) · [← Conformidad](./conformidad.md) · [Confusor →](./confusor.md)
+[↑ Glosario](../../README.md) · [← Conformidad](./conformidad.md) · [Confusión de algoritmo →](./confusion-de-algoritmo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Conformidad](./conformidad.md) · [Confusor →](./confusor.md)
+[↑ Glosario](../../README.md) · [← Conformidad](./conformidad.md) · [Confusión de algoritmo →](./confusion-de-algoritmo.md)

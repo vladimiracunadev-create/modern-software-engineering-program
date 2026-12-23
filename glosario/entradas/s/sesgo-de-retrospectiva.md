@@ -51,7 +51,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md), [SE-P44-C011](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c011-taller-conducir-una-revision-de-decision-dificil/README.md).
+[SE-P41-C015](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c015-taller-diagnosticar-con-telemetria-incompleta/README.md), [SE-P44-C011](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c011-taller-conducir-una-revision-de-decision-dificil/README.md).
 
 ## Sinónimos y traducción
 

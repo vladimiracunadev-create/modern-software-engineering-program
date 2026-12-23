@@ -1,6 +1,6 @@
 # Ruta vertical
 
-[↑ Glosario](../../README.md) · [← Ruta crítica](./ruta-critica.md) · [Rutina de interrupción →](./rutina-de-interrupcion.md)
+[↑ Glosario](../../README.md) · [← Ruta de escalada](./ruta-de-escalada.md) · [Rutina de interrupción →](./rutina-de-interrupcion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ruta crítica](./ruta-critica.md) · [Rutina de interrupción →](./rutina-de-interrupcion.md)
+[↑ Glosario](../../README.md) · [← Ruta de escalada](./ruta-de-escalada.md) · [Rutina de interrupción →](./rutina-de-interrupcion.md)

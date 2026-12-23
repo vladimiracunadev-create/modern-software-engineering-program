@@ -1,6 +1,6 @@
 # Controlador
 
-[↑ Glosario](../../README.md) · [← Control aparente](./control-aparente.md) · [Convalidación →](./convalidacion.md)
+[↑ Glosario](../../README.md) · [← Control de acceso roto](./control-de-acceso-roto.md) · [Convalidación →](./convalidacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
 
@@ -68,4 +68,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Control aparente](./control-aparente.md) · [Convalidación →](./convalidacion.md)
+[↑ Glosario](../../README.md) · [← Control de acceso roto](./control-de-acceso-roto.md) · [Convalidación →](./convalidacion.md)

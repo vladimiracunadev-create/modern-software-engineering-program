@@ -1,6 +1,6 @@
 # Búsqueda lineal y binaria
 
-[↑ Glosario](../../README.md) · [← Business Architect](./business-architect.md) · [Búsqueda por contenido →](./busqueda-por-contenido.md)
+[↑ Glosario](../../README.md) · [← Búsqueda](./busqueda.md) · [Búsqueda por contenido →](./busqueda-por-contenido.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Índice](../i/indice.md), [Región](../r/region.md), [Secuencia](../s/secuencia.md), [Contrato de comparación](../c/contrato-de-comparacion.md), [Estabilidad](../e/estabilidad.md), [Familias de ordenamiento](../f/familias-de-ordenamiento.md).
+- **Ver también:** [Búsqueda](./busqueda.md), [Índice](../i/indice.md), [Región](../r/region.md), [Secuencia](../s/secuencia.md), [Contrato de comparación](../c/contrato-de-comparacion.md), [Estabilidad](../e/estabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Business Architect](./business-architect.md) · [Búsqueda por contenido →](./busqueda-por-contenido.md)
+[↑ Glosario](../../README.md) · [← Búsqueda](./busqueda.md) · [Búsqueda por contenido →](./busqueda-por-contenido.md)

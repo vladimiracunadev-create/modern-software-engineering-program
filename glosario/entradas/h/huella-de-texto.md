@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C008](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c008-contribucion-gobernanza-y-comunidades-abiertas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Huella](./huella.md), [Copyleft](../c/copyleft.md), [Dependencia transitiva](../d/dependencia-transitiva.md), [Expresión de licencia](../e/expresion-de-licencia.md), [Licencia de software](../l/licencia-de-software.md).
+- **Ver también:** [Huella](./huella.md), [Resumen](../r/resumen.md), [Copyleft](../c/copyleft.md), [Dependencia transitiva](../d/dependencia-transitiva.md), [Expresión de licencia](../e/expresion-de-licencia.md), [Licencia de software](../l/licencia-de-software.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

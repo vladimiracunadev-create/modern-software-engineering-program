@@ -1,6 +1,6 @@
 # Invariante del flujo
 
-[↑ Glosario](../../README.md) · [← Invariante de migración](./invariante-de-migracion.md) · [Invariantes alrededor de transiciones →](./invariantes-alrededor-de-transiciones.md)
+[↑ Glosario](../../README.md) · [← Invariante de migración](./invariante-de-migracion.md) · [Invariante no local →](./invariante-no-local.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Invariante de migración](./invariante-de-migracion.md) · [Invariantes alrededor de transiciones →](./invariantes-alrededor-de-transiciones.md)
+[↑ Glosario](../../README.md) · [← Invariante de migración](./invariante-de-migracion.md) · [Invariante no local →](./invariante-no-local.md)

@@ -1,6 +1,6 @@
 # Recomendación condicionada
 
-[↑ Glosario](../../README.md) · [← Rechazo implícito](./rechazo-implicito.md) · [Recomposición →](./recomposicion.md)
+[↑ Glosario](../../README.md) · [← Recolector cíclico](./recolector-ciclico.md) · [Recomposición →](./recomposicion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Rechazo implícito](./rechazo-implicito.md) · [Recomposición →](./recomposicion.md)
+[↑ Glosario](../../README.md) · [← Recolector cíclico](./recolector-ciclico.md) · [Recomposición →](./recomposicion.md)

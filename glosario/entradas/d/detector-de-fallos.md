@@ -38,7 +38,7 @@ Un servicio envía latidos cada segundo. Con *T* = 2 s detecta una caída real e
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P32-C004](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c004-tiempo-relojes-y-orden-parcial/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Componente](../c/componente.md), [Fallo parcial](../f/fallo-parcial.md), [Modelo de fallos](../m/modelo-de-fallos.md), [Presupuesto de reintentos](../p/presupuesto-de-reintentos.md), [Tiempo agotado ambiguo](../t/tiempo-agotado-ambiguo.md).
+- **Ver también:** [Componente](../c/componente.md), [Latido](../l/latido.md), [Fallo parcial](../f/fallo-parcial.md), [Modelo de fallos](../m/modelo-de-fallos.md), [Presupuesto de reintentos](../p/presupuesto-de-reintentos.md), [Tiempo agotado ambiguo](../t/tiempo-agotado-ambiguo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

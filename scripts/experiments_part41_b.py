@@ -1,8 +1,8 @@
-"""Experimentos sintéticos y sondas reales de las clases SE-P41-C007 a SE-P41-C012 (guardias, incidentes, recuperación).
+"""Experimentos sintéticos y sondas reales de las clases SE-P41-C007 a SE-P41-C016 (guardias, incidentes, recuperación).
 
 Biblioteca estándar, semillas fijas y tiempo virtual. Los incidentes, las personas y los sistemas son
 construcciones del autor. La única medición real es la de SE-P41-C010 (copias de SQLite en un directorio
-temporal) y las sondas de plataforma de SE-P41-C012. ``python scripts/experiments_part41_b.py`` imprime JSON.
+temporal) y las sondas de plataforma de SE-P41-C016. ``python scripts/experiments_part41_b.py`` imprime JSON.
 """
 from __future__ import annotations
 
@@ -543,7 +543,7 @@ def e430_dependencias() -> dict:
     return {"filas": rows, "componentes": len(DR_GRAPH)}
 
 
-# ---------------------------------------------------------------- SE-P41-C011
+# ---------------------------------------------------------------- SE-P41-C015
 FAULTS = ["certificado vencido", "base saturada", "cola atrasada", "despliegue defectuoso", "caché fría", "DNS inestable", "disco lleno", "dependencia externa caída", "fuga de memoria", "límite de cuota"]
 SIGNALS = ["errores 5xx", "latencia p99", "conexiones a la base", "profundidad de la cola", "reinicios de contenedores", "fallos de resolución", "uso de disco", "errores de TLS", "tasa de aciertos de caché", "memoria del proceso", "errores 429", "versión desplegada"]
 MATRIX = [
@@ -624,7 +624,7 @@ def e431_perdida(seed: int = 4312) -> dict:
     return {"filas": rows}
 
 
-# ---------------------------------------------------------------- SE-P41-C012
+# ---------------------------------------------------------------- SE-P41-C016
 def _package(rng: random.Random) -> dict:
     return {
         "servicios": ["entregas-api", "trabajadores"],

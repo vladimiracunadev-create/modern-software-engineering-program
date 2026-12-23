@@ -48,7 +48,7 @@ El estado no es la realidad: sin comparación con ella, no se sabe si sigue sien
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Atributo](../a/atributo.md), [Objeto](../o/objeto.md), [Recurso](../r/recurso.md), [Registro](../r/registro.md), [ABI](../a/abi.md), [Arquitectura](../a/arquitectura.md).
+- **Ver también:** [Atributo](../a/atributo.md), [Historia](../h/historia.md), [Objeto](../o/objeto.md), [Recurso](../r/recurso.md), [ABI](../a/abi.md), [Arquitectura](../a/arquitectura.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -59,7 +59,7 @@ El estado no es la realidad: sin comparación con ella, no se sabe si sigue sien
 - [SE-P04-C009 — Modelado de estado, transiciones y eventos](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c009-modelado-de-estado-transiciones-y-eventos/README.md) — [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md), Pensamiento computacional y resolución de problemas.
 - [SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
 
-**También se usa en** (452 clases más lo mencionan; las que más):
+**También se usa en** (469 clases más lo mencionan; las que más):
 
 [SE-P13-C005](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c005-maquinas-de-estado-y-model-checking-introductorio/README.md), [SE-P40-C006](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c006-infraestructura-como-codigo-en-pipeline/README.md), [SE-P37-C009](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c009-verificacion-formal-y-model-checking-tla-spark-y-alloy/README.md), [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md), [SE-P14-C004](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c004-estados-vacios-carga-error-y-recuperacion/README.md), [SE-P19-C015](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c015-taller-construir-un-flujo-web-resiliente/README.md), [SE-P34-C004](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c004-suscripciones-ciclos-de-facturacion-y-dunning/README.md), [SE-P21-C005](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c005-permisos-sensores-y-capacidades-del-dispositivo/README.md).
 

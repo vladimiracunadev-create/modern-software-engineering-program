@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P18-C003](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c003-configuracion-flags-archivos-y-precedencia/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Tubería](../t/tuberia.md), [Valor](../v/valor.md), [Código de salida](../c/codigo-de-salida.md), [Fallo permanente](../f/fallo-permanente.md), [Fallo temporal](../f/fallo-temporal.md), [Mensaje accionable](../m/mensaje-accionable.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Tubería](../t/tuberia.md), [Valor](../v/valor.md), [Código de salida](../c/codigo-de-salida.md), [Fallo permanente](../f/fallo-permanente.md), [Fallo temporal](../f/fallo-temporal.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

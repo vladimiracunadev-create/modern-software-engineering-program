@@ -1,6 +1,6 @@
 # Muestreo de cola
 
-[↑ Glosario](../../README.md) · [← Muestreo de auditoría](./muestreo-de-auditoria.md) · [Muestreo y saturación →](./muestreo-y-saturacion.md)
+[↑ Glosario](../../README.md) · [← Muestreo de cabeza](./muestreo-de-cabeza.md) · [Muestreo selectivo →](./muestreo-selectivo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md)
 
@@ -9,6 +9,10 @@
 Decisión de conservar una traza tomada después de que termina, a la vista de su resultado.
 
 Definición de trabajo de [SE-P41-C004 — Trazas distribuidas y contexto](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P41-C011 — OpenTelemetry en la práctica](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-opentelemetry-en-la-practica/README.md): Decisión de guardar o descartar una traza cuando ya se conocen todos sus spans.
 
 ## Por qué importa
 
@@ -19,6 +23,10 @@ La clase donde se define, [SE-P41-C004 — Trazas distribuidas y contexto](../..
 Según [SE-P41-C004 — Trazas distribuidas y contexto](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md):
 
 Guardar todas las trazas es caro. El **muestreo de cabeza** decide al empezar la petición, por ejemplo con probabilidad del 1 %, y es barato porque no retiene nada; descarta por igual lo normal y lo interesante. El **muestreo de cola** decide cuando la traza termina, a la vista de su duración y su estado: se conservan todas las que tuvieron error o fueron lentas, y una fracción del resto. Cuesta más: hay que mantener en memoria todos los spans de las trazas en curso (aproximadamente la tasa de llegada por la duración de la espera y por los spans de cada traza) y, sobre todo, hay que enrutar todos los spans de una traza al mismo recolector.
+
+Según [SE-P41-C011 — OpenTelemetry en la práctica](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-opentelemetry-en-la-practica/README.md):
+
+El muestreo de **cabeza** decide al crear el span raíz, antes de saber qué ocurrirá: barato y sin estado, pero ciego al resultado, de modo que descarta con la misma probabilidad los errores y los éxitos. La decisión viaja en la bandera de `traceparent` y las demás partes la respetan (un muestreador «basado en el padre»). El muestreo de **cola** decide cuando la traza terminó, con todos los spans a la vista, y puede conservar todo error y toda traza lenta. Su costo es doble: hay que retener los spans en memoria hasta decidir, y todos los spans de una traza deben llegar al **mismo** recolector; si el tráfico se reparte al azar entre varios recolectores, cada uno ve un fragmento y decide con información parcial.
 
 ## Ejemplo
 
@@ -32,6 +40,7 @@ Errores que las clases asocian con este término (síntoma → causa → correcc
 
 - **El error del cliente no tiene traza** — causa: muestreo de cabeza descartó la petición. Corrección: muestreo de cola o regla por estado y duración. ([SE-P41-C004](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md))
 - **El muestreo de cola decide mal** — causa: los spans de una traza llegan a recolectores distintos. Corrección: enrutar por hash del identificador de traza. ([SE-P41-C004](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md))
+- **Los errores raros nunca aparecen** — causa: muestreo de cabeza ciego al resultado. Corrección: muestreo de cola que conserve errores y lentitudes. ([SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-opentelemetry-en-la-practica/README.md))
 
 ## Límites y cuándo no aplica
 
@@ -42,7 +51,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P41-C002](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c002-logs-estructurados-y-correlacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Resultado](../r/resultado.md), [Traza](../t/traza.md), [Vista](../v/vista.md), [Contexto de traza](../c/contexto-de-traza.md), [Muestreo](./muestreo.md), [Propagación de contexto](../p/propagacion-de-contexto.md).
+- **Ver también:** [Resultado](../r/resultado.md), [Span](../s/span.md), [Traza](../t/traza.md), [Vista](../v/vista.md), [Contexto de traza](../c/contexto-de-traza.md), [Enlace de span](../e/enlace-de-span.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -50,6 +59,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-P41-C004 — Trazas distribuidas y contexto](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c004-trazas-distribuidas-y-contexto/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
+- [SE-P41-C011 — OpenTelemetry en la práctica](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-opentelemetry-en-la-practica/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 
 ## Sinónimos y traducción
 
@@ -67,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Muestreo de auditoría](./muestreo-de-auditoria.md) · [Muestreo y saturación →](./muestreo-y-saturacion.md)
+[↑ Glosario](../../README.md) · [← Muestreo de cabeza](./muestreo-de-cabeza.md) · [Muestreo selectivo →](./muestreo-selectivo.md)

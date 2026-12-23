@@ -1,6 +1,6 @@
 # LCOM4
 
-[↑ Glosario](../../README.md) · [← Latencia de un evento](./latencia-de-un-evento.md) · [Lead time →](./lead-time.md)
+[↑ Glosario](../../README.md) · [← Latido](./latido.md) · [Lead time →](./lead-time.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md)
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Latencia de un evento](./latencia-de-un-evento.md) · [Lead time →](./lead-time.md)
+[↑ Glosario](../../README.md) · [← Latido](./latido.md) · [Lead time →](./lead-time.md)

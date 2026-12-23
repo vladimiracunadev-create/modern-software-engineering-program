@@ -1,6 +1,6 @@
 # Unión etiquetada
 
-[↑ Glosario](../../README.md) · [← Unificación](./unificacion.md) · [Unión puntual en el tiempo →](./union-puntual-en-el-tiempo.md)
+[↑ Glosario](../../README.md) · [← Unión de tipos](./union-de-tipos.md) · [Unión por bucles anidados →](./union-por-bucles-anidados.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -51,6 +51,10 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-P14-C004 — Estados vacíos, carga, error y recuperación](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c004-estados-vacios-carga-error-y-recuperacion/README.md) — [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md), Experiencia, accesibilidad e internacionalización.
 
+**También se usa en** (1 clases más lo mencionan; las que más):
+
+[SE-P05-C014](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md).
+
 ## Sinónimos y traducción
 
 El programa no registra sinónimos ni traducciones distintas de la forma del título.
@@ -67,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Unificación](./unificacion.md) · [Unión puntual en el tiempo →](./union-puntual-en-el-tiempo.md)
+[↑ Glosario](../../README.md) · [← Unión de tipos](./union-de-tipos.md) · [Unión por bucles anidados →](./union-por-bucles-anidados.md)

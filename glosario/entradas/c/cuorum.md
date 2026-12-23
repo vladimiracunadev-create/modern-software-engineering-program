@@ -50,7 +50,7 @@ Con N = 3, una escritura llega a las réplicas A y B (W = 2) mientras C está at
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md), [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md).
+[SE-P32-C009](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/README.md), [SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md).
 
 **Aparece en los casos de estudio:** [Amazon](../../../casos/exito/amazon.md).
 

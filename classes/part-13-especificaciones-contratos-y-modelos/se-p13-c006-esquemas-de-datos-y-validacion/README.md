@@ -287,7 +287,7 @@ Se ejecutaron tres experimentos con datos sintéticos en Windows y Ubuntu (WSL2)
 - **[regla entre campos](../../../glosario/entradas/r/regla-entre-campos.md):** condición que relaciona el valor de dos o más campos y que un esquema de forma no expresa.
 - **[retroceso catastrófico](../../../glosario/entradas/r/retroceso-catastrofico.md):** crecimiento exponencial del tiempo de una expresión regular al explorar divisiones alternativas de una entrada.
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Esquema abierto](../../../glosario/entradas/e/esquema-abierto.md) · [Esquema cerrado](../../../glosario/entradas/e/esquema-cerrado.md) · [Esquema de datos](../../../glosario/entradas/e/esquema-de-datos.md) · [Regla entre campos](../../../glosario/entradas/r/regla-entre-campos.md) · [Retroceso catastrófico](../../../glosario/entradas/r/retroceso-catastrofico.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Esquema abierto](../../../glosario/entradas/e/esquema-abierto.md) · [Esquema cerrado](../../../glosario/entradas/e/esquema-cerrado.md) · [Esquema de datos](../../../glosario/entradas/e/esquema-de-datos.md) · [Regla entre campos](../../../glosario/entradas/r/regla-entre-campos.md) · [Retroceso catastrófico](../../../glosario/entradas/r/retroceso-catastrofico.md) · [Validar en la frontera](../../../glosario/entradas/v/validar-en-la-frontera.md).
 
 ---
 

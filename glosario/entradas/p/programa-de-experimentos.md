@@ -1,6 +1,6 @@
 # Programa de experimentos
 
-[↑ Glosario](../../README.md) · [← Profundidad](./profundidad.md) · [Progreso →](./progreso.md)
+[↑ Glosario](../../README.md) · [← Profundidad](./profundidad.md) · [Programación defensiva →](./programacion-defensiva.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Profundidad](./profundidad.md) · [Progreso →](./progreso.md)
+[↑ Glosario](../../README.md) · [← Profundidad](./profundidad.md) · [Programación defensiva →](./programacion-defensiva.md)

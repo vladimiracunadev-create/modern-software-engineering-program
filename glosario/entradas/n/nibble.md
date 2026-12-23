@@ -1,6 +1,6 @@
 # Nibble
 
-[↑ Glosario](../../README.md) · [← Negociación por intereses](./negociacion-por-intereses.md) · [NISQ →](./nisq.md)
+[↑ Glosario](../../README.md) · [← NFC y NFD](./nfc-y-nfd.md) · [NISQ →](./nisq.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Negociación por intereses](./negociacion-por-intereses.md) · [NISQ →](./nisq.md)
+[↑ Glosario](../../README.md) · [← NFC y NFD](./nfc-y-nfd.md) · [NISQ →](./nisq.md)

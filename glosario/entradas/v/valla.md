@@ -1,6 +1,6 @@
 # Valla
 
-[↑ Glosario](../../README.md) · [← Validador de subida](./validador-de-subida.md) · [Valor →](./valor.md)
+[↑ Glosario](../../README.md) · [← Validar en la frontera](./validar-en-la-frontera.md) · [Valor →](./valor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Validador de subida](./validador-de-subida.md) · [Valor →](./valor.md)
+[↑ Glosario](../../README.md) · [← Validar en la frontera](./validar-en-la-frontera.md) · [Valor →](./valor.md)

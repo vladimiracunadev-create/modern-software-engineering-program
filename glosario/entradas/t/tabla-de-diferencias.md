@@ -1,6 +1,6 @@
 # Tabla de diferencias
 
-[↑ Glosario](../../README.md) · [← Tabla amenaza-mecanismo-prueba](./tabla-amenaza-mecanismo-prueba.md) · [Tablas de decisión →](./tablas-de-decision.md)
+[↑ Glosario](../../README.md) · [← Tabla amenaza-mecanismo-prueba](./tabla-amenaza-mecanismo-prueba.md) · [Tabla hash →](./tabla-hash.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md)
 
@@ -54,7 +54,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-P05-C011](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes/README.md), [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md), [SE-P35-C007](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c007-dobles-virtualizacion-y-entornos-de-prueba/README.md).
+[SE-P05-C016](../../../classes/part-05-fundamentos-de-programacion/se-p05-c016-taller-transferir-una-solucion-entre-lenguajes/README.md), [SE-P21-C011](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c011-taller-adaptar-un-producto-a-dos-plataformas/README.md), [SE-P35-C007](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c007-dobles-virtualizacion-y-entornos-de-prueba/README.md).
 
 ## Sinónimos y traducción
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tabla amenaza-mecanismo-prueba](./tabla-amenaza-mecanismo-prueba.md) · [Tablas de decisión →](./tablas-de-decision.md)
+[↑ Glosario](../../README.md) · [← Tabla amenaza-mecanismo-prueba](./tabla-amenaza-mecanismo-prueba.md) · [Tabla hash →](./tabla-hash.md)

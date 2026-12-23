@@ -1,6 +1,6 @@
 # AST
 
-[↑ Glosario](../../README.md) · [← ASIL](./asil.md) · [ATDD →](./atdd.md)
+[↑ Glosario](../../README.md) · [← Asociativa](./asociativa.md) · [ATDD →](./atdd.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← ASIL](./asil.md) · [ATDD →](./atdd.md)
+[↑ Glosario](../../README.md) · [← Asociativa](./asociativa.md) · [ATDD →](./atdd.md)

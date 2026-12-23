@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P24-C003](../../../classes/part-24-software-especializado-y-dominios/se-p24-c003-machine-learning-como-componente-de-producto/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estado](../e/estado.md), [Bucle de juego](../b/bucle-de-juego.md), [Determinismo](../d/determinismo.md), [Espiral de la muerte](../e/espiral-de-la-muerte.md), [Túnel](../t/tunel.md).
+- **Ver también:** [Tiempo real](../t/tiempo-real.md), [Estado](../e/estado.md), [Bucle de juego](../b/bucle-de-juego.md), [Determinismo](../d/determinismo.md), [Espiral de la muerte](../e/espiral-de-la-muerte.md), [Túnel](../t/tunel.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

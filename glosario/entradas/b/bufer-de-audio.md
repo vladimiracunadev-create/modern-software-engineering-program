@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P24-C004](../../../classes/part-24-software-especializado-y-dominios/se-p24-c004-videojuegos-loops-entidades-y-simulacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dispositivo](../d/dispositivo.md), [Latencia](../l/latencia.md), [Aliasing](../a/aliasing.md), [Presupuesto de fotograma](../p/presupuesto-de-fotograma.md), [Reproyección](../r/reproyeccion.md), [Subcarga](../s/subcarga.md).
+- **Ver también:** [Dispositivo](../d/dispositivo.md), [Latencia](../l/latencia.md), [Muestra](../m/muestra.md), [Aliasing](../a/aliasing.md), [Presupuesto de fotograma](../p/presupuesto-de-fotograma.md), [Reproyección](../r/reproyeccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

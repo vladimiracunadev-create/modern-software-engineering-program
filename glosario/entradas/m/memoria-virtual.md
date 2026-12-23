@@ -1,6 +1,6 @@
 # Memoria virtual
 
-[↑ Glosario](../../README.md) · [← Memoria persistente](./memoria-persistente.md) · [Menor privilegio →](./menor-privilegio.md)
+[↑ Glosario](../../README.md) · [← Memoria persistente](./memoria-persistente.md) · [Memtabla →](./memtabla.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -71,4 +71,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Memoria persistente](./memoria-persistente.md) · [Menor privilegio →](./menor-privilegio.md)
+[↑ Glosario](../../README.md) · [← Memoria persistente](./memoria-persistente.md) · [Memtabla →](./memtabla.md)

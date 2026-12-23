@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Lenguajes, protocolos, formatos y herramientas concretas. 14 conceptos.
+Lenguajes, protocolos, formatos y herramientas concretas. 15 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el nombre o una variante contiene una tecnología o herramienta conocida. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -17,7 +17,7 @@ Criterio de pertenencia (determinista y reproducible): el nombre o una variante 
 
 ## C
 
-- [CLI](../entradas/c/cli.md) — sigla · apoyo · [SE-P05-C012](../../classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada/README.md). Interfaz consumida mediante argumentos y streams.
+- [CLI](../entradas/c/cli.md) — sigla · apoyo · [SE-P05-C017](../../classes/part-05-fundamentos-de-programacion/se-p05-c017-proyecto-herramienta-de-linea-de-comandos-probada/README.md). Interfaz consumida mediante argumentos y streams.
 
 ## E
 
@@ -47,6 +47,7 @@ Criterio de pertenencia (determinista y reproducible): el nombre o una variante 
 ## R
 
 - [ReAct](../entradas/r/react.md) — concepto · apoyo · [SE-P49-C004](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c004-react-plan-and-execute-y-reflexion/README.md). Bucle donde el modelo razona, actúa con una herramienta y observa el resultado antes de la siguiente vuelta.
+- [Reasignación de DNS](../entradas/r/reasignacion-de-dns.md) — concepto · apoyo · [SE-P38-C011](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md). Técnica por la que un nombre devuelve una dirección pública al comprobarlo y una privada al conectarse.
 
 ## S
 

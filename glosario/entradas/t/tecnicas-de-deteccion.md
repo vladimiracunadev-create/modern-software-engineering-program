@@ -43,7 +43,7 @@ Las técnicas formales exigen que los requisitos se expresen como condiciones de
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C009](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Tipo](./tipo.md), [Ambigüedad](../a/ambiguedad.md), [Contradicción](../c/contradiccion.md), [Incompletitud](../i/incompletitud.md), [Resolución](../r/resolucion.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Tipo](./tipo.md), [Ambigüedad](../a/ambiguedad.md), [Contradicción](../c/contradiccion.md), [Incompletitud](../i/incompletitud.md), [Resolución](../r/resolucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

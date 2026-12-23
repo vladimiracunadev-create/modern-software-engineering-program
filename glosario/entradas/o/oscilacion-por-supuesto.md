@@ -1,6 +1,6 @@
 # Oscilación por supuesto
 
-[↑ Glosario](../../README.md) · [← Orquestador de caos](./orquestador-de-caos.md) · [Outbox transaccional →](./outbox-transaccional.md)
+[↑ Glosario](../../README.md) · [← Orquestador de caos](./orquestador-de-caos.md) · [Outbox →](./outbox.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Orquestador de caos](./orquestador-de-caos.md) · [Outbox transaccional →](./outbox-transaccional.md)
+[↑ Glosario](../../README.md) · [← Orquestador de caos](./orquestador-de-caos.md) · [Outbox →](./outbox.md)

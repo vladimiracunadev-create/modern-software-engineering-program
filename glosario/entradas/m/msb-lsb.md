@@ -1,6 +1,6 @@
 # MSB/LSB
 
-[↑ Glosario](../../README.md) · [← MRR](./mrr.md) · [MTU →](./mtu.md)
+[↑ Glosario](../../README.md) · [← MRR](./mrr.md) · [MTTC →](./mttc.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -57,4 +57,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← MRR](./mrr.md) · [MTU →](./mtu.md)
+[↑ Glosario](../../README.md) · [← MRR](./mrr.md) · [MTTC →](./mttc.md)

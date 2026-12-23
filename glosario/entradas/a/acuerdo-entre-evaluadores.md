@@ -1,6 +1,6 @@
 # Acuerdo entre evaluadores
 
-[↑ Glosario](../../README.md) · [← Actualización y rollback](./actualizacion-y-rollback.md) · [Acuse →](./acuse.md)
+[↑ Glosario](../../README.md) · [← Acuerdo de compromiso](./acuerdo-de-compromiso.md) · [Acuse →](./acuse.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Actualización y rollback](./actualizacion-y-rollback.md) · [Acuse →](./acuse.md)
+[↑ Glosario](../../README.md) · [← Acuerdo de compromiso](./acuerdo-de-compromiso.md) · [Acuse →](./acuse.md)

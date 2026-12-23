@@ -41,7 +41,7 @@ No resuelve la invalidación: saber cuándo un dato cacheado dejó de ser válid
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P19-C008](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c008-seguridad-del-navegador-y-politicas-de-contenido/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Regla](../r/regla.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Huella de contenido](../h/huella-de-contenido.md), [Service worker](../s/service-worker.md), [Última escritura gana](../u/ultima-escritura-gana.md).
+- **Ver también:** [Caché](../c/cache.md), [Regla](../r/regla.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Huella de contenido](../h/huella-de-contenido.md), [Service worker](../s/service-worker.md), [Última escritura gana](../u/ultima-escritura-gana.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

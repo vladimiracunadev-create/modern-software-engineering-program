@@ -47,7 +47,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P23-C006](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c006-contenedores-microvm-y-sandboxes/README.md), [SE-P23-C007](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c007-hardware-seguro-tee-y-atestacion/README.md), [SE-P33-C005](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/README.md), [SE-P38-C002](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c002-identidad-autenticacion-y-sesiones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Flujo](../f/flujo.md), [Regla](../r/regla.md), [Servicio](./servicio.md), [Zona](../z/zona.md), [Audiencia](../a/audiencia.md), [Confianza cero](../c/confianza-cero.md).
+- **Ver también:** [División](../d/division.md), [Flujo](../f/flujo.md), [Regla](../r/regla.md), [Servicio](./servicio.md), [Audiencia](../a/audiencia.md), [Confianza cero](../c/confianza-cero.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

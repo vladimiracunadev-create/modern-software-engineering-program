@@ -1,7 +1,7 @@
 # Parte 5 — Fundamentos de programación
 
 <!-- visual-bloque:inicio -->
-![Mapa del bloque 05: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-05.svg)
+![Mapa del bloque 05: 17 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-05.svg)
 <!-- visual-bloque:fin -->
 
 Programar no es traducir frases a sintaxis. Es construir un sistema de valores, decisiones y efectos que mantenga el contrato del problema ante entradas normales, límites y fallos. Esta parte implementa la especificación del modelo de decisión diagnóstica como una **CLI diagnóstica**, una herramienta de línea de comandos que recomienda la siguiente prueba autorizada y explica su decisión.
@@ -39,6 +39,8 @@ códigos de salida. Las quince pruebas del laboratorio se ejecutaron en ambas pl
 Rust no se compiló y todo lo dicho sobre Rust es lectura de su documentación. Las cinco pruebas añadidas y el refactor se verificaron en copias temporales y no
 forman parte del laboratorio publicado. No se construyó ni publicó el paquete, no se probó macOS y los tiempos son de un equipo concreto. Los nombres de usuario,
 equipo y rutas locales se omiten. Cada clase termina con un puente hacia el trabajo con agentes.
+
+Las clases `SE-P05-C011` a `SE-P05-C015` añaden experimentos propios en `scripts/experiments_part05_amp.py` (`python scripts/experiments_part05_amp.py {memoria|depuracion|texto|tipos|concurrencia|todo}`): datos sintéticos, semillas fijas y recuentos lógicos idénticos en Windows (CPython 3.12.9) y en Ubuntu bajo WSL (CPython 3.12.3); las cifras de cada clase se copian de esa ejecución y sus supuestos son del autor, no mediciones de sistemas reales.
 
 ## Guía razonada clase por clase
 
@@ -143,7 +145,29 @@ archivos. Una prueba sustituye el adaptador y confirma dirección de dependencia
 fronteras estables, `SE-P05-C009` puede diseñar ejemplos antes del cambio y convertirlos en
 protección contra regresiones.
 
-### Bloque 3 — Proteger cambio y transferir comprensión
+### Bloque 3 — Ampliación profesional
+
+#### SE-P05-C011 — Memoria, referencias y ciclo de vida de los valores
+
+La clase existe para que dejes de pensar que una variable «contiene» un valor y empieces a pensar que un nombre *apunta* a un objeto que otros nombres, listas y funciones también pueden alcanzar. Debes poder predecir cuándo un cambio hecho por un nombre aparece por otro, cuándo una copia es independiente y cuándo no, y por qué un objeto sigue ocupando memoria cuando ya «lo borraste». `SE-P05-C012` continúa con **Depuración y programación defensiva**.
+
+#### SE-P05-C012 — Depuración y programación defensiva
+
+La clase existe para que depurar deje de ser «probar cosas hasta que funcione» y pase a ser un método: reproducir, acotar, formular una hipótesis que pueda refutarse, comprobarla y dejar una prueba que impida el regreso. `SE-P05-C013` continúa con **Texto, expresiones regulares, fechas y zonas horarias**.
+
+#### SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias
+
+La clase existe para que trates el texto y el tiempo como datos con reglas propias y no como cadenas y números sin más. Debes poder explicar por qué dos textos que se ven idénticos no son iguales, escribir una expresión regular cuyo costo no explote con una entrada hostil, y representar un instante de modo que nadie tenga que adivinar su zona horaria. `SE-P05-C014` continúa con **Tipos algebraicos y genéricos**.
+
+#### SE-P05-C014 — Tipos algebraicos y genéricos
+
+La clase existe para que diseñes tipos que no puedan representar estados imposibles. Debes poder distinguir un tipo producto («esto y esto y esto») de un tipo suma («esto o esto o esto»), modelar con una suma lo que hoy modelas con banderas, usar `match` de forma exhaustiva y entender qué garantizan y qué no garantizan las anotaciones genéricas de Python, que no se comprueban al ejecutar. `SE-P05-C015` continúa con **Concurrencia elemental**.
+
+#### SE-P05-C015 — Concurrencia elemental
+
+La clase existe para que razones sobre programas con varias líneas de ejecución sin depender de «lo probé y funcionó». `SE-P05-C016` continúa con **Taller: transferir una solución entre lenguajes**.
+
+### Bloque 4 — Proteger cambio y transferir comprensión
 
 #### SE-P05-C009 — Pruebas tempranas y diseño por ejemplos
 
@@ -168,7 +192,7 @@ cada cambio mejora una tarea futura. También conserva una versión donde el ref
 rompe semántica para explicar el límite. `SE-P05-C011` comprueba si la comprensión sobrevive
 al cambiar de lenguaje.
 
-#### SE-P05-C011 — Taller: transferir una solución entre lenguajes
+#### SE-P05-C016 — Taller: transferir una solución entre lenguajes
 
 Traducir palabra por palabra conserva sintaxis aparente y puede cambiar ownership,
 errores, enteros o colecciones. El taller fija primero el contrato observable de
@@ -178,9 +202,9 @@ costos de adaptación.
 Las mismas fixtures deben producir resultados equivalentes, pero no se exige arquitectura
 idéntica. El estudiante explica cada diferencia y evita benchmarks sin control. La
 experiencia revela qué decisiones pertenecen al problema y cuáles al lenguaje;
-`SE-P05-C012` reúne esas decisiones en una CLI entregable.
+`SE-P05-C017` reúne esas decisiones en una CLI entregable.
 
-#### SE-P05-C012 — Proyecto: herramienta de línea de comandos probada
+#### SE-P05-C017 — Proyecto: herramienta de línea de comandos probada
 
 El proyecto integra dominio, adaptadores, configuración, serialización, errores y
 pruebas en una CLI que otra persona puede instalar y comprender. Salida de datos y
@@ -206,8 +230,13 @@ semántica, no familiaridad.
 | [SE-P05-C008](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c008-modulos-interfaces-y-separacion-de-responsabilidades/) | Módulos, interfaces y separación de responsabilidades | Separa dominio, adaptadores y CLI |
 | [SE-P05-C009](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c009-pruebas-tempranas-y-diseno-por-ejemplos/) | Pruebas tempranas y diseño por ejemplos | Diseña por ejemplos y regresiones |
 | [SE-P05-C010](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c010-legibilidad-nombres-y-mantenimiento-basico/) | Legibilidad, nombres y mantenimiento básico | Refactoriza conservando intención |
-| [SE-P05-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes/) | Taller: transferir una solución entre lenguajes | Contrasta semántica Python/Rust |
-| [SE-P05-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada/) | Proyecto: herramienta de línea de comandos probada | Entrega una CLI probada y explicable |
+| [SE-P05-C011](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores/) | Memoria, referencias y ciclo de vida de los valores | Entrega `memoria-log.md` con las predicciones, la salida del experimento, los diagramas y una regla de copia para la CLI diagnóstica |
+| [SE-P05-C012](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c012-depuracion-y-programacion-defensiva/) | Depuración y programación defensiva | Entrega `depuracion-log.md` con una depuración reproducida de principio a fin, la tabla de pasos de bisección, las dos tuberías con sus recuentos, la política de cada frontera y una prueba de regresión que falla antes de tu corrección |
+| [SE-P05-C013](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/) | Texto, expresiones regulares, fechas y zonas horarias | Entrega `texto-fechas-log.md` con las predicciones, la tabla de pasos con el modelo propio, la regla de normalización, los patrones revisados con su peor caso, la política de fechas y las pruebas de las dos madrugadas |
+| [SE-P05-C014](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/) | Tipos algebraicos y genéricos | Entrega `tipos-log.md` con la enumeración de estados, la reescritura como suma, el `match` exhaustivo, la comparación de eventos mal tratados con `if` y con `match`, y una nota sobre lo que comprobaría un verificador estático |
+| [SE-P05-C015](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental/) | Concurrencia elemental | Entrega `concurrencia-log.md` con las predicciones, la enumeración de órdenes con y sin cerrojo, el modelo de bloqueo con los dos órdenes de tomas, la traza de `asyncio` y la profundidad de la cola, y la política de concurrencia de la CLI diagnóstica |
+| [SE-P05-C016](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c016-taller-transferir-una-solucion-entre-lenguajes/) | Taller: transferir una solución entre lenguajes | Contrasta semántica Python/Rust |
+| [SE-P05-C017](https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/classes/part-05-fundamentos-de-programacion/se-p05-c017-proyecto-herramienta-de-linea-de-comandos-probada/) | Proyecto: herramienta de línea de comandos probada | Entrega una CLI probada y explicable |
 
 ## Hilo pedagógico
 

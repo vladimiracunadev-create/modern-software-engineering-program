@@ -1,6 +1,6 @@
 # Retención legal
 
-[↑ Glosario](../../README.md) · [← Retención bruta y neta](./retencion-bruta-y-neta.md) · [Retención por cohorte →](./retencion-por-cohorte.md)
+[↑ Glosario](../../README.md) · [← Retención escalonada](./retencion-escalonada.md) · [Retención por cohorte →](./retencion-por-cohorte.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md)
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Retención bruta y neta](./retencion-bruta-y-neta.md) · [Retención por cohorte →](./retencion-por-cohorte.md)
+[↑ Glosario](../../README.md) · [← Retención escalonada](./retencion-escalonada.md) · [Retención por cohorte →](./retencion-por-cohorte.md)

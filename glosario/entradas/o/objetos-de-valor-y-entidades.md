@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Atributo](../a/atributo.md), [Resultado](../r/resultado.md), [Valor](../v/valor.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md), [Mensajes y despacho](../m/mensajes-y-despacho.md).
+- **Ver también:** [Atributo](../a/atributo.md), [Identidad](../i/identidad.md), [Resultado](../r/resultado.md), [Valor](../v/valor.md), [Composición frente a herencia](../c/composicion-frente-a-herencia.md), [Encapsulación como protección](../e/encapsulacion-como-proteccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

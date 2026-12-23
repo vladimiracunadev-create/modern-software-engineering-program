@@ -56,9 +56,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 - [SE-P24-C012 — Proyecto: diseño profundo de un dominio elegido](../../../classes/part-24-software-especializado-y-dominios/se-p24-c012-proyecto-diseno-profundo-de-un-dominio-elegido/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
 - [SE-P38-C004 — Validación, codificación y clases de inyección](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c004-validacion-codificacion-y-clases-de-inyeccion/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
-**También se usa en** (1 clases más lo mencionan; las que más):
+**También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md).
+[SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-identidad-federada-saml-y-oidc/README.md), [SE-P38-C016](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md).
 
 ## Sinónimos y traducción
 

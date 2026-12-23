@@ -1,6 +1,6 @@
 # Índice de rejilla
 
-[↑ Glosario](../../README.md) · [← Índice compuesto](./indice-compuesto.md) · [Índice secundario →](./indice-secundario.md)
+[↑ Glosario](../../README.md) · [← Índice compuesto](./indice-compuesto.md) · [Índice invertido →](./indice-invertido.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Índice compuesto](./indice-compuesto.md) · [Índice secundario →](./indice-secundario.md)
+[↑ Glosario](../../README.md) · [← Índice compuesto](./indice-compuesto.md) · [Índice invertido →](./indice-invertido.md)

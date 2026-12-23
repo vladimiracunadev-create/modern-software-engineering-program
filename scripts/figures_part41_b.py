@@ -1,4 +1,4 @@
-"""Figures for SE-P41-C007 to SE-P41-C012 (synthetic data, fixed seeds, virtual time; real probes of SQLite copies and platform on Windows CPython 3.12.9 and Ubuntu/WSL2 3.12.3)."""
+"""Figures for SE-P41-C007 to SE-P41-C016 (synthetic data, fixed seeds, virtual time; real probes of SQLite copies and platform on Windows CPython 3.12.9 and Ubuntu/WSL2 3.12.3)."""
 from __future__ import annotations
 
 from experiments_part41_b import (
@@ -160,7 +160,7 @@ def se430_dependencias() -> Fig:
         note="El RTO de 125 minutos de una tabla de dependencias incompleta es una promesa vacía: el ejercicio encontró un ciclo y añadió 5 minutos a la ruta crítica. Los 12 componentes, sus duraciones y sus dependencias son un ejemplo del autor, no una medición de ningún sistema.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P41-C011
+# ---------------------------------------------------------------- SE-P41-C015
 def se431_ambiguedad() -> Fig:
     r = e431_ambiguedad()
     f = r["filas"]
@@ -197,7 +197,7 @@ def se431_perdida() -> Fig:
         note="Se conserva más de 92 % de las líneas y la tasa de error se ve a la mitad: la pérdida depende de aquello que se mide. La telemetría falla justo cuando el sistema falla, y la ausencia de errores en los registros no prueba que no los haya habido. Los porcentajes de pérdida son supuestos del autor.", note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P41-C012
+# ---------------------------------------------------------------- SE-P41-C016
 def se432_validador() -> Fig:
     r = e432_validador()
     f = r["filas"]
@@ -245,10 +245,10 @@ FIGURES = {
     "se-p41-c010-datos-perdidos-y-rpo.svg": se430_rpo,
     "se-p41-c010-copias-danadas.svg": se430_copias,
     "se-p41-c010-orden-de-restauracion.svg": se430_dependencias,
-    "se-p41-c011-fallas-indistinguibles.svg": se431_ambiguedad,
-    "se-p41-c011-elegir-la-siguiente-observacion.svg": se431_estrategias,
-    "se-p41-c011-telemetria-que-se-pierde.svg": se431_perdida,
-    "se-p41-c012-verificador-de-paquetes.svg": se432_validador,
-    "se-p41-c012-reproducibilidad-entre-sistemas.svg": se432_reproducibilidad,
-    "se-p41-c012-cadena-de-respuesta.svg": se432_cadena,
+    "se-p41-c015-fallas-indistinguibles.svg": se431_ambiguedad,
+    "se-p41-c015-elegir-la-siguiente-observacion.svg": se431_estrategias,
+    "se-p41-c015-telemetria-que-se-pierde.svg": se431_perdida,
+    "se-p41-c016-verificador-de-paquetes.svg": se432_validador,
+    "se-p41-c016-reproducibilidad-entre-sistemas.svg": se432_reproducibilidad,
+    "se-p41-c016-cadena-de-respuesta.svg": se432_cadena,
 }

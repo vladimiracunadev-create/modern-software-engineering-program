@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C007](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c007-dobles-virtualizacion-y-entornos-de-prueba/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Valor por defecto](../v/valor-por-defecto.md), [Función](../f/funcion.md), [Valor](../v/valor.md), [Dependencia del orden](../d/dependencia-del-orden.md), [Determinismo](../d/determinismo.md), [Fixture](../f/fixture.md).
+- **Ver también:** [Valor por defecto](../v/valor-por-defecto.md), [Defecto](../d/defecto.md), [Función](../f/funcion.md), [Valor](../v/valor.md), [Dependencia del orden](../d/dependencia-del-orden.md), [Determinismo](../d/determinismo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

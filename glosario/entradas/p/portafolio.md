@@ -1,6 +1,6 @@
 # Portafolio
 
-[↑ Glosario](../../README.md) · [← Portabilidad](./portabilidad.md) · [Portal documental →](./portal-documental.md)
+[↑ Glosario](../../README.md) · [← Portador](./portador.md) · [Portal documental →](./portal-documental.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Portabilidad](./portabilidad.md) · [Portal documental →](./portal-documental.md)
+[↑ Glosario](../../README.md) · [← Portador](./portador.md) · [Portal documental →](./portal-documental.md)

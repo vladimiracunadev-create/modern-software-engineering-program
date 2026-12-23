@@ -29,8 +29,8 @@
     "classes": 180
   },
   "part_count": 52,
-  "class_count": 633,
-  "estimated_hours": 2842,
+  "class_count": 654,
+  "estimated_hours": 2926,
   "planned_scope": {
     "decision": "docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md",
     "decisions": [
@@ -41,8 +41,8 @@
       "docs/adr/ADR-009-curricular-modularization-local-numbering.md"
     ],
     "part_count": 52,
-    "class_count": 633,
-    "estimated_hours": 2842,
+    "class_count": 654,
+    "estimated_hours": 2926,
     "first_class": "SE-P00-C001",
     "last_class": "SE-P51-C012",
     "unpublished_parts": []
@@ -778,21 +778,66 @@
         },
         {
           "id": "SE-P05-C011",
-          "uid": "cls-dd98e5725e9e",
+          "uid": "cls-4db4f8f10ced",
           "position": 11,
-          "title": "Taller: transferir una solución entre lenguajes",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes"
+          "title": "Memoria, referencias y ciclo de vida de los valores",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c011-memoria-referencias-y-ciclo-de-vida-de-los-valores"
         },
         {
           "id": "SE-P05-C012",
-          "uid": "cls-8458dc59c4ee",
+          "uid": "cls-13bcf1df80dc",
           "position": 12,
+          "title": "Depuración y programación defensiva",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c012-depuracion-y-programacion-defensiva"
+        },
+        {
+          "id": "SE-P05-C013",
+          "uid": "cls-f462088d635d",
+          "position": 13,
+          "title": "Texto, expresiones regulares, fechas y zonas horarias",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias"
+        },
+        {
+          "id": "SE-P05-C014",
+          "uid": "cls-67b8dfb3b5b6",
+          "position": 14,
+          "title": "Tipos algebraicos y genéricos",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos"
+        },
+        {
+          "id": "SE-P05-C015",
+          "uid": "cls-a5a0bd61a07f",
+          "position": 15,
+          "title": "Concurrencia elemental",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c015-concurrencia-elemental"
+        },
+        {
+          "id": "SE-P05-C016",
+          "uid": "cls-dd98e5725e9e",
+          "position": 16,
+          "title": "Taller: transferir una solución entre lenguajes",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c016-taller-transferir-una-solucion-entre-lenguajes"
+        },
+        {
+          "id": "SE-P05-C017",
+          "uid": "cls-8458dc59c4ee",
+          "position": 17,
           "title": "Proyecto: herramienta de línea de comandos probada",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada"
+          "path": "classes/part-05-fundamentos-de-programacion/se-p05-c017-proyecto-herramienta-de-linea-de-comandos-probada"
         }
       ]
     },
@@ -3715,21 +3760,57 @@
         },
         {
           "id": "SE-P29-C011",
-          "uid": "cls-df701d2c5f83",
+          "uid": "cls-920b63d15153",
           "position": 11,
-          "title": "Taller: corregir una migración peligrosa",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c011-taller-corregir-una-migracion-peligrosa"
+          "title": "Almacenamiento interno: B-trees, LSM y WAL",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c011-almacenamiento-interno-b-trees-lsm-y-wal"
         },
         {
           "id": "SE-P29-C012",
-          "uid": "cls-522cf04c669b",
+          "uid": "cls-df05bbdefd10",
           "position": 12,
+          "title": "Optimización de consultas y planes de ejecución",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-optimizacion-de-consultas-y-planes-de-ejecucion"
+        },
+        {
+          "id": "SE-P29-C013",
+          "uid": "cls-310ca62d99b0",
+          "position": 13,
+          "title": "Series temporales y búsqueda",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c013-series-temporales-y-busqueda"
+        },
+        {
+          "id": "SE-P29-C014",
+          "uid": "cls-5b1e8be1e16e",
+          "position": 14,
+          "title": "Recuperación a un punto en el tiempo",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c014-recuperacion-a-un-punto-en-el-tiempo"
+        },
+        {
+          "id": "SE-P29-C015",
+          "uid": "cls-df701d2c5f83",
+          "position": 15,
+          "title": "Taller: corregir una migración peligrosa",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c015-taller-corregir-una-migracion-peligrosa"
+        },
+        {
+          "id": "SE-P29-C016",
+          "uid": "cls-522cf04c669b",
+          "position": 16,
           "title": "Proyecto: capa de datos recuperable",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c012-proyecto-capa-de-datos-recuperable"
+          "path": "classes/part-29-datos-persistencia-y-recuperacion/se-p29-c016-proyecto-capa-de-datos-recuperable"
         }
       ]
     },
@@ -4072,21 +4153,57 @@
         },
         {
           "id": "SE-P32-C011",
-          "uid": "cls-ab51e42a83ca",
+          "uid": "cls-c0ef46d3eb0a",
           "position": 11,
-          "title": "Taller: reproducir una carrera y un fallo parcial",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial"
+          "title": "Raft en la práctica",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-raft-en-la-practica"
         },
         {
           "id": "SE-P32-C012",
-          "uid": "cls-92dc1fd7b6bb",
+          "uid": "cls-fc992b96c77b",
           "position": 12,
+          "title": "CRDT y replicación sin coordinación",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion"
+        },
+        {
+          "id": "SE-P32-C013",
+          "uid": "cls-b361d8e7f9ab",
+          "position": 13,
+          "title": "Transacciones distribuidas y 2PC",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c013-transacciones-distribuidas-y-2pc"
+        },
+        {
+          "id": "SE-P32-C014",
+          "uid": "cls-91742772eaad",
+          "position": 14,
+          "title": "Comprobar linealizabilidad: el método Jepsen",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c014-comprobar-linealizabilidad-el-metodo-jepsen"
+        },
+        {
+          "id": "SE-P32-C015",
+          "uid": "cls-ab51e42a83ca",
+          "position": 15,
+          "title": "Taller: reproducir una carrera y un fallo parcial",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c015-taller-reproducir-una-carrera-y-un-fallo-parcial"
+        },
+        {
+          "id": "SE-P32-C016",
+          "uid": "cls-92dc1fd7b6bb",
+          "position": 16,
           "title": "Proyecto: servicio distribuido con degradación",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion"
+          "path": "classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion"
         }
       ]
     },
@@ -4786,21 +4903,57 @@
         },
         {
           "id": "SE-P38-C011",
-          "uid": "cls-5db9f2056c37",
+          "uid": "cls-17e5f7646f8a",
           "position": 11,
-          "title": "Taller: explotar y reparar un control aparente",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-taller-explotar-y-reparar-un-control-aparente"
+          "title": "OWASP Top 10 a fondo",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo"
         },
         {
           "id": "SE-P38-C012",
-          "uid": "cls-b51dae8d094f",
+          "uid": "cls-7a6c3178e596",
           "position": 12,
+          "title": "Identidad federada: SAML y OIDC",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-identidad-federada-saml-y-oidc"
+        },
+        {
+          "id": "SE-P38-C013",
+          "uid": "cls-74b796750375",
+          "position": 13,
+          "title": "Seguridad en la nube",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube"
+        },
+        {
+          "id": "SE-P38-C014",
+          "uid": "cls-4654c9bcd016",
+          "position": 14,
+          "title": "Respuesta a incidentes de seguridad y análisis forense",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c014-respuesta-a-incidentes-de-seguridad-y-analisis-forense"
+        },
+        {
+          "id": "SE-P38-C015",
+          "uid": "cls-5db9f2056c37",
+          "position": 15,
+          "title": "Taller: explotar y reparar un control aparente",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c015-taller-explotar-y-reparar-un-control-aparente"
+        },
+        {
+          "id": "SE-P38-C016",
+          "uid": "cls-b51dae8d094f",
+          "position": 16,
           "title": "Proyecto: producto con seguridad verificable",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable"
+          "path": "classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable"
         }
       ]
     },
@@ -5143,21 +5296,57 @@
         },
         {
           "id": "SE-P41-C011",
-          "uid": "cls-f919d6dfaeb4",
+          "uid": "cls-978fc406d131",
           "position": 11,
-          "title": "Taller: diagnosticar con telemetría incompleta",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta"
+          "title": "OpenTelemetry en la práctica",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-opentelemetry-en-la-practica"
         },
         {
           "id": "SE-P41-C012",
-          "uid": "cls-22ad8a6ee043",
+          "uid": "cls-d2b74ffe0691",
           "position": 12,
+          "title": "Costo y capacidad de la observabilidad",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-costo-y-capacidad-de-la-observabilidad"
+        },
+        {
+          "id": "SE-P41-C013",
+          "uid": "cls-7e8a63c33c56",
+          "position": 13,
+          "title": "Trabajo repetitivo, automatización y política de presupuesto de error",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c013-trabajo-repetitivo-automatizacion-y-politica-de-presupuesto-de-error"
+        },
+        {
+          "id": "SE-P41-C014",
+          "uid": "cls-ff5e4f888453",
+          "position": 14,
+          "title": "Guardias y salud del equipo",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c014-guardias-y-salud-del-equipo"
+        },
+        {
+          "id": "SE-P41-C015",
+          "uid": "cls-f919d6dfaeb4",
+          "position": 15,
+          "title": "Taller: diagnosticar con telemetría incompleta",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c015-taller-diagnosticar-con-telemetria-incompleta"
+        },
+        {
+          "id": "SE-P41-C016",
+          "uid": "cls-22ad8a6ee043",
+          "position": 16,
           "title": "Proyecto: operación observable y recuperable",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable"
+          "path": "classes/part-41-observabilidad-sre-e-incidentes/se-p41-c016-proyecto-operacion-observable-y-recuperable"
         }
       ]
     },

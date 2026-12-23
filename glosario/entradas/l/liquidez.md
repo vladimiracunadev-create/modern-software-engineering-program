@@ -43,7 +43,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P11-C001](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c001-modelos-de-negocio-y-sostenibilidad/README.md), [SE-P24-C006](../../../classes/part-24-software-especializado-y-dominios/se-p24-c006-fintech-contabilidad-e-invariantes-monetarias/README.md), [SE-P34-C001](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c001-que-hace-distinto-a-un-producto-saas/README.md), [SE-P34-C007](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c007-precios-empaquetado-y-limites-por-plan/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Transacción](../t/transaccion.md), [Arranque en frío](../a/arranque-en-frio.md), [Comisión](../c/comision.md), [Custodia](../c/custodia.md), [Desintermediación](../d/desintermediacion.md), [Efecto de red cruzado](../e/efecto-de-red-cruzado.md).
+- **Ver también:** [Búsqueda](../b/busqueda.md), [Transacción](../t/transaccion.md), [Arranque en frío](../a/arranque-en-frio.md), [Comisión](../c/comision.md), [Custodia](../c/custodia.md), [Desintermediación](../d/desintermediacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

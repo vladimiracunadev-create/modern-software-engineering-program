@@ -1,6 +1,6 @@
 # Proveedor de PowerShell
 
-[↑ Glosario](../../README.md) · [← Prototipo y pregunta](./prototipo-y-pregunta.md) · [Proveniencia de datos →](./proveniencia-de-datos.md)
+[↑ Glosario](../../README.md) · [← Proveedor de identidad](./proveedor-de-identidad.md) · [Proveniencia de datos →](./proveniencia-de-datos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -62,4 +62,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prototipo y pregunta](./prototipo-y-pregunta.md) · [Proveniencia de datos →](./proveniencia-de-datos.md)
+[↑ Glosario](../../README.md) · [← Proveedor de identidad](./proveedor-de-identidad.md) · [Proveniencia de datos →](./proveniencia-de-datos.md)

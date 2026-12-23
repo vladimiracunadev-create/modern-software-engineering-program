@@ -1,6 +1,6 @@
 # RACI
 
-[↑ Glosario](../../README.md) · [← Qubit lógico y físico](../q/qubit-logico-y-fisico.md) · [Radio de daño →](./radio-de-dano.md)
+[↑ Glosario](../../README.md) · [← Quórum](../q/quorum.md) · [Radio de daño →](./radio-de-dano.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Qubit lógico y físico](../q/qubit-logico-y-fisico.md) · [Radio de daño →](./radio-de-dano.md)
+[↑ Glosario](../../README.md) · [← Quórum](../q/quorum.md) · [Radio de daño →](./radio-de-dano.md)

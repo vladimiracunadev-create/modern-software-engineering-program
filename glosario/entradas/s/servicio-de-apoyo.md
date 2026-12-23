@@ -1,6 +1,6 @@
 # Servicio de apoyo
 
-[↑ Glosario](../../README.md) · [← Servicio](./servicio.md) · [Servidor de autorización →](./servidor-de-autorizacion.md)
+[↑ Glosario](../../README.md) · [← Servicio](./servicio.md) · [Servicio de metadatos →](./servicio-de-metadatos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -39,7 +39,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P28-C008](../../../classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/README.md), [SE-P36-C008](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c008-disponibilidad-durabilidad-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Base](../b/base.md), [Recurso](../r/recurso.md), [Artefacto inmutable](../a/artefacto-inmutable.md), [Concurrencia](../c/concurrencia.md), [Desechabilidad](../d/desechabilidad.md), [Doce factores](../d/doce-factores.md).
+- **Ver también:** [Base](../b/base.md), [Caché](../c/cache.md), [Recurso](../r/recurso.md), [Artefacto inmutable](../a/artefacto-inmutable.md), [Concurrencia](../c/concurrencia.md), [Desechabilidad](../d/desechabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Servicio](./servicio.md) · [Servidor de autorización →](./servidor-de-autorizacion.md)
+[↑ Glosario](../../README.md) · [← Servicio](./servicio.md) · [Servicio de metadatos →](./servicio-de-metadatos.md)

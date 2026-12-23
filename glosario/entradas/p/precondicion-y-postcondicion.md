@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Alcance](../a/alcance.md), [Estado](../e/estado.md), [Resultado](../r/resultado.md), [Idempotencia](../i/idempotencia.md), [Journal y rollback](../j/journal-y-rollback.md), [Plan y dry-run](./plan-y-dry-run.md).
+- **Ver también:** [Alcance](../a/alcance.md), [Estado](../e/estado.md), [Identidad](../i/identidad.md), [Resultado](../r/resultado.md), [Idempotencia](../i/idempotencia.md), [Journal y rollback](../j/journal-y-rollback.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

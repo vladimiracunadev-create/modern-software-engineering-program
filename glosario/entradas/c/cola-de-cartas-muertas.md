@@ -1,6 +1,6 @@
 # Cola de cartas muertas
 
-[↑ Glosario](../../README.md) · [← Cohesión](./cohesion.md) · [Cola de errores →](./cola-de-errores.md)
+[↑ Glosario](../../README.md) · [← Coincidencia de registros](./coincidencia-de-registros.md) · [Cola de errores →](./cola-de-errores.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cohesión](./cohesion.md) · [Cola de errores →](./cola-de-errores.md)
+[↑ Glosario](../../README.md) · [← Coincidencia de registros](./coincidencia-de-registros.md) · [Cola de errores →](./cola-de-errores.md)

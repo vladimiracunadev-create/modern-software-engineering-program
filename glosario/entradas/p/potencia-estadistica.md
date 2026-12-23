@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P14-C009](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c009-internacionalizacion-localizacion-y-formatos-culturales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evaluación formativa](../e/evaluacion-formativa.md), [Evaluación sumativa](../e/evaluacion-sumativa.md), [Intervalo de confianza](../i/intervalo-de-confianza.md), [System Usability Scale](../s/system-usability-scale.md).
+- **Ver también:** [Muestra](../m/muestra.md), [Evaluación formativa](../e/evaluacion-formativa.md), [Evaluación sumativa](../e/evaluacion-sumativa.md), [Intervalo de confianza](../i/intervalo-de-confianza.md), [System Usability Scale](../s/system-usability-scale.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

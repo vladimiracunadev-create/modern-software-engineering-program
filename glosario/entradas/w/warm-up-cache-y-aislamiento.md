@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Corrida](../c/corrida.md), [Importación](../i/importacion.md), [Comparabilidad y reporte](../c/comparabilidad-y-reporte.md), [Modelo de costo y pregunta](../m/modelo-de-costo-y-pregunta.md), [Perfil y atribución](../p/perfil-y-atribucion.md), [Reloj, repetición y distribución](../r/reloj-repeticion-y-distribucion.md).
+- **Ver también:** [Caché](../c/cache.md), [Corrida](../c/corrida.md), [Importación](../i/importacion.md), [Comparabilidad y reporte](../c/comparabilidad-y-reporte.md), [Modelo de costo y pregunta](../m/modelo-de-costo-y-pregunta.md), [Perfil y atribución](../p/perfil-y-atribucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

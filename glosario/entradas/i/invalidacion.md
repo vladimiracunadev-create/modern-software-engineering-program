@@ -42,7 +42,7 @@ Para datos que cambian poco, o donde un valor viejo es tolerable por minutos, un
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Origen](../o/origen.md), [Cache-aside](../c/cache-aside.md), [Estampida](../e/estampida.md), [Recarga única](../r/recarga-unica.md), [Vigencia de la caché](../v/vigencia-de-la-cache.md).
+- **Ver también:** [Caché](../c/cache.md), [Origen](../o/origen.md), [Cache-aside](../c/cache-aside.md), [Estampida](../e/estampida.md), [Recarga única](../r/recarga-unica.md), [Vigencia de la caché](../v/vigencia-de-la-cache.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

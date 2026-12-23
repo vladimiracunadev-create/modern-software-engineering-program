@@ -1,6 +1,6 @@
 # Trabajo venenoso
 
-[↑ Glosario](../../README.md) · [← Trabajo en curso](./trabajo-en-curso.md) · [Trabajos por hacer →](./trabajos-por-hacer.md)
+[↑ Glosario](../../README.md) · [← Trabajo repetitivo](./trabajo-repetitivo.md) · [Trabajos por hacer →](./trabajos-por-hacer.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 18](../../../classes/part-18-cli-tui-servicios-y-automatizacion/README.md)
 
@@ -74,4 +74,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Trabajo en curso](./trabajo-en-curso.md) · [Trabajos por hacer →](./trabajos-por-hacer.md)
+[↑ Glosario](../../README.md) · [← Trabajo repetitivo](./trabajo-repetitivo.md) · [Trabajos por hacer →](./trabajos-por-hacer.md)

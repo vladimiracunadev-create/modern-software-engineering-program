@@ -1,6 +1,6 @@
 # Segregación
 
-[↑ Glosario](../../README.md) · [← Segmento inicial](./segmento-inicial.md) · [Seguimiento de cambios →](./seguimiento-de-cambios.md)
+[↑ Glosario](../../README.md) · [← Segmento inicial](./segmento-inicial.md) · [Seguidor →](./seguidor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -67,4 +67,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Segmento inicial](./segmento-inicial.md) · [Seguimiento de cambios →](./seguimiento-de-cambios.md)
+[↑ Glosario](../../README.md) · [← Segmento inicial](./segmento-inicial.md) · [Seguidor →](./seguidor.md)

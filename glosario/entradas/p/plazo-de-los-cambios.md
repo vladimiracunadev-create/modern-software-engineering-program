@@ -1,6 +1,6 @@
 # Plazo de los cambios
 
-[↑ Glosario](../../README.md) · [← Plazo de gracia](./plazo-de-gracia.md) · [Plazo de visibilidad →](./plazo-de-visibilidad.md)
+[↑ Glosario](../../README.md) · [← Plazo de gracia](./plazo-de-gracia.md) · [Plazo de recuperación →](./plazo-de-recuperacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Plazo de gracia](./plazo-de-gracia.md) · [Plazo de visibilidad →](./plazo-de-visibilidad.md)
+[↑ Glosario](../../README.md) · [← Plazo de gracia](./plazo-de-gracia.md) · [Plazo de recuperación →](./plazo-de-recuperacion.md)

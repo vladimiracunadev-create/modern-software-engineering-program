@@ -1,6 +1,6 @@
 # Envoltorio de enteros
 
-[↑ Glosario](../../README.md) · [← Envidia de características](./envidia-de-caracteristicas.md) · [Envoltura de un byte →](./envoltura-de-un-byte.md)
+[↑ Glosario](../../README.md) · [← Envidia de características](./envidia-de-caracteristicas.md) · [Envoltura de firma →](./envoltura-de-firma.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Envidia de características](./envidia-de-caracteristicas.md) · [Envoltura de un byte →](./envoltura-de-un-byte.md)
+[↑ Glosario](../../README.md) · [← Envidia de características](./envidia-de-caracteristicas.md) · [Envoltura de firma →](./envoltura-de-firma.md)

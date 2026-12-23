@@ -38,7 +38,7 @@ Eliminar las falsas alarmas del todo exige dejar pasar defectos reales. El nivel
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P15-C011](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Activación](../a/activacion.md), [Bloqueo](../b/bloqueo.md), [Contextos](../c/contextos.md), [Disparador](../d/disparador.md), [Complejidad ciclomática](../c/complejidad-ciclomatica.md), [Duplicación accidental](../d/duplicacion-accidental.md).
+- **Ver también:** [Activación](../a/activacion.md), [Bloqueo](../b/bloqueo.md), [Contextos](../c/contextos.md), [Defecto](../d/defecto.md), [Complejidad ciclomática](../c/complejidad-ciclomatica.md), [Disparador](../d/disparador.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

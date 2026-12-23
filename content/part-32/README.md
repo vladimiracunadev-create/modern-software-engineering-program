@@ -1,7 +1,7 @@
 # Parte 32 — Concurrencia y sistemas distribuidos
 
 <!-- visual-bloque:inicio -->
-![Mapa del bloque 32: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-32.svg)
+![Mapa del bloque 32: 16 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-32.svg)
 <!-- visual-bloque:fin -->
 
 La Parte 31 dejó servicios que se hablan por mensajes y toleran reintentos. La pregunta cambia de «cómo se conectan» a «qué sabe cada participante cuando muchas cosas ocurren a la vez, el reloj no coincide y una respuesta no llega». Esta parte trabaja sobre **el servicio de entregas de la plataforma en el cierre de plazo**, un caso sintético: cientos de estudiantes entregan en los últimos minutos, un contador y un cupo se actualizan desde varios procesos, una réplica se aísla de la red y una dependencia falla de forma intermitente. El servicio debe seguir siendo correcto, rápido y diagnosticable, y quien lo opera debe poder decir qué promete cuando algo falla.
@@ -53,15 +53,18 @@ Al finalizar podrás defender un servicio distribuido con garantías declaradas 
 2. **Tiempo, fallos y garantías:** las clases 340 a 342 miden qué orden inventa cada reloj, qué significa un silencio y qué se rechaza o se reconcilia durante una partición.
 3. **Acuerdo y repetición:** las clases 343 y 344 exigen mayorías y testigos de cerco donde solo cabe un titular y hacen que cada efecto sea repetible.
 4. **Reparto y evidencia:** las clases 345 y 346 miden balanceo, replicación y reparto y prueban con fallos acotados y planificadores con semilla.
-5. **Aplicar e integrar:** las clases 347 y 348 reproducen una carrera y un fallo parcial hasta un caso mínimo y entregan un servicio con degradación declarada.
+5. **Ampliación profesional:** `SE-P32-C011` a `SE-P32-C014` profundizan en raft en la práctica, cRDT y replicación sin coordinación, transacciones distribuidas y 2PC, comprobar linealizabilidad: el método Jepsen.
+6. **Aplicar e integrar:** las clases 347 y 348 reproducen una carrera y un fallo parcial hasta un caso mínimo y entregan un servicio con degradación declarada.
 
 ## Evidencia medida y límites
 
 Las figuras y los ejemplos de esta parte usan experimentos y modelos ejecutados con CPython 3.12.9 en Windows 11 y repetidos con CPython 3.12.3 en Ubuntu bajo WSL2. No se midió ningún servicio, red, base de datos distribuida, cola de mensajes ni equipo real: los datos son **sintéticos**, las semillas están fijadas y los parámetros son supuestos del autor. Las salidas de los doce experimentos fueron idénticas en ambos sistemas en todas las cifras salvo dos excepciones propias del entorno, no del método: la resolución de los relojes de Python (15,6 ms en Windows y 1 ns en Ubuntu, `SE-P32-C004`) y el resultado de una versión real con dos hilos, dos cerrojos y un tiempo límite, que depende de la temporización (en Windows ambos hilos agotaron el tiempo y en Ubuntu uno completó, `SE-P32-C002`).
 
-Los experimentos son: la comparación de un planificador en tiempo virtual entre ejecución secuencial, concurrente y paralela, los latidos que emite un bucle de eventos de `asyncio` según cada cuánto cede un cálculo y la tabla de la ley de Amdahl (`SE-P32-C001`); las 70 intercalaciones de un contador con y sin cerrojo (y cuatro hilos reales que no mostraron la carrera en tres ejecuciones), el modelo exhaustivo de dos hilos y dos cerrojos y la fracción de trabajo que avanza con tres granularidades de cerrojo (`SE-P32-C002`); el orden que conserva un buzón de `asyncio` en 2 000 ejecuciones, una cola sin límite y dos acotadas frente a un productor tres veces más rápido, y `TaskGroup` frente a `gather` y la cancelación de una transferencia de cuatro pasos con y sin escudo (`SE-P32-C003`); relojes de Lamport y vectoriales sobre 300 sucesos de tres nodos, la pérdida de escrituras por desfase con la regla del último escritor y la resolución y el retroceso de los relojes de Python (`SE-P32-C004`); la proporción de tiempos agotados que corresponden a una operación ejecutada, la amplificación de reintentos con presupuesto y jitter y un detector de fallos con cinco tiempos límite (`SE-P32-C005`); una partición de 300 de 1 000 operaciones con rechazo o aceptación, la enumeración de cuórums de tres réplicas y una reparación con último escritor frente a un contador por réplica y una unión de conjuntos (`SE-P32-C006`); las biparticiones de cinco nodos con una regla ingenua y con mayoría, titulares caducados con y sin testigo de cerco y una elección con plazos aleatorios (`SE-P32-C007`); tres órdenes de aplicar y confirmar sobre SQLite real, una tabla de claves con huella y retención, y un trabajo de 200 tareas con anexión o escritura por clave (`SE-P32-C008`); cuatro políticas de balanceo con tamaños de cola pesada, la pérdida al conmutar con tres modos de replicación y el reparto por hash o por rango (`SE-P32-C009`); un cliente con reintentos e interruptor frente a un fallo creciente, cuatro planificadores que exploran un defecto de concurrencia y un linter de planes de caos sobre 200 mutaciones (`SE-P32-C010`); la reducción de un calendario fallido de 40 pasos a 6, la enumeración de puntos de fallo de un flujo de cinco pasos y las repeticiones necesarias para ver un fallo raro (`SE-P32-C011`); y una caída de la base con tres estrategias, una sobrecarga del 50 % con tres políticas y un validador de paquete sobre 200 mutaciones (`SE-P32-C012`).
+Los experimentos son: la comparación de un planificador en tiempo virtual entre ejecución secuencial, concurrente y paralela, los latidos que emite un bucle de eventos de `asyncio` según cada cuánto cede un cálculo y la tabla de la ley de Amdahl (`SE-P32-C001`); las 70 intercalaciones de un contador con y sin cerrojo (y cuatro hilos reales que no mostraron la carrera en tres ejecuciones), el modelo exhaustivo de dos hilos y dos cerrojos y la fracción de trabajo que avanza con tres granularidades de cerrojo (`SE-P32-C002`); el orden que conserva un buzón de `asyncio` en 2 000 ejecuciones, una cola sin límite y dos acotadas frente a un productor tres veces más rápido, y `TaskGroup` frente a `gather` y la cancelación de una transferencia de cuatro pasos con y sin escudo (`SE-P32-C003`); relojes de Lamport y vectoriales sobre 300 sucesos de tres nodos, la pérdida de escrituras por desfase con la regla del último escritor y la resolución y el retroceso de los relojes de Python (`SE-P32-C004`); la proporción de tiempos agotados que corresponden a una operación ejecutada, la amplificación de reintentos con presupuesto y jitter y un detector de fallos con cinco tiempos límite (`SE-P32-C005`); una partición de 300 de 1 000 operaciones con rechazo o aceptación, la enumeración de cuórums de tres réplicas y una reparación con último escritor frente a un contador por réplica y una unión de conjuntos (`SE-P32-C006`); las biparticiones de cinco nodos con una regla ingenua y con mayoría, titulares caducados con y sin testigo de cerco y una elección con plazos aleatorios (`SE-P32-C007`); tres órdenes de aplicar y confirmar sobre SQLite real, una tabla de claves con huella y retención, y un trabajo de 200 tareas con anexión o escritura por clave (`SE-P32-C008`); cuatro políticas de balanceo con tamaños de cola pesada, la pérdida al conmutar con tres modos de replicación y el reparto por hash o por rango (`SE-P32-C009`); un cliente con reintentos e interruptor frente a un fallo creciente, cuatro planificadores que exploran un defecto de concurrencia y un linter de planes de caos sobre 200 mutaciones (`SE-P32-C010`); la reducción de un calendario fallido de 40 pasos a 6, la enumeración de puntos de fallo de un flujo de cinco pasos y las repeticiones necesarias para ver un fallo raro (`SE-P32-C015`); y una caída de la base con tres estrategias, una sobrecarga del 50 % con tres políticas y un validador de paquete sobre 200 mutaciones (`SE-P32-C016`).
 
 Los parámetros (las 200 solicitudes de 10 ms de CPU y 90 de espera, el 5 % de serie de Amdahl, los 8 trabajadores con claves Zipf 1,1, los tres emisores con retardos de 0 a 3 turnos, la tasa de 3 mensajes por turno frente a 1, los desfases de ±50 a ±1 000 ms, el ajuste de reloj de −80 ms, las probabilidades de pérdida y de lentitud, la distribución lognormal del retardo, la partición de 300 de 1 000 operaciones, las pausas exponenciales de media 4 s, los retardos de mensajes de hasta 25 ms, la caída del 5 % del consumidor, la carga del 85 % con tamaños Pareto de forma 1,5, el retraso de réplica de 30 ms, los ocho fragmentos, la capacidad de 100, los 4,84 % del planificador pegajoso, la caída de 60 s y la sobrecarga de 150 contra 100) son construcciones del autor y no se extrapolan a otros sistemas, cargas ni redes. Los verificadores de forma (el linter de planes de caos y el validador de paquetes) se escribieron conociendo las mutaciones, de modo que cada tipo sale al 0 % o al 100 % y su exactitud real sobre material de personas es desconocida. No se evaluó ningún producto concreto, no se ejecutó Raft ni Paxos, y no se mide el costo de operar nada de lo descrito. Las ampliaciones añaden un modelo reducido de Raft con 20 000 calendarios aleatorios (`SE-P32-C007`) y tres diseños de conjunto replicado con 5 000 corridas cada uno (`SE-P32-C006`).
+
+Las clases `SE-P32-C011` a `SE-P32-C014` añaden experimentos propios en `scripts/experiments_part32_amp.py` (`python scripts/experiments_part32_amp.py {raft|crdt|dos_fases|linealizabilidad|todo}`): datos sintéticos, semillas fijas y recuentos lógicos idénticos en Windows (CPython 3.12.9) y en Ubuntu bajo WSL (CPython 3.12.3); las cifras de cada clase se copian de esa ejecución y sus supuestos son del autor, no mediciones de sistemas reales.
 
 ## Guía razonada clase por clase
 
@@ -135,15 +138,33 @@ Una suite verde no demuestra resistencia a fallos. La clase mide el éxito y las
 
 El estudiante entrega un plan de experimento completo y una estrategia de exploración con semillas. `SE-P32-C011` reproduce los fallos hasta lo esencial.
 
-### Bloque 5 — Aplicar e integrar
+### Bloque 5 — Ampliación profesional
 
-#### SE-P32-C011 — Taller: reproducir una carrera y un fallo parcial
+#### SE-P32-C011 — Raft en la práctica
+
+La clase existe para que dejes de usar el consenso como una caja negra («lo resuelve etcd») y entiendas qué promete y qué no un algoritmo como Raft cuando la red pierde, duplica y retrasa mensajes y los nodos caen. `SE-P32-C012` continúa con **CRDT y replicación sin coordinación**.
+
+#### SE-P32-C012 — CRDT y replicación sin coordinación
+
+La clase existe para que dejes de resolver los conflictos de réplicas escribiendo «gana el último» por reflejo, y puedas elegir con evidencia entre coordinar (consenso, como en Raft), sobrescribir (último escritor gana) o diseñar el dato para que cualquier orden de mensajes converja (tipos de datos replicados sin conflicto, CRDT). `SE-P32-C013` continúa con **Transacciones distribuidas y 2PC**.
+
+#### SE-P32-C013 — Transacciones distribuidas y 2PC
+
+La clase existe para que, cuando una operación de negocio toque tres servicios con tres bases de datos, sepas elegir entre confirmar todo o nada con un protocolo de compromiso en dos fases (2PC) y encadenar transacciones locales con compensaciones (una saga), y sepas decir qué se paga en cada caso: espera y bloqueo en el primero, estados intermedios visibles y código de compensación en el segundo. `SE-P32-C014` continúa con **Comprobar linealizabilidad: el método Jepsen**.
+
+#### SE-P32-C014 — Comprobar linealizabilidad: el método Jepsen
+
+La clase existe para que dejes de afirmar «el almacén es consistente» por haber leído su documentación o por haber visto pasar unas pruebas, y empieces a comprobarlo: generar historias de operaciones concurrentes con fallos inyectados, registrar qué se invocó y qué se respondió, y preguntar a un verificador si existe algún orden único, compatible con el tiempo real, que explique lo observado. `SE-P32-C015` continúa con **Taller: reproducir una carrera y un fallo parcial**.
+
+### Bloque 6 — Aplicar e integrar
+
+#### SE-P32-C015 — Taller: reproducir una carrera y un fallo parcial
 
 Un fallo que no se reproduce no se corrige. El taller enumera las intercalaciones de un cupo, reduce un calendario de 40 pasos a 6, separa corte y respuesta perdida en un flujo de cinco pasos y calcula cuántas repeticiones hacen falta para ver un fallo raro.
 
-El estudiante entrega un reproductor mínimo con una regresión que falla antes y pasa después. `SE-P32-C012` lo integra en un servicio.
+El estudiante entrega un reproductor mínimo con una regresión que falla antes y pasa después. `SE-P32-C016` lo integra en un servicio.
 
-#### SE-P32-C012 — Proyecto: servicio distribuido con degradación
+#### SE-P32-C016 — Proyecto: servicio distribuido con degradación
 
 Un paquete completo no es un paquete correcto. El proyecto compara tres estrategias ante una caída de la base, tres políticas ante una sobrecarga del 50 % y mide qué detecta un validador de forma sobre 200 mutaciones de un paquete.
 
@@ -163,8 +184,12 @@ El estudiante entrega un paquete de servicio con garantías, presupuestos, escal
 | [SE-P32-C008](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/) | Idempotencia y procesamiento distribuido | Entrega la clasificación de operaciones y la retención de claves justificada |
 | [SE-P32-C009](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c009-replicacion-sharding-y-balanceo/) | Replicación, sharding y balanceo | Entrega la política de balanceo, el RPO por dato y la clave de reparto con su consulta cara |
 | [SE-P32-C010](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/) | Caos controlado y pruebas de distribución | Entrega un plan de experimento completo y una estrategia de exploración con semillas |
-| [SE-P32-C011](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/) | Taller: reproducir una carrera y un fallo parcial | Entrega un reproductor mínimo con una regresión que falla antes y pasa después |
-| [SE-P32-C012](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/) | Proyecto: servicio distribuido con degradación | Entrega un paquete de servicio con garantías, presupuestos, escalera de degradación, protección ante sobrecarga, pruebas por promesa y `LIMITES.md` |
+| [SE-P32-C011](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-raft-en-la-practica/) | Raft en la práctica | Entrega `raft-log.md` con la tabla de defectos por configuración, los dos que el simulador no detectó con su explicación, el recuento de órdenes aceptadas, reconocidas y sin reconocer y la comparación de ventanas |
+| [SE-P32-C012](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-crdt-y-replicacion-sin-coordinacion/) | CRDT y replicación sin coordinación | Entrega `crdt-log.md` con tu predicción y la cifra medida de incrementos perdidos, la tabla de leyes incumplidas, la comparación de conjuntos y el resultado del saldo |
+| [SE-P32-C013](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c013-transacciones-distribuidas-y-2pc/) | Transacciones distribuidas y 2PC | Entrega `compromiso-log.md` con la tabla de escenarios por punto de caída, la predicción previa, las cifras de cerrojo y de esperas, y una decisión razonada para una operación de tu servicio |
+| [SE-P32-C014](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c014-comprobar-linealizabilidad-el-metodo-jepsen/) | Comprobar linealizabilidad: el método Jepsen | Entrega `linealizabilidad-log.md` con el veredicto de las dos historias del ejemplo, la tabla de 1 500 historias por almacén, la comparación con la comprobación débil y el costo con y sin memoria |
+| [SE-P32-C015](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c015-taller-reproducir-una-carrera-y-un-fallo-parcial/) | Taller: reproducir una carrera y un fallo parcial | Entrega un reproductor mínimo con una regresión que falla antes y pasa después |
+| [SE-P32-C016](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/) | Proyecto: servicio distribuido con degradación | Entrega un paquete de servicio con garantías, presupuestos, escalera de degradación, protección ante sobrecarga, pruebas por promesa y `LIMITES.md` |
 
 ## Fuentes
 

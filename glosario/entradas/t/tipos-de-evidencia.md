@@ -1,6 +1,6 @@
 # Tipos de evidencia
 
-[↑ Glosario](../../README.md) · [← Tipo de programa](./tipo-de-programa.md) · [Tipos y flujo →](./tipos-y-flujo.md)
+[↑ Glosario](../../README.md) · [← Tipo suma](./tipo-suma.md) · [Tipos y flujo →](./tipos-y-flujo.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tipo de programa](./tipo-de-programa.md) · [Tipos y flujo →](./tipos-y-flujo.md)
+[↑ Glosario](../../README.md) · [← Tipo suma](./tipo-suma.md) · [Tipos y flujo →](./tipos-y-flujo.md)

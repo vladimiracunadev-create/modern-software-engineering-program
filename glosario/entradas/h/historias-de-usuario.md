@@ -1,6 +1,6 @@
 # Historias de usuario
 
-[↑ Glosario](../../README.md) · [← Histograma](./histograma.md) · [HMAC →](./hmac.md)
+[↑ Glosario](../../README.md) · [← Historia mínima](./historia-minima.md) · [HMAC →](./hmac.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Histograma](./histograma.md) · [HMAC →](./hmac.md)
+[↑ Glosario](../../README.md) · [← Historia mínima](./historia-minima.md) · [HMAC →](./hmac.md)

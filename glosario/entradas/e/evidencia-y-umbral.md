@@ -1,6 +1,6 @@
 # Evidencia y umbral
 
-[↑ Glosario](../../README.md) · [← Evidencia trazable](./evidencia-trazable.md) · [Excedente del cliente →](./excedente-del-cliente.md)
+[↑ Glosario](../../README.md) · [← Evidencia volátil](./evidencia-volatil.md) · [Excedente del cliente →](./excedente-del-cliente.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P10-C003](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c003-investigacion-entrevistas-y-evidencia-cualitativa/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Control](../c/control.md), [Observación](../o/observacion.md), [Regla](../r/regla.md), [Hipótesis falsable](../h/hipotesis-falsable.md), [Preguntas críticas](../p/preguntas-criticas.md), [Sensibilidad](../s/sensibilidad.md).
+- **Ver también:** [Control](../c/control.md), [Muestra](../m/muestra.md), [Observación](../o/observacion.md), [Regla](../r/regla.md), [Hipótesis falsable](../h/hipotesis-falsable.md), [Preguntas críticas](../p/preguntas-criticas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evidencia trazable](./evidencia-trazable.md) · [Excedente del cliente →](./excedente-del-cliente.md)
+[↑ Glosario](../../README.md) · [← Evidencia volátil](./evidencia-volatil.md) · [Excedente del cliente →](./excedente-del-cliente.md)

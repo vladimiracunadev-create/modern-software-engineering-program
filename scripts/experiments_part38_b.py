@@ -1,4 +1,4 @@
-"""Experimentos de SE-P38-C007 a SE-P38-C012 (datos sintéticos, semilla fija, solo biblioteca estándar).
+"""Experimentos de SE-P38-C007 a SE-P38-C016 (datos sintéticos, semilla fija, solo biblioteca estándar).
 
 Uso: python scripts/experiments_part38_b.py   (imprime una línea JSON por experimento)
 
@@ -474,7 +474,7 @@ def e394_cadena():
     return {"filas": [(t,) + ataques(t) for t in tipos]}
 
 
-# ----------------------------------------------------------------- SE-P38-C011
+# ----------------------------------------------------------------- SE-P38-C015
 def e395_ruta():
     r = random.Random(3951)
     base = "/srv/entregas"
@@ -589,7 +589,7 @@ def e395_algoritmo():
     return {"filas": [(n, verifica_vulnerable(t) is not None, verifica_corregida(t) is not None) for n, t in casos]}
 
 
-# ----------------------------------------------------------------- SE-P38-C012
+# ----------------------------------------------------------------- SE-P38-C016
 def _paquete(r, n=30):
     reqs = []
     for i in range(n):

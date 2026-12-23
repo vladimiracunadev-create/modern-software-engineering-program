@@ -32,7 +32,7 @@ Recupera lo aprendido en la [Parte 41](../../part-41-observabilidad-sre-e-incide
 
 ## Prerrequisitos
 
-- Haber completado `SE-P41-C012` o poder explicar qué señales permiten operar un sistema y recuperarlo.
+- Haber completado `SE-P41-C016` o poder explicar qué señales permiten operar un sistema y recuperarlo.
 - Python 3.11 o posterior; los experimentos usan solo la biblioteca estándar (`random`, `statistics`, `math`).
 - Saber leer una mediana y un percentil en una tabla y qué significa una semilla fija.
 

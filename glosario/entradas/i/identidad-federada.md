@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Regla de confianza](../r/regla-de-confianza.md), [Confianza](../c/confianza.md), [Regla](../r/regla.md), [Token](../t/token.md), [Audiencia](../a/audiencia.md), [Credencial efímera](../c/credencial-efimera.md).
+- **Ver también:** [Regla de confianza](../r/regla-de-confianza.md), [Confianza](../c/confianza.md), [Identidad](./identidad.md), [Regla](../r/regla.md), [Audiencia](../a/audiencia.md), [Credencial efímera](../c/credencial-efimera.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -49,9 +49,9 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 - [SE-P40-C004 — Credenciales efímeras y OIDC](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c004-credenciales-efimeras-y-oidc/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
-**También se usa en** (2 clases más lo mencionan; las que más):
+**También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-P40-C005](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md), [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md).
+[SE-P38-C013](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/README.md), [SE-P38-C011](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md), [SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-identidad-federada-saml-y-oidc/README.md), [SE-P40-C005](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md), [SE-P40-C003](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md).
 
 ## Sinónimos y traducción
 

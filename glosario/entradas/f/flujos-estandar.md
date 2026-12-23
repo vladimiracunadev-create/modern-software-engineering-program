@@ -1,6 +1,6 @@
 # Flujos estándar
 
-[↑ Glosario](../../README.md) · [← Flujos calientes y fríos](./flujos-calientes-y-frios.md) · [Fork →](./fork.md)
+[↑ Glosario](../../README.md) · [← Flujos calientes y fríos](./flujos-calientes-y-frios.md) · [Fold →](./fold.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -52,7 +52,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-P02-C004](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md), [SE-P05-C012](../../../classes/part-05-fundamentos-de-programacion/se-p05-c012-proyecto-herramienta-de-linea-de-comandos-probada/README.md), [SE-P18-C001](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c001-diseno-de-interfaces-de-linea-de-comandos/README.md).
+[SE-P02-C004](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md), [SE-P05-C017](../../../classes/part-05-fundamentos-de-programacion/se-p05-c017-proyecto-herramienta-de-linea-de-comandos-probada/README.md), [SE-P18-C001](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c001-diseno-de-interfaces-de-linea-de-comandos/README.md).
 
 ## Sinónimos y traducción
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Flujos calientes y fríos](./flujos-calientes-y-frios.md) · [Fork →](./fork.md)
+[↑ Glosario](../../README.md) · [← Flujos calientes y fríos](./flujos-calientes-y-frios.md) · [Fold →](./fold.md)

@@ -46,7 +46,7 @@ Requiere un caso sano comparable: si no existe, hay que construirlo o usar una r
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C010](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c010-captura-medicion-y-diagnostico-de-trafico/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estado](../e/estado.md), [Evento](../e/evento.md), [Traza](../t/traza.md), [Alcance](../a/alcance.md), [Diagnóstico](../d/diagnostico.md), [Dominio](../d/dominio.md).
+- **Ver también:** [Estado](../e/estado.md), [Evento](../e/evento.md), [Recorrido](../r/recorrido.md), [Traza](../t/traza.md), [Alcance](../a/alcance.md), [Diagnóstico](../d/diagnostico.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

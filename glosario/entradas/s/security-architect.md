@@ -1,6 +1,6 @@
 # Security Architect
 
-[↑ Glosario](../../README.md) · [← Secuencia de escape](./secuencia-de-escape.md) · [Security Engineer →](./security-engineer.md)
+[↑ Glosario](../../README.md) · [← Secundario](./secundario.md) · [Security Engineer →](./security-engineer.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
 
@@ -53,7 +53,7 @@ Guía de rol: [Security Architect](../../../roles/security-architect.md).
 - [SE-P38-C007 — Privacidad por diseño y minimización](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c007-privacidad-por-diseno-y-minimizacion/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 - [SE-P38-C008 — Secure SDLC, abuso y pruebas negativas](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 - [SE-P38-C010 — Cumplimiento, evidencia y límites legales](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
-- [SE-P38-C012 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P38-C016 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 ## Sinónimos y traducción
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← Secuencia de escape](./secuencia-de-escape.md) · [Security Engineer →](./security-engineer.md)
+[↑ Glosario](../../README.md) · [← Secundario](./secundario.md) · [Security Engineer →](./security-engineer.md)

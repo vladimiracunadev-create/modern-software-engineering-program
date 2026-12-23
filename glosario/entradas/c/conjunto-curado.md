@@ -1,6 +1,6 @@
 # Conjunto curado
 
-[↑ Glosario](../../README.md) · [← Conjunto combinatorio](./conjunto-combinatorio.md) · [Conocimiento perdido →](./conocimiento-perdido.md)
+[↑ Glosario](../../README.md) · [← Conjunto combinatorio](./conjunto-combinatorio.md) · [Conmutativa →](./conmutativa.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Conjunto combinatorio](./conjunto-combinatorio.md) · [Conocimiento perdido →](./conocimiento-perdido.md)
+[↑ Glosario](../../README.md) · [← Conjunto combinatorio](./conjunto-combinatorio.md) · [Conmutativa →](./conmutativa.md)

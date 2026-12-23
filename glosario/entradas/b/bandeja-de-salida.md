@@ -55,9 +55,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-P43-C008 — Compatibilidad, coexistencia y doble escritura](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c008-compatibilidad-coexistencia-y-doble-escritura/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 
-**También se usa en** (10 clases más lo mencionan; las que más):
+**También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P31-C005](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c005-outbox-inbox-sagas-y-compensacion/README.md), [SE-P31-C012](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c012-proyecto-flujo-integrado-tolerante-a-reintentos/README.md), [SE-P20-C001](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md), [SE-P31-C006](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md), [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md), [SE-P20-C007](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c007-jobs-colas-y-procesamiento-diferido/README.md), [SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md), [SE-P31-C004](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md).
+[SE-P47-C011](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c011-taller-detener-recuperar-y-evaluar-un-agente/README.md).
 
 ## Sinónimos y traducción
 
@@ -67,8 +67,8 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
-- [Patrón Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — evento confirmado con el dato; autoridad: catálogo de patrones de microservicios.
 - [Kleppmann, «Designing Data-Intensive Applications»](https://dataintensive.net/) — consistencia, orden y registros de cambios; autoridad: libro de referencia (ISBN 9781449373320).
+- [Patrón Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — evento confirmado con el dato; autoridad: catálogo de patrones de microservicios.
 - [Fowler, «TolerantReader»](https://martinfowler.com/bliki/TolerantReader.html) — lectura tolerante a cambios de formato; autoridad: autor del texto.
 - [Hyrum's Law](https://www.hyrumslaw.com/) — dependencia de comportamientos observables; autoridad: autor de la observación.
 

@@ -1,6 +1,6 @@
 # Política de presupuesto
 
-[↑ Glosario](../../README.md) · [← Política de permisos](./politica-de-permisos.md) · [Política de reentrenamiento →](./politica-de-reentrenamiento.md)
+[↑ Glosario](../../README.md) · [← Política de permisos](./politica-de-permisos.md) · [Política de presupuesto de error →](./politica-de-presupuesto-de-error.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md)
 
@@ -55,9 +55,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-P41-C005 — SLI, SLO, SLA y presupuestos de error](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 
-**También se usa en** (2 clases más lo mencionan; las que más):
+**También se usa en** (5 clases más lo mencionan; las que más):
 
-[SE-P34-C011](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/README.md), [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md).
+[SE-P41-C013](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c013-trabajo-repetitivo-automatizacion-y-politica-de-presupuesto-de-error/README.md), [SE-P34-C011](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/README.md), [SE-P41-C014](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c014-guardias-y-salud-del-equipo/README.md), [SE-P41-C012](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-costo-y-capacidad-de-la-observabilidad/README.md), [SE-P42-C012](../../../classes/part-42-ingenieria-del-caos/se-p42-c012-proyecto-programa-de-caos-de-un-servicio-con-evidencia-y-remediacion/README.md).
 
 ## Sinónimos y traducción
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Política de permisos](./politica-de-permisos.md) · [Política de reentrenamiento →](./politica-de-reentrenamiento.md)
+[↑ Glosario](../../README.md) · [← Política de permisos](./politica-de-permisos.md) · [Política de presupuesto de error →](./politica-de-presupuesto-de-error.md)

@@ -43,7 +43,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C003](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c003-ramas-integracion-rebase-y-conflictos/README.md), [SE-P16-C010](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c010-firmas-procedencia-y-proteccion-del-repositorio/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Fusión](../f/fusion.md), [Resolución](./resolucion.md), [Vista](../v/vista.md), [Corrección hacia delante](../c/correccion-hacia-delante.md), [Fusión de tres ramas](../f/fusion-de-tres-ramas.md), [Merge --abort](../m/merge-abort.md).
+- **Ver también:** [Fusión](../f/fusion.md), [Muestra](../m/muestra.md), [Resolución](./resolucion.md), [Vista](../v/vista.md), [Corrección hacia delante](../c/correccion-hacia-delante.md), [Fusión de tres ramas](../f/fusion-de-tres-ramas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Denegación por defecto
 
-[↑ Glosario](../../README.md) · [← Deliberate practice](./deliberate-practice.md) · [Dependencia →](./dependencia.md)
+[↑ Glosario](../../README.md) · [← Delta de delta](./delta-de-delta.md) · [Dependencia →](./dependencia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Deliberate practice](./deliberate-practice.md) · [Dependencia →](./dependencia.md)
+[↑ Glosario](../../README.md) · [← Delta de delta](./delta-de-delta.md) · [Dependencia →](./dependencia.md)

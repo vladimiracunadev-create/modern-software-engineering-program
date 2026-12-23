@@ -6,7 +6,7 @@
 
 ## Resultado
 
-El inventario contiene **2872 conceptos**, cada uno con su entrada: 653 troncales y 2219 de apoyo. Salen de 633 clases y 61 guías de rol.
+El inventario contiene **2996 conceptos**, cada uno con su entrada: 677 troncales y 2319 de apoyo. Salen de 654 clases y 61 guías de rol.
 
 ## Cómo se extrajo
 
@@ -23,13 +23,13 @@ Dos redacciones son el mismo concepto si comparten alguna clave: minúsculas, si
 
 | Medida | Valor |
 | --- | --- |
-| Definiciones de trabajo leídas | 3558 |
+| Definiciones de trabajo leídas | 3769 |
 | Términos en glosarios en prosa | 78 |
-| Filas de temas leídas | 3301 |
-| Filas de temas con forma de término | 2083 |
-| Redacciones distintas tras separar paréntesis | 3656 |
-| Conceptos tras normalizar y deduplicar (sin roles) | 2811 |
-| Conceptos con más de una redacción unificada | 769 |
+| Filas de temas leídas | 3425 |
+| Filas de temas con forma de término | 2146 |
+| Redacciones distintas tras separar paréntesis | 3825 |
+| Conceptos tras normalizar y deduplicar (sin roles) | 2935 |
+| Conceptos con más de una redacción unificada | 814 |
 
 Conceptos que más variantes unificaron:
 
@@ -60,48 +60,48 @@ Por nivel:
 
 | Nivel | Entradas |
 | --- | --- |
-| apoyo | 2219 |
-| troncal | 653 |
+| apoyo | 2319 |
+| troncal | 677 |
 
 Por profundidad:
 
 | Profundidad | Entradas |
 | --- | --- |
-| compuesta desde las clases | 2240 |
+| compuesta desde las clases | 2364 |
 | desarrollada | 632 |
 
 Por tipo:
 
 | Tipo | Entradas |
 | --- | --- |
-| concepto | 2551 |
-| práctica o técnica | 105 |
-| sigla | 102 |
+| concepto | 2663 |
+| práctica o técnica | 110 |
+| sigla | 105 |
 | rol profesional | 61 |
-| métrica | 50 |
+| métrica | 54 |
 | norma o marco | 3 |
 
 Por origen del concepto:
 
 | Origen | Entradas |
 | --- | --- |
-| definición de trabajo | 2705 |
+| definición de trabajo | 2828 |
 | glosario de la clase | 65 |
 | guía de rol | 61 |
-| tema de la clase (en dos o más clases) | 41 |
+| tema de la clase (en dos o más clases) | 42 |
 
 Por familia (etapa de la primera clase donde aparece):
 
 | Familia | Entradas |
 | --- | --- |
 | A — Fundamentos de la profesión | 406 |
-| B — Programación y construcción | 272 |
-| C — Producto, requisitos y especificación | 432 |
-| D — Superficies y formas de software | 491 |
-| E — Diseño, arquitectura, datos e integración | 530 |
-| F — Calidad, seguridad y entrega | 229 |
-| G — Operación, evolución y liderazgo | 168 |
-| H — Ingeniería de software nativa con IA | 283 |
+| B — Programación y construcción | 316 |
+| C — Producto, requisitos y especificación | 429 |
+| D — Superficies y formas de software | 484 |
+| E — Diseño, arquitectura, datos e integración | 590 |
+| F — Calidad, seguridad y entrega | 250 |
+| G — Operación, evolución y liderazgo | 183 |
+| H — Ingeniería de software nativa con IA | 277 |
 | Rutas por rol | 61 |
 
 Por parte de primera aparición:
@@ -109,11 +109,11 @@ Por parte de primera aparición:
 | Parte | Entradas | Troncales | De apoyo |
 | --- | --- | --- | --- |
 | [Parte 00 — Ingeniería de software como profesión](../classes/part-00-ingenieria-de-software-como-profesion/README.md) | 112 | 30 | 82 |
-| [Parte 01 — Computadores y representación de información](../classes/part-01-computadores-y-representacion-de-informacion/README.md) | 107 | 25 | 82 |
-| [Parte 02 — Sistemas operativos, terminal y automatización base](../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md) | 95 | 37 | 58 |
-| [Parte 03 — Redes, Internet y protocolos](../classes/part-03-redes-internet-y-protocolos/README.md) | 55 | 13 | 42 |
-| [Parte 04 — Pensamiento computacional y resolución de problemas](../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md) | 51 | 15 | 36 |
-| [Parte 05 — Fundamentos de programación](../classes/part-05-fundamentos-de-programacion/README.md) | 41 | 7 | 34 |
+| [Parte 01 — Computadores y representación de información](../classes/part-01-computadores-y-representacion-de-informacion/README.md) | 107 | 26 | 81 |
+| [Parte 02 — Sistemas operativos, terminal y automatización base](../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md) | 95 | 38 | 57 |
+| [Parte 03 — Redes, Internet y protocolos](../classes/part-03-redes-internet-y-protocolos/README.md) | 55 | 14 | 41 |
+| [Parte 04 — Pensamiento computacional y resolución de problemas](../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md) | 51 | 16 | 35 |
+| [Parte 05 — Fundamentos de programación](../classes/part-05-fundamentos-de-programacion/README.md) | 85 | 15 | 70 |
 | [Parte 06 — Paradigmas de programación](../classes/part-06-paradigmas-de-programacion/README.md) | 62 | 20 | 42 |
 | [Parte 07 — Estructuras de datos y algoritmos](../classes/part-07-estructuras-de-datos-y-algoritmos/README.md) | 60 | 25 | 35 |
 | [Parte 08 — Entornos, herramientas y depuración](../classes/part-08-entornos-herramientas-y-depuracion/README.md) | 62 | 23 | 39 |
@@ -122,43 +122,43 @@ Por parte de primera aparición:
 | [Parte 11 — Economía, métricas y decisiones de producto](../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md) | 58 | 27 | 31 |
 | [Parte 12 — Ingeniería de requisitos](../classes/part-12-ingenieria-de-requisitos/README.md) | 56 | 41 | 15 |
 | [Parte 13 — Especificaciones, contratos y modelos](../classes/part-13-especificaciones-contratos-y-modelos/README.md) | 56 | 31 | 25 |
-| [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 55 | 9 | 46 |
+| [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 54 | 9 | 45 |
 | [Parte 15 — Procesos, planificación y estimación](../classes/part-15-procesos-planificacion-y-estimacion/README.md) | 49 | 24 | 25 |
-| [Parte 16 — Git, colaboración y código abierto](../classes/part-16-git-colaboracion-y-codigo-abierto/README.md) | 56 | 17 | 39 |
+| [Parte 16 — Git, colaboración y código abierto](../classes/part-16-git-colaboracion-y-codigo-abierto/README.md) | 54 | 15 | 39 |
 | [Parte 17 — Documentación y conocimiento técnico](../classes/part-17-documentacion-y-conocimiento-tecnico/README.md) | 55 | 15 | 40 |
-| [Parte 18 — CLI, TUI, servicios y automatización](../classes/part-18-cli-tui-servicios-y-automatizacion/README.md) | 48 | 9 | 39 |
-| [Parte 19 — Web, frontend y aplicaciones progresivas](../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md) | 88 | 8 | 80 |
-| [Parte 20 — Backend, APIs y procesamiento asíncrono](../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md) | 137 | 23 | 114 |
+| [Parte 18 — CLI, TUI, servicios y automatización](../classes/part-18-cli-tui-servicios-y-automatizacion/README.md) | 47 | 9 | 38 |
+| [Parte 19 — Web, frontend y aplicaciones progresivas](../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md) | 87 | 8 | 79 |
+| [Parte 20 — Backend, APIs y procesamiento asíncrono](../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md) | 134 | 30 | 104 |
 | [Parte 21 — Software móvil, escritorio y multiplataforma](../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md) | 45 | 16 | 29 |
-| [Parte 22 — Embedded, IoT y tiempo real](../classes/part-22-embedded-iot-y-tiempo-real/README.md) | 48 | 17 | 31 |
+| [Parte 22 — Embedded, IoT y tiempo real](../classes/part-22-embedded-iot-y-tiempo-real/README.md) | 47 | 16 | 31 |
 | [Parte 23 — Runtimes y plataformas modernas](../classes/part-23-runtimes-y-plataformas-modernas/README.md) | 80 | 9 | 71 |
-| [Parte 24 — Software especializado y dominios](../classes/part-24-software-especializado-y-dominios/README.md) | 49 | 8 | 41 |
+| [Parte 24 — Software especializado y dominios](../classes/part-24-software-especializado-y-dominios/README.md) | 48 | 8 | 40 |
 | [Parte 25 — Diseño, patrones y refactorización](../classes/part-25-diseno-patrones-y-refactorizacion/README.md) | 40 | 11 | 29 |
-| [Parte 26 — Patrones de diseño, empresariales y de resiliencia](../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md) | 49 | 6 | 43 |
+| [Parte 26 — Patrones de diseño, empresariales y de resiliencia](../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md) | 45 | 6 | 39 |
 | [Parte 27 — Arquitectura de software y dominio](../classes/part-27-arquitectura-de-software-y-dominio/README.md) | 44 | 16 | 28 |
-| [Parte 28 — Estilos arquitectónicos](../classes/part-28-estilos-arquitectonicos/README.md) | 69 | 9 | 60 |
-| [Parte 29 — Datos, persistencia y recuperación](../classes/part-29-datos-persistencia-y-recuperacion/README.md) | 45 | 15 | 30 |
-| [Parte 30 — Ingeniería de datos y plataformas de datos](../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md) | 59 | 7 | 52 |
+| [Parte 28 — Estilos arquitectónicos](../classes/part-28-estilos-arquitectonicos/README.md) | 69 | 10 | 59 |
+| [Parte 29 — Datos, persistencia y recuperación](../classes/part-29-datos-persistencia-y-recuperacion/README.md) | 81 | 22 | 59 |
+| [Parte 30 — Ingeniería de datos y plataformas de datos](../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md) | 58 | 6 | 52 |
 | [Parte 31 — Integración, eventos y mensajería](../classes/part-31-integracion-eventos-y-mensajeria/README.md) | 42 | 10 | 32 |
-| [Parte 32 — Concurrencia y sistemas distribuidos](../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md) | 36 | 6 | 30 |
+| [Parte 32 — Concurrencia y sistemas distribuidos](../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md) | 66 | 6 | 60 |
 | [Parte 33 — Cloud, plataforma e infraestructura](../classes/part-33-cloud-plataforma-e-infraestructura/README.md) | 44 | 20 | 24 |
-| [Parte 34 — SaaS y plataformas de producto](../classes/part-34-saas-y-plataformas-de-producto/README.md) | 68 | 3 | 65 |
+| [Parte 34 — SaaS y plataformas de producto](../classes/part-34-saas-y-plataformas-de-producto/README.md) | 67 | 3 | 64 |
 | [Parte 35 — Estrategia y técnicas de prueba](../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md) | 32 | 2 | 30 |
 | [Parte 36 — Calidad, rendimiento y resiliencia](../classes/part-36-calidad-rendimiento-y-resiliencia/README.md) | 29 | 5 | 24 |
 | [Parte 37 — Sistemas críticos, tiempo real y normas de seguridad](../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md) | 63 | 1 | 62 |
-| [Parte 38 — Seguridad, privacidad y cumplimiento](../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md) | 38 | 0 | 38 |
-| [Parte 39 — Build, release y cadena de suministro](../classes/part-39-build-release-y-cadena-de-suministro/README.md) | 35 | 3 | 32 |
+| [Parte 38 — Seguridad, privacidad y cumplimiento](../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md) | 61 | 2 | 59 |
+| [Parte 39 — Build, release y cadena de suministro](../classes/part-39-build-release-y-cadena-de-suministro/README.md) | 33 | 3 | 30 |
 | [Parte 40 — CI/CD, IaC y platform engineering](../classes/part-40-ci-cd-iac-y-platform-engineering/README.md) | 32 | 3 | 29 |
-| [Parte 41 — Observabilidad, SRE e incidentes](../classes/part-41-observabilidad-sre-e-incidentes/README.md) | 39 | 1 | 38 |
-| [Parte 42 — Ingeniería del caos](../classes/part-42-ingenieria-del-caos/README.md) | 48 | 4 | 44 |
+| [Parte 41 — Observabilidad, SRE e incidentes](../classes/part-41-observabilidad-sre-e-incidentes/README.md) | 55 | 1 | 54 |
+| [Parte 42 — Ingeniería del caos](../classes/part-42-ingenieria-del-caos/README.md) | 47 | 4 | 43 |
 | [Parte 43 — Mantenimiento y modernización legacy](../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md) | 35 | 2 | 33 |
 | [Parte 44 — Gestión, liderazgo y práctica profesional](../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md) | 46 | 3 | 43 |
 | [Parte 45 — Metodologías de desarrollo: de TDD a ODD](../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md) | 51 | 2 | 49 |
-| [Parte 46 — Desarrollo de software asistido por IA](../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md) | 46 | 1 | 45 |
-| [Parte 47 — SPEC, agentes y ciclo de vida agentic](../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) | 44 | 1 | 43 |
-| [Parte 48 — Harness y agentic engineering](../classes/part-48-harness-y-agentic-engineering/README.md) | 39 | 2 | 37 |
-| [Parte 49 — Patrones agénticos y sistemas con LLM](../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md) | 51 | 1 | 50 |
-| [Parte 50 — Machine learning en producción y MLOps](../classes/part-50-machine-learning-en-produccion-y-mlops/README.md) | 52 | 2 | 50 |
+| [Parte 46 — Desarrollo de software asistido por IA](../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md) | 45 | 0 | 45 |
+| [Parte 47 — SPEC, agentes y ciclo de vida agentic](../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) | 43 | 1 | 42 |
+| [Parte 48 — Harness y agentic engineering](../classes/part-48-harness-y-agentic-engineering/README.md) | 38 | 2 | 36 |
+| [Parte 49 — Patrones agénticos y sistemas con LLM](../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md) | 50 | 1 | 49 |
+| [Parte 50 — Machine learning en producción y MLOps](../classes/part-50-machine-learning-en-produccion-y-mlops/README.md) | 50 | 2 | 48 |
 | [Parte 51 — Arquitectura empresarial y de soluciones](../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md) | 48 | 0 | 48 |
 
 ---

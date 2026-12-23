@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P38-C009](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c009-vulnerabilidades-divulgacion-y-respuesta/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Alcance](./alcance.md), [Huella](../h/huella.md), [Registro](../r/registro.md), [Bitácora encadenada](../b/bitacora-encadenada.md), [Compuerta](../c/compuerta.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md).
+- **Ver también:** [Alcance](./alcance.md), [Huella](../h/huella.md), [Registro](../r/registro.md), [Resumen](../r/resumen.md), [Bitácora encadenada](../b/bitacora-encadenada.md), [Compuerta](../c/compuerta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

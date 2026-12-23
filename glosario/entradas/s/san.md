@@ -39,7 +39,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C006](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Extensión](../e/extension.md), [Alcance](../a/alcance.md), [ALPN](../a/alpn.md), [Ancla de confianza](../a/ancla-de-confianza.md), [Certificado](../c/certificado.md), [Diagnóstico](../d/diagnostico.md).
+- **Ver también:** [Extensión](../e/extension.md), [Identidad](../i/identidad.md), [Alcance](../a/alcance.md), [ALPN](../a/alpn.md), [Ancla de confianza](../a/ancla-de-confianza.md), [Certificado](../c/certificado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Prueba de pares
 
-[↑ Glosario](../../README.md) · [← Prueba de integración](./prueba-de-integracion.md) · [Prueba de pico →](./prueba-de-pico.md)
+[↑ Glosario](../../README.md) · [← Prueba de leyes](./prueba-de-leyes.md) · [Prueba de pico →](./prueba-de-pico.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba de integración](./prueba-de-integracion.md) · [Prueba de pico →](./prueba-de-pico.md)
+[↑ Glosario](../../README.md) · [← Prueba de leyes](./prueba-de-leyes.md) · [Prueba de pico →](./prueba-de-pico.md)

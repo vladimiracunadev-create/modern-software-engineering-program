@@ -1,8 +1,8 @@
 # Exhaustividad
 
-[↑ Glosario](../../README.md) · [← Exclusión](./exclusion.md) · [Éxito y no éxito →](./exito-y-no-exito.md)
+[↑ Glosario](../../README.md) · [← Exfiltración](./exfiltracion.md) · [Éxito y no éxito →](./exito-y-no-exito.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
 ## Definición
 
@@ -12,6 +12,7 @@ Definición de trabajo de [SE-P26-C012 — Proyecto: catálogo de patrones de un
 
 El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
 
+- En [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md): Propiedad de un `match` que trata todas las variantes del tipo.
 - En [SE-P40-C003 — Tests, seguridad y políticas como gates](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md): Fracción de los problemas reales que una regla avisa.
 
 ## Por qué importa
@@ -24,15 +25,15 @@ Según [SE-P26-C012 — Proyecto: catálogo de patrones de un sistema real](../.
 
 El **detector por nombre** busca las palabras `Strategy`, `Observer`, `Decorator`, `Factory` y `Singleton` en los nombres de clase: obtiene 2 verdaderos positivos, **5 falsos positivos** y 6 falsos negativos, con **29 % de precisión** y **25 % de exhaustividad**. El **detector estructural** busca la forma con `ast`: una clase abstracta con al menos dos subclases, una subclase que guarda una instancia de su propia base, una lista de llamables con métodos que añaden y recorren, un diccionario de clases y un `__new__` que consulta un atributo de clase. Obtiene 6 verdaderos positivos, 1 falso positivo (el acumulador) y 2 falsos negativos (los dos patrones con diccionarios), con **86 % de precisión** y **75 % de exhaustividad**.
 
-Según [SE-P40-C003 — Tests, seguridad y políticas como gates](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md):
+Según [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md):
 
-Una **política como código** es una regla escrita en un lenguaje ejecutable que se evalúa sobre datos de entrada (la configuración de infraestructura, un archivo de flujo de trabajo, una lista de dependencias) y produce una decisión. Las reglas pueden basarse en **texto** (patrones que buscan cadenas) o en **estructura** (reglas sobre el árbol analizado del archivo). Las de texto son simples y producen falsas alarmas: un comentario que contiene una instrucción peligrosa, un nombre de paso que menciona un evento, un valor que parece un dato controlado por un tercero pero es un número. Se evalúan con tres medidas: **precisión** (de lo que avisa, qué parte es real), **exhaustividad** (de lo real, qué parte avisa) y falsos positivos por regla. Una regla ruidosa se vuelve una excepción permanente.
+La sentencia `match` compara un valor con patrones, entre ellos patrones de clase que extraen campos (`case Pagado(monto=m):`). Python no obliga a cubrir todas las variantes: la exhaustividad la comprueba un verificador estático si el último caso es `case _: assert_never(e)`, función de `typing` (3.11) que el verificador acepta solo si no queda ninguna variante sin tratar, y que en ejecución lanza `AssertionError` si llega a ejecutarse.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P26-C012 — Proyecto: catálogo de patrones de un sistema real](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c012-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md):
+Ejemplo de [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md) (sección «Preguntas frecuentes»):
 
-*Escenario ilustrativo: las cifras de este ejemplo son supuestos de la narración, no mediciones.*
+No como construcción propia: se simulan con una unión de clases y `match`. La exhaustividad la comprueba un verificador estático, no el intérprete.
 
 ## Errores y confusiones comunes
 
@@ -43,17 +44,19 @@ Las clases no registran errores específicos de este término.
 Lo que las clases dicen sobre dónde deja de valer este término:
 
 - **Dónde deja de valer:** el corpus es pequeño, escrito por el autor, y el detector estructural se escribió conociéndolo; con código real, los patrones tienen más variantes y la precisión y la exhaustividad bajarían. ([SE-P26-C012](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c012-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md))
+- La exhaustividad la comprueba un verificador estático, no el intérprete. ([SE-P05-C014](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-P26-C011](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c011-taller-refactorizar-con-patrones-y-medir-su-costo/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Problemas](../p/problemas.md), [Regla](../r/regla.md), [ADR](../a/adr.md), [Candidato descartado](../c/candidato-descartado.md), [Catálogo de patrones de un sistema](../c/catalogo-de-patrones-de-un-sistema.md), [Compuerta](../c/compuerta.md).
+- **Prerrequisito:** las clases previas [SE-P05-C005](../../../classes/part-05-fundamentos-de-programacion/se-p05-c005-errores-excepciones-y-resultados-explicitos/README.md), [SE-P05-C012](../../../classes/part-05-fundamentos-de-programacion/se-p05-c012-depuracion-y-programacion-defensiva/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Problemas](../p/problemas.md), [Propiedad](../p/propiedad.md), [Regla](../r/regla.md), [Tipo](../t/tipo.md), [ADR](../a/adr.md), [Borrado de tipos](../b/borrado-de-tipos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
 - [SE-P26-C012 — Proyecto: catálogo de patrones de un sistema real](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c012-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md) — [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md), Patrones de diseño, empresariales y de resiliencia.
 - [SE-P40-C003 — Tests, seguridad y políticas como gates](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md) — [Parte 40](../../../classes/part-40-ci-cd-iac-y-platform-engineering/README.md), CI/CD, IaC y platform engineering.
 
@@ -69,12 +72,12 @@ El programa no registra sinónimos ni traducciones distintas de la forma del tí
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
-- [GitHub Actions: uso seguro](https://docs.github.com/en/actions/reference/security/secure-use) — acciones fijadas, permisos del token e inyección en scripts; autoridad: documentación de GitHub.
-- [NIST SP 800-218 (SSDF)](https://csrc.nist.gov/pubs/sp/800/218/final) — prácticas de desarrollo seguro; autoridad: NIST.
-- [Open Policy Agent](https://www.openpolicyagent.org/docs) — políticas como código; autoridad: documentación del proyecto.
-- [Luo et al., «An empirical analysis of flaky tests»](https://doi.org/10.1145/2635868.2635920) — causas de las pruebas inestables (FSE 2014); autoridad: artículo con DOI verificado en Crossref.
-- [Google Testing Blog: flaky tests](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html) — gestión de pruebas inestables; autoridad: Google.
+- [Python: typing](https://docs.python.org/3/library/typing.html) — `Generic`, `TypeVar`, uniones y `assert_never`; autoridad: Python Software Foundation.
+- [PEP 484: Type Hints](https://peps.python.org/pep-0484/) — anotaciones como información para herramientas externas; autoridad: Python Software Foundation.
+- [PEP 634: Structural Pattern Matching: Specification](https://peps.python.org/pep-0634/) — especificación de `match`; autoridad: Python Software Foundation.
+- [PEP 636: Structural Pattern Matching: Tutorial](https://peps.python.org/pep-0636/) — patrones de clase, de unión y caso comodín; autoridad: Python Software Foundation.
+- [Python: dataclasses](https://docs.python.org/3/library/dataclasses.html) — `frozen=True` y comparación por valor; autoridad: Python Software Foundation.
 
 ---
 
-[↑ Glosario](../../README.md) · [← Exclusión](./exclusion.md) · [Éxito y no éxito →](./exito-y-no-exito.md)
+[↑ Glosario](../../README.md) · [← Exfiltración](./exfiltracion.md) · [Éxito y no éxito →](./exito-y-no-exito.md)

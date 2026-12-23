@@ -1,6 +1,6 @@
 # Licencia de software
 
-[↑ Glosario](../../README.md) · [← Ley de Little](./ley-de-little.md) · [Lifecycle y caché →](./lifecycle-y-cache.md)
+[↑ Glosario](../../README.md) · [← Ley de Little](./ley-de-little.md) · [Líder obsoleto →](./lider-obsoleto.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 16](../../../classes/part-16-git-colaboracion-y-codigo-abierto/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ley de Little](./ley-de-little.md) · [Lifecycle y caché →](./lifecycle-y-cache.md)
+[↑ Glosario](../../README.md) · [← Ley de Little](./ley-de-little.md) · [Líder obsoleto →](./lider-obsoleto.md)

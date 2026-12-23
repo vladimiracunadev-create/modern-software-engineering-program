@@ -1,6 +1,6 @@
 # Bitácora encadenada
 
-[↑ Glosario](../../README.md) · [← Bitácora de cambios](./bitacora-de-cambios.md) · [Blast radius →](./blast-radius.md)
+[↑ Glosario](../../README.md) · [← Bitácora de depuración](./bitacora-de-depuracion.md) · [Blast radius →](./blast-radius.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P46-C003](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c003-contexto-archivos-memoria-y-recuperacion/README.md), [SE-P46-C006](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c006-generacion-de-pruebas-documentacion-y-migraciones/README.md), [SE-P46-C007](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c007-revision-refactorizacion-y-explicacion-asistidas/README.md), [SE-P46-C008](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c008-context-engineering-y-reduccion-de-ambiguedad/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Huella](../h/huella.md), [Registro](../r/registro.md), [Ancla externa](../a/ancla-externa.md), [Compuerta](../c/compuerta.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md), [Reversibilidad](../r/reversibilidad.md).
+- **Ver también:** [Huella](../h/huella.md), [Registro](../r/registro.md), [Resumen](../r/resumen.md), [Ancla externa](../a/ancla-externa.md), [Compuerta](../c/compuerta.md), [Criterio de aceptación](../c/criterio-de-aceptacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Bitácora de cambios](./bitacora-de-cambios.md) · [Blast radius →](./blast-radius.md)
+[↑ Glosario](../../README.md) · [← Bitácora de depuración](./bitacora-de-depuracion.md) · [Blast radius →](./blast-radius.md)

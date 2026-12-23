@@ -1,6 +1,6 @@
 # Horizonte de equilibrio
 
-[↑ Glosario](../../README.md) · [← Hora civil](./hora-civil.md) · [Horizonte de predictibilidad →](./horizonte-de-predictibilidad.md)
+[↑ Glosario](../../README.md) · [← Hora local ambigua o inexistente](./hora-local-ambigua-o-inexistente.md) · [Horizonte de predictibilidad →](./horizonte-de-predictibilidad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md)
 
@@ -64,4 +64,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Hora civil](./hora-civil.md) · [Horizonte de predictibilidad →](./horizonte-de-predictibilidad.md)
+[↑ Glosario](../../README.md) · [← Hora local ambigua o inexistente](./hora-local-ambigua-o-inexistente.md) · [Horizonte de predictibilidad →](./horizonte-de-predictibilidad.md)

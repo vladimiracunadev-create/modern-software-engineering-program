@@ -1,6 +1,6 @@
 # Estadísticas por grupo
 
-[↑ Glosario](../../README.md) · [← Estabilidad de segmentos](./estabilidad-de-segmentos.md) · [Estado →](./estado.md)
+[↑ Glosario](../../README.md) · [← Estadística de índice](./estadistica-de-indice.md) · [Estado →](./estado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Estabilidad de segmentos](./estabilidad-de-segmentos.md) · [Estado →](./estado.md)
+[↑ Glosario](../../README.md) · [← Estadística de índice](./estadistica-de-indice.md) · [Estado →](./estado.md)

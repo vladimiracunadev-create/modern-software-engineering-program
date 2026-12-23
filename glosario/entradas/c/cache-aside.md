@@ -1,6 +1,6 @@
 # Cache-aside
 
-[↑ Glosario](../../README.md) · [← Caché LRU](./cache-lru.md) · [Cadena de hashes →](./cadena-de-hashes.md)
+[↑ Glosario](../../README.md) · [← Caché LRU](./cache-lru.md) · [Cadena de custodia →](./cadena-de-custodia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P29-C007](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Base](../b/base.md), [Guarda](../g/guarda.md), [Patrón](../p/patron.md), [Resultado](../r/resultado.md), [Estampida](../e/estampida.md), [Invalidación](../i/invalidacion.md).
+- **Ver también:** [Base](../b/base.md), [Caché](./cache.md), [Guarda](../g/guarda.md), [Patrón](../p/patron.md), [Estampida](../e/estampida.md), [Invalidación](../i/invalidacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Caché LRU](./cache-lru.md) · [Cadena de hashes →](./cadena-de-hashes.md)
+[↑ Glosario](../../README.md) · [← Caché LRU](./cache-lru.md) · [Cadena de custodia →](./cadena-de-custodia.md)

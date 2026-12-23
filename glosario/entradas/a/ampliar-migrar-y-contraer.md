@@ -1,6 +1,6 @@
 # Ampliar, migrar y contraer
 
-[↑ Glosario](../../README.md) · [← Amortizado](./amortizado.md) · [Amplificación de reintentos →](./amplificacion-de-reintentos.md)
+[↑ Glosario](../../README.md) · [← Amortizado](./amortizado.md) · [Amplificación de escritura →](./amplificacion-de-escritura.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Amortizado](./amortizado.md) · [Amplificación de reintentos →](./amplificacion-de-reintentos.md)
+[↑ Glosario](../../README.md) · [← Amortizado](./amortizado.md) · [Amplificación de escritura →](./amplificacion-de-escritura.md)

@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C011](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c011-taller-convertir-intencion-en-contrato-comprobable/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Sistema operativo](../s/sistema-operativo.md), [Huella](./huella.md), [Paquete](../p/paquete.md), [Alcance de un cambio](../a/alcance-de-un-cambio.md), [Análisis de impacto](../a/analisis-de-impacto.md), [Manifiesto](../m/manifiesto.md).
+- **Ver también:** [Sistema operativo](../s/sistema-operativo.md), [Huella](./huella.md), [Paquete](../p/paquete.md), [Resumen](../r/resumen.md), [Alcance de un cambio](../a/alcance-de-un-cambio.md), [Análisis de impacto](../a/analisis-de-impacto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

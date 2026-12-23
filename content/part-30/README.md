@@ -42,11 +42,11 @@ Podrás construir un formato columnar mínimo, medir su tamaño y los bytes que 
 
 ## Prerrequisitos enlazados
 
-- [Parte 29 — Datos, persistencia y recuperación](../../classes/part-29-datos-persistencia-y-recuperacion/): modelado (`SE-P29-C001`), transacciones (`SE-P29-C003`), índices y patrones de acceso (`SE-P29-C005`), migraciones compatibles (`SE-P29-C006`), privacidad y retención (`SE-P29-C010`) y proyecto de capa de datos (`SE-P29-C012`).
+- [Parte 29 — Datos, persistencia y recuperación](../../classes/part-29-datos-persistencia-y-recuperacion/): modelado (`SE-P29-C001`), transacciones (`SE-P29-C003`), índices y patrones de acceso (`SE-P29-C005`), migraciones compatibles (`SE-P29-C006`), privacidad y retención (`SE-P29-C010`) y proyecto de capa de datos (`SE-P29-C016`).
 - [Parte 31 — Integración, eventos y mensajería](../../classes/part-31-integracion-eventos-y-mensajeria/): semánticas de entrega (`SE-P31-C004`), idempotencia y sagas (`SE-P31-C005`), CDC, ETL y ELT (`SE-P31-C006`) y compatibilidad de esquemas (`SE-P31-C008`).
 - [Parte 36 — Calidad, rendimiento y resiliencia](../../classes/part-36-calidad-rendimiento-y-resiliencia/): modelos de calidad (`SE-P36-C001`), latencia y capacidad (`SE-P36-C004`) y reintentos (`SE-P36-C006`).
 - [Parte 38 — Seguridad, privacidad y cumplimiento](../../classes/part-38-seguridad-privacidad-y-cumplimiento/): secretos (`SE-P38-C006`), privacidad por diseño (`SE-P38-C007`) y cumplimiento y sus límites (`SE-P38-C010`).
-- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): señales (`SE-P41-C001`), SLO (`SE-P41-C005`), alertas accionables (`SE-P41-C006`) y diagnóstico con telemetría incompleta (`SE-P41-C011`).
+- [Parte 41 — Observabilidad, SRE e incidentes](../../classes/part-41-observabilidad-sre-e-incidentes/): señales (`SE-P41-C001`), SLO (`SE-P41-C005`), alertas accionables (`SE-P41-C006`) y diagnóstico con telemetría incompleta (`SE-P41-C015`).
 - Python 3.11+ y terminal; los experimentos usan solo la biblioteca estándar (`sqlite3`, `zlib`, `array`, `hmac`, `tempfile`) y escriben únicamente en directorios temporales.
 
 ## Bloques y progresión

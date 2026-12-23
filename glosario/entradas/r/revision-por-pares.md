@@ -38,7 +38,7 @@ La estimación supone independencia y homogeneidad que rara vez se cumplen. Las 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C011](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c011-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Camino crítico](../c/camino-critico.md), [Contenido de una especificación](../c/contenido-de-una-especificacion.md), [Decisión de entrega](../d/decision-de-entrega.md), [Validador de estructura](../v/validador-de-estructura.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Camino crítico](../c/camino-critico.md), [Contenido de una especificación](../c/contenido-de-una-especificacion.md), [Decisión de entrega](../d/decision-de-entrega.md), [Validador de estructura](../v/validador-de-estructura.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

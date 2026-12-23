@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **prueba de regresión** es una prueba que falla ante el defecto original y pasa con la corrección, y que se conserva para detectar si el defecto reaparece. `SE-P05-C009` (pruebas tempranas y diseño por ejemplos) es la clase donde se define; `SE-P20-C016` y `SE-P38-C011` la reutilizan en talleres de reparación de una API y de un control de seguridad. No es lo mismo que «volver a ejecutar todas las pruebas»: aquí el término nombra una prueba concreta nacida de un defecto concreto.
+Una **prueba de regresión** es una prueba que falla ante el defecto original y pasa con la corrección, y que se conserva para detectar si el defecto reaparece. `SE-P05-C009` (pruebas tempranas y diseño por ejemplos) es la clase donde se define; `SE-P20-C016` y `SE-P38-C015` la reutilizan en talleres de reparación de una API y de un control de seguridad. No es lo mismo que «volver a ejecutar todas las pruebas»: aquí el término nombra una prueba concreta nacida de un defecto concreto.
 
 ## Por qué importa
 

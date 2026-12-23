@@ -1,6 +1,6 @@
 # Operaciones idempotentes
 
-[↑ Glosario](../../README.md) · [← Operación](./operacion.md) · [Operadores como álgebra de flujos →](./operadores-como-algebra-de-flujos.md)
+[↑ Glosario](../../README.md) · [← Operación indeterminada](./operacion-indeterminada.md) · [Operadores como álgebra de flujos →](./operadores-como-algebra-de-flujos.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Operación](./operacion.md) · [Operadores como álgebra de flujos →](./operadores-como-algebra-de-flujos.md)
+[↑ Glosario](../../README.md) · [← Operación indeterminada](./operacion-indeterminada.md) · [Operadores como álgebra de flujos →](./operadores-como-algebra-de-flujos.md)

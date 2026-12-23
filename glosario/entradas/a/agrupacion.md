@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Alerta de varias ventanas](./alerta-de-varias-ventanas.md), [Fatiga de alertas](../f/fatiga-de-alertas.md), [Página](../p/pagina.md), [Tasa de consumo](../t/tasa-de-consumo.md).
+- **Ver también:** [Unión](../u/union.md), [Alerta de varias ventanas](./alerta-de-varias-ventanas.md), [Fatiga de alertas](../f/fatiga-de-alertas.md), [Página](../p/pagina.md), [Tasa de consumo](../t/tasa-de-consumo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,7 +1,7 @@
 # Parte 38 — Seguridad, privacidad y cumplimiento
 
 <!-- visual-bloque:inicio -->
-![Mapa del bloque 38: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-38.svg)
+![Mapa del bloque 38: 16 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-38.svg)
 <!-- visual-bloque:fin -->
 
 La Parte 36 enseñó a prometer una calidad medible y a medirla sin engañarse. La pregunta cambia de «¿cumple su promesa?» a «¿qué pasa cuando alguien quiere que no la cumpla?». Esta parte trabaja sobre **la plataforma de entregas de tareas**, un caso sintético, vista desde quien la ataca y desde quien la protege: alterar una nota, leer entregas ajenas, suplantar a un docente. Cada clase convierte una creencia («está cifrado», «tiene límite de intentos», «está anonimizado») en una medida, muestra cómo falla y declara qué no demuestra.
@@ -54,17 +54,20 @@ medir defensas de SQL por contexto contra SQLite real, codificadores por context
 2. **Identidad y acceso:** `SE-P38-C002` y `SE-P38-C003` prueban quién eres y qué puedes hacer.
 3. **Entradas y claves:** `SE-P38-C004` a `SE-P38-C006` separan dato de instrucción, usan la criptografía por contrato y gestionan secretos.
 4. **Datos, proceso y respuesta:** `SE-P38-C007` a `SE-P38-C010` cubren privacidad, desarrollo seguro, vulnerabilidades y evidencia.
-5. **Aplicar e integrar:** `SE-P38-C011` y `SE-P38-C012` rompen controles aparentes y entregan un paquete verificable.
+5. **Ampliación profesional:** `SE-P38-C011` a `SE-P38-C014` profundizan en OWASP Top 10 a fondo, identidad federada: SAML y OIDC, seguridad en la nube, respuesta a incidentes de seguridad y análisis forense.
+6. **Aplicar e integrar:** `SE-P38-C015` y `SE-P38-C016` rompen controles aparentes y entregan un paquete verificable.
 
 ## Evidencia medida y límites
 
-Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las salidas deterministas fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones intencionales: las **lecturas de reloj** (tiempo por hash de `SE-P38-C002` y expresión regular de `SE-P38-C008`) cambian en cada equipo; y las **sondas de portabilidad** de `SE-P38-C012` difieren entre sistemas por diseño.
+Los experimentos se ejecutaron con CPython 3.12.9 en Windows 11 y se repitieron con CPython 3.12.3 en Ubuntu bajo WSL2. Los datos son **sintéticos**, las semillas están fijadas y las salidas deterministas fueron idénticas en ambos sistemas, cifra por cifra. Hay tres excepciones intencionales: las **lecturas de reloj** (tiempo por hash de `SE-P38-C002` y expresión regular de `SE-P38-C008`) cambian en cada equipo; y las **sondas de portabilidad** de `SE-P38-C016` difieren entre sistemas por diseño.
 
-Los experimentos son: grafo de ataque, coincidencia de revisores y deriva del modelo (`SE-P38-C001`); costo de adivinar, relleno de credenciales y sesión predecible (`SE-P38-C002`); trece mutantes de autorización, identificadores adivinables y acumulación de permisos (`SE-P38-C003`); defensas de SQL, contextos de salida y orden de validación (`SE-P38-C004`); nonce repetido, comparación temprana y colisión de nonces (`SE-P38-C005`); escáner de secretos, rotación y radio de una fuga (`SE-P38-C006`); unicidad, ruido y seudónimos (`SE-P38-C007`); mutantes del validador, reglas de `ast` y expresión regular (`SE-P38-C008`); puntajes CVSS, priorización y triaje (`SE-P38-C009`); embudo de cobertura, muestreo y registro encadenado (`SE-P38-C010`); cuatro controles aparentes (`SE-P38-C011`); y validador y huella de paquete (`SE-P38-C012`).
+Los experimentos son: grafo de ataque, coincidencia de revisores y deriva del modelo (`SE-P38-C001`); costo de adivinar, relleno de credenciales y sesión predecible (`SE-P38-C002`); trece mutantes de autorización, identificadores adivinables y acumulación de permisos (`SE-P38-C003`); defensas de SQL, contextos de salida y orden de validación (`SE-P38-C004`); nonce repetido, comparación temprana y colisión de nonces (`SE-P38-C005`); escáner de secretos, rotación y radio de una fuga (`SE-P38-C006`); unicidad, ruido y seudónimos (`SE-P38-C007`); mutantes del validador, reglas de `ast` y expresión regular (`SE-P38-C008`); puntajes CVSS, priorización y triaje (`SE-P38-C009`); embudo de cobertura, muestreo y registro encadenado (`SE-P38-C010`); cuatro controles aparentes (`SE-P38-C015`); y validador y huella de paquete (`SE-P38-C016`).
 
 Los parámetros (costos de aristas, ruido de revisores, distribución de contraseñas, reutilización del 2 %, adopción del 30 %, 13 defectos de autorización, 36 cargas SQL, 60 secretos plantados, 20 instancias, 5 000 estudiantes, 3 000 vulnerabilidades, 6 reportes por semana, 40 requisitos, 5 000 cargas de rutas y 14 mutaciones del paquete) son **supuestos del autor**, no mediciones. Cada clase los lista.
 
 Lo que **no se hizo**: no se atacó ningún sistema, cuenta, servicio ni persona reales ni se usó dato personal real; no se usó ninguna herramienta de pruebas de intrusión, de análisis comercial, gestor de secretos ni servicio de claves; el cifrado de `SE-P38-C005` es una construcción didáctica que no debe usarse en producción; no se interpretó ninguna ley (la clase **no** da asesoría legal) ni se evaluó conformidad con ninguna norma; los escáneres, reglas, validadores y mutantes se escribieron conociendo los casos que los evalúan, de modo que sus porcentajes marcan una frontera y no una tasa; no se probó macOS. La parte no tiene laboratorio en `labs/` y su contenido sigue pendiente de revisión humana independiente. La ampliación de `SE-P38-C002` simula 20 000 robos de credencial por diseño y tipo de robo.
+
+Las clases `SE-P38-C011` a `SE-P38-C014` añaden experimentos propios en `scripts/experiments_part38_amp.py` (`python scripts/experiments_part38_amp.py {owasp|federada|nube|incidentes|todo}`): datos sintéticos, semillas fijas y recuentos lógicos idénticos en Windows (CPython 3.12.9) y en Ubuntu bajo WSL (CPython 3.12.3); las cifras de cada clase se copian de esa ejecución y sus supuestos son del autor, no mediciones de sistemas reales.
 
 ## Guía razonada clase por clase
 
@@ -116,13 +119,31 @@ El puntaje describe, no decide. Mide CVSS con tres lecturas, estrategias de prio
 
 «Cubierto» depende de lo que se exija. Mide un embudo de cobertura, tamaños de muestra y un registro encadenado con ancla. Entrega la matriz de trazabilidad. `SE-P38-C011` pone a prueba controles que parecen funcionar.
 
-### Bloque 5 — Aplicar e integrar
+### Bloque 5 — Ampliación profesional
 
-#### SE-P38-C011 — Taller: explotar y reparar un control aparente
+#### SE-P38-C011 — OWASP Top 10 a fondo
 
-Un control que confía en un dato del atacante no controla. Rompe y repara cuatro controles con regresión. `SE-P38-C012` los integra.
+La clase existe para que dejes de usar la lista OWASP Top 10 como un cartel de diez nombres y la uses como un instrumento: para cada categoría debes poder escribir los casos de abuso concretos, ejecutarlos contra la versión vulnerable y contra la corregida, y contar cuántos acepta cada una. Una categoría que no sabes traducir en casos de abuso medibles no está controlada, solo nombrada. `SE-P38-C012` continúa con **Identidad federada: SAML y OIDC**.
 
-#### SE-P38-C012 — Proyecto: producto con seguridad verificable
+#### SE-P38-C012 — Identidad federada: SAML y OIDC
+
+La clase existe para que dejes de tratar el inicio de sesión federado como una caja que «ya viene resuelta» por el proveedor de identidad y lo trates como una frontera de confianza que tu aplicación debe verificar. Debes poder enumerar qué comprueba un verificador de SAML o de OpenID Connect, qué abuso queda abierto por cada comprobación que falta y qué tolerancia de reloj aceptas a cambio de qué riesgo. `SE-P38-C013` continúa con **Seguridad en la nube**.
+
+#### SE-P38-C013 — Seguridad en la nube
+
+La clase existe para que dejes de pensar que «está en la nube, luego lo protege el proveedor» y puedas decir, para cada control de un sistema desplegado, de quién es, cómo se comprueba y qué pasa cuando una configuración se desvía. `SE-P38-C014` continúa con **Respuesta a incidentes de seguridad y análisis forense**.
+
+#### SE-P38-C014 — Respuesta a incidentes de seguridad y análisis forense
+
+La clase existe para que dejes de tratar un incidente como una emergencia que se resuelve con valentía y lo trates como un proceso con decisiones medibles: qué se detecta y cuándo, cuánto daño se acumula hasta que se contiene, qué evidencia se pierde si se actúa en un orden u otro y qué se puede afirmar después sin que nadie pueda cuestionar la cadena de la prueba. `SE-P38-C015` continúa con **Taller: explotar y reparar un control aparente**.
+
+### Bloque 6 — Aplicar e integrar
+
+#### SE-P38-C015 — Taller: explotar y reparar un control aparente
+
+Un control que confía en un dato del atacante no controla. Rompe y repara cuatro controles con regresión. `SE-P38-C016` los integra.
+
+#### SE-P38-C016 — Proyecto: producto con seguridad verificable
 
 Un paquete completo no es un paquete verdadero. Mide tres validadores frente a 210 mutaciones y la huella entre dos sistemas. Entrega el paquete con `LIMITES.md`. La Parte 39 pasa a build, release y cadena de suministro.
 
@@ -140,8 +161,12 @@ Un paquete completo no es un paquete verdadero. Mide tres validadores frente a 2
 | [SE-P38-C008](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c008-secure-sdlc-abuso-y-pruebas-negativas/) | Secure SDLC, abuso y pruebas negativas | Entrega el catálogo de abusos |
 | [SE-P38-C009](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c009-vulnerabilidades-divulgacion-y-respuesta/) | Vulnerabilidades, divulgación y respuesta | Entrega la política de recepción y respuesta |
 | [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/) | Cumplimiento, evidencia y límites legales | Entrega la matriz de trazabilidad |
-| [SE-P38-C011](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-taller-explotar-y-reparar-un-control-aparente/) | Taller: explotar y reparar un control aparente | Rompe y repara cuatro controles con regresión |
-| [SE-P38-C012](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/) | Proyecto: producto con seguridad verificable | Entrega el paquete con `LIMITES.md` |
+| [SE-P38-C011](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/) | OWASP Top 10 a fondo | Entrega `owasp-log.md` con la tabla de categorías, los casos de abuso de cada una, el recuento aceptado por la versión vulnerable y la corregida (los de este experimento o los de tu propia aplicación sintética), el residuo y la categoría que declaras no medida |
+| [SE-P38-C012](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-identidad-federada-saml-y-oidc/) | Identidad federada: SAML y OIDC | Entrega `federada-log.md` con la tabla de abusos por configuración, la lista de comprobaciones que cierra cada uno y la elección de tolerancia con su ventana |
+| [SE-P38-C013](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/) | Seguridad en la nube | Entrega `nube-log.md` con la tabla de 65 hallazgos y de los 11 posteriores al recorte, la comparación de márgenes, los tres niveles de bloqueo y el recuento de puertos abiertos |
+| [SE-P38-C014](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c014-respuesta-a-incidentes-de-seguridad-y-analisis-forense/) | Respuesta a incidentes de seguridad y análisis forense | Entrega `incidente-log.md` con la predicción y la medida de pares invertidos, la tabla de reglas por latencia, la tabla de manipulaciones por forma de custodia y el orden de recolección elegido |
+| [SE-P38-C015](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c015-taller-explotar-y-reparar-un-control-aparente/) | Taller: explotar y reparar un control aparente | Rompe y repara cuatro controles con regresión |
+| [SE-P38-C016](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/) | Proyecto: producto con seguridad verificable | Entrega el paquete con `LIMITES.md` |
 
 ## Fuentes
 

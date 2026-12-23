@@ -41,7 +41,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P00-C001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-P00-C010](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Contradicción](../c/contradiccion.md), [Contrato](../c/contrato.md), [Flujo vertical](../f/flujo-vertical.md), [Fuente de verdad](../f/fuente-de-verdad.md), [Gap](../g/gap.md), [Punto de entrada](../p/punto-de-entrada.md).
+- **Ver también:** [Contradicción](../c/contradiccion.md), [Defecto](../d/defecto.md), [Contrato](../c/contrato.md), [Flujo vertical](../f/flujo-vertical.md), [Fuente de verdad](../f/fuente-de-verdad.md), [Gap](../g/gap.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

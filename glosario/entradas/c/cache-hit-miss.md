@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P00-C006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Ancho de banda](../a/ancho-de-banda.md), [Latencia](../l/latencia.md), [Localidad](../l/localidad.md), [Página](../p/pagina.md), [Persistencia](../p/persistencia.md).
+- **Ver también:** [Caché](./cache.md), [Ancho de banda](../a/ancho-de-banda.md), [Latencia](../l/latencia.md), [Localidad](../l/localidad.md), [Página](../p/pagina.md), [Persistencia](../p/persistencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

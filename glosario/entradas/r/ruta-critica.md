@@ -1,6 +1,6 @@
 # Ruta crítica
 
-[↑ Glosario](../../README.md) · [← Ruta canónica](./ruta-canonica.md) · [Ruta vertical →](./ruta-vertical.md)
+[↑ Glosario](../../README.md) · [← Ruta canónica](./ruta-canonica.md) · [Ruta de escalada →](./ruta-de-escalada.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ruta canónica](./ruta-canonica.md) · [Ruta vertical →](./ruta-vertical.md)
+[↑ Glosario](../../README.md) · [← Ruta canónica](./ruta-canonica.md) · [Ruta de escalada →](./ruta-de-escalada.md)

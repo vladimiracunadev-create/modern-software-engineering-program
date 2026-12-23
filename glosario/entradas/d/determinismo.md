@@ -38,7 +38,7 @@ El determinismo total es caro y a veces innecesario: un sistema distribuido con 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P24-C003](../../../classes/part-24-software-especializado-y-dominios/se-p24-c003-machine-learning-como-componente-de-producto/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estado](../e/estado.md), [Propiedad](../p/propiedad.md), [Resultado](../r/resultado.md), [Backfill](../b/backfill.md), [Bucle de juego](../b/bucle-de-juego.md), [Dato tardío](./dato-tardio.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Estado](../e/estado.md), [Propiedad](../p/propiedad.md), [Resultado](../r/resultado.md), [Archivo de transacciones](../a/archivo-de-transacciones.md), [Bucle de juego](../b/bucle-de-juego.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -46,6 +46,7 @@ El determinismo total es caro y a veces innecesario: un sistema distribuido con 
 **Se define o se desarrolla en:**
 
 - [SE-P24-C004 — Videojuegos, loops, entidades y simulación](../../../classes/part-24-software-especializado-y-dominios/se-p24-c004-videojuegos-loops-entidades-y-simulacion/README.md) — [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md), Software especializado y dominios.
+- [SE-P29-C014 — Recuperación a un punto en el tiempo](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c014-recuperacion-a-un-punto-en-el-tiempo/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 - [SE-P30-C004 — Transformación y orquestación idempotente con backfills](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c004-transformacion-y-orquestacion-idempotente-con-backfills/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
 - [SE-P35-C008 — Datos deterministas y gestión de fixtures](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c008-datos-deterministas-y-gestion-de-fixtures/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 

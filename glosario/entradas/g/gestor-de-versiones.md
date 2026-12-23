@@ -1,6 +1,6 @@
 # Gestor de versiones
 
-[↑ Glosario](../../README.md) · [← Generador](./generador.md) · [GIL →](./gil.md)
+[↑ Glosario](../../README.md) · [← Gestión de postura](./gestion-de-postura.md) · [GIL →](./gil.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -79,4 +79,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Generador](./generador.md) · [GIL →](./gil.md)
+[↑ Glosario](../../README.md) · [← Gestión de postura](./gestion-de-postura.md) · [GIL →](./gil.md)

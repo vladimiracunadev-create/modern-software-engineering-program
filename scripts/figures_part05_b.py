@@ -1,4 +1,4 @@
-"""Figures for SE-P05-C007 to SE-P05-C012 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
+"""Figures for SE-P05-C007 to SE-P05-C017 (Python 3.12 measured on Windows 11 and Ubuntu 24.04 under WSL2)."""
 from __future__ import annotations
 
 from figure_kit import Fig
@@ -223,7 +223,7 @@ def se070_refactor() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-P05-C011
+# ---------------------------------------------------------------- SE-P05-C016
 def se071_semantica() -> Fig:
     f = _fig(560, "Misma expresión, distinta semántica: lo medido en Python y lo documentado en Rust",
              "Python midió -7 // 2 = -4, -7 % 2 = 1, enteros de precisión arbitraria (2**63 existe), len('señal✓') = 6 y round(0.5), round(1.5), round(2.5) = 0, 2, 2. "
@@ -273,7 +273,7 @@ def se071_matriz() -> Fig:
     return finish(f, y)
 
 
-# ---------------------------------------------------------------- SE-P05-C012
+# ---------------------------------------------------------------- SE-P05-C017
 def se072_salidas() -> Fig:
     f = _fig(700, "Catorce invocaciones de la CLI y su contrato de salida (idéntico en Windows y Linux)",
              "Se invocó python -m diagnostic_cli con catorce entradas: la ruta feliz y el archivo vacío terminan con 0; la falta de argumentos con 2; JSON roto, NaN, presupuesto true y JSONL roto con 3; "
@@ -338,10 +338,10 @@ FIGURES = {
     "se-p05-c010-metricas-del-paquete.svg": se070_metricas,
     "se-p05-c010-nombre-o-indice.svg": se070_nombres,
     "se-p05-c010-refactor-protegido.svg": se070_refactor,
-    "se-p05-c011-semantica-por-lenguaje.svg": se071_semantica,
-    "se-p05-c011-contrato-comun.svg": se071_contrato,
-    "se-p05-c011-matriz-de-transferencia.svg": se071_matriz,
-    "se-p05-c012-contrato-de-salida.svg": se072_salidas,
-    "se-p05-c012-limites-de-entrada.svg": se072_limites,
-    "se-p05-c012-arranque-y-entrega.svg": se072_arranque,
+    "se-p05-c016-semantica-por-lenguaje.svg": se071_semantica,
+    "se-p05-c016-contrato-comun.svg": se071_contrato,
+    "se-p05-c016-matriz-de-transferencia.svg": se071_matriz,
+    "se-p05-c017-contrato-de-salida.svg": se072_salidas,
+    "se-p05-c017-limites-de-entrada.svg": se072_limites,
+    "se-p05-c017-arranque-y-entrega.svg": se072_arranque,
 }

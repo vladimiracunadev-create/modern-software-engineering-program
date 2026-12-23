@@ -38,7 +38,7 @@ Medir la correlación exige datos de escapes o una inyección controlada; con po
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P15-C007](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c007-riesgos-supuestos-issues-y-decisiones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Sobre](../s/sobre.md), [Criterio de aceptación](./criterio-de-aceptacion.md), [Definición de listo](../d/definicion-de-listo.md), [Definición de terminado](../d/definicion-de-terminado.md), [Escape](../e/escape.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Sobre](../s/sobre.md), [Criterio de aceptación](./criterio-de-aceptacion.md), [Definición de listo](../d/definicion-de-listo.md), [Definición de terminado](../d/definicion-de-terminado.md), [Escape](../e/escape.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

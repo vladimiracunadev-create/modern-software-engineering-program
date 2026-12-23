@@ -1,6 +1,6 @@
 # Reconstrucción independiente
 
-[↑ Glosario](../../README.md) · [← Reconstrucción de la solución](./reconstruccion-de-la-solucion.md) · [Recorrido crítico →](./recorrido-critico.md)
+[↑ Glosario](../../README.md) · [← Reconstrucción de la solución](./reconstruccion-de-la-solucion.md) · [Recorrido →](./recorrido.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reconstrucción de la solución](./reconstruccion-de-la-solucion.md) · [Recorrido crítico →](./recorrido-critico.md)
+[↑ Glosario](../../README.md) · [← Reconstrucción de la solución](./reconstruccion-de-la-solucion.md) · [Recorrido →](./recorrido.md)

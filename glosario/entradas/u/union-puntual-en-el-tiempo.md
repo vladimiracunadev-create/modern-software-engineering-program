@@ -1,6 +1,6 @@
 # Unión puntual en el tiempo
 
-[↑ Glosario](../../README.md) · [← Unión etiquetada](./union-etiquetada.md) · [Unit of Work →](./unit-of-work.md)
+[↑ Glosario](../../README.md) · [← Unión por bucles anidados](./union-por-bucles-anidados.md) · [Unit of Work →](./unit-of-work.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 50](../../../classes/part-50-machine-learning-en-produccion-y-mlops/README.md)
 
@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P28-C007](../../../classes/part-28-estilos-arquitectonicos/se-p28-c007-data-mesh-y-propiedad-de-los-datos/README.md), [SE-P35-C008](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c008-datos-deterministas-y-gestion-de-fixtures/README.md), [SE-P50-C001](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evento](../e/evento.md), [Instante](../i/instante.md), [Valor](../v/valor.md), [Almacén de características](../a/almacen-de-caracteristicas.md), [Característica](../c/caracteristica.md), [Etiqueta](../e/etiqueta.md).
+- **Ver también:** [Evento](../e/evento.md), [Instante](../i/instante.md), [Unión](./union.md), [Valor](../v/valor.md), [Almacén de características](../a/almacen-de-caracteristicas.md), [Característica](../c/caracteristica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Unión etiquetada](./union-etiquetada.md) · [Unit of Work →](./unit-of-work.md)
+[↑ Glosario](../../README.md) · [← Unión por bucles anidados](./union-por-bucles-anidados.md) · [Unit of Work →](./unit-of-work.md)

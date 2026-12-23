@@ -48,7 +48,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P05-C011](../../../classes/part-05-fundamentos-de-programacion/se-p05-c011-taller-transferir-una-solucion-entre-lenguajes/README.md).
+[SE-P05-C016](../../../classes/part-05-fundamentos-de-programacion/se-p05-c016-taller-transferir-una-solucion-entre-lenguajes/README.md).
 
 ## Sinónimos y traducción
 

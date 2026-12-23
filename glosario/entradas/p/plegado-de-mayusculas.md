@@ -2,53 +2,61 @@
 
 [↑ Glosario](../../README.md) · [← Plazo de visibilidad](./plazo-de-visibilidad.md) · [Poda →](./poda.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
+> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md)
 
 ## Definición
 
-Transformación para comparar sin distinguir mayúsculas, más completa que pasar a minúsculas.
+Conversión para comparar texto sin distinguir mayúsculas, más completa que `lower()`.
 
-Definición de trabajo de [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md).
+Definición de trabajo de [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md): Transformación para comparar sin distinguir mayúsculas, más completa que pasar a minúsculas.
 
 ## Por qué importa
 
-La clase donde se define, [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md), existe con este propósito: la clase existe para que diseñes un formulario como un contrato entre una persona, el navegador y el servidor: qué se puede escribir, quién valida qué, cuándo se muestra un error y cómo se recupera lo escrito, de modo que «validar el correo» deje de significar una expresión regular copiada de internet.
+La clase donde se define, [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md), existe con este propósito: la clase existe para que trates el texto y el tiempo como datos con reglas propias y no como cadenas y números sin más.
 
 ## Cómo funciona
 
-Según [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md):
+Según [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md):
 
-Se generaron 5000 registros de diez nombres con acentos (`José`, `María`, `Zoé`, `Ångström`, `Renée`…), 30 % de ellos en forma descompuesta y 30 % en mayúsculas. Sin normalizar, el sistema cuenta **38** nombres distintos; tras normalizar a NFC, **20**; tras normalizar y plegar mayúsculas (`casefold`), **10**, que son las diez personas. Se midieron también longitudes: `José` con tilde compuesta tiene 4 puntos de código y 5 bytes UTF-8; descompuesta, 5 y 6. Una familia con emoji (`👨‍👩‍👧`) tiene 5 puntos de código, 8 unidades UTF-16 y 18 bytes; `Straße` plegada es `strasse`, y `lower()` no la iguala a `STRASSE` pero `casefold()` sí.
+**Cómo leer la figura.** Cada grupo es una operación; la barra coral es el resultado con formas mezcladas y la verde, tras normalizar. La figura muestra tres operaciones distintas (igualdad, búsqueda y tokenización) que fallan por la misma causa. **Dónde deja de valer:** normalizar a NFC no resuelve todo, porque no trata las mayúsculas (`casefold`), los espacios invisibles, los caracteres de aspecto parecido de otros alfabetos ni la comparación según el idioma; son 12 palabras españolas sintéticas, no un corpus.
+
+Según [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md):
+
+La CLI diagnóstica incorpora una función `normalizar_objetivo(texto)` en la frontera: `unicodedata.normalize("NFC", texto).strip().casefold()`, con un límite de 128 caracteres comprobado antes de aplicar el patrón de validación (`fullmatch` con una clase de caracteres y un solo cuantificador). El catálogo guarda la forma normalizada y la forma original para mostrarla. Para el inicio de una ventana de mantenimiento, el archivo de plan exige un instante con desfase (`2026-03-29T01:30:00+00:00`), se rechaza cualquier fecha ingenua con un mensaje que indica la regla, y las recurrentes se guardan como una regla con zona y política para inexistentes (adelantar a la primera hora válida) y ambiguas (ejecutar solo la primera). Una prueba recorre las dos madrugadas del experimento para comprobar que la ventana se ejecuta una vez por noche.
 
 ## Ejemplo
 
-Ejemplo de [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md) (sección «Ejemplo mínimo»):
+Ejemplo de [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md) (sección «Ejemplo profesional»):
 
-Registra versión del intérprete y salida. Añade `casefold()` y predice si `JOSÉ` en forma descompuesta coincide con `josé` compuesta tras normalizar.
+La CLI diagnóstica incorpora una función `normalizar_objetivo(texto)` en la frontera: `unicodedata.normalize("NFC", texto).strip().casefold()`, con un límite de 128 caracteres comprobado antes de aplicar el patrón de validación (`fullmatch` con una clase de caracteres y un solo cuantificador). El catálogo guarda la forma normalizada y la forma original para mostrarla. Para el inicio de una ventana de mantenimiento, el archivo de plan exige un instante con desfase (`2026-03-29T01:30:00+00:00`), se rechaza cualquier fecha ingenua con un mensaje que indica la regla, y las recurrentes se guardan como una regla con zona y política para inexistentes (adelantar a la primera hora válida) y ambiguas (ejecutar solo la primera).
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md)) son:
+Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Una dirección con `+` o apóstrofo es rechazada** — causa: expresión más estricta que el estándar. Corrección: usar la del estándar con reglas de longitud y probar con un corpus.
-- **La misma persona aparece dos veces en el sistema** — causa: nombres con acentos en formas Unicode distintas. Corrección: normalizar y plegar para comparar; guardar el nombre tal como se escribió.
+- **Una comparación sin mayúsculas falla con «ß»** — causa: se usó `lower()`. Corrección: `casefold()`. ([SE-P05-C013](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Sin normalizar, el sistema cuenta **38** nombres distintos; tras normalizar a NFC, **20**; tras normalizar y plegar mayúsculas (`casefold`), **10**, que son las diez personas. ([SE-P19-C005](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md))
+- **Dónde deja de valer:** normalizar a NFC no resuelve todo, porque no trata las mayúsculas (`casefold`), los espacios invisibles, los caracteres de aspecto parecido de otros alfabetos ni la comparación según el idioma; son 12 palabras españolas sintéticas, no un corpus. ([SE-P05-C013](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md))
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P19-C004](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c004-estado-componentes-y-gestion-de-datos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Clave de idempotencia](../c/clave-de-idempotencia.md), [Mensaje de error asociado](../m/mensaje-de-error-asociado.md), [Normalización Unicode](../n/normalizacion-unicode.md), [Validación del servidor](../v/validacion-del-servidor.md).
+- **Prerrequisito:** las clases previas [SE-P05-C007](../../../classes/part-05-fundamentos-de-programacion/se-p05-c007-entrada-salida-y-serializacion/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Clave de idempotencia](../c/clave-de-idempotencia.md), [Desfase](../d/desfase.md), [Fold](../f/fold.md), [Hora local ambigua o inexistente](../h/hora-local-ambigua-o-inexistente.md), [Instante](../i/instante.md), [Marca combinante](../m/marca-combinante.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P05-C013 — Texto, expresiones regulares, fechas y zonas horarias](../../../classes/part-05-fundamentos-de-programacion/se-p05-c013-texto-expresiones-regulares-fechas-y-zonas-horarias/README.md) — [Parte 05](../../../classes/part-05-fundamentos-de-programacion/README.md), Fundamentos de programación.
 - [SE-P19-C005 — Formularios, validación y experiencia de error](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c005-formularios-validacion-y-experiencia-de-error/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
 
 **También se usa en** (3 clases más lo mencionan; las que más):
@@ -63,11 +71,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
-- [HTML Standard: dirección de correo válida (WHATWG)](https://html.spec.whatwg.org/multipage/input.html#valid-e-mail-address) — expresión y advertencia sobre su alcance; autoridad: WHATWG.
-- [Unicode UAX #15: formas de normalización](https://unicode.org/reports/tr15/) — NFC, NFD, NFKC y NFKD; autoridad: Unicode Consortium.
-- [Unicode UAX #29: segmentación de texto](https://unicode.org/reports/tr29/) — grafemas y límites de texto; autoridad: Unicode Consortium.
-- [WCAG 2.2: Identificación de errores](https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html) — requisito de identificar y describir errores; autoridad: W3C WAI.
-- [W3C WAI: tutorial de formularios](https://www.w3.org/WAI/tutorials/forms/) — etiquetas, instrucciones y mensajes accesibles; autoridad: W3C WAI.
+- [Python: tipos integrados (str.casefold)](https://docs.python.org/3/library/stdtypes.html) — conversión para comparar sin distinguir mayúsculas; autoridad: Python Software Foundation.
+- [Unicode Standard Annex 15: Unicode Normalization Forms](https://www.unicode.org/reports/tr15/) — formas NFC y NFD y equivalencia canónica; autoridad: Consorcio Unicode.
+- [Python: unicodedata](https://docs.python.org/3/library/unicodedata.html) — `normalize` y propiedades de caracteres; autoridad: Python Software Foundation.
+- [Python: módulo re](https://docs.python.org/3/library/re.html) — sintaxis, `\w` y `fullmatch`; autoridad: Python Software Foundation.
+- [Python: HOWTO de expresiones regulares](https://docs.python.org/3/howto/regex.html) — cómo retrocede el motor ante un cuantificador voraz; autoridad: Python Software Foundation.
 
 ---
 

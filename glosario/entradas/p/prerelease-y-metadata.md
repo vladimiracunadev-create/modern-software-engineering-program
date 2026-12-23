@@ -1,6 +1,6 @@
 # Prerelease y metadata
 
-[↑ Glosario](../../README.md) · [← Preocupación](./preocupacion.md) · [Presupuesto →](./presupuesto.md)
+[↑ Glosario](../../README.md) · [← Preparado](./preparado.md) · [Presión hacia atrás →](./presion-hacia-atras.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Preocupación](./preocupacion.md) · [Presupuesto →](./presupuesto.md)
+[↑ Glosario](../../README.md) · [← Preparado](./preparado.md) · [Presión hacia atrás →](./presion-hacia-atras.md)

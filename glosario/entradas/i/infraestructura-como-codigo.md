@@ -10,19 +10,25 @@ Práctica de describir la infraestructura en archivos versionados que una herram
 
 Definición de trabajo de [SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md).
 
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-P38-C013 — Seguridad en la nube](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/README.md): Declaración de la infraestructura en archivos revisables y desplegables.
+
 ## Por qué importa
 
 La clase donde se define, [SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md), existe con este propósito: la clase existe para que puedas declarar infraestructura como código y, sobre todo, entender el archivo que ese código necesita para funcionar: el estado.
 
 ## Cómo funciona
 
-[SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: Las definiciones son operativas para la plataforma de entregas. Cada herramienta usa estos términos con matices y debe contrastarse con la documentación primaria enlazada al final.
+Según [SE-P38-C013 — Seguridad en la nube](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/README.md):
+
+La configuración de una cuenta cambia varias veces al día. Declarar la infraestructura como código permite analizarla antes de desplegar (los mismos hallazgos de este análisis) y detectar la deriva comparando lo declarado con lo existente; las herramientas de gestión de postura hacen esta comparación de forma continua. La causa de la deriva son los cambios manuales de emergencia que nadie traslada al código. Un último mecanismo ata esta clase a `SE-P38-C011`: el servicio de metadatos de una máquina entrega credenciales temporales a quien pueda hacer una solicitud desde ella; una función que descarga una URL sin validar (SSRF) puede pedirlas, así que el rol de esa máquina debe tener el mínimo posible. El límite: el análisis de código declarado no ve lo que se creó fuera de él.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md):
+Caso medido en la sección «Postura continua, infraestructura como código y metadatos» de [SE-P38-C013 — Seguridad en la nube](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/README.md):
 
-El equipo de la plataforma guarda el estado en un almacén remoto con bloqueo y cifrado, trata su acceso como el de un secreto y exige que todo cambio pase por un plan revisado por una persona distinta de quien lo escribió. Programa un plan solo de lectura cada noche para detectar deriva y abre una incidencia con cada diferencia; cuando la deriva es un arreglo de emergencia, el equipo lo incorpora al código o lo revierte de forma deliberada, no al pasar.
+La configuración de una cuenta cambia varias veces al día. Declarar la infraestructura como código permite analizarla antes de desplegar (los mismos hallazgos de este análisis) y detectar la deriva comparando lo declarado con lo existente; las herramientas de gestión de postura hacen esta comparación de forma continua. La causa de la deriva son los cambios manuales de emergencia que nadie traslada al código.
 
 ## Errores y confusiones comunes
 
@@ -38,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P33-C005](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c005-redes-identidad-y-secretos-en-cloud/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Herramientas](../h/herramientas.md), [Práctica](../p/practica.md), [Versionado](../v/versionado.md), [Bloqueo del estado](../b/bloqueo-del-estado.md), [Camino crítico](../c/camino-critico.md), [Deriva](../d/deriva.md).
+- **Ver también:** [Herramientas](../h/herramientas.md), [Práctica](../p/practica.md), [Versionado](../v/versionado.md), [Bloqueo de acceso público](../b/bloqueo-de-acceso-publico.md), [Bloqueo del estado](../b/bloqueo-del-estado.md), [Camino crítico](../c/camino-critico.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -46,6 +52,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 **Se define o se desarrolla en:**
 
 - [SE-P33-C006 — Infraestructura como código y estado](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c006-infraestructura-como-codigo-y-estado/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-P38-C013 — Seguridad en la nube](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c013-seguridad-en-la-nube/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 
 **También se usa en** (10 clases más lo mencionan; las que más):
 

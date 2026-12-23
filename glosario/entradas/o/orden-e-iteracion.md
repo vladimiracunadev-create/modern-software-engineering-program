@@ -1,6 +1,6 @@
 # Orden e iteración
 
-[↑ Glosario](../../README.md) · [← Orden de resolución de métodos](./orden-de-resolucion-de-metodos.md) · [Orden global de adquisición →](./orden-global-de-adquisicion.md)
+[↑ Glosario](../../README.md) · [← Orden de volatilidad](./orden-de-volatilidad.md) · [Orden global de adquisición →](./orden-global-de-adquisicion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -78,4 +78,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Orden de resolución de métodos](./orden-de-resolucion-de-metodos.md) · [Orden global de adquisición →](./orden-global-de-adquisicion.md)
+[↑ Glosario](../../README.md) · [← Orden de volatilidad](./orden-de-volatilidad.md) · [Orden global de adquisición →](./orden-global-de-adquisicion.md)

@@ -40,8 +40,8 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P30-C004](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c004-transformacion-y-orquestacion-idempotente-con-backfills/README.md), [SE-P30-C010](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c010-costos-y-operacion-de-plataformas-de-datos/README.md), [SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Costo](../c/costo.md), [Acotar](../a/acotar.md), [Conciliación](../c/conciliacion.md), [Defecto enmascarado](../d/defecto-enmascarado.md), [Importe en unidad mínima](../i/importe-en-unidad-minima.md), [Prueba de frontera](../p/prueba-de-frontera.md).
+- **Prerrequisito:** las clases previas [SE-P30-C004](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c004-transformacion-y-orquestacion-idempotente-con-backfills/README.md), [SE-P30-C010](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c010-costos-y-operacion-de-plataformas-de-datos/README.md), [SE-P41-C015](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c015-taller-diagnosticar-con-telemetria-incompleta/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Costo](../c/costo.md), [Defecto](../d/defecto.md), [Muestra](../m/muestra.md), [Acotar](../a/acotar.md), [Conciliación](../c/conciliacion.md), [Defecto enmascarado](../d/defecto-enmascarado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

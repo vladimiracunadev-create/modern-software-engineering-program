@@ -36,7 +36,7 @@ El escape solo se cuenta cuando se descubre: los que aún no se han visto no apa
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P15-C007](../../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c007-riesgos-supuestos-issues-y-decisiones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Proceso](../p/proceso.md), [Producción](../p/produccion.md), [Puerta](../p/puerta.md), [Trabajo](../t/trabajo.md), [Antigüedad del trabajo en curso](../a/antiguedad-del-trabajo-en-curso.md), [Correlación entre comprobaciones](../c/correlacion-entre-comprobaciones.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Proceso](../p/proceso.md), [Producción](../p/produccion.md), [Puerta](../p/puerta.md), [Antigüedad del trabajo en curso](../a/antiguedad-del-trabajo-en-curso.md), [Correlación entre comprobaciones](../c/correlacion-entre-comprobaciones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

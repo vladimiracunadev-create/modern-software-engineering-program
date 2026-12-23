@@ -32,7 +32,7 @@ Recupera lo aprendido en la [Parte 20](../../part-20-backend-apis-y-procesamient
 
 ## Prerrequisitos
 
-- Haber completado `SE-P29-C012` o poder explicar cómo la plataforma guarda y recupera sus datos.
+- Haber completado `SE-P29-C016` o poder explicar cómo la plataforma guarda y recupera sus datos.
 - Python 3.11 o posterior; los experimentos usan solo la biblioteca estándar y generadores con semilla fija.
 - Calcular probabilidades sencillas (producto de probabilidades independientes) y leer un bucle de reintentos.
 

@@ -6,11 +6,12 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-128 siglas con el concepto o la expansión que les corresponde.
+137 siglas con el concepto o la expansión que les corresponde.
 
 Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «sigla», o una variante registrada está escrita en mayúsculas. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
 - **429** · [429](../entradas/0-9/429.md)
+- **A03** — Inyección · [Inyección](../entradas/i/inyeccion.md)
 - **A2A** · [A2A](../entradas/a/a2a.md)
 - **ABB** — Bloque de arquitectura · [Bloque de arquitectura](../entradas/b/bloque-de-arquitectura.md)
 - **ABI** · [ABI](../entradas/a/abi.md)
@@ -67,6 +68,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **LPT** · [LPT](../entradas/l/lpt.md)
 - **LRU** · [LRU](../entradas/l/lru.md)
 - **LSB** · [LSB](../entradas/l/lsb.md)
+- **LSN** · [LSN](../entradas/l/lsn.md)
 - **M/M/1** · [M/M/1](../entradas/m/m-m-1.md)
 - **MAC** — Código de autenticación de mensaje · [Código de autenticación de mensaje](../entradas/c/codigo-de-autenticacion-de-mensaje.md)
 - **MAD** · [MAD](../entradas/m/mad.md)
@@ -77,6 +79,8 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **MRO** — Orden de resolución de métodos · [Orden de resolución de métodos](../entradas/o/orden-de-resolucion-de-metodos.md)
 - **MRR** — ingreso recurrente mensual · [MRR](../entradas/m/mrr.md)
 - **MSB/LSB** · [MSB/LSB](../entradas/m/msb-lsb.md)
+- **MTTC** · [MTTC](../entradas/m/mttc.md)
+- **MTTD** · [MTTD](../entradas/m/mttd.md)
 - **MTU** · [MTU](../entradas/m/mtu.md)
 - **N+1** · [N+1](../entradas/n/n-mas-1.md)
 - **NAT** · [NAT](../entradas/n/nat.md)
@@ -84,6 +88,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **NPR** — Número de prioridad de riesgo · [Número de prioridad de riesgo](../entradas/n/numero-de-prioridad-de-riesgo.md)
 - **NXDOMAIN** · [NXDOMAIN](../entradas/n/nxdomain.md)
 - **ODD** — desarrollo orgánico · [ODD](../entradas/o/odd.md)
+- **OFFSET** — Desplazamiento · [Desplazamiento](../entradas/d/desplazamiento.md)
 - **OIDC** — Identidad federada · [Identidad federada](../entradas/i/identidad-federada.md)
 - **OLAP** — Carga analítica · [Carga analítica](../entradas/c/carga-analitica.md)
 - **OLTP** — Carga operacional · [Carga operacional](../entradas/c/carga-operacional.md)
@@ -93,6 +98,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **PDU** · [PDU](../entradas/p/pdu.md)
 - **PEP** — Punto de decisión (PDP) y de aplicación · [Punto de decisión (PDP) y de aplicación](../entradas/p/punto-de-decision-pdp-y-de-aplicacion.md)
 - **PID** · [PID](../entradas/p/pid.md)
+- **PITR** — Recuperación a un punto en el tiempo · [Recuperación a un punto en el tiempo](../entradas/r/recuperacion-a-un-punto-en-el-tiempo.md)
 - **PKCE** · [PKCE](../entradas/p/pkce.md)
 - **PQC** — Criptografía poscuántica · [Criptografía poscuántica](../entradas/c/criptografia-poscuantica.md)
 - **PR-AUC** · [PR-AUC](../entradas/p/pr-auc.md)
@@ -110,7 +116,9 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **SAN** · [SAN](../entradas/s/san.md)
 - **SBB** — Bloque de solución · [Bloque de solución](../entradas/b/bloque-de-solucion.md)
 - **SBOM** · [SBOM](../entradas/s/sbom.md)
+- **SCAN** — Recorrido · [Recorrido](../entradas/r/recorrido.md)
 - **SDD** — desarrollo guiado por especificaciones · [SDD](../entradas/s/sdd.md)
+- **SEARCH** — Búsqueda · [Búsqueda](../entradas/b/busqueda.md)
 - **SIL** · [SIL](../entradas/s/sil.md)
 - **SIMT** · [SIMT](../entradas/s/simt.md)
 - **SLA** · [SLA](../entradas/s/sla.md)
@@ -134,6 +142,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **VEIP** — Valor esperado de la información perfecta · [Valor esperado de la información perfecta](../entradas/v/valor-esperado-de-la-informacion-perfecta.md)
 - **VLAN** · [VLAN](../entradas/v/vlan.md)
 - **VM** · [VM](../entradas/v/vm.md)
+- **WAL** — Registro anticipado · [Registro anticipado](../entradas/r/registro-anticipado.md)
 - **WASI** · [WASI](../entradas/w/wasi.md)
 - **WCET** — Peor caso de ejecución · [Peor caso de ejecución](../entradas/p/peor-caso-de-ejecucion.md)
 - **WIP** · [WIP](../entradas/w/wip.md)

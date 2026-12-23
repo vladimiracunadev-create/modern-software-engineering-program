@@ -1,6 +1,6 @@
 # Análisis estático y límites
 
-[↑ Glosario](../../README.md) · [← Análisis estático](./analisis-estatico.md) · [Análisis retrospectivo →](./analisis-retrospectivo.md)
+[↑ Glosario](../../README.md) · [← Análisis estático](./analisis-estatico.md) · [Análisis posterior →](./analisis-posterior.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Análisis estático](./analisis-estatico.md) · [Análisis retrospectivo →](./analisis-retrospectivo.md)
+[↑ Glosario](../../README.md) · [← Análisis estático](./analisis-estatico.md) · [Análisis posterior →](./analisis-posterior.md)

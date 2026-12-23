@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P19-C008](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c008-seguridad-del-navegador-y-politicas-de-contenido/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Alcance](../a/alcance.md), [Página](../p/pagina.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Estrategia de caché](../e/estrategia-de-cache.md), [Huella de contenido](../h/huella-de-contenido.md), [Última escritura gana](../u/ultima-escritura-gana.md).
+- **Ver también:** [Alcance](../a/alcance.md), [Caché](../c/cache.md), [Página](../p/pagina.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Estrategia de caché](../e/estrategia-de-cache.md), [Huella de contenido](../h/huella-de-contenido.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

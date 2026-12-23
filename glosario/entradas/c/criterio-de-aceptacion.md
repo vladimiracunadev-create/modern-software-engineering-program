@@ -35,7 +35,7 @@ Un criterio escrito como ejemplo cubre los casos que se pensaron; [SE-P12-C005](
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C004](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c004-casos-de-uso-historias-y-job-stories/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Afirmación](../a/afirmacion.md), [Condición](./condicion.md), [Ensayo](../e/ensayo.md), [Método](../m/metodo.md), [Cobertura combinatoria](./cobertura-combinatoria.md), [Correlación entre comprobaciones](./correlacion-entre-comprobaciones.md).
+- **Ver también:** [Afirmación](../a/afirmacion.md), [Condición](./condicion.md), [Ensayo](../e/ensayo.md), [Historia](../h/historia.md), [Cobertura combinatoria](./cobertura-combinatoria.md), [Correlación entre comprobaciones](./correlacion-entre-comprobaciones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

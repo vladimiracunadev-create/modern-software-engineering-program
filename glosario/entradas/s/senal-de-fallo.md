@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P41-C011](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md).
+[SE-P41-C015](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c015-taller-diagnosticar-con-telemetria-incompleta/README.md).
 
 ## Sinónimos y traducción
 

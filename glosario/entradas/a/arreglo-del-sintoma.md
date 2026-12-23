@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P47-C003](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Reproducción](../r/reproduccion.md), [Cambio sobre código existente](../c/cambio-sobre-codigo-existente.md), [Diagnóstico](../d/diagnostico.md), [Evaluación de idea](../e/evaluacion-de-idea.md), [Proyecto nuevo](../p/proyecto-nuevo.md), [Veredicto de corrección](../v/veredicto-de-correccion.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Reproducción](../r/reproduccion.md), [Cambio sobre código existente](../c/cambio-sobre-codigo-existente.md), [Diagnóstico](../d/diagnostico.md), [Evaluación de idea](../e/evaluacion-de-idea.md), [Proyecto nuevo](../p/proyecto-nuevo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

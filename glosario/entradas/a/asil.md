@@ -1,6 +1,6 @@
 # ASIL
 
-[↑ Glosario](../../README.md) · [← Asignaciones, retención y pico](./asignaciones-retencion-y-pico.md) · [AST →](./ast.md)
+[↑ Glosario](../../README.md) · [← Asignaciones, retención y pico](./asignaciones-retencion-y-pico.md) · [Asociativa →](./asociativa.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Asignaciones, retención y pico](./asignaciones-retencion-y-pico.md) · [AST →](./ast.md)
+[↑ Glosario](../../README.md) · [← Asignaciones, retención y pico](./asignaciones-retencion-y-pico.md) · [Asociativa →](./asociativa.md)

@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) para informes de calidad y [SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) la aplica a las huellas de contenido; el sentido es el mismo en ambas.
+Un artefacto es **reproducible** si el mismo código y los mismos datos producen el mismo resultado, en sentido numérico o byte a byte. La **reproducibilidad entre sistemas** es esa propiedad exigida *a través de* sistemas operativos y entornos distintos (por ejemplo, Windows y Ubuntu). La define [SE-P36-C012](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) para informes de calidad y [SE-P38-C016](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) la aplica a las huellas de contenido; el sentido es el mismo en ambas.
 
 ## Por qué importa
 
@@ -24,7 +24,7 @@ Un resultado que solo se obtiene en una máquina no es verificable por nadie má
 
 Algunas variaciones son **defectos de escritura** y se corrigen (abrir con `newline=""` y `encoding="utf-8"`, fijar el terminador). Otras son **legítimas** (el reloj) y se excluyen del hash o se declaran.
 
-[SE-P38-C012](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
+[SE-P38-C016](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) extiende la idea a las huellas: una huella que depende del orden de `os.listdir`, de los finales de línea o del separador de ruta cambia entre sistemas aunque el contenido sea el mismo. La **huella canónica** ordena las rutas, usa separador `/`, normaliza `\r\n` a `\n` y fija la codificación. Es la misma idea que defiende Reproducible Builds para los binarios.
 
 ## Ejemplo
 
@@ -59,8 +59,8 @@ Sin `newline=""`, en Windows el modo texto convierte el `\r\n` del módulo `csv`
 **Se define o se desarrolla en:**
 
 - [SE-P36-C012 — Proyecto: informe reproducible de calidad](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c012-proyecto-informe-reproducible-de-calidad/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
-- [SE-P38-C012 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c012-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
-- [SE-P41-C012 — Proyecto: operación observable y recuperable](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c012-proyecto-operacion-observable-y-recuperable/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
+- [SE-P38-C016 — Proyecto: producto con seguridad verificable](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c016-proyecto-producto-con-seguridad-verificable/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
+- [SE-P41-C016 — Proyecto: operación observable y recuperable](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c016-proyecto-operacion-observable-y-recuperable/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 
 ## Sinónimos y traducción
 

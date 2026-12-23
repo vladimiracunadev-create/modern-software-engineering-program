@@ -38,7 +38,7 @@ La razón es una aproximación de la percepción: no capta toda la legibilidad (
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P14-C004](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c004-estados-vacios-carga-error-y-recuperacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Criterio de éxito](../c/criterio-de-exito.md), [Declaración de alcance](../d/declaracion-de-alcance.md), [Distancia de color ΔE](../d/distancia-de-color-e.md), [Reflujo](./reflujo.md), [Señal redundante](../s/senal-redundante.md), [Tecnología de apoyo](../t/tecnologia-de-apoyo.md).
+- **Ver también:** [Término](../t/termino.md), [Criterio de éxito](../c/criterio-de-exito.md), [Declaración de alcance](../d/declaracion-de-alcance.md), [Distancia de color ΔE](../d/distancia-de-color-e.md), [Reflujo](./reflujo.md), [Señal redundante](../s/senal-redundante.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

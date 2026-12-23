@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P45-C001](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c001-mapa-de-metodologias-que-decide-cada-una-y-como-elegir/README.md), [SE-P45-C011](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c011-taller-un-mismo-cambio-con-cinco-metodologias/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Impacto](./impacto.md), [Práctica](../p/practica.md), [Clase de cambio](../c/clase-de-cambio.md), [Excepción](../e/excepcion.md), [Impacto evitado por hora](./impacto-evitado-por-hora.md), [Política metodológica](../p/politica-metodologica.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Impacto](./impacto.md), [Práctica](../p/practica.md), [Clase de cambio](../c/clase-de-cambio.md), [Excepción](../e/excepcion.md), [Impacto evitado por hora](./impacto-evitado-por-hora.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

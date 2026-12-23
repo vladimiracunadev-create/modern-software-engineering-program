@@ -773,6 +773,61 @@
     },
     {
       "id": "SE-P05-C011",
+      "title": "Memoria, referencias y ciclo de vida de los valores",
+      "part": "05",
+      "part_title": "Fundamentos de programación",
+      "stage": "B",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P05-C011.html"
+    },
+    {
+      "id": "SE-P05-C012",
+      "title": "Depuración y programación defensiva",
+      "part": "05",
+      "part_title": "Fundamentos de programación",
+      "stage": "B",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P05-C012.html"
+    },
+    {
+      "id": "SE-P05-C013",
+      "title": "Texto, expresiones regulares, fechas y zonas horarias",
+      "part": "05",
+      "part_title": "Fundamentos de programación",
+      "stage": "B",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P05-C013.html"
+    },
+    {
+      "id": "SE-P05-C014",
+      "title": "Tipos algebraicos y genéricos",
+      "part": "05",
+      "part_title": "Fundamentos de programación",
+      "stage": "B",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P05-C014.html"
+    },
+    {
+      "id": "SE-P05-C015",
+      "title": "Concurrencia elemental",
+      "part": "05",
+      "part_title": "Fundamentos de programación",
+      "stage": "B",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P05-C015.html"
+    },
+    {
+      "id": "SE-P05-C016",
       "title": "Taller: transferir una solución entre lenguajes",
       "part": "05",
       "part_title": "Fundamentos de programación",
@@ -780,10 +835,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": 3,
-      "url": "classes/SE-P05-C011.html"
+      "url": "classes/SE-P05-C016.html"
     },
     {
-      "id": "SE-P05-C012",
+      "id": "SE-P05-C017",
       "title": "Proyecto: herramienta de línea de comandos probada",
       "part": "05",
       "part_title": "Fundamentos de programación",
@@ -791,7 +846,7 @@
       "kind": "project",
       "hours": 8,
       "phase": 3,
-      "url": "classes/SE-P05-C012.html"
+      "url": "classes/SE-P05-C017.html"
     },
     {
       "id": "SE-P06-C001",
@@ -4040,6 +4095,50 @@
     },
     {
       "id": "SE-P29-C011",
+      "title": "Almacenamiento interno: B-trees, LSM y WAL",
+      "part": "29",
+      "part_title": "Datos, persistencia y recuperación",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P29-C011.html"
+    },
+    {
+      "id": "SE-P29-C012",
+      "title": "Optimización de consultas y planes de ejecución",
+      "part": "29",
+      "part_title": "Datos, persistencia y recuperación",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P29-C012.html"
+    },
+    {
+      "id": "SE-P29-C013",
+      "title": "Series temporales y búsqueda",
+      "part": "29",
+      "part_title": "Datos, persistencia y recuperación",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P29-C013.html"
+    },
+    {
+      "id": "SE-P29-C014",
+      "title": "Recuperación a un punto en el tiempo",
+      "part": "29",
+      "part_title": "Datos, persistencia y recuperación",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P29-C014.html"
+    },
+    {
+      "id": "SE-P29-C015",
       "title": "Taller: corregir una migración peligrosa",
       "part": "29",
       "part_title": "Datos, persistencia y recuperación",
@@ -4047,10 +4146,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": 4,
-      "url": "classes/SE-P29-C011.html"
+      "url": "classes/SE-P29-C015.html"
     },
     {
-      "id": "SE-P29-C012",
+      "id": "SE-P29-C016",
       "title": "Proyecto: capa de datos recuperable",
       "part": "29",
       "part_title": "Datos, persistencia y recuperación",
@@ -4058,7 +4157,7 @@
       "kind": "project",
       "hours": 8,
       "phase": 4,
-      "url": "classes/SE-P29-C012.html"
+      "url": "classes/SE-P29-C016.html"
     },
     {
       "id": "SE-P30-C001",
@@ -4436,6 +4535,50 @@
     },
     {
       "id": "SE-P32-C011",
+      "title": "Raft en la práctica",
+      "part": "32",
+      "part_title": "Concurrencia y sistemas distribuidos",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P32-C011.html"
+    },
+    {
+      "id": "SE-P32-C012",
+      "title": "CRDT y replicación sin coordinación",
+      "part": "32",
+      "part_title": "Concurrencia y sistemas distribuidos",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P32-C012.html"
+    },
+    {
+      "id": "SE-P32-C013",
+      "title": "Transacciones distribuidas y 2PC",
+      "part": "32",
+      "part_title": "Concurrencia y sistemas distribuidos",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P32-C013.html"
+    },
+    {
+      "id": "SE-P32-C014",
+      "title": "Comprobar linealizabilidad: el método Jepsen",
+      "part": "32",
+      "part_title": "Concurrencia y sistemas distribuidos",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P32-C014.html"
+    },
+    {
+      "id": "SE-P32-C015",
       "title": "Taller: reproducir una carrera y un fallo parcial",
       "part": "32",
       "part_title": "Concurrencia y sistemas distribuidos",
@@ -4443,10 +4586,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": 4,
-      "url": "classes/SE-P32-C011.html"
+      "url": "classes/SE-P32-C015.html"
     },
     {
-      "id": "SE-P32-C012",
+      "id": "SE-P32-C016",
       "title": "Proyecto: servicio distribuido con degradación",
       "part": "32",
       "part_title": "Concurrencia y sistemas distribuidos",
@@ -4454,7 +4597,7 @@
       "kind": "project",
       "hours": 8,
       "phase": 4,
-      "url": "classes/SE-P32-C012.html"
+      "url": "classes/SE-P32-C016.html"
     },
     {
       "id": "SE-P33-C001",
@@ -5228,6 +5371,50 @@
     },
     {
       "id": "SE-P38-C011",
+      "title": "OWASP Top 10 a fondo",
+      "part": "38",
+      "part_title": "Seguridad, privacidad y cumplimiento",
+      "stage": "F",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P38-C011.html"
+    },
+    {
+      "id": "SE-P38-C012",
+      "title": "Identidad federada: SAML y OIDC",
+      "part": "38",
+      "part_title": "Seguridad, privacidad y cumplimiento",
+      "stage": "F",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P38-C012.html"
+    },
+    {
+      "id": "SE-P38-C013",
+      "title": "Seguridad en la nube",
+      "part": "38",
+      "part_title": "Seguridad, privacidad y cumplimiento",
+      "stage": "F",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P38-C013.html"
+    },
+    {
+      "id": "SE-P38-C014",
+      "title": "Respuesta a incidentes de seguridad y análisis forense",
+      "part": "38",
+      "part_title": "Seguridad, privacidad y cumplimiento",
+      "stage": "F",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P38-C014.html"
+    },
+    {
+      "id": "SE-P38-C015",
       "title": "Taller: explotar y reparar un control aparente",
       "part": "38",
       "part_title": "Seguridad, privacidad y cumplimiento",
@@ -5235,10 +5422,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": "futura",
-      "url": "classes/SE-P38-C011.html"
+      "url": "classes/SE-P38-C015.html"
     },
     {
-      "id": "SE-P38-C012",
+      "id": "SE-P38-C016",
       "title": "Proyecto: producto con seguridad verificable",
       "part": "38",
       "part_title": "Seguridad, privacidad y cumplimiento",
@@ -5246,7 +5433,7 @@
       "kind": "project",
       "hours": 8,
       "phase": "futura",
-      "url": "classes/SE-P38-C012.html"
+      "url": "classes/SE-P38-C016.html"
     },
     {
       "id": "SE-P39-C001",
@@ -5624,6 +5811,50 @@
     },
     {
       "id": "SE-P41-C011",
+      "title": "OpenTelemetry en la práctica",
+      "part": "41",
+      "part_title": "Observabilidad, SRE e incidentes",
+      "stage": "G",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P41-C011.html"
+    },
+    {
+      "id": "SE-P41-C012",
+      "title": "Costo y capacidad de la observabilidad",
+      "part": "41",
+      "part_title": "Observabilidad, SRE e incidentes",
+      "stage": "G",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P41-C012.html"
+    },
+    {
+      "id": "SE-P41-C013",
+      "title": "Trabajo repetitivo, automatización y política de presupuesto de error",
+      "part": "41",
+      "part_title": "Observabilidad, SRE e incidentes",
+      "stage": "G",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P41-C013.html"
+    },
+    {
+      "id": "SE-P41-C014",
+      "title": "Guardias y salud del equipo",
+      "part": "41",
+      "part_title": "Observabilidad, SRE e incidentes",
+      "stage": "G",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-P41-C014.html"
+    },
+    {
+      "id": "SE-P41-C015",
       "title": "Taller: diagnosticar con telemetría incompleta",
       "part": "41",
       "part_title": "Observabilidad, SRE e incidentes",
@@ -5631,10 +5862,10 @@
       "kind": "studio",
       "hours": 6,
       "phase": "futura",
-      "url": "classes/SE-P41-C011.html"
+      "url": "classes/SE-P41-C015.html"
     },
     {
-      "id": "SE-P41-C012",
+      "id": "SE-P41-C016",
       "title": "Proyecto: operación observable y recuperable",
       "part": "41",
       "part_title": "Observabilidad, SRE e incidentes",
@@ -5642,7 +5873,7 @@
       "kind": "project",
       "hours": 8,
       "phase": "futura",
-      "url": "classes/SE-P41-C012.html"
+      "url": "classes/SE-P41-C016.html"
     },
     {
       "id": "SE-P42-C001",

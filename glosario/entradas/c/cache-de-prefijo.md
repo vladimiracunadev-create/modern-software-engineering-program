@@ -1,6 +1,6 @@
 # Caché de prefijo
 
-[↑ Glosario](../../README.md) · [← CAC (costo de adquisición de cliente)](./cac-costo-de-adquisicion-de-cliente.md) · [Cache hit/miss →](./cache-hit-miss.md)
+[↑ Glosario](../../README.md) · [← Caché](./cache.md) · [Cache hit/miss →](./cache-hit-miss.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← CAC (costo de adquisición de cliente)](./cac-costo-de-adquisicion-de-cliente.md) · [Cache hit/miss →](./cache-hit-miss.md)
+[↑ Glosario](../../README.md) · [← Caché](./cache.md) · [Cache hit/miss →](./cache-hit-miss.md)

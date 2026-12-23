@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C006](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c006-http-semantica-cache-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Parámetro](../p/parametro.md), [Alcance](../a/alcance.md), [ALPN](../a/alpn.md), [Ancla de confianza](../a/ancla-de-confianza.md), [Certificado](../c/certificado.md), [Diagnóstico](../d/diagnostico.md).
+- **Ver también:** [Identidad](../i/identidad.md), [Parámetro](../p/parametro.md), [Alcance](../a/alcance.md), [ALPN](../a/alpn.md), [Ancla de confianza](../a/ancla-de-confianza.md), [Certificado](../c/certificado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

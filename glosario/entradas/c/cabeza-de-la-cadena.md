@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P23-C001](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c001-webassembly-y-wasi/README.md), [SE-P23-C011](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Contrato de ejecución](./contrato-de-ejecucion.md), [Expediente](../e/expediente.md), [Plataforma de ejecución aislada](../p/plataforma-de-ejecucion-aislada.md), [Política de falla](../p/politica-de-falla.md), [Registro encadenado](../r/registro-encadenado.md), [Tabla amenaza-mecanismo-prueba](../t/tabla-amenaza-mecanismo-prueba.md).
+- **Ver también:** [Historia](../h/historia.md), [Resumen](../r/resumen.md), [Contrato de ejecución](./contrato-de-ejecucion.md), [Expediente](../e/expediente.md), [Plataforma de ejecución aislada](../p/plataforma-de-ejecucion-aislada.md), [Política de falla](../p/politica-de-falla.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -45,6 +45,10 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 **Se define o se desarrolla en:**
 
 - [SE-P23-C012 — Proyecto: plataforma de ejecución aislada con evidencia](../../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c012-proyecto-plataforma-de-ejecucion-aislada-con-evidencia/README.md) — [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md), Runtimes y plataformas modernas.
+
+**También se usa en** (1 clases más lo mencionan; las que más):
+
+[SE-P38-C014](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c014-respuesta-a-incidentes-de-seguridad-y-analisis-forense/README.md).
 
 ## Sinónimos y traducción
 

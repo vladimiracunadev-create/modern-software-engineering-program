@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P18-C012](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c012-proyecto-herramienta-operable-multiplataforma/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Enlace](./enlace.md), [Etiqueta](./etiqueta.md), [Función](../f/funcion.md), [Capa de cascada](../c/capa-de-cascada.md), [Especificidad](./especificidad.md), [Nombre accesible](../n/nombre-accesible.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Enlace](./enlace.md), [Etiqueta](./etiqueta.md), [Función](../f/funcion.md), [Capa de cascada](../c/capa-de-cascada.md), [Especificidad](./especificidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

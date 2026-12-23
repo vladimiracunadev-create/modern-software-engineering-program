@@ -1,6 +1,6 @@
 # Nodo completo
 
-[↑ Glosario](../../README.md) · [← No-code](./no-code.md) · [Noindex →](./noindex.md)
+[↑ Glosario](../../README.md) · [← Noche interrumpida](./noche-interrumpida.md) · [Noindex →](./noindex.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← No-code](./no-code.md) · [Noindex →](./noindex.md)
+[↑ Glosario](../../README.md) · [← Noche interrumpida](./noche-interrumpida.md) · [Noindex →](./noindex.md)

@@ -1,6 +1,6 @@
 # Linter
 
-[↑ Glosario](../../README.md) · [← Linealizabilidad](./linealizabilidad.md) · [Liquidación →](./liquidacion.md)
+[↑ Glosario](../../README.md) · [← Linealizable](./linealizable.md) · [Liquidación →](./liquidacion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -83,4 +83,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Linealizabilidad](./linealizabilidad.md) · [Liquidación →](./liquidacion.md)
+[↑ Glosario](../../README.md) · [← Linealizable](./linealizable.md) · [Liquidación →](./liquidacion.md)

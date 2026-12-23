@@ -1,4 +1,4 @@
-"""Figures for SE-P32-C007 to SE-P32-C012 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
+"""Figures for SE-P32-C007 to SE-P32-C016 (synthetic models with fixed seeds; Windows CPython 3.12.9 and Ubuntu/WSL2 CPython 3.12.3).
 
 Every figure is a chart or a diagram of the mechanism; the Markdown tables of the classes keep the exact values.
 """
@@ -158,7 +158,7 @@ def se346_plan() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P32-C011
+# ---------------------------------------------------------------- SE-P32-C015
 def se347_carrera() -> Fig:
     return timeline(
         "El calendario mínimo que reproduce la carrera del cupo: seis pasos de dos solicitudes",
@@ -191,7 +191,7 @@ def se347_repeticiones() -> Fig:
                 label_w=190, width=980, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P32-C012
+# ---------------------------------------------------------------- SE-P32-C016
 def se348_escalera() -> Fig:
     return stacked_bars(
         "La base de entregas cae 60 s de 300 (50 lecturas y 10 escrituras por segundo): qué ve cada solicitud afectada",
@@ -241,10 +241,10 @@ FIGURES = {
     "se-p32-c010-reintentos-e-interruptor.svg": se346_reintentos,
     "se-p32-c010-planificador-y-fallo-raro.svg": se346_planificador,
     "se-p32-c010-linter-de-planes-de-caos.svg": se346_plan,
-    "se-p32-c011-carrera-y-calendario-minimo.svg": se347_carrera,
-    "se-p32-c011-fallo-parcial-del-flujo.svg": se347_parcial,
-    "se-p32-c011-repeticiones-para-ver-un-fallo.svg": se347_repeticiones,
-    "se-p32-c012-escalera-de-degradacion.svg": se348_escalera,
-    "se-p32-c012-sobrecarga-y-prioridad.svg": se348_sobrecarga,
-    "se-p32-c012-validador-del-paquete.svg": se348_paquete,
+    "se-p32-c015-carrera-y-calendario-minimo.svg": se347_carrera,
+    "se-p32-c015-fallo-parcial-del-flujo.svg": se347_parcial,
+    "se-p32-c015-repeticiones-para-ver-un-fallo.svg": se347_repeticiones,
+    "se-p32-c016-escalera-de-degradacion.svg": se348_escalera,
+    "se-p32-c016-sobrecarga-y-prioridad.svg": se348_sobrecarga,
+    "se-p32-c016-validador-del-paquete.svg": se348_paquete,
 }

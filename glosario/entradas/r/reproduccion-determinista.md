@@ -1,6 +1,6 @@
 # Reproducción determinista
 
-[↑ Glosario](../../README.md) · [← Reproducción](./reproduccion.md) · [Reproducción y revisión →](./reproduccion-y-revision.md)
+[↑ Glosario](../../README.md) · [← Reproducción](./reproduccion.md) · [Reproducción mínima →](./reproduccion-minima.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -71,7 +71,7 @@ El caso mínimo aún debe poder ejecutarlo otra persona con modalidades distinta
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P08-C011](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c011-taller-diagnosticar-un-fallo-desconocido/README.md), [SE-P32-C011](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
+[SE-P08-C011](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c011-taller-diagnosticar-un-fallo-desconocido/README.md), [SE-P32-C015](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c015-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
 
 ## Sinónimos y traducción
 
@@ -89,4 +89,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reproducción](./reproduccion.md) · [Reproducción y revisión →](./reproduccion-y-revision.md)
+[↑ Glosario](../../README.md) · [← Reproducción](./reproduccion.md) · [Reproducción mínima →](./reproduccion-minima.md)

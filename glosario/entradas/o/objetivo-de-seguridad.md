@@ -1,6 +1,6 @@
 # Objetivo de seguridad
 
-[↑ Glosario](../../README.md) · [← Objetivo de punto de recuperación](./objetivo-de-punto-de-recuperacion.md) · [Objetivo táctil →](./objetivo-tactil.md)
+[↑ Glosario](../../README.md) · [← Objetivo de recuperación](./objetivo-de-recuperacion.md) · [Objetivo táctil →](./objetivo-tactil.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Objetivo de punto de recuperación](./objetivo-de-punto-de-recuperacion.md) · [Objetivo táctil →](./objetivo-tactil.md)
+[↑ Glosario](../../README.md) · [← Objetivo de recuperación](./objetivo-de-recuperacion.md) · [Objetivo táctil →](./objetivo-tactil.md)

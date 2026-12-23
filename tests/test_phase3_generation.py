@@ -267,7 +267,7 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-P05-C012.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P05-C017.html").read_text(encoding="utf-8")
         draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/05.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)

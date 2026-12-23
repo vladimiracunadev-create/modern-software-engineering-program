@@ -33,7 +33,7 @@ En una biblioteca que otros consumen, el bloqueo no se distribuye con ella: mand
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P19-C002](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c002-javascript-dom-y-eventos-del-navegador/README.md), [SE-P19-C007](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c007-rendimiento-web-y-presupuestos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Documento](../d/documento.md), [Huella](../h/huella.md), [Versión](../v/version.md), [Archivo barril](./archivo-barril.md), [Clausura transitiva](../c/clausura-transitiva.md).
+- **Ver también:** [Dependencia directa y transitiva](../d/dependencia-directa-y-transitiva.md), [Dependencia directa](../d/dependencia-directa.md), [Dependencia](../d/dependencia.md), [Documento](../d/documento.md), [Alcanzabilidad](./alcanzabilidad.md), [Archivo barril](./archivo-barril.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -41,6 +41,7 @@ En una biblioteca que otros consumen, el bloqueo no se distribuye con ella: mand
 **Se define o se desarrolla en:**
 
 - [SE-P19-C012 — Compilación y empaquetado: módulos, bundlers y tree-shaking](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking/README.md) — [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md), Web, frontend y aplicaciones progresivas.
+- [SE-P38-C011 — OWASP Top 10 a fondo](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c011-owasp-top-10-a-fondo/README.md) — [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md), Seguridad, privacidad y cumplimiento.
 - [SE-P39-C003 — Dependencias directas, transitivas y vendorización](../../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md) — [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md), Build, release y cadena de suministro.
 - [SE-P43-C004 — Dependencias obsoletas y riesgo acumulado](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 

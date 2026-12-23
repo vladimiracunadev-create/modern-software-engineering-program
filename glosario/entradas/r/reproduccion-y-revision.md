@@ -1,6 +1,6 @@
 # Reproducción y revisión
 
-[↑ Glosario](../../README.md) · [← Reproducción determinista](./reproduccion-determinista.md) · [Reproducibilidad →](./reproducibilidad.md)
+[↑ Glosario](../../README.md) · [← Reproducción mínima](./reproduccion-minima.md) · [Reproducibilidad →](./reproducibilidad.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 06](../../../classes/part-06-paradigmas-de-programacion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reproducción determinista](./reproduccion-determinista.md) · [Reproducibilidad →](./reproducibilidad.md)
+[↑ Glosario](../../README.md) · [← Reproducción mínima](./reproduccion-minima.md) · [Reproducibilidad →](./reproducibilidad.md)

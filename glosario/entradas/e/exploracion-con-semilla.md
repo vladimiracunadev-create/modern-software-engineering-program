@@ -50,7 +50,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 **También se usa en** (1 clases más lo mencionan; las que más):
 
-[SE-P32-C011](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c011-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
+[SE-P32-C015](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c015-taller-reproducir-una-carrera-y-un-fallo-parcial/README.md).
 
 ## Sinónimos y traducción
 

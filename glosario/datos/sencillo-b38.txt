@@ -1,0 +1,33 @@
+alcanzabilidad|Que el código vulnerable de un componente pueda llegar a ejecutarse de verdad desde tu aplicación; si nunca se llama, el riesgo es menor, aunque el componente figure en un aviso.
+asercion|El mensaje firmado con el que un proveedor de identidad afirma ante otro sistema quién es la persona que acaba de iniciar sesión.
+asignacion-masiva|Fallo en el que el servidor copia a un objeto todos los campos que le llegan, y así alguien puede cambiar un dato que no debía poder tocar, como su propio rol.
+caso-de-abuso|Una entrada o una secuencia de pasos pensada para que un control la rechace; se escribe para comprobar que el control de verdad lo hace.
+confusion-de-algoritmo|Engaño en el que el atacante cambia el algoritmo de firma que declara el token para que el verificador use la clave pública como si fuera un secreto y acepte una firma falsa.
+consulta-parametrizada|Consulta que se envía a la base de datos con la estructura por un lado y los valores por otro, de modo que un valor nunca puede convertirse en parte de la orden.
+control-de-acceso-roto|Fallo en el que una persona con sesión puede hacer algo para lo que no tiene permiso, como leer el documento de otra o usar una función de administración.
+deriva-de-configuracion|La diferencia que va apareciendo entre la configuración que se declaró como correcta y la que de verdad está funcionando, por cambios manuales que nadie revisó.
+envoltura-de-firma|Truco en el que se coloca un contenido falso junto al contenido firmado de verdad, para que la firma sea válida pero el programa lea lo falso.
+inyeccion|Fallo en el que un dato escrito por una persona se interpreta como una orden, porque el programa lo pegó dentro de una consulta o instrucción en vez de pasarlo aparte.
+lista-de-permitidos|Lista cerrada de lo único que se acepta; todo lo que no esté en ella se rechaza, en lugar de intentar listar todo lo que está prohibido.
+proveedor-de-identidad|El servicio que comprueba quién eres y se lo comunica, ya firmado, a otras aplicaciones para que no tengan que pedirte la contraseña ellas mismas.
+reasignacion-de-dns|Truco en el que un nombre de internet apunta a una dirección pública cuando se comprueba y a una interna un instante después, cuando el servidor se conecta.
+sbom|Lista de todos los componentes que forman un programa, incluidos los que llegaron sin que los pidieras, para saber qué se ve afectado cuando aparece un aviso.
+security-architect|Persona que diseña cómo se protege un sistema: decide dónde van los controles, qué riesgos se aceptan y cómo se comprueba que funcionan.
+ssrf|Fallo en el que el servidor, con su acceso a la red interna, es engañado para pedir una dirección que la persona que lo usa no podría alcanzar por sí misma.
+tolerancia-de-reloj|Margen de segundos que se acepta entre el reloj de quien emitió un mensaje y el de quien lo recibe; si es grande, un mensaje robado sirve durante más tiempo.
+bloqueo-de-acceso-publico|Interruptor de la cuenta en la nube que impide que cualquier almacenamiento se vuelva público, aunque alguien lo configure por error.
+ruta-de-escalada|Combinación de permisos que permite a una identidad con pocos privilegios conseguir otros mayores, por ejemplo crear algo que se ejecuta con un rol más poderoso.
+credencial-temporal|Clave de acceso que caduca sola al cabo de minutos u horas, de modo que robarla sirve de poco y no hay que acordarse de revocarla.
+comodin|Un asterisco en una política de permisos que significa «todo»: todas las acciones de un servicio o todos los recursos, y por eso concede mucho más de lo previsto.
+gestion-de-postura|Revisión continua de cómo está configurada una cuenta en la nube, para encontrar y corregir ajustes inseguros antes de que alguien los aproveche.
+infraestructura-como-codigo|Describir los servidores, redes y permisos en archivos de texto que se revisan y se aplican automáticamente, en lugar de crearlos a mano en una consola.
+servicio-de-metadatos|Servicio interno que cada máquina virtual en la nube puede consultar para saber sobre sí misma, y que puede entregar credenciales a quien consiga llamarlo.
+incidente-de-seguridad|Un hecho que compromete o amenaza la confidencialidad, la integridad o la disponibilidad de un sistema o de sus datos y que obliga a actuar.
+orden-de-volatilidad|Regla de recoger primero las pruebas que antes desaparecen, como la memoria, y después las que duran más, como el disco.
+cadena-de-custodia|Registro de quién tuvo cada prueba, cuándo y qué hizo con ella, para poder demostrar que no se alteró.
+mttd|Tiempo medio que pasa desde que empieza un ataque hasta que alguien lo detecta.
+mttc|Tiempo medio que pasa desde que se detecta un ataque hasta que se contiene.
+exfiltracion|Sacar datos de un sistema hacia fuera sin autorización, por ejemplo con descargas grandes desde una cuenta comprometida.
+evidencia-volatil|Prueba que se pierde al apagar o reiniciar un equipo, o con el simple paso del tiempo, como el contenido de la memoria o las conexiones abiertas.
+ancla-de-la-cadena|Valor final de una cadena de registros que se guarda o firma fuera del alcance de quien podría manipularlos, para que no puedan reescribir todo sin que se note.
+analisis-posterior|Reunión posterior a un incidente para entender qué falló y qué se aprende, centrada en causas y mejoras y no en buscar culpables.

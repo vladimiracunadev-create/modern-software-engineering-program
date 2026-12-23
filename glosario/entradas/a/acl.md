@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P02-C002](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c002-sistemas-de-archivos-rutas-enlaces-y-metadatos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Derecho](../d/derecho.md), [Objeto](../o/objeto.md), [Regla](../r/regla.md), [Sobre](../s/sobre.md), [Autenticación](./autenticacion.md), [Autorización](./autorizacion.md).
+- **Ver también:** [Derecho](../d/derecho.md), [Identidad](../i/identidad.md), [Objeto](../o/objeto.md), [Regla](../r/regla.md), [Autenticación](./autenticacion.md), [Autorización](./autorizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C009](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c009-licencias-de-software-y-obligaciones-basicas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Bypass de administración](../b/bypass-de-administracion.md), [Firma de commit](./firma-de-commit.md), [Procedencia](../p/procedencia.md), [Rama protegida](../r/rama-protegida.md).
+- **Ver también:** [Identidad](../i/identidad.md), [Bypass de administración](../b/bypass-de-administracion.md), [Firma de commit](./firma-de-commit.md), [Procedencia](../p/procedencia.md), [Rama protegida](../r/rama-protegida.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

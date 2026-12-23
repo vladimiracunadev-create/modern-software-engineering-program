@@ -1,6 +1,6 @@
 # Latencia de un evento
 
-[↑ Glosario](../../README.md) · [← Latencia de red](./latencia-de-red.md) · [LCOM4 →](./lcom4.md)
+[↑ Glosario](../../README.md) · [← Latencia de red](./latencia-de-red.md) · [Latido →](./latido.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Latencia de red](./latencia-de-red.md) · [LCOM4 →](./lcom4.md)
+[↑ Glosario](../../README.md) · [← Latencia de red](./latencia-de-red.md) · [Latido →](./latido.md)

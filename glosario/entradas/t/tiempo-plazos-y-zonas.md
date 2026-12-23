@@ -1,6 +1,6 @@
 # Tiempo, plazos y zonas
 
-[↑ Glosario](../../README.md) · [← Tiempo hasta detectar](./tiempo-hasta-detectar.md) · [Time to first success →](./time-to-first-success.md)
+[↑ Glosario](../../README.md) · [← Tiempo real](./tiempo-real.md) · [Time to first success →](./time-to-first-success.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tiempo hasta detectar](./tiempo-hasta-detectar.md) · [Time to first success →](./time-to-first-success.md)
+[↑ Glosario](../../README.md) · [← Tiempo real](./tiempo-real.md) · [Time to first success →](./time-to-first-success.md)

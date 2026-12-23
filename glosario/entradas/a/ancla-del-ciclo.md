@@ -1,6 +1,6 @@
 # Ancla del ciclo
 
-[↑ Glosario](../../README.md) · [← Ancla de confianza](./ancla-de-confianza.md) · [Ancla externa →](./ancla-externa.md)
+[↑ Glosario](../../README.md) · [← Ancla de la cadena](./ancla-de-la-cadena.md) · [Ancla externa →](./ancla-externa.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ancla de confianza](./ancla-de-confianza.md) · [Ancla externa →](./ancla-externa.md)
+[↑ Glosario](../../README.md) · [← Ancla de la cadena](./ancla-de-la-cadena.md) · [Ancla externa →](./ancla-externa.md)

@@ -1,6 +1,6 @@
 # Envoltura de un byte
 
-[↑ Glosario](../../README.md) · [← Envoltorio de enteros](./envoltorio-de-enteros.md) · [Época →](./epoca.md)
+[↑ Glosario](../../README.md) · [← Envoltura de firma](./envoltura-de-firma.md) · [Época →](./epoca.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Envoltorio de enteros](./envoltorio-de-enteros.md) · [Época →](./epoca.md)
+[↑ Glosario](../../README.md) · [← Envoltura de firma](./envoltura-de-firma.md) · [Época →](./epoca.md)

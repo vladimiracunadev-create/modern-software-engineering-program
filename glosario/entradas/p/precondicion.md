@@ -43,7 +43,7 @@ No se aplica a entradas de fuera del sistema: la validación de formularios y me
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Condición](../c/condicion.md), [Estado](../e/estado.md), [Operación](../o/operacion.md), [Propiedad](./propiedad.md), [Composición](../c/composicion.md), [Contrato ejecutable](../c/contrato-ejecutable.md).
+- **Ver también:** [Condición](../c/condicion.md), [Defecto](../d/defecto.md), [Estado](../e/estado.md), [Operación](../o/operacion.md), [Composición](../c/composicion.md), [Contrato ejecutable](../c/contrato-ejecutable.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -47,7 +47,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Brecha](../b/brecha.md).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Ruta](../r/ruta.md), [Trabajo](../t/trabajo.md), [Arquitectura de transición](../a/arquitectura-de-transicion.md), [AS-IS](../a/as-is.md), [Brecha](../b/brecha.md).
+- **Ver también:** [Dependencia](../d/dependencia.md), [Hoja](../h/hoja.md), [Ruta](../r/ruta.md), [Trabajo](../t/trabajo.md), [Arquitectura de transición](../a/arquitectura-de-transicion.md), [AS-IS](../a/as-is.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

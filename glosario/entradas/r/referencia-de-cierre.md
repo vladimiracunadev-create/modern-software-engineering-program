@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P16-C005](../../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c005-trunk-based-gitflow-y-estrategias-hibridas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Issue](../i/issue.md), [Huérfano](../h/huerfano.md), [Pie de commit](../p/pie-de-commit.md), [Trazabilidad](../t/trazabilidad.md).
+- **Ver también:** [Defecto](../d/defecto.md), [Issue](../i/issue.md), [Huérfano](../h/huerfano.md), [Pie de commit](../p/pie-de-commit.md), [Trazabilidad](../t/trazabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

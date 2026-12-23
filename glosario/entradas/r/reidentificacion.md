@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P21-C004](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c004-almacenamiento-local-y-sincronizacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Atributo](../a/atributo.md), [Recuperación](./recuperacion.md), [Capacidad](../c/capacidad.md), [Cuasi-identificador](../c/cuasi-identificador.md), [Enmascarado determinista](../e/enmascarado-determinista.md), [Entorno de vista previa](../e/entorno-de-vista-previa.md).
+- **Ver también:** [Atributo](../a/atributo.md), [Identidad](../i/identidad.md), [Recuperación](./recuperacion.md), [Capacidad](../c/capacidad.md), [Cuasi-identificador](../c/cuasi-identificador.md), [Enmascarado determinista](../e/enmascarado-determinista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

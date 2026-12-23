@@ -50,7 +50,7 @@ Solo existe cuando hay lectura previa que alimenta la escritura; una escritura q
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P20-C001](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Atomicidad](./atomicidad.md), [Colección](../c/coleccion.md), [ETag](../e/etag.md), [Intercalación](../i/intercalacion.md), [Keyset](../k/keyset.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Atomicidad](./atomicidad.md), [Colección](../c/coleccion.md), [ETag](../e/etag.md), [Intercalación](../i/intercalacion.md), [Método idempotente](../m/metodo-idempotente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

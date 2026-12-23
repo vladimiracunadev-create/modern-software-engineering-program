@@ -36,7 +36,7 @@ Hay trabajo que no admite corte vertical inmediato, como una migración de infra
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P12-C003](../../../classes/part-12-ingenieria-de-requisitos/se-p12-c003-atributos-de-calidad-y-restricciones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Capa](./capa.md), [Trabajo](../t/trabajo.md), [Actores y objetivos](../a/actores-y-objetivos.md), [Casos de uso](./casos-de-uso.md), [Historias de usuario](../h/historias-de-usuario.md), [Job stories](../j/job-stories.md).
+- **Ver también:** [Capa](./capa.md), [División](../d/division.md), [Trabajo](../t/trabajo.md), [Actores y objetivos](../a/actores-y-objetivos.md), [Casos de uso](./casos-de-uso.md), [Historias de usuario](../h/historias-de-usuario.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

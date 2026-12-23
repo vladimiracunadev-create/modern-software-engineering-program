@@ -42,8 +42,8 @@ SaaS limita la personalización a lo que el proveedor permite; si el requisito e
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P32-C012](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c012-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Producto](../p/producto.md), [Suscripción](./suscripcion.md), [Baja](../b/baja.md), [CAC (costo de adquisición de cliente)](../c/cac-costo-de-adquisicion-de-cliente.md), [Expansión y contracción](../e/expansion-y-contraccion.md), [IaaS](../i/iaas.md).
+- **Prerrequisito:** las clases previas [SE-P32-C016](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c016-proyecto-servicio-distribuido-con-degradacion/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Identidad](../i/identidad.md), [Producto](../p/producto.md), [Suscripción](./suscripcion.md), [Baja](../b/baja.md), [CAC (costo de adquisición de cliente)](../c/cac-costo-de-adquisicion-de-cliente.md), [Expansión y contracción](../e/expansion-y-contraccion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

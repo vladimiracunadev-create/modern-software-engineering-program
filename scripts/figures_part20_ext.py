@@ -1,4 +1,4 @@
-"""Figuras de las clases añadidas al bloque 20 (SE-P20-C013 a SE-P20-C017).
+"""Figuras de las clases añadidas al bloque 20 (SE-P20-C011 a SE-P20-C015).
 
 Las cifras salen de ``scripts/experiments_part20_ext.py`` (datos sintéticos, semillas fijas). Los recuentos lógicos son idénticos
 en cualquier equipo; los tiempos y los pasos de SQLite dependen del equipo y de su versión (3.45.3 al medirlos).
@@ -12,7 +12,7 @@ SINT = "Datos sintéticos con semilla fija (scripts/experiments_part20_ext.py); 
 MEDIDO = "Datos sintéticos con semilla fija (scripts/experiments_part20_ext.py); pasos idénticos con SQLite 3.45.3 (Windows) y 3.45.1 (Ubuntu); tiempos de un equipo."
 
 
-# ---------------------------------------------------------------- SE-P20-C013 · OAuth 2 y OpenID Connect
+# ---------------------------------------------------------------- SE-P20-C011 · OAuth 2 y OpenID Connect
 def oauth_ataques() -> Fig:
     items = [
         ("Solo el flujo de código", 8, "coral", "8 de 8"),
@@ -52,7 +52,7 @@ def oauth_refresco() -> Fig:
                 label_w=300, width=1060, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P20-C014 · Paginación, filtros y consultas
+# ---------------------------------------------------------------- SE-P20-C012 · Paginación, filtros y consultas
 def pag_costo() -> Fig:
     paginas = [1, 10, 100, 1000, 4000]
     off = [5, 18, 154, 1504, 6003]
@@ -107,7 +107,7 @@ def pag_planes() -> Fig:
                 label_w=420, width=1080, note_kind="gold", foot=MEDIDO)
 
 
-# ---------------------------------------------------------------- SE-P20-C015 · Versionado y retiro de APIs
+# ---------------------------------------------------------------- SE-P20-C013 · Versionado y retiro de APIs
 def ver_rompe() -> Fig:
     items = [
         ("Rompen a un lector estricto (rechaza lo desconocido)", 7, "coral", "7 de 9 cambios"),
@@ -151,7 +151,7 @@ def ver_versiones() -> Fig:
         note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P20-C016 · Webhooks y eventos salientes
+# ---------------------------------------------------------------- SE-P20-C014 · Webhooks y eventos salientes
 def web_perdidos() -> Fig:
     return grouped_bars(
         "Eventos perdidos y eventos procesados más de una vez según la política de reintento (5 000 eventos)",
@@ -187,7 +187,7 @@ def web_firmas() -> Fig:
                 label_w=420, width=1060, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P20-C017 · Pruebas de API
+# ---------------------------------------------------------------- SE-P20-C015 · Pruebas de API
 def prue_mutantes() -> Fig:
     items = [
         ("Ejemplos del camino feliz", 2, "coral", "2 de 14"),
@@ -224,20 +224,20 @@ def prue_orden() -> Fig:
 
 
 FIGURES = {
-    "se-p20-c013-ataques-aceptados-por-control.svg": oauth_ataques,
-    "se-p20-c013-codigo-interceptado-con-y-sin-pkce.svg": oauth_pkce,
-    "se-p20-c013-robo-de-un-refresh-token.svg": oauth_refresco,
-    "se-p20-c014-coste-de-offset-y-keyset-segun-la-profundidad.svg": pag_costo,
-    "se-p20-c014-duplicadas-y-omitidas-bajo-escritura.svg": pag_consistencia,
-    "se-p20-c014-cursor-con-empates.svg": pag_empates,
-    "se-p20-c014-trabajo-por-filtro-y-orden.svg": pag_planes,
-    "se-p20-c015-cambios-que-rompen-clientes.svg": ver_rompe,
-    "se-p20-c015-trafico-en-la-version-antigua.svg": ver_trafico,
-    "se-p20-c015-versiones-mantenidas-a-la-vez.svg": ver_versiones,
-    "se-p20-c016-eventos-perdidos-y-repetidos.svg": web_perdidos,
-    "se-p20-c016-estado-final-segun-el-orden.svg": web_orden,
-    "se-p20-c016-ataques-aceptados-por-verificador.svg": web_firmas,
-    "se-p20-c017-defectos-detectados-por-suite.svg": prue_mutantes,
-    "se-p20-c017-cobertura-frente-a-deteccion.svg": prue_cobertura,
-    "se-p20-c017-ordenes-que-fallan.svg": prue_orden,
+    "se-p20-c011-ataques-aceptados-por-control.svg": oauth_ataques,
+    "se-p20-c011-codigo-interceptado-con-y-sin-pkce.svg": oauth_pkce,
+    "se-p20-c011-robo-de-un-refresh-token.svg": oauth_refresco,
+    "se-p20-c012-coste-de-offset-y-keyset-segun-la-profundidad.svg": pag_costo,
+    "se-p20-c012-duplicadas-y-omitidas-bajo-escritura.svg": pag_consistencia,
+    "se-p20-c012-cursor-con-empates.svg": pag_empates,
+    "se-p20-c012-trabajo-por-filtro-y-orden.svg": pag_planes,
+    "se-p20-c013-cambios-que-rompen-clientes.svg": ver_rompe,
+    "se-p20-c013-trafico-en-la-version-antigua.svg": ver_trafico,
+    "se-p20-c013-versiones-mantenidas-a-la-vez.svg": ver_versiones,
+    "se-p20-c014-eventos-perdidos-y-repetidos.svg": web_perdidos,
+    "se-p20-c014-estado-final-segun-el-orden.svg": web_orden,
+    "se-p20-c014-ataques-aceptados-por-verificador.svg": web_firmas,
+    "se-p20-c015-defectos-detectados-por-suite.svg": prue_mutantes,
+    "se-p20-c015-cobertura-frente-a-deteccion.svg": prue_cobertura,
+    "se-p20-c015-ordenes-que-fallan.svg": prue_orden,
 }

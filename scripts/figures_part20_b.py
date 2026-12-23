@@ -1,4 +1,4 @@
-"""Figures for SE-P20-C007 to SE-P20-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
+"""Figures for SE-P20-C007 to SE-P20-C017 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time or a thread count is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, scatter
@@ -129,7 +129,7 @@ def se250_calentamiento() -> Fig:
                 label_w=440, width=1040, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P20-C011
+# ---------------------------------------------------------------- SE-P20-C016
 def se251_matriz() -> Fig:
     return heatmap(
         "Qué suite detecta cada defecto reintroducido en la API reparada",
@@ -160,7 +160,7 @@ def se251_suites() -> Fig:
                 label_w=370, width=1000, note_kind="coral", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P20-C012
+# ---------------------------------------------------------------- SE-P20-C017
 def se252_caidas() -> Fig:
     return grouped_bars(
         "1 000 entregas con caídas, respuestas perdidas y trabajos entregados dos veces",
@@ -203,10 +203,10 @@ FIGURES = {
     "se-p20-c010-sondeo-de-vida-que-consulta-la-base.svg": se250_liveness,
     "se-p20-c010-apagado-abrupto-o-con-drenaje.svg": se250_apagado,
     "se-p20-c010-calentamiento-y-readiness.svg": se250_calentamiento,
-    "se-p20-c011-defecto-que-detecta-cada-suite.svg": se251_matriz,
-    "se-p20-c011-inyeccion-sql.svg": se251_inyeccion,
-    "se-p20-c011-api-vulnerable-frente-a-suites.svg": se251_suites,
-    "se-p20-c012-caidas-inyectadas-en-el-flujo.svg": se252_caidas,
-    "se-p20-c012-alertas-por-tasa-de-consumo.svg": se252_alertas,
-    "se-p20-c012-deteccion-de-deriva-del-contrato.svg": se252_deriva,
+    "se-p20-c016-defecto-que-detecta-cada-suite.svg": se251_matriz,
+    "se-p20-c016-inyeccion-sql.svg": se251_inyeccion,
+    "se-p20-c016-api-vulnerable-frente-a-suites.svg": se251_suites,
+    "se-p20-c017-caidas-inyectadas-en-el-flujo.svg": se252_caidas,
+    "se-p20-c017-alertas-por-tasa-de-consumo.svg": se252_alertas,
+    "se-p20-c017-deteccion-de-deriva-del-contrato.svg": se252_deriva,
 }

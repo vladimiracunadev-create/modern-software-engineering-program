@@ -5,8 +5,8 @@ incorporarse. No es un prompt ni un conjunto de instrucciones para agentes. Las 
 de contribución viven en `AGENTS.md`, `CONTRIBUTING.md` y
 `docs/PEDAGOGICAL-STANDARD.md`; aquí se describe el producto educativo.
 
-El programa vigente es de 629 posiciones de clase en 52 partes (ADR-007), todas
-desarrolladas (`SE-P00-C001`–`SE-P51-C012`, más la ampliación de bloques de ADR-009 que empezó con `SE-P20-C013`–`SE-P20-C017`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
+El programa vigente es de 633 posiciones de clase en 52 partes (ADR-007), todas
+desarrolladas (`SE-P00-C001`–`SE-P51-C012`, más la ampliación de bloques de ADR-009 que empezó con `SE-P20-C011`–`SE-P20-C015` y `SE-P19-C011`–`SE-P19-C014`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
 cualquier ampliación debe resolver una brecha real y respetar la
 prioridad **calidad > profundidad > coherencia > cantidad**.
 
@@ -18,17 +18,17 @@ de verdad sobre el producto educativo y su secuencia.
 
 ## Estado verificable de partida
 
-- La arquitectura curricular define 8 etapas, 52 partes y 629 posiciones de clase, de
+- La arquitectura curricular define 8 etapas, 52 partes y 633 posiciones de clase, de
   `SE-P00-C001` a `SE-P51-C012`, en secuencia pedagógica (la inteligencia artificial al final). Qué
   partes están desarrolladas lo decide el contenido real (`content/part-NN/`), no este
   documento: el estado vigente y sus contadores se generan en [`STATUS.md`](STATUS.md) y
   `catalog.json` (ver
   [`docs/adr/ADR-005-publish-parts-40-44-from-content.md`](docs/adr/ADR-005-publish-parts-40-44-from-content.md)).
-- Al 2026-12-22 las 52 partes desarrolladas contienen 629 clases profundizadas con
+- Al 2026-12-22 las 52 partes desarrolladas contienen 633 clases profundizadas con
   explicación, práctica, figuras interpretadas, experimentos reproducibles, fuentes y
   navegación, con laboratorios ejecutables en las Partes 01–05 y experimentos reproducibles
   en las Partes 23, 26, 28, 30, 34, 37–39, 41–42 y 43–50; falta una revisión editorial humana
-  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 629
+  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 633
   posiciones; las Partes 34 y 42 (`SE-P34-C001`–`SE-P34-C012` y `SE-P42-C001`–`SE-P42-C012`) se incorporaron
   después de reservarlas por ADR-007; la Parte 51 (`SE-P51-C001`–`SE-P51-C012`) se añadió al final por
   ADR-008 sin renumerar nada.
@@ -94,8 +94,8 @@ se demuestra aprendizaje.
 | 16 · Git, colaboración y código abierto (`SE-P16-C001`–`SE-P16-C012`) | Commits, branches, merge/rebase, PR, review, Issues, Projects, CODEOWNERS, releases, licencias, governance, OSPO e InnerSource. | Repositorio colaborativo operado mediante contribuciones reales, revisión razonada, release y gestión de vulnerabilidad. |
 | 17 · Documentación y conocimiento técnico (`SE-P17-C001`–`SE-P17-C012`) | Documentación orientada a tareas, referencia, ADR, RFC, diagramas, glosarios, runbooks, knowledge bases, vigencia y docs-as-code. | Paquete documental probado por otra persona para operar y cambiar un sistema sin conocimiento tácito. |
 | 18 · CLI, TUI, servicios y automatización (`SE-P18-C001`–`SE-P18-C012`) | Contratos de línea de comandos, streams, códigos de salida, TUI, daemons, jobs, scheduling, idempotencia y automatización segura. | Herramienta automatizable con interfaz estable, cancelación, reintentos, telemetría, instalación y desinstalación verificadas. |
-| 19 · Web, frontend y aplicaciones progresivas (`SE-P19-C001`–`SE-P19-C012`) | Plataforma web, HTML/CSS/JS, estado, componentes, rendimiento, seguridad de navegador, PWA, accesibilidad y observabilidad cliente. | Aplicación web accesible con presupuestos de rendimiento, pruebas por capas y diagnóstico de un fallo de red o renderizado. |
-| 20 · Backend, APIs y procesamiento asíncrono (`SE-P20-C001`–`SE-P20-C012`) | REST, RPC, GraphQL, gRPC, SSE, WebSockets, webhooks, OpenAPI, AsyncAPI, versionado, idempotencia, cuotas y workers. | API y consumidor contractualmente probados, con paginación, autorización, compatibilidad, deprecación y recuperación de duplicados. |
+| 19 · Web, frontend y aplicaciones progresivas (`SE-P19-C001`–`SE-P19-C016`) | Plataforma web, HTML/CSS/JS, estado, componentes, rendimiento, seguridad de navegador, PWA, accesibilidad y observabilidad cliente. | Aplicación web accesible con presupuestos de rendimiento, pruebas por capas y diagnóstico de un fallo de red o renderizado. |
+| 20 · Backend, APIs y procesamiento asíncrono (`SE-P20-C001`–`SE-P20-C017`) | REST, RPC, GraphQL, gRPC, SSE, WebSockets, webhooks, OpenAPI, AsyncAPI, versionado, idempotencia, cuotas y workers. | API y consumidor contractualmente probados, con paginación, autorización, compatibilidad, deprecación y recuperación de duplicados. |
 | 21 · Software móvil, escritorio y multiplataforma (`SE-P21-C001`–`SE-P21-C012`) | Ciclos de vida, almacenamiento local, sincronización, permisos, offline-first, distribución, actualizaciones, telemetría y trade-offs nativo/híbrido. | Cliente que trabaja sin conexión, reconcilia conflictos y demuestra actualización y rollback seguros. |
 | 22 · Embedded, IoT y tiempo real (`SE-P22-C001`–`SE-P22-C012`) | Firmware, restricciones, hardware/software, interrupciones, RTOS, deadlines, protocolos, OTA, telemetría, edge y seguridad de dispositivo. | Prototipo o simulación con presupuesto temporal y energético, actualización recuperable y análisis de amenazas físicas y remotas. |
 | 23 · Runtimes y plataformas modernas (`SE-P23-C001`–`SE-P23-C012`) | WebAssembly y WASI, WebAssembly en servidor y borde con el component model, eBPF, modelo de ejecución en GPU y aceleradores, rendimiento y costo en aceleradores, contenedores, microVM y sandboxes, hardware seguro (TEE y atestación), computación cuántica para ingenieros de software, criptografía poscuántica y migración, y confianza cero en la práctica. | Plataforma de ejecución aislada para una carga no confiable, con modelo de amenaza, capacidades mínimas, medición de arranque y densidad, y runbook de contención. |
@@ -181,7 +181,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 
 ## Fases de implementación
 
-1. **Consolidar la base:** preservar las 629 clases desarrolladas, eliminar metadatos editoriales
+1. **Consolidar la base:** preservar las 633 clases desarrolladas, eliminar metadatos editoriales
    que no enseñan, sincronizar índices y mantener validadores estructurales.
 2. **Profundizar por partes:** trabajar una parte completa, revisar cada tema anunciado,
    ejecutar sus prácticas y publicar contenido íntegro; un commit por parte.
@@ -233,7 +233,7 @@ personales y privacidad. Su registro canónico es
 [`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
 [`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,
 criterios de aceptación, límites, al menos cuatro figuras SVG interpretadas y fuentes verificables por anexo.
-No crea partes ni clases y no altera los conteos curriculares de 52 partes y 629 clases.
+No crea partes ni clases y no altera los conteos curriculares de 52 partes y 633 clases.
 
 ## Casos de estudio
 
@@ -268,7 +268,7 @@ Android, tar.gz y deb de Linux y dmg y zip de macOS, construidos con [`scripts/b
 
 ## Criterio de término del programa
 
-El programa no está terminado porque existan 629 posiciones o cualquier otra cifra. Está
+El programa no está terminado porque existan 633 posiciones o cualquier otra cifra. Está
 terminado cuando cada tema prometido se desarrolla, cada práctica relevante se puede
 reproducir, las fuentes respaldan afirmaciones, los proyectos integran el ciclo de vida,
 las rutas son transitables, el portal publica el contenido completo y las validaciones
@@ -288,5 +288,5 @@ Registrado el 2026-12-23, después de fusionar la numeración local por bloque. 
    (hoy todos los bloques tienen 12 clases por herencia, no por criterio pedagógico).
 2. **Rehacer los glosarios** a partir del estudio de los glosarios de los repositorios de Derecho y Psicología (solo lectura).
 3. **Figuras SVG** para el glosario y las vistas, el mapa de bloques, las rutas por rol y las comparaciones.
-4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (629 clases, 61 guías, 2835 conceptos).
+4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (633 clases, 61 guías, 2872 conceptos).
 5. **Revisión humana experta** de las 14 guías de arquitectura y de las 30 comparaciones.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "verified_on": "2026-10-02",
-  "class_count": 629,
+  "class_count": 633,
   "classes": {
     "SE-P00-C001": {
       "source_ids": [
@@ -2139,6 +2139,34 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
+    "SE-P19-C013": {
+      "source_ids": [
+        "W3C-WCAG",
+        "IETF-RFC-9110"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P19-C014": {
+      "source_ids": [
+        "W3C-WCAG",
+        "IETF-RFC-9110"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P19-C015": {
+      "source_ids": [
+        "W3C-WCAG",
+        "IETF-RFC-9110"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P19-C016": {
+      "source_ids": [
+        "W3C-WCAG",
+        "IETF-RFC-9110"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
     "SE-P20-C001": {
       "source_ids": [
         "IETF-RFC-9110",
@@ -2209,6 +2237,20 @@
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
+    "SE-P20-C011": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-P20-C012": {
+      "source_ids": [
+        "IETF-RFC-9110",
+        "OPENAPI-LATEST"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
     "SE-P20-C013": {
       "source_ids": [
         "IETF-RFC-9110",
@@ -2238,20 +2280,6 @@
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     },
     "SE-P20-C017": {
-      "source_ids": [
-        "IETF-RFC-9110",
-        "OPENAPI-LATEST"
-      ],
-      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
-    },
-    "SE-P20-C011": {
-      "source_ids": [
-        "IETF-RFC-9110",
-        "OPENAPI-LATEST"
-      ],
-      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
-    },
-    "SE-P20-C012": {
       "source_ids": [
         "IETF-RFC-9110",
         "OPENAPI-LATEST"

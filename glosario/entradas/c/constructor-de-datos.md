@@ -1,6 +1,6 @@
 # Constructor de datos
 
-[↑ Glosario](../../README.md) · [← Construcción reproducible](./construccion-reproducible.md) · [Consulta parametrizada →](./consulta-parametrizada.md)
+[↑ Glosario](../../README.md) · [← Construcción reproducible](./construccion-reproducible.md) · [Consulta de contenedor →](./consulta-de-contenedor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Construcción reproducible](./construccion-reproducible.md) · [Consulta parametrizada →](./consulta-parametrizada.md)
+[↑ Glosario](../../README.md) · [← Construcción reproducible](./construccion-reproducible.md) · [Consulta de contenedor →](./consulta-de-contenedor.md)

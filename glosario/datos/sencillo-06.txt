@@ -1,0 +1,43 @@
+aislamiento-de-fallos|Que cuando una pieza de un sistema falla, las demás sigan funcionando: la página muestra lo que puede y no se queda en blanco por un solo error.
+archivo-barril|Un archivo que no hace nada propio y solo reúne en un lugar lo que exportan muchos otros, como un índice; cómodo para importar, pero puede arrastrar código que no usas.
+archivo-de-bloqueo|El archivo que anota las versiones exactas de todo lo que instalaste, para que otra persona, o tú mañana, instale exactamente lo mismo.
+auto-fit|Una instrucción de rejilla que significa «pon tantas columnas como quepan»; si hay espacio de sobra, las columnas vacías se colapsan en vez de quedar huecas.
+carrera|Cuando el resultado depende de cuál de dos cosas llega primero, y a veces llega una y a veces la otra: dos respuestas que se cruzan y la vieja pisa a la nueva.
+ch|Una unidad de medida de CSS igual al ancho de un cero en la letra elegida; sirve para decir «no más de 65 caracteres por línea».
+clamp|Una función de CSS que dice «quiero este valor, pero nunca menos que este mínimo ni más que este máximo».
+consulta-de-contenedor|Una regla de estilo que mira el tamaño del espacio donde está una pieza y no el de la pantalla entera, de modo que la pieza se ajusta a su propio hueco.
+dependencia-compartida|Una biblioteca que varias piezas de una página usan desde una sola copia, en vez de que cada una cargue la suya.
+diseno-intrinseco|Un diseño que deja que el contenido y unas pocas reglas de reparto decidan el ancho de cada cosa, en lugar de fijar medidas para cada tamaño de pantalla.
+division-de-codigo|Cortar el código de una aplicación en varios archivos para cargar solo el que hace falta ahora y dejar el resto para cuando se pida.
+efecto-secundario|Algo que ocurre solo por ejecutar un archivo de código, como registrar un estilo o cambiar una variable global, más allá de lo que ofrece para que otros lo usen.
+elemento-personalizado|Una etiqueta HTML nueva que tú defines y registras en el navegador, con su propio comportamiento, como una pieza reutilizable.
+eliminacion-de-codigo-no-usado|Quitar del archivo final todo lo que nadie importa y que no tiene efectos secundarios, para que pese menos.
+espera-automatica|Cuando la herramienta de pruebas espera por sí sola a que el botón o el campo esté listo antes de actuar, sin que tú pongas un tiempo fijo.
+espera-por-condicion|Esperar hasta que algo que se puede observar ocurra, como que aparezca un mensaje, con un tiempo máximo; tarda lo que tarde la respuesta, ni más ni menos.
+flujo-normal|La manera en que el navegador coloca las cosas cuando nadie le da otras instrucciones: los bloques uno debajo de otro y el texto de izquierda a derecha.
+fragmento|Un trozo de algo más grande: un pedazo de texto que se entrega a un sistema, o uno de los archivos en que se corta una aplicación para cargarla por partes.
+grafo-de-modulos|El mapa de todos los archivos de código que una pantalla necesita y de quién importa a quién; sirve para ver qué se descarga y en qué orden.
+hash-de-contenido|Un resumen corto del contenido de un archivo que se pone en su nombre, de modo que el nombre cambia solo cuando cambia el archivo.
+instantanea-visual|Una imagen de cómo debe verse la pantalla, guardada como referencia para compararla con cómo se ve hoy.
+invalidacion-en-cascada|Cuando el cambio de un archivo obliga a cambiar el nombre de los que lo usan, y de los que usan a esos, y todos hay que descargarlos de nuevo.
+limite-de-error|Un punto de la página que atrapa el fallo de una pieza y muestra otra cosa en su lugar, para que el error no tumbe todo lo demás.
+localizador-por-rol|Una forma de encontrar un elemento en una prueba por lo que es («botón») y cómo se llama («Enviar»), igual que lo haría una persona o un lector de pantalla.
+mapa-de-fuente|Un archivo que explica cómo volver del código transformado al código que escribiste, para poder depurar con tus propias líneas.
+mapa-de-importaciones|Una tabla que dice a qué dirección real corresponde cada nombre de módulo, de modo que se puede cambiar el archivo sin tocar a quienes lo importan.
+marcador-de-sustitucion|El contenido mínimo que se muestra en lugar de una pieza que falló o tardó demasiado, como un aviso o un esqueleto gris.
+microfrontend|Una parte de una pantalla que un equipo construye, prueba y publica por su cuenta, y que se junta con las demás al cargar la página.
+nombre-accesible|El texto con el que un lector de pantalla anuncia un control, calculado a partir de su etiqueta o su contenido; si falta, la persona oye solo «botón».
+pista|Una fila o una columna de una rejilla de CSS.
+prueba-de-componente|Una prueba que arma una pieza de la pantalla con un estado y comprueba lo que una persona vería y podría hacer con ella, sin abrir la aplicación entera.
+prueba-de-pares|Una forma de probar muchas combinaciones con pocos casos: se eligen de modo que cada par de valores de dos factores aparezca al menos una vez.
+punto-de-corte|El ancho de pantalla a partir del cual cambia una regla de diseño, por ejemplo de una columna a dos.
+ranura|Un hueco de una pieza reutilizable donde la página inserta su propio contenido.
+reflujo|Que el contenido se reacomode al ancho que hay, sin obligar a desplazarse a los lados además de hacia abajo, aunque se amplíe mucho el texto.
+regresion-visual|Un cambio de aspecto que nadie quería, descubierto al comparar la pantalla actual con una imagen de referencia.
+ronda-de-red|Un viaje de ida y vuelta entre el navegador y el servidor para pedir algo y recibirlo; cada una cuesta el tiempo que tarda la señal, aunque el archivo sea pequeño.
+selector|La expresión con la que una prueba señala qué elemento de la página quiere usar; si depende de la estructura, se rompe cuando la estructura cambia.
+shadow-dom|Un espacio propio dentro de un elemento, con su marcado y sus estilos, aislado del resto de la página para que no se pisen.
+singleton-compartido|Una dependencia de la que existe una sola copia para todas las piezas de la página, así que todas deben aceptar la misma versión.
+tamano-minimo-automatico|El ancho por debajo del cual un elemento flexible deja de encogerse porque su contenido no cabe, aunque el contenedor sea más estrecho.
+tolerancia|La diferencia máxima que se acepta entre dos cosas antes de decir que son distintas; muy baja da falsas alarmas y muy alta deja pasar errores.
+version-viva|Una versión que todavía se está sirviendo a personas en este momento; mientras viva, hay que mantenerla compatible.

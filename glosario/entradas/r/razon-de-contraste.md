@@ -52,7 +52,7 @@ La razón es una aproximación de la percepción: no capta toda la legibilidad (
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P08-C010](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), [SE-P19-C011](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-taller-construir-un-flujo-web-resiliente/README.md).
+[SE-P08-C010](../../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c010-ergonomia-accesibilidad-y-productividad-del-entorno/README.md), [SE-P19-C015](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c015-taller-construir-un-flujo-web-resiliente/README.md).
 
 ## Sinónimos y traducción
 

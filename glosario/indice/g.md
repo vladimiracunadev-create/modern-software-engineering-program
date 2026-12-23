@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← F](f.md) · [H →](h.md)
 
-40 entradas que empiezan por G.
+41 entradas que empiezan por G.
 
 - [Ganancia de información](../entradas/g/ganancia-de-informacion.md) — concepto · apoyo · [SE-P41-C011](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c011-taller-diagnosticar-con-telemetria-incompleta/README.md). Reducción de la incertidumbre que produce una observación; mide cuánto separa las hipótesis restantes.
 - [Gancho](../entradas/g/gancho.md) — concepto · apoyo · [SE-P21-C002](../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md). Función que el sistema invoca al cambiar el estado de la aplicación y que dispone de un plazo limitado y no siempre garantizado.
@@ -29,6 +29,7 @@
 - [Grafo](../entradas/g/grafo.md) — concepto · apoyo · [SE-P04-C003](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c003-conjuntos-relaciones-funciones-y-grafos/README.md). Vértices conectados por aristas.
 - [Grafo de ataque](../entradas/g/grafo-de-ataque.md) — concepto · apoyo · [SE-P38-C001](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md). Representación de estados del atacante y técnicas con costo que permite calcular el camino de menor esfuerzo hacia un objetivo.
 - [Grafo de dependencias](../entradas/g/grafo-de-dependencias.md) — concepto · apoyo · [SE-P30-C004](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c004-transformacion-y-orquestacion-idempotente-con-backfills/README.md). Dice qué recalcular y en qué orden.
+- [Grafo de módulos](../entradas/g/grafo-de-modulos.md) — concepto · apoyo · [SE-P19-C012](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking/README.md). Conjunto de módulos y de las importaciones entre ellos que alcanza una pantalla.
 - [Grandfathering](../entradas/g/grandfathering.md) — concepto · apoyo · [SE-P34-C006](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c006-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md). Conservar para clientes existentes condiciones que ya no se ofrecen.
 - [Granularidad](../entradas/g/granularidad.md) — concepto · apoyo · [SE-P30-C003](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c003-modelado-analitico-hechos-dimensiones-y-granularidad/README.md). Qué es exactamente una fila de una tabla.
 - [Granularidad de los enlaces](../entradas/g/granularidad-de-los-enlaces.md) — concepto · troncal · [SE-P12-C007](../../classes/part-12-ingenieria-de-requisitos/se-p12-c007-trazabilidad-desde-necesidad-hasta-evidencia/README.md). La granularidad de los enlaces es el nivel de detalle de los elementos que se enlazan en una matriz o cadena de trazabilidad: desde documentos completos hasta líneas…

@@ -1,6 +1,6 @@
 # Hash consistente
 
-[↑ Glosario](../../README.md) · [← Harness gobernado](./harness-gobernado.md) · [Hash por encuentro →](./hash-por-encuentro.md)
+[↑ Glosario](../../README.md) · [← Harness gobernado](./harness-gobernado.md) · [Hash de contenido →](./hash-de-contenido.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Harness gobernado](./harness-gobernado.md) · [Hash por encuentro →](./hash-por-encuentro.md)
+[↑ Glosario](../../README.md) · [← Harness gobernado](./harness-gobernado.md) · [Hash de contenido →](./hash-de-contenido.md)

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **paquete de evidencia** es un conjunto de datos que prueban cómo se construyó, verificó, aprobó y ensayó una versión. El programa usa el término en varias clases con matices: en `SE-P35-C011`, un archivo que asocia cada prueba con el defecto que detecta y el resultado de ejecutarla con y sin él; en `SE-P19-C012`, artefactos y comprobaciones con enlaces y huellas que permiten repetir una verificación; en `SE-P47-C012`, el conjunto que permite a otra persona revisar y operar el producto; en `SE-P38-C012`, un conjunto versionado de requisitos, controles, pruebas y evidencias con fecha, alcance y huella.
+Un **paquete de evidencia** es un conjunto de datos que prueban cómo se construyó, verificó, aprobó y ensayó una versión. El programa usa el término en varias clases con matices: en `SE-P35-C011`, un archivo que asocia cada prueba con el defecto que detecta y el resultado de ejecutarla con y sin él; en `SE-P19-C016`, artefactos y comprobaciones con enlaces y huellas que permiten repetir una verificación; en `SE-P47-C012`, el conjunto que permite a otra persona revisar y operar el producto; en `SE-P38-C012`, un conjunto versionado de requisitos, controles, pruebas y evidencias con fecha, alcance y huella.
 
 ## Por qué importa
 

@@ -1,6 +1,6 @@
 # Prueba de carga
 
-[↑ Glosario](../../README.md) · [← Prueba de caracterización](./prueba-de-caracterizacion.md) · [Prueba de contrato →](./prueba-de-contrato.md)
+[↑ Glosario](../../README.md) · [← Prueba de caracterización](./prueba-de-caracterizacion.md) · [Prueba de componente →](./prueba-de-componente.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md)
 
@@ -62,4 +62,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba de caracterización](./prueba-de-caracterizacion.md) · [Prueba de contrato →](./prueba-de-contrato.md)
+[↑ Glosario](../../README.md) · [← Prueba de caracterización](./prueba-de-caracterizacion.md) · [Prueba de componente →](./prueba-de-componente.md)

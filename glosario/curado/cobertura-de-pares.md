@@ -2,7 +2,7 @@
 
 ## Definición
 
-La **cobertura de pares** (*pairwise*) es la propiedad de un conjunto de pruebas en el que cada combinación de valores de cada par de factores aparece al menos una vez (SE-P14-C008, SE-P13-C002, SE-P19-C012, SE-P24-C010). Es el caso t = 2 de la cobertura combinatoria. Es una métrica de una suite, no de código.
+La **cobertura de pares** (*pairwise*) es la propiedad de un conjunto de pruebas en el que cada combinación de valores de cada par de factores aparece al menos una vez (SE-P14-C008, SE-P13-C002, SE-P19-C016, SE-P24-C010). Es el caso t = 2 de la cobertura combinatoria. Es una métrica de una suite, no de código.
 
 ## Por qué importa
 

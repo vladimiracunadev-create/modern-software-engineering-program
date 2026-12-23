@@ -1,6 +1,6 @@
 # Dependencia del orden
 
-[↑ Glosario](../../README.md) · [← Dependencia circular](./dependencia-circular.md) · [Dependencia directa →](./dependencia-directa.md)
+[↑ Glosario](../../README.md) · [← Dependencia compartida](./dependencia-compartida.md) · [Dependencia directa →](./dependencia-directa.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Dependencia circular](./dependencia-circular.md) · [Dependencia directa →](./dependencia-directa.md)
+[↑ Glosario](../../README.md) · [← Dependencia compartida](./dependencia-compartida.md) · [Dependencia directa →](./dependencia-directa.md)

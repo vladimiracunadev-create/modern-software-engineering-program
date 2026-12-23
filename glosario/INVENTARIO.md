@@ -6,7 +6,7 @@
 
 ## Resultado
 
-El inventario contiene **2835 conceptos**, cada uno con su entrada: 648 troncales y 2187 de apoyo. Salen de 629 clases y 61 guías de rol.
+El inventario contiene **2872 conceptos**, cada uno con su entrada: 653 troncales y 2219 de apoyo. Salen de 633 clases y 61 guías de rol.
 
 ## Cómo se extrajo
 
@@ -23,13 +23,13 @@ Dos redacciones son el mismo concepto si comparten alguna clave: minúsculas, si
 
 | Medida | Valor |
 | --- | --- |
-| Definiciones de trabajo leídas | 3516 |
+| Definiciones de trabajo leídas | 3558 |
 | Términos en glosarios en prosa | 78 |
-| Filas de temas leídas | 3279 |
-| Filas de temas con forma de término | 2074 |
-| Redacciones distintas tras separar paréntesis | 3611 |
-| Conceptos tras normalizar y deduplicar (sin roles) | 2774 |
-| Conceptos con más de una redacción unificada | 763 |
+| Filas de temas leídas | 3301 |
+| Filas de temas con forma de término | 2083 |
+| Redacciones distintas tras separar paréntesis | 3656 |
+| Conceptos tras normalizar y deduplicar (sin roles) | 2811 |
+| Conceptos con más de una redacción unificada | 769 |
 
 Conceptos que más variantes unificaron:
 
@@ -60,23 +60,23 @@ Por nivel:
 
 | Nivel | Entradas |
 | --- | --- |
-| apoyo | 2187 |
-| troncal | 648 |
+| apoyo | 2219 |
+| troncal | 653 |
 
 Por profundidad:
 
 | Profundidad | Entradas |
 | --- | --- |
-| compuesta desde las clases | 2203 |
+| compuesta desde las clases | 2240 |
 | desarrollada | 632 |
 
 Por tipo:
 
 | Tipo | Entradas |
 | --- | --- |
-| concepto | 2517 |
+| concepto | 2551 |
+| práctica o técnica | 105 |
 | sigla | 102 |
-| práctica o técnica | 102 |
 | rol profesional | 61 |
 | métrica | 50 |
 | norma o marco | 3 |
@@ -85,10 +85,10 @@ Por origen del concepto:
 
 | Origen | Entradas |
 | --- | --- |
-| definición de trabajo | 2669 |
+| definición de trabajo | 2705 |
 | glosario de la clase | 65 |
 | guía de rol | 61 |
-| tema de la clase (en dos o más clases) | 40 |
+| tema de la clase (en dos o más clases) | 41 |
 
 Por familia (etapa de la primera clase donde aparece):
 
@@ -97,9 +97,9 @@ Por familia (etapa de la primera clase donde aparece):
 | A — Fundamentos de la profesión | 406 |
 | B — Programación y construcción | 272 |
 | C — Producto, requisitos y especificación | 432 |
-| D — Superficies y formas de software | 453 |
+| D — Superficies y formas de software | 491 |
 | E — Diseño, arquitectura, datos e integración | 530 |
-| F — Calidad, seguridad y entrega | 230 |
+| F — Calidad, seguridad y entrega | 229 |
 | G — Operación, evolución y liderazgo | 168 |
 | H — Ingeniería de software nativa con IA | 283 |
 | Rutas por rol | 61 |
@@ -122,15 +122,15 @@ Por parte de primera aparición:
 | [Parte 11 — Economía, métricas y decisiones de producto](../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md) | 58 | 27 | 31 |
 | [Parte 12 — Ingeniería de requisitos](../classes/part-12-ingenieria-de-requisitos/README.md) | 56 | 41 | 15 |
 | [Parte 13 — Especificaciones, contratos y modelos](../classes/part-13-especificaciones-contratos-y-modelos/README.md) | 56 | 31 | 25 |
-| [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 55 | 7 | 48 |
+| [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 55 | 9 | 46 |
 | [Parte 15 — Procesos, planificación y estimación](../classes/part-15-procesos-planificacion-y-estimacion/README.md) | 49 | 24 | 25 |
 | [Parte 16 — Git, colaboración y código abierto](../classes/part-16-git-colaboracion-y-codigo-abierto/README.md) | 56 | 17 | 39 |
-| [Parte 17 — Documentación y conocimiento técnico](../classes/part-17-documentacion-y-conocimiento-tecnico/README.md) | 55 | 14 | 41 |
+| [Parte 17 — Documentación y conocimiento técnico](../classes/part-17-documentacion-y-conocimiento-tecnico/README.md) | 55 | 15 | 40 |
 | [Parte 18 — CLI, TUI, servicios y automatización](../classes/part-18-cli-tui-servicios-y-automatizacion/README.md) | 48 | 9 | 39 |
-| [Parte 19 — Web, frontend y aplicaciones progresivas](../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md) | 49 | 6 | 43 |
+| [Parte 19 — Web, frontend y aplicaciones progresivas](../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md) | 88 | 8 | 80 |
 | [Parte 20 — Backend, APIs y procesamiento asíncrono](../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md) | 137 | 23 | 114 |
 | [Parte 21 — Software móvil, escritorio y multiplataforma](../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md) | 45 | 16 | 29 |
-| [Parte 22 — Embedded, IoT y tiempo real](../classes/part-22-embedded-iot-y-tiempo-real/README.md) | 49 | 17 | 32 |
+| [Parte 22 — Embedded, IoT y tiempo real](../classes/part-22-embedded-iot-y-tiempo-real/README.md) | 48 | 17 | 31 |
 | [Parte 23 — Runtimes y plataformas modernas](../classes/part-23-runtimes-y-plataformas-modernas/README.md) | 80 | 9 | 71 |
 | [Parte 24 — Software especializado y dominios](../classes/part-24-software-especializado-y-dominios/README.md) | 49 | 8 | 41 |
 | [Parte 25 — Diseño, patrones y refactorización](../classes/part-25-diseno-patrones-y-refactorizacion/README.md) | 40 | 11 | 29 |
@@ -147,7 +147,7 @@ Por parte de primera aparición:
 | [Parte 36 — Calidad, rendimiento y resiliencia](../classes/part-36-calidad-rendimiento-y-resiliencia/README.md) | 29 | 5 | 24 |
 | [Parte 37 — Sistemas críticos, tiempo real y normas de seguridad](../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md) | 63 | 1 | 62 |
 | [Parte 38 — Seguridad, privacidad y cumplimiento](../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md) | 38 | 0 | 38 |
-| [Parte 39 — Build, release y cadena de suministro](../classes/part-39-build-release-y-cadena-de-suministro/README.md) | 36 | 3 | 33 |
+| [Parte 39 — Build, release y cadena de suministro](../classes/part-39-build-release-y-cadena-de-suministro/README.md) | 35 | 3 | 32 |
 | [Parte 40 — CI/CD, IaC y platform engineering](../classes/part-40-ci-cd-iac-y-platform-engineering/README.md) | 32 | 3 | 29 |
 | [Parte 41 — Observabilidad, SRE e incidentes](../classes/part-41-observabilidad-sre-e-incidentes/README.md) | 39 | 1 | 38 |
 | [Parte 42 — Ingeniería del caos](../classes/part-42-ingenieria-del-caos/README.md) | 48 | 4 | 44 |

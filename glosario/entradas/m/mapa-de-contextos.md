@@ -1,6 +1,6 @@
 # Mapa de contextos
 
-[↑ Glosario](../../README.md) · [← Mapa](./mapa.md) · [Mapa y conjunto →](./mapa-y-conjunto.md)
+[↑ Glosario](../../README.md) · [← Mapa](./mapa.md) · [Mapa de fuente →](./mapa-de-fuente.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Mapa](./mapa.md) · [Mapa y conjunto →](./mapa-y-conjunto.md)
+[↑ Glosario](../../README.md) · [← Mapa](./mapa.md) · [Mapa de fuente →](./mapa-de-fuente.md)

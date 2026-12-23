@@ -47,6 +47,10 @@ Las definiciones de [SE-P44-C002](../../../classes/part-44-gestion-liderazgo-y-p
 
 - [SE-P44-C002 — Diseño de equipos y ownership](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/README.md) — [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md), Gestión, liderazgo y práctica profesional.
 
+**También se usa en** (1 clases más lo mencionan; las que más):
+
+[SE-P19-C014](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c014-web-components-microfrontends-y-limites/README.md).
+
 ## Sinónimos y traducción
 
 **Forma en inglés o término técnico original:** «Contratos entre equipos».

@@ -2,7 +2,7 @@
 
 ## Definición
 
-Un **SLO** (*service level objective*, objetivo de nivel de servicio) es el valor objetivo de un indicador de nivel de servicio (SLI) durante una ventana de tiempo. `SE-P20-C012` lo define como el valor mínimo comprometido de un indicador en una ventana, `SE-P34-C011` como el valor objetivo de un SLI en una ventana y `SE-P41-C005` como el valor objetivo de un SLI durante una ventana de tiempo. Un ejemplo de `SE-P20-C012`: 99,5 % de solicitudes buenas en 30 días. Es una meta interna de fiabilidad: no es lo mismo que un SLA, que es un compromiso contractual.
+Un **SLO** (*service level objective*, objetivo de nivel de servicio) es el valor objetivo de un indicador de nivel de servicio (SLI) durante una ventana de tiempo. `SE-P20-C017` lo define como el valor mínimo comprometido de un indicador en una ventana, `SE-P34-C011` como el valor objetivo de un SLI en una ventana y `SE-P41-C005` como el valor objetivo de un SLI durante una ventana de tiempo. Un ejemplo de `SE-P20-C017`: 99,5 % de solicitudes buenas en 30 días. Es una meta interna de fiabilidad: no es lo mismo que un SLA, que es un compromiso contractual.
 
 ## Por qué importa
 

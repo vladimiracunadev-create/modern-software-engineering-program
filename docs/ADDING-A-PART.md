@@ -16,8 +16,10 @@ está en [`ID-MIGRATION.md`](ID-MIGRATION.md).
   `uid` permanente (`cls-` y 12 hexadecimales), un código local `SE-Pnn-Cnnn` (bloque y número
   dentro del bloque) y una posición editable. Un bloque puede tener cualquier número de clases:
   no existe ya la regla `12 × parte + posición` ni un total global del que dependa nada.
-  Para añadir una clase a un bloque se le da el siguiente número local libre (nunca se reutiliza ni
-  se renumera uno existente); para insertarla en medio solo se cambia su `position`. Un bloque
+  Para añadir una clase a un bloque: `scripts/manifest_add_class.py` la registra en su posición pedagógica y
+  `scripts/renumber_block.py --block NN --apply` deja los códigos consecutivos (el código es el número de la
+  clase en el orden del bloque, sin huecos; el `uid` y los alias no cambian; enmienda del 2026-12-23 a ADR-009). Solo
+  entonces se escribe `content/part-NN/<código>.md`. Un bloque
   nuevo recibe el siguiente identificador de bloque y su lugar en el orden de presentación
   (`order`); reordenar bloques no cambia ningún código. Los identificadores antiguos viven como
   alias versionados (`v2` y `v3`) y se resuelven con `scripts/curriculum_manifest.py`.

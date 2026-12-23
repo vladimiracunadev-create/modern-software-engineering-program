@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **máquina de estados** es un modelo con un conjunto finito de estados, un estado inicial y transiciones etiquetadas con eventos o acciones, que describe cómo reacciona un sistema a su entorno. SE-P13-C005 la presenta como técnica de especificación; SE-P19-C011 la usa para el comportamiento de la interfaz; SE-P34-C004 la aplica al ciclo de vida de una suscripción (vigente, vencida, cancelada, etc.).
+Una **máquina de estados** es un modelo con un conjunto finito de estados, un estado inicial y transiciones etiquetadas con eventos o acciones, que describe cómo reacciona un sistema a su entorno. SE-P13-C005 la presenta como técnica de especificación; SE-P19-C015 la usa para el comportamiento de la interfaz; SE-P34-C004 la aplica al ciclo de vida de una suscripción (vigente, vencida, cancelada, etc.).
 
 ## Por qué importa
 

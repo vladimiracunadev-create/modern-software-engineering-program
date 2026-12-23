@@ -1,4 +1,4 @@
-"""Figures for SE-P19-C007 to SE-P19-C012 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
+"""Figures for SE-P19-C007 to SE-P19-C016 (synthetic data, fixed seeds; identical on Windows CPython 3.12.9 and Ubuntu CPython 3.12.3 unless a time is shown)."""
 from __future__ import annotations
 
 from figure_kit import Fig, grouped_bars, heatmap, line_chart, percentile_intervals, stacked_bars
@@ -148,7 +148,7 @@ def se238_metadatos() -> Fig:
                 label_w=420, width=1000, note_kind="gold", foot=SINT)
 
 
-# ---------------------------------------------------------------- SE-P19-C011
+# ---------------------------------------------------------------- SE-P19-C015
 def se239_estados() -> Fig:
     items = [
         ("Quitar una transición deja un estado inalcanzable", 3, "coral", "3 de 18"),
@@ -183,7 +183,7 @@ def se239_a11y() -> Fig:
         note="Los tres no detectados exigen mirar la imagen, identificar el idioma del texto o entender el propósito del campo. 6 de 9 es el resultado de estas nueve reglas sobre estos nueve defectos, no una cobertura general de WCAG. Una herramienta automática real cubre más reglas y falla en otras: la revisión con teclado y lector de pantalla sigue haciendo falta.",
         note_kind="gold", foot=SINT)
 
-# ---------------------------------------------------------------- SE-P19-C012
+# ---------------------------------------------------------------- SE-P19-C016
 def se240_manifiesto() -> Fig:
     return stacked_bars(
         "Validador de manifiesto: 120 mutaciones de un manifiesto de aplicación web sintético",
@@ -231,10 +231,10 @@ FIGURES = {
     "se-p19-c010-robots-txt-segun-el-analizador.svg": se238_robots,
     "se-p19-c010-urls-de-navegacion-facetada.svg": se238_facetas,
     "se-p19-c010-auditor-de-metadatos.svg": se238_metadatos,
-    "se-p19-c011-efecto-de-quitar-transiciones.svg": se239_estados,
-    "se-p19-c011-tormenta-de-reintentos.svg": se239_tormenta,
-    "se-p19-c011-defectos-de-accesibilidad-detectables.svg": se239_a11y,
-    "se-p19-c012-validador-de-manifiesto.svg": se240_manifiesto,
-    "se-p19-c012-cabeceras-de-un-servidor-local.svg": se240_cabeceras,
-    "se-p19-c012-cobertura-de-pares-y-triples.svg": se240_pares,
+    "se-p19-c015-efecto-de-quitar-transiciones.svg": se239_estados,
+    "se-p19-c015-tormenta-de-reintentos.svg": se239_tormenta,
+    "se-p19-c015-defectos-de-accesibilidad-detectables.svg": se239_a11y,
+    "se-p19-c016-validador-de-manifiesto.svg": se240_manifiesto,
+    "se-p19-c016-cabeceras-de-un-servidor-local.svg": se240_cabeceras,
+    "se-p19-c016-cobertura-de-pares-y-triples.svg": se240_pares,
 }

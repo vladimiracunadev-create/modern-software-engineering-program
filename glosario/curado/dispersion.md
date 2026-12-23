@@ -2,7 +2,7 @@
 
 ## Definición
 
-En este glosario, **dispersión** es el nombre en español de lo que las clases llaman *jitter*: un componente aleatorio añadido a la espera de un reintento para que los clientes no reintenten sincronizados. Lo usan con el mismo sentido `SE-P19-C011`, `SE-P20-C006`, `SE-P22-C006` y `SE-P36-C006`; `SE-P26-C008` lo desarrolla como «jitter». No debe confundirse con la dispersión estadística (varianza) ni con el *jitter* de variación de latencia en redes de tiempo real.
+En este glosario, **dispersión** es el nombre en español de lo que las clases llaman *jitter*: un componente aleatorio añadido a la espera de un reintento para que los clientes no reintenten sincronizados. Lo usan con el mismo sentido `SE-P19-C015`, `SE-P20-C006`, `SE-P22-C006` y `SE-P36-C006`; `SE-P26-C008` lo desarrolla como «jitter». No debe confundirse con la dispersión estadística (varianza) ni con el *jitter* de variación de latencia en redes de tiempo real.
 
 ## Por qué importa
 
@@ -16,7 +16,7 @@ El experimento de `SE-P26-C008` simula 1000 clientes cuyo primer intento ocurre 
 - **Exponencial sin aleatoriedad:** siguen sincronizados, más espaciados; pico de 1000, 10 320 intentos, último éxito a los 38 300 ms, 520 abandonados.
 - **Jitter completo** (espera uniforme entre 0 y el valor exponencial): el pico tras el arranque baja a 537, con 6230 intentos y último éxito a los 7179 ms.
 
-El retroceso exponencial alarga las esperas, pero no las desincroniza; la dispersión sí. Por eso se combinan. La idea es la misma en IoT (`SE-P22-C006`: varias unidades reconectando tras un corte), en el flujo web resiliente de `SE-P19-C011` y en la idempotencia de reintentos de `SE-P20-C006`.
+El retroceso exponencial alarga las esperas, pero no las desincroniza; la dispersión sí. Por eso se combinan. La idea es la misma en IoT (`SE-P22-C006`: varias unidades reconectando tras un corte), en el flujo web resiliente de `SE-P19-C015` y en la idempotencia de reintentos de `SE-P20-C006`.
 
 ## Ejemplo
 

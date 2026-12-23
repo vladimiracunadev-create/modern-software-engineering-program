@@ -41,7 +41,7 @@ La tabla de supuestos describe modelos de plataforma de la fecha de la clase; la
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Importación](./importacion.md), [Modelo](../m/modelo.md), [Módulo](../m/modulo.md), [Arranque en frío](../a/arranque-en-frio.md), [Capacidad](../c/capacidad.md), [Combustible](../c/combustible.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

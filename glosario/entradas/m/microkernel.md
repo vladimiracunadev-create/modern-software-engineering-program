@@ -1,6 +1,6 @@
 # Microkernel
 
-[↑ Glosario](../../README.md) · [← Microarquitectura](./microarquitectura.md) · [Microservicio →](./microservicio.md)
+[↑ Glosario](../../README.md) · [← Microfrontend](./microfrontend.md) · [Microservicio →](./microservicio.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Microarquitectura](./microarquitectura.md) · [Microservicio →](./microservicio.md)
+[↑ Glosario](../../README.md) · [← Microfrontend](./microfrontend.md) · [Microservicio →](./microservicio.md)

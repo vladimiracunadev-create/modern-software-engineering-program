@@ -1,6 +1,6 @@
 # Reidentificación
 
-[↑ Glosario](../../README.md) · [← Regresión de resiliencia](./regresion-de-resiliencia.md) · [Reintentos →](./reintentos.md)
+[↑ Glosario](../../README.md) · [← Regresión visual](./regresion-visual.md) · [Reintentos →](./reintentos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 21](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/README.md)
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Regresión de resiliencia](./regresion-de-resiliencia.md) · [Reintentos →](./reintentos.md)
+[↑ Glosario](../../README.md) · [← Regresión visual](./regresion-visual.md) · [Reintentos →](./reintentos.md)

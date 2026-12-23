@@ -1,6 +1,6 @@
 # Autocompletado
 
-[↑ Glosario](../../README.md) · [← Auto-actualización](./auto-actualizacion.md) · [Automatización y agencia →](./automatizacion-y-agencia.md)
+[↑ Glosario](../../README.md) · [← Auto-fit](./auto-fit.md) · [Automatización y agencia →](./automatizacion-y-agencia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Auto-actualización](./auto-actualizacion.md) · [Automatización y agencia →](./automatizacion-y-agencia.md)
+[↑ Glosario](../../README.md) · [← Auto-fit](./auto-fit.md) · [Automatización y agencia →](./automatizacion-y-agencia.md)

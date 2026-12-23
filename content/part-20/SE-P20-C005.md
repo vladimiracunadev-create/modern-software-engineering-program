@@ -6,7 +6,7 @@
 
 **Punto profesional.** La clase existe para que distingas quién hace la solicitud (autenticación), qué le corresponde (autorización) y en qué contexto actúa (tenant, rol, solicitud), para que verifiques un token con todas sus comprobaciones y para que midas cuánto de una política de acceso protege realmente una suite de pruebas. Un token válido solo dice quién lo emitió; no dice que pueda leer esta entrega.
 
-**Por qué aparece aquí.** Se sitúa después de **Validación, errores y contratos consistentes** y antes de **Idempotencia, reintentos y deduplicación**: `SE-P20-C004` garantizó que lo que entra está bien formado; esta clase pregunta de quién es y qué puede hacer. Sus resultados (verificación estricta, comprobación de dueño por recurso y política con pruebas) son prerrequisito de la idempotencia de `SE-P20-C006`, que liga una clave a una identidad, y del taller de `SE-P20-C011`.
+**Por qué aparece aquí.** Se sitúa después de **Validación, errores y contratos consistentes** y antes de **Idempotencia, reintentos y deduplicación**: `SE-P20-C004` garantizó que lo que entra está bien formado; esta clase pregunta de quién es y qué puede hacer. Sus resultados (verificación estricta, comprobación de dueño por recurso y política con pruebas) son prerrequisito de la idempotencia de `SE-P20-C006`, que liga una clave a una identidad, y del taller de `SE-P20-C016`.
 
 **Error conceptual que debe corregir.** Creer que autenticar es autorizar y que un identificador impredecible protege el recurso. Un token con firma válida puede estar vencido, ser de otra audiencia o de otro emisor; y un UUID filtrado en un registro abre la fila a cualquiera si el servidor no comprueba el dueño.
 

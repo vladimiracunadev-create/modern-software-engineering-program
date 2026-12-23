@@ -29,8 +29,8 @@
     "classes": 180
   },
   "part_count": 52,
-  "class_count": 629,
-  "estimated_hours": 2826,
+  "class_count": 633,
+  "estimated_hours": 2842,
   "planned_scope": {
     "decision": "docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md",
     "decisions": [
@@ -41,8 +41,8 @@
       "docs/adr/ADR-009-curricular-modularization-local-numbering.md"
     ],
     "part_count": 52,
-    "class_count": 629,
-    "estimated_hours": 2826,
+    "class_count": 633,
+    "estimated_hours": 2842,
     "first_class": "SE-P00-C001",
     "last_class": "SE-P51-C012",
     "unpublished_parts": []
@@ -2444,21 +2444,57 @@
         },
         {
           "id": "SE-P19-C011",
-          "uid": "cls-fd87c78b4c4d",
+          "uid": "cls-781490d11801",
           "position": 11,
-          "title": "Taller: construir un flujo web resiliente",
-          "kind": "studio",
-          "estimated_hours": 6,
-          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-taller-construir-un-flujo-web-resiliente"
+          "title": "Layout moderno y diseño adaptable",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c011-layout-moderno-y-diseno-adaptable"
         },
         {
           "id": "SE-P19-C012",
-          "uid": "cls-c655cc97368b",
+          "uid": "cls-e1f755af9ada",
           "position": 12,
+          "title": "Compilación y empaquetado: módulos, bundlers y tree-shaking",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-compilacion-y-empaquetado-modulos-bundlers-y-tree-shaking"
+        },
+        {
+          "id": "SE-P19-C013",
+          "uid": "cls-27c44ec3302a",
+          "position": 13,
+          "title": "Pruebas de frontend: componente, visual y de extremo a extremo",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c013-pruebas-de-frontend-componente-visual-y-de-extremo-a-extremo"
+        },
+        {
+          "id": "SE-P19-C014",
+          "uid": "cls-c79e7e7f2181",
+          "position": 14,
+          "title": "Web Components, microfrontends y límites",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c014-web-components-microfrontends-y-limites"
+        },
+        {
+          "id": "SE-P19-C015",
+          "uid": "cls-fd87c78b4c4d",
+          "position": 15,
+          "title": "Taller: construir un flujo web resiliente",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c015-taller-construir-un-flujo-web-resiliente"
+        },
+        {
+          "id": "SE-P19-C016",
+          "uid": "cls-c655cc97368b",
+          "position": 16,
           "title": "Proyecto: aplicación web accesible y offline",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline"
+          "path": "classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c016-proyecto-aplicacion-web-accesible-y-offline"
         }
       ]
     },
@@ -2562,67 +2598,67 @@
           "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c010-health-readiness-y-shutdown-ordenado"
         },
         {
-          "id": "SE-P20-C013",
+          "id": "SE-P20-C011",
           "uid": "cls-020ca9b7fc17",
           "position": 11,
           "title": "OAuth 2 y OpenID Connect a fondo",
           "kind": "class",
           "estimated_hours": 4,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-oauth-2-y-openid-connect-a-fondo"
         },
         {
-          "id": "SE-P20-C014",
+          "id": "SE-P20-C012",
           "uid": "cls-be5fbbc4091a",
           "position": 12,
           "title": "Paginación, filtros y diseño de consultas",
           "kind": "class",
           "estimated_hours": 4,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-paginacion-filtros-y-diseno-de-consultas"
         },
         {
-          "id": "SE-P20-C015",
+          "id": "SE-P20-C013",
           "uid": "cls-ed349d604960",
           "position": 13,
           "title": "Versionado y retiro de APIs",
           "kind": "class",
           "estimated_hours": 4,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-versionado-y-retiro-de-apis"
         },
         {
-          "id": "SE-P20-C016",
+          "id": "SE-P20-C014",
           "uid": "cls-65cb8d6f981c",
           "position": 14,
           "title": "Webhooks y eventos salientes",
           "kind": "class",
           "estimated_hours": 4,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes"
         },
         {
-          "id": "SE-P20-C017",
+          "id": "SE-P20-C015",
           "uid": "cls-19e246bfed53",
           "position": 15,
           "title": "Pruebas de API",
           "kind": "class",
           "estimated_hours": 4,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-pruebas-de-api"
         },
         {
-          "id": "SE-P20-C011",
+          "id": "SE-P20-C016",
           "uid": "cls-a90d35243c64",
           "position": 16,
           "title": "Taller: reparar una API insegura e inconsistente",
           "kind": "studio",
           "estimated_hours": 6,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-taller-reparar-una-api-insegura-e-inconsistente"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-taller-reparar-una-api-insegura-e-inconsistente"
         },
         {
-          "id": "SE-P20-C012",
+          "id": "SE-P20-C017",
           "uid": "cls-5f29aee99534",
           "position": 17,
           "title": "Proyecto: servicio contractual operable",
           "kind": "project",
           "estimated_hours": 8,
-          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable"
+          "path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable"
         }
       ]
     },

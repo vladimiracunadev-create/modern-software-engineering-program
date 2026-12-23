@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P03-C007](../../../classes/part-03-redes-internet-y-protocolos/se-p03-c007-tls-certificados-y-confianza-en-transito/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Instancia](../i/instancia.md), [Alcance](../a/alcance.md), [CDN](../c/cdn.md), [Diagnóstico](../d/diagnostico.md), [Forward proxy](../f/forward-proxy.md), [Garantía](../g/garantia.md).
+- **Ver también:** [Instancia](../i/instancia.md), [Selector](../s/selector.md), [Alcance](../a/alcance.md), [CDN](../c/cdn.md), [Diagnóstico](../d/diagnostico.md), [Forward proxy](../f/forward-proxy.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

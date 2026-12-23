@@ -6,7 +6,7 @@
 
 ## Definición
 
-Un **SLO** (*service level objective*, objetivo de nivel de servicio) es el valor objetivo de un indicador de nivel de servicio (SLI) durante una ventana de tiempo. [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) lo define como el valor mínimo comprometido de un indicador en una ventana, [SE-P34-C011](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/README.md) como el valor objetivo de un SLI en una ventana y [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) como el valor objetivo de un SLI durante una ventana de tiempo. Un ejemplo de [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md): 99,5 % de solicitudes buenas en 30 días. Es una meta interna de fiabilidad: no es lo mismo que un SLA, que es un compromiso contractual.
+Un **SLO** (*service level objective*, objetivo de nivel de servicio) es el valor objetivo de un indicador de nivel de servicio (SLI) durante una ventana de tiempo. [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) lo define como el valor mínimo comprometido de un indicador en una ventana, [SE-P34-C011](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/README.md) como el valor objetivo de un SLI en una ventana y [SE-P41-C005](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) como el valor objetivo de un SLI durante una ventana de tiempo. Un ejemplo de [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md): 99,5 % de solicitudes buenas en 30 días. Es una meta interna de fiabilidad: no es lo mismo que un SLA, que es un compromiso contractual.
 
 ## Por qué importa
 
@@ -38,7 +38,7 @@ El SLO es tan bueno como su SLI: un SLI de disponibilidad sin umbral de latencia
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P20-C011](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-taller-reparar-una-api-insegura-e-inconsistente/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-taller-reparar-una-api-insegura-e-inconsistente/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Objetivo de nivel de servicio](../o/objetivo-de-nivel-de-servicio.md), [Indicador](../i/indicador.md), [Servicio](./servicio.md), [Valor](../v/valor.md), [Burn rate](../b/burn-rate.md), [Conformidad](../c/conformidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -46,7 +46,7 @@ El SLO es tan bueno como su SLI: un SLI de disponibilidad sin umbral de latencia
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C012 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C017 — Proyecto: servicio contractual operable](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P34-C011 — SLA por nivel, soporte y operación del producto](../../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c011-sla-por-nivel-soporte-y-operacion-del-producto/README.md) — [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md), SaaS y plataformas de producto.
 - [SE-P41-C005 — SLI, SLO, SLA y presupuestos de error](../../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c005-sli-slo-sla-y-presupuestos-de-error/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 

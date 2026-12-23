@@ -1,6 +1,6 @@
 # Tamaño del mercado
 
-[↑ Glosario](../../README.md) · [← Tail latency](./tail-latency.md) · [Tamaño y potencia →](./tamano-y-potencia.md)
+[↑ Glosario](../../README.md) · [← Tail latency](./tail-latency.md) · [Tamaño mínimo automático →](./tamano-minimo-automatico.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tail latency](./tail-latency.md) · [Tamaño y potencia →](./tamano-y-potencia.md)
+[↑ Glosario](../../README.md) · [← Tail latency](./tail-latency.md) · [Tamaño mínimo automático →](./tamano-minimo-automatico.md)

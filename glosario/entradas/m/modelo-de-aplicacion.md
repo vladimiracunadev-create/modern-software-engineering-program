@@ -38,7 +38,7 @@ Las reglas son las de cada plataforma y versión, y cambian; la tabla de supuest
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Instancia](../i/instancia.md), [Plataforma](../p/plataforma.md), [Proceso](../p/proceso.md), [Arranque en frío](../a/arranque-en-frio.md), [Reflujo](../r/reflujo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
@@ -50,7 +50,7 @@ Las reglas son las de cada plataforma y versión, y cambian; la tabla de supuest
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-P20-C012](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md), [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md).
+[SE-P20-C017](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-proyecto-servicio-contractual-operable/README.md), [SE-P21-C002](../../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c002-ciclo-de-vida-suspension-y-reanudacion/README.md).
 
 ## Sinónimos y traducción
 

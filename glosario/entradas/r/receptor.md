@@ -8,41 +8,41 @@
 
 Sistema que expone la dirección y procesa los eventos.
 
-Definición de trabajo de [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md).
+Definición de trabajo de [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md).
 
 ## Por qué importa
 
-En [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md), el tema «Semántica de entrega» importa porque sin saber que es «al menos una vez», el receptor asume una sola.
+En [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md), el tema «Semántica de entrega» importa porque sin saber que es «al menos una vez», el receptor asume una sola.
 
 ## Cómo funciona
 
-Según [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md):
+Según [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md):
 
 El emisor envía un `POST` y espera una respuesta 2xx. Si la recibe, da el evento por entregado. Si no la recibe (error 5xx, tiempo agotado, conexión rota), no sabe si el receptor lo procesó: la respuesta pudo perderse *después* de que el receptor actuara. La única política segura para el emisor es reintentar, y por eso la entrega es **al menos una vez**: puede haber duplicados. Tampoco hay orden: un evento viejo cuyo primer intento falló puede llegar después de uno nuevo. Y no hay autenticación: cualquiera que conozca la dirección puede enviar algo con la forma de un evento.
 
-Según [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md):
+Según [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md):
 
 Porque no se puede garantizar sobre una red que puede perder la confirmación: el emisor nunca sabe con certeza si el receptor actuó. Lo que sí se puede es lograr un *efecto* único: entrega al menos una vez más un receptor que ignora los duplicados.
 
 ## Ejemplo
 
-Ejemplo de [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md) (sección «Caso conductor»):
+Ejemplo de [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md) (sección «Caso conductor»):
 
-La plataforma de entregas ya autentica, pagina y versiona (`SE-P20-C005`, `SE-P20-C013` a `SE-P20-C015`). Ahora avisa a terceros sin perder ni repetir efectos. Recupera `SE-P20-C006`: la clave de idempotencia del receptor es el identificador del evento, y `SE-P20-C007`: la cola de salida es una cola como cualquier otra, con sus mensajes venenosos y su cola de errores. Cambia después una sola decisión, el tiempo máximo por llamada de 5 a 30 segundos, y revisa qué artefactos hay que tocar: los hilos ocupados, el retroceso y la alerta de destinos degradados.
+La plataforma de entregas ya autentica, pagina y versiona (`SE-P20-C005`, `SE-P20-C011` a `SE-P20-C013`). Ahora avisa a terceros sin perder ni repetir efectos. Recupera `SE-P20-C006`: la clave de idempotencia del receptor es el identificador del evento, y `SE-P20-C007`: la cola de salida es una cola como cualquier otra, con sus mensajes venenosos y su cola de errores. Cambia después una sola decisión, el tiempo máximo por llamada de 5 a 30 segundos, y revisa qué artefactos hay que tocar: los hilos ocupados, el retroceso y la alerta de destinos degradados.
 
 ## Errores y confusiones comunes
 
 Errores que las clases asocian con este término (síntoma → causa → corrección):
 
-- **Un efecto ocurre dos veces** — causa: el receptor no deduplica por identificador. Corrección: almacén de identificadores vistos con vida mayor que el último reintento. ([SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md))
-- **El receptor cae al recuperarse** — causa: reintentos sincronizados. Corrección: retroceso exponencial con jitter y límite de concurrencia. ([SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md))
+- **Un efecto ocurre dos veces** — causa: el receptor no deduplica por identificador. Corrección: almacén de identificadores vistos con vida mayor que el último reintento. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md))
+- **El receptor cae al recuperarse** — causa: reintentos sincronizados. Corrección: retroceso exponencial con jitter y límite de concurrencia. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md))
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Si no la recibe (error 5xx, tiempo agotado, conexión rota), no sabe si el receptor lo procesó: la respuesta pudo perderse *después* de que el receptor actuara. ([SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md))
-- Porque no se puede garantizar sobre una red que puede perder la confirmación: el emisor nunca sabe con certeza si el receptor actuó. ([SE-P20-C016](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md))
+- Si no la recibe (error 5xx, tiempo agotado, conexión rota), no sabe si el receptor lo procesó: la respuesta pudo perderse *después* de que el receptor actuara. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md))
+- Porque no se puede garantizar sobre una red que puede perder la confirmación: el emisor nunca sabe con certeza si el receptor actuó. ([SE-P20-C014](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md))
 
 ## Relación con otros conceptos
 
@@ -54,7 +54,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 **Se define o se desarrolla en:**
 
-- [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
+- [SE-P20-C014 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-webhooks-y-eventos-salientes/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 
 **También se usa en** (34 clases más lo mencionan; las que más):
 

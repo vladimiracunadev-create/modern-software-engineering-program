@@ -5,11 +5,18 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
-## 2026-12-23 — Ampliación del bloque 20: cinco clases nuevas (`SE-P20-C013`–`SE-P20-C017`)
+## 2026-12-23 — Ampliación del bloque 19: cuatro clases nuevas (`SE-P19-C011`–`SE-P19-C014`)
+
+- el programa pasa a 633 clases y 2.842 horas estimadas; el bloque 19 (Web, frontend y aplicaciones progresivas) tiene ahora 16 clases en lugar de 12: layout moderno y diseño adaptable, compilación y empaquetado, pruebas de frontend y Web Components con microfrontends;
+- las clases nuevas llevan cuatro modelos reproducibles (`scripts/experiments_part19_ext.py`, salidas idénticas en Windows y Ubuntu), 15 figuras (`scripts/figures_part19_ext.py`) y fuentes comprobadas por solicitud HTTP el 2026-12-23;
+- los códigos del bloque son consecutivos en el orden pedagógico: las clases nuevas son `SE-P19-C011`–`SE-P19-C014`, el taller pasa a `SE-P19-C015` y el proyecto a `SE-P19-C016` (enmienda a ADR-009; `uid` y alias `SE-nnn` no cambian);
+- limitaciones: son modelos con supuestos del autor, sin navegador ni personas; falta revisión editorial humana independiente; el PDF y las apps publicadas conservan los conteos anteriores hasta su regeneración.
+
+## 2026-12-23 — Ampliación del bloque 20: cinco clases nuevas (`SE-P20-C011`–`SE-P20-C015`)
 
 - el programa pasa a 629 clases y 2.826 horas estimadas; el bloque 20 (Backend, APIs y procesamiento asíncrono) tiene ahora 17 clases en lugar de 12: OAuth 2 y OpenID Connect a fondo, paginación, filtros y diseño de consultas, versionado y retiro de APIs, webhooks y eventos salientes, y pruebas de API;
 - las clases nuevas llevan un experimento reproducible (`scripts/experiments_part20_ext.py`, con salidas lógicas idénticas en Windows y Ubuntu), 16 figuras (`scripts/figures_part20_ext.py`), fuentes comprobadas por solicitud HTTP el 2026-12-23 y 37 definiciones nuevas en lenguaje llano en el glosario;
-- el orden pedagógico del bloque pasa a ser `C001`–`C010`, `C013`–`C017`, el taller `C011` y el proyecto `C012`: los códigos existentes no cambian (ADR-009) y las clases nuevas reciben los números locales siguientes;
+- los códigos del bloque son consecutivos en el orden pedagógico: las clases nuevas son `SE-P20-C011`–`SE-P20-C015`, el taller pasa a `SE-P20-C016` y el proyecto a `SE-P20-C017` (enmienda a ADR-009; `uid` y alias `SE-nnn` no cambian);
 - la herramienta admite bloques de tamaño variable: las clases de la ampliación llevan `cohort: ampliacion-2026-12` en el manifiesto y quedan fuera de los contratos de actividad y rúbrica de las fases 3 y 4 (`program_state.is_contract_class`); `scripts/manifest_add_class.py` añade una clase al manifiesto con su `uid` y su posición;
 - limitaciones: los catorce defectos, los casos y las poblaciones de los experimentos son sintéticos y escritos por el autor; falta revisión editorial humana independiente; el PDF y las apps publicadas conservan los conteos anteriores hasta su regeneración.
 

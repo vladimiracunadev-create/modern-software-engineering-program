@@ -2,7 +2,7 @@
 
 ## Definición
 
-Una **prueba de regresión** es una prueba que falla ante el defecto original y pasa con la corrección, y que se conserva para detectar si el defecto reaparece. `SE-P05-C009` (pruebas tempranas y diseño por ejemplos) es la clase donde se define; `SE-P20-C011` y `SE-P38-C011` la reutilizan en talleres de reparación de una API y de un control de seguridad. No es lo mismo que «volver a ejecutar todas las pruebas»: aquí el término nombra una prueba concreta nacida de un defecto concreto.
+Una **prueba de regresión** es una prueba que falla ante el defecto original y pasa con la corrección, y que se conserva para detectar si el defecto reaparece. `SE-P05-C009` (pruebas tempranas y diseño por ejemplos) es la clase donde se define; `SE-P20-C016` y `SE-P38-C011` la reutilizan en talleres de reparación de una API y de un control de seguridad. No es lo mismo que «volver a ejecutar todas las pruebas»: aquí el término nombra una prueba concreta nacida de un defecto concreto.
 
 ## Por qué importa
 
@@ -19,7 +19,7 @@ Evita que un defecto reparado reaparezca. Un defecto que ya costó una vez una i
 
 Dos precisiones de la clase: la **cobertura** indica ejecución, no calidad de los oráculos (una línea ejecutada no es una línea comprobada), y se priorizan decisiones y riesgos, no líneas.
 
-En `SE-P20-C011`, el equipo recibe una API con diez defectos: escribe suites, mide qué falla, repara por orden de riesgo, añade una prueba de regresión por cada reparación, **reintroduce cada defecto y registra qué suite lo detecta**, y publica la lista de defectos dormidos. Ese paso final comprueba que la prueba realmente protege.
+En `SE-P20-C016`, el equipo recibe una API con diez defectos: escribe suites, mide qué falla, repara por orden de riesgo, añade una prueba de regresión por cada reparación, **reintroduce cada defecto y registra qué suite lo detecta**, y publica la lista de defectos dormidos. Ese paso final comprueba que la prueba realmente protege.
 
 ## Ejemplo
 
@@ -27,7 +27,7 @@ Ilustración propia del paso 2: un defecto en el cálculo de la nota final con e
 
 ## Errores y confusiones comunes
 
-- **Un defecto reparado reaparece:** no se dejó una prueba que lo atrape (`SE-P20-C011`).
+- **Un defecto reparado reaparece:** no se dejó una prueba que lo atrape (`SE-P20-C016`).
 - **Una prueba que nunca estuvo en rojo:** no se sabe si detecta el defecto.
 - **Confundirla con pruebas de humo o con ejecutar toda la suite tras cada cambio.**
 - **Considerar suficiente la cobertura** sin comprobar que los oráculos detectan el defecto.

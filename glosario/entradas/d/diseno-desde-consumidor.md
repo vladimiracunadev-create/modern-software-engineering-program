@@ -1,6 +1,6 @@
 # Diseño desde consumidor
 
-[↑ Glosario](../../README.md) · [← Diseño de errores](./diseno-de-errores.md) · [Diseño pareado →](./diseno-pareado.md)
+[↑ Glosario](../../README.md) · [← Diseño de errores](./diseno-de-errores.md) · [Diseño intrínseco →](./diseno-intrinseco.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Diseño de errores](./diseno-de-errores.md) · [Diseño pareado →](./diseno-pareado.md)
+[↑ Glosario](../../README.md) · [← Diseño de errores](./diseno-de-errores.md) · [Diseño intrínseco →](./diseno-intrinseco.md)

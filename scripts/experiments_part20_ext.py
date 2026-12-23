@@ -1,4 +1,4 @@
-"""Experimentos de las cinco clases añadidas al bloque 20 (SE-P20-C013 a SE-P20-C017).
+"""Experimentos de las cinco clases añadidas al bloque 20 (SE-P20-C011 a SE-P20-C015).
 
 Todo es sintético y determinista (semillas fijas) y usa solo la biblioteca estándar.
 Uso: python scripts/experiments_part20_ext.py {oauth|paginacion|versionado|webhooks|pruebas|todo}
@@ -26,7 +26,7 @@ def b64u(data: bytes) -> str:
     return base64.urlsafe_b64encode(data).rstrip(b"=").decode()
 
 
-# =========================================================================== SE-P20-C013 · OAuth 2 y OIDC
+# =========================================================================== SE-P20-C011 · OAuth 2 y OIDC
 KEY = b"clave-sintetica-del-laboratorio"
 REGISTRADO = "https://app.example/cb"
 CONFIGS = [
@@ -200,7 +200,7 @@ def exp_oauth() -> dict:
             "refresco": rob}
 
 
-# =========================================================================== SE-P20-C014 · Paginación y consultas
+# =========================================================================== SE-P20-C012 · Paginación y consultas
 def preparar_db(n: int = 200_000) -> sqlite3.Connection:
     db = sqlite3.connect(":memory:")
     db.execute("create table entregas(id integer primary key, curso integer, estado text, creada integer, titulo text)")
@@ -340,7 +340,7 @@ def exp_paginacion() -> dict:
             "clave_no_unica": unica, "planes": p_ind, "resumen_planes": resumen}
 
 
-# =========================================================================== SE-P20-C015 · Versionado y retiro
+# =========================================================================== SE-P20-C013 · Versionado y retiro
 CAMPOS = {"id": "int", "titulo": "str", "peso": "int", "estado": "enum:pendiente,revisada"}
 
 
@@ -449,7 +449,7 @@ def exp_versionado() -> dict:
             "curvas": curvas, "versiones_vivas": vivas}
 
 
-# =========================================================================== SE-P20-C016 · Webhooks
+# =========================================================================== SE-P20-C014 · Webhooks
 def entrega_con_reintentos(politica: str, rng: random.Random, n_eventos: int = 5000) -> dict:
     """Los eventos llegan uniformes en 120 min; el receptor cae entre los minutos 40 y 70 y además falla el 5 % del resto."""
     caida = (40.0, 70.0)
@@ -552,7 +552,7 @@ def exp_webhooks() -> dict:
             "verificadores": {k: v for k, v in tabla.items()}}
 
 
-# =========================================================================== SE-P20-C017 · Pruebas de API
+# =========================================================================== SE-P20-C015 · Pruebas de API
 def crear(payload, usuario, base, mut=None):
     """Manejador de POST /entregas. `mut` activa uno de los defectos (mutantes)."""
     if not isinstance(payload, dict):

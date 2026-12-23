@@ -1,6 +1,6 @@
 # Rol
 
-[↑ Glosario](../../README.md) · [← Rojo, verde, refactor](./rojo-verde-refactor.md) · [Roofline →](./roofline.md)
+[↑ Glosario](../../README.md) · [← Rojo, verde, refactor](./rojo-verde-refactor.md) · [Ronda de red →](./ronda-de-red.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Rojo, verde, refactor](./rojo-verde-refactor.md) · [Roofline →](./roofline.md)
+[↑ Glosario](../../README.md) · [← Rojo, verde, refactor](./rojo-verde-refactor.md) · [Ronda de red →](./ronda-de-red.md)

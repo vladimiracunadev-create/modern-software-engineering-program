@@ -1,6 +1,6 @@
 # Carrera de datos
 
-[↑ Glosario](../../README.md) · [← Cargas adversarias](./cargas-adversarias.md) · [Carrera entre peticiones →](./carrera-entre-peticiones.md)
+[↑ Glosario](../../README.md) · [← Carrera](./carrera.md) · [Carrera entre peticiones →](./carrera-entre-peticiones.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cargas adversarias](./cargas-adversarias.md) · [Carrera entre peticiones →](./carrera-entre-peticiones.md)
+[↑ Glosario](../../README.md) · [← Carrera](./carrera.md) · [Carrera entre peticiones →](./carrera-entre-peticiones.md)

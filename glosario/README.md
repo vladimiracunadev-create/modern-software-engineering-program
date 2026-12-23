@@ -11,9 +11,9 @@
 
 | Si… | Abre | Qué encontrarás |
 | --- | --- | --- |
-| Quiero entender un término sin jerga | [Glosario sencillo](vistas/sencillo.md) | 621 conceptos troncales en lenguaje llano |
-| Quiero la definición exacta | [Glosario técnico](vistas/tecnico.md) | 587 conceptos con definición de clase y versión sencilla |
-| Busco una palabra | [Diccionario alfabético](vistas/alfabetico.md) | 2835 entradas, una página por letra |
+| Quiero entender un término sin jerga | [Glosario sencillo](vistas/sencillo.md) | 664 conceptos troncales en lenguaje llano |
+| Quiero la definición exacta | [Glosario técnico](vistas/tecnico.md) | 592 conceptos con definición de clase y versión sencilla |
+| Busco una palabra | [Diccionario alfabético](vistas/alfabetico.md) | 2872 entradas, una página por letra |
 | Estudio un bloque | [Glosario por bloque](vistas/por-bloque.md) | 52 bloques con su mapa |
 | Estudio una etapa | [Glosario por etapa](vistas/por-etapa.md) | 8 etapas |
 | Me preparo para un puesto | [Glosario por rol](vistas/por-rol.md) | 61 guías de rol |
@@ -36,9 +36,9 @@
 
 ## Qué es
 
-El glosario reúne **2835 conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
+El glosario reúne **2872 conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
 importa y cómo funciona, da un ejemplo, advierte de errores y límites, lo relaciona con otros conceptos, dice dónde se enseña y
-con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 629 clases, y de las
+con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 633 clases, y de las
 guías de rol; el [inventario](INVENTARIO.md) explica cómo se extrajeron y cómo se normalizaron.
 
 ## Para qué sirve
@@ -81,11 +81,11 @@ El nivel **troncal** marca los conceptos que estructuran una parte; los de **apo
 
 | Medida | Entradas |
 | --- | --- |
-| Conceptos con entrada | 2835 |
-| Troncales | 648 |
-| De apoyo | 2187 |
+| Conceptos con entrada | 2872 |
+| Troncales | 653 |
+| De apoyo | 2219 |
 | Desarrolladas | 632 |
-| Compuestas desde las clases | 2203 |
+| Compuestas desde las clases | 2240 |
 | Siglas | 102 |
 | Guías de rol | 61 |
 
@@ -93,7 +93,7 @@ El detalle por tipo, parte y familia está en el [inventario](INVENTARIO.md).
 
 ## Índice alfabético
 
-[A](indice/a.md) (208) · [B](indice/b.md) (84) · [C](indice/c.md) (430) · [D](indice/d.md) (190) · [E](indice/e.md) (239) · [F](indice/f.md) (121) · [G](indice/g.md) (40) · [H](indice/h.md) (67) · [I](indice/i.md) (140) · [J](indice/j.md) (8) · [K](indice/k.md) (7) · [L](indice/l.md) (62) · [M](indice/m.md) (160) · [N](indice/n.md) (36) · [O](indice/o.md) (65) · [P](indice/p.md) (283) · [Q](indice/q.md) (5) · [R](indice/r.md) (268) · [S](indice/s.md) (186) · [T](indice/t.md) (120) · [U](indice/u.md) (16) · [V](indice/v.md) (83) · [W](indice/w.md) (12) · [Z](indice/z.md) (4) · [0-9](indice/0-9.md) (1)
+[A](indice/a.md) (211) · [B](indice/b.md) (84) · [C](indice/c.md) (434) · [D](indice/d.md) (193) · [E](indice/e.md) (244) · [F](indice/f.md) (122) · [G](indice/g.md) (41) · [H](indice/h.md) (68) · [I](indice/i.md) (142) · [J](indice/j.md) (8) · [K](indice/k.md) (7) · [L](indice/l.md) (64) · [M](indice/m.md) (164) · [N](indice/n.md) (36) · [O](indice/o.md) (65) · [P](indice/p.md) (286) · [Q](indice/q.md) (5) · [R](indice/r.md) (270) · [S](indice/s.md) (189) · [T](indice/t.md) (122) · [U](indice/u.md) (16) · [V](indice/v.md) (84) · [W](indice/w.md) (12) · [Z](indice/z.md) (4) · [0-9](indice/0-9.md) (1)
 
 ## Índice por familias
 
@@ -102,9 +102,9 @@ Cada familia agrupa los conceptos por la etapa donde aparecen por primera vez y,
 - [A — Fundamentos de la profesión](familias/a.md): 406 entradas
 - [B — Programación y construcción](familias/b.md): 272 entradas
 - [C — Producto, requisitos y especificación](familias/c.md): 432 entradas
-- [D — Superficies y formas de software](familias/d.md): 453 entradas
+- [D — Superficies y formas de software](familias/d.md): 491 entradas
 - [E — Diseño, arquitectura, datos e integración](familias/e.md): 530 entradas
-- [F — Calidad, seguridad y entrega](familias/f.md): 230 entradas
+- [F — Calidad, seguridad y entrega](familias/f.md): 229 entradas
 - [G — Operación, evolución y liderazgo](familias/g.md): 168 entradas
 - [H — Ingeniería de software nativa con IA](familias/h.md): 283 entradas
 - [Rutas por rol](familias/r.md): 61 entradas

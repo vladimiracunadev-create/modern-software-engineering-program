@@ -1,6 +1,6 @@
 # Microarquitectura
 
-[↑ Glosario](../../README.md) · [← Métricas interpretadas](./metricas-interpretadas.md) · [Microkernel →](./microkernel.md)
+[↑ Glosario](../../README.md) · [← Métricas interpretadas](./metricas-interpretadas.md) · [Microfrontend →](./microfrontend.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Métricas interpretadas](./metricas-interpretadas.md) · [Microkernel →](./microkernel.md)
+[↑ Glosario](../../README.md) · [← Métricas interpretadas](./metricas-interpretadas.md) · [Microfrontend →](./microfrontend.md)

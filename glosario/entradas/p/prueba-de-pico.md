@@ -1,6 +1,6 @@
 # Prueba de pico
 
-[↑ Glosario](../../README.md) · [← Prueba de integración](./prueba-de-integracion.md) · [Prueba de recorrido →](./prueba-de-recorrido.md)
+[↑ Glosario](../../README.md) · [← Prueba de pares](./prueba-de-pares.md) · [Prueba de recorrido →](./prueba-de-recorrido.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md)
 
@@ -64,4 +64,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba de integración](./prueba-de-integracion.md) · [Prueba de recorrido →](./prueba-de-recorrido.md)
+[↑ Glosario](../../README.md) · [← Prueba de pares](./prueba-de-pares.md) · [Prueba de recorrido →](./prueba-de-recorrido.md)

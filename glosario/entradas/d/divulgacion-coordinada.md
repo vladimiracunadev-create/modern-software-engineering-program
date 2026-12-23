@@ -1,6 +1,6 @@
 # Divulgación coordinada
 
-[↑ Glosario](../../README.md) · [← Divide y vencerás](./divide-y-venceras.md) · [DMA →](./dma.md)
+[↑ Glosario](../../README.md) · [← División de código](./division-de-codigo.md) · [DMA →](./dma.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 38](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Divide y vencerás](./divide-y-venceras.md) · [DMA →](./dma.md)
+[↑ Glosario](../../README.md) · [← División de código](./division-de-codigo.md) · [DMA →](./dma.md)

@@ -1,6 +1,6 @@
 # Divide y vencerás
 
-[↑ Glosario](../../README.md) · [← Divergencia](./divergencia.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)
+[↑ Glosario](../../README.md) · [← Divergencia](./divergencia.md) · [División de código →](./division-de-codigo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Divergencia](./divergencia.md) · [Divulgación coordinada →](./divulgacion-coordinada.md)
+[↑ Glosario](../../README.md) · [← Divergencia](./divergencia.md) · [División de código →](./division-de-codigo.md)

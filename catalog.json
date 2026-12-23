@@ -3,10 +3,10 @@
   "baseline_date": "2026-09-30",
   "stages": 8,
   "parts": 52,
-  "classes": 629,
-  "estimated_hours": 2826,
+  "classes": 633,
+  "estimated_hours": 2842,
   "planned_parts": 52,
-  "planned_classes": 629,
+  "planned_classes": 633,
   "unpublished_parts": [],
   "phase_3_target": {
     "first_class": "SE-P00-C001",

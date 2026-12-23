@@ -1,6 +1,6 @@
 # Auto-actualización
 
-[↑ Glosario](../../README.md) · [← Autenticación](./autenticacion.md) · [Autocompletado →](./autocompletado.md)
+[↑ Glosario](../../README.md) · [← Autenticación](./autenticacion.md) · [Auto-fit →](./auto-fit.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Autenticación](./autenticacion.md) · [Autocompletado →](./autocompletado.md)
+[↑ Glosario](../../README.md) · [← Autenticación](./autenticacion.md) · [Auto-fit →](./auto-fit.md)

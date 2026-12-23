@@ -1,6 +1,6 @@
 # Shell
 
-[↑ Glosario](../../README.md) · [← SHA de commit](./sha-de-commit.md) · [Sidecar →](./sidecar.md)
+[↑ Glosario](../../README.md) · [← Shadow DOM](./shadow-dom.md) · [Sidecar →](./sidecar.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -73,4 +73,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← SHA de commit](./sha-de-commit.md) · [Sidecar →](./sidecar.md)
+[↑ Glosario](../../README.md) · [← Shadow DOM](./shadow-dom.md) · [Sidecar →](./sidecar.md)

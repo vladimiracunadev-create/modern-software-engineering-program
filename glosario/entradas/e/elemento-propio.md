@@ -1,6 +1,6 @@
 # Elemento propio
 
-[↑ Glosario](../../README.md) · [← Ejercicio previo al fallo](./ejercicio-previo-al-fallo.md) · [Elemento semántico →](./elemento-semantico.md)
+[↑ Glosario](../../README.md) · [← Elemento personalizado](./elemento-personalizado.md) · [Elemento semántico →](./elemento-semantico.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ejercicio previo al fallo](./ejercicio-previo-al-fallo.md) · [Elemento semántico →](./elemento-semantico.md)
+[↑ Glosario](../../README.md) · [← Elemento personalizado](./elemento-personalizado.md) · [Elemento semántico →](./elemento-semantico.md)

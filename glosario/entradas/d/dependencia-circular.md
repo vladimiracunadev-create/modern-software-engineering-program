@@ -1,6 +1,6 @@
 # Dependencia circular
 
-[↑ Glosario](../../README.md) · [← Dependencia atrasada](./dependencia-atrasada.md) · [Dependencia del orden →](./dependencia-del-orden.md)
+[↑ Glosario](../../README.md) · [← Dependencia atrasada](./dependencia-atrasada.md) · [Dependencia compartida →](./dependencia-compartida.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Dependencia atrasada](./dependencia-atrasada.md) · [Dependencia del orden →](./dependencia-del-orden.md)
+[↑ Glosario](../../README.md) · [← Dependencia atrasada](./dependencia-atrasada.md) · [Dependencia compartida →](./dependencia-compartida.md)

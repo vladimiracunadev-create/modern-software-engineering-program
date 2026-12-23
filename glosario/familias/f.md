@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← Diseño, arquitectura, datos e integración](e.md) · [Operación, evolución y liderazgo →](g.md)
 
-230 conceptos cuya primera aparición está en las partes de la etapa F. Cada sección es una parte; los conceptos troncales van primero.
+229 conceptos cuya primera aparición está en las partes de la etapa F. Cada sección es una parte; los conceptos troncales van primero.
 
 ## Parte 35 — Estrategia y técnicas de prueba
 
@@ -188,14 +188,13 @@
 
 ## Parte 39 — Build, release y cadena de suministro
 
-36 conceptos.
+35 conceptos.
 
 - [Reconstrucción independiente](../entradas/r/reconstruccion-independiente.md) — concepto · troncal · [SE-P39-C011](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md). La reconstrucción independiente es la construcción de un artefacto desde la fuente por una parte distinta del constructor original, para comparar el resultado con el artefacto publicado. [SE-P39-C011](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md)…
 - [Sesgo de versiones](../entradas/s/sesgo-de-versiones.md) — concepto · troncal · [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md). El sesgo de versiones es la coexistencia de versiones distintas en uso, producida por la cola larga de clientes que actualizan con retraso. [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md) lo define así en…
 - [Vendorización](../entradas/v/vendorizacion.md) — concepto · troncal · [SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md). Vendorizar (de *vendoring*) es copiar el código de una dependencia dentro del repositorio propio. Es la definición de trabajo de [SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md), dentro de la cadena de suministro. El…
 - [Acción de terceros](../entradas/a/accion-de-terceros.md) — concepto · apoyo · [SE-P39-C010](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c010-riesgos-de-ci-y-dependencias-comprometidas/README.md). Componente reutilizable de un flujo de trabajo escrito por otra persona.
 - [Activación](../entradas/a/activacion.md) — concepto · apoyo · [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md). Operación única que hace que el sistema use la versión nueva.
-- [Archivo de bloqueo](../entradas/a/archivo-de-bloqueo.md) — concepto · apoyo · [SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md). Un archivo de bloqueo (*lockfile*) es el documento que fija la versión exacta y la huella de cada pieza de la clausura de dependencias ([SE-P39-C003](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c003-dependencias-directas-transitivas-y-vendorizacion/README.md)); en [SE-P43-C004](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c004-dependencias-obsoletas-y-riesgo-acumulado/README.md) es…
 - [Atestación](../entradas/a/atestacion.md) — concepto · apoyo · [SE-P39-C004](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c004-sbom-procedencia-y-atestaciones/README.md). Afirmación sobre un artefacto, ligada a su huella y normalmente firmada.
 - [Auto-actualización](../entradas/a/auto-actualizacion.md) — concepto · apoyo · [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md). Mecanismo por el cual la aplicación consulta, descarga e instala su propia versión nueva.
 - [Blue-green](../entradas/b/blue-green.md) — concepto · apoyo · [SE-P39-C008](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c008-canary-blue-green-y-rollback/README.md). Despliegue con dos entornos completos entre los que se cambia el tráfico.

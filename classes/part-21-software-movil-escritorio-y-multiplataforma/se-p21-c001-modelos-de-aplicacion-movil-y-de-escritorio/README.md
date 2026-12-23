@@ -30,7 +30,7 @@ Esta clase abre la **[Parte 21](../README.md) sobre el cliente de la plataforma 
 
 ## Prerrequisitos
 
-- Haber completado `SE-P20-C012` o poder explicar qué evidencia produjo.
+- Haber completado `SE-P20-C017` o poder explicar qué evidencia produjo.
 - Haber escrito alguna vez un programa que lea y escriba un archivo local.
 - Trabajar con el borrador de entrega y notas sintéticas: ningún experimento necesita datos reales ni dispositivos.
 - Python 3.11 o posterior y un terminal; los experimentos usan solo la biblioteca estándar y datos sintéticos, sin cuentas de tienda, emuladores ni dispositivos.

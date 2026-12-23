@@ -1,6 +1,6 @@
 # Elicitación
 
-[↑ Glosario](../../README.md) · [← Elevación](./elevacion.md) · [ELT →](./elt.md)
+[↑ Glosario](../../README.md) · [← Elevación](./elevacion.md) · [Eliminación de código no usado →](./eliminacion-de-codigo-no-usado.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Elevación](./elevacion.md) · [ELT →](./elt.md)
+[↑ Glosario](../../README.md) · [← Elevación](./elevacion.md) · [Eliminación de código no usado →](./eliminacion-de-codigo-no-usado.md)

@@ -549,10 +549,10 @@ def exp_consultas() -> list[dict]:
     con.execute("CREATE INDEX ix_estado_id ON entregas(estado, id)")
     pag, por_pagina = [], 20
     for p in (1, 10, 100, 200):
-        sql_o = f"SELECT id, nota FROM entregas WHERE estado='revisada' ORDER BY id LIMIT {por_pagina} OFFSET {(p - 1) * por_pagina}"
+        sql_o = f"SELECT id, nota FROM entregas WHERE estado='revisada' ORDER BY id LIMIT {por_pagina} OFFSET {(p - 1) * por_pagina}"  # nosec B608 - enteros calculados por el propio experimento, sin entrada externa
         no, fo = pasos(con, sql_o)
-        ultimo = con.execute(f"SELECT id FROM entregas WHERE estado='revisada' ORDER BY id LIMIT 1 OFFSET {(p - 1) * por_pagina - 1}").fetchone()[0] if p > 1 else 0
-        sql_k = f"SELECT id, nota FROM entregas WHERE estado='revisada' AND id > {ultimo} ORDER BY id LIMIT {por_pagina}"
+        ultimo = con.execute(f"SELECT id FROM entregas WHERE estado='revisada' ORDER BY id LIMIT 1 OFFSET {(p - 1) * por_pagina - 1}").fetchone()[0] if p > 1 else 0  # nosec B608 - enteros calculados por el propio experimento, sin entrada externa
+        sql_k = f"SELECT id, nota FROM entregas WHERE estado='revisada' AND id > {ultimo} ORDER BY id LIMIT {por_pagina}"  # nosec B608 - enteros calculados por el propio experimento, sin entrada externa
         nk, fk = pasos(con, sql_k)
         pag.append({"pagina": p, "pasos_offset": no, "pasos_keyset": nk, "mismas_filas": fo == fk})
     salida.append({"experimento": "paginacion", "sqlite": sqlite3.sqlite_version, "por_pagina": por_pagina, "filas_revisadas": 4781, "paginas": pag,

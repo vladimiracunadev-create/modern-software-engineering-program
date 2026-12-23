@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "consumers": {
+  "reference_counts_by_top_dir": {
+   "(raíz)": {
+    ".json": 2,
+    ".md": 2791,
+    ".txt": 2,
+    ".yaml": 628
+   },
+   "apps": {
+    ".py": 1
+   },
+   "casos": {
+    ".md": 1724,
+    ".svg": 2
+   },
+   "classes": {
+    ".json": 984,
+    ".md": 14008,
+    ".yaml": 360
+   },
+   "content": {
+    ".md": 12138,
+    ".svg": 24
+   },
+   "docs": {
+    ".json": 2552,
+    ".md": 1614
+   },
+   "glosario": {
+    ".md": 45069
+   },
+   "labs": {
+    ".md": 54
+   },
+   "matrices": {
+    ".md": 2
+   },
+   "roles": {
+    ".md": 4819
+   },
+   "scripts": {
+    ".py": 1457
+   },
+   "site": {
+    ".html": 123525,
+    ".json": 1248,
+    ".svg": 59
+   },
+   "sources": {
+    ".json": 752
+   },
+   "tests": {
+    ".py": 77
+   }
+  },
+  "files_with_global_id_arithmetic": [
+   "scripts/build_phase2.py",
+   "scripts/build_phase3.py",
+   "scripts/build_role_guides.py",
+   "scripts/enrich_pedagogical_traceability.py",
+   "scripts/migrate_renumber.py",
+   "scripts/program_state.py",
+   "scripts/validate_repository.py",
+   "scripts/validate_site.py",
+   "tests/test_figures.py",
+   "tests/test_navigation_gaps.py",
+   "tests/test_phase2_generation.py",
+   "tests/test_phase3_generation.py",
+   "tests/test_program_blueprint.py",
+   "tests/test_roles.py"
+  ],
+  "files_with_SE_NNN_regex": [
+   "apps/desktop/main.py",
+   "scripts/build_pdf.py",
+   "scripts/cross_references.py",
+   "scripts/glossary_compose.py",
+   "scripts/glossary_data.py",
+   "scripts/migrate_renumber.py",
+   "scripts/part_summary_tables.py",
+   "scripts/validate_repository.py",
+   "scripts/verify_pdf.py",
+   "tests/test_part_readmes.py",
+   "tests/test_roles.py"
+  ]
+ },
+ "audit": {
+  "forward_class_dependencies": [
+   {
+    "class": "SE-277",
+    "depends_on": "SE-457",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-277",
+    "depends_on": "SE-471",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-277",
+    "depends_on": "SE-472",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-278",
+    "depends_on": "SE-400",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-278",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-280",
+    "depends_on": "SE-437",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-281",
+    "depends_on": "SE-404",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-281",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-281",
+    "depends_on": "SE-437",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-282",
+    "depends_on": "SE-398",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-282",
+    "depends_on": "SE-457",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-282",
+    "depends_on": "SE-459",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-283",
+    "depends_on": "SE-461",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-283",
+    "depends_on": "SE-472",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-283",
+    "depends_on": "SE-473",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-284",
+    "depends_on": "SE-461",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-285",
+    "depends_on": "SE-461",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-285",
+    "depends_on": "SE-462",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-285",
+    "depends_on": "SE-473",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-286",
+    "depends_on": "SE-401",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-286",
+    "depends_on": "SE-458",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-286",
+    "depends_on": "SE-459",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-337",
+    "depends_on": "SE-433",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-339",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-340",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-342",
+    "depends_on": "SE-439",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-343",
+    "depends_on": "SE-547",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-344",
+    "depends_on": "SE-439",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-345",
+    "depends_on": "SE-440",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-346",
+    "depends_on": "SE-423",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-361",
+    "depends_on": "SE-378",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-362",
+    "depends_on": "SE-376",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-362",
+    "depends_on": "SE-377",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-362",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-364",
+    "depends_on": "SE-377",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-365",
+    "depends_on": "SE-497",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-365",
+    "depends_on": "SE-498",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-366",
+    "depends_on": "SE-380",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-367",
+    "depends_on": "SE-493",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-369",
+    "depends_on": "SE-462",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-369",
+    "depends_on": "SE-463",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-370",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-371",
+    "depends_on": "SE-503",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-409",
+    "depends_on": "SE-485",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-410",
+    "depends_on": "SE-436",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-414",
+    "depends_on": "SE-459",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-414",
+    "depends_on": "SE-475",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-416",
+    "depends_on": "SE-417",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-419",
+    "depends_on": "SE-493",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-419",
+    "depends_on": "SE-497",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-419",
+    "depends_on": "SE-499",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-419",
+    "depends_on": "SE-500",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-420",
+    "depends_on": "SE-421",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-455",
+    "depends_on": "SE-501",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-505",
+    "depends_on": "SE-507",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-541",
+    "depends_on": "SE-576",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-548",
+    "depends_on": "SE-565",
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-548",
+    "depends_on": "SE-568",
+    "where": "prerrequisitos"
+   }
+  ],
+  "forward_part_dependencies": [
+   {
+    "class": "SE-012",
+    "part_ref": 1,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-024",
+    "part_ref": 2,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-313",
+    "part_ref": 45,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-314",
+    "part_ref": 35,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-315",
+    "part_ref": 35,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-318",
+    "part_ref": 29,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-319",
+    "part_ref": 31,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-319",
+    "part_ref": 32,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-320",
+    "part_ref": 36,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-320",
+    "part_ref": 41,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-321",
+    "part_ref": 32,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-322",
+    "part_ref": 43,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-323",
+    "part_ref": 35,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-541",
+    "part_ref": 47,
+    "where": "prerrequisitos"
+   },
+   {
+    "class": "SE-549",
+    "part_ref": 46,
+    "where": "prerrequisitos"
+   }
+  ],
+  "duplicated_titles": {},
+  "parts_not_10_1_1": {
+   "34": {
+    "nuclear": 11,
+    "taller": 1
+   }
+  },
+  "parts_with_class_under_3_figures": [],
+  "classes_never_referenced_by_other_classes": 35
+ }
+}

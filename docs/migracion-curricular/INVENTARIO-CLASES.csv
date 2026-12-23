@@ -1,0 +1,625 @@
+legacy_id_v3,legacy_id_v2,title,stage,part,position_in_part,kind,hours,figures,words,outgoing,incoming
+SE-001,SE-001,"Software, sistemas y productos: fronteras de la disciplina",A,00,1,nuclear,4,3,3025,1,7
+SE-002,SE-002,Historia de la crisis del software a la ingeniería continua,A,00,2,nuclear,4,3,2864,2,3
+SE-003,SE-003,Ciclo de vida completo y responsabilidades profesionales,A,00,3,nuclear,4,3,2434,3,3
+SE-004,SE-004,"Ética, interés público y consecuencias de las decisiones técnicas",A,00,4,nuclear,4,3,2633,3,4
+SE-005,SE-005,"Roles, especialidades y colaboración interdisciplinaria",A,00,5,nuclear,4,3,2605,3,2
+SE-006,SE-006,"Evidencia, incertidumbre y pensamiento crítico en ingeniería",A,00,6,nuclear,4,3,2441,3,6
+SE-007,SE-007,"Calidad interna, externa y calidad en uso",A,00,7,nuclear,4,3,2424,2,2
+SE-008,SE-008,"Restricciones, riesgos y compromisos entre atributos",A,00,8,nuclear,4,3,2293,3,2
+SE-009,SE-009,"Sostenibilidad, inclusión y responsabilidad social",A,00,9,nuclear,4,3,2437,3,4
+SE-010,SE-010,"Cómo leer estándares, documentación y literatura técnica",A,00,10,nuclear,4,3,2453,3,2
+SE-011,SE-011,Taller: anatomía verificable de un producto real,A,00,11,taller,6,3,2610,3,2
+SE-012,SE-012,Proyecto: mapa profesional y contrato personal de aprendizaje,A,00,12,proyecto,8,3,2790,6,2
+SE-013,SE-013,Arquitectura básica de un computador moderno,A,01,1,nuclear,4,3,3650,3,5
+SE-014,SE-014,"Bits, bytes, bases numéricas y representación",A,01,2,nuclear,4,3,3066,3,4
+SE-015,SE-015,"Texto, Unicode, codificaciones y mojibake",A,01,3,nuclear,4,3,3221,2,3
+SE-016,SE-016,"Enteros, coma flotante, precisión y errores numéricos",A,01,4,nuclear,4,3,3249,2,5
+SE-017,SE-017,"CPU, instrucciones, registros y ciclos de ejecución",A,01,5,nuclear,4,3,3106,4,8
+SE-018,SE-018,"Memoria, cachés, almacenamiento y jerarquías",A,01,6,nuclear,4,3,3305,3,6
+SE-019,SE-019,"Procesos, hilos, interrupciones y entrada/salida",A,01,7,nuclear,4,3,3255,3,8
+SE-020,SE-020,"Compilación, interpretación, bytecode y JIT",A,01,8,nuclear,4,4,3033,3,4
+SE-021,SE-021,"Runtimes, máquinas virtuales y recolección de basura",A,01,9,nuclear,4,3,3163,3,4
+SE-022,SE-022,"Rendimiento, consumo energético y límites físicos",A,01,10,nuclear,4,4,3360,4,4
+SE-023,SE-023,Taller: observar un programa desde el código hasta la máquina,A,01,11,taller,6,3,3096,3,2
+SE-024,SE-024,Proyecto: informe reproducible de comportamiento y recursos,A,01,12,proyecto,8,4,3251,10,3
+SE-025,SE-025,"Windows, Linux, macOS y sus modelos operativos",A,02,1,nuclear,4,3,4150,3,4
+SE-026,SE-026,"Sistemas de archivos, rutas, enlaces y metadatos",A,02,2,nuclear,4,3,3999,2,3
+SE-027,SE-027,"Usuarios, grupos, permisos y elevación de privilegios",A,02,3,nuclear,4,3,3779,2,2
+SE-028,SE-028,"Procesos, señales, servicios y tareas programadas",A,02,4,nuclear,4,3,3705,2,3
+SE-029,SE-029,"Terminales, shells y composición de comandos",A,02,5,nuclear,4,3,3693,3,2
+SE-030,SE-030,"PowerShell, Bash y portabilidad de scripts",A,02,6,nuclear,4,3,3561,2,2
+SE-031,SE-031,"Variables de entorno, configuración y secretos",A,02,7,nuclear,4,3,3661,1,3
+SE-032,SE-032,Instalación de software y gestores de paquetes del sistema,A,02,8,nuclear,4,3,3484,1,0
+SE-033,SE-033,Logs del sistema y diagnóstico de fallos,A,02,9,nuclear,4,3,3574,2,3
+SE-034,SE-034,"Virtualización, WSL y aislamiento local",A,02,10,nuclear,4,3,3627,4,2
+SE-035,SE-035,Taller: preparar y reparar un entorno reproducible,A,02,11,taller,6,3,3446,2,1
+SE-036,SE-036,Proyecto: kit de diagnóstico multiplataforma,A,02,12,proyecto,8,3,3850,2,1
+SE-037,SE-037,Modelos OSI y TCP/IP como herramientas de diagnóstico,A,03,1,nuclear,4,3,3852,2,2
+SE-038,SE-038,"Ethernet, Wi-Fi, direccionamiento y redes locales",A,03,2,nuclear,4,3,3801,1,1
+SE-039,SE-039,"IPv4, IPv6, subredes, rutas y NAT",A,03,3,nuclear,4,3,3857,1,1
+SE-040,SE-040,"TCP, UDP, QUIC y decisiones de transporte",A,03,4,nuclear,4,3,3839,2,3
+SE-041,SE-041,"DNS, nombres, resolución y fallos",A,03,5,nuclear,4,3,3871,1,1
+SE-042,SE-042,"HTTP, semántica, caché y negociación",A,03,6,nuclear,4,3,3514,2,1
+SE-043,SE-043,"TLS, certificados y confianza en tránsito",A,03,7,nuclear,4,3,3867,1,1
+SE-044,SE-044,"Proxies, balanceadores, gateways y CDN",A,03,8,nuclear,4,3,3750,1,2
+SE-045,SE-045,"Sockets, conexiones persistentes y tiempo real",A,03,9,nuclear,4,3,3528,2,3
+SE-046,SE-046,"Captura, medición y diagnóstico de tráfico",A,03,10,nuclear,4,3,3701,3,1
+SE-047,SE-047,Taller: seguir una petición de extremo a extremo,A,03,11,taller,6,3,3618,2,1
+SE-048,SE-048,Proyecto: servicio observable y tolerante a fallos de red,A,03,12,proyecto,8,3,3699,3,1
+SE-049,SE-049,"Descomposición, abstracción y reconocimiento de patrones",A,04,1,nuclear,4,3,3391,1,1
+SE-050,SE-050,"Lógica proposicional, predicados e inferencia",A,04,2,nuclear,4,3,3333,1,1
+SE-051,SE-051,"Conjuntos, relaciones, funciones y grafos",A,04,3,nuclear,4,3,3177,1,1
+SE-052,SE-052,"Invariantes, precondiciones y poscondiciones",A,04,4,nuclear,4,3,3250,1,1
+SE-053,SE-053,"Recursión, inducción y razonamiento estructural",A,04,5,nuclear,4,3,3131,1,1
+SE-054,SE-054,"Algoritmos, corrección y terminación",A,04,6,nuclear,4,3,3194,1,1
+SE-055,SE-055,Complejidad temporal y espacial,A,04,7,nuclear,4,3,3326,1,1
+SE-056,SE-056,"Heurísticas, aproximación y límites computacionales",A,04,8,nuclear,4,3,3197,1,1
+SE-057,SE-057,"Modelado de estado, transiciones y eventos",A,04,9,nuclear,4,3,3000,1,2
+SE-058,SE-058,Resolución sistemática y registro de hipótesis,A,04,10,nuclear,4,3,3118,1,2
+SE-059,SE-059,Taller: descomponer un problema ambiguo,A,04,11,taller,6,3,3010,1,1
+SE-060,SE-060,Proyecto: especificación y solución contrastable,A,04,12,proyecto,8,3,3211,1,1
+SE-061,SE-061,"Valores, expresiones, tipos y variables",B,05,1,nuclear,4,3,3753,1,2
+SE-062,SE-062,Control de flujo y decisiones,B,05,2,nuclear,4,3,3492,1,1
+SE-063,SE-063,"Iteración, recursión y recorridos",B,05,3,nuclear,4,3,3620,2,1
+SE-064,SE-064,"Funciones, parámetros, retorno y alcance",B,05,4,nuclear,4,3,3562,1,1
+SE-065,SE-065,"Errores, excepciones y resultados explícitos",B,05,5,nuclear,4,3,3566,2,1
+SE-066,SE-066,Colecciones y transformación de datos,B,05,6,nuclear,4,3,3517,1,2
+SE-067,SE-067,"Entrada, salida y serialización",B,05,7,nuclear,4,3,3760,1,2
+SE-068,SE-068,"Módulos, interfaces y separación de responsabilidades",B,05,8,nuclear,4,3,3634,1,1
+SE-069,SE-069,Pruebas tempranas y diseño por ejemplos,B,05,9,nuclear,4,3,3680,1,2
+SE-070,SE-070,"Legibilidad, nombres y mantenimiento básico",B,05,10,nuclear,4,3,3741,1,1
+SE-071,SE-071,Taller: transferir una solución entre lenguajes,B,05,11,taller,6,3,3754,3,1
+SE-072,SE-072,Proyecto: herramienta de línea de comandos probada,B,05,12,proyecto,8,3,3864,2,1
+SE-073,SE-073,Programación imperativa y estado mutable,B,06,1,nuclear,4,3,3973,2,0
+SE-074,SE-074,Programación procedural y descomposición funcional,B,06,2,nuclear,4,3,3747,0,1
+SE-075,SE-075,"Orientación a objetos, mensajes y encapsulación",B,06,3,nuclear,4,3,3809,0,0
+SE-076,SE-076,"Programación funcional, composición e inmutabilidad",B,06,4,nuclear,4,3,3862,1,1
+SE-077,SE-077,Programación declarativa y basada en reglas,B,06,5,nuclear,4,3,3763,0,0
+SE-078,SE-078,Programación lógica y resolución,B,06,6,nuclear,4,3,3641,0,0
+SE-079,SE-079,Programación orientada a eventos,B,06,7,nuclear,4,3,3716,0,0
+SE-080,SE-080,Programación reactiva y flujos,B,06,8,nuclear,4,3,3655,0,1
+SE-081,SE-081,Programación concurrente y actores,B,06,9,nuclear,4,3,3784,1,1
+SE-082,SE-082,Selección y combinación responsable de paradigmas,B,06,10,nuclear,4,3,3812,1,0
+SE-083,SE-083,Taller: una regla de negocio en cinco paradigmas,B,06,11,taller,6,3,3729,0,2
+SE-084,SE-084,Proyecto: comparación semántica con pruebas comunes,B,06,12,proyecto,8,3,3726,1,0
+SE-085,SE-085,"Arreglos, listas y secuencias",B,07,1,nuclear,4,3,4115,1,0
+SE-086,SE-086,"Pilas, colas, deques y prioridades",B,07,2,nuclear,4,3,3829,0,0
+SE-087,SE-087,"Tablas hash, mapas y conjuntos",B,07,3,nuclear,4,3,3757,1,0
+SE-088,SE-088,"Árboles, tries y estructuras jerárquicas",B,07,4,nuclear,4,3,3775,0,0
+SE-089,SE-089,Grafos y recorridos,B,07,5,nuclear,4,3,3826,0,0
+SE-090,SE-090,"Búsqueda, ordenamiento y selección",B,07,6,nuclear,4,3,3717,0,0
+SE-091,SE-091,Algoritmos voraces y programación dinámica,B,07,7,nuclear,4,3,3693,0,0
+SE-092,SE-092,"Backtracking, divide y vencerás",B,07,8,nuclear,4,3,3630,0,0
+SE-093,SE-093,"Índices, probabilísticas y estructuras persistentes",B,07,9,nuclear,4,3,3727,0,0
+SE-094,SE-094,"Complejidad empírica, benchmarks y perfiles",B,07,10,nuclear,4,3,3739,0,1
+SE-095,SE-095,Taller: elegir por carga y no por costumbre,B,07,11,taller,6,3,3503,0,2
+SE-096,SE-096,Proyecto: biblioteca comparada con casos límite,B,07,12,proyecto,8,3,3634,0,0
+SE-097,SE-097,"Editores, IDE y servidores de lenguaje",B,08,1,nuclear,4,3,3526,0,0
+SE-098,SE-098,"Depuradores, breakpoints y observación de estado",B,08,2,nuclear,4,3,3465,0,0
+SE-099,SE-099,"Profilers de CPU, memoria, I/O y red",B,08,3,nuclear,4,3,3248,0,0
+SE-100,SE-100,"Compiladores, linters, formatters y análisis estático",B,08,4,nuclear,4,3,3390,0,0
+SE-101,SE-101,"REPL, notebooks y desarrollo exploratorio",B,08,5,nuclear,4,3,3364,0,0
+SE-102,SE-102,Gestores de versiones de runtimes,B,08,6,nuclear,4,3,3238,0,0
+SE-103,SE-103,Entornos virtuales y aislamiento de dependencias,B,08,7,nuclear,4,3,3367,0,1
+SE-104,SE-104,Dev Containers y entornos desechables,B,08,8,nuclear,4,3,3492,1,0
+SE-105,SE-105,Reproducción de errores y reducción de casos,B,08,9,nuclear,4,3,3349,1,0
+SE-106,SE-106,"Ergonomía, accesibilidad y productividad del entorno",B,08,10,nuclear,4,3,3270,0,0
+SE-107,SE-107,Taller: diagnosticar un fallo desconocido,B,08,11,taller,6,3,3390,0,0
+SE-108,SE-108,Proyecto: entorno de desarrollo autocontenido,B,08,12,proyecto,8,3,3330,0,1
+SE-109,SE-109,"Biblioteca, framework, runtime, plataforma y SDK",B,09,1,nuclear,4,3,4197,0,0
+SE-110,SE-110,"SemVer, compatibilidad y contratos públicos",B,09,2,nuclear,4,3,3988,0,1
+SE-111,SE-111,Resolución de dependencias y lockfiles,B,09,3,nuclear,4,3,3954,0,1
+SE-112,SE-112,"Paquetes, módulos y publicación",B,09,4,nuclear,4,3,4067,0,0
+SE-113,SE-113,"CLI, flags, configuración y códigos de salida",B,09,5,nuclear,4,3,4051,0,0
+SE-114,SE-114,Scripting repetible y tareas idempotentes,B,09,6,nuclear,4,3,3895,0,0
+SE-115,SE-115,"Plugins, extensiones y puntos de integración",B,09,7,nuclear,4,3,3955,0,0
+SE-116,SE-116,Generación de código y metaprogramación,B,09,8,nuclear,4,3,3846,0,0
+SE-117,SE-117,"Licencias, procedencia y reutilización",B,09,9,nuclear,4,3,3871,0,0
+SE-118,SE-118,Diseño de experiencia para desarrolladores,B,09,10,nuclear,4,3,3790,0,0
+SE-119,SE-119,Taller: empaquetar una capacidad reusable,B,09,11,taller,6,3,3898,0,0
+SE-120,SE-120,Proyecto: SDK y CLI con compatibilidad verificada,B,09,12,proyecto,8,3,4103,0,1
+SE-121,SE-121,"Problemas, síntomas, necesidades y oportunidades",C,10,1,nuclear,4,3,4970,4,5
+SE-122,SE-122,"Usuarios, actores, trabajos y contextos",C,10,2,nuclear,4,3,4813,2,4
+SE-123,SE-123,"Investigación, entrevistas y evidencia cualitativa",C,10,3,nuclear,4,3,4747,3,5
+SE-124,SE-124,"Hipótesis, supuestos y preguntas críticas",C,10,4,nuclear,4,3,4683,3,7
+SE-125,SE-125,Propuesta de valor y resultados deseados,C,10,5,nuclear,4,3,4809,3,3
+SE-126,SE-126,"Segmentación, mercado y alternativas existentes",C,10,6,nuclear,4,3,4915,2,3
+SE-127,SE-127,"Prototipos, experimentos y reducción de incertidumbre",C,10,7,nuclear,4,3,4808,4,7
+SE-128,SE-128,"Priorización por valor, riesgo y aprendizaje",C,10,8,nuclear,4,3,5059,3,6
+SE-129,SE-129,Ética del descubrimiento y protección de participantes,C,10,9,nuclear,4,3,5016,4,7
+SE-130,SE-130,Criterios de no éxito y decisiones de abandono,C,10,10,nuclear,4,3,4931,6,4
+SE-131,SE-131,Taller: convertir una petición en un problema investigable,C,10,11,taller,6,3,4689,9,2
+SE-132,SE-132,Proyecto: product brief respaldado por evidencia,C,10,12,proyecto,8,3,5052,11,5
+SE-133,SE-133,Modelos de negocio y sostenibilidad,C,11,1,nuclear,4,3,5058,4,5
+SE-134,SE-134,"Costos de construcción, operación y oportunidad",C,11,2,nuclear,4,3,4727,4,6
+SE-135,SE-135,"Resultados, outputs, actividad y vanity metrics",C,11,3,nuclear,4,3,4349,5,4
+SE-136,SE-136,"Métricas de adopción, retención y tarea útil",C,11,4,nuclear,4,3,4417,3,5
+SE-137,SE-137,Telemetría de producto y consentimiento,C,11,5,nuclear,4,3,4610,3,8
+SE-138,SE-138,"Experimentos, sesgos y causalidad básica",C,11,6,nuclear,4,3,4215,3,6
+SE-139,SE-139,"North Star, guardrails y métricas contrarias",C,11,7,nuclear,4,3,4573,4,8
+SE-140,SE-140,FinOps de producto y costo por resultado,C,11,8,nuclear,4,3,4636,3,6
+SE-141,SE-141,"Portafolio, opciones y secuenciación de inversión",C,11,9,nuclear,4,3,4663,3,4
+SE-142,SE-142,Decisiones reversibles e irreversibles,C,11,10,nuclear,4,3,4525,5,5
+SE-143,SE-143,Taller: diseñar un árbol de métricas,C,11,11,taller,6,3,4697,7,3
+SE-144,SE-144,Proyecto: caso de viabilidad técnico-económica,C,11,12,proyecto,8,3,5208,11,5
+SE-145,SE-145,"Elicitación, análisis, especificación y validación",C,12,1,nuclear,4,3,5311,10,4
+SE-146,SE-146,Requisitos funcionales y reglas de negocio,C,12,2,nuclear,4,3,5004,5,6
+SE-147,SE-147,Atributos de calidad y restricciones,C,12,3,nuclear,4,3,4780,5,6
+SE-148,SE-148,"Casos de uso, historias y job stories",C,12,4,nuclear,4,3,4700,6,6
+SE-149,SE-149,Criterios de aceptación y ejemplos,C,12,5,nuclear,4,3,4623,6,8
+SE-150,SE-150,"Priorización, dependencias y negociación",C,12,6,nuclear,4,3,4586,6,6
+SE-151,SE-151,Trazabilidad desde necesidad hasta evidencia,C,12,7,nuclear,4,3,4584,7,7
+SE-152,SE-152,"Requisitos regulatorios, de datos y seguridad",C,12,8,nuclear,4,3,4929,5,6
+SE-153,SE-153,Gestión de cambios y líneas base,C,12,9,nuclear,4,3,4857,5,6
+SE-154,SE-154,"Ambigüedad, contradicción e incompletitud",C,12,10,nuclear,4,3,4696,4,8
+SE-155,SE-155,Taller: reparar requisitos no verificables,C,12,11,taller,6,3,5421,5,4
+SE-156,SE-156,Proyecto: especificación de requisitos revisable,C,12,12,proyecto,8,3,4964,12,7
+SE-157,SE-157,"Especificación informal, semiformal y formal",C,13,1,nuclear,4,3,5049,7,4
+SE-158,SE-158,Specification by Example y BDD,C,13,2,nuclear,4,3,4799,2,6
+SE-159,SE-159,"Contratos, invariantes y diseño por contrato",C,13,3,nuclear,4,3,4423,4,9
+SE-160,SE-160,"Modelos estructurales, conductuales y de información",C,13,4,nuclear,4,3,4493,3,5
+SE-161,SE-161,Máquinas de estado y model checking introductorio,C,13,5,nuclear,4,3,4492,3,7
+SE-162,SE-162,Esquemas de datos y validación,C,13,6,nuclear,4,3,4288,4,6
+SE-163,SE-163,"OpenAPI, AsyncAPI, GraphQL y contratos de eventos",C,13,7,nuclear,4,3,4424,4,6
+SE-164,SE-164,"Compatibilidad, versionado y evolución de contratos",C,13,8,nuclear,4,3,4673,3,10
+SE-165,SE-165,"Spec-first, spec-anchored y spec-as-source",C,13,9,nuclear,4,3,4258,3,4
+SE-166,SE-166,Especificaciones ejecutables y pruebas contractuales,C,13,10,nuclear,4,3,4404,6,9
+SE-167,SE-167,Taller: convertir intención en contrato comprobable,C,13,11,taller,6,3,4550,3,3
+SE-168,SE-168,Proyecto: paquete de especificaciones trazables,C,13,12,proyecto,8,3,4703,11,5
+SE-169,SE-169,Diseño centrado en personas y tareas,C,14,1,nuclear,4,3,4328,3,2
+SE-170,SE-170,Arquitectura de información y navegación,C,14,2,nuclear,4,3,4517,3,3
+SE-171,SE-171,"Interacción, affordances y retroalimentación",C,14,3,nuclear,4,3,4352,3,5
+SE-172,SE-172,"Estados vacíos, carga, error y recuperación",C,14,4,nuclear,4,3,4351,3,4
+SE-173,SE-173,"Accesibilidad perceptible, operable y comprensible",C,14,5,nuclear,4,3,4464,4,5
+SE-174,SE-174,"Semántica, teclado, foco y tecnologías de asistencia",C,14,6,nuclear,4,3,4534,3,3
+SE-175,SE-175,"Diseño visual, tipografía, color y contraste",C,14,7,nuclear,4,3,4352,3,4
+SE-176,SE-176,"Responsive, adaptativo y preferencias del usuario",C,14,8,nuclear,4,3,4244,4,4
+SE-177,SE-177,"Internacionalización, localización y formatos culturales",C,14,9,nuclear,4,3,4335,4,5
+SE-178,SE-178,Investigación de usabilidad y medición,C,14,10,nuclear,4,3,4407,3,3
+SE-179,SE-179,Taller: auditar y reparar un flujo excluyente,C,14,11,taller,6,3,4313,4,4
+SE-180,SE-180,Proyecto: prototipo accesible evaluado con usuarios,C,14,12,proyecto,8,3,4533,10,5
+SE-181,SE-181,"Modelos predictivos, iterativos e incrementales",C,15,1,nuclear,4,3,4837,12,2
+SE-182,SE-182,Agile como principios y no como ceremonia,C,15,2,nuclear,4,3,4630,3,4
+SE-183,SE-183,"Scrum, Kanban, XP y Shape Up",C,15,3,nuclear,4,3,4766,3,3
+SE-184,SE-184,"Lean, teoría de colas y límites de trabajo",C,15,4,nuclear,4,3,4747,2,7
+SE-185,SE-185,"Estimación por tamaño, rango y evidencia histórica",C,15,5,nuclear,4,3,4654,3,6
+SE-186,SE-186,Planificación de entregas y gestión de dependencias,C,15,6,nuclear,4,3,4894,4,5
+SE-187,SE-187,"Riesgos, supuestos, issues y decisiones",C,15,7,nuclear,4,3,4728,2,5
+SE-188,SE-188,"Definition of Ready, Done y aceptación",C,15,8,nuclear,4,3,4866,5,4
+SE-189,SE-189,"Métricas de flujo, calidad y resultados",C,15,9,nuclear,4,3,4512,4,6
+SE-190,SE-190,Retrospectivas y mejora del sistema de trabajo,C,15,10,nuclear,4,3,4983,3,4
+SE-191,SE-191,Taller: planificar bajo incertidumbre explícita,C,15,11,taller,6,3,4990,6,4
+SE-192,SE-192,Proyecto: plan adaptativo con evidencia y guardrails,C,15,12,proyecto,8,3,5109,10,3
+SE-193,SE-193,Modelo de objetos y áreas de Git,C,16,1,nuclear,4,3,4745,4,3
+SE-194,SE-194,"Commits atómicos, historial y recuperación",C,16,2,nuclear,4,3,4505,5,4
+SE-195,SE-195,"Ramas, integración, rebase y conflictos",C,16,3,nuclear,4,3,4164,3,5
+SE-196,SE-196,Pull requests y revisión basada en riesgo,C,16,4,nuclear,4,3,4334,3,7
+SE-197,SE-197,"Trunk-based, GitFlow y estrategias híbridas",C,16,5,nuclear,4,3,4130,3,5
+SE-198,SE-198,"Issues, discusiones y trazabilidad del cambio",C,16,6,nuclear,4,3,4177,3,4
+SE-199,SE-199,"Convenciones, ownership y CODEOWNERS",C,16,7,nuclear,4,3,4225,3,7
+SE-200,SE-200,"Contribución, gobernanza y comunidades abiertas",C,16,8,nuclear,4,4,5410,3,4
+SE-201,SE-201,Licencias de software y obligaciones básicas,C,16,9,nuclear,4,3,4214,3,3
+SE-202,SE-202,"Firmas, procedencia y protección del repositorio",C,16,10,nuclear,4,3,4090,5,6
+SE-203,SE-203,Taller: rescatar una integración conflictiva,C,16,11,taller,6,3,4123,7,2
+SE-204,SE-204,Proyecto: contribución revisable de extremo a extremo,C,16,12,proyecto,8,3,4275,11,4
+SE-205,SE-205,Documentación orientada a tareas y audiencias,C,17,1,nuclear,4,3,5197,12,4
+SE-206,SE-206,"Tutoriales, how-to, referencia y explicación",C,17,2,nuclear,4,3,4494,6,3
+SE-207,SE-207,"README, instalación y primer éxito",C,17,3,nuclear,4,3,4516,4,5
+SE-208,SE-208,"ADRs, RFCs y registro de decisiones",C,17,4,nuclear,4,3,4478,3,5
+SE-209,SE-209,"Diagramas, modelos y documentación visual",C,17,5,nuclear,4,3,4536,3,5
+SE-210,SE-210,"API docs, ejemplos y contratos publicados",C,17,6,nuclear,4,3,4735,3,6
+SE-211,SE-211,"Runbooks, playbooks y documentación operacional",C,17,7,nuclear,4,3,4436,3,5
+SE-212,SE-212,"Docs as code, revisión y publicación",C,17,8,nuclear,4,3,4436,6,9
+SE-213,SE-213,"Búsqueda, glosarios y arquitectura de conocimiento",C,17,9,nuclear,4,3,4513,4,4
+SE-214,SE-214,"Documentación para humanos, máquinas y LLM",C,17,10,nuclear,4,3,4556,5,7
+SE-215,SE-215,Taller: reconstruir conocimiento perdido,C,17,11,taller,6,3,4695,4,4
+SE-216,SE-216,Proyecto: portal documental versionado,C,17,12,proyecto,8,3,4808,11,7
+SE-217,SE-217,Diseño de interfaces de línea de comandos,D,18,1,nuclear,4,3,4588,6,3
+SE-218,SE-218,"Entrada estándar, salida y composición por pipes",D,18,2,nuclear,4,3,4545,4,3
+SE-219,SE-219,"Configuración, flags, archivos y precedencia",D,18,3,nuclear,4,3,4429,2,4
+SE-220,SE-220,"Códigos de salida, errores y diagnóstico",D,18,4,nuclear,4,3,4368,5,8
+SE-221,SE-221,"TUI, terminales y accesibilidad",D,18,5,nuclear,4,3,4399,3,4
+SE-222,SE-222,"Daemons, servicios y ciclo de vida",D,18,6,nuclear,4,3,4322,4,5
+SE-223,SE-223,"Schedulers, workers y trabajos por lotes",D,18,7,nuclear,4,3,4478,2,4
+SE-224,SE-224,Automatización idempotente y reanudable,D,18,8,nuclear,4,3,4408,3,6
+SE-225,SE-225,Distribución de binarios y actualizaciones,D,18,9,nuclear,4,3,4359,2,5
+SE-226,SE-226,Telemetría opt-in y privacidad en herramientas,D,18,10,nuclear,4,3,4446,3,3
+SE-227,SE-227,Taller: endurecer una automatización frágil,D,18,11,taller,6,3,4459,7,2
+SE-228,SE-228,Proyecto: herramienta operable multiplataforma,D,18,12,proyecto,8,3,4617,11,4
+SE-229,SE-229,"Plataforma web, HTML semántico y CSS",D,19,1,nuclear,4,3,5101,6,3
+SE-230,SE-230,"JavaScript, DOM y eventos del navegador",D,19,2,nuclear,4,3,4571,4,2
+SE-231,SE-231,"Renderizado cliente, servidor, estático e híbrido",D,19,3,nuclear,4,3,4672,4,4
+SE-232,SE-232,"Estado, componentes y gestión de datos",D,19,4,nuclear,4,3,4473,4,4
+SE-233,SE-233,"Formularios, validación y experiencia de error",D,19,5,nuclear,4,3,4551,4,7
+SE-234,SE-234,"Navegación, routing y URLs durables",D,19,6,nuclear,4,3,4637,4,6
+SE-235,SE-235,Rendimiento web y presupuestos,D,19,7,nuclear,4,3,4752,4,3
+SE-236,SE-236,Seguridad del navegador y políticas de contenido,D,19,8,nuclear,4,3,4787,4,3
+SE-237,SE-237,"PWA, caché, offline y sincronización",D,19,9,nuclear,4,3,4867,3,7
+SE-238,SE-238,"SEO, metadatos y descubribilidad",D,19,10,nuclear,4,3,4615,5,5
+SE-239,SE-239,Taller: construir un flujo web resiliente,D,19,11,taller,6,3,4921,6,5
+SE-240,SE-240,Proyecto: aplicación web accesible y offline,D,19,12,proyecto,8,3,5112,3,4
+SE-241,SE-241,Responsabilidades y fronteras del backend,D,20,1,nuclear,4,3,5273,10,6
+SE-242,SE-242,REST y semántica de recursos,D,20,2,nuclear,4,3,4467,5,8
+SE-243,SE-243,"RPC, GraphQL y selección de interfaz",D,20,3,nuclear,4,3,4459,4,4
+SE-244,SE-244,"Validación, errores y contratos consistentes",D,20,4,nuclear,4,3,4181,8,7
+SE-245,SE-245,"Autenticación, autorización y contexto",D,20,5,nuclear,4,3,4171,3,8
+SE-246,SE-246,"Idempotencia, reintentos y deduplicación",D,20,6,nuclear,4,3,4319,4,11
+SE-247,SE-247,"Jobs, colas y procesamiento diferido",D,20,7,nuclear,4,3,4475,5,7
+SE-248,SE-248,"Archivos, streaming y cargas extensas",D,20,8,nuclear,4,3,4232,3,6
+SE-249,SE-249,"Caching, rate limiting y protección",D,20,9,nuclear,4,3,4408,7,7
+SE-250,SE-250,"Health, readiness y shutdown ordenado",D,20,10,nuclear,4,3,4317,5,6
+SE-251,SE-251,Taller: reparar una API insegura e inconsistente,D,20,11,taller,6,3,4183,9,7
+SE-252,SE-252,Proyecto: servicio contractual operable,D,20,12,proyecto,8,3,4517,11,3
+SE-253,SE-253,Modelos de aplicación móvil y de escritorio,D,21,1,nuclear,4,3,5287,5,2
+SE-254,SE-254,"Ciclo de vida, suspensión y reanudación",D,21,2,nuclear,4,3,4627,4,5
+SE-255,SE-255,"Nativo, híbrido, web wrapper y cross-platform",D,21,3,nuclear,4,3,4171,4,4
+SE-256,SE-256,Almacenamiento local y sincronización,D,21,4,nuclear,4,3,4449,5,7
+SE-257,SE-257,"Permisos, sensores y capacidades del dispositivo",D,21,5,nuclear,4,3,4487,4,5
+SE-258,SE-258,"Interacción táctil, teclado, mouse y accesibilidad",D,21,6,nuclear,4,3,4704,4,4
+SE-259,SE-259,"Actualizaciones, tiendas y distribución empresarial",D,21,7,nuclear,4,3,4616,6,4
+SE-260,SE-260,Offline-first y resolución de conflictos,D,21,8,nuclear,4,3,4470,5,7
+SE-261,SE-261,"Rendimiento, batería y recursos limitados",D,21,9,nuclear,4,3,4519,4,4
+SE-262,SE-262,"Firma, sandbox y seguridad del cliente",D,21,10,nuclear,4,3,4572,5,8
+SE-263,SE-263,Taller: adaptar un producto a dos plataformas,D,21,11,taller,6,3,4531,3,6
+SE-264,SE-264,Proyecto: cliente multiplataforma con sincronización,D,21,12,proyecto,8,3,4780,11,7
+SE-265,SE-265,"Hardware, firmware y software embebido",D,22,1,nuclear,4,3,4554,4,4
+SE-266,SE-266,"Microcontroladores, periféricos y buses",D,22,2,nuclear,4,3,4623,2,4
+SE-267,SE-267,"Restricciones de memoria, energía y cómputo",D,22,3,nuclear,4,3,4535,3,5
+SE-268,SE-268,Sistemas de tiempo real y deadlines,D,22,4,nuclear,4,4,5953,3,6
+SE-269,SE-269,"Interrupciones, concurrencia y estado compartido",D,22,5,nuclear,4,3,4516,2,6
+SE-270,SE-270,Protocolos IoT y conectividad intermitente,D,22,6,nuclear,4,3,4558,4,4
+SE-271,SE-271,Actualizaciones OTA y recuperación,D,22,7,nuclear,4,3,4764,6,6
+SE-272,SE-272,Identidad de dispositivo y gestión de claves,D,22,8,nuclear,4,3,4771,3,5
+SE-273,SE-273,"Edge, gateways y procesamiento local",D,22,9,nuclear,4,3,4604,7,3
+SE-274,SE-274,"Safety, seguridad y vida útil prolongada",D,22,10,nuclear,4,3,4747,4,7
+SE-275,SE-275,Taller: modelar fallos físicos y digitales,D,22,11,taller,6,3,4572,4,2
+SE-276,SE-276,Proyecto: dispositivo simulado operable y actualizable,D,22,12,proyecto,8,3,4734,11,3
+SE-277,SE-577,WebAssembly y WASI,D,23,1,nuclear,4,3,5122,11,8
+SE-278,SE-578,WebAssembly en servidor y borde: component model,D,23,2,nuclear,4,3,4418,7,5
+SE-279,SE-579,"eBPF: observabilidad, red y seguridad en el kernel",D,23,3,nuclear,4,3,5027,8,5
+SE-280,SE-580,GPU y aceleradores: modelo de ejecución,D,23,4,nuclear,4,3,4663,7,4
+SE-281,SE-581,Rendimiento y costo en aceleradores,D,23,5,nuclear,4,3,4533,6,5
+SE-282,SE-582,"Contenedores, microVM y sandboxes",D,23,6,nuclear,4,3,4867,10,8
+SE-283,SE-583,Hardware seguro: TEE y atestación,D,23,7,nuclear,4,3,4819,9,5
+SE-284,SE-584,Computación cuántica para ingenieros de software,D,23,8,nuclear,4,3,5248,5,3
+SE-285,SE-585,Criptografía poscuántica y migración,D,23,9,nuclear,4,3,5329,9,4
+SE-286,SE-586,Confianza cero en la práctica,D,23,10,nuclear,4,3,4768,9,6
+SE-287,SE-587,Taller: elegir y aislar un runtime para una carga no confiable,D,23,11,taller,6,3,4603,11,2
+SE-288,SE-588,Proyecto: plataforma de ejecución aislada con evidencia,D,23,12,proyecto,8,3,4810,20,5
+SE-289,SE-277,Software científico y reproducibilidad,D,24,1,nuclear,4,3,5128,2,6
+SE-290,SE-278,Ingeniería de datos y procesamiento analítico,D,24,2,nuclear,4,3,4759,2,4
+SE-291,SE-279,Machine learning como componente de producto,D,24,3,nuclear,4,3,4993,2,3
+SE-292,SE-280,"Videojuegos, loops, entidades y simulación",D,24,4,nuclear,4,3,5129,3,2
+SE-293,SE-281,"Gráficos, audio, XR y experiencias inmersivas",D,24,5,nuclear,4,3,5060,2,2
+SE-294,SE-282,"Fintech, contabilidad e invariantes monetarias",D,24,6,nuclear,4,3,5032,5,6
+SE-295,SE-283,"Salud, datos sensibles y sistemas regulados",D,24,7,nuclear,4,3,5205,2,6
+SE-296,SE-284,"Blockchain, consenso y contratos inteligentes",D,24,8,nuclear,4,3,5178,2,2
+SE-297,SE-285,Sistemas geoespaciales y temporales,D,24,9,nuclear,4,3,5354,2,2
+SE-298,SE-286,"Low-code, no-code y automatización visual",D,24,10,nuclear,4,3,4923,5,3
+SE-299,SE-287,Taller: comparar riesgos entre dominios,D,24,11,taller,6,3,5073,3,2
+SE-300,SE-288,Proyecto: diseño profundo de un dominio elegido,D,24,12,proyecto,8,3,5128,4,2
+SE-301,SE-289,"Cohesión, acoplamiento y encapsulación",E,25,1,nuclear,4,3,4653,2,7
+SE-302,SE-290,SOLID y sus límites,E,25,2,nuclear,4,3,4834,2,5
+SE-303,SE-291,"Composición, herencia y delegación",E,25,3,nuclear,4,3,4409,2,2
+SE-304,SE-292,"Patrones creacionales, estructurales y conductuales",E,25,4,nuclear,4,3,4487,3,2
+SE-305,SE-293,"Patrones funcionales, reactivos y concurrentes",E,25,5,nuclear,4,3,4651,3,3
+SE-306,SE-294,Code smells y diagnóstico contextual,E,25,6,nuclear,4,3,4725,5,6
+SE-307,SE-295,Refactorización segura apoyada por pruebas,E,25,7,nuclear,4,3,4585,4,5
+SE-308,SE-296,"Diseño para cambio, prueba y operación",E,25,8,nuclear,4,3,4808,3,4
+SE-309,SE-297,Complejidad accidental y esencial,E,25,9,nuclear,4,3,4720,5,3
+SE-310,SE-298,"Deuda técnica, interés y opciones",E,25,10,nuclear,4,3,4884,6,4
+SE-311,SE-299,Taller: refactorizar sin alterar comportamiento,E,25,11,taller,6,3,4725,6,3
+SE-312,SE-300,Proyecto: evolución compatible de un componente,E,25,12,proyecto,8,3,5034,6,3
+SE-313,SE-517,Criterios para usar un catálogo de patrones,E,26,1,nuclear,4,3,4263,4,7
+SE-314,SE-518,"GoF creacionales: Factory, Builder, Singleton y Prototype",E,26,2,nuclear,4,3,3801,4,5
+SE-315,SE-519,"GoF estructurales: Adapter, Decorator, Facade, Proxy y Composite",E,26,3,nuclear,4,3,3712,7,7
+SE-316,SE-520,"GoF conductuales: Strategy, Observer, Command, State y Template Method",E,26,4,nuclear,4,3,3649,6,6
+SE-317,SE-521,GRASP y asignación de responsabilidades,E,26,5,nuclear,4,3,3754,6,4
+SE-318,SE-522,"Repository, Unit of Work y Active Record",E,26,6,nuclear,4,3,3791,2,3
+SE-319,SE-523,Enterprise Integration Patterns como lenguaje común,E,26,7,nuclear,4,3,3697,3,6
+SE-320,SE-524,"Resiliencia: timeout, retry con jitter y circuit breaker",E,26,8,nuclear,4,3,3964,3,4
+SE-321,SE-525,"Resiliencia: bulkhead, sidecar, ambassador y degradación",E,26,9,nuclear,4,3,3846,4,7
+SE-322,SE-526,Antipatrones y deuda de diseño,E,26,10,nuclear,4,3,4065,4,5
+SE-323,SE-527,Taller: refactorizar con patrones y medir su costo,E,26,11,taller,6,3,3903,5,5
+SE-324,SE-528,Proyecto: catálogo de patrones de un sistema real,E,26,12,proyecto,8,3,4082,10,3
+SE-325,SE-301,"Drivers, restricciones y atributos de arquitectura",E,27,1,nuclear,4,3,5070,2,6
+SE-326,SE-302,"Vistas lógica, runtime, datos y despliegue",E,27,2,nuclear,4,3,4856,2,4
+SE-327,SE-303,"Monolito, modular monolith y servicios",E,27,3,nuclear,4,3,5005,3,7
+SE-328,SE-304,"Capas, hexagonal, clean y ports and adapters",E,27,4,nuclear,4,3,4932,2,4
+SE-329,SE-305,Domain-Driven Design estratégico y táctico,E,27,5,nuclear,4,3,4839,3,5
+SE-330,SE-306,"Event-driven, CQRS y event sourcing",E,27,6,nuclear,4,3,5118,3,4
+SE-331,SE-307,"Arquitecturas serverless, edge y peer-to-peer",E,27,7,nuclear,4,3,5307,2,5
+SE-332,SE-308,Fitness functions y arquitectura evolutiva,E,27,8,nuclear,4,3,4880,2,6
+SE-333,SE-309,"Trade-offs, ADR y evaluación de alternativas",E,27,9,nuclear,4,3,4825,3,6
+SE-334,SE-310,Arquitectura socio-técnica y límites de equipo,E,27,10,nuclear,4,3,4979,2,4
+SE-335,SE-311,Taller: revisar una arquitectura contra escenarios,E,27,11,taller,6,3,4848,11,4
+SE-336,SE-312,Proyecto: arquitectura defendible y verificable,E,27,12,proyecto,8,3,5041,11,3
+SE-337,SE-529,Estilos como respuestas a fuerzas de calidad,E,28,1,nuclear,4,3,4751,8,6
+SE-338,SE-530,Microkernel y arquitecturas de plugins,E,28,2,nuclear,4,3,4669,7,3
+SE-339,SE-531,Pipes and filters y arquitecturas de flujo,E,28,3,nuclear,4,3,4466,6,2
+SE-340,SE-532,Microservicios y sus costes reales,E,28,4,nuclear,4,3,4608,8,7
+SE-341,SE-533,"BFF, API gateway y service mesh",E,28,5,nuclear,4,3,4672,4,3
+SE-342,SE-534,Multi-tenancy y aislamiento,E,28,6,nuclear,4,3,4750,4,6
+SE-343,SE-535,Data mesh y propiedad de los datos,E,28,7,nuclear,4,3,4935,4,5
+SE-344,SE-536,Arquitectura celular y radio de impacto,E,28,8,nuclear,4,3,4737,7,8
+SE-345,SE-537,12-factor y aplicaciones nativas de la nube,E,28,9,nuclear,4,3,4584,4,3
+SE-346,SE-538,Evolución y migración entre estilos,E,28,10,nuclear,4,3,4810,6,5
+SE-347,SE-539,Taller: seleccionar un estilo con escenarios de calidad,E,28,11,taller,6,3,4556,7,3
+SE-348,SE-540,Proyecto: decisión arquitectónica defendida con ADR,E,28,12,proyecto,8,3,4962,5,2
+SE-349,SE-313,"Modelado conceptual, lógico y físico",E,29,1,nuclear,4,3,4969,6,4
+SE-350,SE-314,"Relacional, documental, clave-valor, grafos y series",E,29,2,nuclear,4,3,4832,4,3
+SE-351,SE-315,"Transacciones, aislamiento y concurrencia",E,29,3,nuclear,4,3,4757,3,10
+SE-352,SE-316,"Restricciones, invariantes y consistencia",E,29,4,nuclear,4,3,4749,4,7
+SE-353,SE-317,"Consultas, índices y patrones de acceso",E,29,5,nuclear,4,3,5041,3,7
+SE-354,SE-318,Migraciones compatibles y evolución de esquema,E,29,6,nuclear,4,3,4920,3,14
+SE-355,SE-319,"Replicación, partición y distribución",E,29,7,nuclear,4,3,5068,2,6
+SE-356,SE-320,Cachés y consistencia entre capas,E,29,8,nuclear,4,3,5167,3,4
+SE-357,SE-321,"Backups, restauración y pruebas de recuperación",E,29,9,nuclear,4,3,5067,4,7
+SE-358,SE-322,"Privacidad, retención y ciclo de vida del dato",E,29,10,nuclear,4,3,5195,3,25
+SE-359,SE-323,Taller: corregir una migración peligrosa,E,29,11,taller,6,3,5221,6,4
+SE-360,SE-324,Proyecto: capa de datos recuperable,E,29,12,proyecto,8,3,5663,11,4
+SE-361,SE-541,Del dato operacional al analítico,E,30,1,nuclear,4,3,4873,10,5
+SE-362,SE-542,Ingesta batch y streaming,E,30,2,nuclear,4,3,4285,7,4
+SE-363,SE-543,"Modelado analítico: hechos, dimensiones y granularidad",E,30,3,nuclear,4,3,4235,7,4
+SE-364,SE-544,Transformación y orquestación idempotente con backfills,E,30,4,nuclear,4,3,4211,9,10
+SE-365,SE-545,Calidad y observabilidad de datos,E,30,5,nuclear,4,3,4189,5,8
+SE-366,SE-546,Contratos de datos y evolución de esquemas,E,30,6,nuclear,4,3,4177,7,6
+SE-367,SE-547,"Linaje, catálogo y metadatos",E,30,7,nuclear,4,3,4022,7,6
+SE-368,SE-548,"Warehouse, lake, lakehouse y formatos columnares",E,30,8,nuclear,4,3,4432,9,6
+SE-369,SE-549,"Gobierno, privacidad y retención de datos",E,30,9,nuclear,4,3,4510,10,9
+SE-370,SE-550,Costos y operación de plataformas de datos,E,30,10,nuclear,4,3,4173,10,4
+SE-371,SE-551,Taller: reparar un pipeline defectuoso,E,30,11,taller,6,3,4239,10,2
+SE-372,SE-552,Proyecto: plataforma de datos mínima gobernada,E,30,12,proyecto,8,3,4184,15,2
+SE-373,SE-325,Integración síncrona y asíncrona,E,31,1,nuclear,4,3,5407,3,5
+SE-374,SE-326,"Mensajes, eventos, comandos y documentos",E,31,2,nuclear,4,3,5309,5,6
+SE-375,SE-327,"Brokers, colas, topics y logs distribuidos",E,31,3,nuclear,4,3,5250,4,3
+SE-376,SE-328,"Entrega, orden, duplicación y semánticas",E,31,4,nuclear,4,3,5360,5,9
+SE-377,SE-329,"Outbox, inbox, sagas y compensación",E,31,5,nuclear,4,3,5295,3,6
+SE-378,SE-330,"CDC, ETL, ELT y sincronización",E,31,6,nuclear,4,4,6679,6,5
+SE-379,SE-331,"Webhooks, polling y suscripciones",E,31,7,nuclear,4,3,5520,5,8
+SE-380,SE-332,Compatibilidad de esquemas y registros,E,31,8,nuclear,4,3,5539,5,7
+SE-381,SE-333,Anti-corruption layers y traducción de modelos,E,31,9,nuclear,4,3,5392,3,3
+SE-382,SE-334,Observabilidad y seguridad de integraciones,E,31,10,nuclear,4,3,5567,5,5
+SE-383,SE-335,Taller: provocar y contener mensajes duplicados,E,31,11,taller,6,3,5662,6,3
+SE-384,SE-336,Proyecto: flujo integrado tolerante a reintentos,E,31,12,proyecto,8,3,5855,12,5
+SE-385,SE-337,"Concurrencia, paralelismo y asincronía",E,32,1,nuclear,4,3,5335,2,2
+SE-386,SE-338,"Memoria compartida, locks y condiciones de carrera",E,32,2,nuclear,4,3,4916,4,4
+SE-387,SE-339,"Actores, canales y structured concurrency",E,32,3,nuclear,4,3,5017,4,2
+SE-388,SE-340,"Tiempo, relojes y orden parcial",E,32,4,nuclear,4,3,4974,2,4
+SE-389,SE-341,Fallos parciales y modelos de red,E,32,5,nuclear,4,3,4862,4,6
+SE-390,SE-342,"Consistencia, disponibilidad y particiones",E,32,6,nuclear,4,4,5763,4,4
+SE-391,SE-343,"Consenso, elección y coordinación",E,32,7,nuclear,4,4,6083,2,2
+SE-392,SE-344,Idempotencia y procesamiento distribuido,E,32,8,nuclear,4,3,4993,5,9
+SE-393,SE-345,"Replicación, sharding y balanceo",E,32,9,nuclear,4,3,4956,6,4
+SE-394,SE-346,Caos controlado y pruebas de distribución,E,32,10,nuclear,4,3,4917,4,7
+SE-395,SE-347,Taller: reproducir una carrera y un fallo parcial,E,32,11,taller,6,3,4908,5,2
+SE-396,SE-348,Proyecto: servicio distribuido con degradación,E,32,12,proyecto,8,3,5273,4,3
+SE-397,SE-349,"IaaS, PaaS, SaaS y responsabilidad compartida",E,33,1,nuclear,4,3,5206,3,4
+SE-398,SE-350,"Máquinas virtuales, contenedores y aislamiento",E,33,2,nuclear,4,3,5016,2,4
+SE-399,SE-351,Orquestación y scheduling,E,33,3,nuclear,4,3,5275,2,2
+SE-400,SE-352,Serverless y ejecución gestionada,E,33,4,nuclear,4,3,5019,2,4
+SE-401,SE-353,"Redes, identidad y secretos en cloud",E,33,5,nuclear,4,4,6337,3,4
+SE-402,SE-354,Infraestructura como código y estado,E,33,6,nuclear,4,3,4834,2,3
+SE-403,SE-355,"Entornos, cuentas y separación de responsabilidades",E,33,7,nuclear,4,3,4781,2,3
+SE-404,SE-356,"Escalado, capacidad y costos",E,33,8,nuclear,4,4,6039,2,6
+SE-405,SE-357,"Multi-cloud, híbrido y portabilidad real",E,33,9,nuclear,4,3,4843,3,3
+SE-406,SE-358,Plataformas internas y golden paths,E,33,10,nuclear,4,3,5038,3,2
+SE-407,SE-359,Taller: desplegar y destruir un entorno seguro,E,33,11,taller,6,3,4870,4,2
+SE-408,SE-360,Proyecto: plataforma mínima reproducible,E,33,12,proyecto,8,3,5169,2,1
+SE-409,,Qué hace distinto a un producto SaaS,E,34,1,nuclear,4,3,5944,16,10
+SE-410,,Aislamiento multi-inquilino y vecino ruidoso,E,34,2,nuclear,4,3,5914,14,6
+SE-411,,"Alta, aprovisionamiento y configuración por cliente",E,34,3,nuclear,4,3,5675,12,5
+SE-412,,"Suscripciones, ciclos de facturación y dunning",E,34,4,nuclear,4,3,5472,9,8
+SE-413,,Medición de uso y facturación por consumo,E,34,5,nuclear,4,3,5352,13,6
+SE-414,,"Planes, derechos de uso y banderas de funcionalidad",E,34,6,nuclear,4,3,5399,7,7
+SE-415,,"Precios, empaquetado y límites por plan",E,34,7,nuclear,4,3,5624,10,5
+SE-416,,Marketplaces y plataformas de dos lados,E,34,8,nuclear,4,3,5851,13,3
+SE-417,,"Pagos, idempotencia y conciliación",E,34,9,nuclear,4,3,5821,12,7
+SE-418,,"Comercio electrónico: carrito, inventario, pagos y devoluciones",E,34,10,nuclear,4,3,5386,8,3
+SE-419,,"SLA por nivel, soporte y operación del producto",E,34,11,nuclear,4,3,5441,9,3
+SE-420,,Taller y proyecto integrador: producto SaaS mínimo con evidencia,E,34,12,taller,6,3,4990,14,3
+SE-421,SE-361,Calidad por riesgo y propósito de las pruebas,F,35,1,nuclear,4,3,5341,3,9
+SE-422,SE-362,Pruebas unitarias y diseño testable,F,35,2,nuclear,4,3,4808,5,8
+SE-423,SE-363,"Integración, componentes y contratos",F,35,3,nuclear,4,3,4703,5,7
+SE-424,SE-364,"End-to-end, aceptación y recorridos críticos",F,35,4,nuclear,4,3,4777,5,3
+SE-425,SE-365,Pruebas basadas en propiedades y modelos,F,35,5,nuclear,4,3,4779,5,6
+SE-426,SE-366,"Mutación, fuzzing y generación de casos",F,35,6,nuclear,4,3,4966,3,7
+SE-427,SE-367,"Dobles, virtualización y entornos de prueba",F,35,7,nuclear,4,3,5043,3,6
+SE-428,SE-368,Datos deterministas y gestión de fixtures,F,35,8,nuclear,4,3,4857,4,6
+SE-429,SE-369,Pruebas exploratorias y sesiones,F,35,9,nuclear,4,3,5041,6,1
+SE-430,SE-370,"Flakiness, diagnóstico y mantenimiento",F,35,10,nuclear,4,3,5232,3,5
+SE-431,SE-371,Taller: demostrar que una prueba detecta defectos,F,35,11,taller,6,3,4970,8,5
+SE-432,SE-372,Proyecto: estrategia ejecutable por riesgo,F,35,12,proyecto,8,3,5006,6,3
+SE-433,SE-373,Modelos de calidad y atributos medibles,F,36,1,nuclear,4,3,5660,3,13
+SE-434,SE-374,"Revisión, análisis estático y quality gates",F,36,2,nuclear,4,3,5590,3,4
+SE-435,SE-375,"Carga, estrés, picos y endurance",F,36,3,nuclear,4,3,5633,4,7
+SE-436,SE-376,"Latencia, throughput, saturación y capacidad",F,36,4,nuclear,4,3,5540,3,18
+SE-437,SE-377,"Perfiles, benchmarks y errores de medición",F,36,5,nuclear,4,3,5502,2,8
+SE-438,SE-378,"Timeouts, retries, backoff y jitter",F,36,6,nuclear,4,3,5598,2,9
+SE-439,SE-379,"Circuit breakers, bulkheads y degradación",F,36,7,nuclear,4,3,5554,3,11
+SE-440,SE-380,"Disponibilidad, durabilidad y recuperación",F,36,8,nuclear,4,3,5872,5,11
+SE-441,SE-381,"Compatibilidad, portabilidad e interoperabilidad",F,36,9,nuclear,4,3,5512,4,3
+SE-442,SE-382,Calidad de experiencia y presupuestos,F,36,10,nuclear,4,3,5716,2,3
+SE-443,SE-383,Taller: someter un sistema a presión controlada,F,36,11,taller,6,3,5578,8,5
+SE-444,SE-384,Proyecto: informe reproducible de calidad,F,36,12,proyecto,8,3,5869,10,5
+SE-445,SE-565,"Riesgo, peligro y seguridad funcional: HARA, FMEA, FTA y STPA",F,37,1,nuclear,4,3,5122,13,11
+SE-446,SE-566,IEC 61508 y niveles de integridad de seguridad,F,37,2,nuclear,4,3,4770,5,4
+SE-447,SE-567,Automoción: ISO 26262 y niveles ASIL,F,37,3,nuclear,4,3,4362,6,3
+SE-448,SE-568,"Aviación: DO-178C, DO-254 y ARP4754",F,37,4,nuclear,4,3,4224,7,5
+SE-449,SE-569,Dispositivos médicos: IEC 62304,F,37,5,nuclear,4,3,4288,5,6
+SE-450,SE-570,Casos de seguridad y trazabilidad,F,37,6,nuclear,4,3,4016,8,5
+SE-451,SE-571,RTOS y planificación de tiempo real,F,37,7,nuclear,4,3,4559,5,5
+SE-452,SE-572,Codificación segura: MISRA y CERT,F,37,8,nuclear,4,3,4362,6,4
+SE-453,SE-573,"Verificación formal y model checking: TLA+, SPARK y Alloy",F,37,9,nuclear,4,3,4262,5,4
+SE-454,SE-574,"Verificación y cobertura: MC/DC, HIL y SIL",F,37,10,nuclear,4,3,4419,7,5
+SE-455,SE-575,Taller: analizar un fallo real frente a las normas,F,37,11,taller,6,3,4649,11,3
+SE-456,SE-576,Proyecto: paquete de aseguramiento de un controlador,F,37,12,proyecto,8,3,4175,12,3
+SE-457,SE-385,Principios de seguridad y modelos de amenaza,F,38,1,nuclear,4,3,5758,4,11
+SE-458,SE-386,"Identidad, autenticación y sesiones",F,38,2,nuclear,4,4,6730,3,7
+SE-459,SE-387,"Autorización, recursos y mínimo privilegio",F,38,3,nuclear,4,3,5022,3,12
+SE-460,SE-388,"Validación, codificación y clases de inyección",F,38,4,nuclear,4,3,5384,4,6
+SE-461,SE-389,Criptografía aplicada y gestión de claves,F,38,5,nuclear,4,3,5367,3,8
+SE-462,SE-390,"Secretos, configuración y separación de ambientes",F,38,6,nuclear,4,3,5169,3,7
+SE-463,SE-391,Privacidad por diseño y minimización,F,38,7,nuclear,4,3,5172,2,15
+SE-464,SE-392,"Secure SDLC, abuso y pruebas negativas",F,38,8,nuclear,4,3,5061,5,7
+SE-465,SE-393,"Vulnerabilidades, divulgación y respuesta",F,38,9,nuclear,4,3,5259,3,3
+SE-466,SE-394,"Cumplimiento, evidencia y límites legales",F,38,10,nuclear,4,3,5191,4,7
+SE-467,SE-395,Taller: explotar y reparar un control aparente,F,38,11,taller,6,3,5285,8,3
+SE-468,SE-396,Proyecto: producto con seguridad verificable,F,38,12,proyecto,8,3,2992,11,1
+SE-469,SE-397,Build reproducible y hermético,F,39,1,nuclear,4,3,4976,2,9
+SE-470,SE-398,"Artefactos, repositorios y promoción",F,39,2,nuclear,4,3,4626,4,4
+SE-471,SE-399,"Dependencias directas, transitivas y vendorización",F,39,3,nuclear,4,3,4696,3,4
+SE-472,SE-400,"SBOM, procedencia y atestaciones",F,39,4,nuclear,4,3,4737,4,9
+SE-473,SE-401,"Firmas, checksums y verificación",F,39,5,nuclear,4,3,4866,2,10
+SE-474,SE-402,"Versionado, compatibilidad y changelog",F,39,6,nuclear,4,3,4845,2,5
+SE-475,SE-403,Feature flags y entrega progresiva,F,39,7,nuclear,4,3,4745,2,4
+SE-476,SE-404,"Canary, blue-green y rollback",F,39,8,nuclear,4,3,4963,2,4
+SE-477,SE-405,"Instaladores, paquetes y actualizaciones",F,39,9,nuclear,4,3,4935,3,2
+SE-478,SE-406,Riesgos de CI y dependencias comprometidas,F,39,10,nuclear,4,3,5319,3,2
+SE-479,SE-407,Taller: verificar la procedencia de un release,F,39,11,taller,6,3,4889,8,2
+SE-480,SE-408,Proyecto: release firmado y recuperable,F,39,12,proyecto,8,3,5099,3,3
+SE-481,SE-409,Integración continua y feedback temprano,F,40,1,nuclear,4,3,5698,3,3
+SE-482,SE-410,"Pipelines, jobs, matrices y cachés",F,40,2,nuclear,4,3,5366,3,5
+SE-483,SE-411,"Tests, seguridad y políticas como gates",F,40,3,nuclear,4,3,5166,3,8
+SE-484,SE-412,Credenciales efímeras y OIDC,F,40,4,nuclear,4,3,5218,2,6
+SE-485,SE-413,Entrega y despliegue continuos,F,40,5,nuclear,4,3,5028,3,8
+SE-486,SE-414,Infraestructura como código en pipeline,F,40,6,nuclear,4,3,5121,3,3
+SE-487,SE-415,GitOps y reconciliación,F,40,7,nuclear,4,3,5113,3,3
+SE-488,SE-416,Entornos preview y datos seguros,F,40,8,nuclear,4,3,5259,3,5
+SE-489,SE-417,Developer portals y capacidades de plataforma,F,40,9,nuclear,4,3,5141,3,3
+SE-490,SE-418,Métricas DORA y mejora sin gaming,F,40,10,nuclear,4,3,5409,3,3
+SE-491,SE-419,Taller: endurecer un pipeline vulnerable,F,40,11,taller,6,3,5288,5,3
+SE-492,SE-420,Proyecto: camino a producción con rollback,F,40,12,proyecto,8,3,5594,11,8
+SE-493,SE-421,"Señales, eventos y observabilidad útil",G,41,1,nuclear,4,3,5411,6,14
+SE-494,SE-422,Logs estructurados y correlación,G,41,2,nuclear,4,3,5208,3,4
+SE-495,SE-423,"Métricas, dimensiones y cardinalidad",G,41,3,nuclear,4,3,4828,4,6
+SE-496,SE-424,Trazas distribuidas y contexto,G,41,4,nuclear,4,3,4974,5,8
+SE-497,SE-425,"SLI, SLO, SLA y presupuestos de error",G,41,5,nuclear,4,3,4984,5,16
+SE-498,SE-426,Alertas accionables y fatiga,G,41,6,nuclear,4,3,4995,2,12
+SE-499,SE-427,"Runbooks, on-call y escalamiento",G,41,7,nuclear,4,3,5095,2,9
+SE-500,SE-428,Gestión de incidentes y comunicación,G,41,8,nuclear,4,3,4955,5,8
+SE-501,SE-429,Postmortems sin culpa y aprendizaje,G,41,9,nuclear,4,3,4989,3,7
+SE-502,SE-430,"Continuidad, disaster recovery y ejercicios",G,41,10,nuclear,4,3,5470,7,7
+SE-503,SE-431,Taller: diagnosticar con telemetría incompleta,G,41,11,taller,6,3,5174,10,5
+SE-504,SE-432,Proyecto: operación observable y recuperable,G,41,12,proyecto,8,3,5591,12,7
+SE-505,,Principios de la ingeniería del caos: estado estable e hipótesis,G,42,1,nuclear,4,3,5239,9,8
+SE-506,,Diseñar experimentos de fallo: alcance y radio de impacto,G,42,2,nuclear,4,3,5157,8,10
+SE-507,,"Inyección de fallos de red, latencia y dependencias",G,42,3,nuclear,4,3,5945,12,9
+SE-508,,"Fallos de recursos e infraestructura: CPU, memoria, disco y nodos",G,42,4,nuclear,4,3,5188,11,6
+SE-509,,Caos en Kubernetes y en plataformas cloud,G,42,5,nuclear,4,3,6038,9,6
+SE-510,,"Fallos de datos y de estado: réplicas, particiones y corrupción",G,42,6,nuclear,4,3,5299,11,2
+SE-511,,Game days y ejercicios de respuesta a incidentes,G,42,7,nuclear,4,3,4983,9,5
+SE-512,,Caos continuo: automatización en CI/CD y en producción,G,42,8,nuclear,4,3,5361,11,9
+SE-513,,"Seguridad y gobernanza de los experimentos: abortar, autorizar y registrar",G,42,9,nuclear,4,3,5057,8,7
+SE-514,,"Aprender de los experimentos: hallazgos, métricas y mejora",G,42,10,nuclear,4,3,5084,8,3
+SE-515,,Taller: ejecutar un experimento de caos acotado con criterio de aborto,G,42,11,taller,6,3,5767,10,8
+SE-516,,Proyecto: programa de caos de un servicio con evidencia y remediación,G,42,12,proyecto,8,3,5147,12,4
+SE-517,SE-433,"Mantenimiento correctivo, adaptativo y perfectivo",G,43,1,nuclear,4,3,5827,3,3
+SE-518,SE-434,Arqueología de código y recuperación de conocimiento,G,43,2,nuclear,4,3,5609,4,3
+SE-519,SE-435,Pruebas de caracterización y seams,G,43,3,nuclear,4,3,5668,3,8
+SE-520,SE-436,Dependencias obsoletas y riesgo acumulado,G,43,4,nuclear,4,3,5342,3,5
+SE-521,SE-437,"Strangler, branch by abstraction y anticorruption",G,43,5,nuclear,4,3,5635,5,5
+SE-522,SE-438,"Migraciones de runtime, lenguaje y framework",G,43,6,nuclear,4,3,5657,4,3
+SE-523,SE-439,Migraciones de datos sin interrupción,G,43,7,nuclear,4,3,5377,4,9
+SE-524,SE-440,"Compatibilidad, coexistencia y doble escritura",G,43,8,nuclear,4,3,5624,3,6
+SE-525,SE-441,"Retiro, archivado y disposición de sistemas",G,43,9,nuclear,4,3,5697,3,6
+SE-526,SE-442,Economía de reescribir frente a evolucionar,G,43,10,nuclear,4,3,5441,4,3
+SE-527,SE-443,Taller: estabilizar antes de modernizar,G,43,11,taller,6,3,5548,6,3
+SE-528,SE-444,Proyecto: migración incremental reversible,G,43,12,proyecto,8,3,5489,5,4
+SE-529,SE-445,Liderazgo técnico sin autoridad formal,G,44,1,nuclear,4,3,5609,3,3
+SE-530,SE-446,Diseño de equipos y ownership,G,44,2,nuclear,4,3,5308,3,3
+SE-531,SE-447,"Comunicación, facilitación y conflicto",G,44,3,nuclear,4,3,5174,3,5
+SE-532,SE-448,"Mentoría, feedback y crecimiento",G,44,4,nuclear,4,3,5108,3,4
+SE-533,SE-449,Estimación organizacional y compromisos,G,44,5,nuclear,4,3,5132,3,4
+SE-534,SE-450,Gestión de riesgos y decisiones ejecutivas,G,44,6,nuclear,4,3,5259,3,4
+SE-535,SE-451,"Compras, proveedores y evaluación técnica",G,44,7,nuclear,4,3,5348,3,4
+SE-536,SE-452,"Propiedad intelectual, contratos y ética",G,44,8,nuclear,4,3,5827,3,2
+SE-537,SE-453,Economía del software y costo total,G,44,9,nuclear,4,3,5648,5,6
+SE-538,SE-454,"Portafolio, entrevistas y defensa profesional",G,44,10,nuclear,4,3,5436,5,4
+SE-539,SE-455,Taller: conducir una revisión de decisión difícil,G,44,11,taller,6,3,5481,6,2
+SE-540,SE-456,Proyecto: dossier profesional defendible,G,44,12,proyecto,8,3,5424,8,5
+SE-541,SE-481,Mapa de metodologías: qué decide cada una y cómo elegir,H,45,1,nuclear,4,3,5606,4,7
+SE-542,SE-482,TDD: ciclo rojo-verde-refactor y diseño emergente,H,45,2,nuclear,4,3,4624,2,7
+SE-543,SE-483,"TDD en la práctica: escuelas de Londres y clásica, y sus límites",H,45,3,nuclear,4,3,4447,3,2
+SE-544,SE-484,"BDD: ejemplos, conversación y lenguaje compartido",H,45,4,nuclear,4,3,4477,6,4
+SE-545,SE-485,ATDD y Specification by Example: aceptación ejecutable,H,45,5,nuclear,4,3,4164,6,5
+SE-546,SE-486,DDD como lenguaje ubicuo y contexto para agentes,H,45,6,nuclear,4,3,4156,3,3
+SE-547,SE-487,Diseño por contrato y pruebas de contrato como oráculo,H,45,7,nuclear,4,3,4116,3,8
+SE-548,SE-488,"SDD: spec-first, spec-anchored y spec-as-source",H,45,8,nuclear,4,3,4414,6,5
+SE-549,SE-489,EDD: evaluaciones como especificación y puerta de release,H,45,9,nuclear,4,3,4589,3,7
+SE-550,SE-490,ODD: desarrollo orgánico y su contraste con SDD,H,45,10,nuclear,4,3,4368,7,3
+SE-551,SE-491,Taller: un mismo cambio con cinco metodologías,H,45,11,taller,6,3,4024,9,8
+SE-552,SE-492,Proyecto: política metodológica de equipo con evidencia,H,45,12,proyecto,8,3,4246,10,9
+SE-553,SE-457,Capacidades y límites de los modelos generativos,H,46,1,nuclear,4,3,6086,4,7
+SE-554,SE-458,"Prompting, instrucciones y criterios de salida",H,46,2,nuclear,4,3,5426,4,4
+SE-555,SE-459,"Contexto, archivos, memoria y recuperación",H,46,3,nuclear,4,3,5362,4,6
+SE-556,SE-460,"Autocompletado, chat, edición y generación",H,46,4,nuclear,4,3,5436,7,7
+SE-557,SE-461,"Prototipado, scaffolding y exploración de alternativas",H,46,5,nuclear,4,3,5267,4,3
+SE-558,SE-462,"Generación de pruebas, documentación y migraciones",H,46,6,nuclear,4,3,5509,5,5
+SE-559,SE-463,"Revisión, refactorización y explicación asistidas",H,46,7,nuclear,4,3,5500,5,4
+SE-560,SE-464,Context engineering y reducción de ambigüedad,H,46,8,nuclear,4,3,5208,5,5
+SE-561,SE-465,"Evals de exactitud, utilidad, costo y latencia",H,46,9,nuclear,4,3,5596,5,9
+SE-562,SE-466,"Privacidad, propiedad intelectual y código inseguro",H,46,10,nuclear,4,4,7466,7,10
+SE-563,SE-467,"Taller: comparar flujos manual, asistido y automatizado",H,46,11,taller,6,3,5645,3,5
+SE-564,SE-468,Proyecto: cambio real con trazabilidad y revisión humana,H,46,12,proyecto,8,3,6077,13,3
+SE-565,SE-469,De la intención a la especificación durable,H,47,1,nuclear,4,3,6544,3,6
+SE-566,SE-470,"Constitución, specify, clarify, plan y tasks",H,47,2,nuclear,4,3,5876,3,4
+SE-567,SE-471,"Implementación, análisis y convergencia contra SPEC",H,47,3,nuclear,4,3,5673,3,5
+SE-568,SE-472,"Greenfield, brownfield, bug fixing e idea assessment",H,47,4,nuclear,4,3,5961,4,5
+SE-569,SE-473,"Agentes, herramientas, permisos y límites de autoridad",H,47,5,nuclear,4,3,5790,3,7
+SE-570,SE-474,"Skills, plugins, hooks y entornos aislados",H,47,6,nuclear,4,3,6421,2,3
+SE-571,SE-475,"MCP, recursos, prompts, tools y confianza",H,47,7,nuclear,4,3,6526,3,3
+SE-572,SE-476,"Delegación, subagentes y sistemas multiagente",H,47,8,nuclear,4,4,6250,3,4
+SE-573,SE-477,"Human-in-the-loop, aprobación y acciones reversibles",H,47,9,nuclear,4,3,6050,2,7
+SE-574,SE-478,"Seguridad agentic, prompt injection y auditoría",H,47,10,nuclear,4,3,6310,4,4
+SE-575,SE-479,"Taller: detener, recuperar y evaluar un agente",H,47,11,taller,6,3,6571,3,2
+SE-576,SE-480,Proyecto final: producto operable construido desde SPEC,H,47,12,proyecto,8,3,6442,11,2
+SE-577,SE-493,"Anatomía de un harness: modelo, contexto, herramientas y bucles",H,48,1,nuclear,4,3,4179,8,11
+SE-578,SE-494,Instrucciones de repositorio y cumplimiento determinista,H,48,2,nuclear,4,3,3816,4,6
+SE-579,SE-495,"Herramientas, permisos y superficies de acción",H,48,3,nuclear,4,3,3635,6,8
+SE-580,SE-496,"Gestión de contexto, resets y handoffs",H,48,4,nuclear,4,3,3799,5,3
+SE-581,SE-497,Loops de agentes y criterios de parada,H,48,5,nuclear,4,3,3607,9,4
+SE-582,SE-498,"Sandboxes, reversibilidad y control de daño",H,48,6,nuclear,4,3,3567,4,7
+SE-583,SE-499,"Verificación, gates y menú único de validación",H,48,7,nuclear,4,3,3665,10,8
+SE-584,SE-500,Multiagente y coordinación dentro del harness,H,48,8,nuclear,4,3,3583,7,4
+SE-585,SE-501,Observabilidad y evals del propio harness,H,48,9,nuclear,4,3,3767,6,6
+SE-586,SE-502,"AI-DLC, gobierno y vibe coding frente a agentic engineering",H,48,10,nuclear,4,3,3867,8,5
+SE-587,SE-503,Taller: diagnosticar el fallo de un harness,H,48,11,taller,6,3,3554,5,7
+SE-588,SE-504,Proyecto: harness mínimo gobernado y evaluado,H,48,12,proyecto,8,3,3700,11,10
+SE-589,SE-505,Workflows frente a agentes: cuándo no usar un agente,H,49,1,nuclear,4,3,4847,9,6
+SE-590,SE-506,"Encadenado, enrutamiento y paralelización",H,49,2,nuclear,4,3,4111,7,4
+SE-591,SE-507,Orquestador-trabajadores y evaluador-optimizador,H,49,3,nuclear,4,3,4019,5,2
+SE-592,SE-508,"ReAct, plan-and-execute y reflexión",H,49,4,nuclear,4,3,4028,6,7
+SE-593,SE-509,Memoria y gestión de estado de agentes,H,49,5,nuclear,4,3,3992,4,6
+SE-594,SE-510,"Embeddings, recuperación y agentic RAG",H,49,6,nuclear,4,3,4105,5,6
+SE-595,SE-511,Interoperabilidad entre agentes: MCP y A2A,H,49,7,nuclear,4,3,4200,4,4
+SE-596,SE-512,"Ejecución durable, reintentos e idempotencia",H,49,8,nuclear,4,3,4370,4,11
+SE-597,SE-513,Evals y LLMOps de sistemas con LLM,H,49,9,nuclear,4,4,5260,5,12
+SE-598,SE-514,"Costo, latencia y seguridad en sistemas con LLM",H,49,10,nuclear,4,3,4523,7,13
+SE-599,SE-515,Taller: elegir y degradar un patrón agéntico,H,49,11,taller,6,3,4025,8,3
+SE-600,SE-516,Proyecto: sistema con LLM evaluado y operable,H,49,12,proyecto,8,3,4155,12,7
+SE-601,SE-553,Ciclo de vida de ML y por qué falla en producción,H,50,1,nuclear,4,3,5074,9,5
+SE-602,SE-554,"Datos de entrenamiento, etiquetas y feature stores",H,50,2,nuclear,4,3,5310,8,7
+SE-603,SE-555,Experimentos y entrenamiento reproducible,H,50,3,nuclear,4,3,4740,8,7
+SE-604,SE-556,"Evaluación, sesgos y validación de modelos",H,50,4,nuclear,4,3,5157,7,8
+SE-605,SE-557,"Ajuste fino, adaptación y costo",H,50,5,nuclear,4,3,4899,13,4
+SE-606,SE-558,"Servir modelos: latencia, lotes y GPU",H,50,6,nuclear,4,3,5065,14,4
+SE-607,SE-559,"Despliegue seguro de modelos: shadow, canary y rollback",H,50,7,nuclear,4,3,5144,14,8
+SE-608,SE-560,"Monitoreo, deriva y reentrenamiento",H,50,8,nuclear,4,3,5331,13,8
+SE-609,SE-561,Seguridad y robustez de sistemas de ML,H,50,9,nuclear,4,3,5458,16,7
+SE-610,SE-562,"Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF",H,50,10,nuclear,4,3,6274,16,7
+SE-611,SE-563,Taller: degradar y recuperar un modelo,H,50,11,taller,6,3,5052,14,4
+SE-612,SE-564,Proyecto: sistema de ML operable con evidencia,H,50,12,proyecto,8,3,4755,17,3
+SE-613,,Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades,E,51,1,nuclear,4,3,3650,1,7
+SE-614,,"Estrategia, capacidades y cadena de valor",E,51,2,nuclear,4,3,3131,3,7
+SE-615,,"TOGAF: ADM, repositorio, bloques de arquitectura y contratos",E,51,3,nuclear,4,3,3164,3,3
+SE-616,,"Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM",E,51,4,nuclear,4,3,3128,4,3
+SE-617,,C4 y UML: del contexto al despliegue,E,51,5,nuclear,4,3,2994,3,3
+SE-618,,BPMN y DMN: procesos y decisiones ejecutables,E,51,6,nuclear,4,3,3071,5,3
+SE-619,,ArchiMate y la comparación de notaciones,E,51,7,nuclear,4,3,3173,4,5
+SE-620,,"AS-IS, TO-BE, brechas y arquitecturas de transición",E,51,8,nuclear,4,3,3008,5,4
+SE-621,,"Decisión arquitectónica: matriz ponderada, sensibilidad y ADR",E,51,9,nuclear,4,3,3206,2,4
+SE-622,,"Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar",E,51,10,nuclear,4,3,3076,4,2
+SE-623,,Taller: evaluar una institución de punta a punta,E,51,11,taller,6,3,2752,6,2
+SE-624,,Proyecto: dossier de arquitectura empresarial trazable,E,51,12,proyecto,8,3,2827,4,1

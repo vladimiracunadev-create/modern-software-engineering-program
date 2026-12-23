@@ -1,0 +1,111 @@
+# ADR-009 — Modularización curricular, numeración local y evolución independiente de bloques
+
+- Estado: **propuesta** del 2026-12-23. No se acepta hasta que las fases 4 a 13 pasen en la rama
+  `reestructuracion-curricular` y una persona la apruebe; mientras tanto `main` conserva `SE-NNN`.
+- Sustituye parcialmente, **cuando se acepte**, a [ADR-007](ADR-007-pedagogical-renumbering-and-new-parts.md) en lo que
+  fija la identidad de una clase por su número global (`new = 12 * parte + posición`) y la forma «12 clases por parte».
+  Conserva de ADR-007 el orden pedagógico vigente, las Partes 34 y 42 reservadas y el mapa histórico `docs/ID-MIGRATION.*`.
+  Conserva de [ADR-008](ADR-008-enterprise-solutions-and-statistical-architecture-expansion.md) la planificación de la Parte 52,
+  las 14 guías de arquitectura y la profundización por bloques; solo cambian sus identificadores.
+- Evidencia: [`docs/migracion-curricular/`](../migracion-curricular/) (inventario, auditoría y mapa en simulación,
+  generados por `scripts/audit_curriculum.py` y `scripts/curriculum_migration_map.py`).
+
+## Contexto y problema original
+
+Cada clase se identifica con un número global consecutivo (`SE-001` a `SE-624`) y su bloque se deduce con aritmética
+(`parte = (n - 1) // 12`). La auditoría de fase 0 midió el costo de esa decisión:
+
+- 14 scripts y pruebas derivan parte o posición con aritmética sobre el total fijo, y 11 archivos reconocen solo `SE-NNN`.
+- Insertar una clase al principio de un bloque obliga a renumerar todas las siguientes y a reescribir cientos de miles de
+  referencias (`site/` 124.832 ocurrencias, `glosario/` 45.069, `classes/` 15.352, `content/` 12.162, `roles/` 4.819, `docs/` 4.166).
+- La numeración ya cambió una vez (ADR-007) y **312 identificadores de la época anterior designan hoy otra clase**: un mismo texto
+  `SE-577` fue «WebAssembly y WASI» y hoy es «Anatomía de un harness». El identificador no basta sin su versión.
+- «Exactamente 12 clases por parte» es una regla del generador, no una necesidad pedagógica: la Parte 34 ya tiene 11 clases
+  nucleares más un taller que une taller y proyecto.
+
+## Arquitectura anterior
+
+Programa → 52 partes de 12 clases → clase `SE-NNN`. La posición, el bloque y la identidad coinciden en un solo número.
+
+## Arquitectura nueva
+
+Programa → etapa (A–H) → **bloque** (la parte actual, conservando nombre y carpeta) → clase → secciones, recursos,
+laboratorios, evaluaciones y evidencias. Cada bloque tiene su propia numeración y cualquier cantidad justificada de clases.
+
+### Modelo de identidad
+
+| Campo | Qué es | ¿Cambia? |
+|---|---|---|
+| `uid` | `cls-` + 12 hex. Identidad permanente de la clase | **nunca** |
+| `new_id` / `display_code` | `SE-P<bloque>-C<n>`, p. ej. `SE-P01-C003`. Número visible dentro del bloque | si se reordena |
+| `block_id`, `stage_id` | pertenencia, consultada en el manifiesto, no calculada | si se traslada |
+| `position` | orden pedagógico en el bloque (separado del número visible) | si se reordena |
+| `legacy_ids` | alias con versión: `v3` (ADR-007) y `v2` (anterior) | solo se agregan |
+| `canonical_path`, `legacy_paths` | ruta vigente y rutas que redirigen | la vigente puede cambiar |
+| `status`, `content_version` | desarrollada, planificada, en revisión; versión del contenido | sí |
+
+El UID se asigna una vez (`sha256(espacio de nombres + id v3)`, 12 hex) y desde entonces se **lee** del manifiesto, nunca se
+recalcula; un mapa existente tiene prioridad sobre la fórmula. Las referencias internas persistentes (prerrequisitos, roles,
+glosario, matrices) deben usar el UID o el resolvedor central, no el número visible.
+
+### Modelo de ordenamiento
+
+El manifiesto lista las clases de cada bloque en orden; `position` y el número visible se derivan de esa lista. Insertar una
+clase al principio de un bloque cambia los números visibles **solo de ese bloque** (y sus alias quedan registrados); los demás
+bloques, sus UID y sus rutas permanentes no cambian. Los totales (clases, horas, desarrolladas, planificadas) se calculan.
+
+### Modelo de migración
+
+1. Etiqueta Git de respaldo `pre-reestructuracion-2026-12-23` y rama `reestructuracion-curricular`; `main` no cambia hasta el final.
+2. Mapa en simulación (hecho en fase 3): UID, identificador nuevo, bloque, posición, rutas, URL, motivo y estado por clase, con
+   detección de colisiones (UID, identificador, ruta y URL repetidos: ninguno).
+3. Migración de fuentes y generadores detrás de un **resolvedor central** de referencias que acepta `SE-NNN` (v3), identificadores v2
+   con su versión, `SE-P..-C...` y UID.
+4. Redirecciones: cada URL histórica sigue respondiendo. Si un alias v2 coincide con otra clase v3 (los 312 casos), la página
+   muestra ambas opciones con su época en lugar de elegir una.
+5. Comprobación de contenido: el texto, las figuras y los experimentos de cada clase se comparan antes y después de migrar.
+
+### Compatibilidad histórica
+
+`docs/ID-MIGRATION.*` y `site/legacy/` no se sobrescriben. Los releases de PDF y de apps ya publicados conservan sus
+identificadores `SE-NNN`; el PDF y las apps se regeneran con el nuevo modelo solo después de verificarlos, y no antes.
+
+## Alternativas consideradas
+
+- **Mantener `SE-NNN` y reservar rangos por bloque** (p. ej. 1000 por bloque): evita renumerar, pero conserva una identidad
+  derivable de un total y obliga a decidir hoy el tamaño máximo de cada bloque.
+- **Solo UID opacos, sin número visible**: máxima estabilidad, pero ilegible para quien cita una clase.
+- **Identificador jerárquico sin UID** (modelo de Psicología): legible, pero cambia al reordenar, justo lo que se quiere evitar.
+- **Elegida**: identificador jerárquico legible **más** UID permanente, con alias versionados.
+
+## Reordenamiento pedagógico
+
+La auditoría de fase 1 marca candidatos, no decisiones: 58 prerrequisitos de clase apuntan a una clase posterior y 15 citas de
+parte apuntan a una parte posterior, concentrados en las Partes 23 (22), 30 (13), 34 (10) y 28 (8). Cada candidato se resuelve
+leyendo la clase: mover la clase, mover el prerrequisito, o declararlo prerrequisito externo. Ninguna clase se mueve sin
+justificación escrita en el mapa. Esta fase **no** reordena.
+
+## Consecuencias
+
+- Añadir clases a un bloque deja de exigir editar contadores y scripts fundamentales.
+- Se retiran los límites implícitos (45 partes, 540 clases, 12 por parte, `SE-NNN` único) de generadores, validadores y esquema.
+- Costo alto de migración: cambian rutas, URL, navegación, roles, glosario, PDF y apps; se hace por fases y con pruebas.
+
+## Riesgos y mitigación
+
+| Riesgo | Mitigación |
+|---|---|
+| Enlaces rotos al cambiar rutas | resolvedor central, redirecciones y validación de enlaces antes de publicar |
+| Ambigüedad entre épocas (312 alias reutilizados) | alias con versión y página de desambiguación |
+| Reemplazos globales de texto sin contexto | reescritura guiada por el resolvedor, con lista explícita de excepciones históricas |
+| Releases publicados quedan con ids antiguos | no se tocan; el mapa permite traducir |
+| Rama larga que diverge de `main` | integraciones frecuentes desde `main` y una sola fusión final con CI verde |
+
+## Estrategia de reversión
+
+Antes de la fusión: descartar la rama; `main` y la etiqueta `pre-reestructuracion-2026-12-23` no cambian. Después de la fusión:
+`git revert` del commit de fusión (no se reescribe historia) y regeneración desde las fuentes anteriores.
+
+## Qué no cambia
+
+Las clases, su contenido, las figuras, los experimentos, las licencias, los roles y las entradas del glosario se conservan.

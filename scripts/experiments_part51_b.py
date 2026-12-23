@@ -7,6 +7,7 @@ Los puntajes, los costos y las duraciones son supuestos del autor, no mediciones
 """
 from __future__ import annotations
 
+import math
 import sys
 
 import experiments_part51_lab as L
@@ -224,7 +225,7 @@ def e621():
     names = list(CRIT)
     for _ in range(n):
         draw = [rnd.gammavariate(CRIT[c] * 20, 1) for c in names]
-        s = sum(draw)
+        s = math.fsum(draw)
         w = {c: d / s for c, d in zip(names, draw)}
         sc = {o: {c: min(5, max(1, SCORE[o][c] + rnd.choice([-1, 0, 0, 1]))) for c in names} for o in SCORE}
         t = L.weighted(sc, w)
@@ -280,7 +281,7 @@ def e622():
         best = min(t, key=lambda k: t[k][0])
         print(f"A {years} años gana: {best} ({t[best][0]})")
     # el SaaS sube 8 % anual: costo acumulado a 5 años
-    saas = 60 + sum(118 * 1.08 ** i for i in range(5))
+    saas = 60 + math.fsum(118 * 1.08 ** i for i in range(5))
     print(f"SaaS con alza de 8 % anual: {es(saas, 0)} frente a {options['Comprar (SaaS)'][0]} con precio fijo")
 
 

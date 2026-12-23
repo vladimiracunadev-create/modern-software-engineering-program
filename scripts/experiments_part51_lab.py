@@ -6,6 +6,7 @@ para mostrar un método, no una medición de ninguna institución real.
 """
 from __future__ import annotations
 
+import math
 import random
 from itertools import combinations
 
@@ -101,8 +102,9 @@ def coverage() -> dict[str, list[str]]:
 
 # --------------------------------------------------------------------------- decisiones
 def weighted(scores: dict[str, dict[str, int]], weights: dict[str, float]) -> dict[str, float]:
-    total = sum(weights.values())
-    return {opt: sum(weights[c] * s[c] for c in weights) / total for opt, s in scores.items()}
+    # fsum: suma exacta e igual en todas las versiones de Python (sum() cambió de algoritmo en 3.12)
+    total = math.fsum(weights.values())
+    return {opt: math.fsum(weights[c] * s[c] for c in weights) / total for opt, s in scores.items()}
 
 
 def rng() -> random.Random:

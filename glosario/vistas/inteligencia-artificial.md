@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-Modelos, agentes, evaluación y operación de sistemas con IA. 232 conceptos.
+Modelos, agentes, evaluación y operación de sistemas con IA. 233 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 46 a 50 o el nombre contiene un término de IA. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -295,6 +295,7 @@ Criterio de pertenencia (determinista y reproducible): el concepto nace en los b
 ## V
 
 - [Validación por capas](../entradas/v/validacion-por-capas.md) — práctica o técnica · apoyo · [SE-P46-C002](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c002-prompting-instrucciones-y-criterios-de-salida/README.md). Secuencia de comprobaciones de coste creciente (forma, rango, coherencia, comportamiento).
+- [Variante defectuosa](../entradas/v/variante-defectuosa.md) — concepto · troncal · [SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md). Una variante defectuosa es una copia del código (o de un programa, de un manifiesto o de un producto) con un cambio pequeño introducido a propósito, cuyo objetivo…
 - [Ventana de contexto](../entradas/v/ventana-de-contexto.md) — concepto · apoyo · [SE-P46-C001](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c001-capacidades-y-limites-de-los-modelos-generativos/README.md). Cantidad máxima de tokens que el modelo considera en una misma interacción.
 - [Ventana de reversión limpia](../entradas/v/ventana-de-reversion-limpia.md) — concepto · apoyo · [SE-P46-C012](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c012-proyecto-cambio-real-con-trazabilidad-y-revision-humana/README.md). Periodo en que un cambio puede deshacerse sin conflictos.
 - [Veredicto de corrección](../entradas/v/veredicto-de-correccion.md) — concepto · apoyo · [SE-P47-C004](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c004-greenfield-brownfield-bug-fixing-e-idea-assessment/README.md). Resultado de la prueba de un arreglo: verificado, parcial o fallido.

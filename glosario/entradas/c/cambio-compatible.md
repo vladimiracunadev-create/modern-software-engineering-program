@@ -1,6 +1,6 @@
 # Cambio compatible
 
-[↑ Glosario](../../README.md) · [← Callbacks, promesas y corrutinas](./callbacks-promesas-y-corrutinas.md) · [Cambio de contrato →](./cambio-de-contrato.md)
+[↑ Glosario](../../README.md) · [← Cambio aditivo](./cambio-aditivo.md) · [Cambio de contrato →](./cambio-de-contrato.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -47,7 +47,7 @@ La compatibilidad se define frente a los consumidores conocidos y a la API decla
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Contrato de consumidor](./contrato-de-consumidor.md), [Contrato](./contrato.md), [Opción](../o/opcion.md), [Api y cli coherentes](../a/api-y-cli-coherentes.md), [Artefacto e instalación](../a/artefacto-e-instalacion.md), [Contrato dirigido por el consumidor](./contrato-dirigido-por-el-consumidor.md).
+- **Ver también:** [Contrato de consumidor](./contrato-de-consumidor.md), [Contrato](./contrato.md), [Opción](../o/opcion.md), [Api y cli coherentes](../a/api-y-cli-coherentes.md), [Artefacto e instalación](../a/artefacto-e-instalacion.md), [Cambio aditivo](./cambio-aditivo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -55,6 +55,7 @@ La compatibilidad se define frente a los consumidores conocidos y a la API decla
 **Se define o se desarrolla en:**
 
 - [SE-P09-C011 — Taller: empaquetar una capacidad reusable](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md) — [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md), Bibliotecas, paquetes, SDK y automatización.
+- [SE-P20-C015 — Versionado y retiro de APIs](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P35-C003 — Integración, componentes y contratos](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c003-integracion-componentes-y-contratos/README.md) — [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md), Estrategia y técnicas de prueba.
 
 **También se usa en** (9 clases más lo mencionan; las que más):
@@ -69,12 +70,12 @@ El programa no registra sinónimos ni traducciones distintas de la forma del tí
 
 Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su clase indica):
 
+- [Google AIP-180: Backwards compatibility](https://google.aip.dev/180) — cambios compatibles e incompatibles; autoridad: Google (guía de diseño).
 - [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) — Api pública, versiones, prereleases y compatibilidad declarada; autoridad: Semantic Versioning project.
 - [Python Packaging User Guide: Specifications](https://packaging.python.org/en/latest/specifications/) — Metadata, nombres, versiones, dependencias y artefactos de distribución; autoridad: Python Packaging Authority.
 - [pylock.toml Specification](https://packaging.python.org/en/latest/specifications/pylock-toml/) — Lock files para instalaciones reproducibles y selección por entorno; autoridad: Python Packaging Authority.
 - [Python Standard Library](https://docs.python.org/3/library/index.html) — Argparse, importlib.metadata, subprocess y apis de automatización; autoridad: Python Software Foundation.
-- [SPDX Specification 3.0](https://spdx.dev/use/specifications/) — Identificadores, sbom y procedencia legible por máquinas; autoridad: Linux Foundation.
 
 ---
 
-[↑ Glosario](../../README.md) · [← Callbacks, promesas y corrutinas](./callbacks-promesas-y-corrutinas.md) · [Cambio de contrato →](./cambio-de-contrato.md)
+[↑ Glosario](../../README.md) · [← Cambio aditivo](./cambio-aditivo.md) · [Cambio de contrato →](./cambio-de-contrato.md)

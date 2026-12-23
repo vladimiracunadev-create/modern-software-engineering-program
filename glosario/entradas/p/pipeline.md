@@ -1,6 +1,6 @@
 # Pipeline
 
-[↑ Glosario](../../README.md) · [← Pila y disciplina lifo](./pila-y-disciplina-lifo.md) · [Pivote →](./pivote.md)
+[↑ Glosario](../../README.md) · [← Pila y disciplina lifo](./pila-y-disciplina-lifo.md) · [Pirámide de pruebas →](./piramide-de-pruebas.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Pila y disciplina lifo](./pila-y-disciplina-lifo.md) · [Pivote →](./pivote.md)
+[↑ Glosario](../../README.md) · [← Pila y disciplina lifo](./pila-y-disciplina-lifo.md) · [Pirámide de pruebas →](./piramide-de-pruebas.md)

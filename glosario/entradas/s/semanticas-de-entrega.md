@@ -2,7 +2,7 @@
 
 [↑ Glosario](../../README.md) · [← Semántica antes que sintaxis](./semantica-antes-que-sintaxis.md) · [Semiabierto →](./semiabierto.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
 ## Definición
 
@@ -15,6 +15,8 @@ Explicación de la sección «Semánticas de entrega» de [SE-P31-C004 — Entre
 En [SE-P31-C004 — Entrega, orden, duplicación y semánticas](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md), el tema «Semánticas de entrega» importa porque elegir perder o duplicar es una decisión de negocio, no de transporte.
 
 En [SE-P32-C008 — Idempotencia y procesamiento distribuido](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/README.md), el tema «Semánticas de entrega» importa porque decide si un fallo produce duplicados o pérdidas.
+
+En [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md), el tema «Semántica de entrega» importa porque sin saber que es «al menos una vez», el receptor asume una sola.
 
 ## Cómo funciona
 
@@ -45,14 +47,15 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P31-C003](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c003-brokers-colas-topics-y-logs-distribuidos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [A lo sumo una vez](../a/a-lo-sumo-una-vez.md), [Al menos una vez](../a/al-menos-una-vez.md), [Clave de idempotencia](../c/clave-de-idempotencia.md), [Consumidor idempotente](../c/consumidor-idempotente.md), [Efecto único](../e/efecto-unico.md), [Guarda de versión](../g/guarda-de-version.md).
+- **Prerrequisito:** las clases previas [SE-P20-C006](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c006-idempotencia-reintentos-y-deduplicacion/README.md), [SE-P20-C007](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c007-jobs-colas-y-procesamiento-diferido/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [A lo sumo una vez](../a/a-lo-sumo-una-vez.md), [Al menos una vez](../a/al-menos-una-vez.md), [Cola de errores](../c/cola-de-errores.md), [Consumidor idempotente](../c/consumidor-idempotente.md), [Dispersión](../d/dispersion.md), [Emisor](../e/emisor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P20-C016 — Webhooks y eventos salientes](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P31-C004 — Entrega, orden, duplicación y semánticas](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 - [SE-P32-C008 — Idempotencia y procesamiento distribuido](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c008-idempotencia-y-procesamiento-distribuido/README.md) — [Parte 32](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md), Concurrencia y sistemas distribuidos.
 
@@ -62,7 +65,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Sinónimos y traducción
 
-El programa no registra sinónimos ni traducciones distintas de la forma del título.
+**Sinónimos, siglas y variantes que usa el programa:** «Semántica de entrega».
 
 ## Fuentes
 

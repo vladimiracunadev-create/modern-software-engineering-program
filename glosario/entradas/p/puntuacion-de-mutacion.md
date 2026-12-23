@@ -40,7 +40,7 @@ El módulo sintético de [SE-P35-C006](../../../classes/part-35-estrategia-y-tec
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P25-C006](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c006-code-smells-y-diagnostico-contextual/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Variante defectuosa](../v/variante-defectuosa.md), [Corpus](../c/corpus.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Red de pruebas](../r/red-de-pruebas.md), [Refactorización](../r/refactorizacion.md).
+- **Ver también:** [Defectos introducidos](../d/defectos-introducidos.md), [Corpus](../c/corpus.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md), [Red de pruebas](../r/red-de-pruebas.md), [Refactorización](../r/refactorizacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

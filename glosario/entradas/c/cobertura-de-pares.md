@@ -36,7 +36,7 @@ No cubre interacciones de tres o más factores, y los defectos de 3 factores del
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Al menos una vez](../a/al-menos-una-vez.md), [Combinación](./combinacion.md), [Conjunto](./conjunto.md), [Propiedad](../p/propiedad.md), [Característica de preferencia](./caracteristica-de-preferencia.md), [Diseño responsive](../d/diseno-responsive.md).
+- **Ver también:** [Al menos una vez](../a/al-menos-una-vez.md), [Combinación](./combinacion.md), [Conjunto](./conjunto.md), [Propiedad](../p/propiedad.md), [Característica de preferencia](./caracteristica-de-preferencia.md), [Defectos introducidos](../d/defectos-introducidos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

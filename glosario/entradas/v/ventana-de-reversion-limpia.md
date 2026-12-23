@@ -1,6 +1,6 @@
 # Ventana de reversión limpia
 
-[↑ Glosario](../../README.md) · [← Ventana de retención](./ventana-de-retencion.md) · [Verdad de referencia →](./verdad-de-referencia.md)
+[↑ Glosario](../../README.md) · [← Ventana de retención](./ventana-de-retencion.md) · [Ventana de tolerancia →](./ventana-de-tolerancia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ventana de retención](./ventana-de-retencion.md) · [Verdad de referencia →](./verdad-de-referencia.md)
+[↑ Glosario](../../README.md) · [← Ventana de retención](./ventana-de-retencion.md) · [Ventana de tolerancia →](./ventana-de-tolerancia.md)

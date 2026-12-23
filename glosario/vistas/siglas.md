@@ -6,7 +6,7 @@
 
 > **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
 
-127 siglas con el concepto o la expansión que les corresponde.
+128 siglas con el concepto o la expansión que les corresponde.
 
 Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «sigla», o una variante registrada está escrita en mayúsculas. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
@@ -93,6 +93,7 @@ Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «
 - **PDU** · [PDU](../entradas/p/pdu.md)
 - **PEP** — Punto de decisión (PDP) y de aplicación · [Punto de decisión (PDP) y de aplicación](../entradas/p/punto-de-decision-pdp-y-de-aplicacion.md)
 - **PID** · [PID](../entradas/p/pid.md)
+- **PKCE** · [PKCE](../entradas/p/pkce.md)
 - **PQC** — Criptografía poscuántica · [Criptografía poscuántica](../entradas/c/criptografia-poscuantica.md)
 - **PR-AUC** · [PR-AUC](../entradas/p/pr-auc.md)
 - **PSI** · [PSI](../entradas/p/psi.md)

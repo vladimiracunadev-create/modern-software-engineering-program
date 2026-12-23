@@ -5,8 +5,8 @@ incorporarse. No es un prompt ni un conjunto de instrucciones para agentes. Las 
 de contribución viven en `AGENTS.md`, `CONTRIBUTING.md` y
 `docs/PEDAGOGICAL-STANDARD.md`; aquí se describe el producto educativo.
 
-El programa vigente es de 624 posiciones de clase en 52 partes (ADR-007), todas
-desarrolladas (`SE-P00-C001`–`SE-P51-C012`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
+El programa vigente es de 629 posiciones de clase en 52 partes (ADR-007), todas
+desarrolladas (`SE-P00-C001`–`SE-P51-C012`, más la ampliación de bloques de ADR-009 que empezó con `SE-P20-C013`–`SE-P20-C017`; la Parte 51 se añadió por ADR-008 y la numeración local por bloque, por ADR-009). El número no es una cuota:
 cualquier ampliación debe resolver una brecha real y respetar la
 prioridad **calidad > profundidad > coherencia > cantidad**.
 
@@ -18,17 +18,17 @@ de verdad sobre el producto educativo y su secuencia.
 
 ## Estado verificable de partida
 
-- La arquitectura curricular define 8 etapas, 52 partes y 624 posiciones de clase, de
+- La arquitectura curricular define 8 etapas, 52 partes y 629 posiciones de clase, de
   `SE-P00-C001` a `SE-P51-C012`, en secuencia pedagógica (la inteligencia artificial al final). Qué
   partes están desarrolladas lo decide el contenido real (`content/part-NN/`), no este
   documento: el estado vigente y sus contadores se generan en [`STATUS.md`](STATUS.md) y
   `catalog.json` (ver
   [`docs/adr/ADR-005-publish-parts-40-44-from-content.md`](docs/adr/ADR-005-publish-parts-40-44-from-content.md)).
-- Al 2026-12-22 las 52 partes desarrolladas contienen 624 clases profundizadas con
+- Al 2026-12-22 las 52 partes desarrolladas contienen 629 clases profundizadas con
   explicación, práctica, figuras interpretadas, experimentos reproducibles, fuentes y
   navegación, con laboratorios ejecutables en las Partes 01–05 y experimentos reproducibles
   en las Partes 23, 26, 28, 30, 34, 37–39, 41–42 y 43–50; falta una revisión editorial humana
-  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 624
+  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 629
   posiciones; las Partes 34 y 42 (`SE-P34-C001`–`SE-P34-C012` y `SE-P42-C001`–`SE-P42-C012`) se incorporaron
   después de reservarlas por ADR-007; la Parte 51 (`SE-P51-C001`–`SE-P51-C012`) se añadió al final por
   ADR-008 sin renumerar nada.
@@ -181,7 +181,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 
 ## Fases de implementación
 
-1. **Consolidar la base:** preservar las 624 clases desarrolladas, eliminar metadatos editoriales
+1. **Consolidar la base:** preservar las 629 clases desarrolladas, eliminar metadatos editoriales
    que no enseñan, sincronizar índices y mantener validadores estructurales.
 2. **Profundizar por partes:** trabajar una parte completa, revisar cada tema anunciado,
    ejecutar sus prácticas y publicar contenido íntegro; un commit por parte.
@@ -233,7 +233,7 @@ personales y privacidad. Su registro canónico es
 [`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
 [`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,
 criterios de aceptación, límites, al menos cuatro figuras SVG interpretadas y fuentes verificables por anexo.
-No crea partes ni clases y no altera los conteos curriculares de 52 partes y 624 clases.
+No crea partes ni clases y no altera los conteos curriculares de 52 partes y 629 clases.
 
 ## Casos de estudio
 
@@ -268,7 +268,7 @@ Android, tar.gz y deb de Linux y dmg y zip de macOS, construidos con [`scripts/b
 
 ## Criterio de término del programa
 
-El programa no está terminado porque existan 624 posiciones o cualquier otra cifra. Está
+El programa no está terminado porque existan 629 posiciones o cualquier otra cifra. Está
 terminado cuando cada tema prometido se desarrolla, cada práctica relevante se puede
 reproducir, las fuentes respaldan afirmaciones, los proyectos integran el ciclo de vida,
 las rutas son transitables, el portal publica el contenido completo y las validaciones
@@ -288,5 +288,5 @@ Registrado el 2026-12-23, después de fusionar la numeración local por bloque. 
    (hoy todos los bloques tienen 12 clases por herencia, no por criterio pedagógico).
 2. **Rehacer los glosarios** a partir del estudio de los glosarios de los repositorios de Derecho y Psicología (solo lectura).
 3. **Figuras SVG** para el glosario y las vistas, el mapa de bloques, las rutas por rol y las comparaciones.
-4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (624 clases, 61 guías, 2807 conceptos).
+4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (629 clases, 61 guías, 2835 conceptos).
 5. **Revisión humana experta** de las 14 guías de arquitectura y de las 30 comparaciones.

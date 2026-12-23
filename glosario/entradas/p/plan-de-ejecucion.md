@@ -2,7 +2,7 @@
 
 [↑ Glosario](../../README.md) · [← Plan adaptativo](./plan-adaptativo.md) · [Plan de salida →](./plan-de-salida.md)
 
-> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
 ## Definición
 
@@ -37,14 +37,15 @@ Se crea un índice sobre `estado` en una tabla de entregas donde el 95 % de las 
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P29-C004](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c004-restricciones-invariantes-y-consistencia/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Motor](../m/motor.md), [Operación](../o/operacion.md), [Resolver](../r/resolver.md), [Secuencia](../s/secuencia.md), [Índice compuesto](../i/indice-compuesto.md), [N+1](../n/n-mas-1.md).
+- **Prerrequisito:** las clases previas [SE-P20-C002](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md), [SE-P20-C003](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c003-rpc-graphql-y-seleccion-de-interfaz/README.md) (sin término del glosario que lo sustituya).
+- **Ver también:** [Índice](../i/indice.md), [Motor](../m/motor.md), [Operación](../o/operacion.md), [Resolver](../r/resolver.md), [Cursor](../c/cursor.md), [Desempate](../d/desempate.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
 
 **Se define o se desarrolla en:**
 
+- [SE-P20-C014 — Paginación, filtros y diseño de consultas](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md) — [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md), Backend, APIs y procesamiento asíncrono.
 - [SE-P29-C005 — Consultas, índices y patrones de acceso](../../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c005-consultas-indices-y-patrones-de-acceso/README.md) — [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md), Datos, persistencia y recuperación.
 
 **También se usa en** (2 clases más lo mencionan; las que más):

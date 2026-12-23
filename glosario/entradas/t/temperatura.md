@@ -1,6 +1,6 @@
 # Temperatura
 
-[↑ Glosario](../../README.md) · [← Telemetría](./telemetria.md) · [Template Method →](./template-method.md)
+[↑ Glosario](../../README.md) · [← Telemetría de versión](./telemetria-de-version.md) · [Template Method →](./template-method.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -62,4 +62,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Telemetría](./telemetria.md) · [Template Method →](./template-method.md)
+[↑ Glosario](../../README.md) · [← Telemetría de versión](./telemetria-de-version.md) · [Template Method →](./template-method.md)

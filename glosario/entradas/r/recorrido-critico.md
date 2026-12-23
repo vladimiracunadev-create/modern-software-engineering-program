@@ -1,6 +1,6 @@
 # Recorrido crítico
 
-[↑ Glosario](../../README.md) · [← Reconstrucción independiente](./reconstruccion-independiente.md) · [Recorrido por saltos →](./recorrido-por-saltos.md)
+[↑ Glosario](../../README.md) · [← Reconstrucción independiente](./reconstruccion-independiente.md) · [Recorrido de tabla →](./recorrido-de-tabla.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 35](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reconstrucción independiente](./reconstruccion-independiente.md) · [Recorrido por saltos →](./recorrido-por-saltos.md)
+[↑ Glosario](../../README.md) · [← Reconstrucción independiente](./reconstruccion-independiente.md) · [Recorrido de tabla →](./recorrido-de-tabla.md)

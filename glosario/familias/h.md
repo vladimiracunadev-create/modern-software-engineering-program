@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← Operación, evolución y liderazgo](g.md) · [Rutas por rol →](r.md)
 
-282 conceptos cuya primera aparición está en las partes de la etapa H. Cada sección es una parte; los conceptos troncales van primero.
+283 conceptos cuya primera aparición está en las partes de la etapa H. Cada sección es una parte; los conceptos troncales van primero.
 
 ## Parte 45 — Metodologías de desarrollo: de TDD a ODD
 
@@ -113,8 +113,9 @@
 
 ## Parte 47 — SPEC, agentes y ciclo de vida agentic
 
-43 conceptos.
+44 conceptos.
 
+- [Variante defectuosa](../entradas/v/variante-defectuosa.md) — concepto · troncal · [SE-P47-C003](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c003-implementacion-analisis-y-convergencia-contra-spec/README.md). Una variante defectuosa es una copia del código (o de un programa, de un manifiesto o de un producto) con un cambio pequeño introducido a propósito, cuyo objetivo…
 - [Acción compensable](../entradas/a/accion-compensable.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto puede contrarrestarse con otra acción, sin restaurar el estado exacto.
 - [Acción irreversible](../entradas/a/accion-irreversible.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto no puede deshacerse ni contrarrestarse por completo.
 - [Acción reversible](../entradas/a/accion-reversible.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto puede deshacerse restaurando el estado anterior que el sistema controla.

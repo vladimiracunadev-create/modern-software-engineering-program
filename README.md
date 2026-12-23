@@ -4,7 +4,7 @@
 
 # 🧭 Programa de Ingeniería de Software Moderna
 
-## **624 clases desarrolladas · 52 partes (00–51) · del fundamento a la operación, la arquitectura, el liderazgo y la IA**
+## **629 clases desarrolladas · 52 partes (00–51) · del fundamento a la operación, la arquitectura, el liderazgo y la IA**
 
 **Currículo profesional abierto en español para comprender, especificar, construir,
 probar, entregar, operar, modernizar y retirar software con evidencia.**
@@ -13,7 +13,7 @@ probar, entregar, operar, modernizar y retirar software con evidencia.**
 [![Deploy Pages](https://github.com/vladimiracunadev-create/modern-software-engineering-program/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/modern-software-engineering-program/actions/workflows/pages.yml)
 [![Security](https://github.com/vladimiracunadev-create/modern-software-engineering-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/modern-software-engineering-program/actions/workflows/security.yml)
 
-[![Clases](https://img.shields.io/badge/clases-624%20clases%20·%2052%20partes-7c5cff?style=for-the-badge)](classes/README.md)
+[![Clases](https://img.shields.io/badge/clases-629%20clases%20·%2052%20partes-7c5cff?style=for-the-badge)](classes/README.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20liderazgo-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Software](https://img.shields.io/badge/licencia-Apache--2.0-3fb950?style=for-the-badge&logo=apache)](LICENSE)
@@ -34,7 +34,7 @@ probar, entregar, operar, modernizar y retirar software con evidencia.**
 
 <!-- state:headline -->
 > [!IMPORTANT]
-> **Cobertura real, sin inflar cifras:** **624 clases en 52 partes
+> **Cobertura real, sin inflar cifras:** **629 clases en 52 partes
 > (00–51, `SE-P00-C001`–`SE-P51-C012`)**, todas desarrolladas y publicadas en el portal con texto
 > íntegro, figuras, experimentos reproducibles y fuentes; todavía no pasaron una revisión
 > editorial humana independiente. Una carpeta o página generada no cuenta como
@@ -262,7 +262,7 @@ anteriores y la inteligencia artificial cierra el recorrido. Las citas anteriore
 <!-- /state:parts-table -->
 
 <!-- state:flat-index -->
-➡️ [Abrir el índice plano con enlaces directos a las 624 clases publicadas](classes/README.md).
+➡️ [Abrir el índice plano con enlaces directos a las 629 clases publicadas](classes/README.md).
 <!-- /state:flat-index -->
 
 ## 🧪 Práctica y producto transversal
@@ -364,7 +364,7 @@ especiales, línea de tiempo, vínculo con las clases, qué no generalizar y fue
 ## 📖 Glosario: el vocabulario del programa
 
 Además de las partes, los roles y los casos, el programa ofrece una superficie propia: un **glosario profundo** con
-2807 conceptos (645 troncales y 2162 de apoyo). No son clases ni roles y no cambian el
+2835 conceptos (648 troncales y 2187 de apoyo). No son clases ni roles y no cambian el
 número de clases: cada entrada define el término, explica por qué importa y cómo funciona, advierte de errores y límites, lo
 relaciona con otros conceptos y enlaza las clases y los casos donde se enseña. Se consulta cuando una clase usa un término que no
 dominas y se usa para volver a la clase que lo desarrolla. Las entradas se desarrollan a mano por familias y las demás se componen,
@@ -1707,12 +1707,12 @@ Requiere Python 3.11 o posterior y no instala dependencias para estas validacion
 
 | Superficie | Evidencia verificable |
 | --- | --- |
-| arquitectura | 8 etapas, 52 partes publicadas, 624 IDs únicos y 2.806 horas estimadas; alcance fijado por ADR-007 |
-| clases | 624 desarrolladas (Partes [00](./classes/part-00-ingenieria-de-software-como-profesion/README.md)–[51](./classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), `SE-P00-C001`–`SE-P51-C012`) |
-| contratos | 624 metadatos; 360 actividades y 360 rúbricas en las fases 3–4 |
+| arquitectura | 8 etapas, 52 partes publicadas, 629 IDs únicos y 2.826 horas estimadas; alcance fijado por ADR-007 |
+| clases | 629 desarrolladas (Partes [00](./classes/part-00-ingenieria-de-software-como-profesion/README.md)–[51](./classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), `SE-P00-C001`–`SE-P51-C012`) |
+| contratos | 629 metadatos; 360 actividades y 360 rúbricas en las fases 3–4 |
 | fuentes | línea base y registros por clase y por parte |
 | navegación | índice global, 52 índices de parte y enlaces anterior/siguiente |
-| portal | 677 páginas generadas y desplegadas por CI |
+| portal | 682 páginas generadas y desplegadas por CI |
 | carrera | 61 guías profesionales enlazadas a partes reales |
 
 <!-- /state:coverage -->
@@ -1754,7 +1754,7 @@ tests/             pruebas estructurales y de navegación
 
 ### ✅ Lo que sí es
 
-- 📚 <!-- state:is-bullet -->una arquitectura curricular **secuencial** de 624 clases en 52 partes, todas con contenido publicado;<!-- /state:is-bullet -->
+- 📚 <!-- state:is-bullet -->una arquitectura curricular **secuencial** de 629 clases en 52 partes, todas con contenido publicado;<!-- /state:is-bullet -->
 - 🧭 un recorrido que conecta **profesión, producto, construcción, operación y retiro**;
 - 🧪 una base de **artefactos profesionales**, actividades, rúbricas y producto transversal;
 - 👥 **61 rutas profesionales** con responsabilidades, límites, evidencia y progresión;

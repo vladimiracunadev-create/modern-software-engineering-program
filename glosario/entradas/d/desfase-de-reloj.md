@@ -1,6 +1,6 @@
 # Desfase de reloj
 
-[↑ Glosario](../../README.md) · [← Desechabilidad y persistencia](./desechabilidad-y-persistencia.md) · [Desigualdad de Mosca →](./desigualdad-de-mosca.md)
+[↑ Glosario](../../README.md) · [← Desempate](./desempate.md) · [Desigualdad de Mosca →](./desigualdad-de-mosca.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Desechabilidad y persistencia](./desechabilidad-y-persistencia.md) · [Desigualdad de Mosca →](./desigualdad-de-mosca.md)
+[↑ Glosario](../../README.md) · [← Desempate](./desempate.md) · [Desigualdad de Mosca →](./desigualdad-de-mosca.md)

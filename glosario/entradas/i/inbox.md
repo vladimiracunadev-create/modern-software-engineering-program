@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C004](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Compensación](../c/compensacion.md), [Doble escritura](../d/doble-escritura.md), [Outbox transaccional](../o/outbox-transaccional.md), [Pivote](../p/pivote.md), [Relevo](../r/relevo.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Receptor](../r/receptor.md), [Compensación](../c/compensacion.md), [Doble escritura](../d/doble-escritura.md), [Outbox transaccional](../o/outbox-transaccional.md), [Pivote](../p/pivote.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

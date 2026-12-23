@@ -1,6 +1,6 @@
 # Verdad de referencia
 
-[↑ Glosario](../../README.md) · [← Ventana de reversión limpia](./ventana-de-reversion-limpia.md) · [Verde →](./verde.md)
+[↑ Glosario](../../README.md) · [← Ventana de tolerancia](./ventana-de-tolerancia.md) · [Verde →](./verde.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ventana de reversión limpia](./ventana-de-reversion-limpia.md) · [Verde →](./verde.md)
+[↑ Glosario](../../README.md) · [← Ventana de tolerancia](./ventana-de-tolerancia.md) · [Verde →](./verde.md)

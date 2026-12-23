@@ -1,0 +1,37 @@
+aislamiento|Que una cosa funcione sin depender de lo que dejó otra: una prueba que no se rompe por lo que hizo la anterior, o los datos de un cliente que nadie más puede ver.
+aislamiento-de-datos|Que los datos de un cliente, de un curso o de un grupo queden separados de los de los demás, de modo que nadie pueda leerlos ni cambiarlos por error o a propósito.
+cambio-aditivo|Un cambio que solo agrega algo, como un campo nuevo; puede romper a quien lo recibe si esa persona esperaba que la lista no creciera.
+cliente-publico|Una aplicación, como una app móvil o una página, que no puede guardar un secreto porque cualquiera puede abrirla y leer lo que lleva dentro.
+cola-de-errores|El lugar donde se guardan los mensajes que no se pudieron entregar después de varios intentos, para revisarlos y reenviarlos a mano.
+contrato-de-api|El acuerdo escrito de qué se puede pedir a un servicio y qué responde, con la forma exacta de los datos y de los errores.
+cursor|Una marca que recuerda hasta dónde llegaste en una lista o en una secuencia, para seguir justo desde ahí.
+defectos-introducidos|Fallos pequeños que se ponen a propósito en un programa para comprobar si las pruebas los detectan; si ninguna prueba falla, esa prueba no vigila lo que creías.
+desempate|Una columna única que se agrega al final de un orden para que dos filas nunca queden igual de «iguales» y el cursor sepa cuál sigue.
+emisor|Quien manda un aviso o un mensaje, por ejemplo la plataforma que avisa a otro sistema de que algo ocurrió.
+falsificacion-de-solicitudes-del-lado-del-servidor|Un ataque en que se engaña a un servidor para que haga llamadas a direcciones que elige el atacante, por ejemplo a la red interna a la que él no tiene acceso.
+flujo-de-codigo-de-autorizacion|La forma de iniciar sesión con un proveedor en que primero llega un código de un solo uso y después tu aplicación lo cambia, por una vía directa, por las credenciales de verdad.
+id-token|Un documento firmado que le dice a una aplicación quién inició sesión; sirve para la aplicación, no para llamar a otros servicios.
+identificador-de-evento|Un número o un texto único que lleva cada aviso, para que quien lo recibe se dé cuenta de que ya lo vio y no repita lo que hizo.
+indice-compuesto|Un índice que ordena por varias columnas a la vez, como una agenda ordenada primero por curso y luego por fecha; acelera una búsqueda que use ese mismo orden.
+no-determinismo|Cuando algo a veces sale bien y a veces mal sin que nadie haya cambiado nada, como una prueba que depende del orden, de la hora o de datos compartidos.
+nonce|Un valor al azar que se usa una sola vez para que un documento firmado de una sesión anterior no sirva en la sesión de hoy.
+paginacion-por-clave|Entregar una lista por trozos diciendo «dame lo que viene después de este elemento», en vez de «sáltate tantos»; el costo no sube a medida que avanzas.
+paginacion-por-desplazamiento|Entregar una lista por trozos diciendo «sáltate tantos y dame los siguientes»; cuanto más lejos vas, más trabajo hace el servidor para saltar lo anterior.
+piramide-de-pruebas|La idea de tener muchas pruebas rápidas y pequeñas y pocas pruebas grandes y lentas, porque las grandes se rompen más y cuesta más encontrar la causa.
+pkce|Un truco del inicio de sesión que impide que alguien que vio el código de paso lo use: la aplicación guarda un secreto de un solo uso que solo ella conoce y lo demuestra al canjear el código.
+prueba-basada-en-propiedades|Una prueba que, en vez de un ejemplo fijo, enuncia una regla que siempre debe cumplirse y la comprueba con muchas entradas generadas al azar.
+receptor|Quien recibe un aviso o un mensaje, por ejemplo el sistema de un tercero que escucha en una dirección y actúa cuando la plataforma le avisa.
+recorrido-de-tabla|Cuando la base de datos revisa todas las filas de una tabla para responder, aunque tú pidas solo unas pocas; es lento en tablas grandes.
+refresh-token|Una credencial de larga vida que sirve para pedir nuevas credenciales de corta vida sin volver a escribir la contraseña; por eso su robo es grave.
+rotacion-con-deteccion-de-reutilizacion|Cambiar la credencial de larga vida en cada uso y, si alguien presenta una ya usada, anular todas las de esa sesión porque hay dos personas intentando usarla.
+semanticas-de-entrega|Lo que se promete sobre cuántas veces llega un mensaje: como máximo una vez (puede perderse), al menos una vez (puede repetirse) o exactamente una vez (muy difícil de lograr).
+servidor-de-autorizacion|El sistema que comprueba quién eres y entrega los códigos y credenciales; es el que dice «sí, esta aplicación puede actuar en tu nombre».
+soporte-tras-la-sucesora|El plazo en que una versión antigua sigue recibiendo arreglos después de que sale la siguiente, para dar tiempo a cambiarse.
+state|Un valor al azar que una aplicación guarda y compara al volver, para asegurarse de que la respuesta corresponde a lo que ella misma pidió.
+superviviente|Un fallo puesto a propósito que ninguna prueba detectó; indica que falta una comprobación, o que el fallo no cambia nada observable.
+telemetria-de-version|El conteo de cuántas peticiones llegan a cada versión de un servicio y desde qué cliente, para decidir cuándo se puede apagar una versión vieja.
+token-opaco|Un valor que quien lo recibe solo reenvía sin mirar adentro, como el ticket de guardarropa; el servidor puede cambiar lo que hay detrás sin avisar.
+token-restringido-al-emisor|Una credencial que solo sirve a quien demuestra tener una clave asociada, de modo que copiarla no basta para usarla.
+valor-de-borde|El valor justo donde una regla cambia de respuesta, como el último permitido y el primero prohibido; ahí se esconden los errores de «más uno» o «menos uno».
+ventana-de-tolerancia|La diferencia de tiempo que se acepta entre la hora que trae un mensaje y la hora del receptor; fuera de ella, el mensaje se rechaza por viejo.
+version-mayor|El número de versión que cambia cuando se rompe la compatibilidad; dentro de una misma versión mayor solo se permiten cambios que no rompan a nadie.

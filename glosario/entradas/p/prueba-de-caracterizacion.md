@@ -38,7 +38,7 @@ Es útil cuando no hay pruebas finas y se quiere cambiar sin definir primero lo 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P25-C007](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c007-refactorizacion-segura-apoyada-por-pruebas/README.md), [SE-P25-C010](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c010-deuda-tecnica-interes-y-opciones/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Arco](../a/arco.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Condición de salida](../c/condicion-de-salida.md), [Entradas de frontera](../e/entradas-de-frontera.md), [Maestro dorado](../m/maestro-dorado.md), [Rareza heredada](../r/rareza-heredada.md).
+- **Ver también:** [Arco](../a/arco.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Condición de salida](../c/condicion-de-salida.md), [Defectos introducidos](../d/defectos-introducidos.md), [Entradas de frontera](../e/entradas-de-frontera.md), [Maestro dorado](../m/maestro-dorado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

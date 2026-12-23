@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P47-C012](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c012-proyecto-final-producto-operable-construido-desde-spec/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Variante](../v/variante.md), [Mutante equivalente](../m/mutante-equivalente.md), [Oráculo](../o/oraculo.md), [Política metodológica](../p/politica-metodologica.md), [Punto ciego](../p/punto-ciego.md), [Variante defectuosa](../v/variante-defectuosa.md).
+- **Ver también:** [Variante](../v/variante.md), [Defectos introducidos](../d/defectos-introducidos.md), [Mutante equivalente](../m/mutante-equivalente.md), [Oráculo](../o/oraculo.md), [Política metodológica](../p/politica-metodologica.md), [Punto ciego](../p/punto-ciego.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

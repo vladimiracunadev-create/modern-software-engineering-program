@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P13-C001](../../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Resultado](../r/resultado.md), [Valor](../v/valor.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Contrato](../c/contrato.md), [Control](../c/control.md), [Doble](../d/doble.md).
+- **Ver también:** [Resultado](../r/resultado.md), [Valor](../v/valor.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Contrato](../c/contrato.md), [Control](../c/control.md), [Defectos introducidos](../d/defectos-introducidos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

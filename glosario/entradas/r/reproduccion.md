@@ -43,7 +43,7 @@ Las cifras de [SE-P22-C008](../../../classes/part-22-embedded-iot-y-tiempo-real/
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P01-C001](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c001-arquitectura-basica-de-un-computador-moderno/README.md), [SE-P01-C010](../../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](../c/condicion.md), [Método](../m/metodo.md), [Repetición](./repeticion.md), [Resultado](./resultado.md), [Cambio mínimo](../c/cambio-minimo.md), [Estado inicial](../e/estado-inicial.md).
+- **Ver también:** [Condición](../c/condicion.md), [Método](../m/metodo.md), [Receptor](./receptor.md), [Repetición](./repeticion.md), [Cambio mínimo](../c/cambio-minimo.md), [Estado inicial](../e/estado-inicial.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

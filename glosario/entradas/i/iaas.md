@@ -1,6 +1,6 @@
 # IaaS
 
-[↑ Glosario](../../README.md) · [← I/o y red](./i-o-y-red.md) · [Idempotencia →](./idempotencia.md)
+[↑ Glosario](../../README.md) · [← I/o y red](./i-o-y-red.md) · [Id_token →](./id-token.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← I/o y red](./i-o-y-red.md) · [Idempotencia →](./idempotencia.md)
+[↑ Glosario](../../README.md) · [← I/o y red](./i-o-y-red.md) · [Id_token →](./id-token.md)

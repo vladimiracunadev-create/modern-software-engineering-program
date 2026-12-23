@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P45-C003](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c003-tdd-en-la-practica-escuelas-de-londres-y-clasica-y-sus-limites/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Variante defectuosa](../v/variante-defectuosa.md), [Escenario](../e/escenario.md), [Definición de paso](../d/definicion-de-paso.md), [Descubrimiento, formulación, automatización](../d/descubrimiento-formulacion-automatizacion.md), [Documentación viva](../d/documentacion-viva.md), [Escenario decorativo](../e/escenario-decorativo.md).
+- **Ver también:** [Defectos introducidos](../d/defectos-introducidos.md), [Escenario](../e/escenario.md), [Definición de paso](../d/definicion-de-paso.md), [Descubrimiento, formulación, automatización](../d/descubrimiento-formulacion-automatizacion.md), [Documentación viva](../d/documentacion-viva.md), [Escenario decorativo](../e/escenario-decorativo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

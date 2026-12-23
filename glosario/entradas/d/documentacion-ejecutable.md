@@ -50,7 +50,7 @@ Ejecutar ejemplos garantiza que **funcionan**, no que se **entienden**: una docu
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Versión](../v/version.md), [Cuarentena](../c/cuarentena.md), [Diseño de errores](./diseno-de-errores.md), [Feedback, telemetría y privacidad](../f/feedback-telemetria-y-privacidad.md), [Journey de desarrollador](../j/journey-de-desarrollador.md), [Migración](../m/migracion.md).
+- **Ver también:** [Versión](../v/version.md), [Cuarentena](../c/cuarentena.md), [Defectos introducidos](./defectos-introducidos.md), [Diseño de errores](./diseno-de-errores.md), [Feedback, telemetría y privacidad](../f/feedback-telemetria-y-privacidad.md), [Journey de desarrollador](../j/journey-de-desarrollador.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

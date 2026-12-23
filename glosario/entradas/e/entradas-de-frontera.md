@@ -43,7 +43,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-P26-C010](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c010-antipatrones-y-deuda-de-diseno/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Límite](../l/limite.md), [Regla](../r/regla.md), [Valor](../v/valor.md), [Condición de salida](../c/condicion-de-salida.md), [Maestro dorado](../m/maestro-dorado.md), [Prueba de caracterización](../p/prueba-de-caracterizacion.md).
+- **Ver también:** [Límite](../l/limite.md), [Regla](../r/regla.md), [Valor](../v/valor.md), [Condición de salida](../c/condicion-de-salida.md), [Defectos introducidos](../d/defectos-introducidos.md), [Maestro dorado](../m/maestro-dorado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

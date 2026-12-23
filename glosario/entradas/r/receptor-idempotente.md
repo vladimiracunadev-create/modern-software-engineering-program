@@ -1,6 +1,6 @@
 # Receptor idempotente
 
-[↑ Glosario](../../README.md) · [← Recarga única](./recarga-unica.md) · [Rechazo implícito →](./rechazo-implicito.md)
+[↑ Glosario](../../README.md) · [← Receptor](./receptor.md) · [Rechazo implícito →](./rechazo-implicito.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 24](../../../classes/part-24-software-especializado-y-dominios/README.md)
 
@@ -45,7 +45,7 @@ La ventana de retención limita la protección. Si el efecto es sobre un sistema
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P24-C009](../../../classes/part-24-software-especializado-y-dominios/se-p24-c009-sistemas-geoespaciales-y-temporales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Resultado](./resultado.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Cola de cartas muertas](../c/cola-de-cartas-muertas.md), [Entrega al menos una vez](../e/entrega-al-menos-una-vez.md), [Flujo huérfano](../f/flujo-huerfano.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Receptor](./receptor.md), [Resultado](./resultado.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Cola de cartas muertas](../c/cola-de-cartas-muertas.md), [Entrega al menos una vez](../e/entrega-al-menos-una-vez.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -75,4 +75,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Recarga única](./recarga-unica.md) · [Rechazo implícito →](./rechazo-implicito.md)
+[↑ Glosario](../../README.md) · [← Receptor](./receptor.md) · [Rechazo implícito →](./rechazo-implicito.md)

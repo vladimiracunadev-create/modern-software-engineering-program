@@ -1,6 +1,6 @@
 # Recorrido por saltos
 
-[↑ Glosario](../../README.md) · [← Recorrido crítico](./recorrido-critico.md) · [Recorridos y serialización →](./recorridos-y-serializacion.md)
+[↑ Glosario](../../README.md) · [← Recorrido de tabla](./recorrido-de-tabla.md) · [Recorridos y serialización →](./recorridos-y-serializacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Recorrido crítico](./recorrido-critico.md) · [Recorridos y serialización →](./recorridos-y-serializacion.md)
+[↑ Glosario](../../README.md) · [← Recorrido de tabla](./recorrido-de-tabla.md) · [Recorridos y serialización →](./recorridos-y-serializacion.md)

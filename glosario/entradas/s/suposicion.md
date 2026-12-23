@@ -1,6 +1,6 @@
 # Suposición
 
-[↑ Glosario](../../README.md) · [← Supervisión humana](./supervision-humana.md) · [Supply chain mínima →](./supply-chain-minima.md)
+[↑ Glosario](../../README.md) · [← Superviviente](./superviviente.md) · [Supply chain mínima →](./supply-chain-minima.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md)
 
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Supervisión humana](./supervision-humana.md) · [Supply chain mínima →](./supply-chain-minima.md)
+[↑ Glosario](../../README.md) · [← Superviviente](./superviviente.md) · [Supply chain mínima →](./supply-chain-minima.md)

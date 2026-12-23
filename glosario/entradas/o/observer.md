@@ -39,7 +39,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P26-C001](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c001-criterios-para-usar-un-catalogo-de-patrones/README.md), [SE-P26-C002](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c002-gof-creacionales-factory-builder-singleton-y-prototype/README.md), [SE-P26-C003](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c003-gof-estructurales-adapter-decorator-facade-proxy-y-composite/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Command](../c/command.md), [Propiedad](../p/propiedad.md), [Referencia débil](../r/referencia-debil.md), [State](../s/state.md), [Strategy](../s/strategy.md), [Template Method](../t/template-method.md).
+- **Ver también:** [Emisor](../e/emisor.md), [Receptor](../r/receptor.md), [Command](../c/command.md), [Propiedad](../p/propiedad.md), [Referencia débil](../r/referencia-debil.md), [State](../s/state.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

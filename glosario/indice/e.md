@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← D](d.md) · [F →](f.md)
 
-238 entradas que empiezan por E.
+239 entradas que empiezan por E.
 
 - [EBPF](../entradas/e/ebpf.md) — sigla · apoyo · [SE-P23-C003](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c003-ebpf-observabilidad-red-y-seguridad-en-el-kernel/README.md). Máquina virtual dentro del núcleo de Linux que ejecuta programas cargados desde el espacio de usuario tras una verificación.
 - [ECE](../entradas/e/ece.md) — sigla · apoyo · [SE-P50-C004](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c004-evaluacion-sesgos-y-validacion-de-modelos/README.md). Error de calibración esperado, promedio ponderado de la distancia entre ambas por tramos.
@@ -39,6 +39,7 @@
 - [Embedded & IoT Engineer](../entradas/e/embedded-iot-engineer.md) — rol profesional · troncal · [SE-P01-C005](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c005-cpu-instrucciones-registros-y-ciclos-de-ejecucion/README.md). Integra firmware, hardware, conectividad y operación de dispositivos dentro de presupuestos explícitos de tiempo, memoria, energía y seguridad.
 - [Embedding](../entradas/e/embedding.md) — concepto · apoyo · [SE-P49-C006](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c006-embeddings-recuperacion-y-agentic-rag/README.md). Vector que representa un texto de modo que la cercanía aproxima la similitud.
 - [Embudo](../entradas/e/embudo.md) — concepto · apoyo · [SE-P14-C001](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c001-diseno-centrado-en-personas-y-tareas/README.md). Serie de etapas cuya tasa de paso se multiplica para dar la tasa de completar la tarea.
+- [Emisor](../entradas/e/emisor.md) — concepto · apoyo · [SE-P20-C016](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md). Sistema que genera y envía los eventos.
 - [Empaquetado](../entradas/e/empaquetado.md) — concepto · apoyo · [SE-P34-C007](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c007-precios-empaquetado-y-limites-por-plan/README.md). Agrupación de funciones y límites en planes para segmentos distintos.
 - [Encadenado](../entradas/e/encadenado.md) — concepto · apoyo · [SE-P49-C002](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c002-encadenado-enrutamiento-y-paralelizacion/README.md). Secuencia de pasos donde la salida de uno es la entrada del siguiente.
 - [Encapsulación](../entradas/e/encapsulacion.md) — concepto · troncal · [SE-P03-C001](../../classes/part-03-redes-internet-y-protocolos/se-p03-c001-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md). Encapsular, en diseño ([SE-P25-C001](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c001-cohesion-acoplamiento-y-encapsulacion/README.md)), es esconder una decisión detrás de una interfaz de modo que cambiarla no obligue a cambiar a los clientes. Parnas lo formuló como ocultar…

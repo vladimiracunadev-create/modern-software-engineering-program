@@ -1,6 +1,6 @@
 # Servidor MCP
 
-[↑ Glosario](../../README.md) · [← Servicio de apoyo](./servicio-de-apoyo.md) · [Sesgo de automatización →](./sesgo-de-automatizacion.md)
+[↑ Glosario](../../README.md) · [← Servidor de autorización](./servidor-de-autorizacion.md) · [Sesgo de automatización →](./sesgo-de-automatizacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md)
 
@@ -70,4 +70,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Servicio de apoyo](./servicio-de-apoyo.md) · [Sesgo de automatización →](./sesgo-de-automatizacion.md)
+[↑ Glosario](../../README.md) · [← Servidor de autorización](./servidor-de-autorizacion.md) · [Sesgo de automatización →](./sesgo-de-automatizacion.md)

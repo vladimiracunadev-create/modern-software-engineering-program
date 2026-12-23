@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← Calidad, seguridad y entrega](f.md) · [Ingeniería de software nativa con IA →](h.md)
 
-169 conceptos cuya primera aparición está en las partes de la etapa G. Cada sección es una parte; los conceptos troncales van primero.
+168 conceptos cuya primera aparición está en las partes de la etapa G. Cada sección es una parte; los conceptos troncales van primero.
 
 ## Parte 41 — Observabilidad, SRE e incidentes
 
@@ -103,7 +103,7 @@
 
 ## Parte 43 — Mantenimiento y modernización legacy
 
-36 conceptos.
+35 conceptos.
 
 - [Comparación en sombra](../entradas/c/comparacion-en-sombra.md) — concepto · troncal · [SE-P43-C005](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c005-strangler-branch-by-abstraction-y-anticorruption/README.md). La comparación en sombra es la ejecución del sistema nuevo con una copia del tráfico real, sin servir su respuesta, para compararla con la del sistema antiguo. Es…
 - [Rama por abstracción](../entradas/r/rama-por-abstraccion.md) — concepto · troncal · [SE-P43-C005](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c005-strangler-branch-by-abstraction-y-anticorruption/README.md). La rama por abstracción (*branch by abstraction*) es la técnica que introduce una abstracción para cambiar una implementación sin ramas largas de control de versiones, con una bandera…
@@ -128,7 +128,6 @@
 - [Mantenimiento perfectivo](../entradas/m/mantenimiento-perfectivo.md) — concepto · apoyo · [SE-P43-C001](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c001-mantenimiento-correctivo-adaptativo-y-perfectivo/README.md). Modificación para añadir capacidades o mejorar atributos como el rendimiento a petición de alguien.
 - [Mantenimiento preventivo](../entradas/m/mantenimiento-preventivo.md) — concepto · apoyo · [SE-P43-C001](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c001-mantenimiento-correctivo-adaptativo-y-perfectivo/README.md). Modificación para que el sistema conserve la capacidad de cambiar, sin cambiar su comportamiento visible.
 - [Matriz de pruebas](../entradas/m/matriz-de-pruebas.md) — concepto · apoyo · [SE-P43-C006](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c006-migraciones-de-runtime-lenguaje-y-framework/README.md). Ejecución de la misma suite en varias versiones de la plataforma.
-- [No determinismo](../entradas/n/no-determinismo.md) — concepto · apoyo · [SE-P43-C003](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c003-pruebas-de-caracterizacion-y-seams/README.md). Dependencia de la salida de factores distintos de la entrada, como el orden de un conjunto, el reloj o el azar.
 - [Paquete de migración](../entradas/p/paquete-de-migracion.md) — concepto · apoyo · [SE-P43-C012](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md). Conjunto de artefactos (plan, ejecutor, verificación, ensayo, límites) que permite a otra persona comprobar la migración.
 - [Periodicidad](../entradas/p/periodicidad.md) — concepto · apoyo · [SE-P43-C009](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c009-retiro-archivado-y-disposicion-de-sistemas/README.md). Intervalo habitual entre dos usos de un sistema por un mismo consumidor.
 - [Puerta de entrada a la modernización](../entradas/p/puerta-de-entrada-a-la-modernizacion.md) — concepto · apoyo · [SE-P43-C011](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c011-taller-estabilizar-antes-de-modernizar/README.md). Conjunto de condiciones verificables que debe cumplir un sistema antes de iniciar su modernización.

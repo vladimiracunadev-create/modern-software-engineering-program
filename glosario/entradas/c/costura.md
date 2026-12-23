@@ -36,7 +36,7 @@ Una costura no mejora el diseño por sí sola: es un medio para fijar el comport
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P35-C001](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c001-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Frontera](../f/frontera.md), [Maestro dorado](../m/maestro-dorado.md), [Mutante equivalente](../m/mutante-equivalente.md), [No determinismo](../n/no-determinismo.md), [Prueba de caracterización](../p/prueba-de-caracterizacion.md).
+- **Ver también:** [Dependencia](../d/dependencia.md), [Defectos introducidos](../d/defectos-introducidos.md), [Frontera](../f/frontera.md), [Maestro dorado](../m/maestro-dorado.md), [Mutante equivalente](../m/mutante-equivalente.md), [No determinismo](../n/no-determinismo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

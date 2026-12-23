@@ -1,6 +1,6 @@
 # Falso negativo
 
-[↑ Glosario](../../README.md) · [← Falsable](./falsable.md) · [Falso pase →](./falso-pase.md)
+[↑ Glosario](../../README.md) · [← Falsificación de solicitudes del lado del servidor](./falsificacion-de-solicitudes-del-lado-del-servidor.md) · [Falso pase →](./falso-pase.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Falsable](./falsable.md) · [Falso pase →](./falso-pase.md)
+[↑ Glosario](../../README.md) · [← Falsificación de solicitudes del lado del servidor](./falsificacion-de-solicitudes-del-lado-del-servidor.md) · [Falso pase →](./falso-pase.md)

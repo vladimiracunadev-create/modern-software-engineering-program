@@ -136,7 +136,7 @@ El mapa de la clase es un orden de preguntas, no un proceso obligatorio. Se part
 ## Definiciones de trabajo
 
 - **[Oráculo](../../../glosario/entradas/o/oraculo.md):** mecanismo que decide si un resultado es correcto.
-- **[Mutante](../../../glosario/entradas/v/variante-defectuosa.md):** copia del código con un cambio mínimo; **muere** si algún oráculo falla con él y **sobrevive** si todos pasan.
+- **[Mutante](../../../glosario/entradas/d/defectos-introducidos.md):** copia del código con un cambio mínimo; **muere** si algún oráculo falla con él y **sobrevive** si todos pasan.
 - **[Mutante equivalente](../../../glosario/entradas/m/mutante-equivalente.md):** mutante cuyo comportamiento observable no difiere del original; no se puede matar.
 - **[Punto ciego](../../../glosario/entradas/p/punto-ciego.md):** clase de defecto que un oráculo no puede ver.
 - **[Resolución de un oráculo](../../../glosario/entradas/r/resolucion-de-un-oraculo.md):** número de variantes del comportamiento que distingue.
@@ -270,7 +270,7 @@ Esta clase mide cinco oráculos sobre una función y 18 mutantes escritos por el
 | Pareja de oráculos | Dos oráculos de naturaleza distinta usados juntos |
 | Política metodológica | Tabla que asigna prácticas a clases de cambio |
 
-Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Mutante equivalente](../../../glosario/entradas/m/mutante-equivalente.md) · [Oráculo](../../../glosario/entradas/o/oraculo.md) · [Política metodológica](../../../glosario/entradas/p/politica-metodologica.md) · [Punto ciego](../../../glosario/entradas/p/punto-ciego.md) · [Resolución de un oráculo](../../../glosario/entradas/r/resolucion-de-un-oraculo.md) · [Variante defectuosa](../../../glosario/entradas/v/variante-defectuosa.md).
+Conceptos de esta clase en el [glosario del programa](../../../glosario/README.md): [Defectos introducidos](../../../glosario/entradas/d/defectos-introducidos.md) · [Mutante equivalente](../../../glosario/entradas/m/mutante-equivalente.md) · [Oráculo](../../../glosario/entradas/o/oraculo.md) · [Política metodológica](../../../glosario/entradas/p/politica-metodologica.md) · [Punto ciego](../../../glosario/entradas/p/punto-ciego.md) · [Resolución de un oráculo](../../../glosario/entradas/r/resolucion-de-un-oraculo.md).
 
 ---
 

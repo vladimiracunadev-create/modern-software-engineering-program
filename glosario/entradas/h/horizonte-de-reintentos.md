@@ -43,7 +43,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P31-C011](../../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c011-taller-provocar-y-contener-mensajes-duplicados/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Espera](../e/espera.md), [Cola de mensajes fallidos](../c/cola-de-mensajes-fallidos.md), [Falla inyectada](../f/falla-inyectada.md), [Invariante del flujo](../i/invariante-del-flujo.md), [Inyección de fallas](../i/inyeccion-de-fallas.md), [Paquete de integración](../p/paquete-de-integracion.md).
+- **Ver también:** [Emisor](../e/emisor.md), [Espera](../e/espera.md), [Cola de mensajes fallidos](../c/cola-de-mensajes-fallidos.md), [Falla inyectada](../f/falla-inyectada.md), [Invariante del flujo](../i/invariante-del-flujo.md), [Inyección de fallas](../i/inyeccion-de-fallas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Índice completo del currículo
 
-624 clases desarrolladas · 52 partes desarrolladas (`SE-P00-C001`–`SE-P51-C012`) · alcance completo: 624 clases en 52 partes.
+629 clases desarrolladas · 52 partes desarrolladas (`SE-P00-C001`–`SE-P51-C012`) · alcance completo: 629 clases en 52 partes.
 
 > [!WARNING]
 > Las Partes [00](./part-00-ingenieria-de-software-como-profesion/README.md)–[51](./part-51-arquitectura-empresarial-y-de-soluciones/README.md) (`SE-P00-C001`–`SE-P51-C012`) contienen clases desarrolladas, con texto íntegro, figuras y evidencia reproducible, pendientes de revisión editorial humana independiente. Todo el alcance del programa está publicado.
@@ -67,7 +67,7 @@
 
 ---
 
-## Índice plano de las 624 clases desarrolladas
+## Índice plano de las 629 clases desarrolladas
 
 Cada título abre el `README.md` de la clase en GitHub. El enlace **portal** abre
 la misma entrada en GitHub Pages. Esto permite auditar contenido y publicación
@@ -365,6 +365,11 @@ sin recorrer carpetas manualmente.
 - [SE-P20-C008 — Archivos, streaming y cargas extensas](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c008-archivos-streaming-y-cargas-extensas/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C008.html)
 - [SE-P20-C009 — Caching, rate limiting y protección](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c009-caching-rate-limiting-y-proteccion/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C009.html)
 - [SE-P20-C010 — Health, readiness y shutdown ordenado](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c010-health-readiness-y-shutdown-ordenado/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C010.html)
+- [SE-P20-C013 — OAuth 2 y OpenID Connect a fondo](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C013.html)
+- [SE-P20-C014 — Paginación, filtros y diseño de consultas](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C014.html)
+- [SE-P20-C015 — Versionado y retiro de APIs](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C015.html)
+- [SE-P20-C016 — Webhooks y eventos salientes](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C016.html)
+- [SE-P20-C017 — Pruebas de API](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C017.html)
 - [SE-P20-C011 — Taller: reparar una API insegura e inconsistente](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c011-taller-reparar-una-api-insegura-e-inconsistente/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C011.html)
 - [SE-P20-C012 — Proyecto: servicio contractual operable](part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-P20-C012.html)
 ## [Parte 21 — Software móvil, escritorio y multiplataforma](part-21-software-movil-escritorio-y-multiplataforma/README.md)

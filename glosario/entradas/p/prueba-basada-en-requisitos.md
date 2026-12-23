@@ -1,6 +1,6 @@
 # Prueba basada en requisitos
 
-[↑ Glosario](../../README.md) · [← Prueba A/A](./prueba-a-a.md) · [Prueba contractual →](./prueba-contractual.md)
+[↑ Glosario](../../README.md) · [← Prueba basada en propiedades](./prueba-basada-en-propiedades.md) · [Prueba contractual →](./prueba-contractual.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Prueba A/A](./prueba-a-a.md) · [Prueba contractual →](./prueba-contractual.md)
+[↑ Glosario](../../README.md) · [← Prueba basada en propiedades](./prueba-basada-en-propiedades.md) · [Prueba contractual →](./prueba-contractual.md)

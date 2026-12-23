@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Registro estructurado](../r/registro-estructurado.md), [Producto](../p/producto.md), [Registro](../r/registro.md), [Consentimiento](../c/consentimiento.md), [K-anonimato](../k/k-anonimato.md), [Minimización](../m/minimizacion.md).
+- **Ver también:** [Registro estructurado](../r/registro-estructurado.md), [Producto](../p/producto.md), [Registro](../r/registro.md), [Consentimiento](../c/consentimiento.md), [Defectos introducidos](../d/defectos-introducidos.md), [K-anonimato](../k/k-anonimato.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

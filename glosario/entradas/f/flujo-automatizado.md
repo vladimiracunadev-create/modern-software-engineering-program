@@ -1,6 +1,6 @@
 # Flujo automatizado
 
-[↑ Glosario](../../README.md) · [← Flujo asistido](./flujo-asistido.md) · [Flujo de datos y dependencias →](./flujo-de-datos-y-dependencias.md)
+[↑ Glosario](../../README.md) · [← Flujo asistido](./flujo-asistido.md) · [Flujo de código de autorización →](./flujo-de-codigo-de-autorizacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md)
 
@@ -64,4 +64,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Flujo asistido](./flujo-asistido.md) · [Flujo de datos y dependencias →](./flujo-de-datos-y-dependencias.md)
+[↑ Glosario](../../README.md) · [← Flujo asistido](./flujo-asistido.md) · [Flujo de código de autorización →](./flujo-de-codigo-de-autorizacion.md)

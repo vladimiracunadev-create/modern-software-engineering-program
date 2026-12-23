@@ -40,7 +40,7 @@ En [SE-P38-C007](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P11-C004](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Cuasi-identificador](../c/cuasi-identificador.md), [Atributo](../a/atributo.md), [Combinación](../c/combinacion.md), [Conjunto](../c/conjunto.md), [Consentimiento](../c/consentimiento.md), [Evento de telemetría](../e/evento-de-telemetria.md).
+- **Ver también:** [Cuasi-identificador](../c/cuasi-identificador.md), [Atributo](../a/atributo.md), [Combinación](../c/combinacion.md), [Conjunto](../c/conjunto.md), [Consentimiento](../c/consentimiento.md), [Defectos introducidos](../d/defectos-introducidos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -41,8 +41,9 @@ class ProgramBlueprintTests(unittest.TestCase):
 
     def test_planned_scope_is_declared_and_honest(self) -> None:
         scope = self.payload["planned_scope"]
-        self.assertEqual((52, 624, ps.planned_hours()), (scope["part_count"], scope["class_count"], scope["estimated_hours"]))
-        self.assertEqual((52, 624), (ps.PLANNED_PART_COUNT, ps.PLANNED_CLASS_COUNT))
+        self.assertEqual((52, ps.PLANNED_CLASS_COUNT, ps.planned_hours()), (scope["part_count"], scope["class_count"], scope["estimated_hours"]))
+        self.assertEqual(52, ps.PLANNED_PART_COUNT)
+        self.assertEqual(629, ps.PLANNED_CLASS_COUNT)
         self.assertEqual(ps.part_last_class(ps.LAST_PART_NUMBER), scope["last_class"])
         self.assertTrue(set(ps.planned_parts()) <= {34, 42})
         pending = [item["id"] for item in scope["unpublished_parts"]]
@@ -51,11 +52,11 @@ class ProgramBlueprintTests(unittest.TestCase):
         self.assertFalse(published & set(pending))
         self.assertTrue(all(item["status"] == "planned" for item in scope["unpublished_parts"]))
 
-    def test_full_plan_defines_624_classes_in_52_parts(self) -> None:
+    def test_full_plan_defines_the_manifest_classes_in_52_parts(self) -> None:
         plan = self.builder.build_full_plan()
         self.assertEqual(52, len(plan))
         codes = [lesson["id"] for part in plan for lesson in part["lessons"]]
-        self.assertEqual(624, len(codes))
+        self.assertEqual(ps.PLANNED_CLASS_COUNT, len(codes))
         self.assertEqual(len(codes), len(set(codes)))
         self.assertTrue(all(re.fullmatch(r"SE-P\d{2,3}-C\d{3,}", code) for code in codes))
         uids = [lesson["uid"] for part in plan for lesson in part["lessons"]]

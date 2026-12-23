@@ -5,6 +5,14 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
+## 2026-12-23 — Ampliación del bloque 20: cinco clases nuevas (`SE-P20-C013`–`SE-P20-C017`)
+
+- el programa pasa a 629 clases y 2.826 horas estimadas; el bloque 20 (Backend, APIs y procesamiento asíncrono) tiene ahora 17 clases en lugar de 12: OAuth 2 y OpenID Connect a fondo, paginación, filtros y diseño de consultas, versionado y retiro de APIs, webhooks y eventos salientes, y pruebas de API;
+- las clases nuevas llevan un experimento reproducible (`scripts/experiments_part20_ext.py`, con salidas lógicas idénticas en Windows y Ubuntu), 16 figuras (`scripts/figures_part20_ext.py`), fuentes comprobadas por solicitud HTTP el 2026-12-23 y 37 definiciones nuevas en lenguaje llano en el glosario;
+- el orden pedagógico del bloque pasa a ser `C001`–`C010`, `C013`–`C017`, el taller `C011` y el proyecto `C012`: los códigos existentes no cambian (ADR-009) y las clases nuevas reciben los números locales siguientes;
+- la herramienta admite bloques de tamaño variable: las clases de la ampliación llevan `cohort: ampliacion-2026-12` en el manifiesto y quedan fuera de los contratos de actividad y rúbrica de las fases 3 y 4 (`program_state.is_contract_class`); `scripts/manifest_add_class.py` añade una clase al manifiesto con su `uid` y su posición;
+- limitaciones: los catorce defectos, los casos y las poblaciones de los experimentos son sintéticos y escritos por el autor; falta revisión editorial humana independiente; el PDF y las apps publicadas conservan los conteos anteriores hasta su regeneración.
+
 ## 2026-12-23 — Glosario con definiciones llanas, gráficos del programa y README renovado
 
 - `scripts/build_visuals.py` genera, desde el manifiesto, la portada, el mapa del programa, el flujo de clase, el banner del glosario, un gráfico por etapa y un mapa por bloque (116 SVG en `site/assets/program/`, con `--check`); cada README de bloque muestra su mapa;

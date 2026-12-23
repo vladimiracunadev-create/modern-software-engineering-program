@@ -45,7 +45,7 @@ La minimización exige una finalidad concreta, y algunas obligaciones legales ex
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-P02-C004](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c004-procesos-senales-servicios-y-tareas-programadas/README.md), [SE-P02-C007](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c007-variables-de-entorno-configuracion-y-secretos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Granularidad](../g/granularidad.md), [Consentimiento](../c/consentimiento.md), [Correlación](../c/correlacion.md), [Evento](../e/evento.md), [Evento de telemetría](../e/evento-de-telemetria.md), [Hecho](../h/hecho.md).
+- **Ver también:** [Granularidad](../g/granularidad.md), [Consentimiento](../c/consentimiento.md), [Correlación](../c/correlacion.md), [Defectos introducidos](../d/defectos-introducidos.md), [Evento](../e/evento.md), [Evento de telemetría](../e/evento-de-telemetria.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

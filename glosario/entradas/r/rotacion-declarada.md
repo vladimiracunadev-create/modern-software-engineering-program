@@ -1,6 +1,6 @@
 # Rotación declarada
 
-[↑ Glosario](../../README.md) · [← Rotación](./rotacion.md) · [RPN →](./rpn.md)
+[↑ Glosario](../../README.md) · [← Rotación con detección de reutilización](./rotacion-con-deteccion-de-reutilizacion.md) · [RPN →](./rpn.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Rotación](./rotacion.md) · [RPN →](./rpn.md)
+[↑ Glosario](../../README.md) · [← Rotación con detección de reutilización](./rotacion-con-deteccion-de-reutilizacion.md) · [RPN →](./rpn.md)

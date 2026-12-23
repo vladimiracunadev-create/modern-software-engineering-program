@@ -7166,12 +7166,123 @@
      "content_version": 1
     },
     {
+     "uid": "cls-020ca9b7fc17",
+     "id": "SE-P20-C013",
+     "block_id": "20",
+     "stage_id": "D",
+     "local_number": 13,
+     "position": 11,
+     "title": "OAuth 2 y OpenID Connect a fondo",
+     "slug": "oauth-2-y-openid-connect-a-fondo",
+     "kind": "nuclear",
+     "status": "developed",
+     "hours": 4,
+     "prerequisites": [
+      "cls-4c3cab00b5c7"
+     ],
+     "legacy_ids": [],
+     "legacy_paths": [],
+     "cohort": "ampliacion-2026-12",
+     "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c013-oauth-2-y-openid-connect-a-fondo",
+     "content_version": 1
+    },
+    {
+     "uid": "cls-be5fbbc4091a",
+     "id": "SE-P20-C014",
+     "block_id": "20",
+     "stage_id": "D",
+     "local_number": 14,
+     "position": 12,
+     "title": "Paginación, filtros y diseño de consultas",
+     "slug": "paginacion-filtros-y-diseno-de-consultas",
+     "kind": "nuclear",
+     "status": "developed",
+     "hours": 4,
+     "prerequisites": [
+      "cls-6fd7b1841449",
+      "cls-76888cc5bbb9"
+     ],
+     "legacy_ids": [],
+     "legacy_paths": [],
+     "cohort": "ampliacion-2026-12",
+     "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c014-paginacion-filtros-y-diseno-de-consultas",
+     "content_version": 1
+    },
+    {
+     "uid": "cls-ed349d604960",
+     "id": "SE-P20-C015",
+     "block_id": "20",
+     "stage_id": "D",
+     "local_number": 15,
+     "position": 13,
+     "title": "Versionado y retiro de APIs",
+     "slug": "versionado-y-retiro-de-apis",
+     "kind": "nuclear",
+     "status": "developed",
+     "hours": 4,
+     "prerequisites": [
+      "cls-01172eaf58c4",
+      "cls-be5fbbc4091a"
+     ],
+     "legacy_ids": [],
+     "legacy_paths": [],
+     "cohort": "ampliacion-2026-12",
+     "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c015-versionado-y-retiro-de-apis",
+     "content_version": 1
+    },
+    {
+     "uid": "cls-65cb8d6f981c",
+     "id": "SE-P20-C016",
+     "block_id": "20",
+     "stage_id": "D",
+     "local_number": 16,
+     "position": 14,
+     "title": "Webhooks y eventos salientes",
+     "slug": "webhooks-y-eventos-salientes",
+     "kind": "nuclear",
+     "status": "developed",
+     "hours": 4,
+     "prerequisites": [
+      "cls-a8c420616d05",
+      "cls-2abdc6455e30",
+      "cls-ed349d604960"
+     ],
+     "legacy_ids": [],
+     "legacy_paths": [],
+     "cohort": "ampliacion-2026-12",
+     "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c016-webhooks-y-eventos-salientes",
+     "content_version": 1
+    },
+    {
+     "uid": "cls-19e246bfed53",
+     "id": "SE-P20-C017",
+     "block_id": "20",
+     "stage_id": "D",
+     "local_number": 17,
+     "position": 15,
+     "title": "Pruebas de API",
+     "slug": "pruebas-de-api",
+     "kind": "nuclear",
+     "status": "developed",
+     "hours": 4,
+     "prerequisites": [
+      "cls-01172eaf58c4",
+      "cls-4c3cab00b5c7",
+      "cls-65cb8d6f981c"
+     ],
+     "legacy_ids": [],
+     "legacy_paths": [],
+     "cohort": "ampliacion-2026-12",
+     "canonical_path": "classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c017-pruebas-de-api",
+     "content_version": 1
+    },
+    {
      "uid": "cls-a90d35243c64",
      "id": "SE-P20-C011",
      "block_id": "20",
      "stage_id": "D",
      "local_number": 11,
-     "position": 11,
+     "position": 16,
      "title": "Taller: reparar una API insegura e inconsistente",
      "slug": "taller-reparar-una-api-insegura-e-inconsistente",
      "kind": "taller",
@@ -7179,7 +7290,8 @@
      "hours": 6,
      "prerequisites": [
       "cls-a671255c4c5e",
-      "cls-4c06cecd958f"
+      "cls-4c06cecd958f",
+      "cls-19e246bfed53"
      ],
      "legacy_ids": [
       {
@@ -7200,7 +7312,7 @@
      "block_id": "20",
      "stage_id": "D",
      "local_number": 12,
-     "position": 12,
+     "position": 17,
      "title": "Proyecto: servicio contractual operable",
      "slug": "proyecto-servicio-contractual-operable",
      "kind": "proyecto",

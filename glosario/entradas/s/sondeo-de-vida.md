@@ -1,6 +1,6 @@
 # Sondeo de vida
 
-[↑ Glosario](../../README.md) · [← Sondeo de disponibilidad](./sondeo-de-disponibilidad.md) · [Sorpresa →](./sorpresa.md)
+[↑ Glosario](../../README.md) · [← Sondeo de disponibilidad](./sondeo-de-disponibilidad.md) · [Soporte tras la sucesora →](./soporte-tras-la-sucesora.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Sondeo de disponibilidad](./sondeo-de-disponibilidad.md) · [Sorpresa →](./sorpresa.md)
+[↑ Glosario](../../README.md) · [← Sondeo de disponibilidad](./sondeo-de-disponibilidad.md) · [Soporte tras la sucesora →](./soporte-tras-la-sucesora.md)

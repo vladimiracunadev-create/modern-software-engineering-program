@@ -1,6 +1,6 @@
 # Falsable
 
-[↑ Glosario](../../README.md) · [← Falsa denegación](./falsa-denegacion.md) · [Falso negativo →](./falso-negativo.md)
+[↑ Glosario](../../README.md) · [← Falsa denegación](./falsa-denegacion.md) · [Falsificación de solicitudes del lado del servidor →](./falsificacion-de-solicitudes-del-lado-del-servidor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Falsa denegación](./falsa-denegacion.md) · [Falso negativo →](./falso-negativo.md)
+[↑ Glosario](../../README.md) · [← Falsa denegación](./falsa-denegacion.md) · [Falsificación de solicitudes del lado del servidor →](./falsificacion-de-solicitudes-del-lado-del-servidor.md)

@@ -1,7 +1,7 @@
 # ADR-009 — Modularización curricular, numeración local y evolución independiente de bloques
 
-- Estado: **implementada** en la rama `reestructuracion-curricular` (2026-12-23); se acepta al fusionarla a `main` tras CI en verde y
-  aprobación de una persona. Hasta entonces `main` conserva `SE-NNN`.
+- Estado: **aceptada** (2026-12-23). Fusionada a `main` en `80215e5bd` con `Validate` y `Security` en verde; el flujo `Pages` falló en esa
+  fusión por contar las redirecciones de identificadores antiguos como páginas y se corrigió en un commit posterior.
 - Sustituye parcialmente, **cuando se acepte**, a [ADR-007](ADR-007-pedagogical-renumbering-and-new-parts.md) en lo que
   fija la identidad de una clase por su número global (`new = 12 * parte + posición`) y la forma «12 clases por parte».
   Conserva de ADR-007 el orden pedagógico vigente, las Partes 34 y 42 reservadas y el mapa histórico `docs/ID-MIGRATION.*`.
@@ -114,3 +114,14 @@ Antes de la fusión: descartar la rama; `main` y la etiqueta `pre-reestructuraci
 ## Qué no cambia
 
 Las clases, su contenido, las figuras, los experimentos, las licencias, los roles y las entradas del glosario se conservan.
+
+## Deuda reconocida tras la fusión (2026-12-23)
+
+Esta decisión cambió la **identidad y la numeración**, no el **dimensionado pedagógico** de los bloques. Queda pendiente, y no debe darse por hecho:
+
+1. **Tamaño de los bloques.** Los 52 bloques siguen teniendo 12 clases porque así venían, no porque cada tema lo pida. Falta un diagnóstico por
+   bloque (qué falta, qué sobra) y escribir las clases nuevas completas, con revisión cualitativa. El modelo ya lo admite sin renumerar.
+2. **Glosarios.** Las treinta vistas son proyecciones léxicas sobre los conceptos que el programa ya define y varias quedan cortas (metodologías,
+   autores, estándares). No se estudió cómo resolvieron los glosarios los repositorios hermanos de Derecho y Psicología; hacerlo es la base para rehacerlas.
+3. **Visuales.** Las vistas del glosario, el mapa de bloques, las rutas por rol y las comparaciones aún no tienen figuras SVG.
+4. **PDF y aplicaciones.** No se regeneraron; los lanzamientos vigentes describen 612 clases y 47 guías.

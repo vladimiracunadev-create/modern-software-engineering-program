@@ -15,6 +15,7 @@
 - el mapa completo (`docs/migracion-curricular/MAPA-MIGRACION-CURRICULAR.json` y `.csv`), el inventario previo y la auditoría están en `docs/migracion-curricular/`;
 - catorce guías de rol de arquitectura (ADR-008): Enterprise, Business, Application, Technology, Infrastructure, Data, Integration, Security, Cloud, Cloud Solutions, Information, Digital Transformation, Systems y Platform Architect; las guías pasan de 47 a 61 y el glosario de 2793 a 2807 conceptos;
 - el glosario gana treinta vistas de consulta (`glosario/vistas/`) generadas desde la misma base de 2807 conceptos y 30 pares comparados con definiciones, diferencia, cuándo usar cada uno, ejemplo, errores y clases (`glosario/comparaciones.json`);
+- ADR-009 aceptada y fusionada a `main` (`80215e5bd`); el flujo `Pages` se corrigió después para no contar las redirecciones `SE-nnn.html` como páginas; queda registrada la deuda pendiente (bloques de tamaño uniforme, glosarios, figuras, PDF y apps) en el ADR y en el ROADMAP;
 - los PDF y las aplicaciones ya publicados conservan la numeración y los conteos anteriores (612 clases, 47 guías) hasta que se regeneren.
 
 

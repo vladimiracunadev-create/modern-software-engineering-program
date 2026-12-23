@@ -279,3 +279,14 @@ terminología, duplicaciones, fuentes, laboratorios, evaluaciones, proyectos, pr
 rutas, archivos vacíos, placeholders y referencias inventadas. El informe resultante
 explica qué existía, qué faltaba, qué se amplió, qué se creó, qué se preservó y qué queda
 pendiente, con métricas antes/después que no sustituyen el juicio cualitativo.
+
+## Trabajo pendiente tras la reestructuración curricular (ADR-009)
+
+Registrado el 2026-12-23, después de fusionar la numeración local por bloque. Ninguno de estos puntos está hecho.
+
+1. **Dimensionar cada bloque.** Diagnóstico por bloque de qué clases faltan o sobran y desarrollo de las nuevas con revisión cualitativa
+   (hoy todos los bloques tienen 12 clases por herencia, no por criterio pedagógico).
+2. **Rehacer los glosarios** a partir del estudio de los glosarios de los repositorios de Derecho y Psicología (solo lectura).
+3. **Figuras SVG** para el glosario y las vistas, el mapa de bloques, las rutas por rol y las comparaciones.
+4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (624 clases, 61 guías, 2807 conceptos).
+5. **Revisión humana experta** de las 14 guías de arquitectura y de las 30 comparaciones.

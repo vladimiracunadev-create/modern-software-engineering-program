@@ -70,7 +70,7 @@ def expected_volume(slug: str, curriculum: dict) -> dict:
 def glossary_slugs() -> list[str]:
     """Entradas del glosario publicadas (una página por concepto, sin contar el índice)."""
     gdir = bp.SITE / "glosario"
-    return sorted(p.stem for p in gdir.rglob("*.html") if p.name != "index.html") if gdir.is_dir() else []
+    return sorted(p.stem for p in gdir.rglob("*.html") if p.name != "index.html" and "vistas" not in p.relative_to(gdir).parts) if gdir.is_dir() else []
 
 
 def inventory_count() -> int:

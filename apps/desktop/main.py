@@ -73,7 +73,7 @@ def inventory(root: Path) -> dict:
     annexes = sorted(p.stem for p in (root / "anexos").glob("*.html") if p.name != "index.html")
     cases = {kind: sorted(p.stem for p in (root / "casos" / kind).glob("*.html") if p.name != "index.html")
              for kind in ("exito", "fallo")}
-    glossary = [p for p in (root / "glosario").rglob("*.html") if p.name != "index.html"]
+    glossary = [p for p in (root / "glosario").rglob("*.html") if p.name != "index.html" and "vistas" not in p.relative_to(root / "glosario").parts]
     return {
         "classes": len(classes),
         "first_class": classes[0] if classes else None,

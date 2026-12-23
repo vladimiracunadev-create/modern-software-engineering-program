@@ -10,8 +10,8 @@ el [estándar pedagógico](../docs/PEDAGOGICAL-STANDARD.md) y la
 - Es una superficie propia, como los talleres o simuladores de otros programas: dos páginas especiales
   ([éxito](exito/README.md) y [fallo](fallo/README.md)) y un archivo por caso.
 - **No** son clases, **no** son roles, **no** crean partes y **no** cambian los contadores de
-  612 clases y 51 partes. No se escribe ningún ADR de ampliación de clases por ellos.
-- Se leen **después** de la teoría. Cada caso enlaza las clases reales (`SE-nnn`) que explican lo que
+  624 clases y 52 partes. No se escribe ningún ADR de ampliación de clases por ellos.
+- Se leen **después** de la teoría. Cada caso enlaza las clases reales (`SE-Pnn-Cnnn`) que explican lo que
   muestra; no las sustituye.
 
 ## Los casos (registro único)
@@ -48,7 +48,7 @@ prefijo del título). Las marcadas «solo fallo» van únicamente en `casos/fall
 | 9 | `Qué falló en cada instancia` | solo fallo: instancia por instancia, qué se esperaba y qué ocurrió |
 | 10 | `Causa raíz y factores` | solo fallo: detonante, condiciones latentes y factores de contexto, sin buscar culpables |
 | 11 | `Mejoras que debieron hacerse` | solo fallo: cada mejora ligada a la causa que corta y a la clase que la enseña |
-| 12 | `Vínculo con el curso` | al menos cinco enlaces a clases reales `SE-nnn` y qué mecanismo muestra el caso de cada una |
+| 12 | `Vínculo con el curso` | al menos cinco enlaces a clases reales `SE-Pnn-Cnnn` y qué mecanismo muestra el caso de cada una |
 | 13 | `Qué no generalizar` | condiciones propias del caso que no se transfieren |
 | 14 | `Fuentes públicas verificadas` | al menos cinco enlaces `https` abiertos; qué afirma cada fuente |
 

@@ -123,7 +123,7 @@ def check_tree(site: Path, expect: dict, repo_hashes: dict[str, str], exact: boo
         if (site / "casos").is_dir() else []
     if len(cases) != expect["cases"]:
         problems.append(f"{len(cases)} casos, se esperaban {expect['cases']}")
-    terms = [p for p in (site / "glosario").rglob("*.html") if p.name != "index.html"] if (site / "glosario").is_dir() else []
+    terms = [p for p in (site / "glosario").rglob("*.html") if p.name != "index.html" and "vistas" not in p.relative_to(site / "glosario").parts] if (site / "glosario").is_dir() else []
     if len(terms) != expect["glossary"]:
         problems.append(f"{len(terms)} conceptos de glosario, se esperaban {expect['glossary']}")
     absent = changed = 0

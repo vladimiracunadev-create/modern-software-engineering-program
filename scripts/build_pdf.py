@@ -216,7 +216,7 @@ def glossary_paths() -> dict[str, str]:
         gdir = SITE / "glosario"
         if gdir.is_dir():
             for page in gdir.rglob("*.html"):
-                if page.name != "index.html":
+                if page.name != "index.html" and "vistas" not in page.relative_to(gdir).parts:
                     _GLOSSARY_PATHS[page.stem] = page.relative_to(gdir).as_posix()
     return _GLOSSARY_PATHS
 
@@ -865,7 +865,7 @@ def finalize(doc, out: Path, vol: Volume, prov: dict, pages: dict[str, int]) -> 
         "title": f"{PROGRAM} — {vol.title}",
         "author": "Vladimir Acuña",
         "subject": vol.subtitle,
-        "keywords": "ingeniería de software, curso, español, SE-001, programa profesional",
+        "keywords": "ingeniería de software, curso, español, SE-Pnn-Cnnn, programa profesional",
         "creator": "scripts/build_pdf.py",
         "producer": "Microsoft Edge/Chromium + PyMuPDF",
         "creationDate": stamp,

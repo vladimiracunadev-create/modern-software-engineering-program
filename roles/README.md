@@ -29,7 +29,7 @@ en fichas breves.
 
 Cada rol tiene además su entrada en el [glosario](../glosario/README.md), con los términos de su oficio enlazados a las clases donde se enseñan.
 
-Las 51 partes (`SE-001`–`SE-612`) tienen contenido desarrollado, a falta de revisión
+Las 52 partes (624 clases, `SE-P00-C001` a `SE-P51-C012`) tienen contenido desarrollado, a falta de revisión
 editorial humana independiente.
 Una ruta describe el recorrido previsto y no certifica que el material haya sido aprobado
 por una revisión humana independiente.

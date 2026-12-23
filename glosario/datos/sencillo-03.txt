@@ -1,0 +1,140 @@
+hilo|Una línea de ejecución dentro de un programa; los hilos de un mismo programa comparten su memoria.
+hipotesis-de-estado-estable|La afirmación, con un umbral, de cómo se ve el sistema cuando funciona normal, para comprobar que sigue así durante un experimento.
+hipotesis-falsable|Una afirmación con umbral y regla de decisión fijados antes de mirar, que un resultado podría desmentir.
+hipotesis-rivales|Al menos dos explicaciones distintas de un fallo, planteadas a la vez, cada una con predicciones diferentes para poder descartarlas.
+historias-de-usuario|Una unidad pequeña de valor, descrita en una tarjeta, conversada con el equipo y confirmada con una prueba.
+holgura|El tiempo que una tarea puede retrasarse sin atrasar todo el trabajo.
+huella|Un valor calculado a partir del contenido de un archivo; si el contenido cambia, la huella cambia.
+iaas|Alquilar máquinas, red y almacenamiento virtuales y encargarte tú de instalar y operar todo lo demás.
+idempotencia|Hacer la operación una vez o varias veces deja el mismo resultado. Permite reintentar sin miedo.
+identidad-de-una-version|Un identificador estable (etiqueta, commit o hash) que dice exactamente qué versión es.
+identificabilidad|Qué tan posible es reconocer a una persona dentro de un conjunto de datos, sola o combinando datos.
+identificador-de-correlacion|Un código que acompaña a una operación para poder unir todos los registros que dejó en distintos lugares.
+implementaciones-idiomaticas|Una solución escrita con las costumbres propias del lenguaje o del estilo de programación, no traducida a la fuerza.
+incertidumbre|Lo que no sabes y que sería relevante para decidir.
+incertidumbre-residual|El rango de valores reales que todavía son compatibles con lo observado, expresado como intervalo.
+incompletitud|Falta decir qué debe hacer el sistema en una situación que sí puede ocurrir.
+indice-como-proyeccion|Un índice es una copia ordenada de parte de los datos que acelera las búsquedas, pero cuesta mantenerla al día.
+inferencia|Una conclusión que sacas a partir de lo que observaste y de lo que supones.
+informe-de-decision|El documento que cierra una comparación: qué se midió, qué se encontró, qué se decide y qué queda pendiente.
+informe-de-limites|La parte de un entregable que dice lo que se hizo, lo que no y lo que ninguna comprobación automática detecta.
+instancia|Una copia de la aplicación que está funcionando en este momento.
+instantanea|Una copia de un resultado guardada para comparar exactamente en cada ejecución y detectar cambios no previstos.
+interbloqueo|Varias tareas se esperan unas a otras, cada una reteniendo lo que otra necesita, y ninguna avanza.
+interfaz|El punto donde dos partes intercambian información, control o responsabilidad.
+interfaz-de-secuencia|Las operaciones que ofrece una colección ordenada: acceso por posición, longitud, insertar, borrar.
+interferencia|El efecto que tiene una carga de trabajo sobre otra porque comparten recursos y se estorban.
+invalidacion|Borrar o actualizar un dato guardado en caché cuando el original cambió, para no servir un dato viejo.
+invariante|Algo que siempre debe ser cierto en ciertos puntos de un proceso o de la vida de un objeto.
+invariante-del-flujo|Una condición que debe cumplirse pase lo que pase, como que cada entrega quede registrada exactamente una vez.
+invariantes-alrededor-de-transiciones|Programar con estados cuidando lo que debe ser cierto antes y después de cada cambio de estado.
+inventario-de-diferencias|Una tabla de las cosas que se comportan distinto entre plataformas, cada una con su causa y su decisión.
+inversion-de-prioridad|Una tarea importante espera a una menos importante que tiene lo que necesita, y otra intermedia se le adelanta.
+inyeccion-de-fallas|Provocar a propósito una falla controlada para ver si el sistema la detecta y se recupera.
+inyeccion-de-fallos|Introducir un fallo deliberado en un sistema o en su modelo para observar si se detecta y cómo se recupera.
+issue|Un problema que ya ocurrió y exige acción, con responsable, fecha y criterio de cierre.
+job-stories|Un relato que parte de una situación, una motivación y un resultado buscado, sin depender de un tipo de usuario.
+journey-de-desarrollador|El recorrido completo de una persona con una biblioteca, SDK o API, desde que la conoce hasta que la usa en producción.
+k-anonimato|Que cada persona del conjunto de datos sea indistinguible de al menos k-1 más por sus datos de contexto.
+kappa-de-cohen|Una medida de cuánto coinciden dos personas al clasificar lo mismo, descontando lo que coincidirían por azar.
+language-server-protocol|Un protocolo común para que un editor y un servidor de lenguaje se entiendan; permite autocompletar y navegar el código en cualquier editor.
+lanzamiento-por-fases|Publicar una versión a una parte creciente de los usuarios en lugar de a todos de golpe.
+latencia|El tiempo que pasa entre que algo empieza y que llega el resultado.
+latencia-de-cola|Qué tan lentas son las peticiones más lentas; se mide con un percentil alto como el p99.
+lector-tolerante|Quien lee datos usa los campos que conoce e ignora los que no, para que nuevos campos no lo rompan.
+lectura-obsoleta|Una lectura que devuelve un dato anterior a una escritura que ya se había confirmado.
+lectura-partida|Leer un valor y obtener una mezcla de dos escrituras distintas, porque otra tarea lo estaba cambiando.
+lenguaje-ubicuo|El vocabulario que comparten las personas expertas del negocio y el equipo, usado igual en conversaciones y en el código.
+ley-de-conway|Los sistemas terminan pareciéndose a la forma en que se comunica la organización que los construye.
+ley-de-little|En un sistema estable, cuántos elementos hay dentro es igual a cuántos llegan por segundo multiplicado por cuánto tardan en salir.
+limite-declarado|Decir de forma explícita lo que un trabajo no cubre ni demuestra.
+linea-base|Una versión acordada de los requisitos que sirve de referencia y solo cambia con una decisión formal.
+linter|Una herramienta que revisa el código sin ejecutarlo y avisa de usos sospechosos o que rompen las convenciones.
+lockfile|Un archivo que fija exactamente qué versiones de las dependencias se instalaron, para repetir la instalación.
+lote|Un grupo de elementos que se procesan juntos en una etapa.
+maestro-dorado|El registro de las salidas actuales de un programa, usado como referencia para detectar cambios.
+manifiesto|Una lista de elementos con su identificador y su huella, para verificar que un conjunto está completo y sin alterar.
+mantenimiento|Corregir, adaptar y mejorar el software después de que ya está en uso; no es una etapa final, es parte de la vida del producto.
+mapa-de-contextos|El esquema de los contextos de un sistema y del tipo de relación entre cada par de ellos.
+maquina-de-estados|Un modelo con un número finito de estados y reglas de qué evento lleva de uno a otro.
+marca-de-agua|El instante hasta el que se decide esperar a los datos que llegan tarde antes de cerrar una ventana de proceso.
+matriz-de-compatibilidad|Una tabla de combinaciones que se prueban de verdad para saber qué funciona con qué.
+matriz-de-compromisos|Una tabla que compara alternativas en cada criterio y muestra qué se gana y qué se pierde con cada una.
+matriz-de-soporte|La tabla de plataformas, versiones y escenarios que realmente se prueban, y por tanto se prometen.
+mecanismo|La explicación de cómo algo produce su efecto, paso a paso, no solo el nombre del fenómeno.
+metadata-de-proyecto|Los datos declarados que describen un paquete: nombre, versión, dependencias y cómo construirlo.
+metadatos|Datos que describen a otros datos, como el autor, la fecha o el tamaño de un archivo.
+metaprogramacion|Escribir código que genera o modifica otro código, o que cambia el comportamiento del programa mientras corre.
+metrica-contraria|Una medida que vigila el daño posible de perseguir una meta; si la meta premia el volumen, la contraria vigila la calidad.
+metrica-de-vanidad|Un número que sube y se ve bien, pero que no cambia ninguna decisión si baja.
+metrica-norte|La medida única de resultado que resume el valor que se entrega y orienta las decisiones del equipo.
+metricas-interpretadas|Mediciones que se reportan con su contexto: qué miden, con qué datos y qué límites tienen.
+migracion|Un cambio ordenado y registrado en la estructura o en los datos de una base de datos.
+minimizacion|Recoger y guardar solo los datos que hacen falta para un fin declarado.
+minimo-necesario|Pedir solo el permiso o la información más pequeña sin la cual la función no puede hacerse.
+minimo-privilegio|Dar a cada persona o programa solo los permisos que necesita para su tarea, y ninguno más.
+mirar-los-resultados|Revisar los datos de un experimento una y otra vez hasta que parezca que funciona; así se declaran ganadores falsos.
+modelo-de-amenazas|Un mapa mantenido de qué hay que proteger, quién podría atacarlo, cómo y qué defensas existen.
+modelo-de-aplicacion|Las reglas con que una plataforma crea, mantiene y termina el código en ejecución.
+modelo-de-informacion|La descripción de los datos que se guardan, sus claves y las reglas que deben cumplir.
+modelo-de-ingreso|La regla que convierte el uso de un cliente en dinero: por usuario, por uso, suscripción plana.
+modelo-incremental|Entregar el producto en partes utilizables, elegidas por valor y riesgo.
+modelo-iterativo|Trabajar en ciclos que repiten construir, mostrar y aprender, para corregir la dirección.
+modelo-predictivo|Planificar todo por fases (analizar, diseñar, construir, probar, entregar) con alcance, costo y plazo comprometidos de antemano.
+monolito|Un sistema que se publica como una sola unidad; no habla del tamaño sino de cómo se despliega.
+monolito-modular|Un monolito con módulos de fronteras estrictas que se podrían separar más adelante si hiciera falta.
+moscow|Una forma de priorizar: lo que debe estar, lo que debería, lo que podría y lo que no estará esta vez.
+mutacion|Un cambio malo que se introduce a propósito para comprobar si las pruebas lo detectan.
+mutante-equivalente|Un cambio que no altera ningún resultado observable, así que ninguna prueba podría detectarlo.
+n-mas-1|Una lista de N elementos que provoca N consultas más la primera, en lugar de traerlo todo de una vez.
+necesidades|El resultado que una persona busca, dicho desde su punto de vista y sin nombrar la solución.
+negociacion-por-intereses|Negociar a partir de las razones detrás de cada posición, no de las posiciones mismas.
+nodo-completo|Un nodo de un árbol de métricas con nombre, fórmula, responsable y la decisión que informa.
+normalizacion|Llevar los datos a una forma estándar para poder compararlos o guardarlos sin duplicados.
+normalizacion-unicode|Convertir un texto a una forma canónica para que letras que se ven iguales se comparen como iguales.
+objetivo-de-punto-de-recuperacion|Cuántos datos como máximo aceptas perder tras una falla, medido en tiempo (RPO).
+obligaciones-externas|Exigencias de una ley, un contrato o una norma que el equipo no puede negociar como una preferencia.
+observabilidad|La capacidad de explicar lo que pasa dentro de un sistema a partir de lo que emite, incluso ante preguntas no previstas.
+observacion|El registro de lo que ocurrió, con el método usado y su límite.
+obsolescencia|Que algo deje de ser soportado o útil porque el entorno cambió o el fabricante lo abandonó.
+offline-first|Diseñar para que la aplicación funcione con lo guardado localmente y la red solo sincronice después.
+openapi|Un formato para describir una API web: rutas, parámetros, respuestas y formatos de los datos.
+operabilidad|Qué tan fácil es que otras personas, distintas de quienes lo construyeron, mantengan un dispositivo durante toda su vida útil.
+operacion|Una acción que el sistema ejecuta, o la actividad diaria de mantener un servicio funcionando.
+operaciones-idempotentes|Operaciones cuyo efecto es el mismo si se aplican una o varias veces.
+oportunidades|Un problema o necesidad con tamaño estimado, consecuencia medible y una ventana en la que vale la pena actuar.
+oraculo|El mecanismo que decide si el resultado de una prueba es el correcto.
+orden-e-iteracion|En qué orden entrega sus elementos una colección al recorrerla y qué garantías da sobre ello.
+outbox-transaccional|Guardar los mensajes a enviar en la misma base de datos y transacción que el cambio, para no perder ni duplicar.
+paas|Alquilar un entorno ya gestionado donde subes tu código sin administrar el sistema operativo.
+paquete-de-evidencia|El conjunto de datos que prueba cómo se construyó, verificó y aprobó una versión.
+paquete-del-dispositivo|Un documento que reúne las decisiones clave de un dispositivo: identidad, versiones, reversión, claves y límites.
+paridad-de-entornos|Qué tan parecidos son los entornos (desarrollo, pruebas, producción) en versiones y configuración.
+particion|Una parte de un conjunto mayor tratada como unidad: de datos, de disco o de un grupo de nodos.
+pasarela|Un equipo que conecta dispositivos de una red local con una más grande, traduciendo protocolos.
+patrones-de-reparacion|Movimientos repetibles para arreglar una frase de requisito: cuantificar, acotar, completar y nombrar el sujeto.
+peor-caso-de-ejecucion|La cota máxima de tiempo que una tarea puede tardar en el peor escenario, imprescindible en sistemas de tiempo real.
+percentil|El valor bajo el cual queda una proporción dada de las mediciones; el p95 deja por debajo el 95 %.
+perfil-como-hipotesis|Leer un perfil de rendimiento como una pista de dónde mirar, no como la prueba de la causa.
+perfil-de-operaciones|La descripción de qué operaciones hará un programa sobre una estructura y con qué frecuencia.
+pipeline|Una cadena donde la salida de cada etapa es la entrada de la siguiente.
+plan|El cálculo previo de las acciones necesarias para llevar lo que existe a lo que se declaró, antes de aplicarlas.
+plan-de-ejecucion|La secuencia de pasos que la base de datos elige para resolver una consulta.
+plataforma|Capacidades, reglas e interfaces con su operación, para que otros construyan encima.
+plataforma-minima|El conjunto acotado de capacidades que una plataforma puede ofrecer y sostener con evidencia.
+poda-segura|Descartar una rama completa de búsqueda sin explorarla, habiendo demostrado que no puede contener la mejor solución.
+politica-como-codigo|Una regla escrita de modo que una herramienta pueda comprobarla sola, en cada cambio.
+portabilidad|Poder ejecutar el mismo software en otro entorno y obtener el mismo resultado.
+portafolio|El conjunto de aplicaciones que una institución mantiene.
+poscondicion|Lo que una operación garantiza al terminar, siempre que se cumplieron sus condiciones de entrada.
+postcondicion|Lo que una operación asegura al finalizar si se cumplió su precondición.
+postmortem-sin-culpa|Revisar un incidente asumiendo que cada persona actuó con la información que tenía, para mejorar el sistema y no culpar.
+potencia|La probabilidad de detectar un efecto que sí existe.
+precedencia|El orden en que se consultan las fuentes de configuración cuando hay varias para el mismo valor.
+precision|Qué tan exacta es una medida o, en un aviso, qué proporción de lo que marcó era realmente un caso.
+precondicion|Lo que debe ser cierto al llamar a una operación; si no se cumple, el defecto es de quien llama.
+preguntas-criticas|Preguntas cuya respuesta desfavorable cambiaría o cancelaría una decisión; se contestan primero.
+preguntas-de-investigacion|Preguntas de una entrevista que piden a la persona contar episodios concretos, no opiniones.
+preguntas-sobre-el-pasado|Preguntas que piden describir algo que la persona hizo en una situación real, en vez de lo que haría.
+presupuesto|Un límite que se mide y que tiene una acción asociada si se supera: de error, de tiempo, de costo.
+presupuesto-de-error|La cantidad de fallo que un objetivo de servicio permite en su ventana; mientras sobra, se puede innovar.

@@ -1,5 +1,9 @@
 # Parte 39 — Build, release y cadena de suministro
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 39: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-39.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 38](../part-38-seguridad-privacidad-y-cumplimiento/README.md) decidió qué amenazas, datos y obligaciones importan. La pregunta cambia de «¿qué puede salir mal con el sistema?» a «¿cómo llega el código desde quien lo revisó hasta quien lo ejecuta, y qué evidencia permite a otra persona comprobar que no cambió por el camino?». Esta parte trabaja sobre **el canal de release de la API de entregas de la plataforma educativa y de su cliente de línea de órdenes**, un caso sintético: un árbol de código que se empaqueta, se almacena, se firma, se verifica, se versiona, se expone gradualmente y se actualiza en equipos ajenos.
 
 ## Pregunta rectora

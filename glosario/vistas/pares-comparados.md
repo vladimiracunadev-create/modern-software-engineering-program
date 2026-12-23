@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 30 comparaciones con definiciones, diferencia fundamental, cuándo usar y cuándo no usar cada concepto, ejemplo, errores habituales y las clases donde se estudian. Las fuentes primarias de cada afirmación están en la sección «Fuentes» de las clases enlazadas.
 
 ## Biblioteca, framework, SDK y plataforma

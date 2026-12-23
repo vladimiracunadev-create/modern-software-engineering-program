@@ -1,0 +1,130 @@
+acceso-de-emergencia|Una llave de repuesto para casos graves: das permisos fuertes por poco tiempo, dejas escrito por qué y lo revisas después.
+aceptacion-desde-el-consumidor|Probar un producto como lo haría alguien que no lo conoce: si esa persona no logra usarlo siguiendo la guía, el producto no está terminado.
+acoplamiento|Cuánto necesita una pieza conocer a otra para funcionar. Cuanto más se conocen, más cuesta cambiar una sin romper la otra.
+actividad|Todo lo que la gente hace dentro del producto: entrar, hacer clic, mandar mensajes. Mide movimiento, no si les sirvió.
+actualizacion-diferencial|Enviar solo lo que cambió entre dos versiones de un programa en vez de mandarlo entero, para gastar menos datos y energía.
+actualizacion-perdida|Dos personas editan el mismo dato a la vez y una de las ediciones desaparece sin que nadie vea un error.
+adaptador|Una pieza que traduce entre dos sistemas que hablan distinto, para que uno pueda usar al otro sin conocer sus detalles.
+adopcion|De las personas a quienes iba dirigido el producto, cuántas empezaron a usarlo dentro de un plazo.
+adr|Una nota corta que deja escrito qué se decidió en el diseño, por qué y qué alternativas se descartaron, para no volver a discutirlo.
+afirmacion-refutable|Una afirmación tan concreta (qué, cuánto y en quién) que un resultado podría demostrar que es falsa.
+agrupar-por-necesidad|Juntar pedidos distintos que en el fondo buscan lo mismo, para resolver la necesidad y no cada pedido por separado.
+alcance|Hasta dónde llega algo: lo que se va a hacer, lo que cubre una regla o lo que alcanza una variable en el código.
+almacen-de-caracteristicas|Un lugar donde se guardan los datos de entrada de un modelo de IA para usar los mismos al entrenar y al responder.
+alternativas-existentes|Todo lo que la gente hace hoy para resolver su problema, incluso no hacer nada. Ese es el verdadero competidor.
+ambiguedad|Una frase que puede entenderse de dos maneras razonables con consecuencias distintas; en requisitos es una fuente de errores.
+amplificacion-por-reintentos|Cuando un servicio falla y todos reintentan a la vez, la carga se multiplica y lo hunde más.
+analisis|Revisar todo lo recogido para encontrar repetidos, choques y huecos, y convertirlos en decisiones o preguntas.
+analisis-de-alcance|Averiguar qué partes habría que revisar si se hace un cambio, siguiendo los vínculos entre los documentos.
+analisis-de-impacto|Estimar qué más se afecta si cambias algo, antes de cambiarlo, siguiendo las dependencias.
+analisis-de-sensibilidad|Mover un dato de un cálculo y ver cuánto cambia el resultado, para saber qué supuestos importan de verdad.
+analisis-estatico|Revisar el código con reglas automáticas sin ejecutarlo, para detectar patrones que suelen traer errores.
+api-publica|Todo lo que tu software promete a otros: nombres, formas de uso y comportamiento. Cambiarlo puede romper a quien depende de ello.
+arbol-de-busqueda|Una forma de guardar datos ordenados en ramas, de modo que cada decisión descarta la mitad y buscar es rápido.
+arbol-de-utilidad|Una lista ordenada de situaciones de calidad (rapidez, seguridad…) con su importancia y su dificultad, para decidir qué proteger primero.
+arranque-en-frio|La demora cuando no hay nada listo y hay que preparar un entorno desde cero para atender una petición.
+artefacto-e-instalacion|Comprobar un paquete como lo recibirá quien lo use: construirlo, instalarlo limpio y ver que funciona.
+atomicidad|Una operación se hace entera o no se hace; nadie ve un resultado a medias.
+atributos-de-calidad|Las cualidades del sistema que no son qué hace sino cómo lo hace: rapidez, fiabilidad, seguridad, facilidad de uso.
+audiencia|El grupo de personas para quien escribes, descrito por lo que sabe, lo que quiere lograr y el tiempo que tiene.
+autenticacion|Comprobar que quien llama es quien dice ser.
+autorizacion|Decidir qué puede hacer alguien que ya sabemos quién es.
+backtracking|Probar un camino, y si se llega a un callejón sin salida, volver atrás y probar otro, hasta resolver o agotar las opciones.
+bandera-de-funcionalidad|Un interruptor en el código que enciende o apaga una función sin tener que publicar de nuevo el programa.
+benchmark|Una medición repetible de cuánto tarda o gasta un trozo de código, con las condiciones anotadas para poder repetirla.
+benchmark-versionado|Tratar una medición de rendimiento como parte del proyecto: guardada, repetible y con su historia.
+biblioteca|Código ya hecho que tu programa llama cuando lo necesita; tú decides cómo usarlo.
+biseccion|Buscar en el historial, dividiendo a la mitad cada vez, el cambio exacto que introdujo un error.
+bloom-filter|Una estructura muy pequeña que responde «seguro que no está» o «quizá está», sin guardar los datos.
+bm25|Una fórmula para ordenar documentos según qué tanto contienen las palabras buscadas, dando más peso a las palabras raras.
+borde-de-la-red|Los puntos de ejecución cercanos a quien usa el servicio, para responder rápido sin ir siempre al servidor central.
+brecha|La distancia entre la evidencia que tienes y la que necesitas.
+build-aislado|Construir un paquete sin depender de lo que casualmente haya instalado en tu máquina, solo de lo que el proyecto declara.
+bulkhead|Repartir un recurso en compartimentos, como los de un barco, para que un fallo en uno no hunda a los demás.
+calentamiento|El tiempo que necesita una instancia nueva para llenar sus cachés y abrir conexiones antes de rendir bien.
+calibracion|Que cuando un pronóstico dice «80 % seguro», acierte más o menos 8 de cada 10 veces.
+cambio-compatible|Un cambio en un servicio que no rompe a nadie que ya lo usaba.
+cambio-dirigido|Un cambio pequeño y fijo que se añade a propósito para comprobar si varias soluciones lo manejan igual de bien.
+cambio-rompedor|Un cambio que puede dejar de funcionar a quien ya usaba la versión anterior.
+camino-critico|La cadena de tareas dependientes más larga: su duración fija lo más rápido que puede terminar el trabajo.
+camino-dorado|La forma recomendada y automatizada de hacer una tarea frecuente, con las protecciones ya puestas.
+candidatos-equivalentes|Opciones que se comparan en igualdad de condiciones: misma interfaz, mismos errores, para que la comparación sea justa.
+capa|Un grupo de responsabilidades parecidas que se apilan, y cada capa solo usa la de abajo.
+capa-anticorrupcion|Un traductor entre dos sistemas para que el modelo de uno no contamine el del otro.
+capacidad|Palabra con varios sentidos: lo que un sistema puede atender, lo que un equipo puede entregar o lo que una organización sabe hacer.
+capacidad-de-mejora|El tiempo que el equipo reserva en cada ciclo para mejorar su propia forma de trabajar.
+captura-de-cambios|Leer el registro de cambios de una base de datos para enviar cada alta, modificación o baja a otro sistema.
+carga-cognitiva|El esfuerzo mental que tiene que hacer un equipo para recordar cosas que no son su trabajo principal.
+cargas-adversarias|Entradas elegidas a propósito para sacar el peor comportamiento de un algoritmo, no al azar.
+causa-comun|Un solo evento que estropea a la vez varias piezas que se creían independientes.
+ciclo-de-trabajo|La fracción del tiempo que un dispositivo permanece despierto; el resto duerme para ahorrar batería.
+circuit-breaker|Un cortacorriente para llamadas: si un servicio falla seguido, deja de llamarlo un rato y lo vuelve a probar después.
+clase-base-fragil|Cuando cambiar por dentro una clase madre rompe a sus clases hijas aunque su interfaz no haya cambiado.
+clave-caliente|Una clave que recibe muchísimas más peticiones que las demás y sobrecarga a la máquina que la guarda.
+clave-de-idempotencia|Un código único que identifica una operación para que, si se repite por un reintento, no se haga dos veces.
+clave-sustituta|Un identificador inventado por el sistema, sin significado de negocio, que identifica un registro de forma estable.
+cobertura|La fracción de lo que se debía cubrir o detectar que realmente se cubrió; puede ser de código, de defectos o de pruebas.
+cobertura-combinatoria|Asegurar que cada combinación de ciertos valores aparece al menos una vez en las pruebas.
+cobertura-de-pares|Asegurar que cada combinación de valores de dos factores aparece al menos una vez, sin probar todas las combinaciones posibles.
+codigo-de-conducta|El documento que dice qué comportamiento se espera en una comunidad y cómo se reportan y resuelven los problemas.
+codigo-de-control|Unos bits extra que se agregan a un mensaje para detectar si se dañó al viajar.
+codigo-de-salida|El número con que un programa avisa cómo terminó; por convención, cero significa que salió bien.
+cohesion|Qué tanto cambian y se entienden juntas las partes de un módulo. Alta cohesión: todo lo que está junto debe estarlo.
+cola-de-trabajo|Una fila de tareas donde varios trabajadores compiten: cada tarea la toma uno solo y se borra al terminarla.
+comando|Un mensaje que pide hacer algo a un destinatario concreto, y que puede ser rechazado.
+commit-atomico|Un cambio que hace una sola cosa, deja el proyecto funcionando y se puede deshacer sin arrastrar otras cosas.
+compactacion|Conservar solo el último mensaje de cada clave para quedarse con el estado actual y no con toda la historia.
+comparacion-en-sombra|Probar un sistema nuevo con copias del tráfico real sin que sus respuestas se usen, y comparar con el actual.
+comparacion-pareada|Comparar dos versiones sobre los mismos casos, para que cada caso dé un par de resultados comparables.
+compatibilidad-hacia-adelante|Que un lector viejo siga entendiendo los datos escritos con un formato nuevo.
+compatibilidad-hacia-atras|Que lo que funcionaba con la versión anterior siga funcionando con la nueva.
+compensacion|Una acción nueva que contrarresta un paso anterior sin borrarlo, como reembolsar un cobro.
+complejidad-accidental|La dificultad que añade la solución elegida y que podría evitarse resolviendo el problema de otra forma.
+complejidad-esencial|La dificultad que viene del propio problema y no se puede quitar sin cambiar el problema.
+composicion-frente-a-herencia|Preferir armar un objeto con piezas que tiene antes que heredar de otro, porque hereda menos dependencias.
+comprobacion-automatica|Una verificación que hace una máquina antes o durante la revisión humana: compilar, probar, analizar.
+comprobacion-de-forma|Una revisión mecánica de algo que no depende del sentido del cambio: formato, tamaño, licencia.
+compromiso-de-capacidad|Un acuerdo de pagar por cierta capacidad durante un periodo, la uses o no, a cambio de un mejor precio.
+compromisos-entre-atributos|Cuando mejorar una cualidad cuesta otra: por ejemplo, más seguridad suele costar algo de velocidad.
+compuerta|Una prueba de paso o fallo que un cambio debe superar para avanzar.
+conciliacion|Comparar dos fuentes que registran lo mismo y explicar las diferencias.
+concurrencia|Varias tareas en curso que avanzan de forma independiente, estén o no ejecutándose exactamente a la vez.
+concurrencia-estructurada|Que cada tarea hija viva dentro de un bloque que la espera, propague sus errores y la cancele al salir.
+condicion-de-aborto|Una regla automática que detiene un experimento y deshace la falla si algo sale mal.
+condicion-de-carrera|El resultado depende de qué tarea llega primero, y ese orden no está controlado.
+condicion-de-parada|La regla que dice cuándo un agente debe detenerse y qué hacer después.
+condicion-de-salida|La señal medible que indica cuándo retirar un patrón de diseño que ya no hace falta.
+configuracion-versionada-minima|Los pocos archivos de entorno que se guardan en el repositorio para que otra persona pueda reproducir el trabajo.
+confinamiento-de-rutas|Comprobar que una ruta de archivo, ya resuelta, queda dentro de la carpeta permitida.
+conflicto|Dos objetivos o restricciones incompatibles que se resuelven decidiendo, no ignorándolos.
+conflicto-semantico|Dos cambios que se unen sin error de texto pero que juntos no tienen sentido o rompen el programa.
+construccion-reproducible|Construir el mismo código con las mismas herramientas y obtener el mismo resultado, bit a bit.
+consumidor-idempotente|Quien recibe mensajes y, aunque le llegue el mismo dos veces, deja el mismo resultado.
+contencion|Tiempo que las tareas pasan esperando un candado porque otra lo tiene.
+contenedor|Un proceso aislado que ve solo su parte del sistema y tiene recursos limitados, pero comparte el núcleo de la máquina.
+contenedor-de-desarrollo|La descripción de un entorno de trabajo aislado y repetible: imagen, herramientas y ajustes.
+contenido-de-una-especificacion|Lo que debe tener un documento para que quien lo lee pueda decidir sin tener que preguntar.
+contexto-delimitado|Un límite dentro del cual cada palabra del modelo tiene un único significado preciso.
+contextos|Las condiciones físicas, sociales y técnicas en que ocurre un trabajo y que cambian si resulta o no.
+contradiccion|Dos requisitos que no se pueden cumplir a la vez.
+contraejemplo|El recorrido concreto, paso a paso, que muestra que una propiedad que se creía cierta falla.
+contraejemplo-minimo|La entrada más pequeña que hace fallar una regla propuesta; sirve para refutarla.
+contrapresion|Cuando el que consume va lento y avisa al que produce que baje el ritmo, en vez de acumular sin límite.
+contrato|La descripción verificable de lo que una pieza promete y de lo que espera de quien la usa.
+contrato-de-bootstrap|Una guía que lleva desde una máquina con lo mínimo hasta una prueba que pasa en verde.
+contrato-de-comparacion|Las reglas que debe cumplir un orden para que ordenar tenga sentido: coherente y transitivo.
+contrato-de-datos|Un acuerdo entre quien produce datos y quien los usa sobre su forma, significado, calidad y servicio.
+contrato-de-la-biblioteca|La API pública de una biblioteca: tipos, operaciones, errores y costos esperados.
+contrato-entre-equipos|Una interfaz documentada entre dos equipos con responsable, versiones y una vía para pedir cambios.
+contrato-inteligente|Un programa guardado en una cadena de bloques que se ejecuta solo y de forma idéntica cuando se le invoca.
+contrato-multicapa|Publicar juntas varias caras de un mismo producto (librería, comando, formato) con versiones y errores alineados.
+control|Palabra con tres sentidos: gobernar un sistema, una medida de seguridad o una comprobación.
+convencion-de-mensajes|Una forma común de escribir los mensajes de cambio para que las personas y las máquinas los entiendan.
+copia-consistente|Una copia de una base de datos que corresponde a un único instante confirmado, no a pedazos de momentos distintos.
+correlacion|Enlazar las líneas de registro, métricas y trazas que pertenecen a la misma operación.
+correlacion-entre-comprobaciones|Cuánto fallan o aciertan juntas dos comprobaciones; si siempre coinciden, la segunda aporta poco.
+corte-vertical|Dividir el trabajo en pedazos que atraviesan todas las capas y ya entregan algo que se puede usar.
+coste-del-retraso|Lo que se pierde por cada unidad de tiempo en que un trabajo no está disponible; sirve para priorizar.
+costo-de-construir|Lo que cuesta dejar algo funcionando: diseño, desarrollo, pruebas y migración inicial.
+costo-de-oportunidad|Lo que dejas de ganar al elegir una opción en vez de la mejor alternativa.
+costo-por-resultado|El costo total de operar dividido por los resultados útiles logrados, no por las peticiones recibidas.

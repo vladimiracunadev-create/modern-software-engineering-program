@@ -1,5 +1,9 @@
 # Parte 42 — Ingeniería del caos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 42: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-42.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 41 enseñó a observar un servicio, a prometer un nivel de servicio y a responder cuando falla. La pregunta cambia de «¿qué hacemos cuando el sistema falla?» a «¿cómo sabemos, antes de que falle, que lo que declaramos que resiste, resiste de verdad?». Esta parte trabaja sobre **el cliente de la API de entregas de la plataforma educativa y su dependencia de almacenamiento de archivos**, un caso sintético: un servicio con tiempos de espera, reintentos, cortacircuitos y respuesta alternativa que recibe 90 peticiones por segundo en cierres de plazo, con una dependencia de 8 hilos. Cada clase convierte una práctica de la ingeniería del caos (declarar, definir el estado estable, acotar el daño, inyectar, practicar, automatizar, llevar a producción, extender a datos y a seguridad, y poner límites) en un mecanismo que se puede medir, mide cómo se engaña quien la usa mal y declara qué no demuestra.
 
 ## Pregunta rectora

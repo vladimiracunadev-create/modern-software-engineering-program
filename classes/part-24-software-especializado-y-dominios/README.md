@@ -1,5 +1,9 @@
 # Parte 24 — Software especializado y dominios
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 24: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-24.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 22](../part-22-embedded-iot-y-tiempo-real/README.md) llevó el software a dispositivos sin sistema operativo, donde el tiempo y los recursos son parte de lo correcto. La pregunta cambia de «qué hace el programa en un dispositivo» a «qué reglas trae el dominio en que trabajo y qué evidencia permite afirmar que mi software las respeta». Esta parte trabaja sobre una **plataforma educativa ficticia que incorpora, clase a clase, una pieza de un dominio especializado**: un modelo de entregas a tiempo, una cadena de datos de entregas, un aviso de riesgo con aprendizaje automático, un laboratorio de física, una sala virtual con voz y casco, el cobro de matrículas, un módulo de enfermería escolar, certificados verificables, un mapa de sedes con calendario, y una automatización de avisos. Recorre la reproducibilidad del software científico, la ingeniería de datos y el procesamiento analítico, el aprendizaje automático como componente de producto, los videojuegos y la simulación, los gráficos, el audio y la realidad extendida, las invariantes del dinero, los datos de salud y los sistemas regulados, las cadenas de bloques y los contratos inteligentes, los sistemas geoespaciales y temporales, el low-code, un taller de comparación de riesgos entre dominios y un proyecto de diseño profundo de un dominio elegido.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 49 — Patrones agénticos y sistemas con LLM
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 49: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-49.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 48](../part-48-harness-y-agentic-engineering/README.md) estudió el harness que rodea a un agente de programación. La pregunta cambia de «¿cómo gobierno el entorno de un agente que programa?» a «¿cómo construyo, mido y opero un sistema que lleva un modelo de lenguaje dentro?». Esta parte recorre los patrones con que se organiza ese sistema (workflows, agentes, orquestadores, evaluadores, memoria, recuperación), los protocolos que lo conectan con otros (MCP y A2A) y las condiciones que lo hacen operable: ejecución durable, evaluación con ruido, costo, latencia, seguridad y degradación. Usa un único caso sintético, el **asistente de *Avisos***, que atiende a coordinación con consultas de plazo, silencios de curso e incidencias abiertas.
 
 ## Pregunta rectora

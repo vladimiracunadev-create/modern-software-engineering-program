@@ -1,5 +1,9 @@
 # Parte 23 — Runtimes y plataformas modernas
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 23: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-23.svg)
+<!-- visual-bloque:fin -->
+
 Las partes anteriores enseñaron a construir, probar, desplegar y operar software sobre un computador, un sistema operativo y una nube que se dan por sentados. Esta parte baja una capa y mira los runtimes y las plataformas que cambian lo que ese software puede asumir: un formato portable y validado que corre dentro de un proceso (WebAssembly y WASI), programas verificados dentro del núcleo (eBPF), aceleradores con otro modelo de ejecución y de memoria, fronteras de aislamiento de distinta fuerza y costo (procesos, contenedores, microVM, sandboxes), hardware que demuestra a distancia qué código corre, un ordenador cuántico que cambia los supuestos de la criptografía, los algoritmos que la sustituyen y una arquitectura de confianza que no depende de la red. Todo se mide sobre el caso sintético del programa, **el servicio *Avisos***, que ahora acepta código de las universidades, calcula un riesgo para cientos de miles de estudiantes y debe poder explicar qué cubre y qué no cubre su aislamiento.
 
 ## Pregunta rectora

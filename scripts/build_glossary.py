@@ -339,6 +339,23 @@ def readme_markdown(items: list[gc.Entry]) -> str:
 
 [↑ Programa](../README.md) · [Inventario](INVENTARIO.md) · [Guía editorial](GUIDE.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada
+> y las fuentes que enlaza. No se afirma revisión humana independiente.
+
+## Elige según lo que buscas
+
+{gv.hub_table(items)}
+
+## Cómo estudiar con el glosario
+
+1. **Antes de la clase:** lee en el [glosario sencillo](vistas/sencillo.md) los términos que anuncia la clase; basta una frase por término.
+2. **Durante la clase:** cuando un término te frene, abre su entrada; «Prerrequisito» te dice qué leer antes.
+3. **Después:** pasa al [glosario técnico](vistas/tecnico.md) y compara con tus palabras; si dudas entre dos conceptos, mira
+   [los que se confunden](vistas/confusiones.md).
+4. **Al cerrar un bloque:** recorre su [lista por bloque](vistas/por-bloque.md) y explica cada término sin mirar la definición.
+
 > Esta superficie no son clases ni roles: no cuenta en las clases ni en las partes del programa. Es el vocabulario
 > del programa, cada término vinculado a las clases donde se enseña.
 
@@ -694,6 +711,8 @@ def view_site_pages(items: list[gc.Entry]) -> dict[Path, str]:
 
         def replace(match: re.Match[str]) -> str:
             bang, label, target, caption = match.groups()
+            if bang and target.startswith("../../site/assets/"):
+                return f"![{label}](../../assets/{target[len('../../site/assets/'):]}{caption})"
             if bang or re.match(r"^(?:[a-z][a-z0-9+.-]*:|#)", target):
                 return match.group(0)
             return f"[{label}]({site_target('glosario/vistas', target)}{caption})"

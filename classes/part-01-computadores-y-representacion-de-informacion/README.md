@@ -1,5 +1,9 @@
 # Parte 01 — Computadores y representación de información
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 01: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-01.svg)
+<!-- visual-bloque:fin -->
+
 - **Etapa:** A · Fundamentos de la profesión
 - **Audiencia:** personas que programan o diseñan software y necesitan explicar qué ocurre debajo del lenguaje
 - **Dedicación estimada:** 54 horas entre clases, taller y proyecto

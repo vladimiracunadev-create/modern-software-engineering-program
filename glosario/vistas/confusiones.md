@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Cada fila agrupa términos que el uso cotidiano mezcla. Cada grupo tiene su comparación completa en [pares comparados](pares-comparados.md).
 
 - **Biblioteca, framework, SDK y plataforma** — Se distinguen por quién controla el flujo y qué se compromete al adoptarlos: la biblioteca se llama, el framework llama, el SDK es un conjunto de acceso a un servicio y la plataforma es un entorno que además opera. Cuanto más a la derecha, mayor el acoplamiento y el costo de salir. ([comparación](pares-comparados.md#biblioteca-framework-sdk-y-plataforma))

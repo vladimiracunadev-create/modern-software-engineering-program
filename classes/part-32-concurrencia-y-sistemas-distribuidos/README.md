@@ -1,5 +1,9 @@
 # Parte 32 — Concurrencia y sistemas distribuidos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 32: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-32.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 31](../part-31-integracion-eventos-y-mensajeria/README.md) dejó servicios que se hablan por mensajes y toleran reintentos. La pregunta cambia de «cómo se conectan» a «qué sabe cada participante cuando muchas cosas ocurren a la vez, el reloj no coincide y una respuesta no llega». Esta parte trabaja sobre **el servicio de entregas de la plataforma en el cierre de plazo**, un caso sintético: cientos de estudiantes entregan en los últimos minutos, un contador y un cupo se actualizan desde varios procesos, una réplica se aísla de la red y una dependencia falla de forma intermitente. El servicio debe seguir siendo correcto, rápido y diagnosticable, y quien lo opera debe poder decir qué promete cuando algo falla.
 
 ## Pregunta rectora

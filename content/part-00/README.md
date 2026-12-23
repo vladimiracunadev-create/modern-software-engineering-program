@@ -1,5 +1,9 @@
 # Parte 00 — Ingeniería de software como profesión
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 00: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-00.svg)
+<!-- visual-bloque:fin -->
+
 - **Etapa:** A · Fundamentos de la profesión
 - **Audiencia:** personas que comienzan y profesionales que necesitan hacer explícito su criterio de ingeniería
 - **Dedicación estimada:** 54 horas entre clases, taller y proyecto

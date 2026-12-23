@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="site/assets/program/portada.svg" alt="Programa de Ingeniería de Software Moderna: cifras vigentes de clases, bloques, etapas, horas y glosario" width="100%">
+
 # 🧭 Programa de Ingeniería de Software Moderna
 
 ## **624 clases desarrolladas · 52 partes (00–51) · del fundamento a la operación, la arquitectura, el liderazgo y la IA**
@@ -38,6 +40,47 @@ probar, entregar, operar, modernizar y retirar software con evidencia.**
 > editorial humana independiente. Una carpeta o página generada no cuenta como
 > aprendizaje terminado.
 <!-- /state:headline -->
+
+## 🔭 El programa de un vistazo
+
+Ocho etapas llevan de la profesión a la ingeniería con IA. Cada bloque es un tema con identidad propia: su tamaño lo decide
+lo que hay que enseñar, no una cuota. Abre el mapa de un bloque desde su README o desde el [glosario por bloque](glosario/vistas/por-bloque.md).
+
+![Mapa del programa: las ocho etapas con los bloques que contiene cada una](site/assets/program/mapa-programa.svg)
+
+## 🧱 Reglas que no se negocian
+
+1. **Una clase no es un resumen.** Desarrolla cada tema anunciado con mecanismo, causa, ejemplo y límite.
+2. **La evidencia manda.** Cada afirmación importante enlaza una fuente real; una carpeta generada no cuenta como aprendizaje.
+3. **Se practica, no solo se lee.** Toda clase pide un artefacto, un reto verificable y un fallo controlado.
+4. **Se dice lo que falta.** Los conteos, el estado de revisión y los límites se declaran con datos medidos.
+5. **Un bloque por commit, con validación.** Primero estructura y calidad, después publicación.
+
+## 🔁 Cómo es una clase
+
+![Flujo de una clase: siete pasos desde recuperar la decisión anterior hasta delegar a agentes con verificación](site/assets/program/flujo-clase.svg)
+
+La evidencia que produces en una clase es la entrada de la siguiente y del proyecto del bloque. Las figuras son modelos, no
+mediciones; las que usan cifras las declaran sintéticas.
+
+## ⚖️ Qué es y qué no es
+
+| Es | No es |
+| --- | --- |
+| Un currículo abierto con práctica reproducible y fuentes enlazadas | Una certificación ni un sustituto de la experiencia en producción |
+| Material de estudio con evidencia verificable | Un índice de enlaces ni una colección de resúmenes |
+| Un recorrido que une producto, código, datos, operación y gobierno | Un curso de un lenguaje, framework o proveedor concreto |
+
+## 🤖 ¿Y la IA?
+
+El programa enseña ingeniería **con** IA (bloques 46 a 50) y también se apoya en ella para producir borradores. La regla es la misma
+que se enseña: ningún texto de un asistente se publica sin revisar la clase completa contra el estándar pedagógico, ni se afirma
+una validación que no se ejecutó. El estado de revisión humana independiente figura en el encabezado y en [STATUS.md](STATUS.md).
+
+## ✅ Cómo se controla la calidad
+
+Cada cambio pasa por la integración continua: estructura, enlaces, Markdown, portabilidad en Windows, macOS y Linux, varias versiones
+de Python, seguridad y publicación del portal. Los conteos del repositorio salen de los manifiestos, no de texto escrito a mano.
 
 ## 🎯 Qué es esto
 

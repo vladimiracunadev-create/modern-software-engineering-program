@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 127 siglas con el concepto o la expansión que les corresponde.
 
 Criterio de pertenencia (determinista y reproducible): la entrada es del tipo «sigla», o una variante registrada está escrita en mayúsculas. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.

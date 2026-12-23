@@ -1,5 +1,9 @@
 # Parte 45 — Metodologías de desarrollo: de TDD a ODD
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 45: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-45.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 47](../part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md) enseñó a especificar, delegar y detener a un agente. La pregunta cambia de «¿cómo especifico y controlo a un agente?» a «¿qué prácticas ordenan el desarrollo alrededor de un oráculo, cuáles son sus costos y qué defectos deja pasar cada una?». Esta parte compara ocho metodologías de desarrollo (TDD, BDD, ATDD y Specification by Example, DDD, diseño y pruebas de contrato, SDD, EDD y ODD) por la pregunta que ordena cada una, el oráculo que deja y su punto ciego, usando un único caso sintético: **el núcleo de *Avisos***, la regla que decide qué recordatorio de entrega se envía a cada estudiante (72, 24 y 1 horas antes del vencimiento, nunca a quien ya entregó ni tras el vencimiento, solo el más urgente tras una caída y con silencio por curso salvo en la última hora). Cada metodología se mide sobre ese mismo núcleo con mutantes escritos a mano.
 
 ## Pregunta rectora

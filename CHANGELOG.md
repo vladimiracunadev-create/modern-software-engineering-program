@@ -5,6 +5,13 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
+## 2026-12-23 — Glosario con definiciones llanas, gráficos del programa y README renovado
+
+- `scripts/build_visuals.py` genera, desde el manifiesto, la portada, el mapa del programa, el flujo de clase, el banner del glosario, un gráfico por etapa y un mapa por bloque (116 SVG en `site/assets/program/`, con `--check`); cada README de bloque muestra su mapa;
+- el glosario sencillo usa 584 definiciones en lenguaje llano escritas a mano (`glosario/datos/sencillo-*.txt`); el técnico añade «En sencillo»; todas las vistas llevan banner y aviso de «material de estudio, no es fuente»; el README del glosario incorpora la tabla «Elige según lo que buscas» y «Cómo estudiar con el glosario»;
+- el README principal incorpora mapa de etapas, reglas no negociables, flujo de clase, qué es y qué no es, política sobre IA y control de calidad;
+- `docs/migracion-curricular/DIAGNOSTICO-DE-BLOQUES.md` registra, bloque por bloque, qué falta y cuántas clases necesita cada tema (propuesta de trabajo; los conteos publicados no cambian hasta que cada clase exista y se valide).
+
 ## 2026-12-23 — Reestructuración curricular por bloques (ADR-009)
 
 - cada clase pasa de un número global (`SE-001`–`SE-624`) a un identificador local `SE-Pnn-Cnnn` (bloque y número dentro del bloque) y a un `uid` permanente (`cls-…`); la fuente canónica es `curriculum/manifest.json`;

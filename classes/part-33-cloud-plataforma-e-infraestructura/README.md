@@ -1,5 +1,9 @@
 # Parte 33 — Cloud, plataforma e infraestructura
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 33: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-33.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 32](../part-32-concurrencia-y-sistemas-distribuidos/README.md) dejó un servicio que sabe degradarse cuando falla una dependencia, pero esa dependencia seguía siendo una máquina que alguien operaba. La pregunta cambia de «cómo falla un sistema distribuido» a «qué pasa cuando la máquina, la red, la identidad y el despliegue pertenecen en parte a otra organización y se describen como código». Esta parte trabaja sobre **la plataforma de entregas de tareas llevada a una infraestructura gestionada**, un caso sintético: una aplicación web, un corrector de entregas, una base de datos y avisos a estudiantes que deben ejecutarse, aislarse, repartirse en nodos, conectarse con permisos mínimos, declararse como código, separarse en entornos, dimensionarse, mantenerse portables y ofrecerse a otros equipos sin que cada uno reconstruya lo mismo. Recorre IaaS, PaaS y SaaS con la responsabilidad compartida, las máquinas virtuales, los contenedores y su aislamiento, la orquestación y el scheduling, la ejecución gestionada sin servidores, las redes, la identidad y los secretos, la infraestructura como código y su estado, los entornos y las cuentas, el escalado y los costos, el multi-cloud y la portabilidad, las plataformas internas y los caminos dorados, un taller de despliegue y destrucción de un entorno y un paquete de plataforma mínima y reproducible.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 47 — SPEC, agentes y ciclo de vida agentic
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 47: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-47.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 46](../part-46-desarrollo-de-software-asistido-por-ia/README.md) enseñó a trabajar con asistentes sobre un cambio concreto, con trazabilidad y revisión humana. La pregunta cambia de «¿cómo uso un asistente en este cambio?» a «¿cómo se construye un producto cuando la unidad de trabajo es una especificación y quien implementa es un agente con herramientas, y con qué evidencia se sabe que el resultado es el pedido?». Esta parte trabaja sobre **el servicio de recordatorios de entrega de la plataforma educativa** (*Avisos*), un caso sintético: un servicio que envía a cada estudiante un aviso 72, 24 y 1 hora antes del vencimiento de una entrega, salvo que ya haya entregado o haya silenciado los avisos, y que debe reiniciarse, copiarse y restaurarse sin repetir lo enviado. Cada clase mira el mismo servicio con una lente más exigente: cómo se especifica, cómo se encadenan constitución, plan y tareas, cuándo la implementación converge, qué proceso conviene en cada situación, con qué autoridad trabaja el agente, qué controles y qué conocimiento se le cargan, qué confianza merecen sus herramientas, cómo se delega, cuándo interviene una persona, cómo se resiste a la inyección de instrucciones y se conserva un registro, cómo se detiene, se recupera y se evalúa, y cómo se entrega un producto validado por el sistema y no por autodeclaración.
 
 ## Pregunta rectora

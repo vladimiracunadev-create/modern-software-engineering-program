@@ -1,5 +1,9 @@
 # Parte 14 — Experiencia, accesibilidad e internacionalización
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 14: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-14.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 13 terminó con un comportamiento especificado y comprobable. La pregunta cambia de «qué promete el sistema» a «quién puede usar esa promesa, con qué cuerpo, en qué idioma y en qué condiciones». Esta parte trabaja sobre la **entrega de una tarea en la plataforma de entregas**, el mismo caso sintético, y la recorre con una lente distinta en cada clase: la tarea y quien la hace, dónde vive en la estructura, cómo responde cada control, qué se ve cuando algo falla, quién puede percibirla y operarla, cómo se ve bajo otra visión, otro ancho y otro idioma, cómo se mide si las personas la logran y cómo se audita, se repara y se declara.
 
 ## Pregunta rectora

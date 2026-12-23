@@ -1,5 +1,9 @@
 # Parte 3 — Redes, Internet y protocolos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 03: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-03.svg)
+<!-- visual-bloque:fin -->
+
 Una aplicación distribuida no «usa Internet» como una caja única. Antes de recibir una respuesta, el cliente obtiene configuración local, resuelve un nombre, elige dirección y ruta, alcanza un siguiente salto, establece transporte, negocia confianza, atraviesa intermediarios y expresa una intención de aplicación. Cada fase conserva estado, garantías y modos de fallo diferentes. Esta parte enseña a recorrer esa cadena sin convertir una coincidencia temporal en causa.
 
 El caso conductor es una **petición observable de extremo a extremo** que amplía el kit de diagnóstico multiplataforma de la [Parte 2](../part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md). El kit ya podía describir plataforma, procesos y configuración; ahora se añade el exterior para explicar por qué una petición llegó, por qué no llegó o por qué respondió algo distinto. En cada clase se incorpora una capa de evidencia hasta entregar un servicio local que mide, degrada y se recupera de fallos controlados.

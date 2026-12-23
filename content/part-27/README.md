@@ -1,5 +1,9 @@
 # Parte 27 — Arquitectura de software y dominio
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 27: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-27.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 25 enseñó a diseñar y refactorizar dentro de un componente: patrones, acoplamiento, cohesión y evolución compatible. La pregunta ahora sube un nivel y deja de ser «cómo ordeno este código» para ser «qué fuerzas obligan a que el sistema esté partido, replicado o agrupado de una manera y no de otra, y cómo lo sabría quien lo discute». Esta parte trabaja sobre la **plataforma de entregas y corrección de tareas de un curso**, un caso sintético que recibe una ráfaga de archivos cada vez que vence un plazo, y que recorre las doce clases: escenarios de calidad, vistas, formas de agrupar, dependencias hacia adentro, lenguaje del dominio, eventos, estilos de ejecución, pruebas de arquitectura, decisiones registradas, estructura de equipos, una revisión contra escenarios y un dossier verificable.
 
 ## Pregunta rectora

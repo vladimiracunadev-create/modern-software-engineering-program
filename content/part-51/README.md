@@ -1,5 +1,9 @@
 # Parte 51 — Arquitectura empresarial y de soluciones
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 51: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-51.svg)
+<!-- visual-bloque:fin -->
+
 Las Partes 27 y 28 enseñaron a diseñar la arquitectura de un software y a elegir un estilo. Esta parte sube un nivel: qué capacidades necesita una institución, cómo se describen y se deciden sus sistemas, procesos y datos, y cómo se gobierna que lo construido siga lo decidido. La pregunta cambia de «¿cómo se estructura este sistema?» a «¿qué sistemas necesita la institución, en qué orden se cambian y quién responde por cada decisión?». Todo se mide sobre un único caso sintético: la **Municipalidad de Valle Claro** (ficticia), con 18 aplicaciones, 14 capacidades y un sistema de permisos legado.
 
 ## Pregunta rectora

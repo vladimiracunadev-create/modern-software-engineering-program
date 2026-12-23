@@ -1,5 +1,9 @@
 # Parte 12 — Ingeniería de requisitos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 12: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-12.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 10](../part-10-descubrimiento-y-estrategia-de-producto/README.md) decidió qué problema merece resolverse y la [Parte 11](../part-11-economia-metricas-y-decisiones-de-producto/README.md) cuánto cuesta y rinde resolverlo. La pregunta cambia de «¿conviene?» a «¿qué exactamente debe hacer el sistema y cómo lo sabremos?». Esta parte sigue la **plataforma de entregas de tareas** y su requisito conductor —recuperar el borrador cuando la sesión expira— a lo largo de doce clases: de dónde sale cada requisito, qué reglas lo gobiernan, con qué calidad debe cumplirse, cómo se cuenta, con qué ejemplos se acepta, en qué orden se hace, cómo se rastrea, qué obligaciones externas lo condicionan, cómo se protege de los cambios, qué defectos esconde y cómo se repara lo que no se puede verificar. Termina en una especificación que otra persona puede revisar sin pedir contexto.
 
 ## Pregunta rectora

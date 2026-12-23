@@ -2,13 +2,19 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Cada bloque curricular con los conceptos que nacen en él (los troncales primero). El bloque es la unidad de numeración local `SE-Pnn-Cnnn`.
 
 Criterio de pertenencia (determinista y reproducible): el bloque es el de la primera clase que define el concepto. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.
 
 ## Bloque 00 — Ingeniería de software como profesión
 
-112 conceptos.
+![Mapa del bloque 00](../../site/assets/program/bloques/bloque-00.svg)
+
+112 conceptos que nacen en las 12 clases del bloque.
 
 - [AI Governance & Responsible AI Engineer](../entradas/a/ai-governance-responsible-ai-engineer.md) — rol profesional · troncal · [SE-P00-C004](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md). Convierte los principios de uso responsable y las obligaciones regulatorias sobre IA en controles técnicos, evidencia revisable y decisiones documentadas durante todo el ciclo de vida de un…
 - [Brecha](../entradas/b/brecha.md) — concepto · troncal · [SE-P00-C012](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md). Distancia entre evidencia actual y requerida.
@@ -125,7 +131,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 01 — Computadores y representación de información
 
-107 conceptos.
+![Mapa del bloque 01](../../site/assets/program/bloques/bloque-01.svg)
+
+107 conceptos que nacen en las 12 clases del bloque.
 
 - [Benchmark](../entradas/b/benchmark.md) — concepto · troncal · [SE-P01-C010](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md). Un benchmark es una medición repetible del tiempo o del consumo de un fragmento de código, con una entrada y un protocolo declarados ([SE-P36-C005](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c005-perfiles-benchmarks-y-errores-de-medicion/README.md)). [SE-P01-C010](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c010-rendimiento-consumo-energetico-y-limites-fisicos/README.md) lo presenta como…
 - [Concurrencia](../entradas/c/concurrencia.md) — concepto · troncal · [SE-P01-C007](../../classes/part-01-computadores-y-representacion-de-informacion/se-p01-c007-procesos-hilos-interrupciones-y-entrada-salida/README.md). La concurrencia es la propiedad de un programa en el que varias tareas están en curso y pueden avanzar de forma independiente, haya o no ejecución simultánea ([SE-P32-C001](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c001-concurrencia-paralelismo-y-asincronia/README.md)).…
@@ -237,7 +245,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 02 — Sistemas operativos, terminal y automatización base
 
-95 conceptos.
+![Mapa del bloque 02](../../site/assets/program/bloques/bloque-02.svg)
+
+95 conceptos que nacen en las 12 clases del bloque.
 
 - [Adaptador](../entradas/a/adaptador.md) — concepto · troncal · [SE-P02-C006](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c006-powershell-bash-y-portabilidad-de-scripts/README.md). Un adaptador es la pieza que traduce entre una capacidad local y un modelo común: de un lado habla el idioma de una plataforma, tecnología o colaborador concreto,…
 - [Alcance](../entradas/a/alcance.md) — concepto · troncal · [SE-P02-C008](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c008-instalacion-de-software-y-gestores-de-paquetes-del-sistema/README.md). Alcance es la extensión dentro de la cual algo es válido o produce efecto. El programa usa la palabra con tres sentidos que conviene no mezclar:
@@ -337,7 +347,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 03 — Redes, Internet y protocolos
 
-55 conceptos.
+![Mapa del bloque 03](../../site/assets/program/bloques/bloque-03.svg)
+
+55 conceptos que nacen en las 12 clases del bloque.
 
 - [Capa](../entradas/c/capa.md) — concepto · troncal · [SE-P03-C001](../../classes/part-03-redes-internet-y-protocolos/se-p03-c001-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md). Agrupación conceptual de responsabilidades y servicios.
 - [Circuit breaker](../entradas/c/circuit-breaker.md) — concepto · troncal · [SE-P03-C012](../../classes/part-03-redes-internet-y-protocolos/se-p03-c012-proyecto-servicio-observable-y-tolerante-a-fallos-de-red/README.md). Un circuit breaker (interruptor de circuito) es un componente que deja de llamar a una dependencia que está fallando de forma persistente y la vuelve a probar después…
@@ -397,7 +409,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 04 — Pensamiento computacional y resolución de problemas
 
-51 conceptos.
+![Mapa del bloque 04](../../site/assets/program/bloques/bloque-04.svg)
+
+51 conceptos que nacen en las 12 clases del bloque.
 
 - [Ambigüedad](../entradas/a/ambiguedad.md) — concepto · troncal · [SE-P04-C011](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md). La ambigüedad es la propiedad de un texto que admite más de una lectura razonable con consecuencias distintas ([SE-P12-C010](../../classes/part-12-ingenieria-de-requisitos/se-p12-c010-ambiguedad-contradiccion-e-incompletitud/README.md)). [SE-P13-C001](../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c001-especificacion-informal-semiformal-y-formal/README.md) la vuelve verificable: un enunciado es ambiguo si…
 - [Conflicto](../entradas/c/conflicto.md) — concepto · troncal · [SE-P04-C011](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md). Conflicto designa, en el programa, una situación de incompatibilidad que se resuelve decidiendo, no ignorando. El sentido base es de [SE-P04-C011](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c011-taller-descomponer-un-problema-ambiguo/README.md): objetivos o restricciones incompatibles. Se concreta en…
@@ -453,7 +467,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 05 — Fundamentos de programación
 
-41 conceptos.
+![Mapa del bloque 05](../../site/assets/program/bloques/bloque-05.svg)
+
+41 conceptos que nacen en las 12 clases del bloque.
 
 - [Efecto](../entradas/e/efecto.md) — concepto · troncal · [SE-P05-C001](../../classes/part-05-fundamentos-de-programacion/se-p05-c001-valores-expresiones-tipos-y-variables/README.md). Un efecto es una interacción observable fuera del valor retornado ([SE-P05-C004](../../classes/part-05-fundamentos-de-programacion/se-p05-c004-funciones-parametros-retorno-y-alcance/README.md)): leer un archivo, consultar la hora, hacer una llamada de red, escribir en pantalla, modificar una variable…
 - [Escritura atómica](../entradas/e/escritura-atomica.md) — concepto · troncal · [SE-P05-C007](../../classes/part-05-fundamentos-de-programacion/se-p05-c007-entrada-salida-y-serializacion/README.md). La escritura atómica es un guardado que deja siempre el estado anterior o el nuevo completos, nunca uno parcial. El programa la define desde varios ángulos que coinciden:…
@@ -499,7 +515,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 06 — Paradigmas de programación
 
-62 conceptos.
+![Mapa del bloque 06](../../site/assets/program/bloques/bloque-06.svg)
+
+62 conceptos que nacen en las 12 clases del bloque.
 
 - [Cambio dirigido](../entradas/c/cambio-dirigido.md) — concepto · troncal · [SE-P06-C011](../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md). Un cambio dirigido es, en el taller de [SE-P06-C011](../../classes/part-06-paradigmas-de-programacion/se-p06-c011-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md), una modificación pequeña y fija que se introduce después de que varias soluciones ya son equivalentes en resultado: se…
 - [Composición frente a herencia](../entradas/c/composicion-frente-a-herencia.md) — concepto · troncal · [SE-P06-C003](../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md). Composición frente a herencia es el criterio de diseño que [SE-P06-C003](../../classes/part-06-paradigmas-de-programacion/se-p06-c003-orientacion-a-objetos-mensajes-y-encapsulacion/README.md) formula así: la herencia reutiliza un contrato y un comportamiento bajo una relación de sustitución (un subtipo…
@@ -566,7 +584,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 07 — Estructuras de datos y algoritmos
 
-60 conceptos.
+![Mapa del bloque 07](../../site/assets/program/bloques/bloque-07.svg)
+
+60 conceptos que nacen en las 12 clases del bloque.
 
 - [Árbol de búsqueda](../entradas/a/arbol-de-busqueda.md) — concepto · troncal · [SE-P07-C004](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c004-arboles-tries-y-estructuras-jerarquicas/README.md). Un árbol de búsqueda (en [SE-P07-C004](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c004-arboles-tries-y-estructuras-jerarquicas/README.md), el árbol binario de búsqueda o BST) es un árbol donde cada nodo guarda una clave y separa las demás por subárbol:…
 - [Backtracking](../entradas/b/backtracking.md) — concepto · troncal · [SE-P07-C008](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c008-backtracking-divide-y-venceras/README.md). El backtracking (vuelta atrás) es una estrategia de búsqueda exhaustiva en la que se elige una opción, se avanza con ella, se detecta si el estado parcial ya…
@@ -631,7 +651,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 08 — Entornos, herramientas y depuración
 
-62 conceptos.
+![Mapa del bloque 08](../../site/assets/program/bloques/bloque-08.svg)
+
+62 conceptos que nacen en las 12 clases del bloque.
 
 - [Build & Release Engineer](../entradas/b/build-release-engineer.md) — rol profesional · troncal · [SE-P08-C004](../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c004-compiladores-linters-formatters-y-analisis-estatico/README.md). Convierte código fuente revisado en artefactos reproducibles, verificables y distribuibles con una historia de procedencia y reversión.
 - [Configuración versionada mínima](../entradas/c/configuracion-versionada-minima.md) — concepto · troncal · [SE-P08-C012](../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md). La configuración versionada mínima es, en el proyecto de [SE-P08-C012](../../classes/part-08-entornos-herramientas-y-depuracion/se-p08-c012-proyecto-entorno-de-desarrollo-autocontenido/README.md), el conjunto más pequeño de archivos de entorno que se guardan en el control de versiones para que…
@@ -698,7 +720,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 09 — Bibliotecas, paquetes, SDK y automatización
 
-56 conceptos.
+![Mapa del bloque 09](../../site/assets/program/bloques/bloque-09.svg)
+
+56 conceptos que nacen en las 12 clases del bloque.
 
 - [Aceptación desde el consumidor](../entradas/a/aceptacion-desde-el-consumidor.md) — concepto · troncal · [SE-P09-C012](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md). La aceptación desde el consumidor es el criterio de cierre de un producto reutilizable que [SE-P09-C012](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c012-proyecto-sdk-y-cli-con-compatibilidad-verificada/README.md) plantea así: una persona nueva, que no conoce el código, sigue el…
 - [API pública](../entradas/a/api-publica.md) — concepto · troncal · [SE-P09-C002](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c002-semver-compatibilidad-y-contratos-publicos/README.md). La API pública es, según [SE-P09-C002](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c002-semver-compatibilidad-y-contratos-publicos/README.md), el conjunto de nombres, tipos, errores, efectos, orden, formato y comportamiento documentado de los que los consumidores pueden depender. [SE-P39-C006](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c006-versionado-compatibilidad-y-changelog/README.md) la formula…
@@ -759,7 +783,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 10 — Descubrimiento y estrategia de producto
 
-67 conceptos.
+![Mapa del bloque 10](../../site/assets/program/bloques/bloque-10.svg)
+
+67 conceptos que nacen en las 12 clases del bloque.
 
 - [Accessibility Engineer](../entradas/a/accessibility-engineer.md) — rol profesional · troncal · [SE-P10-C002](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c002-usuarios-actores-trabajos-y-contextos/README.md). Integra accesibilidad en diseño, código, contenido, pruebas y operación para que personas con distintas capacidades puedan completar tareas reales.
 - [Agrupar por necesidad](../entradas/a/agrupar-por-necesidad.md) — concepto · troncal · [SE-P10-C011](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md). Agrupar por necesidad es asignar peticiones distintas a la necesidad de fondo que expresan, con un criterio explícito y revisable. Es el paso del taller de [SE-P10-C011](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c011-taller-convertir-una-peticion-en-un-problema-investigable/README.md) que…
@@ -831,7 +857,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 11 — Economía, métricas y decisiones de producto
 
-58 conceptos.
+![Mapa del bloque 11](../../site/assets/program/bloques/bloque-11.svg)
+
+58 conceptos que nacen en las 12 clases del bloque.
 
 - [Actividad](../entradas/a/actividad.md) — concepto · troncal · [SE-P11-C003](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md). En el programa, actividad es lo que ocurre dentro del producto: inicios de sesión, vistas, clics, mensajes. Es la definición de [SE-P11-C003](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c003-resultados-outputs-actividad-y-vanity-metrics/README.md): mide movimiento, no logro. Una persona…
 - [Adopción](../entradas/a/adopcion.md) — concepto · troncal · [SE-P11-C004](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md). La adopción es la parte de una población objetivo declarada que comienza a usar el servicio en una ventana de tiempo ([SE-P11-C004](../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-p11-c004-metricas-de-adopcion-retencion-y-tarea-util/README.md)). Es una fracción: un numerador (quienes…
@@ -894,7 +922,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 12 — Ingeniería de requisitos
 
-56 conceptos.
+![Mapa del bloque 12](../../site/assets/program/bloques/bloque-12.svg)
+
+56 conceptos que nacen en las 12 clases del bloque.
 
 - [Análisis](../entradas/a/analisis.md) — práctica o técnica · troncal · [SE-P12-C001](../../classes/part-12-ingenieria-de-requisitos/se-p12-c001-elicitacion-analisis-especificacion-y-validacion/README.md). En ingeniería de requisitos, análisis es el tratamiento del conjunto recogido para encontrar duplicados, conflictos, dependencias y huecos, y convertirlos en decisiones o preguntas. Es el sentido de…
 - [Análisis de alcance](../entradas/a/analisis-de-alcance.md) — práctica o técnica · troncal · [SE-P12-C009](../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md). El análisis de alcance determina los elementos que un cambio obliga a revisar, a partir de las dependencias y los enlaces entre artefactos ([SE-P12-C009](../../classes/part-12-ingenieria-de-requisitos/se-p12-c009-gestion-de-cambios-y-lineas-base/README.md)). No debe confundirse con…
@@ -955,7 +985,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 13 — Especificaciones, contratos y modelos
 
-56 conceptos.
+![Mapa del bloque 13](../../site/assets/program/bloques/bloque-13.svg)
+
+56 conceptos que nacen en las 12 clases del bloque.
 
 - [AI-Augmented Software Engineer](../entradas/a/ai-augmented-software-engineer.md) — rol profesional · troncal · [SE-P13-C002](../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c002-specification-by-example-y-bdd/README.md). Usa copilots y agentes para acelerar trabajo verificable sin delegar especificación, seguridad, arquitectura ni responsabilidad profesional.
 - [API Engineer](../entradas/a/api-engineer.md) — rol profesional · troncal · [SE-P13-C003](../../classes/part-13-especificaciones-contratos-y-modelos/se-p13-c003-contratos-invariantes-y-diseno-por-contrato/README.md). Diseña contratos consumibles, compatibles y operables entre equipos, sistemas y organizaciones, cualquiera que sea su protocolo.
@@ -1016,7 +1048,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 14 — Experiencia, accesibilidad e internacionalización
 
-55 conceptos.
+![Mapa del bloque 14](../../site/assets/program/bloques/bloque-14.svg)
+
+55 conceptos que nacen en las 12 clases del bloque.
 
 - [Clave de idempotencia](../entradas/c/clave-de-idempotencia.md) — concepto · troncal · [SE-P14-C003](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c003-interaccion-affordances-y-retroalimentacion/README.md). Una clave de idempotencia es un identificador único por operación que el cliente genera una vez para una intención y reutiliza en todos sus reintentos; el servidor la…
 - [Kappa de Cohen](../entradas/k/kappa-de-cohen.md) — concepto · troncal · [SE-P14-C012](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-p14-c012-proyecto-prototipo-accesible-evaluado-con-usuarios/README.md). El kappa de Cohen (κ) es un estadístico que mide el acuerdo entre dos evaluadores que clasifican los mismos elementos, descontando el acuerdo que se esperaría por puro…
@@ -1076,7 +1110,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 15 — Procesos, planificación y estimación
 
-49 conceptos.
+![Mapa del bloque 15](../../site/assets/program/bloques/bloque-15.svg)
+
+49 conceptos que nacen en las 12 clases del bloque.
 
 - [Calibración](../entradas/c/calibracion.md) — concepto · troncal · [SE-P15-C011](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md). Calibración es la correspondencia entre la confianza que anuncia un pronóstico y la frecuencia con que se cumple. El sentido principal es el de [SE-P15-C011](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c011-taller-planificar-bajo-incertidumbre-explicita/README.md): un pronóstico está…
 - [Capacidad de mejora](../entradas/c/capacidad-de-mejora.md) — concepto · troncal · [SE-P15-C010](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md). La capacidad de mejora es el tiempo que el equipo dedica en cada ciclo a cambiar su propio sistema de trabajo ([SE-P15-C010](../../classes/part-15-procesos-planificacion-y-estimacion/se-p15-c010-retrospectivas-y-mejora-del-sistema-de-trabajo/README.md)). Es un presupuesto, como la capacidad…
@@ -1130,7 +1166,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 16 — Git, colaboración y código abierto
 
-56 conceptos.
+![Mapa del bloque 16](../../site/assets/program/bloques/bloque-16.svg)
+
+56 conceptos que nacen en las 12 clases del bloque.
 
 - [Bisección](../entradas/b/biseccion.md) — concepto · troncal · [SE-P16-C002](../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c002-commits-atomicos-historial-y-recuperacion/README.md). La bisección es una búsqueda binaria en el historial entre un commit bueno y uno malo para localizar el cambio que introdujo un defecto ([SE-P16-C002](../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c002-commits-atomicos-historial-y-recuperacion/README.md)). [SE-P40-C001](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c001-integracion-continua-y-feedback-temprano/README.md) la generaliza:…
 - [Cambio rompedor](../entradas/c/cambio-rompedor.md) — concepto · troncal · [SE-P16-C007](../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c007-convenciones-ownership-y-codeowners/README.md). Un cambio rompedor (*breaking change*) es un cambio que puede romper a quien usa una interfaz, y que en Conventional Commits se marca con `!` tras el tipo…
@@ -1191,7 +1229,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 17 — Documentación y conocimiento técnico
 
-55 conceptos.
+![Mapa del bloque 17](../../site/assets/program/bloques/bloque-17.svg)
+
+55 conceptos que nacen en las 12 clases del bloque.
 
 - [ADR](../entradas/a/adr.md) — sigla · troncal · [SE-P17-C004](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c004-adrs-rfcs-y-registro-de-decisiones/README.md). Un ADR (*Architecture Decision Record*, registro de decisión arquitectónica) es un documento breve que registra una decisión con su contexto, sus alternativas, la decisión tomada, sus consecuencias y…
 - [Audiencia](../entradas/a/audiencia.md) — concepto · troncal · [SE-P17-C001](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c001-documentacion-orientada-a-tareas-y-audiencias/README.md). En el programa, audiencia es un grupo de personas descrito por lo que sabe, lo que quiere conseguir y el tiempo del que dispone al leer; no es…
@@ -1251,7 +1291,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 18 — CLI, TUI, servicios y automatización
 
-48 conceptos.
+![Mapa del bloque 18](../../site/assets/program/bloques/bloque-18.svg)
+
+48 conceptos que nacen en las 12 clases del bloque.
 
 - [Agentic Harness Engineer](../entradas/a/agentic-harness-engineer.md) — rol profesional · troncal · [SE-P18-C004](../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c004-codigos-de-salida-errores-y-diagnostico/README.md). Diseña y opera el entorno que rodea a un agente de IA —contexto, herramientas, permisos, bucles, evaluación y recuperación— para que su trabajo sea verificable, acotado y reversible,…
 - [Dispersión](../entradas/d/dispersion.md) — concepto · troncal · [SE-P18-C006](../../classes/part-18-cli-tui-servicios-y-automatizacion/se-p18-c006-daemons-servicios-y-ciclo-de-vida/README.md). En este glosario, dispersión es el nombre en español de lo que las clases llaman *jitter*: un componente aleatorio añadido a la espera de un reintento para que…
@@ -1304,7 +1346,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 19 — Web, frontend y aplicaciones progresivas
 
-49 conceptos.
+![Mapa del bloque 19](../../site/assets/program/bloques/bloque-19.svg)
+
+49 conceptos que nacen en las 12 clases del bloque.
 
 - [Estrategia de caché](../entradas/e/estrategia-de-cache.md) — práctica o técnica · troncal · [SE-P19-C009](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c009-pwa-cache-offline-y-sincronizacion/README.md). Una estrategia de caché es la regla que decide, para cada petición, si se responde desde la caché, desde la red o desde ambas. Es el sentido de…
 - [Paquete de evidencia](../entradas/p/paquete-de-evidencia.md) — concepto · troncal · [SE-P19-C012](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-p19-c012-proyecto-aplicacion-web-accesible-y-offline/README.md). Un paquete de evidencia es un conjunto de datos que prueban cómo se construyó, verificó, aprobó y ensayó una versión. El programa usa el término en varias clases…
@@ -1358,7 +1402,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 20 — Backend, APIs y procesamiento asíncrono
 
-97 conceptos.
+![Mapa del bloque 20](../../site/assets/program/bloques/bloque-20.svg)
+
+97 conceptos que nacen en las 12 clases del bloque.
 
 - [Actualización perdida](../entradas/a/actualizacion-perdida.md) — concepto · troncal · [SE-P20-C002](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c002-rest-y-semantica-de-recursos/README.md). Una actualización perdida (*lost update*) ocurre cuando una escritura se pisa con otra que se basó en una lectura anterior, sin que ninguna de las dos falle. [SE-P29-C003](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c003-transacciones-aislamiento-y-concurrencia/README.md)…
 - [AI Systems Engineer](../entradas/a/ai-systems-engineer.md) — rol profesional · troncal · [SE-P20-C004](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c004-validacion-errores-y-contratos-consistentes/README.md). Integra modelos en productos mediante datos, evaluaciones, guardrails y operación, sin confundir una demo probabilística con una capacidad confiable.
@@ -1460,7 +1506,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 21 — Software móvil, escritorio y multiplataforma
 
-45 conceptos.
+![Mapa del bloque 21](../../site/assets/program/bloques/bloque-21.svg)
+
+45 conceptos que nacen en las 12 clases del bloque.
 
 - [Análisis de sensibilidad](../entradas/a/analisis-de-sensibilidad.md) — práctica o técnica · troncal · [SE-P21-C003](../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c003-nativo-hibrido-web-wrapper-y-cross-platform/README.md). El análisis de sensibilidad estudia cuánto cambia el resultado de un modelo al variar uno de sus parámetros. [SE-P43-C010](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c010-economia-de-reescribir-frente-a-evolucionar/README.md) es la clase donde se define, aplicado a la…
 - [Arranque en frío](../entradas/a/arranque-en-frio.md) — concepto · troncal · [SE-P21-C001](../../classes/part-21-software-movil-escritorio-y-multiplataforma/se-p21-c001-modelos-de-aplicacion-movil-y-de-escritorio/README.md). Arranque en frío es la creación de un entorno de ejecución para atender una petición cuando no hay uno disponible. Es el sentido principal de [SE-P33-C004](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c004-serverless-y-ejecucion-gestionada/README.md) (serverless y…
@@ -1510,7 +1558,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 22 — Embedded, IoT y tiempo real
 
-49 conceptos.
+![Mapa del bloque 22](../../site/assets/program/bloques/bloque-22.svg)
+
+49 conceptos que nacen en las 12 clases del bloque.
 
 - [Actualización diferencial](../entradas/a/actualizacion-diferencial.md) — concepto · troncal · [SE-P22-C007](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md). Una actualización diferencial envía solo las diferencias entre dos versiones del firmware en lugar de la imagen completa. [SE-P22-C007](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c007-actualizaciones-ota-y-recuperacion/README.md) la enseña dentro de las actualizaciones OTA (por aire)…
 - [Atomicidad](../entradas/a/atomicidad.md) — concepto · troncal · [SE-P22-C005](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c005-interrupciones-concurrencia-y-estado-compartido/README.md). La atomicidad es la propiedad de una operación que se confirma completa o no deja efectos, y que ningún otro contexto observa a medias. Las clases la presentan…
@@ -1564,7 +1614,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 24 — Software especializado y dominios
 
-49 conceptos.
+![Mapa del bloque 24](../../site/assets/program/bloques/bloque-24.svg)
+
+49 conceptos que nacen en las 12 clases del bloque.
 
 - [Afirmación refutable](../entradas/a/afirmacion-refutable.md) — concepto · troncal · [SE-P24-C012](../../classes/part-24-software-especializado-y-dominios/se-p24-c012-proyecto-diseno-profundo-de-un-dominio-elegido/README.md). Una afirmación refutable es un enunciado con objeto, medida, umbral y población, de modo que un resultado concreto podría contradecirlo. [SE-P24-C012](../../classes/part-24-software-especializado-y-dominios/se-p24-c012-proyecto-diseno-profundo-de-un-dominio-elegido/README.md) la usa en el proyecto de diseño…
 - [Contrato inteligente](../entradas/c/contrato-inteligente.md) — concepto · troncal · [SE-P24-C008](../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md). Un contrato inteligente (*smart contract*) es un programa desplegado en una cadena de bloques que se ejecuta de forma determinista cuando se invoca. Es la definición de [SE-P24-C008](../../classes/part-24-software-especializado-y-dominios/se-p24-c008-blockchain-consenso-y-contratos-inteligentes/README.md)…
@@ -1618,7 +1670,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 25 — Diseño, patrones y refactorización
 
-41 conceptos.
+![Mapa del bloque 25](../../site/assets/program/bloques/bloque-25.svg)
+
+41 conceptos que nacen en las 12 clases del bloque.
 
 - [Acoplamiento](../entradas/a/acoplamiento.md) — concepto · troncal · [SE-P25-C001](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c001-cohesion-acoplamiento-y-encapsulacion/README.md). El acoplamiento es el grado en que un módulo necesita conocer a otro para funcionar o para cambiar ([SE-P25-C001](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c001-cohesion-acoplamiento-y-encapsulacion/README.md)). [SE-P26-C005](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c005-grasp-y-asignacion-de-responsabilidades/README.md) lo concreta para clases como el grado en…
 - [Clase base frágil](../entradas/c/clase-base-fragil.md) — concepto · troncal · [SE-P25-C003](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md). La clase base frágil es la situación en que un cambio interno de la clase base, sin cambiar su interfaz, rompe a sus subclases ([SE-P25-C003](../../classes/part-25-diseno-patrones-y-refactorizacion/se-p25-c003-composicion-herencia-y-delegacion/README.md)). El defecto no…
@@ -1664,7 +1718,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 27 — Arquitectura de software y dominio
 
-45 conceptos.
+![Mapa del bloque 27](../../site/assets/program/bloques/bloque-27.svg)
+
+45 conceptos que nacen en las 12 clases del bloque.
 
 - [Application Architect](../entradas/a/application-architect.md) — rol profesional · troncal · [SE-P27-C001](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md). Define la estructura de una aplicación o de un conjunto de ellas —módulos, límites, estilos y contratos— para que cumpla sus atributos de calidad y pueda evolucionar sin…
 - [Árbol de utilidad](../entradas/a/arbol-de-utilidad.md) — concepto · troncal · [SE-P27-C011](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c011-taller-revisar-una-arquitectura-contra-escenarios/README.md). Lista de escenarios de calidad con importancia y dificultad.
@@ -1714,7 +1770,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 29 — Datos, persistencia y recuperación
 
-48 conceptos.
+![Mapa del bloque 29](../../site/assets/program/bloques/bloque-29.svg)
+
+48 conceptos que nacen en las 12 clases del bloque.
 
 - [Clave caliente](../entradas/c/clave-caliente.md) — concepto · troncal · [SE-P29-C007](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md). Una clave caliente es una clave que recibe una fracción desproporcionada de las peticiones ([SE-P29-C007](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c007-replicacion-particion-y-distribucion/README.md)). En un sistema particionado por clave, la partición que la contiene soporta una…
 - [Clave sustituta](../entradas/c/clave-sustituta.md) — concepto · troncal · [SE-P29-C001](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c001-modelado-conceptual-logico-y-fisico/README.md). Una clave sustituta es un identificador generado por el modelo, distinto de la clave de negocio, que identifica una fila de forma estable y no tiene significado de…
@@ -1767,7 +1825,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 31 — Integración, eventos y mensajería
 
-44 conceptos.
+![Mapa del bloque 31](../../site/assets/program/bloques/bloque-31.svg)
+
+44 conceptos que nacen en las 12 clases del bloque.
 
 - [Capa anticorrupción](../entradas/c/capa-anticorrupcion.md) — concepto · troncal · [SE-P31-C009](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c009-anti-corruption-layers-y-traduccion-de-modelos/README.md). La capa anticorrupción es un traductor entre dos modelos que impide que el modelo de un sistema se imponga al del otro. Es un concepto del diseño orientado…
 - [Captura de cambios](../entradas/c/captura-de-cambios.md) — concepto · troncal · [SE-P31-C006](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c006-cdc-etl-elt-y-sincronizacion/README.md). La captura de cambios (CDC, por *change data capture*) es el mecanismo que produce un flujo ordenado de altas, cambios y bajas de filas de una base de…
@@ -1816,7 +1876,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 32 — Concurrencia y sistemas distribuidos
 
-36 conceptos.
+![Mapa del bloque 32](../../site/assets/program/bloques/bloque-32.svg)
+
+36 conceptos que nacen en las 12 clases del bloque.
 
 - [Concurrencia estructurada](../entradas/c/concurrencia-estructurada.md) — concepto · troncal · [SE-P32-C003](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c003-actores-canales-y-structured-concurrency/README.md). La concurrencia estructurada es la disciplina por la que toda tarea hija vive dentro de un bloque que la espera, propaga sus errores y la cancela al salir…
 - [Condición de aborto](../entradas/c/condicion-de-aborto.md) — concepto · troncal · [SE-P32-C010](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md). Una condición de aborto es una regla evaluada de forma automática durante un experimento que, si se cumple, lo detiene y revierte la falla ([SE-P42-C002](../../classes/part-42-ingenieria-del-caos/se-p42-c002-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md)). [SE-P32-C010](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c010-caos-controlado-y-pruebas-de-distribucion/README.md) la usa…
@@ -1857,7 +1919,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 33 — Cloud, plataforma e infraestructura
 
-44 conceptos.
+![Mapa del bloque 33](../../site/assets/program/bloques/bloque-33.svg)
+
+44 conceptos que nacen en las 12 clases del bloque.
 
 - [Acceso de emergencia](../entradas/a/acceso-de-emergencia.md) — concepto · troncal · [SE-P33-C007](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md). El acceso de emergencia es una concesión excepcional de permisos mayores a los habituales, limitada en el tiempo, justificada y registrada ([SE-P33-C007](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c007-entornos-cuentas-y-separacion-de-responsabilidades/README.md)). Es la válvula de un sistema…
 - [Camino dorado](../entradas/c/camino-dorado.md) — concepto · troncal · [SE-P33-C010](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md). Un camino dorado (o camino pavimentado) es la forma recomendada, soportada y automatizada de realizar una tarea frecuente, como crear un servicio nuevo, con las guardas ya incorporadas…
@@ -1906,7 +1970,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 35 — Estrategia y técnicas de prueba
 
-32 conceptos.
+![Mapa del bloque 35](../../site/assets/program/bloques/bloque-35.svg)
+
+32 conceptos que nacen en las 12 clases del bloque.
 
 - [Generador](../entradas/g/generador.md) — concepto · troncal · [SE-P35-C005](../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c005-pruebas-basadas-en-propiedades-y-modelos/README.md). En pruebas basadas en propiedades, un generador es el procedimiento que produce las entradas de prueba, con una semilla si la ejecución debe ser reproducible. Es la definición…
 - [Sonda](../entradas/s/sonda.md) — concepto · troncal · [SE-P35-C009](../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c009-pruebas-exploratorias-y-sesiones/README.md). En el programa, una sonda es un valor de entrada elegido por su capacidad de revelar defectos conocidos. Es la definición de trabajo de [SE-P35-C009](../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-p35-c009-pruebas-exploratorias-y-sesiones/README.md), en estrategia de…
@@ -1943,7 +2009,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 26 — Patrones de diseño, empresariales y de resiliencia
 
-50 conceptos.
+![Mapa del bloque 26](../../site/assets/program/bloques/bloque-26.svg)
+
+50 conceptos que nacen en las 12 clases del bloque.
 
 - [Bulkhead](../entradas/b/bulkhead.md) — concepto · troncal · [SE-P26-C009](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c009-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md). Un bulkhead (mamparo) reparte un recurso finito (hilos, conexiones, memoria) en compartimentos, uno por dependencia o por clase de solicitud, para que el fallo o la lentitud de…
 - [Chaos & Resilience Engineer](../entradas/c/chaos-resilience-engineer.md) — rol profesional · troncal · [SE-P26-C008](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c008-resiliencia-timeout-retry-con-jitter-y-circuit-breaker/README.md). Comprueba con experimentos controlados que un sistema sigue cumpliendo su tarea útil cuando algo falla: formula la hipótesis, acota el daño, inyecta el fallo, observa y corrige lo…
@@ -1998,7 +2066,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 36 — Calidad, rendimiento y resiliencia
 
-29 conceptos.
+![Mapa del bloque 36](../../site/assets/program/bloques/bloque-36.svg)
+
+29 conceptos que nacen en las 12 clases del bloque.
 
 - [Análisis estático](../entradas/a/analisis-estatico.md) — práctica o técnica · troncal · [SE-P36-C002](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md). El análisis estático es el examen del código fuente sin ejecutarlo, mediante reglas sobre su estructura, normalmente sobre su árbol sintáctico, para encontrar patrones de defecto. [SE-P36-C002](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c002-revision-analisis-estatico-y-quality-gates/README.md) lo…
 - [Descarte de carga](../entradas/d/descarte-de-carga.md) — concepto · troncal · [SE-P36-C007](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md). El descarte de carga (*load shedding*) es el rechazo deliberado de solicitudes cuando la demanda supera la capacidad. Es la definición de trabajo de [SE-P36-C007](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-p36-c007-circuit-breakers-bulkheads-y-degradacion/README.md). El principio es…
@@ -2032,7 +2102,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 28 — Estilos arquitectónicos
 
-72 conceptos.
+![Mapa del bloque 28](../../site/assets/program/bloques/bloque-28.svg)
+
+72 conceptos que nacen en las 12 clases del bloque.
 
 - [Cloud Architect](../entradas/c/cloud-architect.md) — rol profesional · troncal · [SE-P28-C008](../../classes/part-28-estilos-arquitectonicos/se-p28-c008-arquitectura-celular-y-radio-de-impacto/README.md). Diseña soluciones para la nube con su modelo de responsabilidad compartida, identidad, aislamiento, escalado, costo y portabilidad real, y los lleva a infraestructura reproducible.
 - [Contrato de datos](../entradas/c/contrato-de-datos.md) — concepto · troncal · [SE-P28-C007](../../classes/part-28-estilos-arquitectonicos/se-p28-c007-data-mesh-y-propiedad-de-los-datos/README.md). Un contrato de datos es un acuerdo versionado entre un productor y sus consumidores sobre el esquema, la semántica, la calidad y el servicio de un conjunto de…
@@ -2109,7 +2181,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 38 — Seguridad, privacidad y cumplimiento
 
-39 conceptos.
+![Mapa del bloque 38](../../site/assets/program/bloques/bloque-38.svg)
+
+39 conceptos que nacen en las 12 clases del bloque.
 
 - [Activo](../entradas/a/activo.md) — concepto · apoyo · [SE-P38-C001](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c001-principios-de-seguridad-y-modelos-de-amenaza/README.md). En seguridad, un activo es un dato, capacidad o servicio cuyo daño importa a la organización o a las personas, como las calificaciones o la disponibilidad el día…
 - [Ancla externa](../entradas/a/ancla-externa.md) — concepto · apoyo · [SE-P38-C010](../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-p38-c010-cumplimiento-evidencia-y-limites-legales/README.md). Huella de un registro publicada fuera del alcance de quien puede escribir en él.
@@ -2153,7 +2227,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 39 — Build, release y cadena de suministro
 
-36 conceptos.
+![Mapa del bloque 39](../../site/assets/program/bloques/bloque-39.svg)
+
+36 conceptos que nacen en las 12 clases del bloque.
 
 - [Reconstrucción independiente](../entradas/r/reconstruccion-independiente.md) — concepto · troncal · [SE-P39-C011](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md). La reconstrucción independiente es la construcción de un artefacto desde la fuente por una parte distinta del constructor original, para comparar el resultado con el artefacto publicado. [SE-P39-C011](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c011-taller-verificar-la-procedencia-de-un-release/README.md)…
 - [Sesgo de versiones](../entradas/s/sesgo-de-versiones.md) — concepto · troncal · [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md). El sesgo de versiones es la coexistencia de versiones distintas en uso, producida por la cola larga de clientes que actualizan con retraso. [SE-P39-C009](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c009-instaladores-paquetes-y-actualizaciones/README.md) lo define así en…
@@ -2194,7 +2270,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 23 — Runtimes y plataformas modernas
 
-80 conceptos.
+![Mapa del bloque 23](../../site/assets/program/bloques/bloque-23.svg)
+
+80 conceptos que nacen en las 12 clases del bloque.
 
 - [Contención](../entradas/c/contencion.md) — concepto · troncal · [SE-P23-C011](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c011-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md). En el sentido principal del programa, contención es la fracción del tiempo que las tareas pasan esperando un cerrojo ([SE-P32-C002](../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-p32-c002-memoria-compartida-locks-y-condiciones-de-carrera/README.md), memoria compartida, locks y condiciones de carrera). El…
 - [Entrelazamiento](../entradas/e/entrelazamiento.md) — concepto · troncal · [SE-P23-C008](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c008-computacion-cuantica-para-ingenieros-de-software/README.md). El entrelazamiento (*entanglement*) es una correlación entre qubits que impide describirlos por separado. Es el sentido de [SE-P23-C008](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c008-computacion-cuantica-para-ingenieros-de-software/README.md) (computación cuántica para ingenieros de software). La clase lo trata…
@@ -2279,7 +2357,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 40 — CI/CD, IaC y platform engineering
 
-32 conceptos.
+![Mapa del bloque 40](../../site/assets/program/bloques/bloque-40.svg)
+
+32 conceptos que nacen en las 12 clases del bloque.
 
 - [Compuerta](../entradas/c/compuerta.md) — concepto · troncal · [SE-P40-C003](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c003-tests-seguridad-y-politicas-como-gates/README.md). Una compuerta (*gate*) es una comprobación con veredicto de paso o fallo que un cambio debe superar para avanzar. Es una de las palabras más usadas del programa…
 - [Entorno de vista previa](../entradas/e/entorno-de-vista-previa.md) — concepto · troncal · [SE-P40-C008](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c008-entornos-preview-y-datos-seguros/README.md). Un entorno de vista previa (*preview environment*) es una instancia completa y temporal de la aplicación creada para un cambio propuesto, con una dirección propia donde revisar el…
@@ -2316,7 +2396,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 41 — Observabilidad, SRE e incidentes
 
-39 conceptos.
+![Mapa del bloque 41](../../site/assets/program/bloques/bloque-41.svg)
+
+39 conceptos que nacen en las 12 clases del bloque.
 
 - [Postmortem sin culpa](../entradas/p/postmortem-sin-culpa.md) — concepto · troncal · [SE-P41-C009](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c009-postmortems-sin-culpa-y-aprendizaje/README.md). Un postmortem sin culpa (*blameless postmortem*) es la revisión posterior a un incidente que parte de que cada persona actuó con la mejor información y las herramientas disponibles,…
 - [Acción correctiva verificable](../entradas/a/accion-correctiva-verificable.md) — concepto · apoyo · [SE-P41-C009](../../classes/part-41-observabilidad-sre-e-incidentes/se-p41-c009-postmortems-sin-culpa-y-aprendizaje/README.md). Cambio con propietario, fecha y criterio que permite comprobar que funciona.
@@ -2360,7 +2442,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 37 — Sistemas críticos, tiempo real y normas de seguridad
 
-63 conceptos.
+![Mapa del bloque 37](../../site/assets/program/bloques/bloque-37.svg)
+
+63 conceptos que nacen en las 12 clases del bloque.
 
 - [Herramientas](../entradas/h/herramientas.md) — concepto · troncal · [SE-P37-C009](../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c009-verificacion-formal-y-model-checking-tla-spark-y-alloy/README.md). En el trabajo con agentes y modelos, las herramientas (*tools*) son las funciones que un servidor expone y que el modelo puede invocar; las controla el modelo, no…
 - [Acción de control no segura](../entradas/a/accion-de-control-no-segura.md) — concepto · apoyo · [SE-P37-C001](../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c001-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md). Una acción de control que, en cierto contexto, lleva a un peligro.
@@ -2428,7 +2512,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 34 — SaaS y plataformas de producto
 
-68 conceptos.
+![Mapa del bloque 34](../../site/assets/program/bloques/bloque-34.svg)
+
+68 conceptos que nacen en las 12 clases del bloque.
 
 - [Bandera de funcionalidad](../entradas/b/bandera-de-funcionalidad.md) — concepto · troncal · [SE-P34-C006](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c006-planes-derechos-de-uso-y-banderas-de-funcionalidad/README.md). Una bandera de funcionalidad (*feature flag*) es una condición en el código que activa o desactiva un comportamiento sin desplegar código nuevo. [SE-P40-C005](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c005-entrega-y-despliegue-continuos/README.md) la define así, [SE-P39-C007](../../classes/part-39-build-release-y-cadena-de-suministro/se-p39-c007-feature-flags-y-entrega-progresiva/README.md) como…
 - [Falso positivo](../entradas/f/falso-positivo.md) — concepto · troncal · [SE-P34-C012](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c012-taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia/README.md). Un falso positivo es un aviso que una herramienta emite sobre código (o sistema) que no tiene el defecto que dice detectar ([SE-P37-C008](../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-p37-c008-codificacion-segura-misra-y-cert/README.md)). En [SE-P34-C012](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c012-taller-y-proyecto-integrador-producto-saas-minimo-con-evidencia/README.md) el sentido es…
@@ -2501,7 +2587,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 30 — Ingeniería de datos y plataformas de datos
 
-59 conceptos.
+![Mapa del bloque 30](../../site/assets/program/bloques/bloque-30.svg)
+
+59 conceptos que nacen en las 12 clases del bloque.
 
 - [Compactación](../entradas/c/compactacion.md) — concepto · troncal · [SE-P30-C008](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c008-warehouse-lake-lakehouse-y-formatos-columnares/README.md). La compactación es conservar solo el último mensaje de cada clave, de modo que el log reconstruya un estado y no una historia ([SE-P31-C003](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c003-brokers-colas-topics-y-logs-distribuidos/README.md)). El término tiene otros…
 - [Conciliación](../entradas/c/conciliacion.md) — concepto · troncal · [SE-P30-C011](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c011-taller-reparar-un-pipeline-defectuoso/README.md). La conciliación es la comparación de dos fuentes del mismo hecho y la explicación de sus diferencias ([SE-P34-C009](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c009-pagos-idempotencia-y-conciliacion/README.md)). En [SE-P30-C011](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-p30-c011-taller-reparar-un-pipeline-defectuoso/README.md) se usa en un sentido más acotado: comparar…
@@ -2565,7 +2653,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 42 — Ingeniería del caos
 
-48 conceptos.
+![Mapa del bloque 42](../../site/assets/program/bloques/bloque-42.svg)
+
+48 conceptos que nacen en las 12 clases del bloque.
 
 - [Almacén de características](../entradas/a/almacen-de-caracteristicas.md) — concepto · troncal · [SE-P42-C006](../../classes/part-42-ingenieria-del-caos/se-p42-c006-fallos-de-datos-y-de-estado-replicas-particiones-y-corrupcion/README.md). Un almacén de características (*feature store*) es el sistema que define, versiona y sirve las características (los valores de entrada de un modelo) tanto para entrenar como para…
 - [Amplificación por reintentos](../entradas/a/amplificacion-por-reintentos.md) — concepto · troncal · [SE-P42-C003](../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md). La amplificación por reintentos es la multiplicación de la carga sobre una dependencia causada por intentos repetidos de peticiones que fallan. Es la definición de trabajo de [SE-P42-C003](../../classes/part-42-ingenieria-del-caos/se-p42-c003-inyeccion-de-fallos-de-red-latencia-y-dependencias/README.md).…
@@ -2618,7 +2708,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 43 — Mantenimiento y modernización legacy
 
-36 conceptos.
+![Mapa del bloque 43](../../site/assets/program/bloques/bloque-43.svg)
+
+36 conceptos que nacen en las 12 clases del bloque.
 
 - [Comparación en sombra](../entradas/c/comparacion-en-sombra.md) — concepto · troncal · [SE-P43-C005](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c005-strangler-branch-by-abstraction-y-anticorruption/README.md). La comparación en sombra es la ejecución del sistema nuevo con una copia del tráfico real, sin servir su respuesta, para compararla con la del sistema antiguo. Es…
 - [Rama por abstracción](../entradas/r/rama-por-abstraccion.md) — concepto · troncal · [SE-P43-C005](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c005-strangler-branch-by-abstraction-y-anticorruption/README.md). La rama por abstracción (*branch by abstraction*) es la técnica que introduce una abstracción para cambiar una implementación sin ramas largas de control de versiones, con una bandera…
@@ -2659,7 +2751,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 44 — Gestión, liderazgo y práctica profesional
 
-46 conceptos.
+![Mapa del bloque 44](../../site/assets/program/bloques/bloque-44.svg)
+
+46 conceptos que nacen en las 12 clases del bloque.
 
 - [Contrato entre equipos](../entradas/c/contrato-entre-equipos.md) — concepto · troncal · [SE-P44-C002](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/README.md). Un contrato entre equipos es una interfaz documentada con propietario, versiones y una vía de solicitud de cambios. Es la definición de trabajo de [SE-P44-C002](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c002-diseno-de-equipos-y-ownership/README.md). No es un…
 - [Defensa por profundidad](../entradas/d/defensa-por-profundidad.md) — concepto · troncal · [SE-P44-C010](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-p44-c010-portafolio-entrevistas-y-defensa-profesional/README.md). En este programa, la defensa por profundidad es la secuencia de preguntas cada vez más específicas sobre un mismo trabajo para descubrir hasta dónde llega la comprensión de…
@@ -2710,7 +2804,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 46 — Desarrollo de software asistido por IA
 
-46 conceptos.
+![Mapa del bloque 46](../../site/assets/program/bloques/bloque-46.svg)
+
+46 conceptos que nacen en las 12 clases del bloque.
 
 - [BM25](../entradas/b/bm25.md) — sigla · troncal · [SE-P46-C003](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c003-contexto-archivos-memoria-y-recuperacion/README.md). BM25 es una función de puntuación léxica para recuperar documentos: puntúa cada documento por las palabras de la consulta que contiene, ponderando la rareza de cada palabra y…
 - [Andamiaje](../entradas/a/andamiaje.md) — concepto · apoyo · [SE-P46-C005](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c005-prototipado-scaffolding-y-exploracion-de-alternativas/README.md). Estructura repetitiva generada alrededor del código de dominio.
@@ -2761,7 +2857,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 47 — SPEC, agentes y ciclo de vida agentic
 
-43 conceptos.
+![Mapa del bloque 47](../../site/assets/program/bloques/bloque-47.svg)
+
+43 conceptos que nacen en las 12 clases del bloque.
 
 - [Acción compensable](../entradas/a/accion-compensable.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto puede contrarrestarse con otra acción, sin restaurar el estado exacto.
 - [Acción irreversible](../entradas/a/accion-irreversible.md) — concepto · apoyo · [SE-P47-C009](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-p47-c009-human-in-the-loop-aprobacion-y-acciones-reversibles/README.md). Acción cuyo efecto no puede deshacerse ni contrarrestarse por completo.
@@ -2809,7 +2907,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 45 — Metodologías de desarrollo: de TDD a ODD
 
-51 conceptos.
+![Mapa del bloque 45](../../site/assets/program/bloques/bloque-45.svg)
+
+51 conceptos que nacen en las 12 clases del bloque.
 
 - [Evaluación](../entradas/e/evaluacion.md) — concepto · troncal · [SE-P45-C009](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c009-edd-evaluaciones-como-especificacion-y-puerta-de-release/README.md). En ingeniería con IA, una evaluación (*eval*) es un conjunto de casos con un criterio que mide la calidad de un componente. [SE-P45-C009](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c009-edd-evaluaciones-como-especificacion-y-puerta-de-release/README.md) la define así. [SE-P46-C009](../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-p46-c009-evals-de-exactitud-utilidad-costo-y-latencia/README.md) añade…
 - [Lenguaje ubicuo](../entradas/l/lenguaje-ubicuo.md) — concepto · troncal · [SE-P45-C006](../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c006-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md). El lenguaje ubicuo (*ubiquitous language*) es el vocabulario que comparten las personas expertas del dominio y el equipo de desarrollo, y que se usa en la conversación, en…
@@ -2865,7 +2965,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 48 — Harness y agentic engineering
 
-39 conceptos.
+![Mapa del bloque 48](../../site/assets/program/bloques/bloque-48.svg)
+
+39 conceptos que nacen en las 12 clases del bloque.
 
 - [Escalada](../entradas/e/escalada.md) — concepto · troncal · [SE-P48-C005](../../classes/part-48-harness-y-agentic-engineering/se-p48-c005-loops-de-agentes-y-criterios-de-parada/README.md). En el trabajo con agentes, la escalada es la entrega de la tarea a una persona con la evidencia necesaria. [SE-P48-C005](../../classes/part-48-harness-y-agentic-engineering/se-p48-c005-loops-de-agentes-y-criterios-de-parada/README.md) la define así y [SE-P48-C012](../../classes/part-48-harness-y-agentic-engineering/se-p48-c012-proyecto-harness-minimo-gobernado-y-evaluado/README.md) precisa que…
 - [Tarea de regresión](../entradas/t/tarea-de-regresion.md) — concepto · troncal · [SE-P48-C009](../../classes/part-48-harness-y-agentic-engineering/se-p48-c009-observabilidad-y-evals-del-propio-harness/README.md). Una tarea de regresión es una tarea de evaluación derivada de un fallo ya diagnosticado, que protege contra su reaparición. [SE-P48-C009](../../classes/part-48-harness-y-agentic-engineering/se-p48-c009-observabilidad-y-evals-del-propio-harness/README.md) la define como tarea derivada de un…
@@ -2909,7 +3011,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 49 — Patrones agénticos y sistemas con LLM
 
-51 conceptos.
+![Mapa del bloque 49](../../site/assets/program/bloques/bloque-49.svg)
+
+51 conceptos que nacen en las 12 clases del bloque.
 
 - [Comparación pareada](../entradas/c/comparacion-pareada.md) — concepto · troncal · [SE-P49-C009](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/README.md). Una comparación pareada compara dos versiones de un sistema sobre *los mismos casos*, de modo que cada caso aporta un par de resultados. [SE-P49-C009](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c009-evals-y-llmops-de-sistemas-con-llm/README.md) la usa para decidir…
 - [A2A](../entradas/a/a2a.md) — sigla · apoyo · [SE-P49-C007](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c007-interoperabilidad-entre-agentes-mcp-y-a2a/README.md). Protocolo para que agentes se descubran y colaboren mediante tareas.
@@ -2965,7 +3069,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 50 — Machine learning en producción y MLOps
 
-52 conceptos.
+![Mapa del bloque 50](../../site/assets/program/bloques/bloque-50.svg)
+
+52 conceptos que nacen en las 12 clases del bloque.
 
 - [Deriva de concepto](../entradas/d/deriva-de-concepto.md) — concepto · troncal · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). La deriva de concepto (*concept drift*) es el cambio de la relación entre las entradas de un modelo y la etiqueta que debe predecir. Es la definición de…
 - [Deriva de covariables](../entradas/d/deriva-de-covariables.md) — concepto · troncal · [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md). La deriva de covariables (*covariate shift*) es el cambio de la distribución de las entradas de un modelo sin que cambie su relación con la etiqueta. [SE-P50-C001](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c001-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md) la…
@@ -3022,7 +3128,9 @@ Criterio de pertenencia (determinista y reproducible): el bloque es el de la pri
 
 ## Bloque 51 — Arquitectura empresarial y de soluciones
 
-48 conceptos.
+![Mapa del bloque 51](../../site/assets/program/bloques/bloque-51.svg)
+
+48 conceptos que nacen en las 12 clases del bloque.
 
 - [ADM](../entradas/a/adm.md) — sigla · apoyo · [SE-P51-C003](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c003-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md). Método de desarrollo de arquitectura de TOGAF, un ciclo de fases con requisitos en el centro.
 - [Aplicación huérfana](../entradas/a/aplicacion-huerfana.md) — concepto · apoyo · [SE-P51-C011](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c011-taller-evaluar-una-institucion-de-punta-a-punta/README.md). Aplicación sin capacidad de negocio asociada.

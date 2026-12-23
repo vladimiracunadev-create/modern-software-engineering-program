@@ -1,5 +1,9 @@
 # Parte 22 — Embedded, IoT y tiempo real
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 22: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-22.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 21 llevó el software a clientes que corren sobre un sistema operativo completo, con memoria abundante y una red casi siempre disponible. La pregunta cambia de «qué hace el programa» a «qué hace cuando la memoria se mide en kilobytes, el tiempo es parte de lo correcto y nadie puede ir a reiniciarlo». Esta parte trabaja sobre un **nodo ambiental de una sala de estudio**, un caso sintético: mide temperatura, humedad y CO₂, tiene un botón y un extractor, y debe funcionar quince años con una pila. Recorre el firmware y su separación del hardware, los buses y los convertidores, el presupuesto de energía, memoria y precisión, los plazos y la planificación, los datos compartidos con las interrupciones, la comunicación por una red que se corta, la actualización remota, la identidad y las claves, el procesamiento en el borde, la seguridad y la vida útil, el modelado de fallos y un dispositivo simulado operable.
 
 ## Pregunta rectora

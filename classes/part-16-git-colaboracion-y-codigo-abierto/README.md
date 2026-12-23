@@ -1,5 +1,9 @@
 # Parte 16 — Git, colaboración y código abierto
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 16: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-16.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 15](../part-15-procesos-planificacion-y-estimacion/README.md) terminó con un plan que cambia con la evidencia. La pregunta cambia de «qué se hará» a «cómo se cambia el código entre muchas personas sin perder lo que importa». Esta parte trabaja sobre el **repositorio de la plataforma de entregas**, un caso sintético cuya regla de penalización recorre las doce clases: qué guarda Git cuando se hace un commit, qué tamaño debe tener un cambio para poder localizarlo, qué historia deja cada forma de integrar, dónde mirar primero en una revisión, cuánto debe vivir una rama, cómo se ata un cambio a su motivo, quién responde por cada ruta, cómo se acepta a una persona de fuera, bajo qué licencia llega cada pieza, qué prueba una firma y cómo se rescata una integración que salió mal.
 
 ## Pregunta rectora

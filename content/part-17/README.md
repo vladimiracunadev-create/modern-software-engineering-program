@@ -1,5 +1,9 @@
 # Parte 17 — Documentación y conocimiento técnico
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 17: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-17.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 16 terminó con cambios que otra persona puede revisar. La pregunta cambia de «cómo se propone un cambio» a «cómo sabe alguien qué hay, por qué es así y qué hacer cuando falla». Esta parte trabaja sobre el **portal documental de la plataforma de entregas de tareas**, un caso sintético que retoma la regla de penalización por entrega tardía de la Parte 13 y la documenta para estudiantes, docentes, secretaría, mantenimiento y agentes sin que cuatro textos digan cuatro cosas.
 
 ## Pregunta rectora

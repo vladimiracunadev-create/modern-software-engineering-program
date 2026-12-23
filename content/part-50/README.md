@@ -1,5 +1,9 @@
 # Parte 50 — Machine learning en producción y MLOps
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 50: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-50.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 30 trató la plataforma de datos como disciplina propia. Esta parte toma lo que se construye encima: un modelo de aprendizaje automático que decide en producción. La pregunta cambia de «¿qué métrica saca el modelo?» a «¿qué hace el sistema cuando el modelo, los datos o el mundo cambian, y qué evidencia lo demuestra?». Un modelo es una caja pequeña dentro de un sistema grande: datos, etiquetas, características, entrenamiento, evaluación, registro, despliegue, servicio, monitoreo y reentrenamiento, cada uno con dueño y modos de fallo. Esta parte recorre doce eslabones y decisiones (el ciclo de vida y sus fallas, los datos y las etiquetas, el entrenamiento reproducible, la evaluación y el sesgo, la adaptación y su costo, el servicio, el despliegue seguro, el monitoreo y el reentrenamiento, la seguridad, el gobierno y la regulación, un taller de degradación y un proyecto de entrega) y mide cada uno con código. Todo se mide sobre un único caso sintético: **el modelo *Avisos-ML***, que estima la probabilidad de que un estudiante entregue tarde una tarea para decidir a quién se le envía un recordatorio. Es la continuación del servicio *Avisos* de las Partes 26, 28, 45 y 48–49.
 
 ## Pregunta rectora

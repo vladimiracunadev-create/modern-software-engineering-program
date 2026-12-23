@@ -9,7 +9,7 @@
 
 ## About publicado
 
-> 🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 633 clases desarrolladas en 52 partes, 61 rutas por rol, 32 casos de estudio y un glosario de 2835 conceptos · PDF y apps Windows/Android, práctica reproducible, figuras y fuentes verificadas · Python + Pages
+> 🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 633 clases desarrolladas en 52 partes, 61 rutas por rol, 32 casos de estudio y un glosario de 2872 conceptos · PDF y apps Windows/Android, práctica reproducible, figuras y fuentes verificadas · Python + Pages
 
 Reglas del texto:
 

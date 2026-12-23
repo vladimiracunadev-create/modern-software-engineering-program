@@ -288,5 +288,5 @@ Registrado el 2026-12-23, después de fusionar la numeración local por bloque. 
    (hoy todos los bloques tienen 12 clases por herencia, no por criterio pedagógico).
 2. **Rehacer los glosarios** a partir del estudio de los glosarios de los repositorios de Derecho y Psicología (solo lectura).
 3. **Figuras SVG** para el glosario y las vistas, el mapa de bloques, las rutas por rol y las comparaciones.
-4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (633 clases, 61 guías, 2835 conceptos).
+4. **Regenerar y publicar PDF y aplicaciones** con las cifras vigentes (633 clases, 61 guías, 2872 conceptos).
 5. **Revisión humana experta** de las 14 guías de arquitectura y de las 30 comparaciones.

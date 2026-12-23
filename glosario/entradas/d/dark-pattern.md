@@ -1,6 +1,6 @@
 # Dark pattern
 
-[↑ Glosario](../../README.md) · [← Daño, retiro y revisión](./dano-retiro-y-revision.md) · [Data Engineer →](./data-engineer.md)
+[↑ Glosario](../../README.md) · [← Daño, retiro y revisión](./dano-retiro-y-revision.md) · [Data Architect →](./data-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Daño, retiro y revisión](./dano-retiro-y-revision.md) · [Data Engineer →](./data-engineer.md)
+[↑ Glosario](../../README.md) · [← Daño, retiro y revisión](./dano-retiro-y-revision.md) · [Data Architect →](./data-architect.md)

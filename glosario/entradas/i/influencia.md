@@ -1,6 +1,6 @@
 # Influencia
 
-[↑ Glosario](../../README.md) · [← Inferencia de pertenencia](./inferencia-de-pertenencia.md) · [Informativo →](./informativo.md)
+[↑ Glosario](../../README.md) · [← Inferencia de pertenencia](./inferencia-de-pertenencia.md) · [Information Architect →](./information-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Inferencia de pertenencia](./inferencia-de-pertenencia.md) · [Informativo →](./informativo.md)
+[↑ Glosario](../../README.md) · [← Inferencia de pertenencia](./inferencia-de-pertenencia.md) · [Information Architect →](./information-architect.md)

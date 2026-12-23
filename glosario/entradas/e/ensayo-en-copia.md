@@ -1,6 +1,6 @@
 # Ensayo en copia
 
-[↑ Glosario](../../README.md) · [← Ensayo de vuelta atrás](./ensayo-de-vuelta-atras.md) · [Entorno →](./entorno.md)
+[↑ Glosario](../../README.md) · [← Ensayo de vuelta atrás](./ensayo-de-vuelta-atras.md) · [Enterprise Architect →](./enterprise-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ensayo de vuelta atrás](./ensayo-de-vuelta-atras.md) · [Entorno →](./entorno.md)
+[↑ Glosario](../../README.md) · [← Ensayo de vuelta atrás](./ensayo-de-vuelta-atras.md) · [Enterprise Architect →](./enterprise-architect.md)

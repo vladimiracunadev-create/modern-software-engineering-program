@@ -1,6 +1,6 @@
 # Integrador
 
-[↑ Glosario](../../README.md) · [← Integración frecuente](./integracion-frecuente.md) · [Integridad referencial →](./integridad-referencial.md)
+[↑ Glosario](../../README.md) · [← Integración frecuente](./integracion-frecuente.md) · [Integration Architect →](./integration-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md)
 
@@ -68,4 +68,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Integración frecuente](./integracion-frecuente.md) · [Integridad referencial →](./integridad-referencial.md)
+[↑ Glosario](../../README.md) · [← Integración frecuente](./integracion-frecuente.md) · [Integration Architect →](./integration-architect.md)

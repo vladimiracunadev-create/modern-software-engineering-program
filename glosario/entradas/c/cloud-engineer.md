@@ -1,6 +1,6 @@
 # Cloud Engineer
 
-[↑ Glosario](../../README.md) · [← CLI](./cli.md) · [Coalescencia →](./coalescencia.md)
+[↑ Glosario](../../README.md) · [← Cloud Architect](./cloud-architect.md) · [Cloud Solutions Architect →](./cloud-solutions-architect.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← CLI](./cli.md) · [Coalescencia →](./coalescencia.md)
+[↑ Glosario](../../README.md) · [← Cloud Architect](./cloud-architect.md) · [Cloud Solutions Architect →](./cloud-solutions-architect.md)

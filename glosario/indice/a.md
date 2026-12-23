@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [B →](b.md)
 
-207 entradas que empiezan por A.
+208 entradas que empiezan por A.
 
 - [A lo sumo una vez](../entradas/a/a-lo-sumo-una-vez.md) — concepto · apoyo · [SE-P31-C004](../../classes/part-31-integracion-eventos-y-mensajeria/se-p31-c004-entrega-orden-duplicacion-y-semanticas/README.md). Semántica en la que cada mensaje se entrega cero o una vez; puede perderse y no se duplica.
 - [A2A](../entradas/a/a2a.md) — sigla · apoyo · [SE-P49-C007](../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-p49-c007-interoperabilidad-entre-agentes-mcp-y-a2a/README.md). Protocolo para que agentes se descubran y colaboren mediante tareas.
@@ -143,6 +143,7 @@
 - [Api y cli coherentes](../entradas/a/api-y-cli-coherentes.md) — concepto · apoyo · [SE-P09-C011](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c011-taller-empaquetar-una-capacidad-reusable/README.md). Ambas superficies llaman el mismo núcleo pero adaptan errores a su medio.
 - [Aplicación huérfana](../entradas/a/aplicacion-huerfana.md) — concepto · apoyo · [SE-P51-C011](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c011-taller-evaluar-una-institucion-de-punta-a-punta/README.md). Aplicación sin capacidad de negocio asociada.
 - [Aplicación legada](../entradas/a/aplicacion-legada.md) — concepto · apoyo · [SE-P51-C002](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-p51-c002-estrategia-capacidades-y-cadena-de-valor/README.md). Software que sigue en uso pero está fuera de soporte, sin responsables claros o difícil de cambiar.
+- [Application Architect](../entradas/a/application-architect.md) — rol profesional · troncal · [SE-P27-C001](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md). Define la estructura de una aplicación o de un conjunto de ellas —módulos, límites, estilos y contratos— para que cumpla sus atributos de calidad y pueda evolucionar sin…
 - [Aprobación humana](../entradas/a/aprobacion-humana.md) — concepto · apoyo · [SE-P48-C003](../../classes/part-48-harness-y-agentic-engineering/se-p48-c003-herramientas-permisos-y-superficies-de-accion/README.md). La aprobación humana es la confirmación explícita de una persona antes de una acción ([SE-P48-C010](../../classes/part-48-harness-y-agentic-engineering/se-p48-c010-ai-dlc-gobierno-y-vibe-coding-frente-a-agentic-engineering/README.md)). En el desarrollo con agentes es uno de los controles que se aplican…
 - [Aprovisionamiento](../entradas/a/aprovisionamiento.md) — concepto · apoyo · [SE-P34-C003](../../classes/part-34-saas-y-plataformas-de-producto/se-p34-c003-alta-aprovisionamiento-y-configuracion-por-cliente/README.md). Creación de los recursos y registros que un inquilino necesita para operar.
 - [Aproximación](../entradas/a/aproximacion.md) — concepto · apoyo · [SE-P04-C008](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-p04-c008-heuristicas-aproximacion-y-limites-computacionales/README.md). Algoritmo con calidad acotada respecto al óptimo.

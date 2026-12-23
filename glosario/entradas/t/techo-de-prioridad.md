@@ -1,6 +1,6 @@
 # Techo de prioridad
 
-[↑ Glosario](../../README.md) · [← Technical Writer / Documentation Engineer](./technical-writer-documentation-engineer.md) · [Teclado y foco →](./teclado-y-foco.md)
+[↑ Glosario](../../README.md) · [← Technology Architect](./technology-architect.md) · [Teclado y foco →](./teclado-y-foco.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Technical Writer / Documentation Engineer](./technical-writer-documentation-engineer.md) · [Teclado y foco →](./teclado-y-foco.md)
+[↑ Glosario](../../README.md) · [← Technology Architect](./technology-architect.md) · [Teclado y foco →](./teclado-y-foco.md)

@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← O](o.md) · [Q →](q.md)
 
-277 entradas que empiezan por P.
+278 entradas que empiezan por P.
 
 - [P95](../entradas/p/p95.md) — sigla · apoyo · [SE-P00-C007](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c007-calidad-interna-externa-y-calidad-en-uso/README.md). P95 es el valor bajo el cual cae 95% de observaciones.
 - [PaaS](../entradas/p/paas.md) — concepto · troncal · [SE-P33-C001](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c001-iaas-paas-saas-y-responsabilidad-compartida/README.md). PaaS (plataforma como servicio) es el servicio que entrega un entorno de ejecución gestionado donde el cliente despliega su propio código sin operar el sistema operativo ni los…
@@ -111,6 +111,7 @@
 - [Plataforma efectiva](../entradas/p/plataforma-efectiva.md) — concepto · apoyo · [SE-P02-C001](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c001-windows-linux-macos-y-sus-modelos-operativos/README.md). Combinación de sistema, versión, arquitectura, políticas y capacidades observadas.
 - [Plataforma interna](../entradas/p/plataforma-interna.md) — concepto · apoyo · [SE-P33-C010](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c010-plataformas-internas-y-golden-paths/README.md). Conjunto de capacidades de infraestructura y entrega que un equipo ofrece como producto a otros equipos de la organización.
 - [Plataforma mínima](../entradas/p/plataforma-minima.md) — concepto · troncal · [SE-P33-C012](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c012-proyecto-plataforma-minima-reproducible/README.md). Una plataforma mínima es el conjunto acotado de capacidades que una plataforma ofrece y puede sostener con evidencia comprobable ([SE-P33-C012](../../classes/part-33-cloud-plataforma-e-infraestructura/se-p33-c012-proyecto-plataforma-minima-reproducible/README.md)). No es una plataforma pequeña: es la que…
+- [Platform Architect](../entradas/p/platform-architect.md) — rol profesional · troncal · [SE-P27-C001](../../classes/part-27-arquitectura-de-software-y-dominio/se-p27-c001-drivers-restricciones-y-atributos-de-arquitectura/README.md). Diseña la arquitectura de una plataforma interna o de producto —capacidades, contratos, límites, autoservicio y operación— para que los equipos la consuman sin fricción y sin perder control…
 - [Platform Engineer](../entradas/p/platform-engineer.md) — rol profesional · troncal · [SE-P09-C001](../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-p09-c001-biblioteca-framework-runtime-plataforma-y-sdk/README.md). Construye una plataforma interna como producto: capacidades autoservicio que permiten a los equipos entregar software con menos carga cognitiva y mejores defaults.
 - [Playbook](../entradas/p/playbook.md) — concepto · apoyo · [SE-P17-C007](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c007-runbooks-playbooks-y-documentacion-operacional/README.md). Guía de respuesta con preguntas y criterios de decisión para situaciones abiertas o poco conocidas.
 - [Plazo](../entradas/p/plazo.md) — concepto · apoyo · [SE-P22-C004](../../classes/part-22-embedded-iot-y-tiempo-real/se-p22-c004-sistemas-de-tiempo-real-y-deadlines/README.md). Instante límite, relativo a la activación de una tarea, en el que debe haber terminado.

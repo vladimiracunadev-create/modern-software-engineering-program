@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← D](d.md) · [F →](f.md)
 
-237 entradas que empiezan por E.
+238 entradas que empiezan por E.
 
 - [EBPF](../entradas/e/ebpf.md) — sigla · apoyo · [SE-P23-C003](../../classes/part-23-runtimes-y-plataformas-modernas/se-p23-c003-ebpf-observabilidad-red-y-seguridad-en-el-kernel/README.md). Máquina virtual dentro del núcleo de Linux que ejecuta programas cargados desde el espacio de usuario tras una verificación.
 - [ECE](../entradas/e/ece.md) — sigla · apoyo · [SE-P50-C004](../../classes/part-50-machine-learning-en-produccion-y-mlops/se-p50-c004-evaluacion-sesgos-y-validacion-de-modelos/README.md). Error de calibración esperado, promedio ponderado de la distancia entre ambas por tramos.
@@ -63,6 +63,7 @@
 - [Ensayo](../entradas/e/ensayo.md) — concepto · apoyo · [SE-P42-C010](../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md). Un ensayo es una repetición del evento con el que se comprueba un control, por ejemplo revocar una credencial y verificar que deja de funcionar ([SE-P42-C010](../../classes/part-42-ingenieria-del-caos/se-p42-c010-aprender-de-los-experimentos-hallazgos-metricas-y-mejora/README.md)).
 - [Ensayo de vuelta atrás](../entradas/e/ensayo-de-vuelta-atras.md) — concepto · apoyo · [SE-P43-C012](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-p43-c012-proyecto-migracion-incremental-reversible/README.md). Ejecución controlada de la reversión para medir su duración y lo que se pierde.
 - [Ensayo en copia](../entradas/e/ensayo-en-copia.md) — concepto · apoyo · [SE-P29-C011](../../classes/part-29-datos-persistencia-y-recuperacion/se-p29-c011-taller-corregir-una-migracion-peligrosa/README.md). Ejecución de una migración sobre una copia de los datos con invariantes comprobadas después.
+- [Enterprise Architect](../entradas/e/enterprise-architect.md) — rol profesional · troncal · [SE-P10-C001](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md). Conecta la estrategia de una organización con sus capacidades, aplicaciones, datos y tecnología, decide dónde invertir y qué retirar, y gobierna la arquitectura para que las decisiones locales…
 - [Entorno](../entradas/e/entorno.md) — concepto · apoyo · [SE-P00-C001](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md). Elementos fuera de la frontera que condicionan el comportamiento.
 - [Entorno aislado](../entradas/e/entorno-aislado.md) — concepto · troncal · [SE-P17-C003](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c003-readme-instalacion-y-primer-exito/README.md). Un entorno aislado es un contexto de ejecución que limita lo que un proceso puede leer, escribir o contactar, con independencia de las reglas que se le den…
 - [Entorno de vista previa](../entradas/e/entorno-de-vista-previa.md) — concepto · troncal · [SE-P40-C008](../../classes/part-40-ci-cd-iac-y-platform-engineering/se-p40-c008-entornos-preview-y-datos-seguros/README.md). Un entorno de vista previa (*preview environment*) es una instancia completa y temporal de la aplicación creada para un cambio propuesto, con una dirección propia donde revisar el…

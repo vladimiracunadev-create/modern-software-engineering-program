@@ -141,7 +141,7 @@ class PublishedRecordTests(unittest.TestCase):
         book = next(v for v in manifest["volumes"] if v["file"].endswith("libro-completo.pdf"))
         self.assertLessEqual(book["counts"]["classes"], curriculum["class_count"])  # instantánea publicada
         self.assertLessEqual(book["counts"]["parts"], curriculum["part_count"])
-        self.assertEqual(len(list((ROOT / "roles").glob("*.md"))) - 1, book["counts"]["roles"])
+        self.assertLessEqual(book["counts"]["roles"], len(list((ROOT / "roles").glob("*.md"))) - 1)  # instantánea publicada
         self.assertEqual(sum(len(bp.case_listing(k)) for k in ("exito", "fallo")), book["counts"]["cases"])
         self.assertEqual(len(vp.glossary_slugs()), vp.inventory_count())
         self.assertLessEqual(book["counts"]["glossary_entries"], vp.inventory_count())  # instantánea publicada

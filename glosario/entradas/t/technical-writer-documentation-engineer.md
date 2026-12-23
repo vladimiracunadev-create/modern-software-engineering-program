@@ -1,6 +1,6 @@
 # Technical Writer / Documentation Engineer
 
-[↑ Glosario](../../README.md) · [← Technical Product Engineer](./technical-product-engineer.md) · [Techo de prioridad →](./techo-de-prioridad.md)
+[↑ Glosario](../../README.md) · [← Technical Product Engineer](./technical-product-engineer.md) · [Technology Architect →](./technology-architect.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← Technical Product Engineer](./technical-product-engineer.md) · [Techo de prioridad →](./techo-de-prioridad.md)
+[↑ Glosario](../../README.md) · [← Technical Product Engineer](./technical-product-engineer.md) · [Technology Architect →](./technology-architect.md)

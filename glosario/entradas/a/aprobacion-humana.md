@@ -1,6 +1,6 @@
 # Aprobación humana
 
-[↑ Glosario](../../README.md) · [← Aplicación legada](./aplicacion-legada.md) · [Aprovisionamiento →](./aprovisionamiento.md)
+[↑ Glosario](../../README.md) · [← Application Architect](./application-architect.md) · [Aprovisionamiento →](./aprovisionamiento.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md)
 
@@ -55,4 +55,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Aplicación legada](./aplicacion-legada.md) · [Aprovisionamiento →](./aprovisionamiento.md)
+[↑ Glosario](../../README.md) · [← Application Architect](./application-architect.md) · [Aprovisionamiento →](./aprovisionamiento.md)

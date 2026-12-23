@@ -6,7 +6,7 @@
 
 ## Resultado
 
-El inventario contiene **2793 conceptos**, cada uno con su entrada: 631 troncales y 2162 de apoyo. Salen de 624 clases y 47 guías de rol.
+El inventario contiene **2807 conceptos**, cada uno con su entrada: 645 troncales y 2162 de apoyo. Salen de 624 clases y 61 guías de rol.
 
 ## Cómo se extrajo
 
@@ -61,13 +61,13 @@ Por nivel:
 | Nivel | Entradas |
 | --- | --- |
 | apoyo | 2162 |
-| troncal | 631 |
+| troncal | 645 |
 
 Por profundidad:
 
 | Profundidad | Entradas |
 | --- | --- |
-| compuesta desde las clases | 2161 |
+| compuesta desde las clases | 2175 |
 | desarrollada | 632 |
 
 Por tipo:
@@ -77,8 +77,8 @@ Por tipo:
 | concepto | 2491 |
 | sigla | 101 |
 | práctica o técnica | 101 |
+| rol profesional | 61 |
 | métrica | 50 |
-| rol profesional | 47 |
 | norma o marco | 3 |
 
 Por origen del concepto:
@@ -87,7 +87,7 @@ Por origen del concepto:
 | --- | --- |
 | definición de trabajo | 2641 |
 | glosario de la clase | 65 |
-| guía de rol | 47 |
+| guía de rol | 61 |
 | tema de la clase (en dos o más clases) | 40 |
 
 Por familia (etapa de la primera clase donde aparece):
@@ -102,7 +102,7 @@ Por familia (etapa de la primera clase donde aparece):
 | F — Calidad, seguridad y entrega | 231 |
 | G — Operación, evolución y liderazgo | 169 |
 | H — Ingeniería de software nativa con IA | 282 |
-| Rutas por rol | 47 |
+| Rutas por rol | 61 |
 
 Por parte de primera aparición:
 
@@ -118,9 +118,9 @@ Por parte de primera aparición:
 | [Parte 07 — Estructuras de datos y algoritmos](../classes/part-07-estructuras-de-datos-y-algoritmos/README.md) | 60 | 25 | 35 |
 | [Parte 08 — Entornos, herramientas y depuración](../classes/part-08-entornos-herramientas-y-depuracion/README.md) | 62 | 23 | 39 |
 | [Parte 09 — Bibliotecas, paquetes, SDK y automatización](../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md) | 56 | 27 | 29 |
-| [Parte 10 — Descubrimiento y estrategia de producto](../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md) | 64 | 38 | 26 |
-| [Parte 11 — Economía, métricas y decisiones de producto](../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md) | 57 | 26 | 31 |
-| [Parte 12 — Ingeniería de requisitos](../classes/part-12-ingenieria-de-requisitos/README.md) | 55 | 40 | 15 |
+| [Parte 10 — Descubrimiento y estrategia de producto](../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md) | 67 | 41 | 26 |
+| [Parte 11 — Economía, métricas y decisiones de producto](../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md) | 58 | 27 | 31 |
+| [Parte 12 — Ingeniería de requisitos](../classes/part-12-ingenieria-de-requisitos/README.md) | 56 | 41 | 15 |
 | [Parte 13 — Especificaciones, contratos y modelos](../classes/part-13-especificaciones-contratos-y-modelos/README.md) | 56 | 31 | 25 |
 | [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 55 | 7 | 48 |
 | [Parte 15 — Procesos, planificación y estimación](../classes/part-15-procesos-planificacion-y-estimacion/README.md) | 49 | 24 | 25 |
@@ -135,13 +135,13 @@ Por parte de primera aparición:
 | [Parte 24 — Software especializado y dominios](../classes/part-24-software-especializado-y-dominios/README.md) | 49 | 8 | 41 |
 | [Parte 25 — Diseño, patrones y refactorización](../classes/part-25-diseno-patrones-y-refactorizacion/README.md) | 41 | 11 | 30 |
 | [Parte 26 — Patrones de diseño, empresariales y de resiliencia](../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md) | 50 | 6 | 44 |
-| [Parte 27 — Arquitectura de software y dominio](../classes/part-27-arquitectura-de-software-y-dominio/README.md) | 41 | 13 | 28 |
-| [Parte 28 — Estilos arquitectónicos](../classes/part-28-estilos-arquitectonicos/README.md) | 69 | 7 | 62 |
+| [Parte 27 — Arquitectura de software y dominio](../classes/part-27-arquitectura-de-software-y-dominio/README.md) | 45 | 17 | 28 |
+| [Parte 28 — Estilos arquitectónicos](../classes/part-28-estilos-arquitectonicos/README.md) | 72 | 10 | 62 |
 | [Parte 29 — Datos, persistencia y recuperación](../classes/part-29-datos-persistencia-y-recuperacion/README.md) | 48 | 17 | 31 |
 | [Parte 30 — Ingeniería de datos y plataformas de datos](../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md) | 59 | 7 | 52 |
 | [Parte 31 — Integración, eventos y mensajería](../classes/part-31-integracion-eventos-y-mensajeria/README.md) | 44 | 11 | 33 |
 | [Parte 32 — Concurrencia y sistemas distribuidos](../classes/part-32-concurrencia-y-sistemas-distribuidos/README.md) | 36 | 6 | 30 |
-| [Parte 33 — Cloud, plataforma e infraestructura](../classes/part-33-cloud-plataforma-e-infraestructura/README.md) | 42 | 18 | 24 |
+| [Parte 33 — Cloud, plataforma e infraestructura](../classes/part-33-cloud-plataforma-e-infraestructura/README.md) | 44 | 20 | 24 |
 | [Parte 34 — SaaS y plataformas de producto](../classes/part-34-saas-y-plataformas-de-producto/README.md) | 68 | 3 | 65 |
 | [Parte 35 — Estrategia y técnicas de prueba](../classes/part-35-estrategia-y-tecnicas-de-prueba/README.md) | 32 | 2 | 30 |
 | [Parte 36 — Calidad, rendimiento y resiliencia](../classes/part-36-calidad-rendimiento-y-resiliencia/README.md) | 29 | 5 | 24 |

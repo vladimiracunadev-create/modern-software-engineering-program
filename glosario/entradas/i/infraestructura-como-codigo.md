@@ -1,6 +1,6 @@
 # Infraestructura como código
 
-[↑ Glosario](../../README.md) · [← Informe y decisión](./informe-y-decision.md) · [Ingeniería →](./ingenieria.md)
+[↑ Glosario](../../README.md) · [← Informe y decisión](./informe-y-decision.md) · [Infrastructure Architect →](./infrastructure-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Informe y decisión](./informe-y-decision.md) · [Ingeniería →](./ingenieria.md)
+[↑ Glosario](../../README.md) · [← Informe y decisión](./informe-y-decision.md) · [Infrastructure Architect →](./infrastructure-architect.md)

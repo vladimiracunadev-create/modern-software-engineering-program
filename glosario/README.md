@@ -7,7 +7,7 @@
 
 ## Qué es
 
-El glosario reúne **2793 conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
+El glosario reúne **2807 conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
 importa y cómo funciona, da un ejemplo, advierte de errores y límites, lo relaciona con otros conceptos, dice dónde se enseña y
 con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 624 clases, y de las
 guías de rol; el [inventario](INVENTARIO.md) explica cómo se extrajeron y cómo se normalizaron.
@@ -52,19 +52,19 @@ El nivel **troncal** marca los conceptos que estructuran una parte; los de **apo
 
 | Medida | Entradas |
 | --- | --- |
-| Conceptos con entrada | 2793 |
-| Troncales | 631 |
+| Conceptos con entrada | 2807 |
+| Troncales | 645 |
 | De apoyo | 2162 |
 | Desarrolladas | 632 |
-| Compuestas desde las clases | 2161 |
+| Compuestas desde las clases | 2175 |
 | Siglas | 101 |
-| Guías de rol | 47 |
+| Guías de rol | 61 |
 
 El detalle por tipo, parte y familia está en el [inventario](INVENTARIO.md).
 
 ## Índice alfabético
 
-[A](indice/a.md) (207) · [B](indice/b.md) (83) · [C](indice/c.md) (424) · [D](indice/d.md) (186) · [E](indice/e.md) (237) · [F](indice/f.md) (119) · [G](indice/g.md) (40) · [H](indice/h.md) (67) · [I](indice/i.md) (135) · [J](indice/j.md) (8) · [K](indice/k.md) (7) · [L](indice/l.md) (62) · [M](indice/m.md) (160) · [N](indice/n.md) (36) · [O](indice/o.md) (65) · [P](indice/p.md) (277) · [Q](indice/q.md) (5) · [R](indice/r.md) (264) · [S](indice/s.md) (181) · [T](indice/t.md) (116) · [U](indice/u.md) (16) · [V](indice/v.md) (81) · [W](indice/w.md) (12) · [Z](indice/z.md) (4) · [0-9](indice/0-9.md) (1)
+[A](indice/a.md) (208) · [B](indice/b.md) (84) · [C](indice/c.md) (426) · [D](indice/d.md) (188) · [E](indice/e.md) (238) · [F](indice/f.md) (119) · [G](indice/g.md) (40) · [H](indice/h.md) (67) · [I](indice/i.md) (138) · [J](indice/j.md) (8) · [K](indice/k.md) (7) · [L](indice/l.md) (62) · [M](indice/m.md) (160) · [N](indice/n.md) (36) · [O](indice/o.md) (65) · [P](indice/p.md) (278) · [Q](indice/q.md) (5) · [R](indice/r.md) (264) · [S](indice/s.md) (183) · [T](indice/t.md) (117) · [U](indice/u.md) (16) · [V](indice/v.md) (81) · [W](indice/w.md) (12) · [Z](indice/z.md) (4) · [0-9](indice/0-9.md) (1)
 
 ## Índice por familias
 
@@ -78,7 +78,7 @@ Cada familia agrupa los conceptos por la etapa donde aparecen por primera vez y,
 - [F — Calidad, seguridad y entrega](familias/f.md): 231 entradas
 - [G — Operación, evolución y liderazgo](familias/g.md): 169 entradas
 - [H — Ingeniería de software nativa con IA](familias/h.md): 282 entradas
-- [Rutas por rol](familias/r.md): 47 entradas
+- [Rutas por rol](familias/r.md): 61 entradas
 
 ## Límites
 

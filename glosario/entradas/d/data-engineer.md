@@ -1,6 +1,6 @@
 # Data Engineer
 
-[↑ Glosario](../../README.md) · [← Dark pattern](./dark-pattern.md) · [Data mesh →](./data-mesh.md)
+[↑ Glosario](../../README.md) · [← Data Architect](./data-architect.md) · [Data mesh →](./data-mesh.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← Dark pattern](./dark-pattern.md) · [Data mesh →](./data-mesh.md)
+[↑ Glosario](../../README.md) · [← Data Architect](./data-architect.md) · [Data mesh →](./data-mesh.md)

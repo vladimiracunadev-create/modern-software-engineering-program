@@ -13,7 +13,8 @@
 - el contenido de las 624 clases y de sus figuras no cambió (verificado por comparación 1:1 antes y después de migrar); solo se reescribieron 27.808 identificadores y se marcaron como anticipos 12 citas a clases de bloques posteriores;
 - el orden de presentación de siete bloques cambió para eliminar 63 de 68 dependencias hacia atrás (las demás quedan explícitas); no afecta a los códigos;
 - el mapa completo (`docs/migracion-curricular/MAPA-MIGRACION-CURRICULAR.json` y `.csv`), el inventario previo y la auditoría están en `docs/migracion-curricular/`;
-- los PDF y las aplicaciones ya publicados conservan la numeración y los conteos anteriores hasta que se regeneren.
+- catorce guías de rol de arquitectura (ADR-008): Enterprise, Business, Application, Technology, Infrastructure, Data, Integration, Security, Cloud, Cloud Solutions, Information, Digital Transformation, Systems y Platform Architect; las guías pasan de 47 a 61 y el glosario de 2793 a 2807 conceptos;
+- los PDF y las aplicaciones ya publicados conservan la numeración y los conteos anteriores (612 clases, 47 guías) hasta que se regeneren.
 
 
 ## 2026-12-22 — Parte 51: arquitectura empresarial y de soluciones (`SE-613`–`SE-624`)

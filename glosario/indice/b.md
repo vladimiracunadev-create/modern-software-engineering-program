@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← A](a.md) · [C →](c.md)
 
-83 entradas que empiezan por B.
+84 entradas que empiezan por B.
 
 - [Backend](../entradas/b/backend.md) — concepto · apoyo · [SE-P20-C001](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md). Parte del sistema que recibe solicitudes de otros programas, aplica reglas y modifica estado persistente.
 - [Backend Engineer](../entradas/b/backend-engineer.md) — rol profesional · troncal · [SE-P20-C001](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c001-responsabilidades-y-fronteras-del-backend/README.md). Diseña servicios, reglas de negocio, contratos y datos que siguen siendo confiables cuando aparecen concurrencia, fallos parciales y cambios de versión.
@@ -81,6 +81,7 @@
 - [Bulkhead](../entradas/b/bulkhead.md) — concepto · troncal · [SE-P26-C009](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-p26-c009-resiliencia-bulkhead-sidecar-ambassador-y-degradacion/README.md). Un bulkhead (mamparo) reparte un recurso finito (hilos, conexiones, memoria) en compartimentos, uno por dependencia o por clase de solicitud, para que el fallo o la lentitud de…
 - [Burn rate](../entradas/b/burn-rate.md) — concepto · apoyo · [SE-P20-C012](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-p20-c012-proyecto-servicio-contractual-operable/README.md). Velocidad a la que un incidente consume el presupuesto de error, en múltiplos de la tasa que lo agotaría justo en la ventana.
 - [Bus factor](../entradas/b/bus-factor.md) — concepto · apoyo · [SE-P00-C005](../../classes/part-00-ingenieria-de-software-como-profesion/se-p00-c005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md). Bus factor mide concentración de conocimiento.
+- [Business Architect](../entradas/b/business-architect.md) — rol profesional · troncal · [SE-P10-C001](../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-p10-c001-problemas-sintomas-necesidades-y-oportunidades/README.md). Modela cómo una organización crea y captura valor —capacidades, procesos, decisiones y reglas— y lo traduce en requisitos y prioridades que la tecnología puede construir y verificar.
 - [Búsqueda lineal y binaria](../entradas/b/busqueda-lineal-y-binaria.md) — concepto · apoyo · [SE-P07-C006](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-p07-c006-busqueda-ordenamiento-y-seleccion/README.md). La búsqueda lineal no exige orden y puede detenerse al hallar; la binaria descarta media región bajo secuencia ordenada y acceso por índice.
 - [Búsqueda por contenido](../entradas/b/busqueda-por-contenido.md) — concepto · apoyo · [SE-P17-C011](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-p17-c011-taller-reconstruir-conocimiento-perdido/README.md). Consulta al historial de Git que encuentra los commits que cambian el número de apariciones de una cadena.
 - [Bypass de administración](../entradas/b/bypass-de-administracion.md) — concepto · apoyo · [SE-P16-C010](../../classes/part-16-git-colaboracion-y-codigo-abierto/se-p16-c010-firmas-procedencia-y-proteccion-del-repositorio/README.md). Excepción por la que cuentas con permisos elevados pueden saltarse las reglas de protección.

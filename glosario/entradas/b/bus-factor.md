@@ -1,6 +1,6 @@
 # Bus factor
 
-[↑ Glosario](../../README.md) · [← Burn rate](./burn-rate.md) · [Búsqueda lineal y binaria →](./busqueda-lineal-y-binaria.md)
+[↑ Glosario](../../README.md) · [← Burn rate](./burn-rate.md) · [Business Architect →](./business-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -61,4 +61,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Burn rate](./burn-rate.md) · [Búsqueda lineal y binaria →](./busqueda-lineal-y-binaria.md)
+[↑ Glosario](../../README.md) · [← Burn rate](./burn-rate.md) · [Business Architect →](./business-architect.md)

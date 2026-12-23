@@ -1,6 +1,6 @@
 # Entorno
 
-[↑ Glosario](../../README.md) · [← Ensayo en copia](./ensayo-en-copia.md) · [Entorno aislado →](./entorno-aislado.md)
+[↑ Glosario](../../README.md) · [← Enterprise Architect](./enterprise-architect.md) · [Entorno aislado →](./entorno-aislado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -67,4 +67,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ensayo en copia](./ensayo-en-copia.md) · [Entorno aislado →](./entorno-aislado.md)
+[↑ Glosario](../../README.md) · [← Enterprise Architect](./enterprise-architect.md) · [Entorno aislado →](./entorno-aislado.md)

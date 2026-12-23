@@ -6,8 +6,8 @@
 | Catálogo resumido | `catalog.json` | 1 |
 | Índice general | `classes/README.md` | 1 |
 | Índice de rutas profesionales | `roles/README.md` | 1 |
-| Guías profesionales | `roles/*.md` (sin `README.md`) | 47 |
-| Perfiles fuente de las rutas | `scripts/role_profiles.py` | 47 perfiles |
+| Guías profesionales | `roles/*.md` (sin `README.md`) | 61 |
+| Perfiles fuente de las rutas | `scripts/role_profiles.py` | 61 perfiles |
 | Generador verificable de rutas | `scripts/build_role_guides.py` | 1 |
 | Licencia de software | `LICENSE` | Apache-2.0 |
 | Licencia de contenido | `LICENSE-CONTENT.md` | CC BY-NC-SA 4.0 |
@@ -31,7 +31,7 @@
 | Anexos profesionales | `anexos/*.md`, `site/anexos/*.html` | 6 anexos y 1 portada |
 | Casos de estudio | `casos/GUIDE.md`, `casos/{exito,fallo}/*.md` | 1 guía, 2 páginas de grupo y 32 casos |
 | Páginas de casos | `site/casos/**/*.html` | 34 |
-| Glosario | `glosario/README.md`, `glosario/INVENTARIO.md`, `glosario/entradas/<letra>/*.md` | 2793 entradas |
-| Páginas del glosario | `site/glosario/**/*.html` | 2794 |
+| Glosario | `glosario/README.md`, `glosario/INVENTARIO.md`, `glosario/entradas/<letra>/*.md` | 2807 entradas |
+| Páginas del glosario | `site/glosario/**/*.html` | 2808 |
 
 Todos los conteos se validan contra `curriculum.yaml`.

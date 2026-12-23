@@ -145,6 +145,25 @@ ROLE_GROUPS: list[tuple[str, list[tuple[str, str]]]] = [
         ],
     ),
     (
+        '🏢 Arquitectura empresarial y de soluciones',
+        [
+            ('enterprise-architect.md', 'capacidades, estrategia, brechas y gobierno de la arquitectura de una institución'),
+            ('business-architect.md', 'modelo de negocio, capacidades, procesos y valor'),
+            ('application-architect.md', 'estructura, estilos, contratos y evolución de aplicaciones'),
+            ('technology-architect.md', 'estándares tecnológicos, plataformas, capacidad y ciclo de vida de la tecnología'),
+            ('infrastructure-architect.md', 'redes, cómputo, almacenamiento, entornos y recuperación'),
+            ('data-architect.md', 'modelos, contratos, gobierno y plataformas de datos'),
+            ('integration-architect.md', 'contratos, mensajería, eventos y consistencia entre sistemas'),
+            ('security-architect.md', 'modelos de amenaza, controles, identidad y evidencia de seguridad'),
+            ('cloud-architect.md', 'diseño nativo de la nube, responsabilidad compartida, costo y portabilidad'),
+            ('cloud-solutions-architect.md', 'soluciones cloud para un cliente, con propuesta, costo y adopción'),
+            ('information-architect.md', 'estructura, clasificación y hallazgo de la información'),
+            ('digital-transformation-architect.md', 'hoja de ruta de cambio, adopción y retiro de capacidades'),
+            ('systems-architect.md', 'sistemas complejos con restricciones físicas, de tiempo y de integración'),
+            ('platform-architect.md', 'plataformas internas, golden paths y modelo de consumo'),
+        ],
+    ),
+    (
         '⚙️ Runtimes y plataformas modernas',
         [
             ('runtime-systems-engineer.md', 'WebAssembly, eBPF, aceleradores, sandboxes y hardware seguro'),
@@ -158,6 +177,20 @@ ROLE_GROUPS: list[tuple[str, list[tuple[str, str]]]] = [
 INDEX_ROWS_NEW = {
     "saas-product-platform-engineer.md": ("Producto digital", "SaaS / Product Platform Engineer", "aislar, medir, limitar y cobrar el uso de un producto compartido por muchos clientes"),
     "chaos-resilience-engineer.md": ("Confiabilidad", "Chaos & Resilience Engineer", "demostrar con experimentos controlados que el sistema cumple su tarea útil cuando falla"),
+    "enterprise-architect.md": ("Arquitectura empresarial", "Enterprise Architect", "capacidades, estrategia, brechas y gobierno de la arquitectura de una institución"),
+    "business-architect.md": ("Arquitectura empresarial", "Business Architect", "modelo de negocio, capacidades, procesos y valor"),
+    "application-architect.md": ("Arquitectura de aplicaciones y sistemas", "Application Architect", "estructura, estilos, contratos y evolución de aplicaciones"),
+    "technology-architect.md": ("Arquitectura de plataformas e infraestructura", "Technology Architect", "estándares tecnológicos, plataformas, capacidad y ciclo de vida de la tecnología"),
+    "infrastructure-architect.md": ("Arquitectura de plataformas e infraestructura", "Infrastructure Architect", "redes, cómputo, almacenamiento, entornos y recuperación"),
+    "data-architect.md": ("Arquitectura de datos y seguridad", "Data Architect", "modelos, contratos, gobierno y plataformas de datos"),
+    "integration-architect.md": ("Arquitectura de aplicaciones y sistemas", "Integration Architect", "contratos, mensajería, eventos y consistencia entre sistemas"),
+    "security-architect.md": ("Arquitectura de datos y seguridad", "Security Architect", "modelos de amenaza, controles, identidad y evidencia de seguridad"),
+    "cloud-architect.md": ("Arquitectura de plataformas e infraestructura", "Cloud Architect", "diseño nativo de la nube, responsabilidad compartida, costo y portabilidad"),
+    "cloud-solutions-architect.md": ("Arquitectura de plataformas e infraestructura", "Cloud Solutions Architect", "soluciones cloud para un cliente, con propuesta, costo y adopción"),
+    "information-architect.md": ("Arquitectura empresarial", "Information Architect", "estructura, clasificación y hallazgo de la información"),
+    "digital-transformation-architect.md": ("Arquitectura empresarial", "Digital Transformation Architect", "hoja de ruta de cambio, adopción y retiro de capacidades"),
+    "systems-architect.md": ("Arquitectura de aplicaciones y sistemas", "Systems Architect", "sistemas complejos con restricciones físicas, de tiempo y de integración"),
+    "platform-architect.md": ("Arquitectura de plataformas e infraestructura", "Platform Architect", "plataformas internas, golden paths y modelo de consumo"),
 }
 
 

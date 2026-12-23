@@ -1,6 +1,6 @@
 # Integridad referencial
 
-[↑ Glosario](../../README.md) · [← Integrador](./integrador.md) · [Integridad y dependency confusion →](./integridad-y-dependency-confusion.md)
+[↑ Glosario](../../README.md) · [← Integration Architect](./integration-architect.md) · [Integridad y dependency confusion →](./integridad-y-dependency-confusion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Integrador](./integrador.md) · [Integridad y dependency confusion →](./integridad-y-dependency-confusion.md)
+[↑ Glosario](../../README.md) · [← Integration Architect](./integration-architect.md) · [Integridad y dependency confusion →](./integridad-y-dependency-confusion.md)

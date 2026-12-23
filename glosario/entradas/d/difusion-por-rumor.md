@@ -1,6 +1,6 @@
 # Difusión por rumor
 
-[↑ Glosario](../../README.md) · [← Diferencias de plataforma](./diferencias-de-plataforma.md) · [Dimensión →](./dimension.md)
+[↑ Glosario](../../README.md) · [← Diferencias de plataforma](./diferencias-de-plataforma.md) · [Digital Transformation Architect →](./digital-transformation-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Diferencias de plataforma](./diferencias-de-plataforma.md) · [Dimensión →](./dimension.md)
+[↑ Glosario](../../README.md) · [← Diferencias de plataforma](./diferencias-de-plataforma.md) · [Digital Transformation Architect →](./digital-transformation-architect.md)

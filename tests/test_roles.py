@@ -12,6 +12,20 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import program_state as ps  # noqa: E402
 EXPECTED_GUIDES = {
     "accessibility-engineer.md",
+    "application-architect.md",
+    "business-architect.md",
+    "cloud-architect.md",
+    "cloud-solutions-architect.md",
+    "data-architect.md",
+    "digital-transformation-architect.md",
+    "enterprise-architect.md",
+    "information-architect.md",
+    "infrastructure-architect.md",
+    "integration-architect.md",
+    "platform-architect.md",
+    "security-architect.md",
+    "systems-architect.md",
+    "technology-architect.md",
     "agentic-harness-engineer.md",
     "ai-augmented-software-engineer.md",
     "ai-systems-engineer.md",
@@ -136,7 +150,7 @@ class RoleGuideTests(unittest.TestCase):
     def test_planned_parts_are_marked_and_never_linked(self) -> None:
         main = (ROOT / "README.md").read_text(encoding="utf-8")
         index = (ROOT / "roles" / "README.md").read_text(encoding="utf-8")
-        self.assertEqual(len(EXPECTED_GUIDES), 47)
+        self.assertEqual(len(EXPECTED_GUIDES), 61)
         for name in EXPECTED_GUIDES:
             text = (ROOT / "roles" / name).read_text(encoding="utf-8")
             with self.subTest(role=name):

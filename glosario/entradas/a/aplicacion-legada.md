@@ -1,6 +1,6 @@
 # Aplicación legada
 
-[↑ Glosario](../../README.md) · [← Aplicación huérfana](./aplicacion-huerfana.md) · [Aprobación humana →](./aprobacion-humana.md)
+[↑ Glosario](../../README.md) · [← Aplicación huérfana](./aplicacion-huerfana.md) · [Application Architect →](./application-architect.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Aplicación huérfana](./aplicacion-huerfana.md) · [Aprobación humana →](./aprobacion-humana.md)
+[↑ Glosario](../../README.md) · [← Aplicación huérfana](./aplicacion-huerfana.md) · [Application Architect →](./application-architect.md)

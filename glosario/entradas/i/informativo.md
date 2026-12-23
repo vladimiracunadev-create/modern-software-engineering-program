@@ -1,6 +1,6 @@
 # Informativo
 
-[↑ Glosario](../../README.md) · [← Influencia](./influencia.md) · [Informe de decisión →](./informe-de-decision.md)
+[↑ Glosario](../../README.md) · [← Information Architect](./information-architect.md) · [Informe de decisión →](./informe-de-decision.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Influencia](./influencia.md) · [Informe de decisión →](./informe-de-decision.md)
+[↑ Glosario](../../README.md) · [← Information Architect](./information-architect.md) · [Informe de decisión →](./informe-de-decision.md)

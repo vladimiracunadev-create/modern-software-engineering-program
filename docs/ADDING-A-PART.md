@@ -205,7 +205,7 @@ vacante) ni en las guías de rol hasta que exista su contenido completo
   listas `EXTRA_ADJACENT` de los roles vecinos. Mientras una parte reservada no se
   publica, figura como contexto planificado en `PLANNED_BY_ROLE`; al publicarse,
   `build_role_guides.py` enlaza su primera, sexta y última clase sin más edición. El programa
-  tiene 47 roles, con los dos nuevos incluidos.
+  tiene 61 roles: los 47 anteriores, que ya incluyen los de SaaS y caos, y los 14 de arquitectura de ADR-008.
 - **Ampliaciones de clases existentes** (CRDT y consenso, software verde, InnerSource):
   se hacen dentro del ID existente (`SE-P21-C008`, `SE-P32-C007`, `SE-P01-C010` y
   `SE-P16-C008`), sin renumerar ni añadir IDs.

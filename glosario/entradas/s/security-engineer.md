@@ -1,6 +1,6 @@
 # Security Engineer
 
-[↑ Glosario](../../README.md) · [← Secuencia de escape](./secuencia-de-escape.md) · [Segmentación →](./segmentacion.md)
+[↑ Glosario](../../README.md) · [← Security Architect](./security-architect.md) · [Segmentación →](./segmentacion.md)
 
 > **Tipo:** rol profesional · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** Rutas por rol · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -65,4 +65,4 @@ Las fuentes de la ruta están en la sección «Fuentes» de la guía de rol enla
 
 ---
 
-[↑ Glosario](../../README.md) · [← Secuencia de escape](./secuencia-de-escape.md) · [Segmentación →](./segmentacion.md)
+[↑ Glosario](../../README.md) · [← Security Architect](./security-architect.md) · [Segmentación →](./segmentacion.md)

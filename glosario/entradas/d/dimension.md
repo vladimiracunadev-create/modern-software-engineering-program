@@ -1,6 +1,6 @@
 # Dimensión
 
-[↑ Glosario](../../README.md) · [← Difusión por rumor](./difusion-por-rumor.md) · [Dimensión de cambio lento →](./dimension-de-cambio-lento.md)
+[↑ Glosario](../../README.md) · [← Digital Transformation Architect](./digital-transformation-architect.md) · [Dimensión de cambio lento →](./dimension-de-cambio-lento.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -74,4 +74,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Difusión por rumor](./difusion-por-rumor.md) · [Dimensión de cambio lento →](./dimension-de-cambio-lento.md)
+[↑ Glosario](../../README.md) · [← Digital Transformation Architect](./digital-transformation-architect.md) · [Dimensión de cambio lento →](./dimension-de-cambio-lento.md)

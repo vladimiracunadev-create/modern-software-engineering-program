@@ -18,13 +18,13 @@ En [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fun
 
 Según [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md):
 
-Un **tipo genérico** se escribe con un parámetro de tipo: `list[int]`, o una clase propia `Caja[T]` con `T = TypeVar("T")` y `Generic[T]`. Para un verificador estático, `ultimo(xs: list[T]) -> T` dice que lo devuelto es del tipo de los elementos. En ejecución esa información **se borra**: `list[int]` y `list[str]` son la misma clase, `Cajaint` crea la caja sin error, y `isinstance(x, list[int])` lanza `TypeError` porque el intérprete no puede comprobarlo.
+Un **tipo genérico** se escribe con un parámetro de tipo: `list[int]`, o una clase propia `Caja[T]` con `T = TypeVar("T")` y `Generic[T]`. Para un verificador estático, `ultimo(xs: list[T]) -> T` dice que lo devuelto es del tipo de los elementos. En ejecución esa información **se borra**: `list[int]` y `list[str]` son la misma clase, `Caja[int]` creada con el argumento `"texto"` crea la caja sin error, y `isinstance(x, list[int])` lanza `TypeError` porque el intérprete no puede comprobarlo.
 
 ## Ejemplo
 
 Caso medido en la sección «Genéricos: qué prometen y qué no» de [SE-P05-C014 — Tipos algebraicos y genéricos](../../../classes/part-05-fundamentos-de-programacion/se-p05-c014-tipos-algebraicos-y-genericos/README.md):
 
-El experimento añadió 1 000 valores mezclados, enteros o cadenas elegidos con la semilla 505, a una lista anotada `list[int]`: **489** eran cadenas y Python no lanzó ningún error; `isinstance(xs, list[int])` lanzó `TypeError`, y `Cajaint` guardó un `str`.
+El experimento añadió 1 000 valores mezclados, enteros o cadenas elegidos con la semilla 505, a una lista anotada `list[int]`: **489** eran cadenas y Python no lanzó ningún error; `isinstance(xs, list[int])` lanzó `TypeError`, y `Caja[int]` creada con `"no es entero"` guardó un `str`.
 
 ## Errores y confusiones comunes
 

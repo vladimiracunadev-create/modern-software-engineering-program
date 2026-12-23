@@ -21,10 +21,10 @@ NEEDS_MARKDOWN = unittest.skipUnless(importlib.util.find_spec("markdown"), "requ
 
 class LinkResolutionTests(unittest.TestCase):
     def test_site_and_repository_paths_map_to_the_same_anchor(self) -> None:
-        self.assertEqual("c-SE-002", bp.canonical_key("classes/SE-002.html"))
+        self.assertEqual("c-SE-P00-C002", bp.canonical_key("classes/SE-P00-C002.html"))
         self.assertEqual(
-            "c-SE-002",
-            bp.canonical_key("classes/part-00-ingenieria-de-software-como-profesion/se-002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md"),
+            "c-SE-P00-C002",
+            bp.canonical_key("classes/part-00-ingenieria-de-software-como-profesion/se-p00-c002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md"),
         )
         self.assertEqual("p-03", bp.canonical_key("parts/03.html"))
         self.assertEqual("p-03", bp.canonical_key("classes/part-03-redes-internet-y-protocolos/README.md"))
@@ -34,12 +34,12 @@ class LinkResolutionTests(unittest.TestCase):
         self.assertIsNone(bp.canonical_key("docs/PEDAGOGICAL-STANDARD.md"))
 
     def test_links_outside_the_volume_go_to_the_portal_and_inside_stay_internal(self) -> None:
-        unit = bp.Unit("class", "c-SE-001", "t", base="classes/SE-001.html")
+        unit = bp.Unit("class", "c-SE-P00-C001", "t", base="classes/SE-P00-C001.html")
         stats = {"repo": 0, "bare_linked": 0, "bare_portal": 0, "internal": 0, "portal": 0, "external": 0, "unwrapped": 0}
-        body = '<a href="SE-002.html">a</a> <a href="SE-300.html">b</a> <a href="https://example.org/x">c</a> <a href="../index.html">d</a>'
-        out = bp.rewrite_links(body, unit, {"c-SE-001", "c-SE-002"}, set(), stats)
-        self.assertIn('href="#c-SE-002"', out)
-        self.assertIn(f'href="{bp.PAGES}classes/SE-300.html"', out)
+        body = '<a href="SE-P00-C002.html">a</a> <a href="SE-P11-C001.html">b</a> <a href="https://example.org/x">c</a> <a href="../index.html">d</a>'
+        out = bp.rewrite_links(body, unit, {"c-SE-P00-C001", "c-SE-P00-C002"}, set(), stats)
+        self.assertIn('href="#c-SE-P00-C002"', out)
+        self.assertIn(f'href="{bp.PAGES}classes/SE-P11-C001.html"', out)
         self.assertIn('href="https://example.org/x"', out)
         self.assertNotIn("index.html", out)
         self.assertEqual({"internal": 1, "portal": 1, "external": 1, "unwrapped": 1}, {k: v for k, v in stats.items() if v})
@@ -53,10 +53,10 @@ class LinkResolutionTests(unittest.TestCase):
 
     def test_bare_references_are_linked_outside_code_and_links(self) -> None:
         stats = {"bare_linked": 0, "bare_portal": 0}
-        out = bp.link_bare_references("<p>Ver SE-002 y <code>SE-003</code>, <a href='x'>SE-004</a>, work/SE-005</p>", {"c-SE-002"}, stats)
-        self.assertIn('<a href="#c-SE-002">SE-002</a>', out)
+        out = bp.link_bare_references("<p>Ver SE-P00-C002 y <code>SE-P00-C003</code>, <a href='x'>SE-P00-C004</a>, work/SE-P00-C005</p>", {"c-SE-P00-C002"}, stats)
+        self.assertIn('<a href="#c-SE-P00-C002">SE-P00-C002</a>', out)
         self.assertEqual(2, out.count("<a "), out)  # el nuevo y el que ya existía
-        self.assertIn("<code>SE-003</code>", out)
+        self.assertIn("<code>SE-P00-C003</code>", out)
 
     @NEEDS_MARKDOWN
     def test_markdown_layout_tables_and_missing_blank_lines(self) -> None:

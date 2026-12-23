@@ -68,8 +68,8 @@ sostiene si hay un artefacto que otra persona pueda revisar.
 ### 2. El portafolio contiene decisiones, no solo resultados bonitos
 
 Un artefacto demuestra más cuando conserva propósito, contexto, alternativas, método,
-resultado, revisión y límite. El mapa de SE-P00-C001 muestra frontera; el caso de SE-P00-C004,
-deliberación; el log de SE-P00-C006, calidad de inferencia; la anatomía de SE-P00-C011, integración.
+resultado, revisión y límite. El mapa de [SE-P00-C001](../se-p00-c001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) muestra frontera; el caso de [SE-P00-C004](../se-p00-c004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md),
+deliberación; el log de [SE-P00-C006](../se-p00-c006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), calidad de inferencia; la anatomía de [SE-P00-C011](../se-p00-c011-taller-anatomia-verificable-de-un-producto-real/README.md), integración.
 Una captura final sin proceso puede probar que algo existió, no quién lo produjo ni qué
 capacidad movilizó.
 

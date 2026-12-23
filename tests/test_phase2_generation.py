@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -43,6 +44,7 @@ class PhaseTwoGenerationTests(unittest.TestCase):
             for page in (ROOT / "site").rglob("*.html")
             if page.relative_to(ROOT / "site").parts[0] not in ("anexos", "casos", "glosario", "legacy")
             and page.relative_to(ROOT / "site").as_posix() != "404.html"
+            and not re.fullmatch(r"classes/SE-\d{3}\.html", page.relative_to(ROOT / "site").as_posix())  # redirecciones v3 (ADR-009)
         ]
         self.assertEqual(1 + len(ps.developed_parts()) + ps.developed_class_count(), len(pages))
         self.assertTrue((ROOT / "site/index.html").is_file())
@@ -62,7 +64,7 @@ class PhaseTwoGenerationTests(unittest.TestCase):
     def test_web_catalog_matches_manifest(self) -> None:
         catalog = json.loads((ROOT / "site/assets/catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(ps.developed_class_count(), len(catalog["classes"]))
-        self.assertEqual("SE-001", catalog["classes"][0]["id"])
+        self.assertEqual("SE-P00-C001", catalog["classes"][0]["id"])
         self.assertEqual(ps.class_ids(ps.developed_parts()[-1])[-1], catalog["classes"][-1]["id"])
 
     def test_class_index_links_every_class_and_portal_page(self) -> None:
@@ -86,8 +88,8 @@ class PhaseTwoGenerationTests(unittest.TestCase):
 
     def test_middle_class_links_to_both_neighbors(self) -> None:
         text = (ROOT / self.program["parts"][3]["lessons"][5]["path"] / "README.md").read_text(encoding="utf-8")
-        self.assertIn("SE-041", text)
-        self.assertIn("SE-043", text)
+        self.assertIn("SE-P03-C005", text)
+        self.assertIn("SE-P03-C007", text)
 
 
 if __name__ == "__main__":

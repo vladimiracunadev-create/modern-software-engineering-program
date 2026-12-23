@@ -1,4 +1,4 @@
-"""Referencias cruzadas: toda mención SE-nnn / Parte NN publicada es un enlace válido.
+"""Referencias cruzadas: toda mención SE-Pnn-Cnnn / Parte NN publicada es un enlace válido.
 
 El mecanismo vive en ``scripts/cross_references.py`` y se aplica en la publicación
 (clases, partes, portal, roles, casos). Estas pruebas fallan si en una página publicada
@@ -38,36 +38,36 @@ def surface_files(patterns: tuple[str, ...]) -> list[Path]:
 
 class ResolverBehavior(unittest.TestCase):
     def test_links_lessons_and_parts_in_prose_and_tables(self) -> None:
-        text = "Ver SE-241 y la Parte 20.\n\n| A | B |\n|---|---|\n| SE-241, SE-242 | Partes 03–05 |\n"
+        text = "Ver SE-P20-C001 y la Parte 20.\n\n| A | B |\n|---|---|\n| SE-P20-C001, SE-P20-C002 | Partes 03–05 |\n"
         result = cr.resolve(text, "casos/fallo")
-        self.assertIn("[SE-241](../../classes/part-20-", result)
+        self.assertIn("[SE-P20-C001](../../classes/part-20-", result)
         self.assertIn("[Parte 20](../../classes/part-20-", result)
-        self.assertIn("[SE-242](", result)
+        self.assertIn("[SE-P20-C002](", result)
         self.assertIn("Partes [03](", result)
         self.assertEqual(cr.audit_markdown(result), [])
 
     def test_is_idempotent(self) -> None:
-        text = "La Parte 3 — Redes e internet precede a SE-241 (Parte 20)."
+        text = "La Parte 3 — Redes e internet precede a SE-P20-C001 (Parte 20)."
         once = cr.resolve(text, "roles")
         self.assertEqual(cr.resolve(once, "roles"), once)
 
     def test_leaves_code_headings_links_and_figures_untouched(self) -> None:
         text = (
-            "## SE-241 en un encabezado\n\n"
-            "`SE-241` y `Parte 20` en código.\n\n"
-            "```text\nSE-241 Parte 20\n```\n\n"
-            "[SE-241](https://example.org/x) ya enlazado.\n\n"
+            "## SE-P20-C001 en un encabezado\n\n"
+            "`SE-P20-C001` y `Parte 20` en código.\n\n"
+            "```text\nSE-P20-C001 Parte 20\n```\n\n"
+            "[SE-P20-C001](https://example.org/x) ya enlazado.\n\n"
             "![Parte 20 en una figura](figures/x.svg)\n\n"
-            "Ruta content/part-20/SE-241.md y SE-241.md.\n"
+            "Ruta content/part-20/SE-P20-C001.md y SE-P20-C001.md.\n"
         )
         self.assertEqual(cr.resolve(text, "roles"), text)
 
     def test_multiline_link_text_is_not_split(self) -> None:
-        text = "Mira [la Parte 20\ny SE-241](https://example.org) entera."
+        text = "Mira [la Parte 20\ny SE-P20-C001](https://example.org) entera."
         self.assertEqual(cr.resolve(text, "roles"), text)
 
     def test_unknown_references_are_reported_not_linked(self) -> None:
-        findings = {finding.kind for finding in cr.audit_markdown("SE-999 y Parte 77 no existen.")}
+        findings = {finding.kind for finding in cr.audit_markdown("SE-P99-C999 y Parte 77 no existen.")}
         self.assertEqual(findings, {"bare-se", "unknown-se", "unknown-parte"} & findings)
         self.assertIn("unknown-se", findings)
         self.assertIn("unknown-parte", findings)
@@ -85,14 +85,14 @@ class ResolverBehavior(unittest.TestCase):
         self.assertEqual(cr.audit_part_names(cr.resolve("Parte 3 — Redes e internet", "roles")), [])
 
     def test_lesson_label_titles_follow_the_real_title(self) -> None:
-        reference = cr.load_index().lessons["SE-041"]
-        link = f"[SE-041 · otro título]({cr.relative_link('casos/exito', reference.path)})"
+        reference = cr.load_index().lessons["SE-P03-C005"]
+        link = f"[SE-P03-C005 · otro título]({cr.relative_link('casos/exito', reference.path)})"
         self.assertIn(reference.title, cr.resolve(link, "casos/exito"))
 
     def test_html_resolver_links_text_nodes_only(self) -> None:
-        html = '<p>Ver SE-241.</p><a href="x">SE-241</a><h2>SE-241</h2><code>Parte 20</code><p class="eyebrow">Parte 20</p>'
+        html = '<p>Ver SE-P20-C001.</p><a href="x">SE-P20-C001</a><h2>SE-P20-C001</h2><code>Parte 20</code><p class="eyebrow">Parte 20</p>'
         result = cr.resolve_html(html, "site/classes")
-        self.assertIn('<a href="./SE-241.html">SE-241</a>.</p>', result)
+        self.assertIn('<a href="./SE-P20-C001.html">SE-P20-C001</a>.</p>', result)
         self.assertEqual(result.count("<a "), 2)
         self.assertEqual(cr.audit_html(result), [])
 

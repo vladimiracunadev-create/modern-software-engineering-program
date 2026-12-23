@@ -34,7 +34,7 @@ APP_NAME = "Programa de Ingeniería de Software Moderna"
 HOST = "127.0.0.1"
 PREFERRED_PORT = 8765
 
-CLASS_RE = re.compile(r"^SE-\d{3}\.html$")
+CLASS_RE = re.compile(r"^SE-P\d{2,3}-C\d{3,}\.html$")
 
 
 def site_root() -> Path:
@@ -138,7 +138,7 @@ def self_check(root: Path, out: Path | None) -> int:
         report.update(tree_sha256=digest, files=files)
         server = start_server(root, 0)
         try:
-            with urllib.request.urlopen(base_url(server) + "classes/SE-001.html", timeout=10) as reply:
+            with urllib.request.urlopen(base_url(server) + "classes/SE-P00-C001.html", timeout=10) as reply:
                 body = reply.read()
                 report["http"] = {"status": reply.status, "bytes": len(body),
                                   "content_type": reply.headers.get("Content-Type")}

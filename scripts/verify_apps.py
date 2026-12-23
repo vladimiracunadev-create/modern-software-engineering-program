@@ -6,7 +6,7 @@ puede compilar, firmarse y salir **vacío**. Este verificador abre cada artefact
 lo extrae (o lo instala o lo ejecuta) y lo compara con el portal ``site/`` del repositorio:
 
 * cada fichero de ``site/`` está dentro, con el mismo SHA-256 (nada falta, nada cambió);
-* todas las clases ``SE-001``–``SE-NNN`` (una por ``content/part-NN/SE-NNN.md``), cada una con
+* todas las clases ``SE-P00-C001`` en adelante (una por ``content/part-NN/SE-Pnn-Cnnn.md``), cada una con
   contenido real (no una página vacía), todos los anexos, los 32 casos y los 2.743 conceptos del glosario;
 * los ejecutables de Windows, abiertos con ``--self-check``, informan lo mismo y la misma huella;
 * el APK trae ``AndroidManifest.xml``, ``classes.dex`` y el portal en ``assets/public/``;
@@ -97,8 +97,8 @@ def site_hashes(ignore_dotfiles: bool = False) -> dict[str, str]:
 
 
 def find_site(base: Path) -> Path | None:
-    """Carpeta que contiene ``classes/SE-001.html`` y ``index.html`` (portal dentro del artefacto)."""
-    for hit in sorted(base.rglob("SE-001.html")):
+    """Carpeta que contiene ``classes/SE-P00-C001.html`` y ``index.html`` (portal dentro del artefacto)."""
+    for hit in sorted(base.rglob("SE-P00-C001.html")):
         candidate = hit.parent.parent
         if hit.parent.name == "classes" and (candidate / "index.html").is_file():
             return candidate
@@ -194,7 +194,7 @@ def verify_zip(path: Path, ctx: dict, report: Report) -> None:
         report.add(path.name, "integridad del zip", PASS)
         site = find_site(base)
         if not site:
-            report.add(path.name, "portal dentro del zip", FAIL, "no hay site/classes/SE-001.html")
+            report.add(path.name, "portal dentro del zip", FAIL, "no hay site/classes/SE-P00-C001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
         report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
@@ -227,7 +227,7 @@ def verify_msi(path: Path, ctx: dict, report: Report) -> None:
             return
         site = find_site(target)
         if not site:
-            report.add(path.name, "contenido del MSI (msiexec /a)", FAIL, "no hay site/classes/SE-001.html")
+            report.add(path.name, "contenido del MSI (msiexec /a)", FAIL, "no hay site/classes/SE-P00-C001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
         report.add(path.name, "contenido del MSI (msiexec /a)", FAIL if problems else PASS, "; ".join(problems))
@@ -248,7 +248,7 @@ def verify_setup(path: Path, ctx: dict, report: Report) -> None:
                 return
             site = find_site(target)
             if not site:
-                report.add(path.name, "instalación silenciosa", FAIL, "no hay site/classes/SE-001.html")
+                report.add(path.name, "instalación silenciosa", FAIL, "no hay site/classes/SE-P00-C001.html")
                 return
             problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
             exes = sorted(target.glob("*.exe"))
@@ -274,8 +274,8 @@ def verify_apk(path: Path, ctx: dict, report: Report) -> None:
             for name in public:
                 archive.extract(name, base)
         site = base / "assets" / "public"
-        if not (site / "classes" / "SE-001.html").is_file():
-            report.add(path.name, "portal dentro del APK", FAIL, "assets/public/classes/SE-001.html no existe (APK vacío)")
+        if not (site / "classes" / "SE-P00-C001.html").is_file():
+            report.add(path.name, "portal dentro del APK", FAIL, "assets/public/classes/SE-P00-C001.html no existe (APK vacío)")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes_android"], exact=False)
         report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
@@ -322,7 +322,7 @@ def verify_tar(path: Path, ctx: dict, report: Report) -> None:
             archive.extractall(base, filter="data")
         site = find_site(base)
         if not site:
-            report.add(path.name, "portal dentro del tar.gz", FAIL, "no hay site/classes/SE-001.html")
+            report.add(path.name, "portal dentro del tar.gz", FAIL, "no hay site/classes/SE-P00-C001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
         report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
@@ -345,7 +345,7 @@ def verify_deb(path: Path, ctx: dict, report: Report) -> None:
         problems = [] if arch in path.name else [f"Architecture {arch} no coincide con el nombre"]
         site = find_site(base)
         if not site:
-            report.add(path.name, "contenido del .deb (dpkg-deb -x)", FAIL, "no hay site/classes/SE-001.html")
+            report.add(path.name, "contenido del .deb (dpkg-deb -x)", FAIL, "no hay site/classes/SE-P00-C001.html")
             return
         problems += check_tree(site, ctx["expect"], ctx["hashes"], exact=True)
         report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
@@ -363,7 +363,7 @@ def verify_mac_zip(path: Path, ctx: dict, report: Report) -> None:
             safe_extract_zip(archive, base)
         site = find_site(base)
         if not site:
-            report.add(path.name, "portal dentro del .app", FAIL, "no hay site/classes/SE-001.html")
+            report.add(path.name, "portal dentro del .app", FAIL, "no hay site/classes/SE-P00-C001.html")
             return
         problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
         report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))
@@ -383,7 +383,7 @@ def verify_dmg(path: Path, ctx: dict, report: Report) -> None:
         try:
             site = find_site(mount)
             if not site:
-                report.add(path.name, "contenido del .dmg (hdiutil attach)", FAIL, "no hay site/classes/SE-001.html")
+                report.add(path.name, "contenido del .dmg (hdiutil attach)", FAIL, "no hay site/classes/SE-P00-C001.html")
                 return
             problems = check_tree(site, ctx["expect"], ctx["hashes"], exact=False)
             report.add(path.name, f"{CLASS_TOTAL} clases, {EXPECTED_ANNEXES} anexos, 32 casos, glosario y huella de site/", FAIL if problems else PASS, "; ".join(problems))

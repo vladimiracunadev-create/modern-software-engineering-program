@@ -23,11 +23,11 @@ class PhaseThreeGenerationTests(unittest.TestCase):
 
     def test_phase_three_scope_is_first_180_classes(self) -> None:
         target = self.program["phase_3_target"]
-        self.assertEqual({"first_class": "SE-001", "last_class": "SE-180", "classes": 180}, target)
+        self.assertEqual({"first_class": "SE-P00-C001", "last_class": "SE-P14-C012", "classes": 180}, target)
 
     def test_phase_three_drafts_have_activity_and_rubric(self) -> None:
         for lesson in self.lessons:
-            if lesson["number"] > 180:
+            if int(lesson["id"][4:6]) > 14:
                 continue
             directory = ROOT / lesson["path"]
             self.assertTrue((directory / "activity.yaml").is_file(), lesson["id"])
@@ -57,10 +57,10 @@ class PhaseThreeGenerationTests(unittest.TestCase):
                 self.assertIn(heading, text, lesson["id"])
 
     def test_phase_three_pages_have_bidirectional_navigation(self) -> None:
-        page = (ROOT / "site/classes/SE-090.html").read_text(encoding="utf-8")
+        page = (ROOT / "site/classes/SE-P07-C006.html").read_text(encoding="utf-8")
         self.assertGreaterEqual(page.count('class="class-nav"'), 2)
-        self.assertIn("SE-089", page)
-        self.assertIn("SE-091", page)
+        self.assertIn("SE-P07-C005", page)
+        self.assertIn("SE-P07-C007", page)
         self.assertNotIn("](", page)
 
     def test_developed_classes_form_a_connected_visual_path(self) -> None:
@@ -68,7 +68,7 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         self.assertIn("Caso conductor · Campus Abierto", part_page)
         self.assertIn("Guía razonada clase por clase", part_page)
         self.assertLess(
-            part_page.index("SE-001 — Software, sistemas y productos"),
+            part_page.index("SE-P00-C001 — Software, sistemas y productos"),
             part_page.index("Resumen visual del recorrido"),
         )
         self.assertEqual(12, part_page.count('class="route-number"'))
@@ -131,8 +131,8 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         for lesson in self.lessons[12:24]:
             text = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
             self.assertIn(lab_url, text, lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-024.html").read_text(encoding="utf-8")
-        following_page = (ROOT / "site/classes/SE-025.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P01-C012.html").read_text(encoding="utf-8")
+        following_page = (ROOT / "site/classes/SE-P02-C001.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)
         self.assertIn("Contenido desarrollado", following_page)
 
@@ -143,10 +143,10 @@ class PhaseThreeGenerationTests(unittest.TestCase):
         self.assertNotIn("UNICODE-17", sources)
         self.assertNotIn("JVM-SE25", sources)
         expected_outputs = {
-            "SE-013": "machine-map.md",
-            "SE-015": "unicode-evidence.json",
-            "SE-022": "performance-report.md",
-            "SE-024": "report.md",
+            "SE-P01-C001": "machine-map.md",
+            "SE-P01-C003": "unicode-evidence.json",
+            "SE-P01-C010": "performance-report.md",
+            "SE-P01-C012": "report.md",
         }
         for class_id, output in expected_outputs.items():
             lesson = next(item for item in self.lessons if item["id"] == class_id)
@@ -172,13 +172,13 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-036.html").read_text(encoding="utf-8")
-        next_developed_page = (ROOT / "site/classes/SE-037.html").read_text(encoding="utf-8")
-        draft_page = (ROOT / "site/classes/SE-373.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P02-C012.html").read_text(encoding="utf-8")
+        next_developed_page = (ROOT / "site/classes/SE-P03-C001.html").read_text(encoding="utf-8")
+        draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/02.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)
         self.assertIn("Contenido desarrollado", next_developed_page)
-        # SE-373 ya no es un borrador: todas las clases del catálogo están desarrolladas.
+        # SE-P31-C001 ya no es un borrador: todas las clases del catálogo están desarrolladas.
         self.assertIn("Contenido desarrollado", draft_page)
         self.assertNotIn("Contenido en revisión", draft_page)
         self.assertIn("Doce clases desarrolladas", part_page)
@@ -201,11 +201,11 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-048.html").read_text(encoding="utf-8")
-        draft_page = (ROOT / "site/classes/SE-373.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P03-C012.html").read_text(encoding="utf-8")
+        draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/03.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)
-        # SE-373 ya no es un borrador: todas las clases del catálogo están desarrolladas.
+        # SE-P31-C001 ya no es un borrador: todas las clases del catálogo están desarrolladas.
         self.assertIn("Contenido desarrollado", draft_page)
         self.assertNotIn("Contenido en revisión", draft_page)
         self.assertIn("Doce clases desarrolladas", part_page)
@@ -230,11 +230,11 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-060.html").read_text(encoding="utf-8")
-        draft_page = (ROOT / "site/classes/SE-373.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P04-C012.html").read_text(encoding="utf-8")
+        draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/04.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)
-        # SE-373 ya no es un borrador: todas las clases del catálogo están desarrolladas.
+        # SE-P31-C001 ya no es un borrador: todas las clases del catálogo están desarrolladas.
         self.assertIn("Contenido desarrollado", draft_page)
         self.assertNotIn("Contenido en revisión", draft_page)
         self.assertIn("Doce clases desarrolladas", part_page)
@@ -265,18 +265,18 @@ class PhaseThreeGenerationTests(unittest.TestCase):
             self.assertIn(lab_url, text, lesson["id"])
             activity = json.loads((ROOT / lesson["path"] / "activity.yaml").read_text(encoding="utf-8"))
             self.assertNotIn("frame-problem", activity["steps"], lesson["id"])
-        developed_page = (ROOT / "site/classes/SE-072.html").read_text(encoding="utf-8")
-        draft_page = (ROOT / "site/classes/SE-373.html").read_text(encoding="utf-8")
+        developed_page = (ROOT / "site/classes/SE-P05-C012.html").read_text(encoding="utf-8")
+        draft_page = (ROOT / "site/classes/SE-P31-C001.html").read_text(encoding="utf-8")
         part_page = (ROOT / "site/parts/05.html").read_text(encoding="utf-8")
         self.assertIn("Contenido desarrollado", developed_page)
-        # SE-373 ya no es un borrador: todas las clases del catálogo están desarrolladas.
+        # SE-P31-C001 ya no es un borrador: todas las clases del catálogo están desarrolladas.
         self.assertIn("Contenido desarrollado", draft_page)
         self.assertNotIn("Contenido en revisión", draft_page)
         self.assertIn("Doce clases desarrolladas", part_page)
 
     def test_prerequisite_renders_identifier_not_internal_record(self) -> None:
         text = (ROOT / self.lessons[41]["path"] / "README.md").read_text(encoding="utf-8")
-        self.assertIn("`SE-041`", text)
+        self.assertIn("`SE-P03-C005`", text)
         self.assertNotIn("{'id':", text)
 
 

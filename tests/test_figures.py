@@ -16,7 +16,7 @@ import program_state as ps  # noqa: E402
 # Toda parte con contenido completo (README y doce clases) debe cumplir el contrato de figuras:
 # no hay que editar esta tabla al añadir una parte.
 PARTS = {
-    f"{number:02d}": range(ps.part_first_class(number), ps.part_last_class(number) + 1)
+    f"{number:02d}": ps.class_ids(number)
     for number in ps.developed_parts()
 }
 
@@ -33,8 +33,7 @@ class FigureTests(unittest.TestCase):
 
     def test_every_lesson_references_at_least_three_figures(self) -> None:
         for part, numbers in PARTS.items():
-            for number in numbers:
-                lesson = f"SE-{number:03d}"
+            for lesson in numbers:
                 text = (ROOT / "content" / f"part-{part}" / f"{lesson}.md").read_text(encoding="utf-8")
                 refs = re.findall(r"\]\(figures/([^)\s]+)\)", text)
                 self.assertGreaterEqual(len(refs), 3, lesson)
@@ -49,8 +48,8 @@ class FigureTests(unittest.TestCase):
     def test_every_figure_is_used_by_a_lesson(self) -> None:
         used = set()
         for part, numbers in PARTS.items():
-            for number in numbers:
-                text = (ROOT / "content" / f"part-{part}" / f"SE-{number:03d}.md").read_text(encoding="utf-8")
+            for code in numbers:
+                text = (ROOT / "content" / f"part-{part}" / f"{code}.md").read_text(encoding="utf-8")
                 used.update(re.findall(r"\]\(figures/([^)\s]+)\)", text))
         self.assertEqual(set(FIGURES) - used, set())
 

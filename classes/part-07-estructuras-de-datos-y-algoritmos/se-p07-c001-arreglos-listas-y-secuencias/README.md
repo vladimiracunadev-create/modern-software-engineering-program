@@ -88,7 +88,7 @@ El deque no es gratis en todo: guarda bloques enlazados y el acceso por índice 
 
 ![Barras con el tiempo de vaciar una cola de 10 000 a 80 000 elementos con lista y con deque.](../../../content/part-07/figures/se-p07-c001-pop0-frente-a-deque.svg)
 
-**Cómo leer la figura.** Cada par de barras corresponde a un tamaño. Lo que importa es cómo crece la barra coral al duplicar `n`, no su valor absoluto. **Dónde deja de valer:** los valores son de un equipo y un intérprete; en Linux (CPython 3.12.3) la proporción se mantuvo (875,7 ms frente a 10,6 ms con 80 000). Si la cola nunca supera unos cientos de elementos, `pop(0)` es aceptable (véase SE-P07-C011).
+**Cómo leer la figura.** Cada par de barras corresponde a un tamaño. Lo que importa es cómo crece la barra coral al duplicar `n`, no su valor absoluto. **Dónde deja de valer:** los valores son de un equipo y un intérprete; en Linux (CPython 3.12.3) la proporción se mantuvo (875,7 ms frente a 10,6 ms con 80 000). Si la cola nunca supera unos cientos de elementos, `pop(0)` es aceptable (véase [SE-P07-C011](../se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md)).
 
 ### Capacidad reservada: por qué `append` es barato en promedio
 

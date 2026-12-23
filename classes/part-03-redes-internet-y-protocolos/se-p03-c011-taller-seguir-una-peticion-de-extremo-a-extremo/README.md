@@ -97,7 +97,7 @@ código `name_not_found`; `connection_refused` → `failed` en `connect` con `re
 
 ### Correlación: un identificador que cruza las fronteras
 
-Para unir eventos de componentes distintos hace falta un identificador común. El laboratorio genera un `request_id`, lo propaga en una cabecera y lo registra en cada evento; la fase `correlation` del caso sano comprueba que el mismo valor aparece en cliente y servidor. Sin él, unir eventos depende de la hora, que no basta: los relojes difieren y varias peticiones coinciden en el tiempo (SE-P02-C009). Una línea temporal multicapa resulta de ordenar los eventos por
+Para unir eventos de componentes distintos hace falta un identificador común. El laboratorio genera un `request_id`, lo propaga en una cabecera y lo registra en cada evento; la fase `correlation` del caso sano comprueba que el mismo valor aparece en cliente y servidor. Sin él, unir eventos depende de la hora, que no basta: los relojes difieren y varias peticiones coinciden en el tiempo ([SE-P02-C009](../../part-02-sistemas-operativos-terminal-y-automatizacion-base/se-p02-c009-logs-del-sistema-y-diagnostico-de-fallos/README.md)). Una línea temporal multicapa resulta de ordenar los eventos por
 `offset_ms` desde el inicio y agruparlos por `request_id`. El laboratorio además redacta las cabeceras sensibles y no guarda cuerpos: la correlación no requiere datos personales.
 
 ![Figura 2. Cuatro fases del caso sano (dns, connect, http, correlation) y un identificador de petición que une los eventos](../../../content/part-03/figures/se-p03-c011-correlacion.svg)

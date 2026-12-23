@@ -29,7 +29,6 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import build_program_blueprint as bp  # noqa: E402
 import program_state as ps  # noqa: E402
 
 ROOT = ps.ROOT
@@ -70,52 +69,22 @@ def current_path(part: str, cid: str) -> str | None:
 
 
 def load_inventory() -> list[dict]:
-    migration = json.loads((ROOT / "docs" / "ID-MIGRATION.json").read_text(encoding="utf-8"))["classes"]
-    legacy = {c["new"]: c["old"] for c in migration}
-    paths = {c["new"]: c["new_path"] for c in migration}
-    stage_of = {p[0]: p[1] for p in bp.PARTS}
-    title_of_part = {p[0]: p[2] for p in bp.PARTS}
-    records: list[dict] = []
-    for part in ps.developed_parts():
-        pid = f"{part:02d}"
-        pdir = ROOT / "content" / f"part-{pid}"
-        meta = json.loads((pdir / "part.json").read_text(encoding="utf-8")) if (pdir / "part.json").exists() else {}
-        n_sources = len(meta.get("sources", [])) + len(meta.get("extra_sources", []))
-        has_experiment = any((ROOT / "scripts").glob(f"experiments_part{pid}*.py")) or any((ROOT / "scripts").glob(f"lab_part{pid}*.py"))
-        for position, cid in enumerate(ps.class_ids(part), start=1):
-            path = pdir / f"{cid}.md"
-            text = path.read_text(encoding="utf-8")
-            title = text.splitlines()[0].split("—", 1)[1].strip() if "—" in text.splitlines()[0] else text.splitlines()[0]
-            body = body_without_nav(text)
-            own = cid[3:]
-            outgoing = sorted({m for m in CLASS_ID.findall(body) if m != own})
-            prereq = section(text, "Prerrequisitos")
-            intro = section(text, "Antes de empezar")
-            figures = len(list((pdir / "figures").glob(f"{cid.lower()}-*.svg")))
-            records.append({
-                "legacy_id_v3": cid, "legacy_id_v2": legacy.get(cid), "title": title,
-                "part": pid, "part_title": title_of_part[pid], "stage": stage_of[pid],
-                "position_in_part": position, "kind": class_kind(position, title),
-                "hours": 6 if class_kind(position, title) == "taller" else 8 if class_kind(position, title) == "proyecto" else 4,
-                "source_path": f"content/part-{pid}/{cid}.md",
-                "legacy_path": current_path(pid, cid) or paths.get(cid),
-                "words": len(re.findall(r"\w+", text)), "figures": figures,
-                "part_has_experiments": bool(has_experiment), "part_sources": n_sources,
-                "outgoing": [f"SE-{m}" for m in outgoing],
-                "prereq_class_refs": [f"SE-{m}" for m in sorted(set(CLASS_ID.findall(prereq)) - {own})],
-                "prereq_part_refs": sorted({int(m) for m in PART_REF.findall(prereq + intro)}),
-            })
-    index = {r["legacy_id_v3"]: r for r in records}
-    for r in records:
-        r["incoming"] = []
-    for r in records:
-        for target in r["outgoing"]:
-            if target in index:
-                index[target]["incoming"].append(r["legacy_id_v3"])
-    return records
+    """Inventario **congelado** de la fase 0 (estado de 2026-12-22, antes de ADR-009).
+
+    El inventario se produjo una sola vez sobre la numeración global ``SE-NNN`` y es el registro fechado de la que
+    partió la migración: ya no se recalcula desde el repositorio, porque ese identificador dejó de existir.
+    La verdad vigente de la estructura vive en ``curriculum/manifest.json``; este archivo conserva el «antes».
+    """
+    return json.loads((OUT / "INVENTARIO-CLASES.json").read_text(encoding="utf-8"))["classes"]
 
 
 def consumers() -> dict:
+    """Consumidores del identificador global medidos en la fase 0 (instantánea congelada)."""
+    return json.loads((OUT / "AUDITORIA-PEDAGOGICA.json").read_text(encoding="utf-8"))["consumers"]
+
+
+def scan_consumers() -> dict:
+    """Mide hoy cuántos archivos usan ``SE-NNN`` y qué scripts derivan la parte con aritmética (herramienta de diagnóstico)."""
     by_dir: dict[str, Counter] = defaultdict(Counter)
     arithmetic: list[str] = []
     regex_files: list[str] = []

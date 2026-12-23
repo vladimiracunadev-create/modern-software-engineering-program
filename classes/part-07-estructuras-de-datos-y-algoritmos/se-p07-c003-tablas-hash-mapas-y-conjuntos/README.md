@@ -166,7 +166,7 @@ La biblioteca de estructuras y algoritmos recibe casos del motor de reglas compa
 
 ### ¿`set` es siempre más rápido que una lista para saber si algo está?
 
-No siempre: construir el set cuesta. Con 10 000 elementos y una sola consulta la lista fue más rápida; con tres consultas ya conviene el set (véase SE-P07-C011). Depende de cuántas veces se consulta.
+No siempre: construir el set cuesta. Con 10 000 elementos y una sola consulta la lista fue más rápida; con tres consultas ya conviene el set (véase [SE-P07-C011](../se-p07-c011-taller-elegir-por-carga-y-no-por-costumbre/README.md)). Depende de cuántas veces se consulta.
 
 ### ¿Puedo usar una lista como clave?
 

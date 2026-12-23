@@ -7,20 +7,30 @@
   "properties": {
     "schema_version": {"const": 1},
     "program": {"const": "modern-software-engineering-program"},
-    "part_count": {"minimum": 1, "maximum": 45},
-    "class_count": {"minimum": 12, "maximum": 540},
+    "part_count": {"minimum": 1},
+    "class_count": {"minimum": 1},
     "estimated_hours": {"type": "integer", "minimum": 1},
     "stages": {"type": "array", "minItems": 8, "maxItems": 8},
     "parts": {
       "type": "array",
       "minItems": 1,
-      "maxItems": 45,
       "items": {
         "type": "object",
         "required": ["id", "stage", "stage_title", "title", "owner", "lessons"],
         "properties": {
-          "id": {"pattern": "^[0-3][0-9]$"},
-          "lessons": {"type": "array", "minItems": 12, "maxItems": 12}
+          "id": {"pattern": "^[0-9]{2,3}$"},
+          "lessons": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "uid", "position", "title", "kind"],
+              "properties": {
+                "id": {"pattern": "^SE-P[0-9]{2,3}-C[0-9]{3,}$"},
+                "uid": {"pattern": "^cls-[0-9a-f]{12}$"}
+              }
+            }
+          }
         }
       }
     }

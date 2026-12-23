@@ -16,12 +16,12 @@ class PhaseFourGenerationTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.program = json.loads((ROOT / "curriculum.yaml").read_text(encoding="utf-8"))
         cls.lessons = [lesson for part in cls.program["parts"] for lesson in part["lessons"]]
-        cls.target = [lesson for lesson in cls.lessons if ps.class_phase(lesson["number"]) == 4]
+        cls.target = [lesson for lesson in cls.lessons if ps.class_phase(lesson["id"]) == 4]
 
     def test_phase_four_scope(self) -> None:
         self.assertEqual(180, len(self.target))
-        self.assertEqual("SE-181", self.target[0]["id"])
-        self.assertEqual("SE-408", self.target[-1]["id"])
+        self.assertEqual("SE-P15-C001", self.target[0]["id"])
+        self.assertEqual("SE-P33-C012", self.target[-1]["id"])
         # ADR-007: la fase 4 se declara por partes (el rango de SE-nnn ya no es contiguo).
         self.assertEqual(
             {"parts": [f"{number:02d}" for number in ps.PHASE4_PARTS], "classes": 180},
@@ -39,10 +39,10 @@ class PhaseFourGenerationTests(unittest.TestCase):
             self.assertNotIn("## Ficha", text, lesson["id"])
 
     def test_phase_four_pages_are_full_and_navigable(self) -> None:
-        page = (ROOT / "site/classes/SE-270.html").read_text(encoding="utf-8")
+        page = (ROOT / "site/classes/SE-P22-C006.html").read_text(encoding="utf-8")
         self.assertGreaterEqual(page.count('class="class-nav"'), 2)
-        self.assertIn("SE-269", page)
-        self.assertIn("SE-271", page)
+        self.assertIn("SE-P22-C005", page)
+        self.assertIn("SE-P22-C007", page)
         self.assertIn("Práctica guiada", page)
         self.assertNotIn("scaffold navegable", page)
 

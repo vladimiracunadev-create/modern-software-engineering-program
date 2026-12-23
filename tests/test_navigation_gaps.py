@@ -1,13 +1,13 @@
-"""La navegación anterior/siguiente salta los huecos de las partes planificadas (ADR-007).
+"""La navegación anterior/siguiente de cada clase sigue el bloque (ADR-009).
 
-Las Partes 34 y 42 están reservadas: sus números no tienen clases. La navegación de las
-588 clases desarrolladas debe enlazar con la vecina desarrollada en ambos sentidos, hacia
-arriba y hacia abajo del hueco, y no debe enlazar nunca con una clase reservada.
+Dentro de un bloque, la clase anterior y la siguiente son las de su propio bloque. En los extremos
+del bloque el vecino es el bloque contiguo en el orden de presentación (no una clase de otro
+bloque), de modo que reordenar bloques no obliga a tocar ninguna clase. El primer bloque no tiene
+anterior y el último no tiene siguiente.
 """
 
 from __future__ import annotations
 
-import json
 import re
 import sys
 import unittest
@@ -16,77 +16,91 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import curriculum_manifest as cm  # noqa: E402
 import program_state as ps  # noqa: E402
 
-PROGRAM = json.loads((ROOT / "curriculum.yaml").read_text(encoding="utf-8"))
-FLAT = [lesson for part in PROGRAM["parts"] for lesson in part["lessons"]]
-ID_RE = re.compile(r"(?i:SE)-(\d{3})")
+CODE_RE = re.compile(r"(?i:SE)-P\d{2,3}-C\d{3,}")
 
 
-def reserved_ids() -> set[str]:
-    return {class_id for part in ps.planned_parts() for class_id in ps.class_ids(part)}
+def expected_neighbours() -> list[tuple[dict, dict | None, dict | None]]:
+    """(clase, anterior, siguiente) con ``is_block`` en los vecinos que son bloques."""
+    out = []
+    ordered = cm.blocks(presentation_order=True)
+    for index, block in enumerate(ordered):
+        classes = cm.block_classes(block["id"])
+        before = ordered[index - 1] if index else None
+        after = ordered[index + 1] if index + 1 < len(ordered) else None
+        for i, item in enumerate(classes):
+            prev = classes[i - 1] if i else ({"block": before["id"]} if before else None)
+            nxt = classes[i + 1] if i + 1 < len(classes) else ({"block": after["id"]} if after else None)
+            out.append((item, prev, nxt))
+    return out
 
 
-class NavigationGapTests(unittest.TestCase):
-    def test_flat_order_skips_exactly_the_reserved_ids(self) -> None:
-        ids = [lesson["id"] for lesson in FLAT]
-        self.assertEqual(sorted(ids), ids)
-        self.assertEqual(len(ids), ps.developed_class_count())
-        self.assertFalse(set(ids) & reserved_ids())
+def class_dir(item: dict) -> Path:
+    return ROOT / item["canonical_path"]
 
-    def test_neighbours_across_every_gap_in_both_directions(self) -> None:
-        by_id = {lesson["id"]: index for index, lesson in enumerate(FLAT)}
-        gaps = 0
-        for part in ps.planned_parts():
-            before, after = f"SE-{ps.part_first_class(part) - 1:03d}", f"SE-{ps.part_last_class(part) + 1:03d}"
-            if before not in by_id or after not in by_id:
-                continue
-            gaps += 1
-            self.assertEqual(by_id[before] + 1, by_id[after], f"hueco de la Parte {part:02d}")
-            self._assert_nav(before, following=after)
-            self._assert_nav(after, previous=before)
-        self.assertEqual(gaps, len(ps.planned_parts()))
 
-    def test_every_class_links_its_developed_neighbours_only(self) -> None:
-        reserved = reserved_ids()
-        for index, lesson in enumerate(FLAT):
-            previous = FLAT[index - 1]["id"] if index else None
-            following = FLAT[index + 1]["id"] if index + 1 < len(FLAT) else None
-            self._assert_nav(lesson["id"], previous=previous, following=following)
-            readme = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
-            page = (ROOT / "site" / "classes" / f"{lesson['id']}.html").read_text(encoding="utf-8")
+class BlockNavigationTests(unittest.TestCase):
+    def test_every_class_has_its_expected_neighbours_in_readme_and_portal(self) -> None:
+        checked = 0
+        for item, prev, nxt in expected_neighbours():
+            code = item["id"]
+            readme = (class_dir(item) / "README.md").read_text(encoding="utf-8")
+            page = (ROOT / "site" / "classes" / f"{code}.html").read_text(encoding="utf-8")
             nav = readme.split("\n", 3)[2]
-            nav_ids = set(f"SE-{n}" for n in ID_RE.findall(nav))
-            self.assertFalse(nav_ids & reserved, lesson["id"])
+            if prev is None:
+                self.assertIn("← Inicio del programa", nav, code)
+                self.assertIn("<span>Inicio</span>", page, code)
+            elif "block" in prev:
+                self.assertIn(f"[← Parte {prev['block']} ", nav, code)
+                self.assertIn(f'href="../parts/{prev["block"]}.html">← Parte {prev["block"]}</a>', page, code)
+            else:
+                self.assertIn(f"/{prev['id'].lower()}-", nav, code)
+                self.assertIn(f'href="{prev["id"]}.html">← {prev["id"]}</a>', page, code)
+            if nxt is None:
+                self.assertTrue(nav.rstrip().endswith("Fin del programa →") or "Fin del programa →" in nav, code)
+                self.assertIn("<span>Fin</span>", page, code)
+            elif "block" in nxt:
+                self.assertIn(f"[Parte {nxt['block']} ", nav, code)
+                self.assertIn(f'href="../parts/{nxt["block"]}.html">Parte {nxt["block"]} →</a>', page, code)
+            else:
+                self.assertIn(f"/{nxt['id'].lower()}-", nav, code)
+                self.assertIn(f'href="{nxt["id"]}.html">{nxt["id"]} →</a>', page, code)
+            checked += 1
+        self.assertEqual(checked, ps.developed_class_count())
+
+    def test_a_class_never_links_a_class_of_another_block(self) -> None:
+        for item, _, _ in expected_neighbours():
+            readme = (class_dir(item) / "README.md").read_text(encoding="utf-8")
+            nav = readme.split("\n", 3)[2]
+            page = (ROOT / "site" / "classes" / f"{item['id']}.html").read_text(encoding="utf-8")
             page_nav = re.search(r'<nav class="class-nav".*?</nav>', page, re.S)
-            self.assertIsNotNone(page_nav, lesson["id"])
-            self.assertFalse(set(f"SE-{n}" for n in ID_RE.findall(page_nav.group(0))) & reserved, lesson["id"])
+            self.assertIsNotNone(page_nav, item["id"])
+            block_tag = f"SE-P{item['block_id']}-".lower()
+            for text in (nav, page_nav.group(0)):
+                for found in CODE_RE.findall(text):
+                    self.assertTrue(found.lower().startswith(block_tag), f"{item['id']} enlaza {found}")
 
     def test_first_and_last_have_boundary_markers(self) -> None:
-        first, last = FLAT[0], FLAT[-1]
-        self.assertIn("← Inicio del programa", (ROOT / first["path"] / "README.md").read_text(encoding="utf-8"))
-        self.assertIn("Fin del programa →", (ROOT / last["path"] / "README.md").read_text(encoding="utf-8"))
+        ordered = cm.blocks(presentation_order=True)
+        first = cm.block_classes(ordered[0]["id"])[0]
+        last = cm.block_classes(ordered[-1]["id"])[-1]
+        self.assertIn("← Inicio del programa", (class_dir(first) / "README.md").read_text(encoding="utf-8"))
+        self.assertIn("Fin del programa →", (class_dir(last) / "README.md").read_text(encoding="utf-8"))
 
-    def test_reserved_urls_are_empty_and_404_explains_the_renumbering(self) -> None:
-        for part in ps.planned_parts():
-            self.assertFalse((ROOT / "site" / "parts" / f"{part:02d}.html").exists())
-            for class_id in ps.class_ids(part):
-                self.assertFalse((ROOT / "site" / "classes" / f"{class_id}.html").exists(), class_id)
+    def test_the_404_page_explains_the_numbering_change(self) -> None:
         page = (ROOT / "site" / "404.html").read_text(encoding="utf-8")
         self.assertIn("legacy/index.html", page)
         self.assertIn("numeración anterior", page)
 
-    def _assert_nav(self, class_id: str, previous: str | None = None, following: str | None = None) -> None:
-        lesson = next(item for item in FLAT if item["id"] == class_id)
-        readme = (ROOT / lesson["path"] / "README.md").read_text(encoding="utf-8")
-        page = (ROOT / "site" / "classes" / f"{class_id}.html").read_text(encoding="utf-8")
-        nav = readme.split("\n", 3)[2]
-        if previous:
-            self.assertIn(f"/{previous.lower()}-", nav, class_id)
-            self.assertIn(f'href="{previous}.html">← {previous}</a>', page, class_id)
-        if following:
-            self.assertIn(f"/{following.lower()}-", nav, class_id)
-            self.assertIn(f'href="{following}.html">{following} →</a>', page, class_id)
+    def test_old_v3_class_urls_redirect_to_the_current_code(self) -> None:
+        for item in cm.classes():
+            for alias in item["legacy_ids"]:
+                if alias["numbering"] != "v3":
+                    continue
+                page = (ROOT / "site" / "classes" / f"{alias['id']}.html").read_text(encoding="utf-8")
+                self.assertIn(f'url={item["id"]}.html', page, alias["id"])
 
 
 if __name__ == "__main__":

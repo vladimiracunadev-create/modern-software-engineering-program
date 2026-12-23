@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -10,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import curriculum_manifest as cm  # noqa: E402
 import program_state as ps  # noqa: E402
 
 
@@ -34,14 +36,14 @@ class ProgramBlueprintTests(unittest.TestCase):
         self.assertEqual(8, len(self.payload["stages"]))
         self.assertEqual(len(developed), len(self.payload["parts"]))
         self.assertEqual(len(developed), self.payload["part_count"])
-        self.assertEqual(12 * len(developed), self.payload["class_count"])
+        self.assertEqual(ps.developed_class_count(), self.payload["class_count"])
         self.assertEqual(ps.developed_hours(), self.payload["estimated_hours"])
 
     def test_planned_scope_is_declared_and_honest(self) -> None:
         scope = self.payload["planned_scope"]
         self.assertEqual((52, 624, ps.planned_hours()), (scope["part_count"], scope["class_count"], scope["estimated_hours"]))
         self.assertEqual((52, 624), (ps.PLANNED_PART_COUNT, ps.PLANNED_CLASS_COUNT))
-        self.assertEqual("SE-624", scope["last_class"])
+        self.assertEqual(ps.part_last_class(ps.LAST_PART_NUMBER), scope["last_class"])
         self.assertTrue(set(ps.planned_parts()) <= {34, 42})
         pending = [item["id"] for item in scope["unpublished_parts"]]
         self.assertEqual([f"{n:02d}" for n in ps.planned_parts()], pending)
@@ -52,8 +54,12 @@ class ProgramBlueprintTests(unittest.TestCase):
     def test_full_plan_defines_624_classes_in_52_parts(self) -> None:
         plan = self.builder.build_full_plan()
         self.assertEqual(52, len(plan))
-        numbers = [lesson["number"] for part in plan for lesson in part["lessons"]]
-        self.assertEqual(list(range(1, 625)), numbers)
+        codes = [lesson["id"] for part in plan for lesson in part["lessons"]]
+        self.assertEqual(624, len(codes))
+        self.assertEqual(len(codes), len(set(codes)))
+        self.assertTrue(all(re.fullmatch(r"SE-P\d{2,3}-C\d{3,}", code) for code in codes))
+        uids = [lesson["uid"] for part in plan for lesson in part["lessons"]]
+        self.assertEqual(len(uids), len(set(uids)))
         titles = [lesson["title"].casefold() for part in plan for lesson in part["lessons"]]
         self.assertEqual(len(titles), len(set(titles)))
 
@@ -64,13 +70,12 @@ class ProgramBlueprintTests(unittest.TestCase):
             [lesson["id"] for lesson in lessons],
         )
 
-    def test_each_part_has_ten_classes_studio_and_project(self) -> None:
+    def test_each_block_follows_the_manifest_and_closes_with_a_studio_or_project(self) -> None:
         for part in self.payload["parts"]:
-            self.assertEqual(12, len(part["lessons"]))
-            self.assertEqual(
-                ["class"] * 10 + ["studio", "project"],
-                [lesson["kind"] for lesson in part["lessons"]],
-            )
+            codes = [c["id"] for c in cm.block_classes(part["id"])]
+            self.assertEqual(codes, [lesson["id"] for lesson in part["lessons"]])
+            self.assertIn(part["lessons"][-1]["kind"], {"studio", "project"})
+            self.assertTrue({lesson["kind"] for lesson in part["lessons"]} <= {"class", "studio", "project"})
 
     def test_generated_manifest_matches_builder(self) -> None:
         generated = json.loads((ROOT / "curriculum.yaml").read_text(encoding="utf-8"))

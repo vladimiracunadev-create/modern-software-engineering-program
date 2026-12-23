@@ -30,7 +30,7 @@ def make_site(base: Path, classes: int = 3, annexes: int = 3, cases: int = 2, te
     (site / "index.html").write_text("<html></html>", encoding="utf-8")
     (site / "assets" / "catalog.json").write_text(json.dumps({"classes": []}), encoding="utf-8")
     for i in range(1, classes + 1):
-        (site / "classes" / f"SE-{i:03d}.html").write_text("x" * body, encoding="utf-8")
+        (site / "classes" / f"SE-P00-C{i:03d}.html").write_text("x" * body, encoding="utf-8")
     (site / "anexos").mkdir()
     for i in range(annexes):
         (site / "anexos" / f"a{i}.html").write_text("x", encoding="utf-8")
@@ -45,7 +45,7 @@ def make_site(base: Path, classes: int = 3, annexes: int = 3, cases: int = 2, te
 
 
 def expectation(classes: int = 3, annexes: int = 3, cases: int = 2, terms: int = 2) -> dict:
-    return {"classes": [f"SE-{i:03d}" for i in range(1, classes + 1)], "annexes": annexes,
+    return {"classes": [f"SE-P00-C{i:03d}" for i in range(1, classes + 1)], "annexes": annexes,
             "cases": cases, "glossary": terms}
 
 
@@ -57,8 +57,8 @@ class DesktopAppTests(unittest.TestCase):
     def test_inventory_and_digest_of_the_real_portal(self) -> None:
         counts = DESKTOP.inventory(ROOT / "site")
         self.assertEqual(va.CLASS_TOTAL, counts["classes"])
-        self.assertEqual("SE-001.html", counts["first_class"])
-        self.assertEqual(f"SE-{va.CLASS_TOTAL:03d}.html", counts["last_class"])
+        self.assertEqual("SE-P00-C001.html", counts["first_class"])
+        self.assertEqual(sorted(p.stem for p in (ROOT / "content").glob("part-*/SE-*.md"))[-1] + ".html", counts["last_class"])
         self.assertEqual(va.EXPECTED_ANNEXES, counts["annex_total"])
         self.assertEqual(32, counts["case_total"])
         self.assertEqual(va.expected_counts()["glossary"], counts["glossary_terms"])
@@ -89,7 +89,7 @@ class VerifierTests(unittest.TestCase):
             site = make_site(Path(tmp))
             expect, hashes = expectation(), hashes_of(site)
             self.assertEqual([], va.check_tree(site, expect, hashes, exact=True))
-            (site / "classes" / "SE-002.html").unlink()
+            (site / "classes" / "SE-P00-C002.html").unlink()
             self.assertTrue(any("faltan 1 clases" in p for p in va.check_tree(site, expect, hashes, exact=True)))
             (site / "anexos" / "a0.html").unlink()
             self.assertTrue(any("2 anexos" in p for p in va.check_tree(site, expect, hashes, exact=True)))

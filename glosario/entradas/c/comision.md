@@ -1,6 +1,6 @@
 # Comisión
 
-[↑ Glosario](../../README.md) · [← Combustible](./combustible.md) · [Comité y cadencia →](./comite-y-cadencia.md)
+[↑ Glosario](../../README.md) · [← Combustible](./combustible.md) · [Comité de revisión de arquitectura →](./comite-de-revision-de-arquitectura.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -69,4 +69,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Combustible](./combustible.md) · [Comité y cadencia →](./comite-y-cadencia.md)
+[↑ Glosario](../../README.md) · [← Combustible](./combustible.md) · [Comité de revisión de arquitectura →](./comite-de-revision-de-arquitectura.md)

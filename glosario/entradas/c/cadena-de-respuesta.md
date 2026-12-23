@@ -1,6 +1,6 @@
 # Cadena de respuesta
 
-[↑ Glosario](../../README.md) · [← Cadena de huellas](./cadena-de-huellas.md) · [Cadencia de actualización →](./cadencia-de-actualizacion.md)
+[↑ Glosario](../../README.md) · [← Cadena de huellas](./cadena-de-huellas.md) · [Cadena de valor →](./cadena-de-valor.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cadena de huellas](./cadena-de-huellas.md) · [Cadencia de actualización →](./cadencia-de-actualizacion.md)
+[↑ Glosario](../../README.md) · [← Cadena de huellas](./cadena-de-huellas.md) · [Cadena de valor →](./cadena-de-valor.md)

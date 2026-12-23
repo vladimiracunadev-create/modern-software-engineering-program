@@ -1,6 +1,6 @@
 # Costo de reversión
 
-[↑ Glosario](../../README.md) · [← Costo de oportunidad](./costo-de-oportunidad.md) · [Costo de un experimento →](./costo-de-un-experimento.md)
+[↑ Glosario](../../README.md) · [← Costo de oportunidad](./costo-de-oportunidad.md) · [Costo de salida →](./costo-de-salida.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Costo de oportunidad](./costo-de-oportunidad.md) · [Costo de un experimento →](./costo-de-un-experimento.md)
+[↑ Glosario](../../README.md) · [← Costo de oportunidad](./costo-de-oportunidad.md) · [Costo de salida →](./costo-de-salida.md)

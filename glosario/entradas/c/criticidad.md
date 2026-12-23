@@ -1,6 +1,6 @@
 # Criticidad
 
-[↑ Glosario](../../README.md) · [← Criterio delegado](./criterio-delegado.md) · [Cronología y hechos →](./cronologia-y-hechos.md)
+[↑ Glosario](../../README.md) · [← Criterio excluyente](./criterio-excluyente.md) · [Cronología y hechos →](./cronologia-y-hechos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md)
 
@@ -47,7 +47,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-438](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-438-timeouts-retries-backoff-y-jitter/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Bulkhead](../b/bulkhead.md), [Circuit breaker](./circuit-breaker.md), [Degradación elegante](../d/degradacion-elegante.md), [Descarte de carga](../d/descarte-de-carga.md), [Interruptor de circuito](../i/interruptor-de-circuito.md).
+- **Ver también:** [Importancia](../i/importancia.md), [Bulkhead](../b/bulkhead.md), [Circuit breaker](./circuit-breaker.md), [Degradación elegante](../d/degradacion-elegante.md), [Descarte de carga](../d/descarte-de-carga.md), [Interruptor de circuito](../i/interruptor-de-circuito.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -76,4 +76,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Criterio delegado](./criterio-delegado.md) · [Cronología y hechos →](./cronologia-y-hechos.md)
+[↑ Glosario](../../README.md) · [← Criterio excluyente](./criterio-excluyente.md) · [Cronología y hechos →](./cronologia-y-hechos.md)

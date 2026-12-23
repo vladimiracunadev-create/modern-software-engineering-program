@@ -35,7 +35,7 @@ En el experimento de [SE-317](../../../classes/part-26-patrones-de-diseno-empres
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-300](../../../classes/part-24-software-especializado-y-dominios/se-300-proyecto-diseno-profundo-de-un-dominio-elegido/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estado](../e/estado.md), [Módulo](../m/modulo.md), [Acoplamiento](../a/acoplamiento.md), [Ciclo de dependencias](./ciclo-de-dependencias.md), [Controlador](./controlador.md), [Creador](./creador.md).
+- **Ver también:** [Estado](../e/estado.md), [Método](../m/metodo.md), [Módulo](../m/modulo.md), [Acoplamiento](../a/acoplamiento.md), [Ciclo de dependencias](./ciclo-de-dependencias.md), [Controlador](./controlador.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Paridad entre entornos
 
-[↑ Glosario](../../README.md) · [← Paridad entre ambientes](./paridad-entre-ambientes.md) · [Partición →](./particion.md)
+[↑ Glosario](../../README.md) · [← Paridad entre ambientes](./paridad-entre-ambientes.md) · [Parte interesada →](./parte-interesada.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Paridad entre ambientes](./paridad-entre-ambientes.md) · [Partición →](./particion.md)
+[↑ Glosario](../../README.md) · [← Paridad entre ambientes](./paridad-entre-ambientes.md) · [Parte interesada →](./parte-interesada.md)

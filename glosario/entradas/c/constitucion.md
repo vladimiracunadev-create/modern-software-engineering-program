@@ -46,7 +46,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-565](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-565-de-la-intencion-a-la-especificacion-durable/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](./conjunto.md), [Proceso](../p/proceso.md), [Análisis entre artefactos](../a/analisis-entre-artefactos.md), [Clarificación](./clarificacion.md), [Plan](../p/plan.md), [Ruta crítica](../r/ruta-critica.md).
+- **Ver también:** [Conjunto](./conjunto.md), [Fase](../f/fase.md), [Proceso](../p/proceso.md), [Análisis entre artefactos](../a/analisis-entre-artefactos.md), [Clarificación](./clarificacion.md), [Plan](../p/plan.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

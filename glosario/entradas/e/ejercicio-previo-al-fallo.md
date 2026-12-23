@@ -1,6 +1,6 @@
 # Ejercicio previo al fallo
 
-[↑ Glosario](../../README.md) · [← Ejercicio de runbook](./ejercicio-de-runbook.md) · [Elemento semántico →](./elemento-semantico.md)
+[↑ Glosario](../../README.md) · [← Ejercicio de runbook](./ejercicio-de-runbook.md) · [Elemento propio →](./elemento-propio.md)
 
 > **Tipo:** práctica o técnica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -68,4 +68,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ejercicio de runbook](./ejercicio-de-runbook.md) · [Elemento semántico →](./elemento-semantico.md)
+[↑ Glosario](../../README.md) · [← Ejercicio de runbook](./ejercicio-de-runbook.md) · [Elemento propio →](./elemento-propio.md)

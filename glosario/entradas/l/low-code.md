@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-297](../../../classes/part-24-software-especializado-y-dominios/se-297-sistemas-geoespaciales-y-temporales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Enfoque de construcción](../e/enfoque-de-construccion.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Flujo huérfano](../f/flujo-huerfano.md), [No-code](../n/no-code.md), [Receptor idempotente](../r/receptor-idempotente.md).
+- **Ver también:** [Enfoque de construcción](../e/enfoque-de-construccion.md), [Hueco](../h/hueco.md), [Cobertura de pares](../c/cobertura-de-pares.md), [Flujo huérfano](../f/flujo-huerfano.md), [No-code](../n/no-code.md), [Receptor idempotente](../r/receptor-idempotente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

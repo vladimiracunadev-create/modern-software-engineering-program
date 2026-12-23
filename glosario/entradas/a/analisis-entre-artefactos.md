@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Especificación](../e/especificacion.md).
-- **Ver también:** [Conflicto](../c/conflicto.md), [Plan](../p/plan.md), [Tarea](../t/tarea.md), [Clarificación](../c/clarificacion.md), [Constitución](../c/constitucion.md), [Ruta crítica](../r/ruta-critica.md).
+- **Ver también:** [Conflicto](../c/conflicto.md), [Hueco](../h/hueco.md), [Plan](../p/plan.md), [Tarea](../t/tarea.md), [Clarificación](../c/clarificacion.md), [Constitución](../c/constitucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

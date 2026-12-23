@@ -1,6 +1,6 @@
 # Asignación aleatoria
 
-[↑ Glosario](../../README.md) · [← Asiento de doble entrada](./asiento-de-doble-entrada.md) · [Asignación masiva →](./asignacion-masiva.md)
+[↑ Glosario](../../README.md) · [← Asignación](./asignacion.md) · [Asignación masiva →](./asignacion-masiva.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Asiento de doble entrada](./asiento-de-doble-entrada.md) · [Asignación masiva →](./asignacion-masiva.md)
+[↑ Glosario](../../README.md) · [← Asignación](./asignacion.md) · [Asignación masiva →](./asignacion-masiva.md)

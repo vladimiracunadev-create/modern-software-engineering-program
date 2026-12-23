@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-151](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Hipótesis](../h/hipotesis.md), [Evidencia de cumplimiento](../e/evidencia-de-cumplimiento.md), [Obligaciones externas](../o/obligaciones-externas.md), [Registro de auditoría](../r/registro-de-auditoria.md), [Requisitos de datos](../r/requisitos-de-datos.md).
+- **Ver también:** [Hipótesis](../h/hipotesis.md), [Requisito](../r/requisito.md), [Evidencia de cumplimiento](../e/evidencia-de-cumplimiento.md), [Obligaciones externas](../o/obligaciones-externas.md), [Registro de auditoría](../r/registro-de-auditoria.md), [Requisitos de datos](../r/requisitos-de-datos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

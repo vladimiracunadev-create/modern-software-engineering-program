@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-534](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-534-gestion-de-riesgos-y-decisiones-ejecutivas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Opción](../o/opcion.md), [Puerta](../p/puerta.md), [Crédito de nivel de servicio](../c/credito-de-nivel-de-servicio.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Plan de salida](../p/plan-de-salida.md), [Puerta de aprobación](../p/puerta-de-aprobacion.md).
+- **Ver también:** [Opción](../o/opcion.md), [Peso](../p/peso.md), [Puerta](../p/puerta.md), [Crédito de nivel de servicio](../c/credito-de-nivel-de-servicio.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Plan de salida](../p/plan-de-salida.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Radio de daño
 
-[↑ Glosario](../../README.md) · [← Qubit lógico y físico](../q/qubit-logico-y-fisico.md) · [Radio de efecto →](./radio-de-efecto.md)
+[↑ Glosario](../../README.md) · [← RACI](./raci.md) · [Radio de efecto →](./radio-de-efecto.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Qubit lógico y físico](../q/qubit-logico-y-fisico.md) · [Radio de efecto →](./radio-de-efecto.md)
+[↑ Glosario](../../README.md) · [← RACI](./raci.md) · [Radio de efecto →](./radio-de-efecto.md)

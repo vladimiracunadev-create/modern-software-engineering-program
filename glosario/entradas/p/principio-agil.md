@@ -1,6 +1,6 @@
 # Principio ágil
 
-[↑ Glosario](../../README.md) · [← Principal](./principal.md) · [Prioridad fija →](./prioridad-fija.md)
+[↑ Glosario](../../README.md) · [← Principal](./principal.md) · [Prioridad →](./prioridad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Principal](./principal.md) · [Prioridad fija →](./prioridad-fija.md)
+[↑ Glosario](../../README.md) · [← Principal](./principal.md) · [Prioridad →](./prioridad.md)

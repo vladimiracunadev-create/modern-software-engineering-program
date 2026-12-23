@@ -1,6 +1,6 @@
 # Puntuación de Brier
 
-[↑ Glosario](../../README.md) · [← Punto de sensibilidad](./punto-de-sensibilidad.md) · [Puntuación de mutación →](./puntuacion-de-mutacion.md)
+[↑ Glosario](../../README.md) · [← Punto de vista](./punto-de-vista.md) · [Puntuación de mutación →](./puntuacion-de-mutacion.md)
 
 > **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Punto de sensibilidad](./punto-de-sensibilidad.md) · [Puntuación de mutación →](./puntuacion-de-mutacion.md)
+[↑ Glosario](../../README.md) · [← Punto de vista](./punto-de-vista.md) · [Puntuación de mutación →](./puntuacion-de-mutacion.md)

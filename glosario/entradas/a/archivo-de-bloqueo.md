@@ -1,6 +1,6 @@
 # Archivo de bloqueo
 
-[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
+[↑ Glosario](../../README.md) · [← ArchiMate](./archimate.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 39](../../../classes/part-39-build-release-y-cadena-de-suministro/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Árbol, raíz y subárbol](./arbol-raiz-y-subarbol.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)
+[↑ Glosario](../../README.md) · [← ArchiMate](./archimate.md) · [Archivo de gestión de riesgos →](./archivo-de-gestion-de-riesgos.md)

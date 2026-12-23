@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-463](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-463-privacidad-por-diseno-y-minimizacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Análisis estático](../a/analisis-estatico.md), [Caso de abuso](../c/caso-de-abuso.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md).
+- **Ver también:** [Requisito](./requisito.md), [Análisis estático](../a/analisis-estatico.md), [Caso de abuso](../c/caso-de-abuso.md), [Fuzzing](../f/fuzzing.md), [Mutante equivalente](../m/mutante-equivalente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

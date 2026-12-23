@@ -36,7 +36,7 @@ Presupone que las dependencias están completas y que las duraciones son las sup
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-155](../../../classes/part-12-ingenieria-de-requisitos/se-155-taller-reparar-requisitos-no-verificables/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](./conjunto.md), [Dependencia](../d/dependencia.md), [Recurso](../r/recurso.md), [Secuencia](../s/secuencia.md), [Contenido de una especificación](./contenido-de-una-especificacion.md), [Decisión de entrega](../d/decision-de-entrega.md).
+- **Ver también:** [Conjunto](./conjunto.md), [Dependencia](../d/dependencia.md), [Recurso](../r/recurso.md), [Requisito](../r/requisito.md), [Contenido de una especificación](./contenido-de-una-especificacion.md), [Decisión de entrega](../d/decision-de-entrega.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

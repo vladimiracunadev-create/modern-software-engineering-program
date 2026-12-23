@@ -6,7 +6,7 @@ constante editada a mano ni un contador. Por eso añadir una parte nueva (las Pa
 42 están reservadas) solo exige añadir sus archivos de contenido; los contadores, los
 índices, el portal y los validadores se recalculan a partir de este módulo.
 
-El alcance planificado (51 partes, 612 clases, `SE-001`–`SE-612`) está decidido en ADR-007,
+El alcance planificado (52 partes, 624 clases, `SE-001`–`SE-624`; ADR-007 y ADR-008) está decidido en ADR-007,
 que ordenó el programa en secuencia pedagógica y reservó las Partes 34 y 42. La numeración
 histórica (49 partes, 588 clases; ADR-004 y ADR-006) se conserva en `docs/ID-MIGRATION.json`.
 Los títulos de las posiciones reservadas viven en `build_program_blueprint.py` para que cada
@@ -20,10 +20,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 
-PLANNED_PART_COUNT = 51
+PLANNED_PART_COUNT = 52
 CLASSES_PER_PART = 12
-PLANNED_CLASS_COUNT = PLANNED_PART_COUNT * CLASSES_PER_PART  # 612
-LAST_PART_NUMBER = PLANNED_PART_COUNT - 1  # 50
+PLANNED_CLASS_COUNT = PLANNED_PART_COUNT * CLASSES_PER_PART  # 624
+LAST_PART_NUMBER = PLANNED_PART_COUNT - 1  # 51
 HOURS_PER_PART = 10 * 4 + 6 + 8  # diez clases, un taller y un proyecto
 
 # Partes con contratos de actividad y rúbrica. La numeración pedagógica (ADR-007) dispersó las

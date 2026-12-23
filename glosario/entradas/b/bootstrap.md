@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-562](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-562-privacidad-propiedad-intelectual-y-codigo-inseguro/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Reemplazo](../r/reemplazo.md), [Variabilidad](../v/variabilidad.md), [Diseño pareado](../d/diseno-pareado.md), [Flujo asistido](../f/flujo-asistido.md), [Flujo automatizado](../f/flujo-automatizado.md), [Flujo manual](../f/flujo-manual.md).
+- **Ver también:** [Método](../m/metodo.md), [Reemplazo](../r/reemplazo.md), [Variabilidad](../v/variabilidad.md), [Diseño pareado](../d/diseno-pareado.md), [Flujo asistido](../f/flujo-asistido.md), [Flujo automatizado](../f/flujo-automatizado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

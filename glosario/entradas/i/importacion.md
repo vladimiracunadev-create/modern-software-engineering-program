@@ -1,6 +1,6 @@
 # Importación
 
-[↑ Glosario](../../README.md) · [← Implicación](./implicacion.md) · [Importancia por contexto →](./importancia-por-contexto.md)
+[↑ Glosario](../../README.md) · [← Implicación](./implicacion.md) · [Importancia →](./importancia.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -67,4 +67,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Implicación](./implicacion.md) · [Importancia por contexto →](./importancia-por-contexto.md)
+[↑ Glosario](../../README.md) · [← Implicación](./implicacion.md) · [Importancia →](./importancia.md)

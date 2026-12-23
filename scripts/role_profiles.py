@@ -138,6 +138,7 @@ PART_CONTEXT = {
     "48": ("harness, contexto, herramientas y bucles de agentes", "harness mínimo gobernado y evaluado"),
     "49": ("patrones agénticos, evaluación y operación de sistemas con LLM", "sistema con LLM evaluado y operable"),
     "50": ("machine learning en producción, MLOps y gobierno de IA", "sistema de ML operable con evidencia"),
+    "51": ("arquitectura empresarial, marcos, notaciones, decisión y gobierno", "dossier de arquitectura empresarial trazable"),
 }
 
 

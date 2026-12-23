@@ -1,6 +1,6 @@
 # Perturbación
 
-[↑ Glosario](../../README.md) · [← Personas y promedios](./personas-y-promedios.md) · [Petición condicional →](./peticion-condicional.md)
+[↑ Glosario](../../README.md) · [← Personas y promedios](./personas-y-promedios.md) · [Peso →](./peso.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -66,4 +66,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Personas y promedios](./personas-y-promedios.md) · [Petición condicional →](./peticion-condicional.md)
+[↑ Glosario](../../README.md) · [← Personas y promedios](./personas-y-promedios.md) · [Peso →](./peso.md)

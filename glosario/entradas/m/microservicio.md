@@ -6,23 +6,33 @@
 
 ## Definición
 
-Servicio desplegable de forma independiente, organizado alrededor de una capacidad de negocio y dueño de sus datos.
+Servicios pequeños desplegables de forma independiente.
 
-Definición de trabajo de [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md).
+Definición de trabajo de [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md): Servicio desplegable de forma independiente, organizado alrededor de una capacidad de negocio y dueño de sus datos.
 
 ## Por qué importa
 
-La clase donde se define, [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md), existe con este propósito: la clase existe para que puedas poner un precio a separar un sistema en servicios y compararlo con lo que se compra.
+La clase donde se define, [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md), existe con este propósito: la clase existe para que puedas tomar una decisión de arquitectura de modo que otra persona pueda revisarla, repetirla y discutirla sin tener que confiar en tu autoridad.
 
 ## Cómo funciona
 
-[SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md) usa este término dentro de otro tema, sin una sección propia. El contexto en que aparece: consulta la clase para el mecanismo completo.
+Según [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md):
+
+Cada opción recibe de 1 a 5 por criterio, con un ancla escrita («5 en capacidad operacional = lo opera una persona a media jornada con las herramientas actuales; 1 = exige un equipo dedicado»). En el caso, el monolito modular obtiene 4, 2, 4, 4 y 3; los microservicios, 2, 5, 2, 3 y 4. Los puntajes son juicios del autor.
+
+Según [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md):
+
+El ADR resultante, resumido: **ADR-001, módulo de permisos como monolito modular**; estado aceptado; contexto: equipo de cuatro personas y operación a media jornada; criterios y pesos: los cinco de la clase; alternativas: monolito modular, microservicios, reescritura completa; decisión: monolito modular con módulos de fronteras explícitas; consecuencias: operación simple y entrega rápida, pero escalado conjunto; riesgos: acoplamiento entre módulos, mitigado con pruebas de arquitectura; **condición de revisión**: si la carga de un módulo supera cinco veces la del resto o si el equipo de operación llega a tres personas; responsables: arquitecto de software y jefa de informática.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md):
+Ejemplo de [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md) (sección «Ejemplo mínimo»):
 
-*Escenario ilustrativo: las cifras y los resultados que aparecen en este ejemplo son supuestos de la narración, no mediciones.*
+Empate. La matriz no decide: obliga a discutir el peso del escalado. Con 50/50 gana microservicios (3,5 contra 3,0); con 70/30, el monolito (3,4 contra 2,9). Cuando un empate depende del peso, esa es la conversación.
 
 ## Errores y confusiones comunes
 
@@ -30,12 +40,14 @@ Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
-Ninguna clase fija un límite propio para este término; estos son los límites del tema donde se enseña ([SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md)) son: El costo de HTTP es el de un servidor de la biblioteca estándar en la misma máquina; la cadena de servicios y la topología son simulaciones con parámetros del autor. No se midió ningún sistema de microservicios, ningún equipo ni el costo humano de operarlos. El siguiente paso, `SE-341`, estudia lo que se interpone entre los clientes y los servicios: el BFF, el gateway y la malla de servicios.
+Lo que las clases dicen sobre dónde deja de valer este término:
+
+- En 10.000 sorteos con pesos aleatorios alrededor de los dados y cada puntaje variando en uno hacia arriba o abajo, los microservicios ganan en **18,8 %** de los casos y el monolito modular en el resto. ([SE-621](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md))
 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Servicio](../s/servicio.md).
-- **Ver también:** [Capacidad](../c/capacidad.md), [Camino crítico](../c/camino-critico.md), [Contrato compatible](../c/contrato-compatible.md), [Latencia de cola](../l/latencia-de-cola.md), [Lector tolerante](../l/lector-tolerante.md), [Monolito distribuido](./monolito-distribuido.md).
+- **Ver también:** [Capacidad](../c/capacidad.md), [ADR](../a/adr.md), [Análisis de sensibilidad](../a/analisis-de-sensibilidad.md), [Camino crítico](../c/camino-critico.md), [Contrato compatible](../c/contrato-compatible.md), [Criterio excluyente](../c/criterio-excluyente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -43,8 +55,9 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 **Se define o se desarrolla en:**
 
 - [SE-340 — Microservicios y sus costes reales](../../../classes/part-28-estilos-arquitectonicos/se-340-microservicios-y-sus-costes-reales/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
+- [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (15 clases más lo mencionan; las que más):
+**También se usa en** (16 clases más lo mencionan; las que más):
 
 [SE-347](../../../classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/README.md), [SE-337](../../../classes/part-28-estilos-arquitectonicos/se-337-estilos-como-respuestas-a-fuerzas-de-calidad/README.md), [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-327](../../../classes/part-27-arquitectura-de-software-y-dominio/se-327-monolito-modular-monolith-y-servicios/README.md), [SE-400](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-400-serverless-y-ejecucion-gestionada/README.md), [SE-341](../../../classes/part-28-estilos-arquitectonicos/se-341-bff-api-gateway-y-service-mesh/README.md), [SE-515](../../../classes/part-42-ingenieria-del-caos/se-515-taller-ejecutar-un-experimento-de-caos-acotado-con-criterio-de-aborto/README.md), [SE-002](../../../classes/part-00-ingenieria-de-software-como-profesion/se-002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md).
 
@@ -52,7 +65,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 ## Sinónimos y traducción
 
-El programa no registra sinónimos ni traducciones distintas de la forma del título.
+**Forma en inglés o término técnico original:** «Microservicios».
 
 ## Fuentes
 

@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-154](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [No verificable](../n/no-verificable.md), [Riesgo aceptado](./riesgo-aceptado.md), [Revisión](./revision.md), [Riesgo](./riesgo.md), [Patrones de reparación](../p/patrones-de-reparacion.md), [Procedimientos de verificación](../p/procedimientos-de-verificacion.md).
+- **Ver también:** [No verificable](../n/no-verificable.md), [Riesgo aceptado](./riesgo-aceptado.md), [Requisito](./requisito.md), [Revisión](./revision.md), [Patrones de reparación](../p/patrones-de-reparacion.md), [Procedimientos de verificación](../p/procedimientos-de-verificacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

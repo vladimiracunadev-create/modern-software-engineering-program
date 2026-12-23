@@ -46,9 +46,9 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 - [SE-415 — Precios, empaquetado y límites por plan](../../../classes/part-34-saas-y-plataformas-de-producto/se-415-precios-empaquetado-y-limites-por-plan/README.md) — [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md), SaaS y plataformas de producto.
 
-**También se usa en** (2 clases más lo mencionan; las que más):
+**También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-602](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-602-datos-de-entrenamiento-etiquetas-y-feature-stores/README.md), [SE-464](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md).
+[SE-620](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion/README.md), [SE-602](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-602-datos-de-entrenamiento-etiquetas-y-feature-stores/README.md), [SE-464](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md), [SE-614](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor/README.md).
 
 **Aparece en los casos de estudio:** [Airbnb](../../../casos/exito/airbnb.md).
 

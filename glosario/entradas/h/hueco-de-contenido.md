@@ -1,6 +1,6 @@
 # Hueco de contenido
 
-[↑ Glosario](../../README.md) · [← Hub, enlace y satélite](./hub-enlace-y-satelite.md) · [Huella →](./huella.md)
+[↑ Glosario](../../README.md) · [← Hueco](./hueco.md) · [Huella →](./huella.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Peligro](../p/peligro.md).
-- **Ver también:** [Control](../c/control.md), [Disparador de revisión](../d/disparador-de-revision.md), [Evidencia obsoleta](../e/evidencia-obsoleta.md), [Manifiesto](../m/manifiesto.md), [Mantenimiento](../m/mantenimiento.md), [Paquete de aseguramiento](../p/paquete-de-aseguramiento.md).
+- **Ver también:** [Control](../c/control.md), [Requisito](../r/requisito.md), [Disparador de revisión](../d/disparador-de-revision.md), [Evidencia obsoleta](../e/evidencia-obsoleta.md), [Manifiesto](../m/manifiesto.md), [Mantenimiento](../m/mantenimiento.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -56,4 +56,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Hub, enlace y satélite](./hub-enlace-y-satelite.md) · [Huella →](./huella.md)
+[↑ Glosario](../../README.md) · [← Hueco](./hueco.md) · [Huella →](./huella.md)

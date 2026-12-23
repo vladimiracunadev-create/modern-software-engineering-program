@@ -44,7 +44,7 @@ La ruta crítica cambia entre ejecuciones (una rama que hoy es corta puede ser l
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-234](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-234-navegacion-routing-y-urls-durables/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](../d/dependencia.md), [Latencia](../l/latencia.md), [Recurso](./recurso.md), [Span](../s/span.md), [Atribución de costos](../a/atribucion-de-costos.md), [Byte](../b/byte.md).
+- **Ver también:** [Dependencia](../d/dependencia.md), [Latencia](../l/latencia.md), [Plazo](../p/plazo.md), [Recurso](./recurso.md), [Atribución de costos](../a/atribucion-de-costos.md), [Byte](../b/byte.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -55,8 +55,9 @@ La ruta crítica cambia entre ejecuciones (una rama que hoy es corta puede ser l
 - [SE-370 — Costos y operación de plataformas de datos](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-370-costos-y-operacion-de-plataformas-de-datos/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
 - [SE-496 — Trazas distribuidas y contexto](../../../classes/part-41-observabilidad-sre-e-incidentes/se-496-trazas-distribuidas-y-contexto/README.md) — [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md), Observabilidad, SRE e incidentes.
 - [SE-566 — Constitución, specify, clarify, plan y tasks](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md) — [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md), SPEC, agentes y ciclo de vida agentic.
+- [SE-620 — AS-IS, TO-BE, brechas y arquitecturas de transición](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (8 clases más lo mencionan; las que más):
+**También se usa en** (9 clases más lo mencionan; las que más):
 
 [SE-502](../../../classes/part-41-observabilidad-sre-e-incidentes/se-502-continuidad-disaster-recovery-y-ejercicios/README.md), [SE-373](../../../classes/part-31-integracion-eventos-y-mensajeria/se-373-integracion-sincrona-y-asincrona/README.md), [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md), [SE-346](../../../classes/part-28-estilos-arquitectonicos/se-346-evolucion-y-migracion-entre-estilos/README.md), [SE-411](../../../classes/part-34-saas-y-plataformas-de-producto/se-411-alta-aprovisionamiento-y-configuracion-por-cliente/README.md), [SE-481](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-481-integracion-continua-y-feedback-temprano/README.md), [SE-493](../../../classes/part-41-observabilidad-sre-e-incidentes/se-493-senales-eventos-y-observabilidad-util/README.md).
 

@@ -1,6 +1,6 @@
 # Evento de uso
 
-[↑ Glosario](../../README.md) · [← Evento de telemetría](./evento-de-telemetria.md) · [Evento privilegiado →](./evento-privilegiado.md)
+[↑ Glosario](../../README.md) · [← Evento de temporizador](./evento-de-temporizador.md) · [Evento privilegiado →](./evento-privilegiado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evento de telemetría](./evento-de-telemetria.md) · [Evento privilegiado →](./evento-privilegiado.md)
+[↑ Glosario](../../README.md) · [← Evento de temporizador](./evento-de-temporizador.md) · [Evento privilegiado →](./evento-privilegiado.md)

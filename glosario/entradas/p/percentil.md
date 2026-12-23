@@ -2,7 +2,7 @@
 
 [↑ Glosario](../../README.md) · [← Peor caso de ejecución](./peor-caso-de-ejecucion.md) · [Percentil 75 →](./percentil-75.md)
 
-> **Tipo:** métrica · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md)
+> **Tipo:** métrica · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md)
 
 ## Definición
 
@@ -13,6 +13,7 @@ Definición de trabajo de [SE-433 — Modelos de calidad y atributos medibles](.
 El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
 
 - En [SE-185 — Estimación por tamaño, rango y evidencia histórica](../../../classes/part-15-procesos-planificacion-y-estimacion/se-185-estimacion-por-tamano-rango-y-evidencia-historica/README.md): Valor por debajo del cual cae la proporción indicada de los resultados; el percentil 85 deja al 85 % por debajo.
+- En [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md): Valor bajo el cual cae una fracción dada de los casos.
 
 ## Por qué importa
 
@@ -59,6 +60,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-185 — Estimación por tamaño, rango y evidencia histórica](../../../classes/part-15-procesos-planificacion-y-estimacion/se-185-estimacion-por-tamano-rango-y-evidencia-historica/README.md) — [Parte 15](../../../classes/part-15-procesos-planificacion-y-estimacion/README.md), Procesos, planificación y estimación.
 - [SE-433 — Modelos de calidad y atributos medibles](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-433-modelos-de-calidad-y-atributos-medibles/README.md) — [Parte 36](../../../classes/part-36-calidad-rendimiento-y-resiliencia/README.md), Calidad, rendimiento y resiliencia.
+- [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (111 clases más lo mencionan; las que más):
 

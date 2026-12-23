@@ -1,6 +1,6 @@
 # Paquete de migración
 
-[↑ Glosario](../../README.md) · [← Paquete de integración](./paquete-de-integracion.md) · [Paquete del dispositivo →](./paquete-del-dispositivo.md)
+[↑ Glosario](../../README.md) · [← Paquete de integración](./paquete-de-integracion.md) · [Paquete de trabajo →](./paquete-de-trabajo.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Paquete de integración](./paquete-de-integracion.md) · [Paquete del dispositivo →](./paquete-del-dispositivo.md)
+[↑ Glosario](../../README.md) · [← Paquete de integración](./paquete-de-integracion.md) · [Paquete de trabajo →](./paquete-de-trabajo.md)

@@ -1,6 +1,6 @@
 # Árbol, raíz y subárbol
 
-[↑ Glosario](../../README.md) · [← Árbol de utilidad](./arbol-de-utilidad.md) · [Archivo de bloqueo →](./archivo-de-bloqueo.md)
+[↑ Glosario](../../README.md) · [← Árbol de utilidad](./arbol-de-utilidad.md) · [ArchiMate →](./archimate.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Árbol de utilidad](./arbol-de-utilidad.md) · [Archivo de bloqueo →](./archivo-de-bloqueo.md)
+[↑ Glosario](../../README.md) · [← Árbol de utilidad](./arbol-de-utilidad.md) · [ArchiMate →](./archimate.md)

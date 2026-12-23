@@ -39,7 +39,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-421](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-421-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md), [SE-425](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-425-pruebas-basadas-en-propiedades-y-modelos/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-447](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-447-automocion-iso-26262-y-niveles-asil/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Calificación de herramienta](./calificacion-de-herramienta.md), [Cobertura estructural](./cobertura-estructural.md), [Código muerto](./codigo-muerto.md), [Condición de fallo](./condicion-de-fallo.md), [Prueba basada en requisitos](../p/prueba-basada-en-requisitos.md), [Requisito derivado](../r/requisito-derivado.md).
+- **Ver también:** [Requisito](../r/requisito.md), [Calificación de herramienta](./calificacion-de-herramienta.md), [Cobertura estructural](./cobertura-estructural.md), [Código muerto](./codigo-muerto.md), [Condición de fallo](./condicion-de-fallo.md), [Prueba basada en requisitos](../p/prueba-basada-en-requisitos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

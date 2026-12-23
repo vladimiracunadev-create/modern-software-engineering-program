@@ -1,6 +1,6 @@
 # Token
 
-[↑ Glosario](../../README.md) · [← Tipos y flujo](./tipos-y-flujo.md) · [Token de diseño →](./token-de-diseno.md)
+[↑ Glosario](../../README.md) · [← TO-BE](./to-be.md) · [Token de diseño →](./token-de-diseno.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -79,4 +79,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tipos y flujo](./tipos-y-flujo.md) · [Token de diseño →](./token-de-diseno.md)
+[↑ Glosario](../../README.md) · [← TO-BE](./to-be.md) · [Token de diseño →](./token-de-diseno.md)

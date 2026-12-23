@@ -1,6 +1,6 @@
 # Método idempotente
 
-[↑ Glosario](../../README.md) · [← Metaprogramación](./metaprogramacion.md) · [Método seguro →](./metodo-seguro.md)
+[↑ Glosario](../../README.md) · [← Método](./metodo.md) · [Método seguro →](./metodo-seguro.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-241](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-241-responsabilidades-y-fronteras-del-backend/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Actualización perdida](../a/actualizacion-perdida.md), [Colección](../c/coleccion.md), [ETag](../e/etag.md), [Keyset](../k/keyset.md), [Método seguro](./metodo-seguro.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Método](./metodo.md), [Actualización perdida](../a/actualizacion-perdida.md), [Colección](../c/coleccion.md), [ETag](../e/etag.md), [Keyset](../k/keyset.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Metaprogramación](./metaprogramacion.md) · [Método seguro →](./metodo-seguro.md)
+[↑ Glosario](../../README.md) · [← Método](./metodo.md) · [Método seguro →](./metodo-seguro.md)

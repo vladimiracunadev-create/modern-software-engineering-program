@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-301](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-301-cohesion-acoplamiento-y-encapsulacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dependencia](./dependencia.md), [Tipo](../t/tipo.md), [Contrato](../c/contrato.md), [Prueba de contrato](../p/prueba-de-contrato.md), [Punto de extensión](../p/punto-de-extension.md), [Razón de cambio](../r/razon-de-cambio.md).
+- **Ver también:** [Dependencia](./dependencia.md), [Método](../m/metodo.md), [Tipo](../t/tipo.md), [Contrato](../c/contrato.md), [Prueba de contrato](../p/prueba-de-contrato.md), [Punto de extensión](../p/punto-de-extension.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

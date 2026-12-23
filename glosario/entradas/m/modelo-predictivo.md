@@ -38,7 +38,7 @@ No aplica bien a productos nuevos con usuarios que no saben qué necesitan, ni a
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-180](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-180-proyecto-prototipo-accesible-evaluado-con-usuarios/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Alcance](../a/alcance.md), [Organización](../o/organizacion.md), [Plazo](../p/plazo.md), [Retroalimentación](../r/retroalimentacion.md), [Intervalo de retroalimentación](../i/intervalo-de-retroalimentacion.md), [Modelo incremental](./modelo-incremental.md).
+- **Ver también:** [Alcance](../a/alcance.md), [Fase](../f/fase.md), [Organización](../o/organizacion.md), [Plazo](../p/plazo.md), [Intervalo de retroalimentación](../i/intervalo-de-retroalimentacion.md), [Modelo incremental](./modelo-incremental.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

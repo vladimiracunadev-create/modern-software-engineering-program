@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-435](../../../classes/part-36-calidad-rendimiento-y-resiliencia/se-435-carga-estres-picos-y-endurance/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Desviación](../d/desviacion.md), [Servicio](../s/servicio.md), [Variabilidad](../v/variabilidad.md), [Latencia de cola](../l/latencia-de-cola.md), [Ley de Little](../l/ley-de-little.md), [Saturación](../s/saturacion.md).
+- **Ver también:** [Desviación](../d/desviacion.md), [Estándar](../e/estandar.md), [Servicio](../s/servicio.md), [Variabilidad](../v/variabilidad.md), [Latencia de cola](../l/latencia-de-cola.md), [Ley de Little](../l/ley-de-little.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

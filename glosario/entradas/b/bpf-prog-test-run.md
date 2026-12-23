@@ -1,6 +1,6 @@
 # BPF_PROG_TEST_RUN
 
-[↑ Glosario](../../README.md) · [← Borde de la red](./borde-de-la-red.md) · [Breakpoint y condición →](./breakpoint-y-condicion.md)
+[↑ Glosario](../../README.md) · [← Borde de la red](./borde-de-la-red.md) · [BPMN →](./bpmn.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 23](../../../classes/part-23-runtimes-y-plataformas-modernas/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Borde de la red](./borde-de-la-red.md) · [Breakpoint y condición →](./breakpoint-y-condicion.md)
+[↑ Glosario](../../README.md) · [← Borde de la red](./borde-de-la-red.md) · [BPMN →](./bpmn.md)

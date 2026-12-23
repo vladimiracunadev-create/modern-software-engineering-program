@@ -1,6 +1,6 @@
 # Reposición
 
-[↑ Glosario](../../README.md) · [← Replication](./replication.md) · [Repositorio de paquetes →](./repositorio-de-paquetes.md)
+[↑ Glosario](../../README.md) · [← Replication](./replication.md) · [Repositorio de arquitectura →](./repositorio-de-arquitectura.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 34](../../../classes/part-34-saas-y-plataformas-de-producto/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Replication](./replication.md) · [Repositorio de paquetes →](./repositorio-de-paquetes.md)
+[↑ Glosario](../../README.md) · [← Replication](./replication.md) · [Repositorio de arquitectura →](./repositorio-de-arquitectura.md)

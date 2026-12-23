@@ -1,6 +1,6 @@
 # Bloque en memoria
 
-[↑ Glosario](../../README.md) · [← Bloom filter](./bloom-filter.md) · [Bloque huérfano →](./bloque-huerfano.md)
+[↑ Glosario](../../README.md) · [← Bloque de solución](./bloque-de-solucion.md) · [Bloque huérfano →](./bloque-huerfano.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 20](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Bloom filter](./bloom-filter.md) · [Bloque huérfano →](./bloque-huerfano.md)
+[↑ Glosario](../../README.md) · [← Bloque de solución](./bloque-de-solucion.md) · [Bloque huérfano →](./bloque-huerfano.md)

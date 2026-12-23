@@ -56,9 +56,9 @@ def hashes_of(site: Path) -> dict[str, str]:
 class DesktopAppTests(unittest.TestCase):
     def test_inventory_and_digest_of_the_real_portal(self) -> None:
         counts = DESKTOP.inventory(ROOT / "site")
-        self.assertEqual(612, counts["classes"])
+        self.assertEqual(va.CLASS_TOTAL, counts["classes"])
         self.assertEqual("SE-001.html", counts["first_class"])
-        self.assertEqual("SE-612.html", counts["last_class"])
+        self.assertEqual(f"SE-{va.CLASS_TOTAL:03d}.html", counts["last_class"])
         self.assertEqual(va.EXPECTED_ANNEXES, counts["annex_total"])
         self.assertEqual(32, counts["case_total"])
         self.assertEqual(va.expected_counts()["glossary"], counts["glossary_terms"])
@@ -70,7 +70,7 @@ class DesktopAppTests(unittest.TestCase):
             with urllib.request.urlopen(DESKTOP.base_url(server) + "assets/catalog.json", timeout=10) as reply:
                 self.assertEqual(200, reply.status)
                 self.assertIn("application/json", reply.headers["Content-Type"])
-                self.assertEqual(612, len(json.loads(reply.read())["classes"]))
+                self.assertEqual(va.CLASS_TOTAL, len(json.loads(reply.read())["classes"]))
         finally:
             server.shutdown()
 

@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-166](../../../classes/part-13-especificaciones-contratos-y-modelos/se-166-especificaciones-ejecutables-y-pruebas-contractuales/README.md), [SE-168](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-449](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-449-dispositivos-medicos-iec-62304/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Afirmación](../a/afirmacion.md), [Caso de seguridad](../c/caso-de-seguridad.md), [Estrategia](./estrategia.md), [Evidencia](./evidencia.md), [Supuestos](../s/supuestos.md), [Trazabilidad](../t/trazabilidad.md).
+- **Ver también:** [Requisito](../r/requisito.md), [Afirmación](../a/afirmacion.md), [Caso de seguridad](../c/caso-de-seguridad.md), [Estrategia](./estrategia.md), [Evidencia](./evidencia.md), [Supuestos](../s/supuestos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

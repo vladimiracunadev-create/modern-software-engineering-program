@@ -2,40 +2,42 @@
 
 [↑ Glosario](../../README.md) · [← Árbol de trabajo](./arbol-de-trabajo.md) · [Árbol, raíz y subárbol →](./arbol-raiz-y-subarbol.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
 
 ## Definición
 
-Jerarquía de atributos y escenarios ordenados por importancia y dificultad.
+Lista de escenarios de calidad con importancia y dificultad.
 
-Definición de trabajo de [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md).
+Definición de trabajo de [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md).
 
 El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
 
+- En [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md): Jerarquía de atributos y escenarios ordenados por importancia y dificultad.
 - En [SE-347 — Taller: seleccionar un estilo con escenarios de calidad](../../../classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/README.md): Jerarquía de atributos de calidad refinada en escenarios priorizados por importancia y dificultad.
 
 ## Por qué importa
 
-La clase donde se define, [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md), existe con este propósito: el taller existe para que revises una arquitectura completa contra escenarios con un modelo ejecutable, para que sepas cuánto se puede fiar de esa revisión según quién la haga y para que distingas los parámetros que de verdad deciden un veredicto de los que solo parecen importar.
+La clase donde se define, [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md), existe con este propósito: la clase existe para que dejes de mezclar cinco cosas distintas bajo la palabra «marco»: un **estándar** (una norma con requisitos), un **marco** o *framework* (una estructura para organizar el trabajo), un **método** (pasos para llegar a un resultado), una **notación** (un lenguaje para dibujar) y una **herramienta** (un programa).
 
 ## Cómo funciona
 
-Según [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md):
+Según [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md):
 
-Un método como ATAM evalúa una arquitectura contra escenarios de calidad en lugar de contra una lista de buenas prácticas. Se presentan los drivers, se genera y prioriza un conjunto de escenarios (un árbol de utilidad), se analiza cómo responde la arquitectura a cada uno y se concluye con tres tipos de hallazgo: **riesgos** (decisiones que pueden causar problemas), **puntos de sensibilidad** (parámetros de los que depende mucho un atributo) y **compromisos** (decisiones que mejoran un atributo a costa de otro). La ventaja es que cada afirmación se apoya en un escenario concreto y se puede discutir y repetir.
+El método de evaluación de compromisos de arquitectura reúne a las partes interesadas, elabora un **árbol de utilidad** (escenarios de calidad con importancia y dificultad) y revisa cómo la arquitectura responde a los más críticos, para encontrar riesgos, puntos de sensibilidad y compromisos. Es una evaluación, no un diseño.
+
+Según [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md):
+
+Reúne a varias personas durante días. Una versión corta con el árbol de utilidad y cinco escenarios puede hacerse en una tarde y aun así descubre riesgos.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md):
+Ejemplo de [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) (sección «Preguntas frecuentes»):
 
-El equipo convoca la revisión con tres perfiles (rendimiento, operaciones, evolución del negocio) y pide a cada uno cinco escenarios fuera de su zona. Ejecuta el modelo sobre la propuesta en servicios: seis fallas, cuatro con raíz en archivos y antivirus. Propone tres variantes (monolito modular, monolito con archivos asíncronos y una tercera con más instancias) y las evalúa contra los mismos escenarios. La segunda cumple el pico (120 peticiones por segundo de capacidad) y arregla E02 y E09; deja E04, E08, E10 y E12.
+Reúne a varias personas durante días. Una versión corta con el árbol de utilidad y cinco escenarios puede hacerse en una tarde y aun así descubre riesgos.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md)) son:
-
-- **La revisión termina en «parece bien»** — causa: no hay escenarios ni veredictos. Corrección: evaluar un conjunto de escenarios con un modelo ejecutable.
-- **Se descubren fallas al construir** — causa: los revisores compartían especialidad. Corrección: exigir perfiles distintos y escenarios fuera de la zona propia.
+Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
@@ -45,8 +47,8 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-334](../../../classes/part-27-arquitectura-de-software-y-dominio/se-334-arquitectura-socio-tecnica-y-limites-de-equipo/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Atributos de calidad](./atributos-de-calidad.md), [Atributo](./atributo.md), [Escenario](../e/escenario.md), [Barrido de parámetros](../b/barrido-de-parametros.md), [Compromiso](../c/compromiso.md), [Importancia por contexto](../i/importancia-por-contexto.md).
+- **Prerrequisito:** [Escenario de calidad](../e/escenario-de-calidad.md).
+- **Ver también:** [Atributos de calidad](./atributos-de-calidad.md), [Lista de escenarios](../l/lista-de-escenarios.md), [Atributo](./atributo.md), [Escenario](../e/escenario.md), [Barrido de parámetros](../b/barrido-de-parametros.md), [Compromiso](../c/compromiso.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -55,6 +57,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-335 — Taller: revisar una arquitectura contra escenarios](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 - [SE-347 — Taller: seleccionar un estilo con escenarios de calidad](../../../classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
+- [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (2 clases más lo mencionan; las que más):
 

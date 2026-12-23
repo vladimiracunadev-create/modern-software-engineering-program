@@ -47,7 +47,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-300](../../../classes/part-24-software-especializado-y-dominios/se-300-proyecto-diseno-profundo-de-un-dominio-elegido/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Atributo](../a/atributo.md), [Componente](../c/componente.md), [Acoplamiento](../a/acoplamiento.md), [Ciclo de dependencias](../c/ciclo-de-dependencias.md), [Cohesión](../c/cohesion.md), [Encapsulación](../e/encapsulacion.md).
+- **Ver también:** [Atributo](../a/atributo.md), [Componente](../c/componente.md), [Método](../m/metodo.md), [Acoplamiento](../a/acoplamiento.md), [Ciclo de dependencias](../c/ciclo-de-dependencias.md), [Cohesión](../c/cohesion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

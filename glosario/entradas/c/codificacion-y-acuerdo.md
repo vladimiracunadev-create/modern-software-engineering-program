@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-122](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-122-usuarios-actores-trabajos-y-contextos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Etiqueta](../e/etiqueta.md), [Fragmento](../f/fragmento.md), [De la cita a la afirmación](../d/de-la-cita-a-la-afirmacion.md), [Entrevista como método](../e/entrevista-como-metodo.md), [Muestreo y saturación](../m/muestreo-y-saturacion.md), [Preguntas sobre el pasado](../p/preguntas-sobre-el-pasado.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Etiqueta](../e/etiqueta.md), [Fragmento](../f/fragmento.md), [De la cita a la afirmación](../d/de-la-cita-a-la-afirmacion.md), [Entrevista como método](../e/entrevista-como-metodo.md), [Muestreo y saturación](../m/muestreo-y-saturacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -44,7 +44,7 @@ No sustituye a una VM cuando la amenaza es el propio código. No es portable ent
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Kernel](../k/kernel.md).
-- **Ver también:** [Conjunto](./conjunto.md), [Límite](../l/limite.md), [Núcleo](../n/nucleo.md), [Proceso](../p/proceso.md), [Anfitrión](../a/anfitrion.md), [Bind mount](../b/bind-mount.md).
+- **Ver también:** [Arquitectura](../a/arquitectura.md), [Componente](./componente.md), [Conjunto](./conjunto.md), [Contextos](./contextos.md), [Anfitrión](../a/anfitrion.md), [Bind mount](../b/bind-mount.md).
 - **Se confunde con:** «Aislamiento» no es sinónimo de «seguridad»: el anfitrión, el kernel y los volúmenes montados siguen formando parte del límite de confianza, y los datos dentro de un contenedor pueden persistir en volúmenes más allá de su vida.
 
 ## Dónde se enseña
@@ -53,14 +53,17 @@ No sustituye a una VM cuando la amenaza es el propio código. No es portable ent
 
 - [SE-034 — Virtualización, WSL y aislamiento local](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md) — [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md), Sistemas operativos, terminal y automatización base.
 - [SE-398 — Máquinas virtuales, contenedores y aislamiento](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-398-maquinas-virtuales-contenedores-y-aislamiento/README.md) — [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md), Cloud, plataforma e infraestructura.
+- [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (92 clases más lo mencionan; las que más):
+**También se usa en** (94 clases más lo mencionan; las que más):
 
 [SE-282](../../../classes/part-23-runtimes-y-plataformas-modernas/se-282-contenedores-microvm-y-sandboxes/README.md), [SE-104](../../../classes/part-08-entornos-herramientas-y-depuracion/se-104-dev-containers-y-entornos-desechables/README.md), [SE-427](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-427-dobles-virtualizacion-y-entornos-de-prueba/README.md), [SE-287](../../../classes/part-23-runtimes-y-plataformas-modernas/se-287-taller-elegir-y-aislar-un-runtime-para-una-carga-no-confiable/README.md), [SE-108](../../../classes/part-08-entornos-herramientas-y-depuracion/se-108-proyecto-entorno-de-desarrollo-autocontenido/README.md), [SE-175](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-175-diseno-visual-tipografia-color-y-contraste/README.md), [SE-469](../../../classes/part-39-build-release-y-cadena-de-suministro/se-469-build-reproducible-y-hermetico/README.md), [SE-509](../../../classes/part-42-ingenieria-del-caos/se-509-caos-en-kubernetes-y-en-plataformas-cloud/README.md).
 
 **Aparece en los casos de estudio:** [Netflix](../../../casos/exito/netflix.md), [WhatsApp](../../../casos/exito/whatsapp.md), [Uber](../../../casos/exito/uber.md), [Mercado Libre](../../../casos/exito/mercado-libre.md), [Amazon](../../../casos/exito/amazon.md).
 
 ## Sinónimos y traducción
+
+**Sinónimos, siglas y variantes que usa el programa:** «C4».
 
 **Forma en inglés o término técnico original:** «Contenedores».
 

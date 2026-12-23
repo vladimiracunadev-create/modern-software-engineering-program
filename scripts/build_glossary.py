@@ -345,7 +345,7 @@ def readme_markdown(items: list[gc.Entry]) -> str:
 
 El glosario reúne **{n} conceptos** del programa, cada uno con una entrada que lo define con precisión, explica por qué
 importa y cómo funciona, da un ejemplo, advierte de errores y límites, lo relaciona con otros conceptos, dice dónde se enseña y
-con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 612 clases, y de las
+con qué fuentes. Los conceptos salen de las definiciones de trabajo, los glosarios y los temas de las 624 clases, y de las
 guías de rol; el [inventario](INVENTARIO.md) explica cómo se extrajeron y cómo se normalizaron.
 
 ## Para qué sirve

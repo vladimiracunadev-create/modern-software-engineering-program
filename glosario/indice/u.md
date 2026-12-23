@@ -2,12 +2,13 @@
 
 [↑ Glosario](../README.md) · [← T](t.md) · [V →](v.md)
 
-15 entradas que empiezan por U.
+16 entradas que empiezan por U.
 
 - [ULP](../entradas/u/ulp.md) — sigla · apoyo · [SE-016](../../classes/part-01-computadores-y-representacion-de-informacion/se-016-enteros-coma-flotante-precision-y-errores-numericos/README.md). Distancia local entre valores flotantes consecutivos.
 - [Última escritura gana](../entradas/u/ultima-escritura-gana.md) — concepto · apoyo · [SE-237](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-237-pwa-cache-offline-y-sincronizacion/README.md). Política de conflicto que conserva la edición con la marca de tiempo mayor y descarta las demás.
 - [Último momento responsable](../entradas/u/ultimo-momento-responsable.md) — concepto · apoyo · [SE-333](../../classes/part-27-arquitectura-de-software-y-dominio/se-333-trade-offs-adr-y-evaluacion-de-alternativas/README.md). Punto en el que seguir esperando cuesta más que el riesgo de decidir con la evidencia disponible.
 - [Umbral de adopción](../entradas/u/umbral-de-adopcion.md) — concepto · apoyo · [SE-529](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md). Fracción de personas del entorno que debe haber adoptado una práctica antes de que una persona concreta la adopte.
+- [UML](../entradas/u/uml.md) — sigla · apoyo · [SE-617](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md). Lenguaje de modelado con diagramas estructurales y de comportamiento.
 - [Una variable por experimento](../entradas/u/una-variable-por-experimento.md) — concepto · apoyo · [SE-105](../../classes/part-08-entornos-herramientas-y-depuracion/se-105-reproduccion-de-errores-y-reduccion-de-casos/README.md). Cada ejecución cambia una condición y conserva las demás.
 - [Unidad entera](../entradas/u/unidad-entera.md) — concepto · apoyo · [SE-281](../../classes/part-23-runtimes-y-plataformas-modernas/se-281-rendimiento-y-costo-en-aceleradores/README.md). La capacidad se compra en unidades indivisibles.
 - [Unidad funcional](../entradas/u/unidad-funcional.md) — concepto · apoyo · [SE-022](../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md). Resultado respecto del cual se normaliza impacto.

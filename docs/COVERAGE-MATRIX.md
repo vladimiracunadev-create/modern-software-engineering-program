@@ -6,7 +6,7 @@ una lista de herramientas.
 
 La presencia en esta matriz expresa **propiedad curricular**, no contenido terminado.
 Consulta la [auditoría de cobertura y profundidad](PROGRAM-COVERAGE-AUDIT-2026-10-06.md)
-para distinguir contenido desarrollado, borradores y estructura pendiente. Estado actual: las 51 partes están desarrolladas (`SE-001`–`SE-612`), a falta de revisión
+para distinguir contenido desarrollado, borradores y estructura pendiente. Estado actual: las 52 partes están desarrolladas (`SE-001`–`SE-624`), a falta de revisión
 editorial humana independiente; las Partes 34 y 42 se reservaron por ADR-007 y ya tienen contenido. Los números de parte de las tablas siguientes usan la
 secuencia pedagógica vigente; el mapa con la numeración anterior está en
 [`ID-MIGRATION.md`](ID-MIGRATION.md).

@@ -10,6 +10,10 @@ Conjunto estructurado de drivers, escenarios, decisiones, vistas, funciones de a
 
 Definición de trabajo de [SE-336 — Proyecto: arquitectura defendible y verificable](../../../classes/part-27-arquitectura-de-software-y-dominio/se-336-proyecto-arquitectura-defendible-y-verificable/README.md).
 
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-624 — Proyecto: dossier de arquitectura empresarial trazable](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable/README.md): Conjunto acotado de documentos que describe y justifica una arquitectura.
+
 ## Por qué importa
 
 La clase donde se define, [SE-336 — Proyecto: arquitectura defendible y verificable](../../../classes/part-27-arquitectura-de-software-y-dominio/se-336-proyecto-arquitectura-defendible-y-verificable/README.md), existe con este propósito: el proyecto existe para que entregues un dossier de arquitectura que otra persona pueda comprobar: con escenarios medibles, decisiones registradas, un modelo ejecutable, un validador de la forma del dossier y la lista honesta de lo que ni el modelo ni el validador ven.
@@ -38,7 +42,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Función de aptitud](../f/funcion-de-aptitud.md), [Conjunto](../c/conjunto.md), [Escenario](../e/escenario.md), [Función](../f/funcion.md), [Impacto de una decisión](../i/impacto-de-una-decision.md), [Límite declarado](../l/limite-declarado.md).
+- **Ver también:** [Función de aptitud](../f/funcion-de-aptitud.md), [Arquitectura](../a/arquitectura.md), [Conjunto](../c/conjunto.md), [Documento](./documento.md), [Control](../c/control.md), [Impacto de una decisión](../i/impacto-de-una-decision.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -46,10 +50,11 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 **Se define o se desarrolla en:**
 
 - [SE-336 — Proyecto: arquitectura defendible y verificable](../../../classes/part-27-arquitectura-de-software-y-dominio/se-336-proyecto-arquitectura-defendible-y-verificable/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
+- [SE-624 — Proyecto: dossier de arquitectura empresarial trazable](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (1 clases más lo mencionan; las que más):
+**También se usa en** (2 clases más lo mencionan; las que más):
 
-[SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md).
+[SE-623](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/README.md), [SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md).
 
 ## Sinónimos y traducción
 

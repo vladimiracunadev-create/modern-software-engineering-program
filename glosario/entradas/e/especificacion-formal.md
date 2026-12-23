@@ -40,7 +40,7 @@ Solo comprueba el dominio acotado que se ejecuta; fuera de él no hay garantía 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-156](../../../classes/part-12-ingenieria-de-requisitos/se-156-proyecto-especificacion-de-requisitos-revisable/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dominio](../d/dominio.md), [Herramientas](../h/herramientas.md), [Semántica](../s/semantica.md), [Ambigüedad](../a/ambiguedad.md), [Especificación informal](./especificacion-informal.md), [Especificación semiformal](./especificacion-semiformal.md).
+- **Ver también:** [Dominio](../d/dominio.md), [Herramientas](../h/herramientas.md), [Notación](../n/notacion.md), [Semántica](../s/semantica.md), [Ambigüedad](../a/ambiguedad.md), [Especificación informal](./especificacion-informal.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

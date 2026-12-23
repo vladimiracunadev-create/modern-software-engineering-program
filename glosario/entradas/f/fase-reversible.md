@@ -1,6 +1,6 @@
 # Fase reversible
 
-[↑ Glosario](../../README.md) · [← Fanout](./fanout.md) · [Fatiga de alarmas →](./fatiga-de-alarmas.md)
+[↑ Glosario](../../README.md) · [← Fase](./fase.md) · [Fatiga de alarmas →](./fatiga-de-alarmas.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md)
 
@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-521](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-521-strangler-branch-by-abstraction-y-anticorruption/README.md), [SE-523](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-523-migraciones-de-datos-sin-interrupcion/README.md), [SE-524](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-524-compatibilidad-coexistencia-y-doble-escritura/README.md), [SE-525](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-525-retiro-archivado-y-disposicion-de-sistemas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Migración](../m/migracion.md), [Ensayo de vuelta atrás](../e/ensayo-de-vuelta-atras.md), [Paquete de migración](../p/paquete-de-migracion.md), [Punto de no retorno](../p/punto-de-no-retorno.md), [Reposo](../r/reposo.md).
+- **Ver también:** [Fase](./fase.md), [Migración](../m/migracion.md), [Ensayo de vuelta atrás](../e/ensayo-de-vuelta-atras.md), [Paquete de migración](../p/paquete-de-migracion.md), [Punto de no retorno](../p/punto-de-no-retorno.md), [Reposo](../r/reposo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Fanout](./fanout.md) · [Fatiga de alarmas →](./fatiga-de-alarmas.md)
+[↑ Glosario](../../README.md) · [← Fase](./fase.md) · [Fatiga de alarmas →](./fatiga-de-alarmas.md)

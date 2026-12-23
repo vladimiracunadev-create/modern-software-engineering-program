@@ -6732,6 +6732,138 @@
       "hours": 8,
       "phase": "futura",
       "url": "classes/SE-612.html"
+    },
+    {
+      "id": "SE-613",
+      "title": "Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-613.html"
+    },
+    {
+      "id": "SE-614",
+      "title": "Estrategia, capacidades y cadena de valor",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-614.html"
+    },
+    {
+      "id": "SE-615",
+      "title": "TOGAF: ADM, repositorio, bloques de arquitectura y contratos",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-615.html"
+    },
+    {
+      "id": "SE-616",
+      "title": "Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-616.html"
+    },
+    {
+      "id": "SE-617",
+      "title": "C4 y UML: del contexto al despliegue",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-617.html"
+    },
+    {
+      "id": "SE-618",
+      "title": "BPMN y DMN: procesos y decisiones ejecutables",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-618.html"
+    },
+    {
+      "id": "SE-619",
+      "title": "ArchiMate y la comparación de notaciones",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-619.html"
+    },
+    {
+      "id": "SE-620",
+      "title": "AS-IS, TO-BE, brechas y arquitecturas de transición",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-620.html"
+    },
+    {
+      "id": "SE-621",
+      "title": "Decisión arquitectónica: matriz ponderada, sensibilidad y ADR",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-621.html"
+    },
+    {
+      "id": "SE-622",
+      "title": "Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "class",
+      "hours": 4,
+      "phase": "futura",
+      "url": "classes/SE-622.html"
+    },
+    {
+      "id": "SE-623",
+      "title": "Taller: evaluar una institución de punta a punta",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "studio",
+      "hours": 6,
+      "phase": "futura",
+      "url": "classes/SE-623.html"
+    },
+    {
+      "id": "SE-624",
+      "title": "Proyecto: dossier de arquitectura empresarial trazable",
+      "part": "51",
+      "part_title": "Arquitectura empresarial y de soluciones",
+      "stage": "E",
+      "kind": "project",
+      "hours": 8,
+      "phase": "futura",
+      "url": "classes/SE-624.html"
     }
   ]
 }

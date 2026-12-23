@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-301](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-301-cohesion-acoplamiento-y-encapsulacion/README.md), [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), [SE-305](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-305-patrones-funcionales-reactivos-y-concurrentes/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Objeto](../o/objeto.md), [Complejidad ciclomática](../c/complejidad-ciclomatica.md), [Duplicación accidental](../d/duplicacion-accidental.md), [Falsa alarma](../f/falsa-alarma.md), [Olor de código](../o/olor-de-codigo.md).
+- **Ver también:** [Método](../m/metodo.md), [Objeto](../o/objeto.md), [Complejidad ciclomática](../c/complejidad-ciclomatica.md), [Duplicación accidental](../d/duplicacion-accidental.md), [Falsa alarma](../f/falsa-alarma.md), [Olor de código](../o/olor-de-codigo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

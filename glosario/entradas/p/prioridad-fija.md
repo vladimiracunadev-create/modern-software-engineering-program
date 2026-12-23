@@ -1,6 +1,6 @@
 # Prioridad fija
 
-[↑ Glosario](../../README.md) · [← Principio ágil](./principio-agil.md) · [Prioridad y conflictos →](./prioridad-y-conflictos.md)
+[↑ Glosario](../../README.md) · [← Prioridad](./prioridad.md) · [Prioridad y conflictos →](./prioridad-y-conflictos.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -39,7 +39,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md), [SE-269](../../../classes/part-22-embedded-iot-y-tiempo-real/se-269-interrupciones-concurrencia-y-estado-compartido/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-450](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-450-casos-de-seguridad-y-trazabilidad/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Tarea](../t/tarea.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Inversión de prioridad](../i/inversion-de-prioridad.md), [Peor caso de ejecución](./peor-caso-de-ejecucion.md), [Tasa monótona](../t/tasa-monotona.md), [Techo de prioridad](../t/techo-de-prioridad.md).
+- **Ver también:** [Prioridad](./prioridad.md), [Tarea](../t/tarea.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Inversión de prioridad](../i/inversion-de-prioridad.md), [Peor caso de ejecución](./peor-caso-de-ejecucion.md), [Tasa monótona](../t/tasa-monotona.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Principio ágil](./principio-agil.md) · [Prioridad y conflictos →](./prioridad-y-conflictos.md)
+[↑ Glosario](../../README.md) · [← Prioridad](./prioridad.md) · [Prioridad y conflictos →](./prioridad-y-conflictos.md)

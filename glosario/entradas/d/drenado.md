@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-221](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-221-tui-terminales-y-accesibilidad/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Servicio](../s/servicio.md), [Trabajo](../t/trabajo.md), [Dispersión](./dispersion.md), [Sonda de actividad](../s/sonda-de-actividad.md), [Sonda de preparación](../s/sonda-de-preparacion.md), [Terminación](../t/terminacion.md).
+- **Ver también:** [Fase](../f/fase.md), [Servicio](../s/servicio.md), [Trabajo](../t/trabajo.md), [Dispersión](./dispersion.md), [Sonda de actividad](../s/sonda-de-actividad.md), [Sonda de preparación](../s/sonda-de-preparacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

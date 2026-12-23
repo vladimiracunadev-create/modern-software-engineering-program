@@ -41,7 +41,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Peligro](../p/peligro.md).
-- **Ver también:** [ASIL](../a/asil.md), [Cobertura de diagnóstico](../c/cobertura-de-diagnostico.md), [Descomposición](../d/descomposicion.md), [Fallo latente](../f/fallo-latente.md), [FIT](../f/fit.md), [QM](../q/qm.md).
+- **Ver también:** [Requisito](../r/requisito.md), [ASIL](../a/asil.md), [Cobertura de diagnóstico](../c/cobertura-de-diagnostico.md), [Descomposición](../d/descomposicion.md), [Fallo latente](../f/fallo-latente.md), [FIT](../f/fit.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

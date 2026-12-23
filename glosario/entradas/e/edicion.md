@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Versión](../v/version.md), [Autocompletado](../a/autocompletado.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición asistida](./edicion-asistida.md), [Especificación](./especificacion.md), [Generación](../g/generacion.md).
+- **Ver también:** [Versión](../v/version.md), [Autocompletado](../a/autocompletado.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición asistida](./edicion-asistida.md), [Especificación](./especificacion.md), [Estándar](./estandar.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

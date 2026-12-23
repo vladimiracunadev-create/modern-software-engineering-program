@@ -1,6 +1,6 @@
 # Artefacto inmutable
 
-[↑ Glosario](../../README.md) · [← Artefacto e instalación](./artefacto-e-instalacion.md) · [Aserción →](./asercion.md)
+[↑ Glosario](../../README.md) · [← Artefacto e instalación](./artefacto-e-instalacion.md) · [AS-IS →](./as-is.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Artefacto e instalación](./artefacto-e-instalacion.md) · [Aserción →](./asercion.md)
+[↑ Glosario](../../README.md) · [← Artefacto e instalación](./artefacto-e-instalacion.md) · [AS-IS →](./as-is.md)

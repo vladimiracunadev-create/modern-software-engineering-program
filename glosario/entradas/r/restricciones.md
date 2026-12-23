@@ -39,7 +39,7 @@ Una restricción no es eterna: su coste de levantarla puede ser aceptable si el 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-006](../../../classes/part-00-ingenieria-de-software-como-profesion/se-006-evidencia-incertidumbre-y-pensamiento-critico-en-ingenieria/README.md), [SE-007](../../../classes/part-00-ingenieria-de-software-como-profesion/se-007-calidad-interna-externa-y-calidad-en-uso/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](../c/condicion.md), [Atributos de calidad](../a/atributos-de-calidad.md), [Compromisos entre atributos](../c/compromisos-entre-atributos.md), [Contingencia](../c/contingencia.md), [Escenario de calidad](../e/escenario-de-calidad.md), [Exposición](../e/exposicion.md).
+- **Ver también:** [Condición](../c/condicion.md), [Requisito](./requisito.md), [Atributos de calidad](../a/atributos-de-calidad.md), [Compromisos entre atributos](../c/compromisos-entre-atributos.md), [Contingencia](../c/contingencia.md), [Escenario de calidad](../e/escenario-de-calidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -50,7 +50,7 @@ Una restricción no es eterna: su coste de levantarla puede ser aceptable si el 
 - [SE-147 — Atributos de calidad y restricciones](../../../classes/part-12-ingenieria-de-requisitos/se-147-atributos-de-calidad-y-restricciones/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 - [SE-325 — Drivers, restricciones y atributos de arquitectura](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md) — [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md), Arquitectura de software y dominio.
 
-**También se usa en** (116 clases más lo mencionan; las que más):
+**También se usa en** (117 clases más lo mencionan; las que más):
 
 [SE-352](../../../classes/part-29-datos-persistencia-y-recuperacion/se-352-restricciones-invariantes-y-consistencia/README.md), [SE-111](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/se-111-resolucion-de-dependencias-y-lockfiles/README.md), [SE-246](../../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-246-idempotencia-reintentos-y-deduplicacion/README.md), [SE-591](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/se-591-orquestador-trabajadores-y-evaluador-optimizador/README.md), [SE-348](../../../classes/part-28-estilos-arquitectonicos/se-348-proyecto-decision-arquitectonica-defendida-con-adr/README.md), [SE-078](../../../classes/part-06-paradigmas-de-programacion/se-078-programacion-logica-y-resolucion/README.md), [SE-560](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/README.md), [SE-049](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-049-descomposicion-abstraccion-y-reconocimiento-de-patrones/README.md).
 

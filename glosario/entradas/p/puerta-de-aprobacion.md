@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-534](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-534-gestion-de-riesgos-y-decisiones-ejecutivas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Crédito de nivel de servicio](../c/credito-de-nivel-de-servicio.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Evaluación ponderada](../e/evaluacion-ponderada.md), [Plan de salida](./plan-de-salida.md).
+- **Ver también:** [Requisito](../r/requisito.md), [Crédito de nivel de servicio](../c/credito-de-nivel-de-servicio.md), [Disponibilidad compuesta](../d/disponibilidad-compuesta.md), [Evaluación ponderada](../e/evaluacion-ponderada.md), [Plan de salida](./plan-de-salida.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

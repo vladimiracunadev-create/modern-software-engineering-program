@@ -1,6 +1,6 @@
 # Evento de telemetría
 
-[↑ Glosario](../../README.md) · [← Evento de dominio](./evento-de-dominio.md) · [Evento de uso →](./evento-de-uso.md)
+[↑ Glosario](../../README.md) · [← Evento de dominio](./evento-de-dominio.md) · [Evento de temporizador →](./evento-de-temporizador.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 11](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evento de dominio](./evento-de-dominio.md) · [Evento de uso →](./evento-de-uso.md)
+[↑ Glosario](../../README.md) · [← Evento de dominio](./evento-de-dominio.md) · [Evento de temporizador →](./evento-de-temporizador.md)

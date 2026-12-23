@@ -1,6 +1,6 @@
 # Una variable por experimento
 
-[↑ Glosario](../../README.md) · [← Umbral de adopción](./umbral-de-adopcion.md) · [Unidad entera →](./unidad-entera.md)
+[↑ Glosario](../../README.md) · [← UML](./uml.md) · [Unidad entera →](./unidad-entera.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Umbral de adopción](./umbral-de-adopcion.md) · [Unidad entera →](./unidad-entera.md)
+[↑ Glosario](../../README.md) · [← UML](./uml.md) · [Unidad entera →](./unidad-entera.md)

@@ -6,43 +6,48 @@
 
 ## Definición
 
-Elemento con responsabilidades e interfaces delimitadas.
+Parte interna de un contenedor con una responsabilidad.
 
-Definición de trabajo de [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md).
+Definición de trabajo de [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md): Elemento con responsabilidades e interfaces delimitadas.
 
 ## Por qué importa
 
-Su importancia se desarrolla en las clases enlazadas en «Dónde se enseña».
+La clase donde se define, [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md), existe con este propósito: la clase existe para que puedas dibujar una arquitectura de modo que otra persona la lea sin que se la expliques, y para que sepas qué aporta cada lenguaje.
 
 ## Cómo funciona
 
-Según [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md):
+Según [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md):
 
-Un **sistema** es un conjunto de elementos relacionados que coopera para producir una capacidad. Sus propiedades no se deducen sumando propiedades aisladas. Una base de datos rápida, una interfaz accesible y un equipo atento pueden formar un sistema lento si la aprobación manual acumula trabajo sin señal de capacidad. Ese retraso es **emergente**: aparece por la relación entre tasa de entrada, reglas, cola y autoridad, no por un único componente defectuoso.
+Abre un contenedor en sus partes internas (controladores, servicios, repositorios). Se dibuja solo cuando alguien lo necesita: no por rutina. El caso modela un componente, el controlador de expedientes, para mostrar la regla de que una persona no llega a un componente sin pasar por su contenedor.
+
+Según [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md):
+
+Los nueve hallazgos del modelo defectuoso son: base de datos sin tecnología (R5), cola de eventos fuera de un sistema (R6), un «contenedor Docker de nginx» (R9), relación web-API sin protocolo (R2), relación API-base sin descripción (R1), una persona que llega a un componente (R4), una relación con un extremo que no existe (R3) y dos elementos sin ninguna relación (R8, dos veces). El modelo corregido tiene 7 relaciones en el nivel de contenedores.
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md):
+Ejemplo de [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) (sección «Ejemplo profesional»):
 
-En matrícula, «cupos disponibles» proviene de un legado que actualiza cada quince minutos. Mostrarlo como tiempo real genera decisiones erróneas. Las opciones son ocultarlo, declarar antigüedad o crear reserva transaccional. Si el equipo controla solo visualización, explicita la dependencia; si posee el flujo, diseña consistencia y recuperación.
+Los nueve hallazgos del modelo defectuoso son: base de datos sin tecnología (R5), cola de eventos fuera de un sistema (R6), un «contenedor Docker de nginx» (R9), relación web-API sin protocolo (R2), relación API-base sin descripción (R1), una persona que llega a un componente (R4), una relación con un extremo que no existe (R3) y dos elementos sin ninguna relación (R8, dos veces). El modelo corregido tiene 7 relaciones en el nivel de contenedores.
 
 ## Errores y confusiones comunes
 
-Ningún error de las clases nombra este término; estos son los errores frecuentes del tema donde se enseña ([SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md)) son:
-
-- **el mapa contiene solo servicios y bases de datos** — causa: se confundió sistema con arquitectura técnica. Corrección: añade personas, reglas, datos, decisiones y el resultado que conecta los elementos.
-- **la frontera coincide exactamente con el organigrama** — causa: se modeló autoridad formal, no causalidad. Corrección: sigue una solicitud real y mueve la frontera según la pregunta que necesitas responder.
+Las clases no registran errores específicos de este término.
 
 ## Límites y cuándo no aplica
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- Ese retraso es **emergente**: aparece por la relación entre tasa de entrada, reglas, cola y autoridad, no por un único componente defectuoso. ([SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md))
+- El caso modela un componente, el controlador de expedientes, para mostrar la regla de que una persona no llega a un componente sin pasar por su contenedor. ([SE-617](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md))
 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Interfaz](../i/interfaz.md), [Responsabilidad](../r/responsabilidad.md), [Capacidad](./capacidad.md), [Entorno](../e/entorno.md), [Frontera](../f/frontera.md), [Stakeholder](../s/stakeholder.md).
+- **Ver también:** [Contenedor](./contenedor.md), [Interfaz](../i/interfaz.md), [Responsabilidad](../r/responsabilidad.md), [Capacidad](./capacidad.md), [Diagrama de estados](../d/diagrama-de-estados.md), [Diagrama de secuencia](../d/diagrama-de-secuencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -50,8 +55,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-001 — Software, sistemas y productos: fronteras de la disciplina](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
+- [SE-617 — C4 y UML: del contexto al despliegue](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (187 clases más lo mencionan; las que más):
+**También se usa en** (191 clases más lo mencionan; las que más):
 
 [SE-421](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-421-calidad-por-riesgo-y-proposito-de-las-pruebas/README.md), [SE-278](../../../classes/part-23-runtimes-y-plataformas-modernas/se-278-webassembly-en-servidor-y-borde-component-model/README.md), [SE-432](../../../classes/part-35-estrategia-y-tecnicas-de-prueba/se-432-proyecto-estrategia-ejecutable-por-riesgo/README.md), [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md), [SE-472](../../../classes/part-39-build-release-y-cadena-de-suministro/se-472-sbom-procedencia-y-atestaciones/README.md), [SE-326](../../../classes/part-27-arquitectura-de-software-y-dominio/se-326-vistas-logica-runtime-datos-y-despliegue/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md).
 

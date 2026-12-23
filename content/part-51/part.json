@@ -1,0 +1,172 @@
+{
+  "sources": [
+    "ISO-25010-2023",
+    "IEEE-SWEBOK-4A",
+    "EA-TOGAF",
+    "EA-ARCHIMATE",
+    "EA-BPMN",
+    "EA-DMN",
+    "EA-UML",
+    "EA-ISO-42010",
+    "EA-KRUCHTEN-41",
+    "EA-ATAM",
+    "EA-ZACHMAN",
+    "EA-FEAF",
+    "EA-C4",
+    "EA-ADR",
+    "EA-NYGARD-ADR"
+  ],
+  "extra_sources": [
+    {
+      "id": "EA-TOGAF",
+      "title": "The TOGAF Standard, 10th Edition",
+      "authority": "The Open Group",
+      "url": "https://pubs.opengroup.org/togaf-standard/",
+      "status": "stable",
+      "used_for": [
+        "adm",
+        "building-blocks",
+        "architecture-repository",
+        "governance"
+      ]
+    },
+    {
+      "id": "EA-ARCHIMATE",
+      "title": "ArchiMate 3.2 Specification",
+      "authority": "The Open Group",
+      "url": "https://pubs.opengroup.org/architecture/archimate3-doc/",
+      "status": "stable",
+      "used_for": [
+        "archimate",
+        "relationships",
+        "layers"
+      ]
+    },
+    {
+      "id": "EA-BPMN",
+      "title": "Business Process Model and Notation (BPMN) 2.0.2",
+      "authority": "Object Management Group",
+      "url": "https://www.omg.org/spec/BPMN/2.0.2/",
+      "status": "stable",
+      "used_for": [
+        "bpmn",
+        "process-modeling"
+      ]
+    },
+    {
+      "id": "EA-DMN",
+      "title": "Decision Model and Notation (DMN)",
+      "authority": "Object Management Group",
+      "url": "https://www.omg.org/spec/DMN/",
+      "status": "stable",
+      "used_for": [
+        "dmn",
+        "decision-tables",
+        "hit-policy"
+      ]
+    },
+    {
+      "id": "EA-UML",
+      "title": "Unified Modeling Language (UML) 2.5.1",
+      "authority": "Object Management Group",
+      "url": "https://www.omg.org/spec/UML/2.5.1/",
+      "status": "stable",
+      "used_for": [
+        "uml",
+        "diagrams"
+      ]
+    },
+    {
+      "id": "EA-ISO-42010",
+      "title": "ISO/IEC/IEEE 42010:2022 Software, systems and enterprise — Architecture description",
+      "authority": "ISO/IEC/IEEE",
+      "url": "https://www.iso.org/standard/74393.html",
+      "status": "stable",
+      "used_for": [
+        "viewpoints",
+        "stakeholders",
+        "concerns",
+        "architecture-description"
+      ]
+    },
+    {
+      "id": "EA-KRUCHTEN-41",
+      "title": "Kruchten, «The 4+1 View Model of Architecture», IEEE Software 12(6), 1995",
+      "authority": "IEEE Software",
+      "url": "https://doi.org/10.1109/52.469759",
+      "status": "stable",
+      "used_for": [
+        "4+1",
+        "views"
+      ]
+    },
+    {
+      "id": "EA-ATAM",
+      "title": "The Architecture Tradeoff Analysis Method",
+      "authority": "Software Engineering Institute, Carnegie Mellon University",
+      "url": "https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/",
+      "status": "stable",
+      "used_for": [
+        "atam",
+        "utility-tree",
+        "tradeoffs"
+      ]
+    },
+    {
+      "id": "EA-ZACHMAN",
+      "title": "Zachman, «A framework for information systems architecture», IBM Systems Journal 26(3), 1987",
+      "authority": "IBM Systems Journal",
+      "url": "https://doi.org/10.1147/sj.263.0276",
+      "status": "stable",
+      "used_for": [
+        "zachman",
+        "classification"
+      ]
+    },
+    {
+      "id": "EA-FEAF",
+      "title": "Federal Enterprise Architecture Framework Version 2 (archivo de la Oficina de Administración y Presupuesto de EE. UU.)",
+      "authority": "OMB, archivo de la Casa Blanca",
+      "url": "https://trumpwhitehouse.archives.gov/omb/management/egov",
+      "status": "stable",
+      "used_for": [
+        "feaf",
+        "reference-models"
+      ]
+    },
+    {
+      "id": "EA-C4",
+      "title": "The C4 model for visualising software architecture",
+      "authority": "Simon Brown",
+      "url": "https://c4model.com/",
+      "status": "stable",
+      "used_for": [
+        "c4",
+        "containers",
+        "components"
+      ]
+    },
+    {
+      "id": "EA-ADR",
+      "title": "Architectural Decision Records",
+      "authority": "adr.github.io",
+      "url": "https://adr.github.io/",
+      "status": "stable",
+      "used_for": [
+        "adr",
+        "decisions"
+      ]
+    },
+    {
+      "id": "EA-NYGARD-ADR",
+      "title": "Nygard, «Documenting Architecture Decisions»",
+      "authority": "Cognitect",
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+      "status": "stable",
+      "used_for": [
+        "adr",
+        "decisions"
+      ]
+    }
+  ]
+}

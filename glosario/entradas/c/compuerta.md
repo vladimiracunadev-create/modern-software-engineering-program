@@ -47,7 +47,7 @@ En el experimento de [SE-583](../../../classes/part-48-harness-y-agentic-enginee
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-482](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-482-pipelines-jobs-matrices-y-caches/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Comprobación automática](./comprobacion-automatica.md), [Resultado](../r/resultado.md), [Ancla externa](../a/ancla-externa.md), [Bitácora encadenada](../b/bitacora-encadenada.md), [Criterio de aceptación](./criterio-de-aceptacion.md), [Exhaustividad](../e/exhaustividad.md).
+- **Ver también:** [Comprobación automática](./comprobacion-automatica.md), [Condición](./condicion.md), [Flujo](../f/flujo.md), [Resultado](../r/resultado.md), [Ancla externa](../a/ancla-externa.md), [Bitácora encadenada](../b/bitacora-encadenada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -58,6 +58,7 @@ En el experimento de [SE-583](../../../classes/part-48-harness-y-agentic-enginee
 - [SE-564 — Proyecto: cambio real con trazabilidad y revisión humana](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-564-proyecto-cambio-real-con-trazabilidad-y-revision-humana/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
 - [SE-578 — Instrucciones de repositorio y cumplimiento determinista](../../../classes/part-48-harness-y-agentic-engineering/se-578-instrucciones-de-repositorio-y-cumplimiento-determinista/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
 - [SE-583 — Verificación, gates y menú único de validación](../../../classes/part-48-harness-y-agentic-engineering/se-583-verificacion-gates-y-menu-unico-de-validacion/README.md) — [Parte 48](../../../classes/part-48-harness-y-agentic-engineering/README.md), Harness y agentic engineering.
+- [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (25 clases más lo mencionan; las que más):
 

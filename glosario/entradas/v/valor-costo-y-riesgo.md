@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-149](../../../classes/part-12-ingenieria-de-requisitos/se-149-criterios-de-aceptacion-y-ejemplos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Incertidumbre](../i/incertidumbre.md), [Sobre](../s/sobre.md), [Decisión colectiva](../d/decision-colectiva.md), [Dependencia](../d/dependencia.md), [MoSCoW](../m/moscow.md), [Negociación por intereses](../n/negociacion-por-intereses.md).
+- **Ver también:** [Incertidumbre](../i/incertidumbre.md), [Requisito](../r/requisito.md), [Sobre](../s/sobre.md), [Decisión colectiva](../d/decision-colectiva.md), [Dependencia](../d/dependencia.md), [MoSCoW](../m/moscow.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

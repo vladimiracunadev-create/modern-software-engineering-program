@@ -1,6 +1,6 @@
 # Matriz de pruebas
 
-[↑ Glosario](../../README.md) · [← Matriz de decisión](./matriz-de-decision.md) · [Matriz de soporte →](./matriz-de-soporte.md)
+[↑ Glosario](../../README.md) · [← Matriz de decisión ponderada](./matriz-de-decision-ponderada.md) · [Matriz de soporte →](./matriz-de-soporte.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md)
 
@@ -73,4 +73,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Matriz de decisión](./matriz-de-decision.md) · [Matriz de soporte →](./matriz-de-soporte.md)
+[↑ Glosario](../../README.md) · [← Matriz de decisión ponderada](./matriz-de-decision-ponderada.md) · [Matriz de soporte →](./matriz-de-soporte.md)

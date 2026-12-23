@@ -41,7 +41,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Estado actual](../e/estado-actual.md), [Estado](../e/estado.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Informativo](../i/informativo.md).
+- **Ver también:** [Estado actual](../e/estado-actual.md), [Estado](../e/estado.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Estándar](../e/estandar.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

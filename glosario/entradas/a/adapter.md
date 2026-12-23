@@ -1,6 +1,6 @@
 # Adapter
 
-[↑ Glosario](../../README.md) · [← Adaptador de compatibilidad](./adaptador-de-compatibilidad.md) · [Adopción →](./adopcion.md)
+[↑ Glosario](../../README.md) · [← Adaptador de compatibilidad](./adaptador-de-compatibilidad.md) · [ADM →](./adm.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 26](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md)
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Adaptador de compatibilidad](./adaptador-de-compatibilidad.md) · [Adopción →](./adopcion.md)
+[↑ Glosario](../../README.md) · [← Adaptador de compatibilidad](./adaptador-de-compatibilidad.md) · [ADM →](./adm.md)

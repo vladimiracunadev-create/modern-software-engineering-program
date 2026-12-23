@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← M](m.md) · [O →](o.md)
 
-35 entradas que empiezan por N.
+36 entradas que empiezan por N.
 
 - [N+1](../entradas/n/n-mas-1.md) — sigla · troncal · [SE-243](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-243-rpc-graphql-y-seleccion-de-interfaz/README.md). El N+1 es el patrón en que una lista de N elementos genera N consultas adicionales además de la inicial: una consulta que trae las filas y una…
 - [Namespace](../entradas/n/namespace.md) — concepto · apoyo · [SE-034](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-034-virtualizacion-wsl-y-aislamiento-local/README.md). Mecanismo que proporciona a procesos una vista aislada de un recurso del kernel.
@@ -33,6 +33,7 @@
 - [Normalización Unicode](../entradas/n/normalizacion-unicode.md) — concepto · troncal · [SE-177](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-177-internacionalizacion-localizacion-y-formatos-culturales/README.md). La normalización Unicode transforma una cadena a una forma canónica para que secuencias equivalentes se comparen como iguales ([SE-233](../../classes/part-19-web-frontend-y-aplicaciones-progresivas/se-233-formularios-validacion-y-experiencia-de-error/README.md), [SE-177](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-177-internacionalizacion-localizacion-y-formatos-culturales/README.md), [SE-221](../../classes/part-18-cli-tui-servicios-y-automatizacion/se-221-tui-terminales-y-accesibilidad/README.md), [SE-441](../../classes/part-36-calidad-rendimiento-y-resiliencia/se-441-compatibilidad-portabilidad-e-interoperabilidad/README.md)). Unicode permite representar un mismo carácter…
 - [Normalizar](../entradas/n/normalizar.md) — concepto · apoyo · [SE-469](../../classes/part-39-build-release-y-cadena-de-suministro/se-469-build-reproducible-y-hermetico/README.md). Fijar o eliminar toda información del entorno (hora, orden, ruta, usuario) que el formato incrusta.
 - [Normativo](../entradas/n/normativo.md) — concepto · apoyo · [SE-010](../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md). Parte que establece requisitos dentro del alcance.
+- [Notación](../entradas/n/notacion.md) — concepto · apoyo · [SE-616](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md). Lenguaje, gráfico o textual, para expresar un modelo.
 - [Notebook y grafo oculto](../entradas/n/notebook-y-grafo-oculto.md) — concepto · apoyo · [SE-101](../../classes/part-08-entornos-herramientas-y-depuracion/se-101-repl-notebooks-y-desarrollo-exploratorio/README.md). Visualmente las celdas tienen orden, pero pueden ejecutarse en otra secuencia.
 - [Nube híbrida](../entradas/n/nube-hibrida.md) — concepto · apoyo · [SE-405](../../classes/part-33-cloud-plataforma-e-infraestructura/se-405-multi-cloud-hibrido-y-portabilidad-real/README.md). Combinación de una instalación propia con servicios de nube que operan de forma coordinada.
 - [Núcleo](../entradas/n/nucleo.md) — concepto · apoyo · [SE-030](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-030-powershell-bash-y-portabilidad-de-scripts/README.md). Reglas de interpretación independientes de comandos locales.

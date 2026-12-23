@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-013](../../../classes/part-01-computadores-y-representacion-de-informacion/se-013-arquitectura-basica-de-un-computador-moderno/README.md), [SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md), [SE-023](../../../classes/part-01-computadores-y-representacion-de-informacion/se-023-taller-observar-un-programa-desde-el-codigo-hasta-la-maquina/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Amenaza a validez](../a/amenaza-a-validez.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Procedencia](../p/procedencia.md), [Variable independiente](../v/variable-independiente.md), [Variable respuesta](../v/variable-respuesta.md).
+- **Ver también:** [Método](../m/metodo.md), [Amenaza a validez](../a/amenaza-a-validez.md), [Control](../c/control.md), [Evidencia](../e/evidencia.md), [Procedencia](../p/procedencia.md), [Variable independiente](../v/variable-independiente.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

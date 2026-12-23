@@ -1,6 +1,6 @@
 # Repositorio de paquetes
 
-[↑ Glosario](../../README.md) · [← Reposición](./reposicion.md) · [Repository →](./repository.md)
+[↑ Glosario](../../README.md) · [← Repositorio de arquitectura](./repositorio-de-arquitectura.md) · [Repository →](./repository.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 02](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Reposición](./reposicion.md) · [Repository →](./repository.md)
+[↑ Glosario](../../README.md) · [← Repositorio de arquitectura](./repositorio-de-arquitectura.md) · [Repository →](./repository.md)

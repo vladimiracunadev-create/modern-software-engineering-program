@@ -1,6 +1,6 @@
 # Punto de sensibilidad
 
-[↑ Glosario](../../README.md) · [← Punto de no retorno](./punto-de-no-retorno.md) · [Puntuación de Brier →](./puntuacion-de-brier.md)
+[↑ Glosario](../../README.md) · [← Punto de no retorno](./punto-de-no-retorno.md) · [Punto de vista →](./punto-de-vista.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 27](../../../classes/part-27-arquitectura-de-software-y-dominio/README.md)
 
@@ -49,6 +49,10 @@ La cifra de 26 depende de todos los supuestos del modelo de la clase (pesos, coo
 - [SE-337 — Estilos como respuestas a fuerzas de calidad](../../../classes/part-28-estilos-arquitectonicos/se-337-estilos-como-respuestas-a-fuerzas-de-calidad/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
 - [SE-347 — Taller: seleccionar un estilo con escenarios de calidad](../../../classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
 
+**También se usa en** (1 clases más lo mencionan; las que más):
+
+[SE-616](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md).
+
 ## Sinónimos y traducción
 
 El programa no registra sinónimos ni traducciones distintas de la forma del título.
@@ -65,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Punto de no retorno](./punto-de-no-retorno.md) · [Puntuación de Brier →](./puntuacion-de-brier.md)
+[↑ Glosario](../../README.md) · [← Punto de no retorno](./punto-de-no-retorno.md) · [Punto de vista →](./punto-de-vista.md)

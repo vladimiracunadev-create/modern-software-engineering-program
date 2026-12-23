@@ -48,7 +48,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-041](../../../classes/part-03-redes-internet-y-protocolos/se-041-dns-nombres-resolucion-y-fallos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Solo lectura](../s/solo-lectura.md), [Estado](../e/estado.md), [Semántica](../s/semantica.md), [Actualización perdida](../a/actualizacion-perdida.md), [Alcance](../a/alcance.md), [Colección](../c/coleccion.md).
+- **Ver también:** [Solo lectura](../s/solo-lectura.md), [Estado](../e/estado.md), [Método](./metodo.md), [Semántica](../s/semantica.md), [Actualización perdida](../a/actualizacion-perdida.md), [Alcance](../a/alcance.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

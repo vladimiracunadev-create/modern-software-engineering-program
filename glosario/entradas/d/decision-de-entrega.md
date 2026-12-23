@@ -1,6 +1,6 @@
 # Decisión de entrega
 
-[↑ Glosario](../../README.md) · [← Decisión con rangos](./decision-con-rangos.md) · [Decisión declarada →](./decision-declarada.md)
+[↑ Glosario](../../README.md) · [← Decisión de arquitectura](./decision-de-arquitectura.md) · [Decisión declarada →](./decision-declarada.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -74,4 +74,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Decisión con rangos](./decision-con-rangos.md) · [Decisión declarada →](./decision-declarada.md)
+[↑ Glosario](../../README.md) · [← Decisión de arquitectura](./decision-de-arquitectura.md) · [Decisión declarada →](./decision-declarada.md)

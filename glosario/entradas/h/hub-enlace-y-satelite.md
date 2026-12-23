@@ -1,6 +1,6 @@
 # Hub, enlace y satélite
 
-[↑ Glosario](../../README.md) · [← Hot path](./hot-path.md) · [Hueco de contenido →](./hueco-de-contenido.md)
+[↑ Glosario](../../README.md) · [← Hot path](./hot-path.md) · [Hueco →](./hueco.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Hot path](./hot-path.md) · [Hueco de contenido →](./hueco-de-contenido.md)
+[↑ Glosario](../../README.md) · [← Hot path](./hot-path.md) · [Hueco →](./hueco.md)

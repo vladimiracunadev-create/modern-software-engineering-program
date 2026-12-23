@@ -746,6 +746,20 @@ PARTS = [
         "Taller: degradar y recuperar un modelo",
         "Proyecto: sistema de ML operable con evidencia",
     ]),
+    ("51", "E", "Arquitectura empresarial y de soluciones", "suite", [
+        "Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades",
+        "Estrategia, capacidades y cadena de valor",
+        "TOGAF: ADM, repositorio, bloques de arquitectura y contratos",
+        "Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM",
+        "C4 y UML: del contexto al despliegue",
+        "BPMN y DMN: procesos y decisiones ejecutables",
+        "ArchiMate y la comparación de notaciones",
+        "AS-IS, TO-BE, brechas y arquitecturas de transición",
+        "Decisión arquitectónica: matriz ponderada, sensibilidad y ADR",
+        "Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar",
+        "Taller: evaluar una institución de punta a punta",
+        "Proyecto: dossier de arquitectura empresarial trazable",
+    ]),
 ]
 
 
@@ -756,7 +770,7 @@ def slugify(value: str) -> str:
 
 
 def build_full_plan() -> list[dict]:
-    """Las 51 partes del alcance planificado (ADR-007), con numeración secuencial fija."""
+    """Las 52 partes del alcance planificado (ADR-007), con numeración secuencial fija."""
     stage_names = dict(STAGES)
     lesson_number = 1
     parts = []
@@ -790,9 +804,9 @@ def build_full_plan() -> list[dict]:
             "lessons": lessons,
         })
     if [part["id"] for part in parts] != [f"{n:02d}" for n in range(state.PLANNED_PART_COUNT)]:
-        raise ValueError("The blueprint must define parts 00 through 50 in order")
+        raise ValueError("The blueprint must define parts 00 through 51 in order")
     if lesson_number - 1 != state.PLANNED_CLASS_COUNT:
-        raise ValueError("The blueprint must define exactly 612 classes")
+        raise ValueError("The blueprint must define exactly 624 classes")
     return parts
 
 

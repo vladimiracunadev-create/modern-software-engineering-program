@@ -9,12 +9,12 @@
 
 ## About publicado
 
-> 🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 612 clases desarrolladas en 51 partes, 47 rutas por rol, 32 casos de estudio y un glosario de 2743 conceptos · PDF y apps Windows/Android, práctica reproducible, figuras y fuentes verificadas · Python + Pages
+> 🧭 Currículo abierto en español para aprender ingeniería de software de los fundamentos a la operación, la arquitectura y la IA con agentes · 624 clases desarrolladas en 52 partes, 47 rutas por rol, 32 casos de estudio y un glosario de 2793 conceptos · PDF y apps Windows/Android, práctica reproducible, figuras y fuentes verificadas · Python + Pages
 
 Reglas del texto:
 
 - no repite el nombre del repositorio, que GitHub ya muestra encima de la descripción;
-- cada cifra aparece una sola vez (aquí, «612 clases desarrolladas»; el resto va en el README y en `STATUS.md`);
+- cada cifra aparece una sola vez (aquí, «624 clases desarrolladas»; el resto va en el README y en `STATUS.md`);
 - las cifras (clases, partes, rutas por rol y casos de estudio) salen del repositorio y las comprueba
   `tests/test_about.py` contra `catalog.json`, `roles/` y `casos/`; también comprueba el límite de 350
   caracteres de GitHub y que este documento cite el texto exacto;

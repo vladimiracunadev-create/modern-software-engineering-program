@@ -10,6 +10,10 @@ Escala escrita que mide el impacto de un hallazgo sobre la capacidad de completa
 
 Definición de trabajo de [SE-179 — Taller: auditar y reparar un flujo excluyente](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-179-taller-auditar-y-reparar-un-flujo-excluyente/README.md).
 
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-623 — Taller: evaluar una institución de punta a punta](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/README.md): Puntaje de ordenamiento que sigue una regla declarada.
+
 ## Por qué importa
 
 En [SE-179 — Taller: auditar y reparar un flujo excluyente](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-179-taller-auditar-y-reparar-un-flujo-excluyente/README.md), el tema «Hallazgos con criterio, gravedad y evidencia» importa porque convierte una observación en algo que se pueda arreglar y comprobar.
@@ -46,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-173](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-173-accesibilidad-perceptible-operable-y-comprensible/README.md), [SE-178](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-178-investigacion-de-usabilidad-y-medicion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Capacidad](../c/capacidad.md), [Hallazgo](../h/hallazgo.md), [Impacto](../i/impacto.md), [Sobre](../s/sobre.md), [Alcance de la auditoría](../a/alcance-de-la-auditoria.md), [Mutación](../m/mutacion.md).
+- **Ver también:** [Capacidad](../c/capacidad.md), [Hallazgo](../h/hallazgo.md), [Impacto](../i/impacto.md), [Regla](../r/regla.md), [Alcance](../a/alcance.md), [Alcance de la auditoría](../a/alcance-de-la-auditoria.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -54,6 +58,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-179 — Taller: auditar y reparar un flujo excluyente](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-179-taller-auditar-y-reparar-un-flujo-excluyente/README.md) — [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md), Experiencia, accesibilidad e internacionalización.
+- [SE-623 — Taller: evaluar una institución de punta a punta](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (21 clases más lo mencionan; las que más):
 

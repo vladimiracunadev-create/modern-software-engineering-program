@@ -1,6 +1,6 @@
 # Diagrama como código
 
-[↑ Glosario](../../README.md) · [← Diagrama](./diagrama.md) · [Diario de pasos →](./diario-de-pasos.md)
+[↑ Glosario](../../README.md) · [← Diagrama](./diagrama.md) · [Diagrama de estados →](./diagrama-de-estados.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 17](../../../classes/part-17-documentacion-y-conocimiento-tecnico/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Diagrama](./diagrama.md) · [Diario de pasos →](./diario-de-pasos.md)
+[↑ Glosario](../../README.md) · [← Diagrama](./diagrama.md) · [Diagrama de estados →](./diagrama-de-estados.md)

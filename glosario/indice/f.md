@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← E](e.md) · [G →](g.md)
 
-118 entradas que empiezan por F.
+119 entradas que empiezan por F.
 
 - [Fabricación pura](../entradas/f/fabricacion-pura.md) — concepto · apoyo · [SE-317](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-317-grasp-y-asignacion-de-responsabilidades/README.md). Pieza sin correspondencia con el dominio creada para sostener cohesión o bajo acoplamiento.
 - [Facade](../entradas/f/facade.md) — concepto · apoyo · [SE-315](../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-315-gof-estructurales-adapter-decorator-facade-proxy-y-composite/README.md). Interfaz simplificada a un subsistema.
@@ -42,6 +42,7 @@
 - [Falta de progreso](../entradas/f/falta-de-progreso.md) — concepto · apoyo · [SE-581](../../classes/part-48-harness-y-agentic-engineering/se-581-loops-de-agentes-y-criterios-de-parada/README.md). Repetición del mismo resultado sin mejora observable.
 - [Familias de ordenamiento](../entradas/f/familias-de-ordenamiento.md) — concepto · troncal · [SE-090](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md). Las familias de ordenamiento son los grandes enfoques para ordenar una colección por comparaciones, que [SE-090](../../classes/part-07-estructuras-de-datos-y-algoritmos/se-090-busqueda-ordenamiento-y-seleccion/README.md) agrupa por sus garantías y compromisos: merge sort (ordenamiento por mezcla) garantiza…
 - [Fanout](../entradas/f/fanout.md) — concepto · apoyo · [SE-243](../../classes/part-20-backend-apis-y-procesamiento-asincrono/se-243-rpc-graphql-y-seleccion-de-interfaz/README.md). Número de elementos hijos que devuelve cada nivel de una consulta anidada.
+- [Fase](../entradas/f/fase.md) — concepto · apoyo · [SE-615](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md). Etapa del ciclo con entradas, pasos y salidas definidos.
 - [Fase reversible](../entradas/f/fase-reversible.md) — concepto · apoyo · [SE-528](../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-528-proyecto-migracion-incremental-reversible/README.md). Fase de una migración desde la cual se puede volver a la anterior sin perder datos.
 - [Fatiga de alarmas](../entradas/f/fatiga-de-alarmas.md) — concepto · apoyo · [SE-295](../../classes/part-24-software-especializado-y-dominios/se-295-salud-datos-sensibles-y-sistemas-regulados/README.md). Reducción de la respuesta a los avisos por exceso de avisos poco útiles.
 - [Fatiga de alertas](../entradas/f/fatiga-de-alertas.md) — concepto · apoyo · [SE-498](../../classes/part-41-observabilidad-sre-e-incidentes/se-498-alertas-accionables-y-fatiga/README.md). Disminución de la respuesta a las alertas por exceso o repetición.

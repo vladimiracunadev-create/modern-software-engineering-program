@@ -1,6 +1,6 @@
 # Estampida
 
-[↑ Glosario](../../README.md) · [← Estados e invariantes](./estados-e-invariantes.md) · [Estándar de codificación segura →](./estandar-de-codificacion-segura.md)
+[↑ Glosario](../../README.md) · [← Estados e invariantes](./estados-e-invariantes.md) · [Estándar →](./estandar.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 29](../../../classes/part-29-datos-persistencia-y-recuperacion/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Estados e invariantes](./estados-e-invariantes.md) · [Estándar de codificación segura →](./estandar-de-codificacion-segura.md)
+[↑ Glosario](../../README.md) · [← Estados e invariantes](./estados-e-invariantes.md) · [Estándar →](./estandar.md)

@@ -1,6 +1,6 @@
 # Costo de un experimento
 
-[↑ Glosario](../../README.md) · [← Costo de reversión](./costo-de-reversion.md) · [Costo del experimento →](./costo-del-experimento.md)
+[↑ Glosario](../../README.md) · [← Costo de salida](./costo-de-salida.md) · [Costo del experimento →](./costo-del-experimento.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 42](../../../classes/part-42-ingenieria-del-caos/README.md)
 
@@ -67,4 +67,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Costo de reversión](./costo-de-reversion.md) · [Costo del experimento →](./costo-del-experimento.md)
+[↑ Glosario](../../README.md) · [← Costo de salida](./costo-de-salida.md) · [Costo del experimento →](./costo-del-experimento.md)

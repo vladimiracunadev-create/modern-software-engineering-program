@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_glossary as bg  # noqa: E402
 import glossary_compose as gc  # noqa: E402
+import program_state as ps  # noqa: E402
 import glossary_data as data  # noqa: E402
 import validate_glossary  # noqa: E402
 
@@ -87,7 +88,7 @@ class Publication(unittest.TestCase):
 
     def test_glossary_does_not_change_program_counters(self) -> None:
         catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual((catalog["classes"], catalog["parts"]), (612, 51))
+        self.assertEqual((catalog["classes"], catalog["parts"]), (ps.PLANNED_CLASS_COUNT, ps.PLANNED_PART_COUNT))
 
     def test_cases_mapping_points_to_real_cases(self) -> None:
         from cases_data import CASES

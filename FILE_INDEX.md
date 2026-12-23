@@ -15,10 +15,10 @@
 | Auditoría e historia de licencias | `LICENSING_AUDIT.md`, `docs/LICENSING_HISTORY.md` | 2 documentos |
 | Arquitectura de automatización | `docs/WORKFLOW-ARCHITECTURE.md` | 4 workflows |
 | Validador de licencias | `scripts/validate_licensing.py` | 1 |
-| Índices de parte | `classes/part-*/README.md` | 51 |
-| Materiales de clase | `classes/part-*/se-*/README.md` | 612 |
-| Metadatos de clase | `classes/part-*/se-*/lesson.json` | 612 |
-| Fuentes por clase | `sources/class-sources.json` | 612 entradas |
+| Índices de parte | `classes/part-*/README.md` | 52 |
+| Materiales de clase | `classes/part-*/se-*/README.md` | 624 |
+| Metadatos de clase | `classes/part-*/se-*/lesson.json` | 624 |
+| Fuentes por clase | `sources/class-sources.json` | 624 entradas |
 | Fuentes verificadas de fase 3 | `sources/phase3.json` | 15 partes |
 | Contratos de actividad de fase 3 | `classes/part-*/se-*/activity.yaml` | 180 contratos |
 | Rúbricas de fase 3 | `classes/part-*/se-*/rubric.json` | 180 contratos |
@@ -27,11 +27,11 @@
 | Índice de laboratorios ejecutables | `labs/README.md` | 1 |
 | Laboratorio validado de la [Parte 01](./classes/part-01-computadores-y-representacion-de-informacion/README.md) | `labs/part-01-machine-observer/` | código, fixture, 6 pruebas y evidencia |
 | Laboratorio validado de la [Parte 02](./classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md) | `labs/part-02-cross-platform-diagnostic-kit/` | núcleo, 2 adaptadores, 10 pruebas y evidencia |
-| Páginas del sitio | `site/**/*.html` (sin `site/casos/`, `site/glosario/`, `site/legacy/` ni `site/404.html`) | 664 |
+| Páginas del sitio | `site/**/*.html` (sin `site/casos/`, `site/glosario/`, `site/legacy/` ni `site/404.html`) | 677 |
 | Anexos profesionales | `anexos/*.md`, `site/anexos/*.html` | 6 anexos y 1 portada |
 | Casos de estudio | `casos/GUIDE.md`, `casos/{exito,fallo}/*.md` | 1 guía, 2 páginas de grupo y 32 casos |
 | Páginas de casos | `site/casos/**/*.html` | 34 |
-| Glosario | `glosario/README.md`, `glosario/INVENTARIO.md`, `glosario/entradas/<letra>/*.md` | 2743 entradas |
-| Páginas del glosario | `site/glosario/**/*.html` | 2744 |
+| Glosario | `glosario/README.md`, `glosario/INVENTARIO.md`, `glosario/entradas/<letra>/*.md` | 2793 entradas |
+| Páginas del glosario | `site/glosario/**/*.html` | 2794 |
 
 Todos los conteos se validan contra `curriculum.yaml`.

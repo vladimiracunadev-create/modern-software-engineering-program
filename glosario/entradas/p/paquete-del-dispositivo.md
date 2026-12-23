@@ -1,6 +1,6 @@
 # Paquete del dispositivo
 
-[↑ Glosario](../../README.md) · [← Paquete de migración](./paquete-de-migracion.md) · [Paquete diagnóstico →](./paquete-diagnostico.md)
+[↑ Glosario](../../README.md) · [← Paquete de trabajo](./paquete-de-trabajo.md) · [Paquete diagnóstico →](./paquete-diagnostico.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 22](../../../classes/part-22-embedded-iot-y-tiempo-real/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Paquete de migración](./paquete-de-migracion.md) · [Paquete diagnóstico →](./paquete-diagnostico.md)
+[↑ Glosario](../../README.md) · [← Paquete de trabajo](./paquete-de-trabajo.md) · [Paquete diagnóstico →](./paquete-diagnostico.md)

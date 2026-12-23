@@ -43,7 +43,7 @@ Las cifras de [SE-272](../../../classes/part-22-embedded-iot-y-tiempo-real/se-27
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-013](../../../classes/part-01-computadores-y-representacion-de-informacion/se-013-arquitectura-basica-de-un-computador-moderno/README.md), [SE-022](../../../classes/part-01-computadores-y-representacion-de-informacion/se-022-rendimiento-consumo-energetico-y-limites-fisicos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](../c/condicion.md), [Repetición](./repeticion.md), [Resultado](./resultado.md), [Cambio mínimo](../c/cambio-minimo.md), [Estado inicial](../e/estado-inicial.md), [Fixture](../f/fixture.md).
+- **Ver también:** [Condición](../c/condicion.md), [Método](../m/metodo.md), [Repetición](./repeticion.md), [Resultado](./resultado.md), [Cambio mínimo](../c/cambio-minimo.md), [Estado inicial](../e/estado-inicial.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

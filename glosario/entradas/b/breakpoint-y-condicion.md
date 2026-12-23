@@ -1,6 +1,6 @@
 # Breakpoint y condición
 
-[↑ Glosario](../../README.md) · [← BPF_PROG_TEST_RUN](./bpf-prog-test-run.md) · [Brecha →](./brecha.md)
+[↑ Glosario](../../README.md) · [← BPMN](./bpmn.md) · [Brecha →](./brecha.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← BPF_PROG_TEST_RUN](./bpf-prog-test-run.md) · [Brecha →](./brecha.md)
+[↑ Glosario](../../README.md) · [← BPMN](./bpmn.md) · [Brecha →](./brecha.md)

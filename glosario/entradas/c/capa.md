@@ -2,13 +2,17 @@
 
 [↑ Glosario](../../README.md) · [← Caos de seguridad](./caos-de-seguridad.md) · [Capa anticorrupción →](./capa-anticorrupcion.md)
 
-> **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
+> **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md)
 
 ## Definición
 
 Agrupación conceptual de responsabilidades y servicios.
 
 Definición de trabajo de [SE-037 — Modelos OSI y TCP/IP como herramientas de diagnóstico](../../../classes/part-03-redes-internet-y-protocolos/se-037-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-619 — ArchiMate y la comparación de notaciones](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones/README.md): Conjunto de elementos del mismo tipo de abstracción (negocio, aplicación, tecnología).
 
 ## Por qué importa
 
@@ -45,7 +49,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-036](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-036-proyecto-kit-de-diagnostico-multiplataforma/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Agrupación](../a/agrupacion.md), [Responsabilidad](../r/responsabilidad.md), [Servicio](../s/servicio.md), [Alcance](../a/alcance.md), [Carga analítica](./carga-analitica.md), [Carga operacional](./carga-operacional.md).
+- **Ver también:** [Abstracción](../a/abstraccion.md), [Agrupación](../a/agrupacion.md), [Conjunto](./conjunto.md), [Responsabilidad](../r/responsabilidad.md), [Alcance](../a/alcance.md), [Carga analítica](./carga-analitica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -54,8 +58,9 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 - [SE-037 — Modelos OSI y TCP/IP como herramientas de diagnóstico](../../../classes/part-03-redes-internet-y-protocolos/se-037-modelos-osi-y-tcp-ip-como-herramientas-de-diagnostico/README.md) — [Parte 03](../../../classes/part-03-redes-internet-y-protocolos/README.md), Redes, Internet y protocolos.
 - [SE-361 — Del dato operacional al analítico](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-361-del-dato-operacional-al-analitico/README.md) — [Parte 30](../../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md), Ingeniería de datos y plataformas de datos.
+- [SE-619 — ArchiMate y la comparación de notaciones](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (156 clases más lo mencionan; las que más):
+**También se usa en** (158 clases más lo mencionan; las que más):
 
 [SE-397](../../../classes/part-33-cloud-plataforma-e-infraestructura/se-397-iaas-paas-saas-y-responsabilidad-compartida/README.md), [SE-282](../../../classes/part-23-runtimes-y-plataformas-modernas/se-282-contenedores-microvm-y-sandboxes/README.md), [SE-521](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-521-strangler-branch-by-abstraction-y-anticorruption/README.md), [SE-381](../../../classes/part-31-integracion-eventos-y-mensajeria/se-381-anti-corruption-layers-y-traduccion-de-modelos/README.md), [SE-554](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-554-prompting-instrucciones-y-criterios-de-salida/README.md), [SE-373](../../../classes/part-31-integracion-eventos-y-mensajeria/se-373-integracion-sincrona-y-asincrona/README.md), [SE-389](../../../classes/part-32-concurrencia-y-sistemas-distribuidos/se-389-fallos-parciales-y-modelos-de-red/README.md), [SE-328](../../../classes/part-27-arquitectura-de-software-y-dominio/se-328-capas-hexagonal-clean-y-ports-and-adapters/README.md).
 

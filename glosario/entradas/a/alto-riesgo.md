@@ -41,7 +41,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-152](../../../classes/part-12-ingenieria-de-requisitos/se-152-requisitos-regulatorios-de-datos-y-seguridad/README.md), [SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md), [SE-463](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-463-privacidad-por-diseno-y-minimizacion/README.md), [SE-466](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-466-cumplimiento-evidencia-y-limites-legales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Ficha del modelo](../f/ficha-del-modelo.md), [Registro de decisiones](../r/registro-de-decisiones.md), [Registro encadenado](../r/registro-encadenado.md), [Sistema de gestión de IA](../s/sistema-de-gestion-de-ia.md), [Sistema de IA](../s/sistema-de-ia.md), [Supervisión humana](../s/supervision-humana.md).
+- **Ver también:** [Requisito](../r/requisito.md), [Ficha del modelo](../f/ficha-del-modelo.md), [Registro de decisiones](../r/registro-de-decisiones.md), [Registro encadenado](../r/registro-encadenado.md), [Sistema de gestión de IA](../s/sistema-de-gestion-de-ia.md), [Sistema de IA](../s/sistema-de-ia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

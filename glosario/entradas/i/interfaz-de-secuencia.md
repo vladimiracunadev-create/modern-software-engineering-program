@@ -57,7 +57,7 @@ La secuencia preserva el orden, pero **no expresa por sí sola la disciplina LIF
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Interfaz](./interfaz.md), [Representación](../r/representacion.md), [Secuencia](../s/secuencia.md), [Arreglo contiguo y localidad](../a/arreglo-contiguo-y-localidad.md), [Estructuras enlazadas](../e/estructuras-enlazadas.md), [Lista dinámica y capacidad](../l/lista-dinamica-y-capacidad.md).
+- **Ver también:** [Interfaz](./interfaz.md), [Iteración](./iteracion.md), [Representación](../r/representacion.md), [Secuencia](../s/secuencia.md), [Arreglo contiguo y localidad](../a/arreglo-contiguo-y-localidad.md), [Estructuras enlazadas](../e/estructuras-enlazadas.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

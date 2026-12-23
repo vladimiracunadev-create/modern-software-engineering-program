@@ -150,6 +150,7 @@ README_FOCUS = {
     "48": "contexto, herramientas, bucles y recuperación",
     "49": "patrones de agentes, evaluación y límites",
     "50": "MLOps, ajuste fino, servicio, deriva y regulación de IA",
+    "51": "arquitectura empresarial: capacidades, TOGAF, notaciones, decisión y gobierno",
 }
 
 

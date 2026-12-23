@@ -41,7 +41,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-548](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-548-sdd-spec-first-spec-anchored-y-spec-as-source/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Evaluación](../e/evaluacion.md), [Falso pase](../f/falso-pase.md), [Falso rechazo](../f/falso-rechazo.md), [Pass@k y pass^k](../p/pass-k-y-pass-k.md), [Puerta de release](../p/puerta-de-release.md), [Repetición](../r/repeticion.md).
+- **Ver también:** [Importancia](../i/importancia.md), [Evaluación](../e/evaluacion.md), [Falso pase](../f/falso-pase.md), [Falso rechazo](../f/falso-rechazo.md), [Pass@k y pass^k](../p/pass-k-y-pass-k.md), [Puerta de release](../p/puerta-de-release.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

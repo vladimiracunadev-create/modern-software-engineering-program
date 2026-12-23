@@ -42,7 +42,7 @@ Los resultados de [SE-444](../../../classes/part-36-calidad-rendimiento-y-resili
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Capacidad](../c/capacidad.md).
-- **Ver también:** [Resultado](./resultado.md), [Confusor](../c/confusor.md), [Defecto sembrado](../d/defecto-sembrado.md), [Expediente](../e/expediente.md), [Falso negativo](../f/falso-negativo.md), [Falso positivo](../f/falso-positivo.md).
+- **Ver también:** [Método](../m/metodo.md), [Resultado](./resultado.md), [Confusor](../c/confusor.md), [Defecto sembrado](../d/defecto-sembrado.md), [Expediente](../e/expediente.md), [Falso negativo](../f/falso-negativo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

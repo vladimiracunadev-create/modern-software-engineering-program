@@ -45,7 +45,7 @@ Un paquete instalado todavía necesita una interfaz operable y estable ([SE-112]
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Backend](./backend.md), [Entorno](../e/entorno.md), [Metadata de proyecto](../m/metadata-de-proyecto.md), [Módulo, paquete e importación](../m/modulo-paquete-e-importacion.md), [Publicación y repositorio](../p/publicacion-y-repositorio.md), [Sdist y wheel](../s/sdist-y-wheel.md).
+- **Ver también:** [Backend](./backend.md), [Entorno](../e/entorno.md), [Requisito](../r/requisito.md), [Metadata de proyecto](../m/metadata-de-proyecto.md), [Módulo, paquete e importación](../m/modulo-paquete-e-importacion.md), [Publicación y repositorio](../p/publicacion-y-repositorio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

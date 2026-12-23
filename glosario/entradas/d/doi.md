@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Informativo](../i/informativo.md), [Normativo](../n/normativo.md), [RFC](../r/rfc.md).
+- **Ver también:** [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Estándar](../e/estandar.md), [Informativo](../i/informativo.md), [Normativo](../n/normativo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

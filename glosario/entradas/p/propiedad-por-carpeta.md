@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-571](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-571-mcp-recursos-prompts-tools-y-confianza/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Agente](../a/agente.md), [Módulo](../m/modulo.md), [Arrendamiento](../a/arrendamiento.md), [Contrato de delegación](../c/contrato-de-delegacion.md), [Resumen con pérdida](../r/resumen-con-perdida.md), [Subagente](../s/subagente.md).
+- **Ver también:** [Agente](../a/agente.md), [Asignación](../a/asignacion.md), [Módulo](../m/modulo.md), [Arrendamiento](../a/arrendamiento.md), [Contrato de delegación](../c/contrato-de-delegacion.md), [Resumen con pérdida](../r/resumen-con-perdida.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

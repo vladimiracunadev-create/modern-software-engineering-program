@@ -46,7 +46,7 @@ Un archivo de bloqueo conserva resoluciones para reproducibilidad, pero no garan
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-015](../../../classes/part-01-computadores-y-representacion-de-informacion/se-015-texto-unicode-codificaciones-y-mojibake/README.md), [SE-025](../../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-025-windows-linux-macos-y-sus-modelos-operativos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Componente](../c/componente.md), [Conflicto](../c/conflicto.md), [Montaje](../m/montaje.md), [Proceso](../p/proceso.md), [Alcance](../a/alcance.md), [Dependencia](../d/dependencia.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Componente](../c/componente.md), [Conflicto](../c/conflicto.md), [Montaje](../m/montaje.md), [Alcance](../a/alcance.md), [Dependencia](../d/dependencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

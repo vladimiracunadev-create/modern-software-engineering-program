@@ -38,7 +38,7 @@ Exigir evidencia fechada para cada enlace tiene un costo; para requisitos de baj
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Análisis de impacto](../a/analisis-de-impacto.md), [Granularidad de los enlaces](../g/granularidad-de-los-enlaces.md), [Mantenimiento y deterioro](../m/mantenimiento-y-deterioro.md), [Trazabilidad bidireccional](../t/trazabilidad-bidireccional.md).
+- **Ver también:** [Requisito](../r/requisito.md), [Análisis de impacto](../a/analisis-de-impacto.md), [Granularidad de los enlaces](../g/granularidad-de-los-enlaces.md), [Mantenimiento y deterioro](../m/mantenimiento-y-deterioro.md), [Trazabilidad bidireccional](../t/trazabilidad-bidireccional.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -6,7 +6,7 @@
 
 ## Resultado
 
-El inventario contiene **2743 conceptos**, cada uno con su entrada: 625 troncales y 2118 de apoyo. Salen de 612 clases y 47 guías de rol.
+El inventario contiene **2793 conceptos**, cada uno con su entrada: 631 troncales y 2162 de apoyo. Salen de 624 clases y 47 guías de rol.
 
 ## Cómo se extrajo
 
@@ -23,28 +23,28 @@ Dos redacciones son el mismo concepto si comparten alguna clave: minúsculas, si
 
 | Medida | Valor |
 | --- | --- |
-| Definiciones de trabajo leídas | 3384 |
+| Definiciones de trabajo leídas | 3468 |
 | Términos en glosarios en prosa | 78 |
 | Filas de temas leídas | 3254 |
 | Filas de temas con forma de término | 2056 |
-| Redacciones distintas tras separar paréntesis | 3509 |
-| Conceptos tras normalizar y deduplicar (sin roles) | 2696 |
-| Conceptos con más de una redacción unificada | 743 |
+| Redacciones distintas tras separar paréntesis | 3576 |
+| Conceptos tras normalizar y deduplicar (sin roles) | 2746 |
+| Conceptos con más de una redacción unificada | 757 |
 
 Conceptos que más variantes unificaron:
 
 - Variante defectuosa: Mutante, Mutantes, Variante defectuosa, Variantes defectuosas
 - Retroceso: Reversión, Rollback, retroceso, reversión
 - Supuestos: Supuesto, Supuestos, supuesto, supuestos
+- Servicio: Servicio, Servicios, daemon, servicio
 - Restricciones: Restricciones, Restricción, restricciones, restricción
 - Huella: Huella, hash, huella, resumen criptográfico
 - Escenario de calidad: Escenario de calidad, Escenarios de calidad, escenario de calidad, escenarios de calidad
 - Dispersión: Dispersión, Jitter, dispersión, jitter
 - Dependencia: Dependencia, Dependencias, dependencia, dependencias
 - Código de salida: Código de salida, Códigos de salida, código de salida, códigos de salida
+- Contenedor: C4, Contenedor, Contenedores, contenedor
 - Bulkhead: Bulkhead, Mamparos, bulkhead, mamparo
-- Webhook: Webhook, Webhooks, webhook
-- Tubería: Tubería, pipe, tubería
 
 ## Criterio de tipificación
 
@@ -60,23 +60,23 @@ Por nivel:
 
 | Nivel | Entradas |
 | --- | --- |
-| apoyo | 2118 |
-| troncal | 625 |
+| apoyo | 2162 |
+| troncal | 631 |
 
 Por profundidad:
 
 | Profundidad | Entradas |
 | --- | --- |
-| compuesta desde las clases | 2111 |
+| compuesta desde las clases | 2161 |
 | desarrollada | 632 |
 
 Por tipo:
 
 | Tipo | Entradas |
 | --- | --- |
-| concepto | 2449 |
+| concepto | 2491 |
+| sigla | 101 |
 | práctica o técnica | 101 |
-| sigla | 93 |
 | métrica | 50 |
 | rol profesional | 47 |
 | norma o marco | 3 |
@@ -85,7 +85,7 @@ Por origen del concepto:
 
 | Origen | Entradas |
 | --- | --- |
-| definición de trabajo | 2591 |
+| definición de trabajo | 2641 |
 | glosario de la clase | 65 |
 | guía de rol | 47 |
 | tema de la clase (en dos o más clases) | 40 |
@@ -94,11 +94,11 @@ Por familia (etapa de la primera clase donde aparece):
 
 | Familia | Entradas |
 | --- | --- |
-| A — Fundamentos de la profesión | 404 |
+| A — Fundamentos de la profesión | 406 |
 | B — Programación y construcción | 272 |
 | C — Producto, requisitos y especificación | 432 |
 | D — Superficies y formas de software | 413 |
-| E — Diseño, arquitectura, datos e integración | 493 |
+| E — Diseño, arquitectura, datos e integración | 541 |
 | F — Calidad, seguridad y entrega | 231 |
 | G — Operación, evolución y liderazgo | 169 |
 | H — Ingeniería de software nativa con IA | 282 |
@@ -108,11 +108,11 @@ Por parte de primera aparición:
 
 | Parte | Entradas | Troncales | De apoyo |
 | --- | --- | --- | --- |
-| [Parte 00 — Ingeniería de software como profesión](../classes/part-00-ingenieria-de-software-como-profesion/README.md) | 110 | 28 | 82 |
+| [Parte 00 — Ingeniería de software como profesión](../classes/part-00-ingenieria-de-software-como-profesion/README.md) | 112 | 30 | 82 |
 | [Parte 01 — Computadores y representación de información](../classes/part-01-computadores-y-representacion-de-informacion/README.md) | 107 | 25 | 82 |
 | [Parte 02 — Sistemas operativos, terminal y automatización base](../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/README.md) | 95 | 37 | 58 |
-| [Parte 03 — Redes, Internet y protocolos](../classes/part-03-redes-internet-y-protocolos/README.md) | 55 | 12 | 43 |
-| [Parte 04 — Pensamiento computacional y resolución de problemas](../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md) | 51 | 14 | 37 |
+| [Parte 03 — Redes, Internet y protocolos](../classes/part-03-redes-internet-y-protocolos/README.md) | 55 | 13 | 42 |
+| [Parte 04 — Pensamiento computacional y resolución de problemas](../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md) | 51 | 15 | 36 |
 | [Parte 05 — Fundamentos de programación](../classes/part-05-fundamentos-de-programacion/README.md) | 41 | 7 | 34 |
 | [Parte 06 — Paradigmas de programación](../classes/part-06-paradigmas-de-programacion/README.md) | 62 | 20 | 42 |
 | [Parte 07 — Estructuras de datos y algoritmos](../classes/part-07-estructuras-de-datos-y-algoritmos/README.md) | 60 | 25 | 35 |
@@ -123,7 +123,7 @@ Por parte de primera aparición:
 | [Parte 12 — Ingeniería de requisitos](../classes/part-12-ingenieria-de-requisitos/README.md) | 55 | 40 | 15 |
 | [Parte 13 — Especificaciones, contratos y modelos](../classes/part-13-especificaciones-contratos-y-modelos/README.md) | 56 | 31 | 25 |
 | [Parte 14 — Experiencia, accesibilidad e internacionalización](../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md) | 55 | 7 | 48 |
-| [Parte 15 — Procesos, planificación y estimación](../classes/part-15-procesos-planificacion-y-estimacion/README.md) | 49 | 23 | 26 |
+| [Parte 15 — Procesos, planificación y estimación](../classes/part-15-procesos-planificacion-y-estimacion/README.md) | 49 | 24 | 25 |
 | [Parte 16 — Git, colaboración y código abierto](../classes/part-16-git-colaboracion-y-codigo-abierto/README.md) | 56 | 17 | 39 |
 | [Parte 17 — Documentación y conocimiento técnico](../classes/part-17-documentacion-y-conocimiento-tecnico/README.md) | 55 | 14 | 41 |
 | [Parte 18 — CLI, TUI, servicios y automatización](../classes/part-18-cli-tui-servicios-y-automatizacion/README.md) | 48 | 9 | 39 |
@@ -135,7 +135,7 @@ Por parte de primera aparición:
 | [Parte 24 — Software especializado y dominios](../classes/part-24-software-especializado-y-dominios/README.md) | 49 | 8 | 41 |
 | [Parte 25 — Diseño, patrones y refactorización](../classes/part-25-diseno-patrones-y-refactorizacion/README.md) | 41 | 11 | 30 |
 | [Parte 26 — Patrones de diseño, empresariales y de resiliencia](../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/README.md) | 50 | 6 | 44 |
-| [Parte 27 — Arquitectura de software y dominio](../classes/part-27-arquitectura-de-software-y-dominio/README.md) | 41 | 12 | 29 |
+| [Parte 27 — Arquitectura de software y dominio](../classes/part-27-arquitectura-de-software-y-dominio/README.md) | 41 | 13 | 28 |
 | [Parte 28 — Estilos arquitectónicos](../classes/part-28-estilos-arquitectonicos/README.md) | 69 | 7 | 62 |
 | [Parte 29 — Datos, persistencia y recuperación](../classes/part-29-datos-persistencia-y-recuperacion/README.md) | 48 | 17 | 31 |
 | [Parte 30 — Ingeniería de datos y plataformas de datos](../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/README.md) | 59 | 7 | 52 |
@@ -159,6 +159,7 @@ Por parte de primera aparición:
 | [Parte 48 — Harness y agentic engineering](../classes/part-48-harness-y-agentic-engineering/README.md) | 39 | 2 | 37 |
 | [Parte 49 — Patrones agénticos y sistemas con LLM](../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md) | 51 | 1 | 50 |
 | [Parte 50 — Machine learning en producción y MLOps](../classes/part-50-machine-learning-en-produccion-y-mlops/README.md) | 52 | 2 | 50 |
+| [Parte 51 — Arquitectura empresarial y de soluciones](../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md) | 48 | 0 | 48 |
 
 ---
 

@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← H](h.md) · [J →](j.md)
 
-133 entradas que empiezan por I.
+135 entradas que empiezan por I.
 
 - [I/O bloqueante](../entradas/i/i-o-bloqueante.md) — concepto · apoyo · [SE-019](../../classes/part-01-computadores-y-representacion-de-informacion/se-019-procesos-hilos-interrupciones-y-entrada-salida/README.md). Operación que suspende la unidad llamante hasta progreso.
 - [I/o y red](../entradas/i/i-o-y-red.md) — concepto · apoyo · [SE-099](../../classes/part-08-entornos-herramientas-y-depuracion/se-099-profilers-de-cpu-memoria-i-o-y-red/README.md). Trazar duración, bytes y concurrencia por operación separa espera de cómputo.
@@ -30,6 +30,7 @@
 - [Implementaciones idiomáticas](../entradas/i/implementaciones-idiomaticas.md) — concepto · troncal · [SE-083](../../classes/part-06-paradigmas-de-programacion/se-083-taller-una-regla-de-negocio-en-cinco-paradigmas/README.md). Una implementación idiomática es una solución escrita con los mecanismos propios del paradigma o del lenguaje en que se expresa, no una traducción línea por línea de otra.…
 - [Implicación](../entradas/i/implicacion.md) — concepto · apoyo · [SE-050](../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/se-050-logica-proposicional-predicados-e-inferencia/README.md). Relación lógica que excluye antecedente verdadero y consecuente falso.
 - [Importación](../entradas/i/importacion.md) — concepto · apoyo · [SE-277](../../classes/part-23-runtimes-y-plataformas-modernas/se-277-webassembly-y-wasi/README.md). Función, memoria o tabla que el módulo pide al anfitrión por módulo y nombre.
+- [Importancia](../entradas/i/importancia.md) — concepto · apoyo · [SE-614](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor/README.md). Valor de 1 a 5 que expresa cuánto depende la institución de la capacidad.
 - [Importancia por contexto](../entradas/i/importancia-por-contexto.md) — concepto · apoyo · [SE-347](../../classes/part-28-estilos-arquitectonicos/se-347-taller-seleccionar-un-estilo-con-escenarios-de-calidad/README.md). Peso de cada escenario según la situación del negocio.
 - [Importe en unidad mínima](../entradas/i/importe-en-unidad-minima.md) — concepto · apoyo · [SE-371](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-371-taller-reparar-un-pipeline-defectuoso/README.md). Entero en centavos, sin coma flotante.
 - [Inbox](../entradas/i/inbox.md) — concepto · apoyo · [SE-377](../../classes/part-31-integracion-eventos-y-mensajeria/se-377-outbox-inbox-sagas-y-compensacion/README.md). Tabla del receptor que registra los identificadores de los mensajes aplicados, con clave única, junto con el efecto.
@@ -137,6 +138,7 @@
 - [ISBN](../entradas/i/isbn.md) — sigla · apoyo · [SE-010](../../classes/part-00-ingenieria-de-software-como-profesion/se-010-como-leer-estandares-documentacion-y-literatura-tecnica/README.md). ISBN identifica ediciones de libros.
 - [Issue](../entradas/i/issue.md) — concepto · troncal · [SE-187](../../classes/part-15-procesos-planificacion-y-estimacion/se-187-riesgos-supuestos-issues-y-decisiones/README.md). En el programa, un issue es un problema que ya ocurrió y requiere acción, con responsable, fecha y criterio de cierre ([SE-187](../../classes/part-15-procesos-planificacion-y-estimacion/se-187-riesgos-supuestos-issues-y-decisiones/README.md)). [SE-198](../../classes/part-16-git-colaboracion-y-codigo-abierto/se-198-issues-discusiones-y-trazabilidad-del-cambio/README.md) usa el mismo término en…
 - [Iterable](../entradas/i/iterable.md) — concepto · apoyo · [SE-063](../../classes/part-05-fundamentos-de-programacion/se-063-iteracion-recursion-y-recorridos/README.md). Objeto que produce elementos secuencialmente.
+- [Iteración](../entradas/i/iteracion.md) — concepto · apoyo · [SE-002](../../classes/part-00-ingenieria-de-software-como-profesion/se-002-historia-de-la-crisis-del-software-a-la-ingenieria-continua/README.md). Volver a una fase anterior por un hallazgo posterior.
 
 ---
 

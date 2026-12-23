@@ -45,7 +45,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-384](../../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Bytecode](../b/bytecode.md), [Hilo](../h/hilo.md), [Mecanismo](../m/mecanismo.md), [Concurrencia](../c/concurrencia.md), [Corrutina](../c/corrutina.md), [Ley de Amdahl](../l/ley-de-amdahl.md).
+- **Ver también:** [Bytecode](../b/bytecode.md), [Estándar](../e/estandar.md), [Hilo](../h/hilo.md), [Mecanismo](../m/mecanismo.md), [Concurrencia](../c/concurrencia.md), [Corrutina](../c/corrutina.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

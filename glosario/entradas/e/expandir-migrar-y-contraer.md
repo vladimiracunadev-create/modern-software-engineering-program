@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Interfaz](../i/interfaz.md).
-- **Ver también:** [Secuencia](../s/secuencia.md), [Abstracción de rama](../a/abstraccion-de-rama.md), [Cambio semántico](../c/cambio-semantico.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Contrato de datos](../c/contrato-de-datos.md).
+- **Ver también:** [Fase](../f/fase.md), [Secuencia](../s/secuencia.md), [Abstracción de rama](../a/abstraccion-de-rama.md), [Cambio semántico](../c/cambio-semantico.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

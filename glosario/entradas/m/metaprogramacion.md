@@ -1,6 +1,6 @@
 # Metaprogramación
 
-[↑ Glosario](../../README.md) · [← Metadatos de documento](./metadatos-de-documento.md) · [Método idempotente →](./metodo-idempotente.md)
+[↑ Glosario](../../README.md) · [← Metadatos de documento](./metadatos-de-documento.md) · [Método →](./metodo.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 09](../../../classes/part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md)
 
@@ -86,4 +86,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Metadatos de documento](./metadatos-de-documento.md) · [Método idempotente →](./metodo-idempotente.md)
+[↑ Glosario](../../README.md) · [← Metadatos de documento](./metadatos-de-documento.md) · [Método →](./metodo.md)

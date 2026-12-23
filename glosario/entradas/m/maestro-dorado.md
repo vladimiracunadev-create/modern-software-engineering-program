@@ -1,6 +1,6 @@
 # Maestro dorado
 
-[↑ Glosario](../../README.md) · [← MAD](./mad.md) · [Maldición del optimizador →](./maldicion-del-optimizador.md)
+[↑ Glosario](../../README.md) · [← Madurez](./madurez.md) · [Maldición del optimizador →](./maldicion-del-optimizador.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 25](../../../classes/part-25-diseno-patrones-y-refactorizacion/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← MAD](./mad.md) · [Maldición del optimizador →](./maldicion-del-optimizador.md)
+[↑ Glosario](../../README.md) · [← Madurez](./madurez.md) · [Maldición del optimizador →](./maldicion-del-optimizador.md)

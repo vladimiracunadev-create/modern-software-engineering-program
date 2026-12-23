@@ -51,7 +51,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-217](../../../classes/part-18-cli-tui-servicios-y-automatizacion/se-217-diseno-de-interfaces-de-linea-de-comandos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Filtro](../f/filtro.md), [Proceso](../p/proceso.md), [Búfer](../b/bufer.md), [Cola de rechazos](../c/cola-de-rechazos.md), [Contrapresión](../c/contrapresion.md), [Filtro con estado](../f/filtro-con-estado.md).
+- **Ver también:** [Estándar](../e/estandar.md), [Filtro](../f/filtro.md), [Proceso](../p/proceso.md), [Búfer](../b/bufer.md), [Cola de rechazos](../c/cola-de-rechazos.md), [Contrapresión](../c/contrapresion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -38,7 +38,7 @@ Para mercados nuevos no hay datos de base; las estimaciones son especulativas. E
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-125](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-125-propuesta-de-valor-y-resultados-deseados/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Rango](../r/rango.md), [Segmento](../s/segmento.md), [Vista](../v/vista.md), [Alternativas existentes](../a/alternativas-existentes.md), [Estabilidad de segmentos](../e/estabilidad-de-segmentos.md), [Segmentación por necesidad](../s/segmentacion-por-necesidad.md).
+- **Ver también:** [Método](../m/metodo.md), [Rango](../r/rango.md), [Segmento](../s/segmento.md), [Vista](../v/vista.md), [Alternativas existentes](../a/alternativas-existentes.md), [Estabilidad de segmentos](../e/estabilidad-de-segmentos.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

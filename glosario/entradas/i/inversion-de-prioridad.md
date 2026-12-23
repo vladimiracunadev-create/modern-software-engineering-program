@@ -41,7 +41,7 @@ La herencia de prioridad acota la inversión, no la elimina: H sigue esperando l
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-267](../../../classes/part-22-embedded-iot-y-tiempo-real/se-267-restricciones-de-memoria-energia-y-computo/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Espera](../e/espera.md), [Tarea](../t/tarea.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Peor caso de ejecución](../p/peor-caso-de-ejecucion.md), [Plazo](../p/plazo.md), [Prioridad fija](../p/prioridad-fija.md).
+- **Ver también:** [Espera](../e/espera.md), [Prioridad](../p/prioridad.md), [Tarea](../t/tarea.md), [Herencia de prioridad](../h/herencia-de-prioridad.md), [Peor caso de ejecución](../p/peor-caso-de-ejecucion.md), [Plazo](../p/plazo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Elemento semántico
 
-[↑ Glosario](../../README.md) · [← Ejercicio previo al fallo](./ejercicio-previo-al-fallo.md) · [Elevación →](./elevacion.md)
+[↑ Glosario](../../README.md) · [← Elemento propio](./elemento-propio.md) · [Elevación →](./elevacion.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** D — Superficies y formas de software · **Primera aparición:** [Parte 19](../../../classes/part-19-web-frontend-y-aplicaciones-progresivas/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Ejercicio previo al fallo](./ejercicio-previo-al-fallo.md) · [Elevación →](./elevacion.md)
+[↑ Glosario](../../README.md) · [← Elemento propio](./elemento-propio.md) · [Elevación →](./elevacion.md)

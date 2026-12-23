@@ -1,6 +1,6 @@
 # Umbral de adopción
 
-[↑ Glosario](../../README.md) · [← Último momento responsable](./ultimo-momento-responsable.md) · [Una variable por experimento →](./una-variable-por-experimento.md)
+[↑ Glosario](../../README.md) · [← Último momento responsable](./ultimo-momento-responsable.md) · [UML →](./uml.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Último momento responsable](./ultimo-momento-responsable.md) · [Una variable por experimento →](./una-variable-por-experimento.md)
+[↑ Glosario](../../README.md) · [← Último momento responsable](./ultimo-momento-responsable.md) · [UML →](./uml.md)

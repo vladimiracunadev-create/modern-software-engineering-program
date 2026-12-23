@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-168](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Tarea](../t/tarea.md), [Embudo](../e/embudo.md), [Escenario de uso](../e/escenario-de-uso.md), [Persona de diseño](../p/persona-de-diseno.md).
+- **Ver también:** [Método](./metodo.md), [Tarea](../t/tarea.md), [Embudo](../e/embudo.md), [Escenario de uso](../e/escenario-de-uso.md), [Persona de diseño](../p/persona-de-diseno.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

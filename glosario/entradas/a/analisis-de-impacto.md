@@ -36,7 +36,7 @@ El análisis solo ve lo que está enlazado: dependencias implícitas (comportami
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Efecto](../e/efecto.md), [Evaluación](../e/evaluacion.md), [Riesgo](../r/riesgo.md), [Sobre](../s/sobre.md), [Alcance de un cambio](./alcance-de-un-cambio.md), [Enlace frente a evidencia](../e/enlace-frente-a-evidencia.md).
+- **Ver también:** [Efecto](../e/efecto.md), [Evaluación](../e/evaluacion.md), [Relación](../r/relacion.md), [Requisito](../r/requisito.md), [Alcance de un cambio](./alcance-de-un-cambio.md), [Enlace frente a evidencia](../e/enlace-frente-a-evidencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -46,6 +46,7 @@ El análisis solo ve lo que está enlazado: dependencias implícitas (comportami
 - [SE-151 — Trazabilidad desde necesidad hasta evidencia](../../../classes/part-12-ingenieria-de-requisitos/se-151-trazabilidad-desde-necesidad-hasta-evidencia/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 - [SE-168 — Proyecto: paquete de especificaciones trazables](../../../classes/part-13-especificaciones-contratos-y-modelos/se-168-proyecto-paquete-de-especificaciones-trazables/README.md) — [Parte 13](../../../classes/part-13-especificaciones-contratos-y-modelos/README.md), Especificaciones, contratos y modelos.
 - [SE-449 — Dispositivos médicos: IEC 62304](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-449-dispositivos-medicos-iec-62304/README.md) — [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md), Sistemas críticos, tiempo real y normas de seguridad.
+- [SE-619 — ArchiMate y la comparación de notaciones](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 ## Sinónimos y traducción
 

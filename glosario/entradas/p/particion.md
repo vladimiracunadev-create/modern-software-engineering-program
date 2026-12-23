@@ -1,6 +1,6 @@
 # Partición
 
-[↑ Glosario](../../README.md) · [← Paridad entre entornos](./paridad-entre-entornos.md) · [Partición de red →](./particion-de-red.md)
+[↑ Glosario](../../README.md) · [← Parte interesada](./parte-interesada.md) · [Partición de red →](./particion-de-red.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 04](../../../classes/part-04-pensamiento-computacional-y-resolucion-de-problemas/README.md)
 
@@ -80,4 +80,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Paridad entre entornos](./paridad-entre-entornos.md) · [Partición de red →](./particion-de-red.md)
+[↑ Glosario](../../README.md) · [← Parte interesada](./parte-interesada.md) · [Partición de red →](./particion-de-red.md)

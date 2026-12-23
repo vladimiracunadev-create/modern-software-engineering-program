@@ -51,7 +51,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-457](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-457-principios-de-seguridad-y-modelos-de-amenaza/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Huella](../h/huella.md), [Valor](../v/valor.md), [Autenticación](../a/autenticacion.md), [Bandera de funcionalidad](../b/bandera-de-funcionalidad.md), [Cubrimiento de pares](../c/cubrimiento-de-pares.md), [Deuda de banderas](../d/deuda-de-banderas.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Huella](../h/huella.md), [Valor](../v/valor.md), [Autenticación](../a/autenticacion.md), [Bandera de funcionalidad](../b/bandera-de-funcionalidad.md), [Cubrimiento de pares](../c/cubrimiento-de-pares.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

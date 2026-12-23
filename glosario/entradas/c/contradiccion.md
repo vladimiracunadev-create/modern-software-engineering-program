@@ -36,7 +36,7 @@ La detección formal exige expresar los requisitos con precisión suficiente; co
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-153](../../../classes/part-12-ingenieria-de-requisitos/se-153-gestion-de-cambios-y-lineas-base/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Relación](../r/relacion.md), [Ambigüedad](../a/ambiguedad.md), [Context engineering](./context-engineering.md), [Dimensión de decisión](../d/dimension-de-decision.md), [Incompletitud](../i/incompletitud.md), [Interpretación](../i/interpretacion.md).
+- **Ver también:** [Combinación](./combinacion.md), [Regla](../r/regla.md), [Relación](../r/relacion.md), [Requisito](../r/requisito.md), [Ambigüedad](../a/ambiguedad.md), [Context engineering](./context-engineering.md).
 - **Se confunde con:** Un «no encuentro contradicciones» de un modelo no equivale a consistencia.
 
 ## Dónde se enseña
@@ -45,6 +45,7 @@ La detección formal exige expresar los requisitos con precisión suficiente; co
 
 - [SE-154 — Ambigüedad, contradicción e incompletitud](../../../classes/part-12-ingenieria-de-requisitos/se-154-ambiguedad-contradiccion-e-incompletitud/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 - [SE-560 — Context engineering y reducción de ambigüedad](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-560-context-engineering-y-reduccion-de-ambiguedad/README.md) — [Parte 46](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/README.md), Desarrollo de software asistido por IA.
+- [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (26 clases más lo mencionan; las que más):
 

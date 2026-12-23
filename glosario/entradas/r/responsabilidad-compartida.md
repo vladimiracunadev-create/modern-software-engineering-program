@@ -1,6 +1,6 @@
 # Responsabilidad compartida
 
-[↑ Glosario](../../README.md) · [← Responsabilidad](./responsabilidad.md) · [Restauración →](./restauracion.md)
+[↑ Glosario](../../README.md) · [← Responsabilidad](./responsabilidad.md) · [Responsable final →](./responsable-final.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 33](../../../classes/part-33-cloud-plataforma-e-infraestructura/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Responsabilidad](./responsabilidad.md) · [Restauración →](./restauracion.md)
+[↑ Glosario](../../README.md) · [← Responsabilidad](./responsabilidad.md) · [Responsable final →](./responsable-final.md)

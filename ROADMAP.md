@@ -5,32 +5,33 @@ incorporarse. No es un prompt ni un conjunto de instrucciones para agentes. Las 
 de contribución viven en `AGENTS.md`, `CONTRIBUTING.md` y
 `docs/PEDAGOGICAL-STANDARD.md`; aquí se describe el producto educativo.
 
-El programa vigente es de 612 posiciones de clase en 51 partes (ADR-007), todas
-desarrolladas (`SE-001`–`SE-612`). El número no es una cuota:
+El programa vigente es de 624 posiciones de clase en 52 partes (ADR-007), todas
+desarrolladas (`SE-001`–`SE-624`; la Parte 51 se añadió por ADR-008). El número no es una cuota:
 cualquier ampliación debe resolver una brecha real y respetar la
 prioridad **calidad > profundidad > coherencia > cantidad**.
 
 El mandato completo, las brechas transversales y la acción específica pendiente para
-cada uno de los IDs `SE-001`–`SE-612` se conservan en el
+cada uno de los IDs `SE-001`–`SE-612` (más la Parte 51, `SE-613`–`SE-624`) se conservan en el
 [`plan maestro de auditoría y mejora curricular`](docs/MASTER-CURRICULUM-IMPLEMENTATION-PLAN.md).
 Ese plan es el backlog operativo recuperable; este roadmap continúa siendo la fuente
 de verdad sobre el producto educativo y su secuencia.
 
 ## Estado verificable de partida
 
-- La arquitectura curricular define 8 etapas, 51 partes y 612 posiciones de clase, de
-  `SE-001` a `SE-612`, en secuencia pedagógica (la inteligencia artificial al final). Qué
+- La arquitectura curricular define 8 etapas, 52 partes y 624 posiciones de clase, de
+  `SE-001` a `SE-624`, en secuencia pedagógica (la inteligencia artificial al final). Qué
   partes están desarrolladas lo decide el contenido real (`content/part-NN/`), no este
   documento: el estado vigente y sus contadores se generan en [`STATUS.md`](STATUS.md) y
   `catalog.json` (ver
   [`docs/adr/ADR-005-publish-parts-40-44-from-content.md`](docs/adr/ADR-005-publish-parts-40-44-from-content.md)).
-- Al 2026-11-23 las 51 partes desarrolladas contienen 612 clases profundizadas con
+- Al 2026-12-22 las 52 partes desarrolladas contienen 624 clases profundizadas con
   explicación, práctica, figuras interpretadas, experimentos reproducibles, fuentes y
   navegación, con laboratorios ejecutables en las Partes 01–05 y experimentos reproducibles
   en las Partes 23, 26, 28, 30, 34, 37–39, 41–42 y 43–50; falta una revisión editorial humana
-  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 612
+  independiente. No quedan borradores ni estructuras sin desarrollar entre esas 624
   posiciones; las Partes 34 y 42 (`SE-409`–`SE-420` y `SE-505`–`SE-516`) se incorporaron
-  después de reservarlas por ADR-007.
+  después de reservarlas por ADR-007; la Parte 51 (`SE-613`–`SE-624`) se añadió al final por
+  ADR-008 sin renumerar nada.
 - El alcance se amplió tres veces.
   [`ADR-004`](docs/adr/ADR-004-expand-to-540-class-scope.md) llevó el alcance de 480 a 540
   clases con cinco partes (metodologías de TDD a ODD, harness y agentic engineering,
@@ -42,7 +43,9 @@ de verdad sobre el producto educativo y su secuencia.
   partes en secuencia pedagógica y reservó dos más: la 34, SaaS y plataformas de producto, y
   la 42, ingeniería del caos. Los identificadores anteriores al 2026-11-23 se traducen con
   [`docs/ID-MIGRATION.md`](docs/ID-MIGRATION.md). Cualquier ampliación posterior exige un
-  ADR nuevo.
+  ADR nuevo; [`ADR-008`](docs/adr/ADR-008-enterprise-solutions-and-statistical-architecture-expansion.md)
+  añadió la Parte 51 (arquitectura empresarial y de soluciones) y planifica la 52 (arquitectura de
+  información y producción estadística), 14 guías de rol de arquitectura y la profundización por bloques.
 - El portal publica el recorrido completo, pero la presencia de una página no demuestra
   por sí sola que la enseñanza, los laboratorios o sus resultados hayan sido validados.
 - Los conteos describen archivos y alcance; la calidad se demuestra revisando contenido,
@@ -123,6 +126,7 @@ se demuestra aprendizaje.
 | 48 · Harness y agentic engineering (`SE-577`–`SE-588`) | Anatomía de un harness, instrucciones de repositorio, herramientas y permisos, contexto, loops y paradas, sandboxes, gates, multiagente, evals del harness, AI-DLC y gobierno. | Harness mínimo gobernado y evaluado, con diagnóstico de un fallo real y criterios de parada y recuperación. |
 | 49 · Patrones agénticos y sistemas con LLM (`SE-589`–`SE-600`) | Workflows frente a agentes, encadenado, enrutamiento, paralelización, orquestador-trabajadores, evaluador-optimizador, ReAct, memoria, RAG, MCP y A2A, ejecución durable, evals, coste y seguridad. | Sistema con LLM evaluado y operable, con el patrón elegido justificado frente a un flujo fijo y una degradación probada. |
 | 50 · Machine learning en producción y MLOps (`SE-601`–`SE-612`) | Ciclo de vida de ML y por qué falla en producción, datos de entrenamiento, etiquetas y feature stores, experimentos y entrenamiento reproducible, evaluación, sesgos y validación, ajuste fino y su costo, servir modelos con latencia, lotes y GPU, despliegue seguro (shadow, canary, rollback), deriva y reentrenamiento, seguridad y robustez de ML, y gobierno de IA (EU AI Act, ISO/IEC 42001, NIST AI RMF). | Sistema de ML operable con evidencia: entrenamiento reproducible, evaluación por segmentos, despliegue gradual, monitor de deriva y reversión ejercitada. |
+| 51 · Arquitectura empresarial y de soluciones (`SE-613`–`SE-624`) | Especialidades de arquitectura y su frontera por decisión, capacidades y cadena de valor, el ADM de TOGAF, marcos y estándares comparados (ISO/IEC/IEEE 42010, 4+1, ATAM, Zachman, FEAF), C4 y UML, BPMN y DMN, ArchiMate, brechas y arquitecturas de transición, decisión con matriz ponderada y ADR, gobierno de arquitectura y construir, comprar o reutilizar. | Dossier de arquitectura empresarial trazable cuya consistencia comprueba un programa, con la evaluación de una institución ficticia, la hoja de ruta y el ADR de la decisión clave. |
 
 ## Ejes transversales obligatorios
 
@@ -177,7 +181,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 
 ## Fases de implementación
 
-1. **Consolidar la base:** preservar las 612 clases desarrolladas, eliminar metadatos editoriales
+1. **Consolidar la base:** preservar las 624 clases desarrolladas, eliminar metadatos editoriales
    que no enseñan, sincronizar índices y mantener validadores estructurales.
 2. **Profundizar por partes:** trabajar una parte completa, revisar cada tema anunciado,
    ejecutar sus prácticas y publicar contenido íntegro; un commit por parte.
@@ -187,7 +191,7 @@ fuentes primarias; no se completan vacíos con detalles inventados.
 4. **Cerrar brechas verificadas:** contrastar con SWEBOK, ISO/IEC/IEEE 12207, 15288,
    29148, ISO/IEC 25010/SQuaRE, ACM/IEEE CS2023, OWASP, NIST, CNCF, OpenSSF, SLSA,
    DORA, Google SRE, WCAG/W3C y documentación oficial vigente.
-5. **Expandir solo con justificación:** añadir clases después de `SE-612` únicamente si
+5. **Expandir solo con justificación:** añadir clases después de `SE-624` únicamente si
    una auditoría demuestra que una competencia no cabe con profundidad y sin duplicar
    repositorios especializados. Toda adición actualiza navegación, rutas, evaluación,
    bibliografía y métricas en el mismo cambio.
@@ -217,7 +221,7 @@ Las brechas candidatas siguen siendo métodos formales aplicados, GreenOps medib
 InnerSource/OSPO, DevEx/SPACE, API en tiempo real, estimación probabilística,
 compliance engineering, rutas Staff/Principal/Manager y retiro seguro. Cada candidata
 debe documentar por qué no cabe con profundidad en una clase existente antes de recibir
-un ID posterior a `SE-612`.
+un ID posterior a `SE-624`.
 
 ## Anexos profesionales
 
@@ -229,7 +233,7 @@ personales y privacidad. Su registro canónico es
 [`scripts/build_annexes.py`](scripts/build_annexes.py) genera el índice y las páginas publicadas, y
 [`scripts/validate_annexes.py`](scripts/validate_annexes.py) exige mecanismos, práctica, ejercicios,
 criterios de aceptación, límites, al menos cuatro figuras SVG interpretadas y fuentes verificables por anexo.
-No crea partes ni clases y no altera los conteos curriculares de 51 partes y 612 clases.
+No crea partes ni clases y no altera los conteos curriculares de 52 partes y 624 clases.
 
 ## Casos de estudio
 
@@ -264,7 +268,7 @@ Android, tar.gz y deb de Linux y dmg y zip de macOS, construidos con [`scripts/b
 
 ## Criterio de término del programa
 
-El programa no está terminado porque existan 612 posiciones o cualquier otra cifra. Está
+El programa no está terminado porque existan 624 posiciones o cualquier otra cifra. Está
 terminado cuando cada tema prometido se desarrolla, cada práctica relevante se puede
 reproducir, las fuentes respaldan afirmaciones, los proyectos integran el ciclo de vida,
 las rutas son transitables, el portal publica el contenido completo y las validaciones

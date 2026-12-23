@@ -5,6 +5,14 @@
 > numeración vigente cuando se escribió (antes del 2026-11-23). Los enlaces apuntan a la clase migrada. Para
 > traducir un identificador, consulta [`ID-MIGRATION.md`](docs/ID-MIGRATION.md) ([ADR-007](docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md)).
 
+## 2026-12-22 — Parte 51: arquitectura empresarial y de soluciones (`SE-613`–`SE-624`)
+
+- nueva parte de 12 clases al final de la secuencia (ADR-008, sin renumerar): especialidades de arquitectura, capacidades, TOGAF, marcos y estándares, C4 y UML, BPMN y DMN, ArchiMate, brechas y transición, decisión con matriz ponderada y ADR, gobierno, taller y proyecto;
+- caso conductor sintético *Municipalidad de Valle Claro* con 18 aplicaciones y 14 capacidades; experimentos de solo biblioteca estándar con semilla 51 (`scripts/experiments_part51_*.py`) y 36 figuras (`scripts/figures_part51_*.py`);
+- el alcance pasa a 52 partes y 624 clases; las publicaciones de PDF y de las apps ya emitidas conservan sus conteos hasta que se regeneren;
+- `scripts/validate_repository.py` valida el mapa histórico de renumeración contra su propio alcance (51 partes, 612 clases) y no contra el alcance vigente;
+- nada de esto sustituye una revisión editorial humana independiente.
+
 ## 2026-11-23 — Glosario: conceptos troncales y centrales de las familias F, G y H desarrollados
 
 - 31 conceptos troncales de las familias F (calidad, seguridad y entrega), G (operación, evolución y liderazgo) y H (ingeniería con IA) pasan de texto compuesto a entrada escrita a mano en `glosario/curado/`, y 52 conceptos de apoyo de las mismas familias, elegidos por centralidad (clases que los citan y enlaces entrantes);

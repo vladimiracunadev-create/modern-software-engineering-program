@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Registro](../r/registro.md), [Confusor](../c/confusor.md), [Hipótesis](./hipotesis.md), [Incertidumbre](../i/incertidumbre.md), [Inferencia](../i/inferencia.md), [Observación](../o/observacion.md).
+- **Ver también:** [Método](../m/metodo.md), [Registro](../r/registro.md), [Confusor](../c/confusor.md), [Hipótesis](./hipotesis.md), [Incertidumbre](../i/incertidumbre.md), [Inferencia](../i/inferencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -50,7 +50,7 @@ El taller cubre cargas sintéticas y una plataforma ([SE-095](../../../classes/p
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Peor caso](../p/peor-caso.md), [Grafo](../g/grafo.md), [Candidatos equivalentes](./candidatos-equivalentes.md), [Matriz de compromisos](../m/matriz-de-compromisos.md), [Perfil de operaciones](../p/perfil-de-operaciones.md), [Recomendación condicionada](../r/recomendacion-condicionada.md).
+- **Ver también:** [Peor caso](../p/peor-caso.md), [Grafo](../g/grafo.md), [Prioridad](../p/prioridad.md), [Candidatos equivalentes](./candidatos-equivalentes.md), [Matriz de compromisos](../m/matriz-de-compromisos.md), [Perfil de operaciones](../p/perfil-de-operaciones.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

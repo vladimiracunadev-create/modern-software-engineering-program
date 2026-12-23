@@ -1,6 +1,6 @@
 # Bloom filter
 
-[↑ Glosario](../../README.md) · [← Blob](./blob.md) · [Bloque en memoria →](./bloque-en-memoria.md)
+[↑ Glosario](../../README.md) · [← Blob](./blob.md) · [Bloque de arquitectura →](./bloque-de-arquitectura.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 07](../../../classes/part-07-estructuras-de-datos-y-algoritmos/README.md)
 
@@ -72,4 +72,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Blob](./blob.md) · [Bloque en memoria →](./bloque-en-memoria.md)
+[↑ Glosario](../../README.md) · [← Blob](./blob.md) · [Bloque de arquitectura →](./bloque-de-arquitectura.md)

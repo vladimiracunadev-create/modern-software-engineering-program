@@ -42,7 +42,7 @@ Un criterio verificable puede medir lo equivocado y dar falsa seguridad (cumplir
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-011](../../../classes/part-00-ingenieria-de-software-como-profesion/se-011-taller-anatomia-verificable-de-un-producto-real/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Condición](./condicion.md), [Trabajo](../t/trabajo.md), [Actor](../a/actor.md), [Ambigüedad](../a/ambiguedad.md), [Brecha](../b/brecha.md), [Competencia](./competencia.md).
+- **Ver también:** [Condición](./condicion.md), [Fase](../f/fase.md), [Trabajo](../t/trabajo.md), [Actor](../a/actor.md), [Ambigüedad](../a/ambiguedad.md), [Brecha](../b/brecha.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

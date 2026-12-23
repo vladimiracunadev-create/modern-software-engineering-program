@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-038](../../../classes/part-03-redes-internet-y-protocolos/se-038-ethernet-wi-fi-direccionamiento-y-redes-locales/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Prefijo](../p/prefijo.md), [Alcance](../a/alcance.md), [Diagnóstico](../d/diagnostico.md), [Garantía](../g/garantia.md), [MTU](../m/mtu.md), [NAT](../n/nat.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Notación](../n/notacion.md), [Prefijo](../p/prefijo.md), [Alcance](../a/alcance.md), [Diagnóstico](../d/diagnostico.md), [Garantía](../g/garantia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

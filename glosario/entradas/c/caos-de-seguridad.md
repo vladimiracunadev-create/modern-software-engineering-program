@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-484](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-484-credenciales-efimeras-y-oidc/README.md), [SE-506](../../../classes/part-42-ingenieria-del-caos/se-506-disenar-experimentos-de-fallo-alcance-y-radio-de-impacto/README.md), [SE-513](../../../classes/part-42-ingenieria-del-caos/se-513-seguridad-y-gobernanza-de-los-experimentos-abortar-autorizar-y-registrar/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Ingeniería del caos](../i/ingenieria-del-caos.md), [Ingeniería](../i/ingenieria.md), [Seguridad](../s/seguridad.md), [Criterio de aceptación](./criterio-de-aceptacion.md), [Ensayo](../e/ensayo.md), [Evidencia de cumplimiento](../e/evidencia-de-cumplimiento.md).
+- **Ver también:** [Ingeniería del caos](../i/ingenieria-del-caos.md), [Ingeniería](../i/ingenieria.md), [Método](../m/metodo.md), [Seguridad](../s/seguridad.md), [Criterio de aceptación](./criterio-de-aceptacion.md), [Ensayo](../e/ensayo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -1,6 +1,6 @@
 # Requisito comprobable
 
-[↑ Glosario](../../README.md) · [← Requirements Engineer / Business Systems Analyst](./requirements-engineer-business-systems-analyst.md) · [Requisito derivado →](./requisito-derivado.md)
+[↑ Glosario](../../README.md) · [← Requisito](./requisito.md) · [Requisito derivado →](./requisito-derivado.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md)
 
@@ -61,4 +61,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Requirements Engineer / Business Systems Analyst](./requirements-engineer-business-systems-analyst.md) · [Requisito derivado →](./requisito-derivado.md)
+[↑ Glosario](../../README.md) · [← Requisito](./requisito.md) · [Requisito derivado →](./requisito-derivado.md)

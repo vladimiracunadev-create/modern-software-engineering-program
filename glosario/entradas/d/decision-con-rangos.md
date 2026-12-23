@@ -1,6 +1,6 @@
 # Decisión con rangos
 
-[↑ Glosario](../../README.md) · [← Decisión con plazo](./decision-con-plazo.md) · [Decisión de entrega →](./decision-de-entrega.md)
+[↑ Glosario](../../README.md) · [← Decisión con plazo](./decision-con-plazo.md) · [Decisión de arquitectura →](./decision-de-arquitectura.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md)
 
@@ -49,6 +49,10 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 - [SE-132 — Proyecto: product brief respaldado por evidencia](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-132-proyecto-product-brief-respaldado-por-evidencia/README.md) — [Parte 10](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/README.md), Descubrimiento y estrategia de producto.
 
+**También se usa en** (1 clases más lo mencionan; las que más):
+
+[SE-618](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md).
+
 ## Sinónimos y traducción
 
 El programa no registra sinónimos ni traducciones distintas de la forma del título.
@@ -65,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Decisión con plazo](./decision-con-plazo.md) · [Decisión de entrega →](./decision-de-entrega.md)
+[↑ Glosario](../../README.md) · [← Decisión con plazo](./decision-con-plazo.md) · [Decisión de arquitectura →](./decision-de-arquitectura.md)

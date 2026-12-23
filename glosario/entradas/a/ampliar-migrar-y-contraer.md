@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md), [SE-311](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-311-taller-refactorizar-sin-alterar-comportamiento/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estrategia](../e/estrategia.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Contrato de consumidor](../c/contrato-de-consumidor.md), [Lector tolerante](../l/lector-tolerante.md), [Prueba de contrato dirigida por el consumidor](../p/prueba-de-contrato-dirigida-por-el-consumidor.md), [Ventana de deprecación](../v/ventana-de-deprecacion.md).
+- **Ver también:** [Estrategia](../e/estrategia.md), [Fase](../f/fase.md), [Compatibilidad hacia atrás](../c/compatibilidad-hacia-atras.md), [Contrato de consumidor](../c/contrato-de-consumidor.md), [Lector tolerante](../l/lector-tolerante.md), [Prueba de contrato dirigida por el consumidor](../p/prueba-de-contrato-dirigida-por-el-consumidor.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-302](../../../classes/part-25-diseno-patrones-y-refactorizacion/se-302-solid-y-sus-limites/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Base](../b/base.md), [Clase base frágil](../c/clase-base-fragil.md), [Composición](../c/composicion.md), [Delegación](../d/delegacion.md), [Herencia](../h/herencia.md).
+- **Ver también:** [Base](../b/base.md), [Método](../m/metodo.md), [Clase base frágil](../c/clase-base-fragil.md), [Composición](../c/composicion.md), [Delegación](../d/delegacion.md), [Herencia](../h/herencia.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

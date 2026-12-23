@@ -1,6 +1,6 @@
 # Estilo arquitectónico
 
-[↑ Glosario](../../README.md) · [← Estándar de codificación segura](./estandar-de-codificacion-segura.md) · [Estimación con incertidumbre →](./estimacion-con-incertidumbre.md)
+[↑ Glosario](../../README.md) · [← Estándar interno](./estandar-interno.md) · [Estimación con incertidumbre →](./estimacion-con-incertidumbre.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md)
 
@@ -46,9 +46,9 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 
 - [SE-337 — Estilos como respuestas a fuerzas de calidad](../../../classes/part-28-estilos-arquitectonicos/se-337-estilos-como-respuestas-a-fuerzas-de-calidad/README.md) — [Parte 28](../../../classes/part-28-estilos-arquitectonicos/README.md), Estilos arquitectónicos.
 
-**También se usa en** (3 clases más lo mencionan; las que más):
+**También se usa en** (4 clases más lo mencionan; las que más):
 
-[SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-324](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-324-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md), [SE-409](../../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/README.md).
+[SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md), [SE-324](../../../classes/part-26-patrones-de-diseno-empresariales-y-de-resiliencia/se-324-proyecto-catalogo-de-patrones-de-un-sistema-real/README.md), [SE-409](../../../classes/part-34-saas-y-plataformas-de-producto/se-409-que-hace-distinto-a-un-producto-saas/README.md), [SE-621](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md).
 
 ## Sinónimos y traducción
 
@@ -60,4 +60,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Estándar de codificación segura](./estandar-de-codificacion-segura.md) · [Estimación con incertidumbre →](./estimacion-con-incertidumbre.md)
+[↑ Glosario](../../README.md) · [← Estándar interno](./estandar-interno.md) · [Estimación con incertidumbre →](./estimacion-con-incertidumbre.md)

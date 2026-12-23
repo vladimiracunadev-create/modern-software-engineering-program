@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "verified_on": "2026-10-02",
-  "class_count": 612,
+  "class_count": 624,
   "classes": {
     "SE-001": {
       "source_ids": [
@@ -8736,6 +8736,246 @@
         "ML-ISO-42001",
         "ML-NIST-AI-100-1",
         "ML-NIST-AI-600-1"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-613": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-614": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-615": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-616": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-617": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-618": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-619": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-620": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-621": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-622": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-623": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
+      ],
+      "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
+    },
+    "SE-624": {
+      "source_ids": [
+        "ISO-25010-2023",
+        "IEEE-SWEBOK-4A",
+        "EA-TOGAF",
+        "EA-ARCHIMATE",
+        "EA-BPMN",
+        "EA-DMN",
+        "EA-UML",
+        "EA-ISO-42010",
+        "EA-KRUCHTEN-41",
+        "EA-ATAM",
+        "EA-ZACHMAN",
+        "EA-FEAF",
+        "EA-C4",
+        "EA-ADR",
+        "EA-NYGARD-ADR"
       ],
       "note": "Fuentes iniciales de la parte; deben ampliarse y vincularse a afirmaciones al construir la clase."
     }

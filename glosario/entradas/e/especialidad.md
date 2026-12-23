@@ -6,25 +6,33 @@
 
 ## Definición
 
-Profundidad para emitir juicio en un dominio.
+Conjunto de decisiones que una función de arquitectura toma como propias.
 
-Definición de trabajo de [SE-005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md).
+Definición de trabajo de [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md).
+
+El programa usa el término con matices según la clase; el sentido principal es el anterior y los demás lo precisan:
+
+- En [SE-005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md): Profundidad para emitir juicio en un dominio.
 
 ## Por qué importa
 
-Su importancia se desarrolla en las clases enlazadas en «Dónde se enseña».
+La clase donde se define, [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md), existe con este propósito: la clase existe para que dejes de usar «arquitecto» como un título genérico y lo uses como un conjunto de especialidades con decisiones distintas: quién decide qué capacidades necesita una institución, quién diseña una solución que las cumple, quién fija las tecnologías aprobadas, quién responde por los datos y quién por la seguridad.
 
 ## Cómo funciona
 
-Según [SE-005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md):
+Según [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md):
 
-Un **rol** agrupa responsabilidades necesarias en un contexto: quien facilita una retrospectiva o responde por un servicio puede cambiar sin que cambie su cargo. Una **especialidad** expresa profundidad de conocimiento y juicio. La **responsabilidad** se refiere a un resultado; la **autoridad**, a la capacidad legítima de decidir. Un cargo organizativo puede combinar varios roles o no describirlos con precisión.
+Dos personas con el mismo título pueden decidir cosas distintas, y dos con títulos distintos pueden decidir lo mismo. La unidad de análisis es la decisión: *elegir el motor de base de datos*, *fijar las zonas de red*, *aprobar una excepción de estándar*. La matriz de esta clase lista 16 decisiones del proyecto de permisos y asigna una letra por especialidad.
+
+Según [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md):
+
+El caso completo de Valle Claro tiene 16 decisiones (desde «priorizar capacidades donde invertir» hasta «definir las interfaces del sistema de emergencias») y 15 especialidades. El programa lo valida en milisegundos:
 
 ## Ejemplo
 
-Contexto concreto en el que aparece el término, de la sección «Ejemplo profesional» de [SE-005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md):
+Ejemplo de [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md) (sección «Ejemplo profesional»):
 
-En recuperación de cuenta, producto define resultado, UX diseña prueba comprensible, seguridad modela abuso, soporte aporta casos y plataforma implementa identidad. La decisión sobre fricción pertenece al conjunto porque reduce fraude y puede excluir usuarios.
+El caso completo de Valle Claro tiene 16 decisiones (desde «priorizar capacidades donde invertir» hasta «definir las interfaces del sistema de emergencias») y 15 especialidades. El programa lo valida en milisegundos:
 
 ## Errores y confusiones comunes
 
@@ -36,12 +44,12 @@ Errores que las clases asocian con este término (síntoma → causa → correcc
 
 Lo que las clases dicen sobre dónde deja de valer este término:
 
-- En el carril A, la misma persona, con el mismo conocimiento, solo puede aprobar o rechazar lo construido: la especialidad existe, pero entró cuando ya no podía influir sin rehacer. ([SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md))
+- Contar cuántas decisiones decide o ejecuta cada especialidad frente a cuántas solo comenta muestra los cuellos de botella. ([SE-613](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md))
 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-003](../../../classes/part-00-ingenieria-de-software-como-profesion/se-003-ciclo-de-vida-completo-y-responsabilidades-profesionales/README.md), [SE-004](../../../classes/part-00-ingenieria-de-software-como-profesion/se-004-etica-interes-publico-y-consecuencias-de-las-decisiones-tecnicas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Dominio](../d/dominio.md), [Profundidad](../p/profundidad.md), [Escalamiento](./escalamiento.md), [Facilitación](../f/facilitacion.md), [Handoff](../h/handoff.md), [Revisión independiente](../r/revision-independiente.md).
+- **Ver también:** [Arquitectura](../a/arquitectura.md), [Conjunto](../c/conjunto.md), [Dominio](../d/dominio.md), [Función](../f/funcion.md), [Arquitectura empresarial](../a/arquitectura-empresarial.md), [Capacidad](../c/capacidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -49,10 +57,11 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 **Se define o se desarrolla en:**
 
 - [SE-005 — Roles, especialidades y colaboración interdisciplinaria](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) — [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md), Ingeniería de software como profesión.
+- [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
-**También se usa en** (2 clases más lo mencionan; las que más):
+**También se usa en** (3 clases más lo mencionan; las que más):
 
-[SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md), [SE-012](../../../classes/part-00-ingenieria-de-software-como-profesion/se-012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md).
+[SE-335](../../../classes/part-27-arquitectura-de-software-y-dominio/se-335-taller-revisar-una-arquitectura-contra-escenarios/README.md), [SE-614](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor/README.md), [SE-012](../../../classes/part-00-ingenieria-de-software-como-profesion/se-012-proyecto-mapa-profesional-y-contrato-personal-de-aprendizaje/README.md).
 
 ## Sinónimos y traducción
 

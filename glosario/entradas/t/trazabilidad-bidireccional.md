@@ -40,7 +40,7 @@ Mantener la trazabilidad cuesta; en proyectos pequeños o de bajo riesgo una ver
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-150](../../../classes/part-12-ingenieria-de-requisitos/se-150-priorizacion-dependencias-y-negociacion/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Capacidad](../c/capacidad.md), [Origen](../o/origen.md), [Peligro](../p/peligro.md), [Verificación](../v/verificacion.md), [Afirmación](../a/afirmacion.md), [Análisis de impacto](../a/analisis-de-impacto.md).
+- **Ver también:** [Capacidad](../c/capacidad.md), [Origen](../o/origen.md), [Peligro](../p/peligro.md), [Requisito](../r/requisito.md), [Afirmación](../a/afirmacion.md), [Análisis de impacto](../a/analisis-de-impacto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

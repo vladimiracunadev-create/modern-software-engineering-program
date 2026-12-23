@@ -45,7 +45,7 @@ Supone que la métrica es un producto exacto de los factores y que no hay intera
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Métrica](../m/metrica.md), [Problemas](../p/problemas.md), [Resultado](../r/resultado.md), [Abstracción](../a/abstraccion.md), [Corrección por comparaciones múltiples](../c/correccion-por-comparaciones-multiples.md), [Dominio](./dominio.md).
+- **Ver también:** [Métrica](../m/metrica.md), [Problemas](../p/problemas.md), [Requisito](../r/requisito.md), [Resultado](../r/resultado.md), [Abstracción](../a/abstraccion.md), [Corrección por comparaciones múltiples](../c/correccion-por-comparaciones-multiples.md).
 - **Se confunde con:** `problem-tree.md` debe conservar autorización y presupuesto como restricciones transversales y proponer una segunda descomposición; una lista de funciones del programa no equivale a descomponer el problema.
 
 ## Dónde se enseña

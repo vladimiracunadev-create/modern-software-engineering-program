@@ -11,8 +11,8 @@ está en [`ID-MIGRATION.md`](ID-MIGRATION.md).
 
 ## Qué define el programa y qué lo cumple
 
-- **Títulos y rangos fijos.** `scripts/build_program_blueprint.py` ya define las 51 partes y
-  sus 612 títulos en secuencia pedagógica; las Partes 00–22 conservan el número de siempre.
+- **Títulos y rangos fijos.** `scripts/build_program_blueprint.py` ya define las 52 partes y
+  sus 624 títulos en secuencia pedagógica; las Partes 00–22 conservan el número de siempre.
   La regla de ID es `12 × parte + posición` (la posición va de 1 a 12). Las partes 34
   (`SE-409`–`SE-420`, etapa E) y 42 (`SE-505`–`SE-516`, etapa G) nacieron reservadas y ya
   están desarrolladas. El primer encabezado de cada clase debe ser exactamente

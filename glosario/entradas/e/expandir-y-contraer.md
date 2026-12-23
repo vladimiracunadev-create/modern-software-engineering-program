@@ -42,7 +42,7 @@ Tiene un costo: más pasos, más despliegues, escritura doble y un periodo en qu
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-353](../../../classes/part-29-datos-persistencia-y-recuperacion/se-353-consultas-indices-y-patrones-de-acceso/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Cambio incompatible](../c/cambio-incompatible.md), [Estrategia](./estrategia.md), [Estructura](./estructura.md), [Patrón](../p/patron.md), [Cambio semántico](../c/cambio-semantico.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md).
+- **Ver también:** [Cambio incompatible](../c/cambio-incompatible.md), [Estrategia](./estrategia.md), [Estructura](./estructura.md), [Fase](../f/fase.md), [Cambio semántico](../c/cambio-semantico.md), [Compatibilidad hacia adelante](../c/compatibilidad-hacia-adelante.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

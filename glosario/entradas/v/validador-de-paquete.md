@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-467](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-467-taller-explotar-y-reparar-un-control-aparente/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Estructura](../e/estructura.md), [Evidencia](../e/evidencia.md), [Paquete](../p/paquete.md), [Excepción](../e/excepcion.md), [Huella canónica](../h/huella-canonica.md), [Paquete de evidencia](../p/paquete-de-evidencia.md).
+- **Ver también:** [Estructura](../e/estructura.md), [Evidencia](../e/evidencia.md), [Paquete](../p/paquete.md), [Requisito](../r/requisito.md), [Excepción](../e/excepcion.md), [Huella canónica](../h/huella-canonica.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

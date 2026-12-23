@@ -41,7 +41,7 @@ El análisis solo encuentra lo que está en el conjunto: si la elicitación no r
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-144](../../../classes/part-11-economia-metricas-y-decisiones-de-producto/se-144-proyecto-caso-de-viabilidad-tecnico-economica/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conflicto](../c/conflicto.md), [Conjunto](../c/conjunto.md), [Dependencia](../d/dependencia.md), [Conocimiento tácito y supuestos](../c/conocimiento-tacito-y-supuestos.md), [Elicitación](../e/elicitacion.md), [Especificación](../e/especificacion.md).
+- **Ver también:** [Conflicto](../c/conflicto.md), [Conjunto](../c/conjunto.md), [Dependencia](../d/dependencia.md), [Hueco](../h/hueco.md), [Conocimiento tácito y supuestos](../c/conocimiento-tacito-y-supuestos.md), [Elicitación](../e/elicitacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -50,7 +50,7 @@ El análisis solo encuentra lo que está en el conjunto: si la elicitación no r
 
 - [SE-145 — Elicitación, análisis, especificación y validación](../../../classes/part-12-ingenieria-de-requisitos/se-145-elicitacion-analisis-especificacion-y-validacion/README.md) — [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md), Ingeniería de requisitos.
 
-**También se usa en** (364 clases más lo mencionan; las que más):
+**También se usa en** (371 clases más lo mencionan; las que más):
 
 [SE-451](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-451-rtos-y-planificacion-de-tiempo-real/README.md), [SE-455](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-455-taller-analizar-un-fallo-real-frente-a-las-normas/README.md), [SE-445](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-445-riesgo-peligro-y-seguridad-funcional-hara-fmea-fta-y-stpa/README.md), [SE-268](../../../classes/part-22-embedded-iot-y-tiempo-real/se-268-sistemas-de-tiempo-real-y-deadlines/README.md), [SE-566](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-566-constitucion-specify-clarify-plan-y-tasks/README.md), [SE-449](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-449-dispositivos-medicos-iec-62304/README.md), [SE-483](../../../classes/part-40-ci-cd-iac-y-platform-engineering/se-483-tests-seguridad-y-politicas-como-gates/README.md), [SE-100](../../../classes/part-08-entornos-herramientas-y-depuracion/se-100-compiladores-linters-formatters-y-analisis-estatico/README.md).
 

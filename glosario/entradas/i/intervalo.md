@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md), [SE-005](../../../classes/part-00-ingenieria-de-software-como-profesion/se-005-roles-especialidades-y-colaboracion-interdisciplinaria/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Rango](../r/rango.md), [Confusor](../c/confusor.md), [Hecho observado](../h/hecho-observado.md), [Hipótesis](../h/hipotesis.md), [Incertidumbre](./incertidumbre.md), [Inferencia](./inferencia.md).
+- **Ver también:** [Método](../m/metodo.md), [Rango](../r/rango.md), [Confusor](../c/confusor.md), [Hecho observado](../h/hecho-observado.md), [Hipótesis](../h/hipotesis.md), [Incertidumbre](./incertidumbre.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

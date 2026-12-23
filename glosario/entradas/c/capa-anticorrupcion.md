@@ -36,7 +36,7 @@ Añade un componente que mantener y un salto más en el camino de los datos. Si 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-380](../../../classes/part-31-integracion-eventos-y-mensajeria/se-380-compatibilidad-de-esquemas-y-registros/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Componente](./componente.md), [Contextos](./contextos.md), [Modelo](../m/modelo.md), [Traducción](../t/traduccion.md), [Comparación en sombra](./comparacion-en-sombra.md), [Conformista](./conformista.md).
+- **Ver también:** [Componente](./componente.md), [Contextos](./contextos.md), [Interfaz](../i/interfaz.md), [Modelo](../m/modelo.md), [Comparación en sombra](./comparacion-en-sombra.md), [Conformista](./conformista.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña
@@ -46,6 +46,7 @@ Añade un componente que mantener y un salto más en el camino de los datos. Si 
 - [SE-381 — Anti-corruption layers y traducción de modelos](../../../classes/part-31-integracion-eventos-y-mensajeria/se-381-anti-corruption-layers-y-traduccion-de-modelos/README.md) — [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md), Integración, eventos y mensajería.
 - [SE-521 — Strangler, branch by abstraction y anticorruption](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/se-521-strangler-branch-by-abstraction-y-anticorruption/README.md) — [Parte 43](../../../classes/part-43-mantenimiento-y-modernizacion-legacy/README.md), Mantenimiento y modernización legacy.
 - [SE-546 — DDD como lenguaje ubicuo y contexto para agentes](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-546-ddd-como-lenguaje-ubicuo-y-contexto-para-agentes/README.md) — [Parte 45](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md), Metodologías de desarrollo: de TDD a ODD.
+- [SE-620 — AS-IS, TO-BE, brechas y arquitecturas de transición](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion/README.md) — [Parte 51](../../../classes/part-51-arquitectura-empresarial-y-de-soluciones/README.md), Arquitectura empresarial y de soluciones.
 
 **También se usa en** (4 clases más lo mencionan; las que más):
 

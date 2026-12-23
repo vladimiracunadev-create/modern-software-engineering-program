@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Función](../f/funcion.md), [Comparabilidad y reporte](../c/comparabilidad-y-reporte.md), [Modelo de costo y pregunta](../m/modelo-de-costo-y-pregunta.md), [Reloj, repetición y distribución](../r/reloj-repeticion-y-distribucion.md), [Warm-up, caché y aislamiento](../w/warm-up-cache-y-aislamiento.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Función](../f/funcion.md), [Método](../m/metodo.md), [Comparabilidad y reporte](../c/comparabilidad-y-reporte.md), [Modelo de costo y pregunta](../m/modelo-de-costo-y-pregunta.md), [Reloj, repetición y distribución](../r/reloj-repeticion-y-distribucion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

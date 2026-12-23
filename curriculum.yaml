@@ -28,9 +28,9 @@
     ],
     "classes": 180
   },
-  "part_count": 51,
-  "class_count": 612,
-  "estimated_hours": 2754,
+  "part_count": 52,
+  "class_count": 624,
+  "estimated_hours": 2808,
   "planned_scope": {
     "decision": "docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md",
     "decisions": [
@@ -38,11 +38,11 @@
       "docs/adr/ADR-006-extend-program-parts-45-48-and-roles.md",
       "docs/adr/ADR-007-pedagogical-renumbering-and-new-parts.md"
     ],
-    "part_count": 51,
-    "class_count": 612,
-    "estimated_hours": 2754,
+    "part_count": 52,
+    "class_count": 624,
+    "estimated_hours": 2808,
     "first_class": "SE-001",
-    "last_class": "SE-612",
+    "last_class": "SE-624",
     "unpublished_parts": []
   },
   "stages": [
@@ -5483,6 +5483,112 @@
           "kind": "project",
           "estimated_hours": 8,
           "path": "classes/part-50-machine-learning-en-produccion-y-mlops/se-612-proyecto-sistema-de-ml-operable-con-evidencia"
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "stage": "E",
+      "stage_title": "Diseño, arquitectura, datos e integración",
+      "title": "Arquitectura empresarial y de soluciones",
+      "owner": "suite",
+      "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones",
+      "lessons": [
+        {
+          "id": "SE-613",
+          "number": 613,
+          "title": "Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades"
+        },
+        {
+          "id": "SE-614",
+          "number": 614,
+          "title": "Estrategia, capacidades y cadena de valor",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor"
+        },
+        {
+          "id": "SE-615",
+          "number": 615,
+          "title": "TOGAF: ADM, repositorio, bloques de arquitectura y contratos",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos"
+        },
+        {
+          "id": "SE-616",
+          "number": 616,
+          "title": "Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam"
+        },
+        {
+          "id": "SE-617",
+          "number": 617,
+          "title": "C4 y UML: del contexto al despliegue",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue"
+        },
+        {
+          "id": "SE-618",
+          "number": 618,
+          "title": "BPMN y DMN: procesos y decisiones ejecutables",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables"
+        },
+        {
+          "id": "SE-619",
+          "number": 619,
+          "title": "ArchiMate y la comparación de notaciones",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones"
+        },
+        {
+          "id": "SE-620",
+          "number": 620,
+          "title": "AS-IS, TO-BE, brechas y arquitecturas de transición",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion"
+        },
+        {
+          "id": "SE-621",
+          "number": 621,
+          "title": "Decisión arquitectónica: matriz ponderada, sensibilidad y ADR",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr"
+        },
+        {
+          "id": "SE-622",
+          "number": 622,
+          "title": "Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar",
+          "kind": "class",
+          "estimated_hours": 4,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-622-gobierno-de-arquitectura-excepciones-portafolio-y-construir-comprar-o-reutilizar"
+        },
+        {
+          "id": "SE-623",
+          "number": 623,
+          "title": "Taller: evaluar una institución de punta a punta",
+          "kind": "studio",
+          "estimated_hours": 6,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta"
+        },
+        {
+          "id": "SE-624",
+          "number": 624,
+          "title": "Proyecto: dossier de arquitectura empresarial trazable",
+          "kind": "project",
+          "estimated_hours": 8,
+          "path": "classes/part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable"
         }
       ]
     }

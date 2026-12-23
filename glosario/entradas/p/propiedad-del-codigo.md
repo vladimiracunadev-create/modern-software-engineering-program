@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-529](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-529-liderazgo-tecnico-sin-autoridad-formal/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Responsabilidad](../r/responsabilidad.md), [Sobre](../s/sobre.md), [Carga cognitiva](../c/carga-cognitiva.md), [Contrato entre equipos](../c/contrato-entre-equipos.md), [Factor de camión](../f/factor-de-camion.md), [Frontera de equipo](../f/frontera-de-equipo.md).
+- **Ver también:** [Asignación](../a/asignacion.md), [Responsabilidad](../r/responsabilidad.md), [Sobre](../s/sobre.md), [Carga cognitiva](../c/carga-cognitiva.md), [Contrato entre equipos](../c/contrato-entre-equipos.md), [Factor de camión](../f/factor-de-camion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

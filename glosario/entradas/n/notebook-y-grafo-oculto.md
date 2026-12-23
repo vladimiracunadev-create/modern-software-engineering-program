@@ -1,6 +1,6 @@
 # Notebook y grafo oculto
 
-[↑ Glosario](../../README.md) · [← Normativo](./normativo.md) · [Nube híbrida →](./nube-hibrida.md)
+[↑ Glosario](../../README.md) · [← Notación](./notacion.md) · [Nube híbrida →](./nube-hibrida.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Normativo](./normativo.md) · [Nube híbrida →](./nube-hibrida.md)
+[↑ Glosario](../../README.md) · [← Notación](./notacion.md) · [Nube híbrida →](./nube-hibrida.md)

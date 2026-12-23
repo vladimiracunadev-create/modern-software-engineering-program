@@ -44,7 +44,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-349](../../../classes/part-29-datos-persistencia-y-recuperacion/se-349-modelado-conceptual-logico-y-fisico/README.md), [SE-359](../../../classes/part-29-datos-persistencia-y-recuperacion/se-359-taller-corregir-una-migracion-peligrosa/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Intervalo](../i/intervalo.md), [Retención](../r/retencion.md), [Verificación](../v/verificacion.md), [Bitácora de cambios](../b/bitacora-de-cambios.md), [Límite declarado](../l/limite-declarado.md), [Paquete de capa de datos](../p/paquete-de-capa-de-datos.md).
+- **Ver también:** [Intervalo](../i/intervalo.md), [Método](./metodo.md), [Retención](../r/retencion.md), [Verificación](../v/verificacion.md), [Bitácora de cambios](../b/bitacora-de-cambios.md), [Límite declarado](../l/limite-declarado.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

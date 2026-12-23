@@ -132,8 +132,8 @@ Al crear este plan existen 8 etapas, 40 partes, 480 IDs consecutivos y 521 pági
 ejecutable común, con seis pruebas. Hay tres workflows. Estos marcadores de estado se
 sincronizan en la auditoría vigente; esta oración queda como línea base histórica.
 
-Estado actual (2026-11-23): las 51 partes están desarrolladas y publicadas con CI verde
-(`SE-001`–`SE-612`); sus hitos figuran como hechos en
+Estado actual (2026-12-22): las 52 partes están desarrolladas y publicadas con CI verde
+(`SE-001`–`SE-624`; la Parte 51 se añadió por ADR-008); sus hitos figuran como hechos en
 las listas de abajo. Las Partes 34 y 42 se reservaron por
 [ADR-007](adr/ADR-007-pedagogical-renumbering-and-new-parts.md), que también reordenó las partes en
 secuencia pedagógica; los IDs de esta lista son los vigentes y el mapa con los anteriores está en
@@ -927,6 +927,21 @@ anterior está en [`ID-MIGRATION.md`](ID-MIGRATION.md).
 - [x] `SE-610` — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF.
 - [x] `SE-611` — Taller: degradar y recuperar un modelo.
 - [x] `SE-612` — Proyecto: sistema de ML operable con evidencia.
+
+### Parte 51 — Arquitectura empresarial y de soluciones (ADR-008)
+
+- [x] `SE-613` — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades.
+- [x] `SE-614` — Estrategia, capacidades y cadena de valor.
+- [x] `SE-615` — TOGAF: ADM, repositorio, bloques de arquitectura y contratos.
+- [x] `SE-616` — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM.
+- [x] `SE-617` — C4 y UML: del contexto al despliegue.
+- [x] `SE-618` — BPMN y DMN: procesos y decisiones ejecutables.
+- [x] `SE-619` — ArchiMate y la comparación de notaciones.
+- [x] `SE-620` — AS-IS, TO-BE, brechas y arquitecturas de transición.
+- [x] `SE-621` — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR.
+- [x] `SE-622` — Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar.
+- [x] `SE-623` — Taller: evaluar una institución de punta a punta.
+- [x] `SE-624` — Proyecto: dossier de arquitectura empresarial trazable.
 
 ## Orden de ejecución y registro
 

@@ -37,7 +37,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-553](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-553-capacidades-y-limites-de-los-modelos-generativos/README.md), [SE-561](../../../classes/part-46-desarrollo-de-software-asistido-por-ia/se-561-evals-de-exactitud-utilidad-costo-y-latencia/README.md), [SE-603](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-603-experimentos-y-entrenamiento-reproducible/README.md), [SE-604](../../../classes/part-50-machine-learning-en-produccion-y-mlops/se-604-evaluacion-sesgos-y-validacion-de-modelos/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Ajuste](./ajuste.md), [Capa](../c/capa.md), [Matriz](../m/matriz.md), [Rango](../r/rango.md), [Ajuste fino](./ajuste-fino.md), [Cómputo de entrenamiento](../c/computo-de-entrenamiento.md).
+- **Ver también:** [Ajuste](./ajuste.md), [Capa](../c/capa.md), [Matriz](../m/matriz.md), [Peso](../p/peso.md), [Ajuste fino](./ajuste-fino.md), [Cómputo de entrenamiento](../c/computo-de-entrenamiento.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

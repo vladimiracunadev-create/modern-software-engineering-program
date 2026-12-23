@@ -1,6 +1,6 @@
 # Criterio de éxito
 
-[↑ Glosario](../../README.md) · [← Criterio de aceptación](./criterio-de-aceptacion.md) · [Criterio de parada →](./criterio-de-parada.md)
+[↑ Glosario](../../README.md) · [← Criterio de desempate](./criterio-de-desempate.md) · [Criterio de parada →](./criterio-de-parada.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 14](../../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Criterio de aceptación](./criterio-de-aceptacion.md) · [Criterio de parada →](./criterio-de-parada.md)
+[↑ Glosario](../../README.md) · [← Criterio de desempate](./criterio-de-desempate.md) · [Criterio de parada →](./criterio-de-parada.md)

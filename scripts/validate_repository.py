@@ -193,8 +193,12 @@ def validate_id_migration() -> None:
     payload = read_json("docs/ID-MIGRATION.json")
     classes = payload["classes"]
     parts = payload["parts"]
-    if payload["new_scope"] != {"parts": ps.PLANNED_PART_COUNT, "classes": ps.PLANNED_CLASS_COUNT}:
-        raise AssertionError("ID-MIGRATION.json: new_scope does not match program_state.py")
+    # La migración es histórica (ADR-007: 51 partes, 612 clases). Las partes añadidas después
+    # (ADR-008, desde la 51) se agregan al final y no figuran en el mapa.
+    migration_parts = payload["new_scope"]["parts"]
+    migration_classes = migration_parts * ps.CLASSES_PER_PART
+    if payload["new_scope"] != {"parts": migration_parts, "classes": migration_classes} or migration_parts > ps.PLANNED_PART_COUNT:
+        raise AssertionError("ID-MIGRATION.json: new_scope is inconsistent with program_state.py")
     old_ids = [item["old"] for item in classes]
     new_ids = [item["new"] for item in classes]
     if old_ids != [f"SE-{n:03d}" for n in range(1, payload["old_scope"]["classes"] + 1)]:
@@ -204,8 +208,8 @@ def validate_id_migration() -> None:
     reserved = {class_id for number in payload["reserved_parts"] for class_id in ps.class_ids(int(number))}
     if set(new_ids) & reserved:
         raise AssertionError("ID-MIGRATION.json: a reserved class ID is the target of a migrated class")
-    if len(set(new_ids) | reserved) != ps.PLANNED_CLASS_COUNT:
-        raise AssertionError("ID-MIGRATION.json: migrated plus reserved IDs must cover the planned scope exactly")
+    if len(set(new_ids) | reserved) != migration_classes:
+        raise AssertionError("ID-MIGRATION.json: migrated plus reserved IDs must cover the migration scope exactly")
     for item in classes:
         old_number, new_number = int(item["old"][3:]), int(item["new"][3:])
         old_part, offset = divmod(old_number - 1, ps.CLASSES_PER_PART)

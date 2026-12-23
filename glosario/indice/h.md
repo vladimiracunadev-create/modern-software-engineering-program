@@ -2,7 +2,7 @@
 
 [↑ Glosario](../README.md) · [← G](g.md) · [I →](i.md)
 
-66 entradas que empiezan por H.
+67 entradas que empiezan por H.
 
 - [Habilidad](../entradas/h/habilidad.md) — concepto · apoyo · [SE-570](../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/se-570-skills-plugins-hooks-y-entornos-aislados/README.md). Una habilidad (*skill*) es un conjunto de instrucciones, a veces con scripts y documentos de apoyo, empaquetado con una descripción, que el agente carga cuando la tarea lo…
 - [Hallazgo](../entradas/h/hallazgo.md) — concepto · troncal · [SE-036](../../classes/part-02-sistemas-operativos-terminal-y-automatizacion-base/se-036-proyecto-kit-de-diagnostico-multiplataforma/README.md). Un hallazgo es la observación de un incumplimiento con su criterio, lugar, reproducción, afectados, gravedad y evidencia ([SE-179](../../classes/part-14-experiencia-accesibilidad-e-internacionalizacion/se-179-taller-auditar-y-reparar-un-flujo-excluyente/README.md)). Otros usos en el programa: la coincidencia de una regla…
@@ -55,6 +55,7 @@
 - [Horizonte de reintentos](../entradas/h/horizonte-de-reintentos.md) — concepto · apoyo · [SE-384](../../classes/part-31-integracion-eventos-y-mensajeria/se-384-proyecto-flujo-integrado-tolerante-a-reintentos/README.md). Tiempo total durante el cual un emisor puede reenviar un mensaje, la suma de sus esperas.
 - [Hot path](../entradas/h/hot-path.md) — concepto · apoyo · [SE-020](../../classes/part-01-computadores-y-representacion-de-informacion/se-020-compilacion-interpretacion-bytecode-y-jit/README.md). Hot path es ruta observada con alta actividad.
 - [Hub, enlace y satélite](../entradas/h/hub-enlace-y-satelite.md) — concepto · apoyo · [SE-363](../../classes/part-30-ingenieria-de-datos-y-plataformas-de-datos/se-363-modelado-analitico-hechos-dimensiones-y-granularidad/README.md). Tablas de identidad, de relación y de atributos con historia de un Data Vault.
+- [Hueco](../entradas/h/hueco.md) — concepto · apoyo · [SE-618](../../classes/part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md). Combinación de entradas sin regla.
 - [Hueco de contenido](../entradas/h/hueco-de-contenido.md) — concepto · apoyo · [SE-456](../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/se-456-proyecto-paquete-de-aseguramiento-de-un-controlador/README.md). Peligro sin control, control sin requisito o requisito sin prueba.
 - [Huella](../entradas/h/huella.md) — concepto · troncal · [SE-212](../../classes/part-17-documentacion-y-conocimiento-tecnico/se-212-docs-as-code-revision-y-publicacion/README.md). Una huella es un valor derivado del contenido de un archivo, un resultado, una configuración o una especificación, normalmente un resumen criptográfico como SHA-256, que cambia si cambia…
 - [Huella (resumen) SHA-256](../entradas/h/huella-resumen-sha-256.md) — concepto · apoyo · [SE-540](../../classes/part-44-gestion-liderazgo-y-practica-profesional/se-540-proyecto-dossier-profesional-defendible/README.md). Valor de longitud fija calculado a partir del contenido de un archivo, que cambia si el contenido cambia.

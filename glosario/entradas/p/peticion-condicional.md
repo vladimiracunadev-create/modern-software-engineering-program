@@ -1,6 +1,6 @@
 # Petición condicional
 
-[↑ Glosario](../../README.md) · [← Perturbación](./perturbacion.md) · [Petición de decisión →](./peticion-de-decision.md)
+[↑ Glosario](../../README.md) · [← Peso](./peso.md) · [Petición de decisión →](./peticion-de-decision.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** E — Diseño, arquitectura, datos e integración · **Primera aparición:** [Parte 31](../../../classes/part-31-integracion-eventos-y-mensajeria/README.md)
 
@@ -69,4 +69,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Perturbación](./perturbacion.md) · [Petición de decisión →](./peticion-de-decision.md)
+[↑ Glosario](../../README.md) · [← Peso](./peso.md) · [Petición de decisión →](./peticion-de-decision.md)

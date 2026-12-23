@@ -1,6 +1,6 @@
 # Arquitectura MooN
 
-[↑ Glosario](../../README.md) · [← Arquitectura de información](./arquitectura-de-informacion.md) · [Arranque en frío →](./arranque-en-frio.md)
+[↑ Glosario](../../README.md) · [← Arquitectura empresarial](./arquitectura-empresarial.md) · [Arranque en frío →](./arranque-en-frio.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -54,4 +54,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Arquitectura de información](./arquitectura-de-informacion.md) · [Arranque en frío →](./arranque-en-frio.md)
+[↑ Glosario](../../README.md) · [← Arquitectura empresarial](./arquitectura-empresarial.md) · [Arranque en frío →](./arranque-en-frio.md)

@@ -1,6 +1,6 @@
 # Diario de pasos
 
-[↑ Glosario](../../README.md) · [← Diagrama como código](./diagrama-como-codigo.md) · [Diferencias de plataforma →](./diferencias-de-plataforma.md)
+[↑ Glosario](../../README.md) · [← Diagrama de secuencia](./diagrama-de-secuencia.md) · [Diferencias de plataforma →](./diferencias-de-plataforma.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 49](../../../classes/part-49-patrones-agenticos-y-sistemas-con-llm/README.md)
 
@@ -58,4 +58,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Diagrama como código](./diagrama-como-codigo.md) · [Diferencias de plataforma →](./diferencias-de-plataforma.md)
+[↑ Glosario](../../README.md) · [← Diagrama de secuencia](./diagrama-de-secuencia.md) · [Diferencias de plataforma →](./diferencias-de-plataforma.md)

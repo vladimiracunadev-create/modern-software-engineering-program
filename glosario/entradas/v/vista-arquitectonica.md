@@ -38,7 +38,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-325](../../../classes/part-27-arquitectura-de-software-y-dominio/se-325-drivers-restricciones-y-atributos-de-arquitectura/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Conjunto](../c/conjunto.md), [Relación](../r/relacion.md), [Representación](../r/representacion.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md), [Vista de ejecución](./vista-de-ejecucion.md).
+- **Ver también:** [Conjunto](../c/conjunto.md), [Preocupación](../p/preocupacion.md), [Relación](../r/relacion.md), [Representación](../r/representacion.md), [Radio de explosión](../r/radio-de-explosion.md), [Traza](../t/traza.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

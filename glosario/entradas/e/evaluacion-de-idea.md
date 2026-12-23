@@ -1,6 +1,6 @@
 # Evaluación de idea
 
-[↑ Glosario](../../README.md) · [← Evaluación](./evaluacion.md) · [Evaluación del harness →](./evaluacion-del-harness.md)
+[↑ Glosario](../../README.md) · [← Evaluación de arquitectura](./evaluacion-de-arquitectura.md) · [Evaluación del harness →](./evaluacion-del-harness.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** H — Ingeniería de software nativa con IA · **Primera aparición:** [Parte 47](../../../classes/part-47-spec-agentes-y-ciclo-de-vida-agentic/README.md)
 
@@ -66,4 +66,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Evaluación](./evaluacion.md) · [Evaluación del harness →](./evaluacion-del-harness.md)
+[↑ Glosario](../../README.md) · [← Evaluación de arquitectura](./evaluacion-de-arquitectura.md) · [Evaluación del harness →](./evaluacion-del-harness.md)

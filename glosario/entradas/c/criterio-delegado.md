@@ -1,6 +1,6 @@
 # Criterio delegado
 
-[↑ Glosario](../../README.md) · [← Criterio de salida](./criterio-de-salida.md) · [Criticidad →](./criticidad.md)
+[↑ Glosario](../../README.md) · [← Criterio de salida](./criterio-de-salida.md) · [Criterio excluyente →](./criterio-excluyente.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 44](../../../classes/part-44-gestion-liderazgo-y-practica-profesional/README.md)
 
@@ -63,4 +63,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Criterio de salida](./criterio-de-salida.md) · [Criticidad →](./criticidad.md)
+[↑ Glosario](../../README.md) · [← Criterio de salida](./criterio-de-salida.md) · [Criterio excluyente →](./criterio-excluyente.md)

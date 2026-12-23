@@ -1,6 +1,6 @@
 # Cadencia de actualización
 
-[↑ Glosario](../../README.md) · [← Cadena de respuesta](./cadena-de-respuesta.md) · [Caducidad →](./caducidad.md)
+[↑ Glosario](../../README.md) · [← Cadena de valor](./cadena-de-valor.md) · [Caducidad →](./caducidad.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** G — Operación, evolución y liderazgo · **Primera aparición:** [Parte 41](../../../classes/part-41-observabilidad-sre-e-incidentes/README.md)
 
@@ -71,4 +71,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Cadena de respuesta](./cadena-de-respuesta.md) · [Caducidad →](./caducidad.md)
+[↑ Glosario](../../README.md) · [← Cadena de valor](./cadena-de-valor.md) · [Caducidad →](./caducidad.md)

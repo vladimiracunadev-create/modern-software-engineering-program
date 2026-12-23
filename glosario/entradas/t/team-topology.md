@@ -1,6 +1,6 @@
 # Team topology
 
-[↑ Glosario](../../README.md) · [← Tasa monótona](./tasa-monotona.md) · [Technical Product Engineer →](./technical-product-engineer.md)
+[↑ Glosario](../../README.md) · [← TCO](./tco.md) · [Technical Product Engineer →](./technical-product-engineer.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 00](../../../classes/part-00-ingenieria-de-software-como-profesion/README.md)
 
@@ -57,4 +57,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Tasa monótona](./tasa-monotona.md) · [Technical Product Engineer →](./technical-product-engineer.md)
+[↑ Glosario](../../README.md) · [← TCO](./tco.md) · [Technical Product Engineer →](./technical-product-engineer.md)

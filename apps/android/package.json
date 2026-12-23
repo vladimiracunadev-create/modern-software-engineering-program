@@ -2,7 +2,7 @@
   "name": "ingenieria-software-moderna-app",
   "version": "0.2.0",
   "private": true,
-  "description": "App Android del Programa de Ingeniería de Software Moderna: 612 clases, 32 casos y glosario embebidos, sin conexión",
+  "description": "App Android del Programa de Ingeniería de Software Moderna: 624 clases, 32 casos y glosario embebidos, sin conexión",
   "engines": {
     "node": ">=22 <27"
   },

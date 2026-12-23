@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-001](../../../classes/part-00-ingenieria-de-software-como-profesion/se-001-software-sistemas-y-productos-fronteras-de-la-disciplina/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Crisis del software](../c/crisis-del-software.md), [Integración continua](./integracion-continua.md), [Lote](../l/lote.md), [Retroalimentación](../r/retroalimentacion.md).
+- **Ver también:** [Crisis del software](../c/crisis-del-software.md), [Integración continua](./integracion-continua.md), [Iteración](./iteracion.md), [Lote](../l/lote.md), [Retroalimentación](../r/retroalimentacion.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

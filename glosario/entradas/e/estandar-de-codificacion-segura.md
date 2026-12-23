@@ -1,6 +1,6 @@
 # Estándar de codificación segura
 
-[↑ Glosario](../../README.md) · [← Estampida](./estampida.md) · [Estilo arquitectónico →](./estilo-arquitectonico.md)
+[↑ Glosario](../../README.md) · [← Estándar](./estandar.md) · [Estándar interno →](./estandar-interno.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -56,4 +56,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Estampida](./estampida.md) · [Estilo arquitectónico →](./estilo-arquitectonico.md)
+[↑ Glosario](../../README.md) · [← Estándar](./estandar.md) · [Estándar interno →](./estandar-interno.md)

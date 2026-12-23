@@ -1,6 +1,6 @@
 # Aserción
 
-[↑ Glosario](../../README.md) · [← Artefacto inmutable](./artefacto-inmutable.md) · [Aserción semántica →](./asercion-semantica.md)
+[↑ Glosario](../../README.md) · [← AS-IS](./as-is.md) · [Aserción semántica →](./asercion-semantica.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** desarrollada · **Familia:** F — Calidad, seguridad y entrega · **Primera aparición:** [Parte 37](../../../classes/part-37-sistemas-criticos-tiempo-real-y-normas-de-seguridad/README.md)
 
@@ -62,4 +62,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Artefacto inmutable](./artefacto-inmutable.md) · [Aserción semántica →](./asercion-semantica.md)
+[↑ Glosario](../../README.md) · [← AS-IS](./as-is.md) · [Aserción semántica →](./asercion-semantica.md)

@@ -42,7 +42,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Explicación](../e/explicacion.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Normativo](../n/normativo.md), [RFC](../r/rfc.md).
+- **Ver también:** [Explicación](../e/explicacion.md), [Cita de proximidad](../c/cita-de-proximidad.md), [Edición](../e/edicion.md), [Especificación](../e/especificacion.md), [Estándar](../e/estandar.md), [Normativo](../n/normativo.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

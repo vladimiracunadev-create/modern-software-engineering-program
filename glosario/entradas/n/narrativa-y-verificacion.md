@@ -40,7 +40,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** ninguno declarado en las clases.
-- **Ver también:** [Explicación](../e/explicacion.md), [Límite](../l/limite.md), [Resultado](../r/resultado.md), [Exploración frente a producto](../e/exploracion-frente-a-producto.md), [Notebook y grafo oculto](./notebook-y-grafo-oculto.md), [Proveniencia de datos](../p/proveniencia-de-datos.md).
+- **Ver también:** [Explicación](../e/explicacion.md), [Límite](../l/limite.md), [Método](../m/metodo.md), [Resultado](../r/resultado.md), [Exploración frente a producto](../e/exploracion-frente-a-producto.md), [Notebook y grafo oculto](./notebook-y-grafo-oculto.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

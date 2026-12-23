@@ -36,7 +36,7 @@ Las definiciones de [SE-131](../../../classes/part-10-descubrimiento-y-estrategi
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-130](../../../classes/part-10-descubrimiento-y-estrategia-de-producto/se-130-criterios-de-no-exito-y-decisiones-de-abandono/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Necesidades](../n/necesidades.md), [Descomponer la petición](../d/descomponer-la-peticion.md), [Preguntas de investigación](../p/preguntas-de-investigacion.md), [Reformular como problema](../r/reformular-como-problema.md), [Rúbrica de investigabilidad](../r/rubrica-de-investigabilidad.md).
+- **Ver también:** [Asignación](./asignacion.md), [Necesidades](../n/necesidades.md), [Descomponer la petición](../d/descomponer-la-peticion.md), [Preguntas de investigación](../p/preguntas-de-investigacion.md), [Reformular como problema](../r/reformular-como-problema.md), [Rúbrica de investigabilidad](../r/rubrica-de-investigabilidad.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

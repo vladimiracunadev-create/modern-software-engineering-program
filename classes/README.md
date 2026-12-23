@@ -1,14 +1,14 @@
 # Índice completo del currículo
 
-612 clases desarrolladas · 51 partes desarrolladas (`SE-001`–`SE-612`) · alcance completo: 612 clases en 51 partes.
+624 clases desarrolladas · 52 partes desarrolladas (`SE-001`–`SE-624`) · alcance completo: 624 clases en 52 partes.
 
 > [!WARNING]
-> Las Partes [00](./part-00-ingenieria-de-software-como-profesion/README.md)–[50](./part-50-machine-learning-en-produccion-y-mlops/README.md) (`SE-001`–`SE-612`) contienen clases desarrolladas, con texto íntegro, figuras y evidencia reproducible, pendientes de revisión editorial humana independiente. Todo el alcance del programa está publicado.
+> Las Partes [00](./part-00-ingenieria-de-software-como-profesion/README.md)–[51](./part-51-arquitectura-empresarial-y-de-soluciones/README.md) (`SE-001`–`SE-624`) contienen clases desarrolladas, con texto íntegro, figuras y evidencia reproducible, pendientes de revisión editorial humana independiente. Todo el alcance del programa está publicado.
 > Consulta [`../ROADMAP.md`](../ROADMAP.md) para conocer qué se incorporará.
 
 [← Volver al README principal](../README.md) · [🌐 Abrir el portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/) · [📐 Criterio de aprobación](../docs/PEDAGOGICAL-STANDARD.md)
 
-## Las 51 partes desarrolladas
+## Las 52 partes desarrolladas
 
 | Parte | Título | Etapa | Clases | Propietario |
 | --- | --- | --- | --- | --- |
@@ -63,10 +63,11 @@
 | 48 | [Harness y agentic engineering](part-48-harness-y-agentic-engineering/README.md) | H | [SE-577](./part-48-harness-y-agentic-engineering/se-577-anatomia-de-un-harness-modelo-contexto-herramientas-y-bucles/README.md)–[SE-588](./part-48-harness-y-agentic-engineering/se-588-proyecto-harness-minimo-gobernado-y-evaluado/README.md) | `suite` |
 | 49 | [Patrones agénticos y sistemas con LLM](part-49-patrones-agenticos-y-sistemas-con-llm/README.md) | H | [SE-589](./part-49-patrones-agenticos-y-sistemas-con-llm/se-589-workflows-frente-a-agentes-cuando-no-usar-un-agente/README.md)–[SE-600](./part-49-patrones-agenticos-y-sistemas-con-llm/se-600-proyecto-sistema-con-llm-evaluado-y-operable/README.md) | `suite` |
 | 50 | [Machine learning en producción y MLOps](part-50-machine-learning-en-produccion-y-mlops/README.md) | H | [SE-601](./part-50-machine-learning-en-produccion-y-mlops/se-601-ciclo-de-vida-de-ml-y-por-que-falla-en-produccion/README.md)–[SE-612](./part-50-machine-learning-en-produccion-y-mlops/se-612-proyecto-sistema-de-ml-operable-con-evidencia/README.md) | `suite` |
+| 51 | [Arquitectura empresarial y de soluciones](part-51-arquitectura-empresarial-y-de-soluciones/README.md) | E | [SE-613](./part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md)–[SE-624](./part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable/README.md) | `suite` |
 
 ---
 
-## Índice plano de las 612 clases desarrolladas
+## Índice plano de las 624 clases desarrolladas
 
 Cada título abre el `README.md` de la clase en GitHub. El enlace **portal** abre
 la misma entrada en GitHub Pages. Esto permite auditar contenido y publicación
@@ -786,5 +787,19 @@ sin recorrer carpetas manualmente.
 - [SE-610 — Gobierno de IA y regulación: EU AI Act, ISO 42001 y NIST AI RMF](part-50-machine-learning-en-produccion-y-mlops/se-610-gobierno-de-ia-y-regulacion-eu-ai-act-iso-42001-y-nist-ai-rmf/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-610.html)
 - [SE-611 — Taller: degradar y recuperar un modelo](part-50-machine-learning-en-produccion-y-mlops/se-611-taller-degradar-y-recuperar-un-modelo/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-611.html)
 - [SE-612 — Proyecto: sistema de ML operable con evidencia](part-50-machine-learning-en-produccion-y-mlops/se-612-proyecto-sistema-de-ml-operable-con-evidencia/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-612.html)
+## [Parte 51 — Arquitectura empresarial y de soluciones](part-51-arquitectura-empresarial-y-de-soluciones/README.md)
+
+- [SE-613 — Qué es la arquitectura empresarial y en qué se distingue de las demás especialidades](part-51-arquitectura-empresarial-y-de-soluciones/se-613-que-es-la-arquitectura-empresarial-y-en-que-se-distingue-de-las-demas-especialidades/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-613.html)
+- [SE-614 — Estrategia, capacidades y cadena de valor](part-51-arquitectura-empresarial-y-de-soluciones/se-614-estrategia-capacidades-y-cadena-de-valor/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-614.html)
+- [SE-615 — TOGAF: ADM, repositorio, bloques de arquitectura y contratos](part-51-arquitectura-empresarial-y-de-soluciones/se-615-togaf-adm-repositorio-bloques-de-arquitectura-y-contratos/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-615.html)
+- [SE-616 — Marcos y estándares comparados: Zachman, FEAF, ISO 42010, 4+1 y ATAM](part-51-arquitectura-empresarial-y-de-soluciones/se-616-marcos-y-estandares-comparados-zachman-feaf-iso-42010-4-1-y-atam/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-616.html)
+- [SE-617 — C4 y UML: del contexto al despliegue](part-51-arquitectura-empresarial-y-de-soluciones/se-617-c4-y-uml-del-contexto-al-despliegue/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-617.html)
+- [SE-618 — BPMN y DMN: procesos y decisiones ejecutables](part-51-arquitectura-empresarial-y-de-soluciones/se-618-bpmn-y-dmn-procesos-y-decisiones-ejecutables/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-618.html)
+- [SE-619 — ArchiMate y la comparación de notaciones](part-51-arquitectura-empresarial-y-de-soluciones/se-619-archimate-y-la-comparacion-de-notaciones/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-619.html)
+- [SE-620 — AS-IS, TO-BE, brechas y arquitecturas de transición](part-51-arquitectura-empresarial-y-de-soluciones/se-620-as-is-to-be-brechas-y-arquitecturas-de-transicion/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-620.html)
+- [SE-621 — Decisión arquitectónica: matriz ponderada, sensibilidad y ADR](part-51-arquitectura-empresarial-y-de-soluciones/se-621-decision-arquitectonica-matriz-ponderada-sensibilidad-y-adr/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-621.html)
+- [SE-622 — Gobierno de arquitectura: excepciones, portafolio y construir, comprar o reutilizar](part-51-arquitectura-empresarial-y-de-soluciones/se-622-gobierno-de-arquitectura-excepciones-portafolio-y-construir-comprar-o-reutilizar/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-622.html)
+- [SE-623 — Taller: evaluar una institución de punta a punta](part-51-arquitectura-empresarial-y-de-soluciones/se-623-taller-evaluar-una-institucion-de-punta-a-punta/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-623.html)
+- [SE-624 — Proyecto: dossier de arquitectura empresarial trazable](part-51-arquitectura-empresarial-y-de-soluciones/se-624-proyecto-dossier-de-arquitectura-empresarial-trazable/README.md) · [🌐 portal](https://vladimiracunadev-create.github.io/modern-software-engineering-program/classes/SE-624.html)
 
 Generado desde [`../curriculum.yaml`](../curriculum.yaml); no editar a mano.

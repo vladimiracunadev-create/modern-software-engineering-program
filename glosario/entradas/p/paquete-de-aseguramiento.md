@@ -35,7 +35,7 @@ Ninguna clase fija un límite propio para este término; estos son los límites 
 ## Relación con otros conceptos
 
 - **Prerrequisito:** [Peligro](./peligro.md).
-- **Ver también:** [Afirmación](../a/afirmacion.md), [Argumento](../a/argumento.md), [Conjunto](../c/conjunto.md), [Resultado](../r/resultado.md), [Disparador de revisión](../d/disparador-de-revision.md), [Evidencia obsoleta](../e/evidencia-obsoleta.md).
+- **Ver también:** [Afirmación](../a/afirmacion.md), [Argumento](../a/argumento.md), [Conjunto](../c/conjunto.md), [Requisito](../r/requisito.md), [Disparador de revisión](../d/disparador-de-revision.md), [Evidencia obsoleta](../e/evidencia-obsoleta.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

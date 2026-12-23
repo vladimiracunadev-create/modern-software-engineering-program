@@ -1,6 +1,6 @@
 # Comité y cadencia
 
-[↑ Glosario](../../README.md) · [← Comisión](./comision.md) · [Command →](./command.md)
+[↑ Glosario](../../README.md) · [← Comité de revisión de arquitectura](./comite-de-revision-de-arquitectura.md) · [Command →](./command.md)
 
 > **Tipo:** concepto · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** C — Producto, requisitos y especificación · **Primera aparición:** [Parte 12](../../../classes/part-12-ingenieria-de-requisitos/README.md)
 
@@ -65,4 +65,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Comisión](./comision.md) · [Command →](./command.md)
+[↑ Glosario](../../README.md) · [← Comité de revisión de arquitectura](./comite-de-revision-de-arquitectura.md) · [Command →](./command.md)

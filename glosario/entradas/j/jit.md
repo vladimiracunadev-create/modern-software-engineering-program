@@ -1,6 +1,6 @@
 # JIT
 
-[↑ Glosario](../../README.md) · [← Iterable](../i/iterable.md) · [Job →](./job.md)
+[↑ Glosario](../../README.md) · [← Iteración](../i/iteracion.md) · [Job →](./job.md)
 
 > **Tipo:** sigla · **Nivel:** apoyo · **Profundidad:** compuesta desde las clases · **Familia:** A — Fundamentos de la profesión · **Primera aparición:** [Parte 01](../../../classes/part-01-computadores-y-representacion-de-informacion/README.md)
 
@@ -64,4 +64,4 @@ Las fuentes de este concepto están en las clases enlazadas (sección «Fuentes�
 
 ---
 
-[↑ Glosario](../../README.md) · [← Iterable](../i/iterable.md) · [Job →](./job.md)
+[↑ Glosario](../../README.md) · [← Iteración](../i/iteracion.md) · [Job →](./job.md)

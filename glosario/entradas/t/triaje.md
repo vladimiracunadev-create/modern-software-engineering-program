@@ -50,7 +50,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 ## Relación con otros conceptos
 
 - **Prerrequisito:** las clases previas [SE-464](../../../classes/part-38-seguridad-privacidad-y-cumplimiento/se-464-secure-sdlc-abuso-y-pruebas-negativas/README.md) (sin término del glosario que lo sustituya).
-- **Ver también:** [Análisis](../a/analisis.md), [Revisión](../r/revision.md), [Alto riesgo](../a/alto-riesgo.md), [CVSS](../c/cvss.md), [Divulgación coordinada](../d/divulgacion-coordinada.md), [Explotación conocida](../e/explotacion-conocida.md).
+- **Ver también:** [Análisis](../a/analisis.md), [Prioridad](../p/prioridad.md), [Revisión](../r/revision.md), [Alto riesgo](../a/alto-riesgo.md), [CVSS](../c/cvss.md), [Divulgación coordinada](../d/divulgacion-coordinada.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 
 ## Dónde se enseña

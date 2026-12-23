@@ -1,6 +1,6 @@
 # Contrato de bootstrap
 
-[↑ Glosario](../../README.md) · [← Contrato compatible](./contrato-compatible.md) · [Contrato de comparación →](./contrato-de-comparacion.md)
+[↑ Glosario](../../README.md) · [← Contrato de arquitectura](./contrato-de-arquitectura.md) · [Contrato de comparación →](./contrato-de-comparacion.md)
 
 > **Tipo:** concepto · **Nivel:** troncal · **Profundidad:** desarrollada · **Familia:** B — Programación y construcción · **Primera aparición:** [Parte 08](../../../classes/part-08-entornos-herramientas-y-depuracion/README.md)
 
@@ -77,4 +77,4 @@ Fuentes de las clases donde se enseña (cada una respalda el mecanismo que su cl
 
 ---
 
-[↑ Glosario](../../README.md) · [← Contrato compatible](./contrato-compatible.md) · [Contrato de comparación →](./contrato-de-comparacion.md)
+[↑ Glosario](../../README.md) · [← Contrato de arquitectura](./contrato-de-arquitectura.md) · [Contrato de comparación →](./contrato-de-comparacion.md)

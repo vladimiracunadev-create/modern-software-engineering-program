@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Leyes, fórmulas y conceptos cuantitativos. 67 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el nombre o una variante nombra una ley, una fórmula o un concepto cuantitativo. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.

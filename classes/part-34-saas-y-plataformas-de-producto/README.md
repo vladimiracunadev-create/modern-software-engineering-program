@@ -1,5 +1,9 @@
 # Parte 34 — SaaS y plataformas de producto
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 34: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-34.svg)
+<!-- visual-bloque:fin -->
+
 Las partes anteriores enseñaron a construir, probar, desplegar y operar software, a diseñar su arquitectura y a decidir qué producto vale la pena hacer. Esta parte junta esas capacidades en un tipo de producto que cambia casi todas las decisiones: el software que un proveedor opera para muchos clientes a la vez y cuyo ingreso no ocurre en la venta sino cada ciclo. El trabajo se organiza sobre *Tablero*, una herramienta ficticia de gestión de proyectos que pasa de licencia instalada a servicio en línea, abre un mercado de plantillas y lanza una tienda de merchandising. Cada clase mide un mecanismo con experimentos ejecutados de verdad (colas con y sin cuotas, un alta que se corta y se reanuda, un medidor de uso con eventos duplicados, un motor de derechos, un libro mayor de doble entrada con conciliación, hilos contra un inventario limitado) o con simulaciones de semilla fija cuyos parámetros son del autor.
 
 ## Pregunta rectora

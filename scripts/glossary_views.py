@@ -25,6 +25,10 @@ import glossary_data as data
 ROOT = Path(__file__).resolve().parents[1]
 COMPARISONS = ROOT / "glosario" / "comparaciones.json"
 VIEW_DIR = "glosario/vistas"
+SIMPLE_DIR = ROOT / "glosario" / "datos"
+BANNER = "../../site/assets/program/glosario.svg"
+DISCLAIMER = ("> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, "
+              "abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.")
 
 Entry = gc.Entry
 LineFor = Callable[[Entry, str], str]
@@ -265,8 +269,24 @@ def resolve_term(name: str) -> data.Concept | None:
 
 
 # --------------------------------------------------------------------------- utilidades de página
+@lru_cache(maxsize=1)
+def simple_definitions() -> dict[str, str]:
+    """Definiciones en lenguaje llano escritas a mano (``glosario/datos/sencillo-*.txt``, líneas ``slug|texto``)."""
+    found: dict[str, str] = {}
+    for path in sorted(SIMPLE_DIR.glob("sencillo-*.txt")):
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+            if not line.strip():
+                continue
+            slug, sep, body = line.partition("|")
+            if not sep or not body.strip() or slug in found:
+                raise ValueError(f"{path.name}:{number}: línea inválida o slug repetido ({slug!r})")
+            found[slug] = body.strip()
+    return found
+
+
 def _head(title: str, intro: str, rule: str | None = None) -> list[str]:
-    lines = [f"# Glosario · vista: {title}", "", "[↑ Glosario](../README.md) · [Todas las vistas](README.md)", "", intro, ""]
+    lines = [f"# Glosario · vista: {title}", "", "[↑ Glosario](../README.md) · [Todas las vistas](README.md)", "",
+             f"![Glosario del programa: conceptos y vistas de consulta]({BANNER})", "", DISCLAIMER, "", intro, ""]
     if rule:
         lines += [f"Criterio de pertenencia (determinista y reproducible): {rule}. Las entradas siguen siendo las del glosario único; "
                   "esta vista no crea conceptos ni los duplica.", ""]
@@ -324,9 +344,10 @@ def _view_alfabetico(items: list[Entry], line_for: LineFor) -> str:
 def _view_sencillo(items: list[Entry], line_for: LineFor) -> str:
     core = [e for e in items if data.tier_of(e.concept) == "troncal" and "role" not in e.concept.kinds]
     lines = _head("Glosario sencillo", f"Los {len(core)} conceptos troncales (los que estructuran una parte) con su definición en una frase, "
-                  "sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.",
+                  "explicada como se la explicarías a una persona que empieza, sin entrar en el detalle técnico. Para el detalle, ver [el glosario técnico](tecnico.md) o la entrada completa.",
                   "el concepto es troncal (varias clases lo definen o es tema y sección a la vez) y no es una guía de rol")
-    lines += _grouped(core, lambda e, base: f"- {gc.entry_link(e.concept, base)} — {_long_definition(e, 24)}")
+    simple = simple_definitions()
+    lines += _grouped(core, lambda e, base: f"- {gc.entry_link(e.concept, base)} — {simple.get(e.concept.slug) or _long_definition(e, 24)}")
     return _finish(lines)
 
 
@@ -338,7 +359,9 @@ def _view_tecnico(items: list[Entry], line_for: LineFor) -> str:
     def fmt(e: Entry, base: str) -> str:
         c = e.concept
         classes = ", ".join(gc.short_class_link(cid, base) for cid in gc.ranked_ids(c)[:4])
-        return f"- {gc.entry_link(c, base)} ({data.kind_of(c)}) — {_long_definition(e, 90)} Clases: {classes}."
+        plain = simple_definitions().get(c.slug)
+        simple = f" **En sencillo:** {plain}" if plain else ""
+        return f"- {gc.entry_link(c, base)} ({data.kind_of(c)}) — {_long_definition(e, 90)}{simple} Clases: {classes}."
     lines += _grouped(core, fmt)
     return _finish(lines)
 
@@ -362,7 +385,10 @@ def _view_bloque(items: list[Entry], line_for: LineFor) -> str:
                   "El bloque es la unidad de numeración local `SE-Pnn-Cnnn`.", "el bloque es el de la primera clase que define el concepto")
     for block in cm.blocks():
         members = sorted(by_block.get(block["id"], []), key=lambda e: (data.tier_of(e.concept) != "troncal", data.fold(e.concept.name)))
-        lines += [f"## Bloque {block['id']} — {block['title']}", "", f"{len(members)} conceptos.", ""]
+        classes = cm.block_classes(block["id"])
+        lines += [f"## Bloque {block['id']} — {block['title']}", "",
+                  f"![Mapa del bloque {block['id']}](../../site/assets/program/bloques/bloque-{block['id']}.svg)", "",
+                  f"{len(members)} conceptos que nacen en las {len(classes)} clases del bloque.", ""]
         lines += [line_for(e, VIEW_DIR) for e in members] + [""]
     return _finish(lines)
 
@@ -511,6 +537,27 @@ def index_markdown(items: list[Entry]) -> str:
                   "Ninguna vista copia las entradas: todas enlazan las mismas páginas del glosario, que a su vez enlazan las clases donde se enseña cada término.")
     lines += rows + ["", "Las comparaciones se editan en `glosario/comparaciones.json`; el resto de vistas se regeneran con `python scripts/build_glossary.py`.", ""]
     return _finish(lines)
+
+
+def hub_table(items: list[Entry]) -> str:
+    """Tabla «Elige según lo que buscas» del README del glosario, con conteos reales."""
+    core = sum(1 for e in items if data.tier_of(e.concept) == "troncal" and "role" not in e.concept.kinds)
+    counts = view_counts(items)
+    rows = [
+        ("Quiero entender un término sin jerga", "[Glosario sencillo](vistas/sencillo.md)", f"{len(simple_definitions())} conceptos troncales en lenguaje llano"),
+        ("Quiero la definición exacta", "[Glosario técnico](vistas/tecnico.md)", f"{core} conceptos con definición de clase y versión sencilla"),
+        ("Busco una palabra", "[Diccionario alfabético](vistas/alfabetico.md)", f"{len(items)} entradas, una página por letra"),
+        ("Estudio un bloque", "[Glosario por bloque](vistas/por-bloque.md)", f"{len(cm.blocks())} bloques con su mapa"),
+        ("Estudio una etapa", "[Glosario por etapa](vistas/por-etapa.md)", f"{len(data.program()['stages'])} etapas"),
+        ("Me preparo para un puesto", "[Glosario por rol](vistas/por-rol.md)", f"{len(role_classes())} guías de rol"),
+        ("Leo documentación en inglés", "[Inglés–español](vistas/ingles-espanol.md) · [Español–inglés](vistas/espanol-ingles.md)", "términos y falsos amigos"),
+        ("No sé qué significa una sigla", "[Siglas y abreviaturas](vistas/siglas.md)", "siglas con su desarrollo"),
+        ("Confundo dos conceptos", "[Se confunden](vistas/confusiones.md) · [Pares comparados](vistas/pares-comparados.md)", f"{len(comparisons())} pares con la diferencia"),
+        ("Busco un patrón, un método o una norma", "[Patrones de diseño](vistas/patrones-de-diseno.md) · [Metodologías](vistas/metodologias.md) · [Normas](vistas/estandares-y-normas.md)", "catálogos temáticos"),
+        ("Me interesa un dominio", "[IA](vistas/inteligencia-artificial.md) · [Seguridad](vistas/seguridad-y-privacidad.md) · [Cloud](vistas/cloud-y-operabilidad.md) · [Distribuidos](vistas/sistemas-distribuidos.md) · [Datos](vistas/datos-y-bases-de-datos.md)", "siete dominios"),
+    ]
+    lines = ["| Si… | Abre | Qué encontrarás |", "| --- | --- | --- |"] + [f"| {a} | {b} | {c} |" for a, b, c in rows]
+    return "\n".join(lines)
 
 
 def view_files(items: list[Entry], line_for: LineFor) -> dict[str, str]:

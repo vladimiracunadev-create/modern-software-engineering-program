@@ -1,5 +1,9 @@
 # Parte 06 — Paradigmas de programación
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 06: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-06.svg)
+<!-- visual-bloque:fin -->
+
 La CLI diagnóstica ya ejecuta una regla, pero una única implementación puede ocultar decisiones accidentales del lenguaje. El motor de reglas comparado toma el mismo dominio —seleccionar la siguiente prueba autorizada— y lo expresa con modelos distintos. La comparación no premia el código más corto: exige equivalencia observable, límites explícitos y una explicación de qué cambio futuro facilita o dificulta cada representación.
 
 ## Pregunta rectora

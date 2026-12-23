@@ -1,5 +1,9 @@
 # Parte 29 — Datos, persistencia y recuperación
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 29: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-29.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 27 dejó fronteras, agregados y decisiones registradas. La pregunta cambia de «cómo se divide el sistema» a «qué pasa con los datos cuando varias personas escriben a la vez, un cliente se equivoca, un despliegue cambia el esquema o una copia es lo único que queda». Esta parte trabaja sobre **la capa de datos de la plataforma de entregas de tareas**, un caso sintético: estudiantes, cursos, entregas y calificaciones guardados en una base que debe seguir siendo correcta, rápida, evolucionable y recuperable. Recorre el modelo conceptual, lógico y físico, la elección entre filas, documentos, claves y grafos, las transacciones y el aislamiento, las restricciones, los índices, las migraciones compatibles, la replicación y la partición, las cachés, los respaldos con su restauración, el ciclo de vida de los datos personales, un taller de migración peligrosa y un paquete de capa de datos recuperable.
 
 ## Pregunta rectora

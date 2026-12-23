@@ -1,5 +1,9 @@
 # Parte 20 — Backend, APIs y procesamiento asíncrono
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 20: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-20.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 19 terminó con una aplicación web que se comporta bien sin red. La pregunta cambia de «qué hace el cliente» a «qué hay al otro lado y qué promete». Esta parte trabaja sobre el **backend de la plataforma de entregas de tareas**, un caso sintético que recorre las doce clases: una frontera entre lo que se confirma ahora y lo que se completa después, recursos con métodos de semántica conocida, una interfaz elegida por su costo, errores con una sola forma, identidad y autorización por objeto, operaciones que se pueden repetir, trabajo diferido que se entrega al menos una vez, archivos que no caben en memoria, protección contra la avalancha, sondeos y apagado ordenado, una API defectuosa que reparar y un servicio contractual cuya promesa se comprueba.
 
 ## Pregunta rectora

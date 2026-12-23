@@ -1,5 +1,9 @@
 # Parte 38 — Seguridad, privacidad y cumplimiento
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 38: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-38.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 36](../part-36-calidad-rendimiento-y-resiliencia/README.md) enseñó a prometer una calidad medible y a medirla sin engañarse. La pregunta cambia de «¿cumple su promesa?» a «¿qué pasa cuando alguien quiere que no la cumpla?». Esta parte trabaja sobre **la plataforma de entregas de tareas**, un caso sintético, vista desde quien la ataca y desde quien la protege: alterar una nota, leer entregas ajenas, suplantar a un docente. Cada clase convierte una creencia («está cifrado», «tiene límite de intentos», «está anonimizado») en una medida, muestra cómo falla y declara qué no demuestra.
 
 ## Pregunta rectora

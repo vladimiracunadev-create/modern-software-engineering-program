@@ -1,5 +1,9 @@
 # Parte 09 — Bibliotecas, paquetes, SDK y automatización
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 09: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-09.svg)
+<!-- visual-bloque:fin -->
+
 La biblioteca de estructuras y algoritmos resolvió estructuras y el entorno reproducible de diagnóstico hizo reproducible su diagnóstico. El producto reutilizable con SDK y CLI convierte esa capacidad en un paquete con API, SDK y CLI. La parte sigue al consumidor: descubre el producto, instala dependencias, ejecuta un primer caso, automatiza, amplía con plugins y actualiza. Cada paso hace visible compatibilidad, procedencia, error y recuperación.
 
 ## Pregunta rectora

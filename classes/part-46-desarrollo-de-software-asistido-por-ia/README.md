@@ -1,5 +1,9 @@
 # Parte 46 — Desarrollo de software asistido por IA
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 46: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-46.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 44](../part-44-gestion-liderazgo-y-practica-profesional/README.md) cerró el bloque de gestión, liderazgo y práctica profesional con una exigencia: defender decisiones con evidencia. La pregunta cambia de «¿cómo defendemos lo que decidimos?» a «¿cómo defendemos lo que decidimos cuando parte del trabajo lo produjo un modelo que genera texto plausible sin saber si es verdad?». Esta parte trabaja sobre **el equipo de la plataforma educativa que incorpora un asistente al trabajo sobre el módulo de calificaciones**, el mismo sistema sintético de la [Parte 43](../part-43-mantenimiento-y-modernizacion-legacy/README.md): una función que calcula la nota final, notas guardadas como texto, un archivo de exportación y reglas de redondeo y aprobación que alguien tiene que fijar. El asistente es un caso de estudio y no un producto: ningún experimento llama a un modelo real, y los «modelos» son procesos sintéticos con parámetros declarados o código estándar que se ejecuta de verdad.
 
 ## Pregunta rectora

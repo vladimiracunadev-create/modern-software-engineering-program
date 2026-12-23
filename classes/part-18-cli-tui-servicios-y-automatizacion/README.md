@@ -1,5 +1,9 @@
 # Parte 18 — CLI, TUI, servicios y automatización
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 18: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-18.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 17](../part-17-documentacion-y-conocimiento-tecnico/README.md) terminó con una documentación que otra persona puede seguir. La pregunta cambia de «cómo se explica» a «qué ocurre cuando alguien, o algo, ejecuta la herramienta». Esta parte trabaja sobre `notas`, una **herramienta de línea de comandos sintética** de la plataforma de entregas de tareas que recorre las doce clases: una gramática con dos lectores, un flujo de datos por tuberías, una configuración con fuentes en conflicto, códigos de salida que habilitan decisiones, una presentación que sobrevive a un registro y a un lector de pantalla, un servicio con ciclo de vida, trabajos programados, una publicación que se puede repetir, una entrega con integridad y escalones, una telemetría que pide permiso, un taller que rompe una copia de seguridad diez veces y un paquete que otra persona revisa sin ejecutar nada.
 
 ## Pregunta rectora

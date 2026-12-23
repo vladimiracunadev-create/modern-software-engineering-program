@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 El glosario es una sola base de 2807 conceptos con treinta formas de consultarla. Ninguna vista copia las entradas: todas enlazan las mismas páginas del glosario, que a su vez enlazan las clases donde se enseña cada término.
 
 | N.º | Vista | Contenido |

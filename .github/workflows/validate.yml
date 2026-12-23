@@ -76,6 +76,7 @@ jobs:
       - name: Verify glossary surface
         run: |
           python scripts/build_glossary.py --check
+          python scripts/build_visuals.py --check
           python scripts/validate_glossary.py
 
       - name: Validate generated site and links

@@ -1,0 +1,184 @@
+presupuesto-de-fotograma|El tiempo que hay para preparar cada imagen de una pantalla; a 60 imágenes por segundo son unos 16 milisegundos.
+presupuesto-de-recursos|Los límites medibles de tiempo de respuesta, energía y memoria que un dispositivo no debe superar.
+presupuesto-de-reintentos|Un tope global a la fracción de peticiones que pueden reintentarse, para que los reintentos no hundan al servicio.
+presupuesto-de-rendimiento|Un límite medible sobre algo que el usuario nota, como el tiempo de carga, con una acción si se supera.
+primera-divergencia|El primer punto donde un caso sano y uno con falla dejan de ser iguales; ahí suele estar la causa.
+problemas|Una brecha entre lo que una persona intenta lograr y lo que consigue, con una consecuencia real.
+procedencia|El registro de quién construyó algo, con qué fuente y qué materiales, para poder confiar en su origen.
+procedimientos-de-verificacion|La descripción de qué se ejecuta, con qué datos y qué resultado se espera para dar algo por correcto.
+proceso|Un programa en ejecución, con su propia memoria y sus propios recursos.
+produccion|Lo que el equipo entrega y se puede contar (líneas, funciones, tareas); no mide si sirvió.
+promocion|Avanzar el mismo artefacto de una etapa a la siguiente sin volver a construirlo.
+pronostico-por-simulacion|Repetir muchas veces un cálculo con datos aleatorios y mirar la distribución de resultados posibles.
+propiedad|Una afirmación que debe cumplirse para cualquier entrada, y que se prueba con muchos casos generados.
+propietario-de-codigo|La persona o el equipo responsable de una parte del repositorio, a quien se pide revisar sus cambios.
+propuesta-de-valor|Una promesa concreta del progreso que una persona logra con tu producto en su trabajo.
+protocolos-de-mensajes|El acuerdo sobre la forma y el significado de los mensajes que se intercambian dos partes.
+proveniencia-de-datos|El registro de dónde viene un dato y por qué transformaciones pasó.
+proxy|Un sustituto con la misma interfaz que controla el acceso al objeto real.
+prueba-de-caracterizacion|Una prueba que fija lo que el código hace hoy, sea o no correcto, para poder cambiarlo con red de seguridad.
+prueba-de-contrato|Una prueba escrita contra una interfaz y ejecutada contra cada implementación para ver que todas cumplen lo mismo.
+prueba-de-regresion|Una prueba que falla con el defecto original y pasa con la corrección, y se queda para que no vuelva.
+prueba-de-restauracion|Restaurar una copia de seguridad en un entorno aparte y comprobar que realmente sirve.
+prueba-de-trabajo|En una cadena de bloques, un cálculo costoso que hay que resolver para que un bloque sea válido.
+prueba-discriminante|Un experimento u observación cuyo resultado separa unas explicaciones de otras.
+prueba-inestable|Una prueba que a veces pasa y a veces falla sin que cambie nada en el código.
+punto-ciego|Una familia de cambios que ninguna regla o prueba detecta.
+punto-de-control|El estado mínimo guardado de forma duradera que permite reanudar un trabajo largo sin empezar de cero.
+punto-de-extension|Un lugar previsto de un sistema donde se pueden añadir variantes o complementos sin modificarlo.
+punto-de-no-retorno|El paso de una migración desde el cual volver atrás exige recuperar una copia anterior.
+punto-de-sensibilidad|Un dato cuyo cambio pequeño cambia la decisión o el resultado de forma importante.
+puntuacion-de-mutacion|La fracción de cambios malos inyectados que las pruebas lograron detectar.
+radio-de-dano|Todo a lo que se podría acceder si alguien roba una credencial.
+radio-de-explosion|Todo lo que algo puede dañar si sale mal.
+radio-de-impacto|La fracción de clientes que se ve afectada por un fallo o un cambio.
+raiz-de-confianza|La clave o dato que quien verifica da por bueno sin comprobarlo; de él cuelga toda la cadena de confianza.
+rama-por-abstraccion|Cambiar una pieza por otra poniendo primero una capa intermedia, sin romper el programa mientras dura el cambio.
+rareza-heredada|Un comportamiento extraño y no documentado del código existente que alguien podría estar usando.
+razon-de-contraste|Una medida de qué tan distinguibles son dos colores; importa para que el texto sea legible.
+rebase|Volver a aplicar tus cambios sobre otra base, creando commits nuevos con la historia reescrita.
+receptor-idempotente|Quien recibe mensajes y, si le llega el mismo dos veces, no repite el efecto.
+rechazo-implicito|Devolver un valor distinto en vez de un error cuando algo falla, para no revelar nada a un atacante.
+recomendacion-condicionada|Una conclusión que dice «haz esto si se cumple tal condición, y si no, esto otro».
+reconciliacion|Comparar de forma periódica dos registros del mismo hecho para detectar y corregir diferencias.
+reconstruccion-de-la-solucion|Recuperar qué decisiones llevaron a un resultado a partir de lo que quedó registrado.
+reconstruccion-independiente|Construir el mismo artefacto desde la fuente por otra persona o sistema para ver si sale idéntico.
+recuperacion|Volver a poner un servicio en marcha tras una falla, o buscar y traer información relevante para un modelo.
+recurso|Algo con identidad propia que el sistema puede nombrar y sobre lo que se puede actuar, como un pedido o un usuario.
+reduccion-por-dimensiones|Quitar una variable a la vez de un fallo para encontrar el caso más pequeño que lo sigue provocando.
+refactorizacion|Mejorar la estructura interna del código sin cambiar lo que hace por fuera.
+referencia|Una descripción completa y neutral de cómo funciona algo, para consultar, no para aprender desde cero.
+reformular-como-problema|Pasar de un pedido a un enunciado claro: quién, qué intenta lograr, qué se lo impide y con qué consecuencia.
+registro-de-auditoria|El historial de quién hizo qué, sobre qué y cuándo, que no se puede alterar.
+registro-de-cambios|El documento para personas que cuenta qué cambió en cada versión.
+registro-de-decisiones|Un documento breve con contexto, opciones, decisión, responsable y fecha, para saber por qué se hizo algo.
+registro-de-esquemas|Un servicio que guarda las versiones de cada formato de datos y comprueba que los cambios sean compatibles.
+registro-encadenado|Un registro donde cada entrada incluye la huella de la anterior, así que alterar una se nota en todas las siguientes.
+regla|Una afirmación condicional: si pasa tal cosa, entonces debe pasar tal otra.
+regla-de-decision|El procedimiento con que un proyecto acepta o rechaza una propuesta.
+regla-de-negocio|Una decisión de la organización, independiente del sistema, sobre qué se acepta, cómo se calcula o qué se permite.
+regla-entre-campos|Una condición que relaciona dos o más campos del mismo documento, como que la fecha de fin no sea anterior a la de inicio.
+reglas-de-parada|El procedimiento que decide, después de cada observación, si seguir, detener por inutilidad o detener por éxito.
+regresion|Perder algo que antes funcionaba.
+regresion-a-la-media|Los casos extremos de una medición con ruido tienden a acercarse al promedio la vez siguiente, sin que nada haya cambiado.
+reintentos|Repetir una llamada que falló esperando que la falla fuera pasajera.
+relacion|Un conjunto de pares que conecta elementos de dos conjuntos.
+release-candidate|Una versión que podría publicarse tal cual si no aparece ningún problema en las últimas pruebas.
+relleno-por-lotes|Actualizar muchas filas en pedazos pequeños y repetibles para no bloquear la base de datos.
+rendimiento|La cantidad de trabajo atendido por unidad de tiempo, como peticiones por segundo.
+replicacion-asincrona|Copiar los datos a otras máquinas sin esperar su confirmación; es rápido, pero una caída puede perder lo último.
+reproduccion|Volver a provocar un fallo a voluntad, o volver a ejecutar algo para obtener lo mismo.
+reproduccion-determinista|Fijar todas las variables que influyen en un fallo para poder provocarlo igual cada vez.
+reproducibilidad|Obtener el mismo resultado con el mismo código y los mismos datos.
+reproducibilidad-entre-sistemas|Que el mismo código y datos produzcan el mismo resultado aunque se ejecuten en máquinas distintas.
+requisito-funcional|Lo que el sistema debe hacer ante un estímulo y bajo una condición, de forma observable.
+requisitos-de-datos|Las condiciones sobre qué datos se guardan, por cuánto tiempo, quién accede y cómo se borran.
+resolucion|Llegar a una respuesta concreta: de un nombre a su dirección, de un conflicto a una decisión, de una dependencia a una versión.
+resolucion-por-path|El mecanismo con que la terminal decide qué programa ejecutar cuando escribes un nombre, buscando en una lista de carpetas.
+responsabilidad-compartida|El reparto de qué seguridad y operación toca al proveedor y cuál al cliente.
+restricciones|Una decisión ya tomada o una condición externa que descarta alternativas sin discutirlas.
+resultado|El cambio observable en quien usa el producto o en su organización; es lo que de verdad importa.
+resultados-deseados|Lo que la persona quiere lograr, con dirección de mejora y una forma de medirlo.
+retencion|Cuánto tiempo se conserva cada tipo de dato antes de borrarlo.
+retencion-por-cohorte|De las personas que empezaron en un mismo periodo, qué fracción sigue usando el producto después.
+retiro|Quitar de forma controlada una capacidad, sus dependencias y sus datos al final de su vida útil.
+retroalimentacion|Información que vuelve a quien actuó a tiempo para cambiar lo que hará después.
+retroalimentacion-con-uso-real|Lo que se aprende del producto observando a personas que lo usan de verdad.
+retroceso|Las acciones que devuelven el sistema al estado anterior a un paso.
+retroceso-exponencial|Esperar cada vez más entre reintentos, duplicando el plazo, para no ahogar al servicio.
+retrospectiva|Una reunión periódica para revisar cómo trabajó el equipo y acordar cambios que se puedan comprobar.
+retrospectiva-basada-en-evidencia|Cerrar una comparación con lo que realmente se midió y observó, no con opiniones.
+reversibilidad|Cuánto cuesta deshacer una decisión; las fáciles de revertir se pueden tomar más rápido.
+revision-independiente|Una evaluación hecha por alguien que no participó en el trabajo ni tiene interés en el resultado.
+revision-por-muestreo|Comprobar un subconjunto elegido de afirmaciones de un documento para estimar la calidad del resto.
+revision-por-pares|Una lectura estructurada hecha por personas con criterios distintos para encontrar defectos antes de publicar.
+revocacion|Retirar algo que se había concedido, como un permiso, una clave o un certificado.
+riesgo|Un evento incierto que, si ocurre, afecta lo que se persigue.
+rubrica-de-investigabilidad|Criterios con los que dos personas deciden de forma independiente si un problema se puede investigar.
+runbook|Un procedimiento paso a paso para una situación conocida, que se puede seguir sin conocer el sistema.
+runtime|Todo lo que ayuda a ejecutar un programa mientras corre: memoria, bibliotecas, planificación.
+runtime-e-implementacion|La versión del lenguaje, su intérprete y las bibliotecas son tres cosas distintas que conviene fijar por separado.
+ruta-critica|La cadena más larga de pasos dependientes; determina cuánto tarda todo.
+saas|Software como servicio: el proveedor opera toda la aplicación y tú solo la usas.
+saga|Una secuencia de pasos locales, cada uno con su compensación, para lograr algo que atraviesa varios servicios.
+salida-accesible|Que lo que un programa muestra al desarrollador (errores, trazas) se pueda leer también con lector de pantalla o sin color.
+sandbox|Una caja de arena: un aislamiento que impide que una aplicación toque lo que no le corresponde.
+sdk|Un paquete con herramientas, bibliotecas y documentación para integrarse con un servicio o una plataforma.
+seccion-critica|Un tramo de código que toca datos compartidos y que solo una tarea a la vez puede ejecutar.
+secreto|Un dato cuya divulgación permitiría una acción no autorizada, como una contraseña o una clave.
+secuencia|Una serie ordenada de elementos o de números que no se repiten, según el contexto.
+segmentacion-por-necesidad|Agrupar a las personas por el trabajo que quieren hacer y su contexto, no por edad o cargo.
+segmento-inicial|El primer grupo concreto al que se dirige una propuesta, elegido por la necesidad que nadie cubre.
+seleccion-parcial|Obtener solo una parte del orden, como los k mayores, sin ordenar toda la colección.
+selectividad|La fracción de filas que deja pasar una condición; si deja pocas, un índice ayuda.
+semantica-antes-que-sintaxis|Para comparar dos soluciones, primero comprobar que hacen lo mismo, y recién después compararlas por cómo se ven.
+semilla|El valor inicial de un generador de azar que permite repetir exactamente la misma secuencia.
+semver|Una convención para numerar versiones (mayor.menor.parche) que indica si un cambio rompe o no la compatibilidad.
+sensibilidad|Cuánto cambia el resultado de un modelo al mover un supuesto mientras los demás quedan fijos.
+separacion-de-funciones|Que ninguna persona pueda completar sola una actividad crítica de principio a fin.
+servicio|Un programa que atiende a otros programas, o una prestación que se ofrece a clientes.
+sesgo-de-escritura|Dos transacciones leen lo mismo y escriben cosas distintas que juntas rompen una regla, sin que ninguna lo note.
+sesgo-de-versiones|Conviven versiones distintas en uso porque hay clientes que tardan mucho en actualizarse.
+seudonimizacion|Cambiar un identificador (nombre, correo) por un seudónimo; se puede revertir si se tiene la tabla aparte.
+sli|Un número que mide un aspecto del servicio que le importa a quien lo usa, como la proporción de respuestas correctas.
+slice-reusable|Una capacidad pequeña extraída de un sistema que se puede usar de forma independiente en otro.
+slo|El valor objetivo que se fija para un SLI durante un periodo, por ejemplo 99,9 % en 30 días.
+sobreasignacion|Prometer más recursos que los que existen, apostando a que no todos los usarán a la vez.
+solicitud-de-cambio|La propuesta registrada de modificar algo acordado, con motivo, alcance y decisión.
+sonda|Una entrada elegida porque suele revelar defectos conocidos.
+spec-anchored|La especificación como documento vivo que se mantiene junto al código a lo largo de su vida.
+spec-as-source|La especificación como único documento que se edita; el código se genera a partir de ella.
+spec-first|Escribir la especificación antes de implementar y usarla como guía, sin mantenerla después.
+squash|Unir todos los cambios de una rama en un solo commit al integrarla.
+subida-reanudable|Una subida de archivo que, si se corta, puede continuar desde donde quedó en vez de empezar otra vez.
+subproblemas-superpuestos|Cuando al resolver un problema los mismos subproblemas aparecen una y otra vez, conviene guardar sus resultados.
+subtipado-conductual|Que una subclase pueda reemplazar a su clase base sin romper lo que el resto del programa espera.
+sujeto|La persona, programa o cosa a la que se refiere una afirmación de seguridad.
+supply-chain-minima|La versión más pequeña de la cadena de suministro de software: lo mínimo que hay que controlar y registrar.
+supuestos|Creencias sobre personas, mercado o tecnología que deben ser ciertas para que la idea funcione y que aún no se comprobaron.
+tablas-de-decision|Una tabla que lista las combinaciones de condiciones con la acción de cada una, para no olvidar casos.
+tamano-del-mercado|Cuántas personas o cuánto dinero hay detrás de un segmento, con el método usado para estimarlo.
+tarea|Una acción con verbo y resultado que alguien necesita completar.
+tarea-de-regresion|Una tarea de evaluación creada a partir de un fallo ya diagnosticado para que no vuelva a pasar.
+tarea-util|El evento que prueba que la persona logró lo que buscaba, como una entrega aceptada.
+tecnicas-de-deteccion|Procedimientos para buscar un tipo concreto de defecto en una especificación.
+temporizador-de-vigilancia|Un reloj que reinicia el dispositivo si el programa se cuelga y deja de avisarle que sigue vivo.
+terminacion|La propiedad de un algoritmo de acabar siempre, para cualquier entrada.
+throughput|La cantidad de trabajo completado por unidad de tiempo, como peticiones atendidas por segundo.
+tiempo-agotado-ambiguo|Pasó el tiempo sin respuesta y no sabes si la operación se hizo o no.
+time-to-first-success|El tiempo que tarda una persona nueva en lograr su primer resultado funcionando.
+timeout|El tiempo máximo que se espera una respuesta antes de rendirse.
+tipos-de-evidencia|Una clasificación de la evidencia según su origen: lo que dijeron, lo que hicieron, lo que comprometieron o lo que quedó registrado.
+trabajador|Un proceso o hilo que toma trabajos de una cola y los ejecuta.
+trabajos-por-hacer|El progreso que una persona intenta lograr en una circunstancia concreta, más allá del producto que usa.
+transaccion|Un conjunto de operaciones que se aplican enteras o no se aplican.
+traza|El registro ordenado del recorrido de algo por un sistema.
+trazabilidad|Poder seguir un artefacto hacia su origen y hacia sus consecuencias.
+trazabilidad-bidireccional|Poder ir de un requisito a lo que lo implementa y probarlo, y también al revés.
+trazas-comparables|Registros del razonamiento de varios programas con el mismo formato, para poder compararlos.
+triaje-por-riesgo|Leer un cambio empezando por las partes más riesgosas, no por el orden en que aparecen.
+tutorial|Una página que guía a quien aprende paso a paso hacia un resultado seguro, sin ramificaciones.
+unificacion|El mecanismo de la programación lógica que busca valores para las variables de modo que dos expresiones queden iguales.
+utilizacion|La fracción de la capacidad de un recurso que está ocupada.
+validacion|Comprobar con las personas que tienen la necesidad que lo que se especificó es lo que realmente se necesita.
+validador-de-estructura|Un programa que comprueba propiedades mecánicas de una especificación, como campos obligatorios y referencias.
+validador-de-forma|Un programa que comprueba la estructura y las referencias de un documento, pero no su sentido.
+valor|Un dato concreto que el programa puede manejar: un número, un texto, una lista.
+valor-del-aprendizaje|Cuánto mejora una decisión gracias a lo que se averigua antes de tomarla.
+valor-presente-con-incertidumbre|El valor presente neto expresado como un rango de resultados posibles, no como una sola cifra.
+variante-defectuosa|Una copia del código con un defecto puesto a propósito para comprobar si algo lo detecta.
+vecino-ruidoso|Un cliente cuya carga empeora el servicio de otros que comparten los mismos recursos.
+vendorizacion|Copiar el código de una dependencia dentro del propio repositorio para no depender de que siga disponible.
+ventana|Un conjunto de observaciones recientes que se compara con una referencia, o un intervalo de tiempo en que se mide algo.
+ventana-de-deprecacion|El plazo entre avisar que algo se retirará y retirarlo, para que quienes lo usan puedan migrar.
+ventana-de-exposicion|El tiempo entre que se publica un aviso de seguridad y que se aplica la corrección.
+ventana-de-retencion|El tiempo que el servidor recuerda una clave de idempotencia y su resultado.
+verificacion|Comprobar que el sistema o un artefacto cumple lo que se especificó.
+versionado|Identificar y ordenar las versiones de algo para saber cuál es cuál y qué cambió.
+versionado-del-protocolo|Que quien llama y quien responde acuerden qué versión del protocolo usarán para entenderse.
+vigencia-de-la-cache|El tiempo máximo que un dato guardado puede usarse sin volver a comprobarlo.
+vista-de-ejecucion|La vista de la arquitectura que muestra qué se llama mientras el sistema corre y cómo se comunican las piezas.
+vista-logica|La vista de la arquitectura que muestra los módulos y qué dependencias están permitidas entre ellos.
+volumen|La cantidad de datos o de operaciones, o un espacio de disco montado en un contenedor.
+webhook|Un aviso por internet que un sistema envía a una dirección de otro cuando algo ocurre, en vez de que el otro pregunte.
+zona-gris|Una situación que no es claramente de un lado ni del otro y en la que hay que decidir con criterio, dejando constancia.

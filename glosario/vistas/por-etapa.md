@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Cada etapa del programa agrupa los conceptos cuya primera aparición está en sus partes.
 
 - [A — Fundamentos de la profesión](../familias/a.md) — 406 conceptos

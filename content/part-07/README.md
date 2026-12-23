@@ -1,5 +1,9 @@
 # Parte 07 — Estructuras de datos y algoritmos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 07: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-07.svg)
+<!-- visual-bloque:fin -->
+
 El motor de reglas comparado acordó una semántica; la biblioteca de estructuras y algoritmos debe ejecutarla sobre miles de casos que llegan, cambian de prioridad, se relacionan y expiran. Esta parte evita el catálogo de estructuras: cada clase modifica el mismo motor de priorización y obliga a explicar operaciones, invariantes, costo teórico, comportamiento empírico y condición en que la elección deja de servir.
 
 ## Pregunta rectora

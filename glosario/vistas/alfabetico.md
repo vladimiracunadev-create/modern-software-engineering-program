@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Una página por letra, con todas las entradas que empiezan por ella.
 
 - [A](../indice/a.md) — 208 entradas

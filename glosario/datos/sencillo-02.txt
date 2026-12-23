@@ -1,0 +1,130 @@
+criterio-de-aceptacion|Una condición concreta y observable que debe cumplirse para que un trabajo se dé por aceptado.
+criterio-de-salida|La condición comprobable que dice cuándo un trabajo está terminado o puede pasar a la etapa siguiente.
+cuarentena|Un lugar aparte donde se guardan los registros que no se pudieron traducir con seguridad, con el motivo del rechazo.
+cuasi-identificador|Un dato que solo no identifica a nadie, pero combinado con otros sí (edad, comuna y profesión, por ejemplo).
+cuorum|El mínimo de copias que deben responder para dar una operación por válida; suele ser la mayoría.
+decision-de-entrega|El juicio explícito, con criterios y defectos conocidos a la vista, de si se puede construir sobre un documento.
+decision-humana-abierta|Un punto que el sistema no puede cerrar solo y que debe decidir una persona con autoridad, dejando constancia.
+defensa-por-profundidad|Hacer preguntas cada vez más específicas sobre un mismo trabajo hasta ver hasta dónde llega de verdad el conocimiento.
+definicion-de-listo|El acuerdo sobre qué información debe tener una tarea antes de empezar a construirla.
+definicion-de-terminado|La lista de comprobaciones que un trabajo debe pasar para considerarse realmente terminado y usable.
+degradacion|Pasar a propósito a un nivel con menos capacidad pero más previsible cuando algo falta.
+degradacion-elegante|Dar una respuesta reducida pero útil cuando la completa no es posible, en vez de fallar del todo.
+dependencia|Algo que necesita de otra cosa para funcionar: una biblioteca, un servicio, una tarea previa o un equipo.
+dependencia-externa|Una dependencia cuyo plazo y calidad controla alguien ajeno al equipo, como otro equipo o un proveedor.
+dependencia-transitiva|Un paquete que usas sin saberlo porque otro paquete del que dependes lo usa.
+deriva|La diferencia entre lo que un registro dice que existe y lo que realmente existe, por cambios hechos por fuera del flujo previsto.
+deriva-de-concepto|Cambia la relación entre lo que el modelo recibe y la respuesta correcta, así que sus aciertos bajan sin que cambien los datos.
+deriva-de-covariables|Cambian los datos que llegan al modelo, aunque la relación con la respuesta correcta siga igual.
+descarte-de-carga|Rechazar a propósito parte de las peticiones cuando hay más de las que se pueden atender, para no caer del todo.
+descomponer-la-peticion|Separar un pedido en quién lo hace, qué quiere lograr, qué hace hoy y qué le pasa si no se resuelve.
+descomposicion|Separar un todo en partes que se pueden tratar por separado.
+descomposicion-exacta|Repartir el cambio de una métrica entre sus factores de modo que la suma cuadre siempre, sin depender del orden.
+descomposicion-por-responsabilidad|Dividir un programa según las razones por las que cada parte puede cambiar, no según su tamaño o su tecnología.
+descubrimiento|La forma en que una aplicación averigua qué extensiones o proveedores hay disponibles y qué ofrecen.
+despliegue-por-etapas|Publicar una versión a fracciones crecientes de los equipos o usuarios, con una regla para detenerla.
+despliegue-progresivo|Mostrar un cambio a más y más gente poco a poco, midiendo entre etapas para frenar si algo sale mal.
+detector-de-fallos|Una pieza que sospecha que otra máquina cayó porque dejó de recibir sus señales de vida; puede equivocarse.
+determinismo|Mismas entradas, mismo resultado, siempre.
+diagnostico|La conclusión razonada de por qué algo se comporta así, respaldada por una reproducción; no es el síntoma ni una lista de ideas.
+diagnostico-incorporado|Un comando del propio proyecto que muestra versiones, plataforma y comprobaciones para entender un problema, sin secretos.
+diagrama-como-codigo|Un diagrama escrito como texto del que se genera el dibujo, para versionarlo y revisarlo como cualquier código.
+diseno-de-errores|Decidir de antemano qué le dice un fallo a quien usa una biblioteca, un SDK o un comando.
+diseno-desde-consumidor|Probar un paquete desde fuera del repositorio, como lo haría quien lo instala, para ver qué le falta o le sobra.
+disparador|Una condición medible, con umbral y responsable, que obliga a revisar el plan.
+disparador-de-revision|Una condición medible (métrica, umbral y duración) que reabre una decisión ya tomada.
+dispersion|Un poco de azar sumado a la espera de un reintento para que todos los clientes no vuelvan a la vez.
+disponibilidad-compuesta|La disponibilidad de un sistema que depende de varias piezas, calculada combinando la de cada una.
+disponibilidad-en-cadena|La probabilidad de que una operación salga bien cuando necesita que varias dependencias respondan: casi siempre baja.
+doble-de-prueba|Un sustituto de una pieza real que se usa en las pruebas para que sean más rápidas, aisladas y repetibles.
+documentacion-ejecutable|Documentación cuyos ejemplos se ejecutan y comprueban solos, para que no se queden desactualizados.
+dominio|El área del mundo que el software representa, o también el nombre de una zona de internet.
+durabilidad|La probabilidad de no perder un dato con el paso del tiempo.
+editor-e-ide|Un editor trabaja con texto; un IDE añade herramientas para programar: ejecutar, depurar, navegar el código.
+efecto|Todo lo que un trozo de código hace fuera de devolver un valor: leer un archivo, escribir en pantalla, llamar a la red.
+efectos-en-los-bordes|Diseñar para que el núcleo solo calcule decisiones y los efectos (red, disco, hora) ocurran en la orilla del programa.
+elicitacion|Las técnicas para hacer aparecer lo que se necesita, incluso lo que nadie dice ni escribe.
+encapsulacion|Esconder una decisión detrás de una interfaz para poder cambiarla sin tocar a quien la usa.
+encapsulacion-como-proteccion|Impedir que un objeto quede en un estado inválido y que otros dependan de cómo está hecho por dentro.
+enfoque-de-construccion|La forma de producir una aplicación: dónde corre la interfaz, quién la dibuja y qué parte es común.
+enlace-frente-a-evidencia|Decir que una prueba cubre un requisito no es lo mismo que mostrar un resultado fechado que lo demuestra.
+entorno-aislado|Un espacio de ejecución que limita lo que un proceso puede leer, escribir o contactar, hagan lo que hagan las reglas.
+entorno-de-vista-previa|Una copia completa y temporal de la aplicación creada para revisar un cambio antes de aprobarlo.
+entorno-virtual|Una carpeta que aísla las librerías de un proyecto para que no se mezclen con las de otros.
+entrega-al-menos-una-vez|El mensaje llega una o más veces, nunca cero, y por eso pueden aparecer duplicados.
+entrelazamiento|En computación cuántica, una relación entre qubits tan fuerte que no se pueden describir por separado.
+entrevista-como-metodo|Una conversación planificada con una persona para recoger su experiencia, registrarla y analizarla con criterio.
+escalada|Pasar una tarea a una persona con toda la evidencia necesaria para que decida.
+escalamiento|Llevar un asunto al nivel siguiente de responsabilidad cuando el actual no puede resolverlo.
+escalera-de-degradacion|La lista ordenada de niveles de servicio reducido que un sistema adopta ante fallos, cada uno con su límite.
+escalera-de-herramientas|El orden en que conviene usar instrumentos de diagnóstico: de lo más simple y barato a lo más profundo.
+escalon-de-trafico|Un despliegue a una fracción pequeña del tráfico para ver si el cambio se comporta bien.
+escape|Un defecto que pasó todas las revisiones y se descubre después de dar el trabajo por terminado.
+escenario-de-calidad|Una forma de escribir una exigencia de calidad con seis partes: quién, qué pasa, dónde, en qué condiciones, cómo responde y cuánto.
+escritura-atomica|Un guardado que deja siempre el estado anterior o el nuevo completos, nunca uno a medias.
+espacio-de-estados|Todas las situaciones por las que puede pasar la resolución de un problema, vistas como un mapa de pasos posibles.
+espacio-de-nombres|Un mecanismo del sistema que le da a un grupo de procesos su propia vista de un recurso, como si fuera el único.
+especificacion|El texto acordado de lo que el sistema debe hacer, escrito para construirlo, probarlo y auditarlo sin preguntar al autor.
+especificacion-formal|Una descripción en una notación exacta que una herramienta puede comprobar.
+especificacion-informal|Una descripción en lenguaje natural sin reglas que permitan decidir con certeza si dos personas la entienden igual.
+especificacion-semiformal|Una descripción con estructura comprobable, como una tabla de decisión o una plantilla con campos obligatorios.
+estabilidad|Un ordenamiento es estable si los elementos iguales conservan el orden que tenían entre sí.
+estabilidad-de-segmentos|Cuánto se repite un agrupamiento al volver a calcularlo con otra muestra o semilla.
+estado|Lo que un sistema recuerda en un momento dado, o la situación en que está una entidad.
+estado-seguro|La situación en que, ante una falla, el sistema hace el menor daño posible, definida de antemano.
+estados-e-invariantes|Las situaciones por las que pasa algo (borrador, enviada, revisada) y lo que siempre debe cumplirse en cada una.
+estampida|El golpe de consultas a la base de datos cuando muchas entradas de la caché expiran o faltan a la vez.
+estrategia|La forma de descomponer un problema en partes que se pueden resolver o demostrar.
+estrategia-de-cache|La regla que decide si se responde desde la caché, desde la red o desde ambas.
+estrategia-voraz|Elegir en cada paso lo mejor en ese momento sin volver atrás; es rápido, pero no siempre da la mejor solución.
+estructura|Lo que queda de un problema cuando se quitan los detalles: las relaciones entre sus partes.
+estructura-del-paquete|La forma declarada de un paquete de trabajo: qué contiene y cómo se enlazan sus piezas.
+estructuras-enlazadas|Datos guardados en nodos sueltos conectados por referencias, en vez de en un bloque continuo.
+estructuras-persistentes|Estructuras que, al modificarlas, crean una versión nueva sin perder la anterior y comparten lo que no cambió.
+evaluacion|Un conjunto de casos con un criterio para medir la calidad de un componente, sobre todo en sistemas con IA.
+evento|Un mensaje que cuenta algo que ya ocurrió, no se puede cambiar y no sabe quién lo va a leer.
+evento-privilegiado|Un evento que activa un proceso automático con permisos o secretos aunque lo origine alguien sin confianza.
+evidencia|Un resultado concreto, con fecha y versión, que sostiene una afirmación.
+evidencia-de-cumplimiento|Los registros fechados que demuestran que se cumple una obligación.
+evidencia-trazable|El vínculo verificable entre una afirmación y los registros que existen y la respaldan.
+excepcion|Una situación fuera de lo normal que se señala en el código, o una regla que se salta con permiso y registro.
+expandir-y-contraer|Cambiar algo incompatible en etapas compatibles: añadir lo nuevo, migrar a todos y quitar lo viejo.
+experimento-de-demanda|Una prueba que mide si la gente hace algo que le cuesta (pagar, registrarse), no solo si dice que le interesa.
+explicacion|Una página que da contexto y razones para comprender un tema, sin pasos ni listas de órdenes.
+exploracion-frente-a-producto|Distinguir entre probar ideas rápido y descartables, y construir algo que se va a mantener.
+explosion-de-estados|El número de situaciones posibles crece muy rápido al sumar partes que actúan a la vez, y se vuelve imposible revisarlas todas.
+exposicion|En un riesgo, la combinación de qué tan probable es y cuánto daño haría.
+extraccion|Copiar el comportamiento de un modelo haciéndole muchísimas preguntas y usando sus respuestas.
+factor-de-camion|Cuántas personas tendrían que irse (o ser atropelladas por un camión) para que nadie sepa cómo funciona algo.
+fallo-metaestable|Un estado malo que se mantiene solo aun después de que desapareció lo que lo causó.
+falsa-alarma|Un aviso que se activa aunque el problema que debía detectar no existe.
+falso-positivo|Cuando una herramienta dice que hay un defecto donde en realidad no lo hay.
+familias-de-ordenamiento|Los grandes modos de ordenar datos por comparación, con distintas garantías y costos.
+firma-digital|Un valor calculado con una clave privada que cualquiera puede verificar con la clave pública para comprobar quién firmó y que nada cambió.
+fixture-semantico-comun|Un conjunto de entradas y salidas de referencia que todas las implementaciones deben cumplir igual.
+flujo|Una secuencia de datos que se procesan de uno en uno a medida que llegan.
+formatter|Una herramienta que ordena el aspecto del código (sangrías, espacios) con reglas fijas, para no discutirlo.
+fragmentacion|Dividir documentos en trozos del tamaño justo para buscarlos y entregárselos a un modelo.
+frontera|El punto donde cambian quién manda, qué significan las cosas, el rendimiento o el dueño.
+frontera-entre-capas|El punto donde el código compartido habla con el de una plataforma; cada cruce cuesta.
+fronteras-entre-modelos|Los puntos de un programa donde se mezclan estilos distintos (objetos, funciones, eventos) y hay que traducir.
+fuente-unica|El lugar donde un dato se escribe una sola vez; todo lo demás lo enlaza o se genera de él.
+fuerzas-del-problema|Las propiedades del problema (estado, tiempo, concurrencia…) que deben guiar qué estilo de programación elegir.
+funciones-de-orden-superior|Funciones que reciben otras funciones o devuelven una, para que el comportamiento sea una pieza que se pasa.
+fusion-de-tres-vias|Unir dos ramas comparando ambas con su ancestro común, para ver quién cambió qué.
+garantia|Un compromiso verificable sobre qué hace una operación, incluso cuando algo falla.
+generacion-determinista|Un generador que, dada la misma entrada, produce siempre exactamente la misma salida.
+generador|En pruebas por propiedades, el procedimiento que produce las entradas de prueba, con semilla para repetirlas.
+gestor-de-versiones|Una herramienta que instala y cambia entre versiones de un lenguaje, como Python o Node.
+gitflow|Un modelo de ramas con una de desarrollo y otras de versión y corrección, pensado para software con varias versiones vivas.
+given-when-then|Una forma de escribir un ejemplo: dado un contexto, cuando ocurre una acción, entonces se observa un resultado.
+granularidad-de-los-enlaces|El nivel de detalle de lo que se enlaza en una trazabilidad: documentos enteros, secciones o frases.
+graphql|Un lenguaje para pedir datos donde el cliente elige exactamente los campos que quiere recibir.
+gravedad-de-los-datos|Las aplicaciones tienden a acercarse a donde están los datos, porque moverlos cuesta tiempo y dinero.
+grupo-de-control|La parte de la población que no recibe el cambio y se mide a la vez, para tener con qué comparar.
+guarda|Un límite en una métrica que no debe empeorar mientras se persigue otra, con umbral y responsable.
+guia-practica|Una página para lograr un objetivo concreto, que supone que ya sabes lo básico.
+hallazgo|La descripción de un incumplimiento: qué criterio, dónde, cómo reproducirlo, a quién afecta y con qué evidencia.
+herencia|Que una clase reutilice y pueda sustituir a otra, quedando muy ligada a ella.
+herramientas|Las funciones que un servidor ofrece y que un modelo puede decidir llamar.
+hibrido|Combinar dos cosas distintas; en criptografía, un algoritmo clásico con uno nuevo para cubrir los riesgos de ambos.

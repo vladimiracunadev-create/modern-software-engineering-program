@@ -1,5 +1,9 @@
 # Parte 48 — Harness y agentic engineering
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 48: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-48.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 45 comparó metodologías como oráculos: qué evidencia produce cada una y qué defectos deja pasar. La pregunta cambia de «¿qué práctica ordena el desarrollo?» a «¿qué entorno hace que un agente de código cumpla lo que esas prácticas exigen?». Esta parte estudia el **harness**, todo lo que rodea al modelo en un agente: instrucciones del repositorio, contexto, herramientas, permisos, bucle, parada, aislamiento, verificación, coordinación, observabilidad y gobierno. Lo hace con un único caso, **el arnés del equipo de *Avisos***: un entorno mínimo en Python con seis tareas de mantenimiento, una política guionizada que hace de «modelo» y controles que se quitan, se ponen y se miden uno por uno.
 
 ## Pregunta rectora

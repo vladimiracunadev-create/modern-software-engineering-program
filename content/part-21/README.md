@@ -1,5 +1,9 @@
 # Parte 21 — Software móvil, escritorio y multiplataforma
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 21: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-21.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 20 terminó con un servicio que otras personas operan. Esta parte cambia de lado: el cliente corre en un dispositivo que el equipo no controla, con un proceso que el sistema puede terminar, una pantalla que no elige, una batería finita y un dueño que puede quitarle permisos. Trabaja sobre el **cliente de la plataforma de entregas de tareas**, un caso sintético que recorre las doce clases: un borrador de entrega que debe sobrevivir a pausas, actualizaciones y desconexiones, y llegar intacto al otro dispositivo.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 36 — Calidad, rendimiento y resiliencia
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 36: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-36.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 35 decidió qué pruebas ejecutar según el riesgo y cómo demostrar que una prueba detecta defectos. La pregunta cambia de «¿esta prueba ve el defecto?» a «¿qué promesa de calidad hace el sistema, con qué medida, y qué ocurre cuando se le somete a presión?». Esta parte trabaja sobre **la API de entregas de la plataforma educativa**, un caso sintético: subir una entrega, listar las entregas de un curso y consultar una calificación, con picos de uso en los cierres de plazo. Cada clase convierte una palabra vaga (rápido, fiable, compatible, usable) en una medida, mide cómo se engaña quien la usa mal y declara qué no demuestra.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 41 — Observabilidad, SRE e incidentes
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 41: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-41.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 40 llevó el código a producción por un camino con compuertas y un retorno seguro. La pregunta cambia de «¿cómo llega una versión a producción?» a «¿cómo sabemos qué le está pasando una vez allí, qué promesa defendemos, qué hacemos cuando falla y cómo volvemos si todo se pierde?». Esta parte trabaja sobre **la API de entregas de la plataforma educativa operada en producción**, un caso sintético: subir una entrega, listar las entregas de un curso y consultar una calificación, con picos de uso en los cierres de plazo y cinco servicios que cooperan. Cada clase convierte una práctica de operación (observar, medir, avisar, responder, aprender, recuperar) en un mecanismo que se puede medir, mide cómo se engaña quien la usa mal y declara qué no demuestra.
 
 ## Pregunta rectora

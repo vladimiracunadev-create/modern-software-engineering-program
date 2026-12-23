@@ -1,5 +1,9 @@
 # Parte 37 — Sistemas críticos, tiempo real y normas de seguridad
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 37: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-37.svg)
+<!-- visual-bloque:fin -->
+
 Las partes anteriores trataron el fallo como un defecto que se detecta, se tolera y se corrige. En un sistema crítico, un fallo es un evento con consecuencias para personas, y la pregunta cambia a «¿qué puede salir mal, cuán grave sería, qué lo evitaría y cómo se sabrá que lo evita?». Esta parte enseña las ideas con las que las normas de seguridad de la industria organizan esa pregunta (análisis de peligros, niveles de integridad, evidencia por nivel, casos de seguridad), las técnicas con las que se verifica un controlador (planificación de tiempo real, reglas de código, verificación formal, cobertura) y una práctica de análisis de un fallo real.
 
 ## Pregunta rectora

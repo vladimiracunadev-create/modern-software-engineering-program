@@ -1,5 +1,9 @@
 # Parte 2 — Sistemas operativos, terminal y automatización base
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 02: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-02.svg)
+<!-- visual-bloque:fin -->
+
 Un programa no se ejecuta “en el computador” de manera abstracta. Se ejecuta como un proceso, bajo una identidad, con permisos concretos, dentro de un sistema de archivos, atendiendo reglas del sistema operativo y dependiendo de una configuración reproducible. Esta parte convierte ese entorno —que suele permanecer invisible hasta que algo falla— en un objeto de razonamiento técnico.
 
 El recorrido continúa el **analizador local de eventos** de la [Parte 1](../part-01-computadores-y-representacion-de-informacion/README.md) y lo transforma en un **kit de diagnóstico multiplataforma**. El kit no repara el equipo a ciegas: observa, explica qué encontró, diferencia hechos de hipótesis y propone acciones reversibles. Esa decisión conecta todas las clases. Cada concepto nuevo se incorpora al mismo sistema hasta producir, en la clase final, un diagnóstico ejecutable y auditable en Windows, Linux y macOS.

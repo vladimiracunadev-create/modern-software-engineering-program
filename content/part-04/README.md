@@ -1,5 +1,9 @@
 # Parte 4 — Pensamiento computacional y resolución de problemas
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 04: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-04.svg)
+<!-- visual-bloque:fin -->
+
 Pensar computacionalmente no consiste en «pensar como una máquina» ni en saltar a código. Consiste en elegir una representación que preserve lo importante, formular reglas que puedan discutirse, diseñar una estrategia finita y contrastar sus resultados y costos. Esta parte toma las trazas de la petición observable de extremo a extremo y las convierte en **modelo de decisión diagnóstica**, un planificador de diagnóstico que debe explicar por qué recomienda una prueba y cuándo su modelo no alcanza.
 
 ## Pregunta rectora

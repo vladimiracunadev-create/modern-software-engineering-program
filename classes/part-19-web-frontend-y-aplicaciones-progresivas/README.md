@@ -1,5 +1,9 @@
 # Parte 19 — Web, frontend y aplicaciones progresivas
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 19: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-19.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 18](../part-18-cli-tui-servicios-y-automatizacion/README.md) terminó con herramientas que otras personas operan desde un terminal o un servicio. La pregunta cambia de «quién ejecuta mi programa» a «qué agente interpreta mi documento y qué le prometo»: el navegador, las tecnologías de apoyo y los buscadores leen la misma página con propósitos distintos. Esta parte trabaja sobre **una aplicación web de entregas de tareas que debe seguir funcionando con una conexión que va y viene**, un caso sintético que recorre las doce clases: un formulario con estructura accesible, un manejador de eventos que no depende del orden de carga, una decisión de dónde se construye el HTML, un estado con identidad, una validación que no excluye, URLs que sobreviven a un rediseño, un presupuesto de rendimiento, una política de seguridad, un service worker con una cola de envíos idempotentes, metadatos que se auditan, un flujo con fallos modelado como máquina de estados y un paquete de evidencia que otra persona puede revisar.
 
 ## Pregunta rectora

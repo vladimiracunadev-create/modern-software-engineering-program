@@ -1,5 +1,9 @@
 # Parte 44 — Gestión, liderazgo y práctica profesional
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 44: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-44.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 43](../part-43-mantenimiento-y-modernizacion-legacy/README.md) dejó un sistema que se puede mantener y transformar sin detenerlo. La pregunta cambia de «¿cómo se modifica con seguridad lo que otras personas escribieron?» a «¿cómo se consigue que un equipo decida bien, reparta lo que sabe, se comunique sin perder lo acordado, crezca, prometa lo que puede cumplir, compre sin quedar atrapado, respete lo que no es suyo y pueda defender todo eso ante quien no estuvo?». Esta parte trabaja sobre **el equipo de plataforma educativa**, un caso sintético: ocho personas que mantienen el módulo de calificaciones y otros servicios, una ingeniera sénior sin cargo de jefatura, una dirección académica que pide fechas, un ministerio que cambia un formato y un proveedor de almacenamiento que hay que elegir. Cada clase mira al mismo equipo con una lente más exigente: cómo se lidera sin autoridad formal, cómo se diseñan los equipos y la propiedad del código, cómo se conversa y se resuelve un conflicto, cómo se acompaña el crecimiento de otra persona, cómo se estima y se compromete, cómo se gestionan los riesgos y se presentan decisiones, cómo se evalúa a un proveedor, qué obligaciones legales y éticas acompañan al trabajo, cuánto cuesta el software a lo largo de su vida, cómo se presenta y se defiende una trayectoria, cómo se conduce una revisión adversarial y cómo se reúne todo en un dossier comprobable.
 
 ## Pregunta rectora

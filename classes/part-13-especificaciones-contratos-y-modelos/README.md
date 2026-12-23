@@ -1,5 +1,9 @@
 # Parte 13 — Especificaciones, contratos y modelos
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 13: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-13.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 12](../part-12-ingenieria-de-requisitos/README.md) terminó con requisitos que otra persona puede revisar. La pregunta cambia de «qué se espera» a «cuánta libertad deja a quien lo implementa y cómo lo comprobaríamos». Esta parte trabaja sobre la **plataforma de entregas de tareas**, un caso sintético cuya regla de penalización por entrega tardía recorre las doce clases: una frase con dieciséis lecturas, ejemplos que separan variantes, afirmaciones válidas para todos los casos, entidades y estados, esquemas, interfaces, cambios que no rompen a nadie, una fuente de verdad, pruebas que ejecutan la especificación y un paquete que otra persona revisa siguiendo enlaces.
 
 ## Pregunta rectora

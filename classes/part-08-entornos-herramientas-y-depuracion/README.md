@@ -1,5 +1,9 @@
 # Parte 08 — Entornos, herramientas y depuración
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 08: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-08.svg)
+<!-- visual-bloque:fin -->
+
 La biblioteca de estructuras y algoritmos ya tiene invariantes, pruebas y benchmarks, pero una regresión aparece solo en un entorno: prioridades empatadas cambian de orden tras actualizar el runtime. El entorno reproducible de diagnóstico construye una investigación completa. Cada herramienta se introduce por la señal que aporta, su costo de observación y su límite; el objetivo no es coleccionar extensiones, sino explicar la causa y dejar un entorno que otra persona pueda reconstruir.
 
 ## Pregunta rectora

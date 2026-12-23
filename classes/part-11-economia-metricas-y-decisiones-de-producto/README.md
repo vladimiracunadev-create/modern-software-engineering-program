@@ -1,5 +1,9 @@
 # Parte 11 — Economía, métricas y decisiones de producto
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 11: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-11.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 10](../part-10-descubrimiento-y-estrategia-de-producto/README.md) dejó un brief respaldado por evidencia: qué problema merece atención y qué se sabe de él. La pregunta cambia de «qué merece construirse» a «puede sostenerse, cómo sabremos si funciona y qué decidimos con la incertidumbre que queda». Esta parte continúa con la **plataforma de entregas de tareas**, un caso sintético que recorre las doce clases: un modelo de negocio con centros educativos como clientes, un costo de propiedad que no es solo construir, métricas que se confunden con actividad, retención que se lee mal, telemetría que identifica sin querer, experimentos que se rompen, metas que arrastran lo que no miden, costos que se reparten, carteras, decisiones que no se pueden deshacer y, al final, un árbol de métricas y un caso de viabilidad que otra persona puede recalcular.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 26 — Patrones de diseño, empresariales y de resiliencia
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 26: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-26.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 25](../part-25-diseno-patrones-y-refactorizacion/README.md) presentó los patrones como vocabulario de diseño y la [Parte 36](../part-36-calidad-rendimiento-y-resiliencia/README.md) trató la resiliencia como cualidad. Esta parte pone ambos bajo la misma pregunta de ingeniería: **¿qué fuerza concreta resuelve este patrón, qué cuesta tenerlo y cómo sabré cuándo retirarlo?** Un patrón es una solución con nombre a un problema recurrente; el nombre ayuda a conversar y la medida ayuda a decidir. Sin la segunda, el catálogo se convierte en una lista de formas que se aplican por costumbre.
 
 ## Pregunta rectora

@@ -1,5 +1,9 @@
 # Parte 15 — Procesos, planificación y estimación
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 15: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-15.svg)
+<!-- visual-bloque:fin -->
+
 La Parte 14 terminó con un prototipo evaluado con personas. La pregunta cambia de «qué se construye» a «cómo se organiza el trabajo, qué se promete y cómo se sabe a tiempo que el plan dejó de valer». Esta parte trabaja sobre el **plan de lanzamiento de la plataforma de entregas de tareas**, un caso sintético: la recuperación de borradores y la regla de penalización de las Partes 12 y 13 son el trabajo pendiente. Recorre un modelo de proceso por bloque, los principios que sostienen un ciclo corto, cuatro marcos leídos por sus políticas, la teoría de colas que explica la espera, estimaciones con rango, redes con dependencias, registros de riesgos y decisiones, puertas de listo y terminado, métricas con contrapesos, retrospectivas con capacidad limitada y un plan adaptativo con disparadores y barreras.
 
 ## Pregunta rectora

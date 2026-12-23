@@ -1,5 +1,9 @@
 # Parte 10 — Descubrimiento y estrategia de producto
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 10: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-10.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 09](../part-09-bibliotecas-paquetes-sdk-y-automatizacion/README.md) dejó un SDK y una CLI cuyo contrato otra persona puede consumir. La pregunta cambia de «cómo se construye» a «qué merece construirse y cómo lo sabríamos». Esta parte trabaja sobre la **plataforma de entregas de tareas**, un caso sintético que recorre las doce clases: tickets que parecen pedir un botón, personas con contextos distintos, entrevistas que no deben sugerir la respuesta, hipótesis que pueden fallar, experimentos con tamaño y calendario, prioridades con incertidumbre, un protocolo ético y criterios de abandono. Termina en un brief que otra persona puede revisar sin pedir contexto.
 
 ## Pregunta rectora

@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Términos que el sector usa en inglés y su concepto del glosario en español.
 
 Criterio de pertenencia (determinista y reproducible): el término inglés es una variante registrada del concepto y figura en la lista de `ENGLISH_TERMS`. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.

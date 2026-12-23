@@ -1,5 +1,9 @@
 # Parte 40 — CI/CD, IaC y platform engineering
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 40: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-40.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 39](../part-39-build-release-y-cadena-de-suministro/README.md) dejó un artefacto que se construye de forma reproducible, se firma y se recupera. La pregunta cambia a «¿cómo llega cada cambio a producción, con qué comprobaciones, con qué identidad y cómo se vuelve atrás?». Esta parte trabaja sobre **la canalización de la API de entregas de la plataforma educativa**, un caso sintético. Cada clase mide un mecanismo (choque de ramas, ruta crítica, compuertas, ventana de exposición, potencia de un canario, estado concurrente, deriva, reidentificación, adopción, ruido de métricas, inyección, retroceso) y declara qué no demuestra.
 
 ## Pregunta rectora

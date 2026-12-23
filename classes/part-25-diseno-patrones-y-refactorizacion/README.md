@@ -1,5 +1,9 @@
 # Parte 25 — Diseño, patrones y refactorización
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 25: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-25.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 24](../part-24-software-especializado-y-dominios/README.md) llevó el diseño a un dominio profundo. Esta parte hace la pregunta que sigue cuando el sistema ya existe y tiene usuarios: **cómo se reparte el código para que pueda cambiar sin romperse, cómo se corrige cuando se repartió mal y cómo se evoluciona sin romper a quien lo usa**. Trabaja sobre un caso conductor sintético, el componente `tarifas` de una plataforma de entregas, que calcula el costo de un envío y que a lo largo de la parte se mide, se separa, se prueba, se refactoriza y se evoluciona. Recorre la cohesión, el acoplamiento y la encapsulación, los principios SOLID y sus límites, la herencia, la composición y la delegación, los patrones creacionales, estructurales y conductuales, los patrones funcionales, reactivos y concurrentes, los olores de código y su diagnóstico, la refactorización segura con una red de pruebas medida, el diseño para el cambio, la prueba y la operación, la complejidad accidental y esencial, la deuda técnica con su interés, un taller de refactorización de una función heredada y un proyecto de evolución compatible.
 
 ## Pregunta rectora

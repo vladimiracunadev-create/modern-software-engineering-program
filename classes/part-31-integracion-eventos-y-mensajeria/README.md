@@ -1,5 +1,9 @@
 # Parte 31 — Integración, eventos y mensajería
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 31: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-31.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 29](../part-29-datos-persistencia-y-recuperacion/README.md) dejó una capa de datos correcta dentro de un servicio. La pregunta cambia de «qué pasa con los datos de un servicio» a «qué pasa cuando varios sistemas deben ponerse de acuerdo sin compartir una transacción, un reloj ni un horario de despliegue». Esta parte trabaja sobre **el flujo de la plataforma de entregas de tareas**, un caso sintético: una entrega llega, se guarda, se califica, se avisa al estudiante y se registra para análisis, con un calificador, un servicio de avisos, una analítica y un sistema académico externo. Recorre la elección entre esperar una respuesta y dejar un mensaje, la diferencia entre comandos, eventos y documentos, las colas, los tópicos y los logs, las semánticas de entrega, orden y duplicación, el outbox, la inbox y las sagas, la captura de cambios y la sincronización de bases, los webhooks y el sondeo, la compatibilidad de esquemas, la traducción entre modelos, la observabilidad y la seguridad de las integraciones, un taller para provocar y contener duplicados y un proyecto de flujo tolerante a reintentos.
 
 ## Pregunta rectora

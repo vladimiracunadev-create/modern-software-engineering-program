@@ -1,5 +1,9 @@
 # Parte 35 — Estrategia y técnicas de prueba
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 35: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-35.svg)
+<!-- visual-bloque:fin -->
+
 La [Parte 33](../part-33-cloud-plataforma-e-infraestructura/README.md) dejó una plataforma mínima reproducible. La pregunta cambia de «cómo se construye y se despliega» a «cómo se sabe que funciona, y cuánto se está dispuesto a no saber». Esta parte trabaja sobre **la estrategia de pruebas de la plataforma de entregas de tareas**, un caso sintético: diez componentes, 40 horas de pruebas por trimestre, una integración continua que no debe pasar de diez minutos y una lista de incidentes. Recorre el reparto de un presupuesto de pruebas por riesgo, las pruebas unitarias y el diseño que las permite, las pruebas de integración y de contrato, los recorridos de extremo a extremo y los criterios de aceptación, las pruebas basadas en propiedades y en modelos, la mutación y el fuzzing, los dobles y los entornos, los datos y los fixtures deterministas, la exploración con misiones, las pruebas inestables, un taller para demostrar que una prueba detecta defectos y un proyecto que entrega una estrategia ejecutable y validable.
 
 ## Pregunta rectora

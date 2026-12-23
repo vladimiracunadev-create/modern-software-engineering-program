@@ -1,5 +1,9 @@
 # Parte 5 — Fundamentos de programación
 
+<!-- visual-bloque:inicio -->
+![Mapa del bloque 05: 12 clases con su tipo y sus horas.](../../site/assets/program/bloques/bloque-05.svg)
+<!-- visual-bloque:fin -->
+
 Programar no es traducir frases a sintaxis. Es construir un sistema de valores, decisiones y efectos que mantenga el contrato del problema ante entradas normales, límites y fallos. Esta parte implementa la especificación del modelo de decisión diagnóstica como una **CLI diagnóstica**, una herramienta de línea de comandos que recomienda la siguiente prueba autorizada y explica su decisión.
 
 Python es el lenguaje principal porque permite observar rápidamente cada mecanismo con biblioteca estándar. No se presenta como lenguaje universal: la clase 71 traslada el núcleo a Rust para distinguir semántica del problema de facilidades accidentales del lenguaje.

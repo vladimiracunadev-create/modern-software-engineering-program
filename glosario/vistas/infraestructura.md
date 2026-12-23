@@ -2,6 +2,10 @@
 
 [↑ Glosario](../README.md) · [Todas las vistas](README.md)
 
+![Glosario del programa: conceptos y vistas de consulta](../../site/assets/program/glosario.svg)
+
+> **Material de estudio, no es fuente.** Las definiciones resumen lo que enseñan las clases; para citar o decidir, abre la entrada y las fuentes que enlaza. No se afirma revisión humana independiente.
+
 Máquinas, redes, sistemas operativos, plataformas y runtimes. 368 conceptos.
 
 Criterio de pertenencia (determinista y reproducible): el concepto nace en los bloques 02, 03, 22, 23, 33 o 40 o el nombre contiene un término de infraestructura. Las entradas siguen siendo las del glosario único; esta vista no crea conceptos ni los duplica.

@@ -38,7 +38,7 @@ Lo que las clases dicen sobre dónde deja de valer este término:
 
 ## Relación con otros conceptos
 
-- **Prerrequisito:** las clases previas [SE-P28-C004](../../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md), [SE-P28-C006](../../../classes/part-28-estilos-arquitectonicos/se-p28-c006-multi-tenancy-y-aislamiento/README.md), [SE-P45-C007](../../../classes/part-45-metodologias-de-desarrollo-de-tdd-a-odd/se-p45-c007-diseno-por-contrato-y-pruebas-de-contrato-como-oraculo/README.md) (sin término del glosario que lo sustituya).
+- **Prerrequisito:** las clases previas [SE-P28-C004](../../../classes/part-28-estilos-arquitectonicos/se-p28-c004-microservicios-y-sus-costes-reales/README.md), [SE-P28-C006](../../../classes/part-28-estilos-arquitectonicos/se-p28-c006-multi-tenancy-y-aislamiento/README.md) (sin término del glosario que lo sustituya).
 - **Ver también:** [Conjunto](../c/conjunto.md), [Regla](../r/regla.md), [Contrato de datos](../c/contrato-de-datos.md), [Data mesh](../d/data-mesh.md), [Deriva semántica](../d/deriva-semantica.md), [Dominio](../d/dominio.md).
 - **Se confunde con:** las clases no registran una confusión específica; contrasta su definición con la de los conceptos de «Ver también».
 

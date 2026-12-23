@@ -267,7 +267,7 @@ Elige una carga de tu sistema que hoy ejecute código de terceros o configuraci�
 
 ## Límites y siguiente paso
 
-La referencia es una plataforma mínima ejecutada en una máquina: sin autenticación de clientes, sin frontera alrededor del anfitrión, sin hardware seguro, sin almacenamiento durable y con una biblioteca de firma de estudio. Con este proyecto se cierra la [Parte 23](../README.md). Lo que sigue en el programa depende de lo que decida cada sesión de contenido; para esta línea, el paso natural es integrar la plataforma con las partes de operación y observabilidad (`SE-P41-C001` a `SE-P41-C012`) y con una cadena de suministro firmada (`SE-P39-C001` a `SE-P39-C012`).
+La referencia es una plataforma mínima ejecutada en una máquina: sin autenticación de clientes, sin frontera alrededor del anfitrión, sin hardware seguro, sin almacenamiento durable y con una biblioteca de firma de estudio. Con este proyecto se cierra la [Parte 23](../README.md). Lo que sigue en el programa depende de lo que decida cada sesión de contenido; para esta línea, el paso natural es integrar la plataforma con las partes de operación y observabilidad (`SE-P41-C001` (más adelante en el programa, [Parte 41](../../part-41-observabilidad-sre-e-incidentes/README.md)) a `SE-P41-C012`) y con una cadena de suministro firmada (`SE-P39-C001` a `SE-P39-C012`).
 
 ## Glosario
 

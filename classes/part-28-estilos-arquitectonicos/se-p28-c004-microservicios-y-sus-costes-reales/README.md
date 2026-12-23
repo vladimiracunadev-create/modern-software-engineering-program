@@ -196,7 +196,7 @@ Es una práctica habitual: pocos servicios con fronteras de negocio claras, que 
 
 ### ¿Cómo se prueban los contratos?
 
-Con pruebas de contrato dirigidas por el consumidor (como las de `SE-P45-C007`): cada consumidor declara lo que usa y el proveedor ejecuta esas expectativas antes de publicar. Así se descubre un cambio incompatible antes de que alguien lo sufra.
+Con pruebas de contrato dirigidas por el consumidor (como las de `SE-P45-C007` (más adelante en el programa, [Parte 45](../../part-45-metodologias-de-desarrollo-de-tdd-a-odd/README.md))): cada consumidor declara lo que usa y el proveedor ejecuta esas expectativas antes de publicar. Así se descubre un cambio incompatible antes de que alguien lo sufra.
 
 ## Fallo controlado y diagnóstico
 

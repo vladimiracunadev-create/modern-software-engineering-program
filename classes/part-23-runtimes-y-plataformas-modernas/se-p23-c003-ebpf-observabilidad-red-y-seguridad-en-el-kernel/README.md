@@ -6,7 +6,7 @@
 
 **Punto profesional.** La clase existe para que entiendas eBPF como lo que es en la práctica: un mecanismo para cargar programas pequeños en el núcleo de Linux sin recompilarlo ni reiniciarlo, con un verificador que decide antes de ejecutar si el programa es seguro. De ahí salen la observabilidad sin modificar la aplicación, el filtrado de paquetes a velocidad de línea y buena parte de la seguridad en tiempo de ejecución de plataformas de contenedores. Quien lo usa sin entender el verificador escribe programas que «funcionan en mi máquina» y fallan al cargarlos en otro núcleo; quien lo entiende sabe qué puede pedirle, qué no puede y qué sigue dependiendo de la confianza en quien carga.
 
-**Por qué aparece aquí.** Sigue a `SE-P23-C002` con un runtime de naturaleza distinta: no aísla a un tercero dentro de tu proceso sino que te deja ejecutar tu propio código dentro del sistema operativo. Retoma `SE-P01-C007` (procesos, interrupciones y entrada/salida) y `SE-P41-C001` (señales y observabilidad útil) solo como idea, y prepara `SE-P23-C006` (aislamiento) y `SE-P23-C010` (confianza cero), porque muchas implementaciones de ambos usan eBPF.
+**Por qué aparece aquí.** Sigue a `SE-P23-C002` con un runtime de naturaleza distinta: no aísla a un tercero dentro de tu proceso sino que te deja ejecutar tu propio código dentro del sistema operativo. Retoma `SE-P01-C007` (procesos, interrupciones y entrada/salida) y `SE-P41-C001` (más adelante en el programa, [Parte 41](../../part-41-observabilidad-sre-e-incidentes/README.md)) (señales y observabilidad útil) solo como idea, y prepara `SE-P23-C006` (aislamiento) y `SE-P23-C010` (confianza cero), porque muchas implementaciones de ambos usan eBPF.
 
 **Error conceptual que debe corregir.** Creer que el verificador «detecta los bucles infinitos». No los detecta: explora todos los caminos posibles del programa con un presupuesto de complejidad y rechaza lo que no puede demostrar acotado. En el experimento, un bucle sin salida no recibió un mensaje de «bucle infinito» sino «el programa es demasiado grande: se procesaron 1 000 001 instrucciones» con un límite de un millón. Y un programa que parecía inseguro (leer un valor de un mapa sin comprobar si es nulo) fue aceptado, porque el verificador sabía que con esa clave constante la búsqueda no puede fallar.
 
@@ -208,7 +208,7 @@ El eBPF de esta clase es el del núcleo de Linux. Existen proyectos que lo lleva
 
 ### ¿Reemplaza a la observabilidad de la aplicación?
 
-No. Mide lo que ocurre en el núcleo y en las llamadas; no sabe qué significa una entrega para el negocio. Complementa las métricas y trazas de la aplicación (`SE-P41-C001` a `SE-P41-C004`).
+No. Mide lo que ocurre en el núcleo y en las llamadas; no sabe qué significa una entrega para el negocio. Complementa las métricas y trazas de la aplicación (`SE-P41-C001` (más adelante en el programa, [Parte 41](../../part-41-observabilidad-sre-e-incidentes/README.md)) a `SE-P41-C004`).
 
 ## Fallo controlado y diagnóstico
 

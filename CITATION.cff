@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas este programa en docencia, formación o investigación, cítalo así."
+title: "Programa de Ingeniería de Software Moderna"
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+license: "CC-BY-NC-SA-4.0"
+repository-code: "https://github.com/vladimiracunadev-create/modern-software-engineering-program"
+url: "https://vladimiracunadev-create.github.io/modern-software-engineering-program/"
+keywords:
+  - ingeniería de software
+  - currículo
+  - educación técnica
+  - arquitectura de software
+  - ingeniería con inteligencia artificial
+language: es

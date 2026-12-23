@@ -80,6 +80,10 @@ Cada familia agrupa los conceptos por la etapa donde aparecen por primera vez y,
 - [H — Ingeniería de software nativa con IA](familias/h.md): 282 entradas
 - [Rutas por rol](familias/r.md): 61 entradas
 
+## Treinta vistas de consulta
+
+Una sola base conceptual, treinta formas de consultarla: diccionario general y alfabético, glosarios sencillo y técnico, por etapa, por bloque y por rol, inglés-español y español-inglés, siglas, conceptos que se confunden, pares comparados, autores, normas, patrones, antipatrones, metodologías, tecnologías, vocabulario profesional, métricas, errores frecuentes, fórmulas y siete dominios (IA, seguridad, cloud, distribuidos, producto, infraestructura y datos). Ninguna vista duplica entradas: todas enlazan las mismas páginas. Empieza por el [índice de vistas](vistas/README.md).
+
 ## Límites
 
 El glosario no inventa definiciones: todo concepto se apoya en lo que las clases ya enseñan y en las fuentes de esas clases.

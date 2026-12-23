@@ -14,6 +14,7 @@ import build_glossary as bg  # noqa: E402
 import glossary_compose as gc  # noqa: E402
 import program_state as ps  # noqa: E402
 import glossary_data as data  # noqa: E402
+import glossary_views as gv  # noqa: E402
 import validate_glossary  # noqa: E402
 
 
@@ -137,3 +138,29 @@ class CuratedQuality(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             self.assertEqual([], cross_references.audit_markdown(text), slug)
             self.assertRegex(text, r"\]\((?:\.\./)+classes/part-\d\d-[^)]*\)", slug)
+
+
+class Views(unittest.TestCase):
+    def test_thirty_views_over_one_concept_base(self) -> None:
+        self.assertEqual(len(gv.VIEW_SLUGS), 30)
+        for slug in gv.VIEW_SLUGS:
+            self.assertTrue((ROOT / "glosario" / "vistas" / f"{slug}.md").is_file(), slug)
+
+    def test_views_never_create_concepts(self) -> None:
+        slugs = {c.slug for c in data.inventory().values()}
+        for path in (ROOT / "glosario" / "vistas").glob("*.md"):
+            for target in re.findall(r"\]\(\.\./entradas/[^/]+/([^/)]+)\.md", path.read_text(encoding="utf-8")):
+                self.assertIn(target, slugs, path.name)
+
+    def test_comparisons_cover_the_mandated_examples(self) -> None:
+        ids = " ".join(p["id"] for p in gv.comparisons())
+        for needle in ("biblioteca-framework", "proceso-hilo", "concurrencia-paralelismo", "autenticacion-autorizacion",
+                       "contenedor-maquina-virtual", "escalabilidad-elasticidad", "cohesion-acoplamiento", "sli-slo-sla",
+                       "etl-elt", "warehouse-lake", "bot-agente", "rag-ajuste", "mcp-api", "tdd-bdd-ddd", "docker-kubernetes"):
+            self.assertIn(needle, ids)
+
+    def test_every_comparison_class_exists(self) -> None:
+        import curriculum_manifest as cm
+        for pair in gv.comparisons():
+            for code in pair["clases"]:
+                self.assertTrue(cm.class_by_code(code), code)

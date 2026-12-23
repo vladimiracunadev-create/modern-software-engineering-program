@@ -20,6 +20,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import cross_references  # noqa: E402
 import glossary_compose as gc  # noqa: E402
 import glossary_data as data  # noqa: E402
+import glossary_views as gv  # noqa: E402
+import curriculum_manifest as cm  # noqa: E402
 from cases_data import CASES  # noqa: E402
 
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
@@ -43,6 +45,49 @@ def check_links(path: Path, text: str, failures: list[str]) -> None:
         clean = unquote(target.split("#", 1)[0])
         if clean and not (path.parent / clean).resolve().exists():
             failures.append(f"{rel}: broken link -> {target}")
+
+
+PAIR_FIELDS = ("id", "titulo", "terminos", "diferencia", "ejemplo", "errores", "clases")
+TERM_FIELDS = ("nombre", "definicion", "usar", "evitar")
+
+
+def check_views() -> list[str]:
+    """Las treinta vistas existen, enlazan entradas reales y las comparaciones están completas."""
+    failures: list[str] = []
+    view_dir = ROOT / "glosario" / "vistas"
+    if len(gv.VIEW_SLUGS) != 30 or len(set(gv.VIEW_SLUGS)) != 30:
+        failures.append("las vistas del glosario no son treinta distintas")
+    for slug in gv.VIEW_SLUGS:
+        path = view_dir / f"{slug}.md"
+        if not path.is_file():
+            failures.append(f"missing view: {slug}")
+            continue
+        if not (ROOT / "site/glosario/vistas" / f"{slug}.html").is_file():
+            failures.append(f"missing portal page for view: {slug}")
+        if slug not in ("diccionario-general", "alfabetico", "por-etapa", "confusiones") and "](../entradas/" not in path.read_text(encoding="utf-8"):
+            failures.append(f"view without glossary entries: {slug}")
+    ids: set[str] = set()
+    for pair in gv.comparisons():
+        for field in PAIR_FIELDS:
+            if not pair.get(field):
+                failures.append(f"comparison {pair.get('id')}: empty {field}")
+        if pair["id"] in ids:
+            failures.append(f"comparison duplicated: {pair['id']}")
+        ids.add(pair["id"])
+        if len(pair["terminos"]) < 2:
+            failures.append(f"comparison {pair['id']}: needs at least two terms")
+        for term in pair["terminos"]:
+            for field in TERM_FIELDS:
+                if not term.get(field):
+                    failures.append(f"comparison {pair['id']}: term {term.get('nombre')} lacks {field}")
+        for code in pair["clases"]:
+            try:
+                cm.class_by_code(code)
+            except Exception:
+                failures.append(f"comparison {pair['id']}: unknown class {code}")
+    if len(ids) < 20:
+        failures.append("fewer than 20 comparisons")
+    return failures
 
 
 def main() -> int:
@@ -146,6 +191,7 @@ def main() -> int:
             failures.append(f"missing portal page for {slug}")
     if not (ROOT / "site/glosario/index.html").is_file():
         failures.append("missing site/glosario/index.html")
+    failures += check_views()
     if failures:
         for failure in failures[:80]:
             print("GLOSSARY_FAIL: " + failure, file=sys.stderr)

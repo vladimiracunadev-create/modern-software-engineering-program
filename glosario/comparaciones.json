@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "nota": "Fuente editorial de las comparaciones del glosario. Cada par enlaza clases reales del manifiesto; scripts/validate_glossary.py comprueba que los códigos existen y que cada campo está completo. Las fuentes primarias de cada afirmación están en la sección Fuentes de las clases enlazadas.",
+  "pares": [
+    {
+      "id": "biblioteca-framework-sdk-plataforma",
+      "titulo": "Biblioteca, framework, SDK y plataforma",
+      "terminos": [
+        {"nombre": "Biblioteca", "definicion": "Código reutilizable que tu programa llama cuando lo decide; tú controlas el flujo.", "usar": "Cuando necesitas una capacidad concreta (parsear, calcular, formatear) sin ceder la estructura de la aplicación.", "evitar": "Cuando necesitas imponer una estructura común a muchos equipos: una biblioteca no la impone."},
+        {"nombre": "Framework", "definicion": "Estructura que llama a tu código en puntos de extensión definidos (inversión de control).", "usar": "Cuando varios equipos construyen el mismo tipo de aplicación y conviene una forma única de hacerlo.", "evitar": "Cuando el problema es pequeño o no encaja con la forma que el framework impone: terminas peleando contra él."},
+        {"nombre": "SDK", "definicion": "Conjunto de herramientas, bibliotecas y documentación para construir contra una plataforma o un servicio concreto.", "usar": "Cuando consumes un servicio de terceros y quieres un cliente tipado, autenticación y manejo de errores ya resueltos.", "evitar": "Cuando el contrato del servicio es simple y estable: llamar a la API directamente evita una dependencia más."},
+        {"nombre": "Plataforma", "definicion": "Entorno que ofrece capacidades gestionadas (ejecución, datos, identidad) sobre el que otros construyen y que impone sus propias reglas de operación.", "usar": "Cuando quieres delegar operación y escalado a cambio de aceptar sus límites.", "evitar": "Cuando los límites de la plataforma chocan con requisitos que no puedes ceder (latencia, soberanía de datos, portabilidad)."}
+      ],
+      "diferencia": "Se distinguen por quién controla el flujo y qué se compromete al adoptarlos: la biblioteca se llama, el framework llama, el SDK es un conjunto de acceso a un servicio y la plataforma es un entorno que además opera. Cuanto más a la derecha, mayor el acoplamiento y el costo de salir.",
+      "ejemplo": "Una aplicación usa una biblioteca de fechas (la llama), un framework web (que invoca sus controladores), el SDK del proveedor de pagos (para hablar con su API) y una plataforma gestionada que la ejecuta.",
+      "errores": ["Llamar «framework» a toda dependencia grande: lo que lo define es que invierte el control, no el tamaño.", "Adoptar un SDK sin medir cuánto lo expone tu dominio: cada llamada directa es un punto de acoplamiento al proveedor."],
+      "clases": ["SE-P09-C001"]
+    },
+    {
+      "id": "proceso-hilo",
+      "titulo": "Proceso e hilo",
+      "terminos": [
+        {"nombre": "Proceso", "definicion": "Programa en ejecución con su propio espacio de memoria y recursos del sistema operativo.", "usar": "Cuando necesitas aislamiento: un fallo o una fuga no debe afectar a otros trabajos.", "evitar": "Cuando las tareas comparten muchos datos y el costo de comunicarlas entre procesos domina."},
+        {"nombre": "Hilo", "definicion": "Línea de ejecución dentro de un proceso que comparte la memoria de ese proceso con los demás hilos.", "usar": "Cuando varias tareas trabajan sobre los mismos datos y el costo de crearlas debe ser bajo.", "evitar": "Cuando el estado compartido no se puede proteger con disciplina: aparecen carreras de datos difíciles de reproducir."}
+      ],
+      "diferencia": "La diferencia fundamental es la memoria: los procesos están aislados y se comunican con mecanismos explícitos; los hilos comparten memoria y por eso son baratos pero exigen sincronización.",
+      "ejemplo": "Un navegador abre un proceso por pestaña para que una página colgada no arrastre a las demás, y dentro de cada proceso usa varios hilos para pintar y ejecutar scripts.",
+      "errores": ["Suponer que más hilos siempre aceleran: con trabajo ligado a CPU y un único núcleo, solo añaden cambios de contexto.", "Creer que los procesos no pueden compartir datos: pueden, pero mediante memoria compartida explícita, tuberías o sockets."],
+      "clases": ["SE-P01-C007", "SE-P02-C004"]
+    },
+    {
+      "id": "concurrencia-paralelismo",
+      "titulo": "Concurrencia, paralelismo y asincronía",
+      "terminos": [
+        {"nombre": "Concurrencia", "definicion": "Estructurar un programa como tareas que progresan de forma intercalada, aunque no corran al mismo instante.", "usar": "Cuando hay esperas (red, disco) que se pueden solapar con otro trabajo.", "evitar": "Cuando el orden estricto es el requisito y las tareas dependen unas de otras."},
+        {"nombre": "Paralelismo", "definicion": "Ejecutar varias tareas realmente a la vez en varios núcleos o máquinas.", "usar": "Cuando el trabajo es divisible y limitado por CPU.", "evitar": "Cuando la coordinación cuesta más que el cálculo que se reparte."},
+        {"nombre": "Asincronía", "definicion": "Estilo en el que una operación se inicia y su resultado se atiende después, sin bloquear a quien la pidió.", "usar": "Cuando la espera de entrada y salida domina y hay muchas operaciones en vuelo.", "evitar": "Cuando el flujo lineal es más claro y no hay espera que solapar."}
+      ],
+      "diferencia": "La concurrencia trata de estructura (varias cosas en progreso), el paralelismo de ejecución simultánea y la asincronía de no bloquear mientras se espera. Pueden darse por separado.",
+      "ejemplo": "Un servidor de un solo hilo con E/S asíncrona atiende miles de conexiones de forma concurrente sin paralelismo; un cálculo matricial dividido en núcleos es paralelo aunque no tenga E/S.",
+      "errores": ["Usar los tres términos como sinónimos y diseñar para el equivocado.", "Esperar que la asincronía acelere trabajo ligado a CPU."],
+      "clases": ["SE-P32-C001"]
+    },
+    {
+      "id": "autenticacion-autorizacion",
+      "titulo": "Autenticación y autorización",
+      "terminos": [
+        {"nombre": "Autenticación", "definicion": "Comprobar quién es quien hace la petición.", "usar": "Al inicio de una sesión o en cada llamada a una API, antes de decidir nada más.", "evitar": "Como único control: saber quién es no dice qué puede hacer."},
+        {"nombre": "Autorización", "definicion": "Decidir qué puede hacer una identidad ya conocida sobre un recurso concreto.", "usar": "En cada acceso a un recurso, con el mínimo privilegio necesario.", "evitar": "Basarla solo en la interfaz: si el servidor no la comprueba, ocultar un botón no protege nada."}
+      ],
+      "diferencia": "La autenticación responde «¿quién eres?» y la autorización «¿qué puedes hacer aquí?». La segunda depende de la primera, pero se evalúa por separado y en el servidor.",
+      "ejemplo": "Un usuario inicia sesión con su contraseña y segundo factor (autenticación); al pedir la factura de otro cliente, el servidor la rechaza porque no es suya (autorización).",
+      "errores": ["Confundir un token válido con permiso para todo: el token identifica, los permisos se comprueban aparte.", "No verificar la pertenencia del recurso, lo que permite leer datos ajenos cambiando un identificador."],
+      "clases": ["SE-P38-C002", "SE-P38-C003", "SE-P20-C005"]
+    },
+    {
+      "id": "contenedor-maquina-virtual",
+      "titulo": "Contenedor y máquina virtual",
+      "terminos": [
+        {"nombre": "Contenedor", "definicion": "Proceso aislado con su propio sistema de archivos y límites de recursos que comparte el núcleo del sistema anfitrión.", "usar": "Para empaquetar y desplegar aplicaciones con arranque rápido y alta densidad.", "evitar": "Cuando necesitas aislamiento fuerte entre cargas que no confían entre sí sin una capa adicional."},
+        {"nombre": "Máquina virtual", "definicion": "Equipo completo emulado con su propio sistema operativo sobre un hipervisor.", "usar": "Cuando necesitas otro sistema operativo o un aislamiento más fuerte.", "evitar": "Cuando el arranque lento y el consumo de recursos de cada instancia no se justifican."}
+      ],
+      "diferencia": "El contenedor aísla procesos sobre un núcleo compartido; la máquina virtual aísla equipos completos con su propio núcleo. Por eso el contenedor es más ligero y la máquina virtual, más aislada.",
+      "ejemplo": "Cien instancias de una API caben en un servidor como contenedores; una carga de terceros no confiable se ejecuta en una microVM para ganar aislamiento sin perder demasiada densidad.",
+      "errores": ["Tratar al contenedor como frontera de seguridad equivalente a una máquina virtual.", "Pensar que un contenedor incluye otro sistema operativo: comparte el núcleo del anfitrión."],
+      "clases": ["SE-P33-C002", "SE-P23-C006"]
+    },
+    {
+      "id": "escalabilidad-elasticidad",
+      "titulo": "Escalabilidad y elasticidad",
+      "terminos": [
+        {"nombre": "Escalabilidad", "definicion": "Capacidad de un sistema de sostener más carga al añadir recursos sin rediseñarlo.", "usar": "Como propiedad de diseño: ¿qué parte limita el crecimiento y cómo se reparte?", "evitar": "Como etiqueta sin medir: sin una curva de carga contra recursos no es un dato."},
+        {"nombre": "Elasticidad", "definicion": "Capacidad de ajustar los recursos automáticamente a la demanda, hacia arriba y hacia abajo.", "usar": "Cuando la carga varía y se paga por uso.", "evitar": "Cuando la carga es estable o el arranque tarda más que el pico: el ajuste llega tarde."}
+      ],
+      "diferencia": "La escalabilidad dice que se puede crecer; la elasticidad, que se crece y se encoge solo y a tiempo. Un sistema puede ser escalable sin ser elástico.",
+      "ejemplo": "Una base de datos particionada escala añadiendo nodos manualmente; un grupo de instancias que se duplica en el pico y se reduce de noche es elástico.",
+      "errores": ["Suponer que el escalado automático arregla un cuello de botella que no es horizontal, como una base de datos única.", "Ignorar el costo: elasticidad sin límites puede multiplicar la factura."],
+      "clases": ["SE-P33-C008"]
+    },
+    {
+      "id": "disponibilidad-durabilidad-recuperacion",
+      "titulo": "Disponibilidad, durabilidad y recuperación",
+      "terminos": [
+        {"nombre": "Disponibilidad", "definicion": "Fracción del tiempo en que el servicio responde correctamente.", "usar": "Para fijar objetivos de servicio y presupuestos de error.", "evitar": "Como sustituto de la durabilidad: un servicio puede estar disponible y haber perdido datos."},
+        {"nombre": "Durabilidad", "definicion": "Probabilidad de que un dato confirmado siga existiendo y sea legible más tarde.", "usar": "Para decidir réplicas, copias y verificación de integridad.", "evitar": "Confundirla con tener una copia en el mismo fallo: dos réplicas en el mismo disco no aportan nada."},
+        {"nombre": "Recuperación", "definicion": "Capacidad de volver a un estado de servicio aceptable tras una falla, medida por el tiempo (RTO) y la pérdida de datos tolerada (RPO).", "usar": "Para dimensionar copias y ensayos de restauración.", "evitar": "Darla por buena sin haber restaurado nunca de verdad."}
+      ],
+      "diferencia": "La disponibilidad mide si responde, la durabilidad si los datos sobreviven y la recuperación cuánto cuesta volver tras una falla. Un diseño puede ser fuerte en una y débil en otra.",
+      "ejemplo": "Un servicio con 99,99 % de disponibilidad que confirma escrituras en memoria y cae pierde datos: disponible pero no durable.",
+      "errores": ["Prometer «cuatro nueves» sin definir qué cuenta como caída.", "Tener copias de seguridad que nunca se han restaurado."],
+      "clases": ["SE-P36-C008", "SE-P41-C010"]
+    },
+    {
+      "id": "cohesion-acoplamiento",
+      "titulo": "Cohesión y acoplamiento",
+      "terminos": [
+        {"nombre": "Cohesión", "definicion": "Grado en que las partes de un módulo trabajan por un mismo propósito.", "usar": "Como criterio para decidir qué va junto: lo que cambia por la misma razón.", "evitar": "Perseguirla hasta fragmentar un módulo en piezas que ya nadie entiende por separado."},
+        {"nombre": "Acoplamiento", "definicion": "Grado en que un módulo depende de los detalles de otro.", "usar": "Para medir cuánto cuesta cambiar una pieza sin tocar las demás.", "evitar": "Eliminarlo por completo: sin dependencias el sistema no hace nada; se trata de que sean explícitas y estrechas."}
+      ],
+      "diferencia": "La cohesión mira hacia dentro del módulo y el acoplamiento hacia fuera. Un buen diseño busca alta cohesión y acoplamiento bajo y explícito.",
+      "ejemplo": "Un módulo de facturación que solo factura y expone una interfaz pequeña es cohesivo y poco acoplado; uno que lee tablas de otro módulo directamente está acoplado a su esquema.",
+      "errores": ["Medir el acoplamiento solo por importaciones, sin ver el acoplamiento por datos compartidos.", "Separar por capas técnicas en lugar de por razones de cambio."],
+      "clases": ["SE-P25-C001"]
+    },
+    {
+      "id": "integracion-entrega-despliegue-continuos",
+      "titulo": "Integración continua, entrega continua y despliegue continuo",
+      "terminos": [
+        {"nombre": "Integración continua", "definicion": "Integrar cambios pequeños a la rama principal con frecuencia y validarlos con compilación y pruebas automáticas.", "usar": "Siempre que varias personas cambien el mismo código.", "evitar": "Reducirla a «tener un servidor de compilación»: sin integrar a menudo no hay integración continua."},
+        {"nombre": "Entrega continua", "definicion": "Mantener cada cambio aprobado listo para publicarse, con la decisión de publicar en manos humanas.", "usar": "Cuando el negocio decide el momento de lanzar.", "evitar": "Si no hay pruebas ni despliegue automáticos que hagan creíble que todo está listo."},
+        {"nombre": "Despliegue continuo", "definicion": "Publicar automáticamente a producción cada cambio que pasa todas las comprobaciones.", "usar": "Cuando hay pruebas confiables, indicadores en producción y reversión rápida.", "evitar": "Cuando una publicación exige aprobación regulatoria o coordinación que no se puede automatizar."}
+      ],
+      "diferencia": "Los tres son escalones: integrar con frecuencia, tener siempre un artefacto publicable y publicarlo sin intervención. Cada escalón exige confianza en el anterior.",
+      "ejemplo": "Un equipo integra varias veces al día (integración), cada integración genera una versión desplegable (entrega) y una regla publica sola las que pasan todos los controles (despliegue).",
+      "errores": ["Decir que se hace CI/CD porque hay un flujo de trabajo, aunque las ramas vivan semanas.", "Automatizar el despliegue sin automatizar la reversión."],
+      "clases": ["SE-P40-C001", "SE-P40-C005"]
+    },
+    {
+      "id": "sli-slo-sla",
+      "titulo": "SLI, SLO y SLA",
+      "terminos": [
+        {"nombre": "SLI", "definicion": "Indicador medido del comportamiento del servicio, por ejemplo la proporción de peticiones correctas.", "usar": "Para tener un número que refleje la experiencia de quien usa el servicio.", "evitar": "Elegir lo fácil de medir (CPU) en lugar de lo que el usuario nota."},
+        {"nombre": "SLO", "definicion": "Objetivo interno sobre un SLI durante una ventana, por ejemplo 99,9 % en 30 días.", "usar": "Para decidir cuándo priorizar fiabilidad frente a funcionalidades mediante el presupuesto de error.", "evitar": "Fijarlo en 100 %: elimina el margen para cambiar y no es alcanzable."},
+        {"nombre": "SLA", "definicion": "Acuerdo con el cliente que fija consecuencias, como créditos, si no se cumple un nivel de servicio.", "usar": "Cuando hay una relación contractual.", "evitar": "Usarlo como objetivo interno: debe ser menos exigente que el SLO."}
+      ],
+      "diferencia": "El SLI es la medición, el SLO la meta interna y el SLA el compromiso contractual con consecuencias. El SLO se fija por encima del SLA para reaccionar antes de incumplirlo.",
+      "ejemplo": "El SLI es el porcentaje de peticiones con respuesta correcta en menos de 300 ms; el SLO, 99,5 % mensual; el SLA con el cliente, 99 % con crédito si no se cumple.",
+      "errores": ["Usar «SLA» para todo objetivo de servicio.", "Definir un SLO sin ventana ni método de medición."],
+      "clases": ["SE-P41-C005"]
+    },
+    {
+      "id": "etl-elt-cdc",
+      "titulo": "ETL, ELT y captura de cambios",
+      "terminos": [
+        {"nombre": "ETL", "definicion": "Extraer, transformar fuera del destino y cargar el resultado ya transformado.", "usar": "Cuando el destino no debe recibir datos crudos (privacidad, formato) o no tiene capacidad de cómputo.", "evitar": "Cuando perder el dato original impide reprocesar con nuevas reglas."},
+        {"nombre": "ELT", "definicion": "Extraer, cargar el dato crudo en el destino y transformarlo allí.", "usar": "Cuando el almacén analítico tiene cómputo elástico y se quiere conservar el dato original.", "evitar": "Cuando el dato crudo contiene información que no puede almacenarse en el destino."},
+        {"nombre": "Captura de cambios (CDC)", "definicion": "Propagar las modificaciones de una base de datos leyendo su registro de cambios en lugar de consultar tablas completas.", "usar": "Para sincronizar con baja latencia sin recargar todo.", "evitar": "Cuando el registro de cambios no ofrece las garantías de orden que necesitas."}
+      ],
+      "diferencia": "ETL y ELT se distinguen por dónde ocurre la transformación; la captura de cambios resuelve cómo se obtienen los datos, y puede alimentar a cualquiera de los dos.",
+      "ejemplo": "Un flujo CDC copia cada cambio de pedidos al almacén (ELT) y allí se calculan las tablas de reporte; el flujo de nóminas, en cambio, anonimiza antes de cargar (ETL).",
+      "errores": ["Considerar ELT una moda y descartar ETL cuando hay requisitos de privacidad.", "Creer que CDC elimina la necesidad de tratar duplicados y reordenamientos."],
+      "clases": ["SE-P31-C006", "SE-P30-C002"]
+    },
+    {
+      "id": "warehouse-lake-lakehouse",
+      "titulo": "Data warehouse, data lake y lakehouse",
+      "terminos": [
+        {"nombre": "Data warehouse", "definicion": "Almacén analítico con esquema definido y datos curados para consulta.", "usar": "Cuando hay preguntas de negocio estables y se necesita consistencia y rendimiento de consulta.", "evitar": "Cuando llegan datos sin estructura que aún no sabes cómo modelar."},
+        {"nombre": "Data lake", "definicion": "Repositorio de datos en su formato original, barato y flexible, con el esquema aplicado al leer.", "usar": "Cuando se quiere conservar datos variados para usos futuros.", "evitar": "Sin catálogo ni gobierno: se convierte en un pantano de datos."},
+        {"nombre": "Lakehouse", "definicion": "Arquitectura que añade a un lago formatos de tabla transaccionales y esquema para consultar como un almacén.", "usar": "Cuando quieres un solo almacenamiento para análisis y aprendizaje automático.", "evitar": "Si el equipo no puede operar la complejidad de los formatos de tabla y sus metadatos."}
+      ],
+      "diferencia": "Se ordenan por cuánto esquema y garantía imponen: el almacén al escribir, el lago al leer y el lakehouse intenta ofrecer ambas cosas sobre almacenamiento abierto.",
+      "ejemplo": "Los pedidos limpios van a un almacén para los informes; los registros de clics se guardan crudos en un lago; un lakehouse permite que ambos conviven con transacciones sobre los mismos ficheros.",
+      "errores": ["Cargarlo todo en un lago sin catálogo.", "Tratar el lakehouse como un producto y no como una arquitectura con costos de operación."],
+      "clases": ["SE-P30-C008"]
+    },
+    {
+      "id": "bot-agente",
+      "titulo": "Bot, flujo de trabajo y agente",
+      "terminos": [
+        {"nombre": "Flujo de trabajo (workflow)", "definicion": "Secuencia de pasos con modelos y herramientas cuyo camino está decidido por código.", "usar": "Cuando el problema tiene pasos conocidos y se quiere previsibilidad.", "evitar": "Cuando el camino depende de lo que se descubra por el camino."},
+        {"nombre": "Agente", "definicion": "Sistema en el que el modelo decide qué herramienta usar y cuándo parar, en un bucle con observaciones del entorno.", "usar": "Cuando el problema es abierto y el valor compensa la menor previsibilidad.", "evitar": "Cuando un flujo fijo resuelve el caso: el agente añade costo, latencia y riesgo."},
+        {"nombre": "Bot", "definicion": "Programa automatizado que responde a mensajes o eventos con reglas o con un modelo, sin necesariamente decidir su propio plan.", "usar": "Para tareas acotadas de atención o automatización.", "evitar": "Llamarlo agente sin que decida pasos ni herramientas."}
+      ],
+      "diferencia": "La frontera es quién decide el camino: en el flujo lo decide el código, en el agente el modelo. «Bot» describe un canal o una automatización y no implica autonomía.",
+      "ejemplo": "Un flujo clasifica un correo y lo enruta con reglas; un agente de soporte decide si consultar el pedido, reembolsar o escalar, según lo que encuentra.",
+      "errores": ["Construir un agente cuando un flujo bastaba.", "Dar permisos amplios a un agente sin límites de herramientas ni aprobación humana."],
+      "clases": ["SE-P47-C005", "SE-P49-C001"]
+    },
+    {
+      "id": "rag-ajuste-fino",
+      "titulo": "RAG y ajuste fino",
+      "terminos": [
+        {"nombre": "RAG (generación aumentada por recuperación)", "definicion": "Recuperar documentos relevantes en tiempo de consulta y ofrecerlos al modelo como contexto.", "usar": "Cuando el conocimiento cambia o debe citarse y controlarse el acceso.", "evitar": "Cuando el problema es de estilo o de comportamiento y no de falta de información."},
+        {"nombre": "Ajuste fino", "definicion": "Entrenar un modelo ya preentrenado con ejemplos propios para modificar su comportamiento.", "usar": "Para fijar formato, tono o una tarea estrecha con datos de calidad.", "evitar": "Para «enseñarle» hechos que cambian: es caro de actualizar y no ofrece citas."}
+      ],
+      "diferencia": "RAG aporta conocimiento en la consulta; el ajuste fino modifica el comportamiento del modelo. Se pueden combinar, pero resuelven problemas distintos.",
+      "ejemplo": "Un asistente que responde sobre políticas internas usa RAG para citar la versión vigente; uno que debe responder siempre en un formato JSON estricto puede beneficiarse de ajuste fino.",
+      "errores": ["Ajustar finamente para incorporar datos que cambian cada semana.", "Usar RAG sin evaluar la recuperación: un mal contexto produce respuestas confiadas y erróneas."],
+      "clases": ["SE-P49-C006", "SE-P50-C005"]
+    },
+    {
+      "id": "mcp-api",
+      "titulo": "MCP y API",
+      "terminos": [
+        {"nombre": "API", "definicion": "Contrato por el que un programa ofrece capacidades a otros programas, pensado para quien lo integra.", "usar": "Para integrar sistemas con un contrato estable.", "evitar": "Esperar que un agente la use bien sin descripciones, límites y permisos adaptados."},
+        {"nombre": "MCP (Model Context Protocol)", "definicion": "Protocolo abierto para exponer herramientas, recursos y prompts a aplicaciones con modelos de forma uniforme.", "usar": "Cuando varias aplicaciones con agentes necesitan descubrir y usar las mismas capacidades.", "evitar": "Cuando una integración directa y fija es más simple, o sin tratar sus servidores como una frontera de confianza."}
+      ],
+      "diferencia": "Una API es el contrato de un servicio; MCP es una convención para que los modelos descubran y llamen herramientas, que a menudo se apoya en APIs. MCP no sustituye la seguridad de la API que envuelve.",
+      "ejemplo": "Un servidor MCP envuelve la API de incidencias y publica «buscar» y «crear» como herramientas con permisos; el agente las descubre sin integración a medida.",
+      "errores": ["Suponer que un servidor MCP es de confianza por el hecho de serlo.", "Exponer todas las operaciones de la API sin filtrar las destructivas."],
+      "clases": ["SE-P47-C007", "SE-P49-C007"]
+    },
+    {
+      "id": "tdd-bdd-ddd",
+      "titulo": "TDD, BDD y DDD",
+      "terminos": [
+        {"nombre": "TDD", "definicion": "Escribir una prueba que falla, hacer que pase con lo mínimo y refactorizar, en ciclos cortos.", "usar": "Para guiar el diseño de unidades pequeñas con retroalimentación inmediata.", "evitar": "Como sustituto del descubrimiento de requisitos."},
+        {"nombre": "BDD", "definicion": "Describir el comportamiento con ejemplos en lenguaje compartido entre negocio y equipo, que además se ejecutan.", "usar": "Cuando el desacuerdo está en qué debe hacer el sistema.", "evitar": "Si nadie del negocio participa: queda como pruebas con sintaxis incómoda."},
+        {"nombre": "DDD", "definicion": "Modelar el software a partir del dominio con un lenguaje ubicuo y contextos delimitados.", "usar": "Cuando la complejidad está en el negocio y no en la tecnología.", "evitar": "En dominios simples: el ceremonial supera al beneficio."}
+      ],
+      "diferencia": "TDD es una disciplina de programación guiada por pruebas, BDD una práctica de conversación y ejemplos y DDD un enfoque de modelado. Se complementan, pero responden a preguntas distintas.",
+      "ejemplo": "Un equipo modela el dominio de seguros con DDD, acuerda reglas con ejemplos BDD y las implementa con ciclos TDD.",
+      "errores": ["Pensar que BDD es una herramienta (Gherkin) y no una conversación.", "Aplicar DDD táctico (agregados, repositorios) sin haber definido el lenguaje y los contextos."],
+      "clases": ["SE-P45-C002", "SE-P45-C004", "SE-P45-C006"]
+    },
+    {
+      "id": "arquitectura-empresarial-soluciones-software",
+      "titulo": "Arquitectura empresarial, de soluciones y de software",
+      "terminos": [
+        {"nombre": "Arquitectura empresarial", "definicion": "Describe cómo estrategia, capacidades, procesos, datos, aplicaciones y tecnología de toda una organización se alinean y evolucionan.", "usar": "Para decidir portafolio, estándares y transformación a nivel organización.", "evitar": "Como sustituto del diseño de una solución concreta."},
+        {"nombre": "Arquitectura de soluciones", "definicion": "Diseña cómo una solución concreta cumple un requisito de negocio dentro de las restricciones de la organización.", "usar": "Para una iniciativa que cruza sistemas, equipos y proveedores.", "evitar": "Ocupar el lugar del diseño interno detallado de cada componente."},
+        {"nombre": "Arquitectura de software", "definicion": "Organiza la estructura interna de un sistema: componentes, relaciones y decisiones que determinan sus atributos de calidad.", "usar": "Para fijar fronteras y compromisos dentro de un sistema o producto.", "evitar": "Confundirla con un diagrama: es el conjunto de decisiones difíciles de cambiar."}
+      ],
+      "diferencia": "Cambia el alcance y el horizonte: la empresarial mira la organización y el largo plazo, la de soluciones una iniciativa y la de software la estructura interna de un sistema.",
+      "ejemplo": "La empresarial define que pagos será una capacidad única; la de soluciones diseña cómo integrarla en un lanzamiento; la de software decide cómo se estructura el servicio de pagos.",
+      "errores": ["Asignar a una sola persona los tres niveles sin distinguir sus decisiones.", "Producir documentos de arquitectura empresarial sin conexión con lo que se construye."],
+      "clases": ["SE-P51-C001", "SE-P27-C001", "SE-P27-C009"]
+    },
+    {
+      "id": "docker-kubernetes",
+      "titulo": "Docker (contenedores) y Kubernetes (orquestación)",
+      "terminos": [
+        {"nombre": "Docker", "definicion": "Herramienta y formato para construir y ejecutar imágenes de contenedores en una máquina.", "usar": "Para empaquetar una aplicación y reproducir su entorno.", "evitar": "Como plataforma de producción a escala por sí sola."},
+        {"nombre": "Kubernetes", "definicion": "Sistema que orquesta contenedores en un clúster: los programa, reinicia, escala y conecta según un estado deseado.", "usar": "Cuando hay muchos servicios y necesitas reconciliación continua, descubrimiento y despliegues progresivos.", "evitar": "Para pocas aplicaciones: el costo operativo puede superar el beneficio."}
+      ],
+      "diferencia": "Docker empaqueta y ejecuta un contenedor; Kubernetes decide dónde y cuántos correr y los mantiene en el estado declarado. No compiten: el segundo ejecuta contenedores que se construyen con el primero u otro formato compatible.",
+      "ejemplo": "Se construye la imagen con un Dockerfile y se declara en Kubernetes que deben existir tres réplicas; si una cae, el clúster la reemplaza.",
+      "errores": ["Pensar que Kubernetes reemplaza a las imágenes.", "Adoptar orquestación antes de que existan pruebas, observabilidad y despliegue automatizado."],
+      "clases": ["SE-P33-C002", "SE-P33-C003"]
+    },
+    {
+      "id": "monolito-microservicios",
+      "titulo": "Monolito, monolito modular y microservicios",
+      "terminos": [
+        {"nombre": "Monolito", "definicion": "Aplicación que se despliega como una sola unidad.", "usar": "Cuando el equipo es pequeño y el dominio aún se está descubriendo.", "evitar": "Cuando el despliegue único frena a varios equipos independientes."},
+        {"nombre": "Monolito modular", "definicion": "Monolito con módulos de fronteras estrictas que se podrían separar después.", "usar": "Para ganar límites claros sin pagar el costo de la distribución.", "evitar": "Si las fronteras no se hacen cumplir: se degrada en una masa de barro."},
+        {"nombre": "Microservicios", "definicion": "Servicios pequeños, desplegables de forma independiente y organizados en torno a capacidades de negocio.", "usar": "Cuando hay equipos autónomos y necesidades de escalado o despliegue distintas.", "evitar": "Cuando no se dominan la observabilidad, los contratos y el manejo de fallos parciales."}
+      ],
+      "diferencia": "Cambia la unidad de despliegue y el costo de coordinación: el monolito comparte proceso y base, los microservicios intercambian la simplicidad local por la autonomía a costa de complejidad distribuida.",
+      "ejemplo": "Una tienda empieza como monolito modular; solo pagos, con requisitos de seguridad propios, se extrae como servicio.",
+      "errores": ["Distribuir un diseño mal delimitado y obtener un monolito distribuido.", "Elegir microservicios por moda y no por una restricción real."],
+      "clases": ["SE-P27-C003", "SE-P28-C004"]
+    },
+    {
+      "id": "sincrono-asincrono",
+      "titulo": "Integración síncrona y asíncrona",
+      "terminos": [
+        {"nombre": "Integración síncrona", "definicion": "El emisor espera la respuesta del receptor antes de continuar.", "usar": "Cuando el resultado es necesario de inmediato y el receptor es fiable y rápido.", "evitar": "Cuando una caída o lentitud del receptor no debe detener al emisor."},
+        {"nombre": "Integración asíncrona", "definicion": "El emisor deja un mensaje o evento y continúa; el receptor lo procesa cuando puede.", "usar": "Para absorber picos, desacoplar disponibilidad y repartir trabajo.", "evitar": "Cuando el emisor necesita la respuesta ya o el flujo exige garantías de orden difíciles de dar."}
+      ],
+      "diferencia": "La síncrona acopla en el tiempo y devuelve un resultado; la asíncrona lo desacopla y traslada la complejidad a la entrega, el orden, la duplicación y la consistencia eventual.",
+      "ejemplo": "Validar una tarjeta antes de confirmar un pago es síncrono; enviar el recibo por correo se encola de forma asíncrona.",
+      "errores": ["Hacer asíncrono lo que el usuario espera ver terminado y no informar del estado.", "Ignorar la duplicación de mensajes y no diseñar consumidores idempotentes."],
+      "clases": ["SE-P31-C001", "SE-P31-C004"]
+    },
+    {
+      "id": "consistencia-fuerte-eventual",
+      "titulo": "Consistencia fuerte y consistencia eventual",
+      "terminos": [
+        {"nombre": "Consistencia fuerte", "definicion": "Toda lectura ve la última escritura confirmada, como si hubiera una sola copia.", "usar": "Cuando un dato desactualizado causa daño: saldos, inventario crítico.", "evitar": "Cuando la latencia entre regiones o la disponibilidad durante particiones pesan más."},
+        {"nombre": "Consistencia eventual", "definicion": "Si dejan de llegar escrituras, todas las copias convergen al mismo valor, pero las lecturas intermedias pueden ser antiguas.", "usar": "Cuando la disponibilidad y la baja latencia importan y el desfase es tolerable.", "evitar": "Cuando una lectura antigua provoca decisiones incorrectas e irreversibles."}
+      ],
+      "diferencia": "Es un intercambio entre garantía de lectura, latencia y disponibilidad ante particiones: la fuerte coordina antes de responder, la eventual responde ya y reconcilia después.",
+      "ejemplo": "Un contador de «me gusta» puede ser eventual; el saldo de una cuenta que se debita exige una lectura consistente.",
+      "errores": ["Dar por eventual lo que la regla de negocio exige exacto.", "No diseñar la reconciliación de conflictos entre copias."],
+      "clases": ["SE-P32-C006", "SE-P29-C008"]
+    },
+    {
+      "id": "doble-mock-stub-fake",
+      "titulo": "Dobles de prueba: mock, stub, fake y espía",
+      "terminos": [
+        {"nombre": "Stub", "definicion": "Doble que devuelve respuestas predefinidas para que la prueba controle las entradas del código bajo prueba.", "usar": "Cuando solo importa qué devuelve la dependencia.", "evitar": "Si la prueba debe verificar cómo se usó la dependencia."},
+        {"nombre": "Mock", "definicion": "Doble con expectativas sobre las llamadas que recibe; la prueba falla si no se cumplen.", "usar": "Cuando la interacción es el comportamiento observable.", "evitar": "Para verificar detalles internos que cambiarán con una refactorización."},
+        {"nombre": "Fake", "definicion": "Implementación simplificada que funciona de verdad, como una base de datos en memoria.", "usar": "Cuando necesitas comportamiento realista sin el costo de la dependencia real.", "evitar": "Si diverge del real y nadie lo contrasta con él."}
+      ],
+      "diferencia": "Se distinguen por lo que la prueba comprueba: el stub alimenta entradas, el mock verifica interacciones y el fake sustituye con una implementación liviana. En el uso diario se llama «mock» a todos, pero no son equivalentes.",
+      "ejemplo": "Un stub fija que el servicio de tarifas devuelve 10; un mock comprueba que se llamó una sola vez a enviar-correo; un fake repositorio en memoria sirve para flujos completos.",
+      "errores": ["Usar mocks para todo y acoplar las pruebas a la implementación.", "No tener pruebas de contrato que mantengan al fake alineado con la dependencia real."],
+      "clases": ["SE-P35-C007", "SE-P35-C003"]
+    },
+    {
+      "id": "pruebas-unitaria-integracion-extremo",
+      "titulo": "Pruebas unitarias, de integración y de extremo a extremo",
+      "terminos": [
+        {"nombre": "Prueba unitaria", "definicion": "Comprueba una unidad pequeña de comportamiento de forma rápida y aislada.", "usar": "Para lógica con reglas y casos límite.", "evitar": "Para verificar integración con sistemas externos."},
+        {"nombre": "Prueba de integración", "definicion": "Comprueba que componentes reales trabajan juntos a través de sus fronteras.", "usar": "Para detectar fallos de contrato, configuración y persistencia.", "evitar": "Como único medio de cubrir la lógica fina: son más lentas y difíciles de diagnosticar."},
+        {"nombre": "Prueba de extremo a extremo", "definicion": "Recorre un flujo completo como lo haría quien usa el sistema.", "usar": "Para pocos recorridos críticos.", "evitar": "Como mayoría de la suite: son lentas y propensas a inestabilidad."}
+      ],
+      "diferencia": "Cambia el alcance y el costo: cuanto más amplia la prueba, más confianza de que el conjunto funciona y más lenta y frágil es. Una estrategia combina pocas amplias y muchas pequeñas según el riesgo.",
+      "ejemplo": "Se prueba el cálculo de descuentos con unitarias, la persistencia del pedido con una de integración y la compra completa con un único recorrido de extremo a extremo.",
+      "errores": ["Cubrirlo todo con pruebas de extremo a extremo.", "Decidir la proporción por una regla fija en lugar de por riesgo."],
+      "clases": ["SE-P35-C002", "SE-P35-C003", "SE-P35-C004"]
+    },
+    {
+      "id": "canary-blue-green",
+      "titulo": "Canary y blue-green",
+      "terminos": [
+        {"nombre": "Canary", "definicion": "Enviar la nueva versión a una fracción pequeña del tráfico y ampliarla si los indicadores son buenos.", "usar": "Cuando quieres limitar el radio de impacto y detectar problemas con datos reales.", "evitar": "Si no puedes comparar versiones con indicadores fiables."},
+        {"nombre": "Blue-green", "definicion": "Mantener dos entornos completos y cambiar todo el tráfico del antiguo al nuevo de una vez.", "usar": "Cuando necesitas conmutación y reversión casi instantáneas.", "evitar": "Si duplicar el entorno es caro o la base de datos no admite dos versiones."}
+      ],
+      "diferencia": "El canary reparte el riesgo de forma gradual; blue-green cambia en bloque y conserva el entorno anterior para revertir rápido.",
+      "ejemplo": "Un cambio de precios se prueba con 5 % del tráfico (canary); una migración de versión del runtime se conmuta entre entornos (blue-green).",
+      "errores": ["Hacer canary sin criterios de parada definidos antes.", "Olvidar que las migraciones de datos deben ser compatibles con ambas versiones."],
+      "clases": ["SE-P39-C008", "SE-P39-C007"]
+    },
+    {
+      "id": "adr-rfc",
+      "titulo": "ADR y RFC",
+      "terminos": [
+        {"nombre": "ADR (registro de decisión de arquitectura)", "definicion": "Documento breve que registra una decisión tomada, su contexto, alternativas y consecuencias.", "usar": "Para dejar constancia de por qué se eligió algo, de modo que se pueda revisar después.", "evitar": "Como espacio de debate: el debate ocurre antes."},
+        {"nombre": "RFC (solicitud de comentarios)", "definicion": "Propuesta que se circula para recibir críticas antes de decidir.", "usar": "Cuando el cambio afecta a varios equipos y conviene recoger objeciones.", "evitar": "Para decisiones locales y reversibles."}
+      ],
+      "diferencia": "El RFC es una propuesta abierta que busca opinión; el ADR registra la decisión final. Un RFC puede terminar en uno o varios ADR.",
+      "ejemplo": "Un RFC propone migrar a mensajería asíncrona; tras la discusión se registra un ADR con la decisión, las alternativas descartadas y sus consecuencias.",
+      "errores": ["Escribir el ADR después de olvidar el contexto.", "Tratar el RFC como trámite cuando la decisión ya está tomada."],
+      "clases": ["SE-P17-C004", "SE-P27-C009"]
+    },
+    {
+      "id": "orquestacion-coreografia",
+      "titulo": "Orquestación y coreografía en sagas",
+      "terminos": [
+        {"nombre": "Orquestación", "definicion": "Un coordinador central indica qué paso sigue y gestiona las compensaciones.", "usar": "Cuando el flujo es complejo y se necesita visibilidad de su estado.", "evitar": "Si el coordinador se convierte en un punto único de lógica de todo el dominio."},
+        {"nombre": "Coreografía", "definicion": "Cada servicio reacciona a eventos y emite los suyos, sin coordinador.", "usar": "Para flujos cortos con pocos participantes y mínimo acoplamiento.", "evitar": "Cuando el flujo crece y nadie puede ver el estado de extremo a extremo."}
+      ],
+      "diferencia": "La orquestación centraliza la decisión del siguiente paso; la coreografía la distribuye entre los participantes. La primera facilita la observabilidad y la segunda reduce el acoplamiento a un coordinador.",
+      "ejemplo": "Una reserva con pago, inventario y envío puede ser una saga orquestada que compensa si el pago falla; una notificación posterior puede reaccionar a un evento sin coordinador.",
+      "errores": ["Coreografiar flujos largos y perder la capacidad de saber en qué paso están.", "No diseñar compensaciones idempotentes."],
+      "clases": ["SE-P31-C005"]
+    },
+    {
+      "id": "cifrado-hash-firma",
+      "titulo": "Cifrado, hash y firma",
+      "terminos": [
+        {"nombre": "Cifrado", "definicion": "Transformar datos con una clave para que solo quien tenga la clave adecuada pueda recuperarlos.", "usar": "Para confidencialidad de datos en tránsito o en reposo.", "evitar": "Para verificar integridad por sí solo, sin autenticación del mensaje."},
+        {"nombre": "Hash", "definicion": "Resumen de tamaño fijo, determinista y no reversible de unos datos.", "usar": "Para comprobar integridad, indexar o, con función específica y sal, guardar contraseñas.", "evitar": "Como cifrado: no se puede recuperar el original ni protege por sí mismo contra suplantación."},
+        {"nombre": "Firma digital", "definicion": "Valor que prueba con criptografía de clave pública quién generó unos datos y que no se alteraron.", "usar": "Para autenticidad e integridad de artefactos y mensajes.", "evitar": "Sin gestionar bien las claves: una firma vale lo que la custodia de la clave privada."}
+      ],
+      "diferencia": "El cifrado protege la confidencialidad, el hash resume para detectar cambios y la firma añade autoría comprobable. Resuelven propiedades distintas y suelen combinarse.",
+      "ejemplo": "Un instalador se publica con su hash para detectar corrupción, firmado para demostrar quién lo emitió, y se transfiere cifrado por la red.",
+      "errores": ["Guardar contraseñas con un hash rápido y sin sal.", "Pensar que un hash publicado junto al archivo prueba autenticidad: quien cambia el archivo puede cambiar el hash."],
+      "clases": ["SE-P38-C005", "SE-P39-C005"]
+    },
+    {
+      "id": "rpo-rto",
+      "titulo": "RPO y RTO",
+      "terminos": [
+        {"nombre": "RPO (objetivo de punto de recuperación)", "definicion": "Máxima cantidad de datos, medida en tiempo, que se acepta perder tras una falla.", "usar": "Para fijar la frecuencia de copias o replicación.", "evitar": "Declararlo sin que la estrategia de copia lo permita."},
+        {"nombre": "RTO (objetivo de tiempo de recuperación)", "definicion": "Máximo tiempo aceptable para restablecer el servicio tras una falla.", "usar": "Para dimensionar automatización, redundancia y ensayos.", "evitar": "Fijarlo sin haber medido un ejercicio real de recuperación."}
+      ],
+      "diferencia": "El RPO mira hacia atrás (cuánto dato se pierde) y el RTO hacia adelante (cuánto tarda volver). Se negocian con costos distintos y ambos se verifican con ejercicios.",
+      "ejemplo": "Con copias cada hora el RPO es de una hora; si restaurar y reconectar toma 40 minutos medidos en un ensayo, el RTO es de 40 minutos.",
+      "errores": ["Fijar cifras optimistas sin ensayo.", "Olvidar dependencias que no se recuperan al mismo ritmo."],
+      "clases": ["SE-P41-C010", "SE-P29-C009"]
+    },
+    {
+      "id": "latencia-throughput",
+      "titulo": "Latencia, rendimiento (throughput) y saturación",
+      "terminos": [
+        {"nombre": "Latencia", "definicion": "Tiempo que tarda una operación individual desde la petición hasta la respuesta.", "usar": "Para medir la experiencia de cada petición, mejor con percentiles que con promedios.", "evitar": "Resumirla solo con el promedio: oculta las colas lentas."},
+        {"nombre": "Throughput", "definicion": "Cantidad de trabajo completado por unidad de tiempo.", "usar": "Para dimensionar capacidad.", "evitar": "Optimizarlo a costa de la latencia sin comprobar el objetivo del usuario."},
+        {"nombre": "Saturación", "definicion": "Grado en que un recurso está al límite de su capacidad y empieza a formar colas.", "usar": "Para anticipar el punto donde la latencia se dispara.", "evitar": "Confundirla con utilización media: puede haber colas con una utilización media aceptable."}
+      ],
+      "diferencia": "La latencia es por operación, el throughput es agregado y la saturación explica por qué al acercarse al límite la primera crece mientras el segundo deja de aumentar.",
+      "ejemplo": "Un servicio atiende 1.000 peticiones por segundo con 80 ms de latencia mediana; al subir la carga cerca del límite el throughput se estanca y la latencia del percentil 99 se multiplica.",
+      "errores": ["Reportar promedios que ocultan la cola.", "Probar con una carga que no representa la mezcla real de peticiones."],
+      "clases": ["SE-P36-C004", "SE-P36-C003"]
+    },
+    {
+      "id": "deuda-tecnica-defecto",
+      "titulo": "Deuda técnica y defecto",
+      "terminos": [
+        {"nombre": "Deuda técnica", "definicion": "Decisión de diseño o implementación que ahorra esfuerzo hoy a cambio de un costo creciente de cambio mañana.", "usar": "Como metáfora para decidir cuándo pagar, mantener o aceptar el interés.", "evitar": "Como etiqueta de cualquier código feo o de errores sin consecuencia de diseño."},
+        {"nombre": "Defecto", "definicion": "Comportamiento del software que no cumple lo esperado.", "usar": "Para registrar y corregir fallos observables.", "evitar": "Mezclarlo con deuda: un defecto se corrige; la deuda se gestiona con una decisión."}
+      ],
+      "diferencia": "El defecto es una desviación del comportamiento esperado; la deuda es un costo futuro de cambio. Una puede causar el otro, pero tienen tratamiento distinto.",
+      "ejemplo": "Duplicar una regla en dos módulos por plazo es deuda; que en uno de ellos se calcule mal el impuesto es el defecto que la deuda facilita.",
+      "errores": ["Llamar deuda a trabajo no hecho que debía hacerse.", "No medir el interés y tratar toda la deuda como urgente."],
+      "clases": ["SE-P25-C010", "SE-P25-C006"]
+    }
+  ]
+}

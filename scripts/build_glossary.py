@@ -28,6 +28,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import cross_references  # noqa: E402
 import glossary_compose as gc  # noqa: E402
 import glossary_data as data  # noqa: E402
+import glossary_views as gv  # noqa: E402
 
 PROGRAM_NAME = "Programa de Ingeniería de Software Moderna"
 GITHUB_BLOB = "https://github.com/vladimiracunadev-create/modern-software-engineering-program/blob/main/"
@@ -408,6 +409,10 @@ Cada familia agrupa los conceptos por la etapa donde aparecen por primera vez y,
 
 {family_lines}
 
+## Treinta vistas de consulta
+
+Una sola base conceptual, treinta formas de consultarla: diccionario general y alfabético, glosarios sencillo y técnico, por etapa, por bloque y por rol, inglés-español y español-inglés, siglas, conceptos que se confunden, pares comparados, autores, normas, patrones, antipatrones, metodologías, tecnologías, vocabulario profesional, métricas, errores frecuentes, fórmulas y siete dominios (IA, seguridad, cloud, distribuidos, producto, infraestructura y datos). Ninguna vista duplica entradas: todas enlazan las mismas páginas. Empieza por el [índice de vistas](vistas/README.md).
+
 ## Límites
 
 El glosario no inventa definiciones: todo concepto se apoya en lo que las clases ya enseñan y en las fuentes de esas clases.
@@ -528,6 +533,14 @@ def site_target(source_dir: str, target: str) -> str:
         return f"../{entry_match.group(1)}/{entry_match.group(2)}.html{suffix}"
     if resolved == "glosario/README.md":
         return f"../index.html{suffix}"
+    view_match = re.fullmatch(r"glosario/vistas/([^/]+)\.md", resolved)
+    if view_match:
+        return f"../vistas/{'index' if view_match.group(1) == 'README' else view_match.group(1)}.html{suffix}"
+    if re.fullmatch(r"glosario/indice/([^/]+)\.md", resolved) or re.fullmatch(r"glosario/familias/([^/]+)\.md", resolved):
+        return GITHUB_BLOB + resolved + suffix
+    role_match = re.fullmatch(r"roles/([^/]+)\.md", resolved)
+    if role_match:
+        return GITHUB_BLOB + resolved + suffix
     if resolved == "README.md":
         return f"../../index.html{suffix}"
     case_match = re.fullmatch(r"casos/(exito|fallo)/([^/]+)\.md", resolved)
@@ -670,6 +683,35 @@ def site_pages(items: list[gc.Entry]) -> dict[Path, str]:
     return result
 
 
+def view_site_pages(items: list[gc.Entry]) -> dict[Path, str]:
+    from build_phase3 import markdown_to_html
+
+    result: dict[Path, str] = {}
+    for rel, markdown in gv.view_files(items, line_for).items():
+        slug = Path(rel).stem
+        title = "Todas las vistas" if slug == "README" else gv.view_title(slug)
+        lines = [line for line in markdown.splitlines() if not line.startswith("[↑ Glosario]")]
+
+        def replace(match: re.Match[str]) -> str:
+            bang, label, target, caption = match.groups()
+            if bang or re.match(r"^(?:[a-z][a-z0-9+.-]*:|#)", target):
+                return match.group(0)
+            return f"[{label}]({site_target('glosario/vistas', target)}{caption})"
+
+        body_md = LINK.sub(replace, "\n".join(lines))
+        content, headings = markdown_to_html(body_md)
+        content = re.sub(r"^<h1[^>]*>.*?</h1>", "", content, count=1, flags=re.S)
+        toc = "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in headings[:60])
+        nav = ('<nav class="class-nav" aria-label="Navegación del glosario">'
+               '<a href="../index.html">Glosario</a><a href="index.html">Vistas</a><a href="../../index.html">Programa</a></nav>')
+        html_page = page(f"{title} · glosario", f"Glosario, vista: {title}.", "Glosario · vista de consulta sobre una única base conceptual",
+                         nav, f"Vista: {title}", content, toc, GITHUB_BLOB + rel, 2)
+        name = "index.html" if slug == "README" else f"{slug}.html"
+        path = ROOT / "site/glosario/vistas" / name
+        result[path] = cross_references.resolve_html(html_page, posixpath.dirname(path.relative_to(ROOT).as_posix()))
+    return result
+
+
 # --------------------------------------------------------------------------- conjunto
 def expected_files() -> dict[Path, str]:
     items = entries()
@@ -683,7 +725,10 @@ def expected_files() -> dict[Path, str]:
     files[ROOT / "glosario/INVENTARIO.md"] = inventory_markdown(items)
     for rel, text in {**letter_pages(items), **family_pages(items)}.items():
         files[ROOT / rel] = text
+    for rel, text in gv.view_files(items, line_for).items():
+        files[ROOT / rel] = text
     files.update(site_pages(items))
+    files.update(view_site_pages(items))
     return files
 
 
@@ -706,12 +751,12 @@ def main() -> int:
             path.write_text(content, encoding="utf-8", newline="\n")
     if not args.check:  # elimina entradas huérfanas de conceptos que ya no existen
         keep = {p for p in files}
-        for folder in ("glosario/entradas", "glosario/indice", "glosario/familias", "site/glosario"):
+        for folder in ("glosario/entradas", "glosario/indice", "glosario/familias", "glosario/vistas", "site/glosario"):
             for old in (ROOT / folder).rglob("*"):
                 if old.is_file() and old not in keep:
                     old.unlink()
     else:
-        for folder in ("glosario/entradas", "site/glosario"):
+        for folder in ("glosario/entradas", "glosario/vistas", "site/glosario"):
             for old in (ROOT / folder).rglob("*"):
                 if old.is_file() and old not in files:
                     stale.append("orphan:" + old.relative_to(ROOT).as_posix())
